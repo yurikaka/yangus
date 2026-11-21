@@ -1,0 +1,20 @@
+{
+  "term": "ヤンガス",
+  "start": 1,
+  "end": 400,
+  "warning": "byte matches in independently unverified LH5 output; offsets refer to decompressed slot, not necessarily text record boundaries",
+  "results": [
+    {
+      "id": 154,
+      "unpacked_size": 3658496,
+      "sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
+      "hits": {
+        "utf16be": {
+          "count": 108,
+          "first_offset": 3102487
+        }
+      }
+    }
+  ],
+  "errors": []
+}

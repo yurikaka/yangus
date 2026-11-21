@@ -1,0 +1,636 @@
+{
+  "iso": "yangus-expanded-1800000.iso",
+  "ee_address": 25165824,
+  "expected_font_sha256": "62e7786ddf4c81c85ce3af51ca080ce71c6e1fbd35386d738f91dbb3eaf04230",
+  "samples": [
+    {
+      "elapsed_seconds": 0.251,
+      "code_signature_matches": false,
+      "font_header_matches": false,
+      "full_font_sha256_matches": false
+    },
+    {
+      "elapsed_seconds": 0.501,
+      "code_signature_matches": false,
+      "font_header_matches": false,
+      "full_font_sha256_matches": false
+    },
+    {
+      "elapsed_seconds": 0.752,
+      "code_signature_matches": false,
+      "font_header_matches": false,
+      "full_font_sha256_matches": false
+    },
+    {
+      "elapsed_seconds": 1.002,
+      "code_signature_matches": false,
+      "font_header_matches": false,
+      "full_font_sha256_matches": false
+    },
+    {
+      "elapsed_seconds": 1.252,
+      "code_signature_matches": true,
+      "font_header_matches": false,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 196369,
+      "first_changed": 0,
+      "last_changed": 364678
+    },
+    {
+      "elapsed_seconds": 1.515,
+      "code_signature_matches": true,
+      "font_header_matches": false,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 196369,
+      "first_changed": 0,
+      "last_changed": 364678
+    },
+    {
+      "elapsed_seconds": 1.779,
+      "code_signature_matches": true,
+      "font_header_matches": false,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 196369,
+      "first_changed": 0,
+      "last_changed": 364678
+    },
+    {
+      "elapsed_seconds": 2.039,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 2.29,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 2.54,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 2.79,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 3.041,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 3.291,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 3.542,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 3.792,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 4.042,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 4.293,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 4.543,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 4.794,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 5.044,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 5.294,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 5.545,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 5.795,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 6.045,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 6.296,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 6.546,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 6.796,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 7.047,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 7.297,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 7.547,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 7.798,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 8.048,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 8.298,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 8.549,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 8.799,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 9.05,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 9.3,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 9.55,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 9.801,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 10.051,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 10.301,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 10.552,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 10.802,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 11.052,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 11.303,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 11.553,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 11.803,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 12.054,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 12.304,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 12.554,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 12.805,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 13.055,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": true
+    },
+    {
+      "elapsed_seconds": 13.305,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 13.563,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 13.82,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 14.078,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 14.335,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 14.592,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 14.85,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 15.107,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 15.365,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 15.622,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 15.879,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 16.137,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 16.394,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 16.652,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 16.909,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 17.166,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 17.424,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 17.681,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 17.938,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 18.196,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 18.453,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 18.711,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 18.968,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 19.225,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 19.483,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 19.74,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 19.997,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 20.254,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 20.512,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 20.769,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 21.027,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 21.284,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 21.541,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    },
+    {
+      "elapsed_seconds": 21.798,
+      "code_signature_matches": true,
+      "font_header_matches": true,
+      "full_font_sha256_matches": false,
+      "changed_bytes": 748,
+      "first_changed": 354196,
+      "last_changed": 364671
+    }
+  ],
+  "exit_code": 0,
+  "warning": "Read-only PCSX2 startup observation; absence at sampled times does not establish why the segment is missing."
+}

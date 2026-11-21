@@ -1,0 +1,28 @@
+{
+  "file_sha256": [
+    "0019336df2fc4ab61e1fd49f8d4d860ce089763d8dfe63e6ead778ba0d971860",
+    "d7ce72e914da4f151e43c864f311725c5e50283f1d0facf2a8a9f075994fdb3f",
+    "62e7786ddf4c81c85ce3af51ca080ce71c6e1fbd35386d738f91dbb3eaf04230",
+    "7980873693e2bcb3a0cffebf701b57ca78a7d48d25a04767730dcc39b6250c36"
+  ],
+  "original_mapping_count": 1405,
+  "expanded_mapping_count": 1407,
+  "original_runtime_changed_keys": 188,
+  "expanded_runtime_changed_keys": 188,
+  "shared_changed_keys": 188,
+  "original_image_unchanged": true,
+  "expanded_image_unchanged": true,
+  "runtime_value_mismatch_count_for_same_stored_value": 0,
+  "runtime_mismatch_keys": [],
+  "added_keys": {
+    "0x6361": {
+      "stored_value": 5645952,
+      "runtime_value": 5645952
+    },
+    "0x8fd9": {
+      "stored_value": 5645954,
+      "runtime_value": 5645954
+    }
+  },
+  "warning": "Snapshot comparison during opening; not proof of later game or hardware behavior."
+}

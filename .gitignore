@@ -1,0 +1,10 @@
+*.iso
+*.ISO
+*.zip
+*:Zone.Identifier
+/local/
+/extracted/
+/build/
+/references/*.ppf
+__pycache__/
+*.pyc

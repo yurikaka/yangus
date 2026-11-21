@@ -1,0 +1,267 @@
+{
+  "iso_size": 3813998592,
+  "volume_id": "",
+  "volume_space_sectors": 1862304,
+  "descriptors": [
+    {
+      "sector": 16,
+      "type": 1
+    },
+    {
+      "sector": 17,
+      "type": 255
+    }
+  ],
+  "root": {
+    "name": "\u0000",
+    "extent": 261,
+    "size": 566,
+    "flags": 2,
+    "date_raw": "6a031516082c24",
+    "volume_sequence": 1
+  },
+  "entries": [
+    {
+      "name": "IMAGE.BIN;1",
+      "extent": 1767416,
+      "size": 168079360,
+      "flags": 0,
+      "date_raw": "6a031515343824",
+      "volume_sequence": 1,
+      "path": "/IMAGE.BIN;1",
+      "byte_offset": 3619667968
+    },
+    {
+      "name": "MOV00JP.BIN;1",
+      "extent": 294,
+      "size": 1319010304,
+      "flags": 0,
+      "date_raw": "6a0310093a3424",
+      "volume_sequence": 1,
+      "path": "/MOV00JP.BIN;1",
+      "byte_offset": 602112
+    },
+    {
+      "name": "SYSTEM.CNF;1",
+      "extent": 1851723,
+      "size": 57,
+      "flags": 0,
+      "date_raw": "6a0314122b0324",
+      "volume_sequence": 1,
+      "path": "/SYSTEM.CNF;1",
+      "byte_offset": 3792328704
+    },
+    {
+      "name": "MOV02JP.BIN;1",
+      "extent": 1409409,
+      "size": 589672448,
+      "flags": 0,
+      "date_raw": "6a03100a050324",
+      "volume_sequence": 1,
+      "path": "/MOV02JP.BIN;1",
+      "byte_offset": 2886469632
+    },
+    {
+      "name": "MOV01JP.BIN;1",
+      "extent": 644342,
+      "size": 1566857216,
+      "flags": 0,
+      "date_raw": "6a03100a031424",
+      "volume_sequence": 1,
+      "path": "/MOV01JP.BIN;1",
+      "byte_offset": 1319612416
+    },
+    {
+      "name": "TBGM2.BIN;1",
+      "extent": 1697335,
+      "size": 143525888,
+      "flags": 0,
+      "date_raw": "6a03010b031524",
+      "volume_sequence": 1,
+      "path": "/TBGM2.BIN;1",
+      "byte_offset": 3476142080
+    },
+    {
+      "name": "SLPM_663.63;1",
+      "extent": 1849486,
+      "size": 4579376,
+      "flags": 0,
+      "date_raw": "6a031515350624",
+      "volume_sequence": 1,
+      "path": "/SLPM_663.63;1",
+      "byte_offset": 3787747328
+    },
+    {
+      "name": "MODULES",
+      "extent": 262,
+      "size": 1060,
+      "flags": 2,
+      "date_raw": "6a031515350624",
+      "volume_sequence": 1,
+      "path": "/MODULES",
+      "byte_offset": 536576
+    },
+    {
+      "name": "CDVDSTM.IRX;1",
+      "extent": 1851724,
+      "size": 33521,
+      "flags": 0,
+      "date_raw": "670a090f2c2c24",
+      "volume_sequence": 1,
+      "path": "/MODULES/CDVDSTM.IRX;1",
+      "byte_offset": 3792330752
+    },
+    {
+      "name": "EZSOUND.IRX;1",
+      "extent": 1851741,
+      "size": 12041,
+      "flags": 0,
+      "date_raw": "6a031515271524",
+      "volume_sequence": 1,
+      "path": "/MODULES/EZSOUND.IRX;1",
+      "byte_offset": 3792365568
+    },
+    {
+      "name": "IOPRP310.IMG;1",
+      "extent": 1851747,
+      "size": 278353,
+      "flags": 0,
+      "date_raw": "690b1812012124",
+      "volume_sequence": 1,
+      "path": "/MODULES/IOPRP310.IMG;1",
+      "byte_offset": 3792377856
+    },
+    {
+      "name": "LIBSD.IRX;1",
+      "extent": 1851883,
+      "size": 30085,
+      "flags": 0,
+      "date_raw": "680701112e0c24",
+      "volume_sequence": 1,
+      "path": "/MODULES/LIBSD.IRX;1",
+      "byte_offset": 3792656384
+    },
+    {
+      "name": "MCMAN.IRX;1",
+      "extent": 1851898,
+      "size": 103677,
+      "flags": 0,
+      "date_raw": "69070414070924",
+      "volume_sequence": 1,
+      "path": "/MODULES/MCMAN.IRX;1",
+      "byte_offset": 3792687104
+    },
+    {
+      "name": "MCSERV.IRX;1",
+      "extent": 1851949,
+      "size": 7713,
+      "flags": 0,
+      "date_raw": "69070414070924",
+      "volume_sequence": 1,
+      "path": "/MODULES/MCSERV.IRX;1",
+      "byte_offset": 3792791552
+    },
+    {
+      "name": "MODHSYN.IRX;1",
+      "extent": 1851953,
+      "size": 63005,
+      "flags": 0,
+      "date_raw": "690b1810380024",
+      "volume_sequence": 1,
+      "path": "/MODULES/MODHSYN.IRX;1",
+      "byte_offset": 3792799744
+    },
+    {
+      "name": "MODMIDI.IRX;1",
+      "extent": 1851984,
+      "size": 21941,
+      "flags": 0,
+      "date_raw": "670a09101d3724",
+      "volume_sequence": 1,
+      "path": "/MODULES/MODMIDI.IRX;1",
+      "byte_offset": 3792863232
+    },
+    {
+      "name": "PADMAN.IRX;1",
+      "extent": 1851995,
+      "size": 45925,
+      "flags": 0,
+      "date_raw": "680701102e2c24",
+      "volume_sequence": 1,
+      "path": "/MODULES/PADMAN.IRX;1",
+      "byte_offset": 3792885760
+    },
+    {
+      "name": "SDRDRV.IRX;1",
+      "extent": 1852018,
+      "size": 9161,
+      "flags": 0,
+      "date_raw": "670a09101d3924",
+      "volume_sequence": 1,
+      "path": "/MODULES/SDRDRV.IRX;1",
+      "byte_offset": 3792932864
+    },
+    {
+      "name": "SIO2MAN.IRX;1",
+      "extent": 1852023,
+      "size": 5217,
+      "flags": 0,
+      "date_raw": "6905130e0d1c24",
+      "volume_sequence": 1,
+      "path": "/MODULES/SIO2MAN.IRX;1",
+      "byte_offset": 3792943104
+    },
+    {
+      "name": "SKHSYNTH.IRX;1",
+      "extent": 1852026,
+      "size": 9601,
+      "flags": 0,
+      "date_raw": "680302102d1724",
+      "volume_sequence": 1,
+      "path": "/MODULES/SKHSYNTH.IRX;1",
+      "byte_offset": 3792949248
+    },
+    {
+      "name": "SKMIDI.IRX;1",
+      "extent": 1852031,
+      "size": 12973,
+      "flags": 0,
+      "date_raw": "680302102d1724",
+      "volume_sequence": 1,
+      "path": "/MODULES/SKMIDI.IRX;1",
+      "byte_offset": 3792959488
+    },
+    {
+      "name": "SKSADPCM.IRX;1",
+      "extent": 1852038,
+      "size": 13481,
+      "flags": 0,
+      "date_raw": "680302102d1824",
+      "volume_sequence": 1,
+      "path": "/MODULES/SKSADPCM.IRX;1",
+      "byte_offset": 3792973824
+    },
+    {
+      "name": "SKSOUND.IRX;1",
+      "extent": 1852045,
+      "size": 9717,
+      "flags": 0,
+      "date_raw": "680302102d1724",
+      "volume_sequence": 1,
+      "path": "/MODULES/SKSOUND.IRX;1",
+      "byte_offset": 3792988160
+    },
+    {
+      "name": "STRADPCM.IRX;1",
+      "extent": 1852050,
+      "size": 18981,
+      "flags": 0,
+      "date_raw": "670a09101d3924",
+      "volume_sequence": 1,
+      "path": "/MODULES/STRADPCM.IRX;1",
+      "byte_offset": 3792998400
+    }
+  ],
+  "sha256": "e2d02ccd0ea70c8ed91cd6ea05f142139e51b7f70db06cd15d0fbd4f8fa9464d",
+  "sha1": "be47f3b273d78871523bb9ff09a80d9a1be3afac"
+}

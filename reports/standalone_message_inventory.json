@@ -1,0 +1,1388 @@
+{
+  "source_sha256": "19b54d85caef2bbd8e78ec05b9263a280d0b75f3ca9feaaf6325f51dc22fa764",
+  "start": 4742,
+  "end": 4792,
+  "tables": [
+    {
+      "id": 4742,
+      "sha256": "5de107b29937afb1e1acdac171b976ca6d6dd3191aedbe7666e0036901e7cccf",
+      "messages": 2054,
+      "candidate_spans": 4903,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1956,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 7872
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 8068
+        }
+      ]
+    },
+    {
+      "id": 4743,
+      "sha256": "c9a56ce34f21af09d9a6649ba1176249e3c28af80265687d45faec4f6d411988",
+      "messages": 238,
+      "candidate_spans": 426,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 238,
+          "index_offset": 24
+        }
+      ]
+    },
+    {
+      "id": 4744,
+      "sha256": "237cc492b4657cf3449d6e36bd2e6f363129d380280844737e424de7867ace02",
+      "messages": 567,
+      "candidate_spans": 1273,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 539,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 14,
+          "index_offset": 2204
+        },
+        {
+          "tag": 124,
+          "count": 14,
+          "index_offset": 2260
+        }
+      ]
+    },
+    {
+      "id": 4745,
+      "sha256": "35cccbb1c707dedbdf06f9722c743e31f0df9cd6c53074ccfad4acb3cf8fb79f",
+      "messages": 476,
+      "candidate_spans": 1066,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 460,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 8,
+          "index_offset": 1888
+        },
+        {
+          "tag": 124,
+          "count": 8,
+          "index_offset": 1920
+        }
+      ]
+    },
+    {
+      "id": 4746,
+      "sha256": "bc4445f098604b9df70020b7e8e43754fe2664c1ad71c396031ced6af258db00",
+      "messages": 785,
+      "candidate_spans": 1625,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 687,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 2796
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 2992
+        }
+      ]
+    },
+    {
+      "id": 4747,
+      "sha256": "be7bd660b46da4ab281ca7b6f9e265aa602ab71b0d8f84cf20af7aed7afe417e",
+      "messages": 447,
+      "candidate_spans": 833,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 439,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 4,
+          "index_offset": 1804
+        },
+        {
+          "tag": 124,
+          "count": 4,
+          "index_offset": 1820
+        }
+      ]
+    },
+    {
+      "id": 4748,
+      "sha256": "03b9fa60da4f30a2a6d56fc98884002552985b1d392b32dace8105e97e3625ff",
+      "messages": 305,
+      "candidate_spans": 574,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 305,
+          "index_offset": 24
+        }
+      ]
+    },
+    {
+      "id": 4749,
+      "sha256": "eb6a433bf9b3768065cd1a61c5de398eb106c656e2f668015d71cb6540dfb7b1",
+      "messages": 313,
+      "candidate_spans": 590,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 313,
+          "index_offset": 24
+        }
+      ]
+    },
+    {
+      "id": 4750,
+      "sha256": "201e3b2cc3082b67daf8ff950d1b70fffa8e6f36eb01c064bdfc6947427249f0",
+      "messages": 574,
+      "candidate_spans": 1182,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 548,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 13,
+          "index_offset": 2240
+        },
+        {
+          "tag": 124,
+          "count": 13,
+          "index_offset": 2292
+        }
+      ]
+    },
+    {
+      "id": 4751,
+      "sha256": "ad4ef6f6c128364ee10ae44a8411a2733f3e75422472af398e6233a2885aa161",
+      "messages": 533,
+      "candidate_spans": 1086,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 509,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 12,
+          "index_offset": 2084
+        },
+        {
+          "tag": 124,
+          "count": 12,
+          "index_offset": 2132
+        }
+      ]
+    },
+    {
+      "id": 4752,
+      "sha256": "054c0f9a5c23adbef92271987ed28c4ed3196f6551105abf7c6032dec9d99e98",
+      "messages": 353,
+      "candidate_spans": 687,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 353,
+          "index_offset": 24
+        }
+      ]
+    },
+    {
+      "id": 4753,
+      "sha256": "3e0c4e1ab8ad65d49b23e6c9850e5aaadd7f642037f2ed1abad4d4c05bda3d30",
+      "messages": 831,
+      "candidate_spans": 1770,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 733,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 2980
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 3176
+        }
+      ]
+    },
+    {
+      "id": 4754,
+      "sha256": "1c6342909b3aa90c41f7d65d150cd606154ca51e2787d3b845713887a7ac6ec7",
+      "messages": 365,
+      "candidate_spans": 623,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 359,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 3,
+          "index_offset": 1484
+        },
+        {
+          "tag": 124,
+          "count": 3,
+          "index_offset": 1496
+        }
+      ]
+    },
+    {
+      "id": 4755,
+      "sha256": "cc31935f9281316bdd3ba2f26fca7ae6e53f4da01b2adb226339bf0c52d50696",
+      "messages": 237,
+      "candidate_spans": 425,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 237,
+          "index_offset": 24
+        }
+      ]
+    },
+    {
+      "id": 4756,
+      "sha256": "237cc492b4657cf3449d6e36bd2e6f363129d380280844737e424de7867ace02",
+      "messages": 567,
+      "candidate_spans": 1273,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 539,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 14,
+          "index_offset": 2204
+        },
+        {
+          "tag": 124,
+          "count": 14,
+          "index_offset": 2260
+        }
+      ]
+    },
+    {
+      "id": 4757,
+      "sha256": "3676755d43495e5f0f14fe048bf7dc7b5bbee48d3adeeb8e21dd34fe5e3d798b",
+      "messages": 338,
+      "candidate_spans": 699,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 338,
+          "index_offset": 24
+        }
+      ]
+    },
+    {
+      "id": 4758,
+      "sha256": "7c8fddb7574aa9d2563963d6909864c6e1a8a07b0ea9b196b90354c8697b0c27",
+      "messages": 553,
+      "candidate_spans": 1144,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 541,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 6,
+          "index_offset": 2212
+        },
+        {
+          "tag": 124,
+          "count": 6,
+          "index_offset": 2236
+        }
+      ]
+    },
+    {
+      "id": 4759,
+      "sha256": "5de107b29937afb1e1acdac171b976ca6d6dd3191aedbe7666e0036901e7cccf",
+      "messages": 2054,
+      "candidate_spans": 4903,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1956,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 7872
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 8068
+        }
+      ]
+    },
+    {
+      "id": 4760,
+      "sha256": "5de107b29937afb1e1acdac171b976ca6d6dd3191aedbe7666e0036901e7cccf",
+      "messages": 2054,
+      "candidate_spans": 4903,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1956,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 7872
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 8068
+        }
+      ]
+    },
+    {
+      "id": 4761,
+      "sha256": "5de107b29937afb1e1acdac171b976ca6d6dd3191aedbe7666e0036901e7cccf",
+      "messages": 2054,
+      "candidate_spans": 4903,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1956,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 7872
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 8068
+        }
+      ]
+    },
+    {
+      "id": 4762,
+      "sha256": "5de107b29937afb1e1acdac171b976ca6d6dd3191aedbe7666e0036901e7cccf",
+      "messages": 2054,
+      "candidate_spans": 4903,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1956,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 7872
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 8068
+        }
+      ]
+    },
+    {
+      "id": 4763,
+      "sha256": "5de107b29937afb1e1acdac171b976ca6d6dd3191aedbe7666e0036901e7cccf",
+      "messages": 2054,
+      "candidate_spans": 4903,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1956,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 7872
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 8068
+        }
+      ]
+    },
+    {
+      "id": 4764,
+      "sha256": "5de107b29937afb1e1acdac171b976ca6d6dd3191aedbe7666e0036901e7cccf",
+      "messages": 2054,
+      "candidate_spans": 4903,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1956,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 7872
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 8068
+        }
+      ]
+    },
+    {
+      "id": 4765,
+      "sha256": "5de107b29937afb1e1acdac171b976ca6d6dd3191aedbe7666e0036901e7cccf",
+      "messages": 2054,
+      "candidate_spans": 4903,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1956,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 49,
+          "index_offset": 7872
+        },
+        {
+          "tag": 124,
+          "count": 49,
+          "index_offset": 8068
+        }
+      ]
+    },
+    {
+      "id": 4766,
+      "sha256": "a440a4ab7f0c2f92bee1ddcdf1cd24a5e78b8a7862c9d57e65d42bc5b6101646",
+      "messages": 241,
+      "candidate_spans": 437,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 241,
+          "index_offset": 24
+        }
+      ]
+    },
+    {
+      "id": 4767,
+      "sha256": "1f42b666b539d1f83c303974290e2ddbb66b17fa4fcec2c09f2f941dc78989a9",
+      "messages": 5254,
+      "candidate_spans": 13977,
+      "groups": [
+        {
+          "tag": 129,
+          "count": 578,
+          "index_offset": 60
+        },
+        {
+          "tag": 130,
+          "count": 548,
+          "index_offset": 2372
+        },
+        {
+          "tag": 132,
+          "count": 80,
+          "index_offset": 4564
+        },
+        {
+          "tag": 140,
+          "count": 4048,
+          "index_offset": 4884
+        }
+      ]
+    },
+    {
+      "id": 4768,
+      "sha256": "a1f4c8942400e4bb73bab424138e5d5654e08f10a0430666905e3a6bf145baf8",
+      "messages": 1177,
+      "candidate_spans": 2601,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1141,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 4612
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 4684
+        }
+      ]
+    },
+    {
+      "id": 4769,
+      "sha256": "2aff373f3e922c02884b89c26bfdfa4d70501354e43f49d9481f85ef1b8dce40",
+      "messages": 952,
+      "candidate_spans": 2360,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 916,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3712
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3784
+        }
+      ]
+    },
+    {
+      "id": 4770,
+      "sha256": "fec7c80d0b0a5a342b796f8283085c642226fe39ec1093a308945eaa9689fcad",
+      "messages": 956,
+      "candidate_spans": 2379,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 920,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3728
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3800
+        }
+      ]
+    },
+    {
+      "id": 4771,
+      "sha256": "e500ff4651cf97dc4b22f54c05eaaefca66eaee465f23e36a26e22da3aa6bdb7",
+      "messages": 957,
+      "candidate_spans": 2378,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 921,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3732
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3804
+        }
+      ]
+    },
+    {
+      "id": 4772,
+      "sha256": "5e00555b432df81098c911d4f116a6c780c265834b9cf4911fe4d910fbce96eb",
+      "messages": 968,
+      "candidate_spans": 2413,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 932,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3776
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3848
+        }
+      ]
+    },
+    {
+      "id": 4773,
+      "sha256": "21e929e537ce339f465b7bd8f834233711233ea760989e2f12d456d542fb12bd",
+      "messages": 952,
+      "candidate_spans": 2361,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 916,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3712
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3784
+        }
+      ]
+    },
+    {
+      "id": 4774,
+      "sha256": "4852346817dfa3433625b7017f07d46f93da50cb87cec5e0fa88db9dfcb6d896",
+      "messages": 946,
+      "candidate_spans": 2336,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 910,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3688
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3760
+        }
+      ]
+    },
+    {
+      "id": 4775,
+      "sha256": "8473b37db28071a344fea76b153548bf5528b2e5e38c2de07d424931ad5b3de6",
+      "messages": 954,
+      "candidate_spans": 2365,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 918,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3720
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3792
+        }
+      ]
+    },
+    {
+      "id": 4776,
+      "sha256": "5e73d06c82191343c0c8f7c5f09502701d5e10d6877d917f02879ba481280ca6",
+      "messages": 955,
+      "candidate_spans": 2367,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 919,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3724
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3796
+        }
+      ]
+    },
+    {
+      "id": 4777,
+      "sha256": "4c1ea1dec57ceb15559a57a1bc2fcab13acbd3b94440a0845ee99c15d0e81994",
+      "messages": 963,
+      "candidate_spans": 2391,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 927,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3756
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3828
+        }
+      ]
+    },
+    {
+      "id": 4778,
+      "sha256": "854b2d22aa04a18e8ddf1b6ea9cade8c0b60b6df754d8b232954e2360ae9160e",
+      "messages": 955,
+      "candidate_spans": 2368,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 919,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3724
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3796
+        }
+      ]
+    },
+    {
+      "id": 4779,
+      "sha256": "100647e93ef384575b891b9c3ecedcdc5bbe691b5acdf986cf7e34b0a3ec16aa",
+      "messages": 971,
+      "candidate_spans": 2402,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 935,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3788
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3860
+        }
+      ]
+    },
+    {
+      "id": 4780,
+      "sha256": "8c9b952ffc5c85d6e7f46158a3aea20ad978851eb58deb4c3037936b22ef54a2",
+      "messages": 1066,
+      "candidate_spans": 2699,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 1030,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 4168
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 4240
+        }
+      ]
+    },
+    {
+      "id": 4781,
+      "sha256": "37f835afbca1a5367a2636d8af5a421cb06f192f01911ce5976536ae4975e6b1",
+      "messages": 957,
+      "candidate_spans": 2372,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 921,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3732
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3804
+        }
+      ]
+    },
+    {
+      "id": 4782,
+      "sha256": "6e4a560a3a2bfe379d94e475195b715f56462f3013eef01605383e4a6bb138dc",
+      "messages": 953,
+      "candidate_spans": 2366,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 917,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3716
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3788
+        }
+      ]
+    },
+    {
+      "id": 4783,
+      "sha256": "6244a366033c926d0db343f1b3b3ed1be8606e3d9f3dcf8c253e794c74b83ae7",
+      "messages": 959,
+      "candidate_spans": 2374,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 923,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3740
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3812
+        }
+      ]
+    },
+    {
+      "id": 4784,
+      "sha256": "090b25ecc5e1aeb5d75d4c05802e34ee2cae5e080923992c98960e723b713d59",
+      "messages": 945,
+      "candidate_spans": 2337,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 909,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3684
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3756
+        }
+      ]
+    },
+    {
+      "id": 4785,
+      "sha256": "dabba2bb7cbd5f3faef4044631a4e7ad1e8e755e446007bdda39c9ed50a3a0dd",
+      "messages": 944,
+      "candidate_spans": 2333,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 908,
+          "index_offset": 48
+        },
+        {
+          "tag": 123,
+          "count": 18,
+          "index_offset": 3680
+        },
+        {
+          "tag": 124,
+          "count": 18,
+          "index_offset": 3752
+        }
+      ]
+    },
+    {
+      "id": 4786,
+      "sha256": "c1d818f22be363235968e698a334ee64a28fec5960906a9cc2028ba0de53ead9",
+      "messages": 901,
+      "candidate_spans": 2232,
+      "groups": [
+        {
+          "tag": 131,
+          "count": 901,
+          "index_offset": 24
+        }
+      ]
+    },
+    {
+      "id": 4787,
+      "sha256": "92170c8e1967d0257c140a29131fca3525ce9b3247c9e91fbfed15e4d8aef213",
+      "messages": 3461,
+      "candidate_spans": 4712,
+      "groups": [
+        {
+          "tag": 0,
+          "count": 57,
+          "index_offset": 876
+        },
+        {
+          "tag": 1,
+          "count": 30,
+          "index_offset": 1104
+        },
+        {
+          "tag": 2,
+          "count": 26,
+          "index_offset": 1224
+        },
+        {
+          "tag": 3,
+          "count": 27,
+          "index_offset": 1328
+        },
+        {
+          "tag": 4,
+          "count": 20,
+          "index_offset": 1436
+        },
+        {
+          "tag": 5,
+          "count": 13,
+          "index_offset": 1516
+        },
+        {
+          "tag": 6,
+          "count": 17,
+          "index_offset": 1568
+        },
+        {
+          "tag": 7,
+          "count": 15,
+          "index_offset": 1636
+        },
+        {
+          "tag": 8,
+          "count": 25,
+          "index_offset": 1696
+        },
+        {
+          "tag": 9,
+          "count": 43,
+          "index_offset": 1796
+        },
+        {
+          "tag": 10,
+          "count": 38,
+          "index_offset": 1968
+        },
+        {
+          "tag": 11,
+          "count": 57,
+          "index_offset": 2120
+        },
+        {
+          "tag": 12,
+          "count": 26,
+          "index_offset": 2348
+        },
+        {
+          "tag": 13,
+          "count": 15,
+          "index_offset": 2452
+        },
+        {
+          "tag": 14,
+          "count": 10,
+          "index_offset": 2512
+        },
+        {
+          "tag": 15,
+          "count": 11,
+          "index_offset": 2552
+        },
+        {
+          "tag": 16,
+          "count": 1,
+          "index_offset": 2596
+        },
+        {
+          "tag": 20,
+          "count": 3,
+          "index_offset": 2600
+        },
+        {
+          "tag": 21,
+          "count": 71,
+          "index_offset": 2612
+        },
+        {
+          "tag": 50,
+          "count": 50,
+          "index_offset": 2896
+        },
+        {
+          "tag": 51,
+          "count": 50,
+          "index_offset": 3096
+        },
+        {
+          "tag": 52,
+          "count": 50,
+          "index_offset": 3296
+        },
+        {
+          "tag": 53,
+          "count": 50,
+          "index_offset": 3496
+        },
+        {
+          "tag": 54,
+          "count": 1,
+          "index_offset": 3696
+        },
+        {
+          "tag": 55,
+          "count": 1,
+          "index_offset": 3700
+        },
+        {
+          "tag": 56,
+          "count": 1,
+          "index_offset": 3704
+        },
+        {
+          "tag": 57,
+          "count": 1,
+          "index_offset": 3708
+        },
+        {
+          "tag": 58,
+          "count": 1,
+          "index_offset": 3712
+        },
+        {
+          "tag": 59,
+          "count": 50,
+          "index_offset": 3716
+        },
+        {
+          "tag": 60,
+          "count": 50,
+          "index_offset": 3916
+        },
+        {
+          "tag": 61,
+          "count": 50,
+          "index_offset": 4116
+        },
+        {
+          "tag": 62,
+          "count": 51,
+          "index_offset": 4316
+        },
+        {
+          "tag": 63,
+          "count": 1,
+          "index_offset": 4520
+        },
+        {
+          "tag": 64,
+          "count": 1,
+          "index_offset": 4524
+        },
+        {
+          "tag": 65,
+          "count": 1,
+          "index_offset": 4528
+        },
+        {
+          "tag": 100,
+          "count": 57,
+          "index_offset": 4532
+        },
+        {
+          "tag": 101,
+          "count": 30,
+          "index_offset": 4760
+        },
+        {
+          "tag": 102,
+          "count": 26,
+          "index_offset": 4880
+        },
+        {
+          "tag": 103,
+          "count": 27,
+          "index_offset": 4984
+        },
+        {
+          "tag": 104,
+          "count": 20,
+          "index_offset": 5092
+        },
+        {
+          "tag": 105,
+          "count": 13,
+          "index_offset": 5172
+        },
+        {
+          "tag": 106,
+          "count": 17,
+          "index_offset": 5224
+        },
+        {
+          "tag": 107,
+          "count": 15,
+          "index_offset": 5292
+        },
+        {
+          "tag": 108,
+          "count": 25,
+          "index_offset": 5352
+        },
+        {
+          "tag": 109,
+          "count": 43,
+          "index_offset": 5452
+        },
+        {
+          "tag": 110,
+          "count": 38,
+          "index_offset": 5624
+        },
+        {
+          "tag": 111,
+          "count": 57,
+          "index_offset": 5776
+        },
+        {
+          "tag": 112,
+          "count": 26,
+          "index_offset": 6004
+        },
+        {
+          "tag": 113,
+          "count": 15,
+          "index_offset": 6108
+        },
+        {
+          "tag": 114,
+          "count": 10,
+          "index_offset": 6168
+        },
+        {
+          "tag": 115,
+          "count": 11,
+          "index_offset": 6208
+        },
+        {
+          "tag": 116,
+          "count": 1,
+          "index_offset": 6252
+        },
+        {
+          "tag": 120,
+          "count": 3,
+          "index_offset": 6256
+        },
+        {
+          "tag": 121,
+          "count": 71,
+          "index_offset": 6268
+        },
+        {
+          "tag": 125,
+          "count": 322,
+          "index_offset": 6552
+        },
+        {
+          "tag": 126,
+          "count": 322,
+          "index_offset": 7840
+        },
+        {
+          "tag": 127,
+          "count": 5,
+          "index_offset": 9128
+        },
+        {
+          "tag": 128,
+          "count": 322,
+          "index_offset": 9148
+        },
+        {
+          "tag": 141,
+          "count": 66,
+          "index_offset": 10436
+        },
+        {
+          "tag": 142,
+          "count": 66,
+          "index_offset": 10700
+        },
+        {
+          "tag": 143,
+          "count": 117,
+          "index_offset": 10964
+        },
+        {
+          "tag": 144,
+          "count": 3,
+          "index_offset": 11432
+        },
+        {
+          "tag": 233,
+          "count": 99,
+          "index_offset": 11444
+        },
+        {
+          "tag": 234,
+          "count": 54,
+          "index_offset": 11840
+        },
+        {
+          "tag": 235,
+          "count": 54,
+          "index_offset": 12056
+        },
+        {
+          "tag": 236,
+          "count": 43,
+          "index_offset": 12272
+        },
+        {
+          "tag": 237,
+          "count": 12,
+          "index_offset": 12444
+        },
+        {
+          "tag": 238,
+          "count": 163,
+          "index_offset": 12492
+        },
+        {
+          "tag": 239,
+          "count": 163,
+          "index_offset": 13144
+        },
+        {
+          "tag": 245,
+          "count": 32,
+          "index_offset": 13796
+        },
+        {
+          "tag": 254,
+          "count": 192,
+          "index_offset": 13924
+        },
+        {
+          "tag": 255,
+          "count": 7,
+          "index_offset": 14692
+        }
+      ]
+    },
+    {
+      "id": 4788,
+      "sha256": "de38bb17b3a48395b1b9d9d61a2dd9bf03adbb38df2eba604f84cf67ea757a5b",
+      "messages": 649,
+      "candidate_spans": 573,
+      "groups": [
+        {
+          "tag": 240,
+          "count": 71,
+          "index_offset": 84
+        },
+        {
+          "tag": 241,
+          "count": 61,
+          "index_offset": 368
+        },
+        {
+          "tag": 242,
+          "count": 142,
+          "index_offset": 612
+        },
+        {
+          "tag": 243,
+          "count": 183,
+          "index_offset": 1180
+        },
+        {
+          "tag": 244,
+          "count": 166,
+          "index_offset": 1912
+        },
+        {
+          "tag": 230,
+          "count": 26,
+          "index_offset": 2576
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": 4789,
+      "reason": "unexpected table version"
+    },
+    {
+      "id": 4790,
+      "reason": "unexpected table version"
+    },
+    {
+      "id": 4791,
+      "reason": "unexpected table version"
+    }
+  ],
+  "warning": "Structural recognition only; group/control semantics are unverified."
+}

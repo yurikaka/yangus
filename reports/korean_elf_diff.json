@@ -1,0 +1,92 @@
+{
+  "original_sha256": "9e3fb22cf3fc67a36f565d9295331473a5b1a94710daec286bd470da649d0829",
+  "patched_sha256": "2f47ced75d8e4115b7e69d1331764a126ad73e84721cccb3cf01ec4147df2738",
+  "sections": [
+    {
+      "name": ".text",
+      "offset": 4096,
+      "address": 1048576,
+      "size": 2539136,
+      "changed_bytes": 17,
+      "changed_words": [
+        {
+          "file_offset": 483288,
+          "address": 1527768,
+          "original_hex": "3f00053c",
+          "patched_hex": "3e00053c",
+          "original_mips32": "lui $a1, 0x3f",
+          "patched_mips32": "lui $a1, 0x3e"
+        },
+        {
+          "file_offset": 483300,
+          "address": 1527780,
+          "original_hex": "40eea524",
+          "patched_hex": "8009a524",
+          "original_mips32": "addiu $a1, $a1, -0x11c0",
+          "patched_mips32": "addiu $a1, $a1, 0x980"
+        },
+        {
+          "file_offset": 1687784,
+          "address": 2732264,
+          "original_hex": "01000a92",
+          "patched_hex": "2a1e1108",
+          "original_mips32": "lbu $t2, 1($s0)",
+          "patched_mips32": "j 0x4478a8"
+        },
+        {
+          "file_offset": 1687788,
+          "address": 2732268,
+          "original_hex": "3a00422d",
+          "patched_hex": "01000a92",
+          "original_mips32": "sltiu $v0, $t2, 0x3a",
+          "patched_mips32": "lbu $t2, 1($s0)"
+        },
+        {
+          "file_offset": 1687792,
+          "address": 2732272,
+          "original_hex": "5400113c",
+          "patched_hex": "00000000",
+          "original_mips32": "lui $s1, 0x54",
+          "patched_mips32": "nop "
+        },
+        {
+          "file_offset": 1687796,
+          "address": 2732276,
+          "original_hex": "21882a02",
+          "patched_hex": "00000000",
+          "original_mips32": "addu $s1, $s1, $t2",
+          "patched_mips32": "nop "
+        }
+      ]
+    },
+    {
+      "name": ".data",
+      "offset": 2551936,
+      "address": 3596416,
+      "size": 1623704,
+      "changed_bytes": 280514,
+      "clusters_gap_512": [
+        {
+          "start": 3021184,
+          "end_exclusive": 3443879,
+          "changed_bytes": 280514
+        }
+      ]
+    },
+    {
+      "name": ".rodata",
+      "offset": 4423936,
+      "address": 5468416,
+      "size": 57432,
+      "changed_bytes": 2,
+      "clusters_gap_512": [
+        {
+          "start": 4456130,
+          "end_exclusive": 4456563,
+          "changed_bytes": 2
+        }
+      ]
+    }
+  ],
+  "warning": "MIPS32 disassembly may omit PS2 R5900 instructions; no semantic classification is assumed."
+}

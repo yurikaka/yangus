@@ -1,0 +1,52 @@
+{
+  "warning": "Korean data is an unverified partial decoder output; observations are provisional. Byte patterns are not proven opcodes.",
+  "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
+  "korean_prefix_sha256": "5957b66f6b04f2e47ddc46c45fac7228753e1354af012162302999c7b8eaf130",
+  "korean_range": [
+    3059072,
+    3491968
+  ],
+  "groups": [
+    {
+      "tag": 129,
+      "count": 578,
+      "index_offset": 60
+    },
+    {
+      "tag": 130,
+      "count": 548,
+      "index_offset": 2372
+    },
+    {
+      "tag": 132,
+      "count": 80,
+      "index_offset": 4564
+    },
+    {
+      "tag": 140,
+      "count": 4048,
+      "index_offset": 4884
+    }
+  ],
+  "counts": {
+    "original": {
+      "records": 5254,
+      "candidate_utf16be_spans": 13977,
+      "records_with_403a": 0,
+      "marker_next_byte_counts": {}
+    },
+    "korean_prefix": {
+      "records": 5254,
+      "candidate_utf16be_spans": 20007,
+      "records_with_403a": 582,
+      "marker_next_byte_counts": {
+        "0": 370,
+        "1": 47,
+        "2": 157,
+        "3": 46,
+        "4": 9
+      }
+    }
+  },
+  "same_span_count": 1237
+}
