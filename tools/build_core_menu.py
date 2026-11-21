@@ -12,7 +12,7 @@ def require_matching_records(left,right):
  return len(a)
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansCJKsc-Regular.otf');p.add_argument('--opening',type=Path,default=ROOT/'translation/opening_draft.json');p.add_argument('--menu',type=Path,default=ROOT/'translation/menu_draft.json');p.add_argument('--items',type=Path);p.add_argument('--battle',type=Path);p.add_argument('--extra-manifest',type=Path,help='JSON array of {slots: [integer, ...], edits: path relative to manifest}');a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansCJKsc-Regular.otf');p.add_argument('--opening',type=Path,default=ROOT/'translation/opening_draft.json');p.add_argument('--menu',type=Path,default=ROOT/'translation/menu_draft.json');p.add_argument('--items',type=Path);p.add_argument('--battle',type=Path);p.add_argument('--extra-manifest',type=Path,help='JSON array of {slots: [integer, ...], edits: path relative to manifest}');p.add_argument('--mov00',type=Path,help='MOV00 prologue subtitle draft JSON');a=p.parse_args()
  iso=a.iso.resolve();out=a.outdir.resolve();font=a.font.resolve();lha=a.lha.resolve();tracer=a.tracer.resolve();opening=a.opening.resolve();menu=a.menu.resolve()
  if base.sha(iso)!=base.ISO_HASH or base.sha(font)!=base.FONT_HASH:raise ValueError('unexpected original ISO or font hash')
  out.mkdir(parents=True,exist_ok=False);scripts=ROOT/'tools';logs=[]
@@ -76,7 +76,10 @@ def main():
    if new_first is None:new_first=translated
    else:require_matching_records(new_first,translated)
    changed[n]=translated
- originalelf=elf.read_bytes();fi=inspect_font.inspect(originalelf,0x2efe40);font0=originalelf[0x2efe40:0x2efe40+fi['size']];existing={x['key'] for x in fi['entries']};edits=opening_edits+menu_edits+item_edits+battle_edits+[e for _,_,entries in extras for e in entries]
+ originalelf=elf.read_bytes();fi=inspect_font.inspect(originalelf,0x2efe40);font0=originalelf[0x2efe40:0x2efe40+fi['size']];existing={x['key'] for x in fi['entries']};mov00_edits=json.loads(a.mov00.read_text(encoding='utf-8')) if a.mov00 else []
+ if mov00_edits and any(set(e)!={'start_frame','duration','source','translation'} for e in mov00_edits):raise ValueError('invalid mov00 draft')
+ mov00_glyph_edits=[{**e,'translation':e['translation'].replace('\t','')} for e in mov00_edits]
+ edits=opening_edits+menu_edits+item_edits+battle_edits+[e for _,_,entries in extras for e in entries]+mov00_glyph_edits
  chars=list(dict.fromkeys(c for e in edits for c in e['translation'] if ord(c) not in existing))
  if len(chars)%2:
   with TTFont(str(font),lazy=True) as face:cmap=face.getBestCmap()
@@ -94,10 +97,13 @@ def main():
  stage=out/'stage.iso';result=out/'core-menu-research.iso'
  call(scripts/'replace_iso_file.py',iso,'/IMAGE.BIN;1',current,stage)
  call(scripts/'relocate_iso_file.py',stage,'/SLPM_663.63;1',out/'translated.elf',result,'--source-sha256',base.sha(stage))
+ if a.mov00:
+  call(scripts/'patch_mov_subtitles.py',result,'mov00_prologue',a.mov00.resolve())
  manifest={'source_iso_sha256':base.ISO_HASH,'opening_sha256':base.sha(opening),'menu_sha256':base.sha(menu),'font_sha256':base.FONT_HASH,'encoder_sha256':base.sha(lha),'tracer_sha256':base.sha(tracer),'added_glyphs':len(chars),'lh5_blocks':blocks,'checks':checks,'output_iso_sha256':base.sha(result),'commands':logs,'warning':'Research build; menu context, UI layouts, runtime memory and hardware compatibility unverified.'}
  if a.items:manifest['items_sha256']=base.sha(a.items)
  if a.battle:manifest['battle_sha256']=base.sha(a.battle)
  if a.extra_manifest:manifest['extra_manifest_sha256']=base.sha(a.extra_manifest);manifest['extra_edits']=[{'slots':ns,'sha256':base.sha(path)} for ns,path,_ in extras]
+ if a.mov00:manifest['mov00_sha256']=base.sha(a.mov00);manifest['output_iso_sha256']=base.sha(result)
  (out/'build-log.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(json.dumps({k:v for k,v in manifest.items() if k!='commands'},ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

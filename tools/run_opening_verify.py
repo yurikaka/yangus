@@ -7,7 +7,7 @@ converted to PNG with Pillow. This script only automates a fixed input
 sequence and screenshots; it does not inspect emulator memory.
 
 Usage:
-    python3 tools/run_opening_verify.py <iso-path> <outdir>
+    python3 tools/run_opening_verify.py <iso-path> <outdir> [--watch-prologue]
 """
 import json
 import subprocess
@@ -95,8 +95,9 @@ def capture(env, outdir, name):
 
 
 def main():
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (3, 4):
         sys.exit(__doc__)
+    watch = len(sys.argv) == 4 and sys.argv[3] == "--watch-prologue"
     iso = Path(sys.argv[1]).resolve()
     outdir = Path(sys.argv[2]).resolve()
     outdir.mkdir(parents=True, exist_ok=True)
@@ -153,6 +154,18 @@ def main():
         log["steps"].append({"action": "key", "key": "Return", "phase": "title"})
         shot = capture(env, outdir, "title_after_start")
         log["steps"].append({"action": "capture", "file": shot.name})
+
+        if watch:
+            # Prologue is an auto-playing subtitled video: capture on a timer
+            # without pressing buttons so the subtitles are not skipped.
+            for i in range(1, 27):
+                time.sleep(3)
+                shot = capture(env, outdir, f"prologue_{i:02d}")
+                log["steps"].append({"action": "capture", "file": shot.name, "phase": "prologue"})
+            with open(outdir / "verify_log.json", "w", encoding="utf-8") as fh:
+                json.dump(log, fh, ensure_ascii=False, indent=2)
+            print(f"done; screenshots in {outdir}")
+            return
 
         # Phase 3: advance the opening event dialogue.
         for i in range(1, 31):
