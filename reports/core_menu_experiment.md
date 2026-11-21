@@ -6,7 +6,7 @@
 
 ```sh
 python3 tools/build_core_menu.py /path/to/original.iso build/core-menu-test \
-  --lha build/lha-local/lha-8192 --tracer build/lha-local/lha-tracer
+  --lha build/lha-repro/lha-8192 --tracer build/lha-repro/lha-tracer
 ```
 
 本地实验 ISO SHA-256 `5fdb1837c898d434187df88bcdb3b6d8ff1efd9b79f9bd174b69b8904f80d02a`，含 228 个新增字形。原版槽 154、4748、4788 的其他条目分别由现有替换工具比对；从最终 ISO 再提取 IMAGE.BIN 并解压三槽后，与构建输入逐字节一致，两份菜单的 649 条记录仍完全一致。自动的片段外字节和原文匹配检查通过；宽度粗估没有警告，但不证明游戏实际布局。

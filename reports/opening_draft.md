@@ -16,9 +16,9 @@ LH5 参考工具的构建脚本 `tools/build_lha_experiment.py` 接受单独取�
 
 ```sh
 # 自行从 https://github.com/jca02266/lha 获取与报告中 SHA-256 匹配的源码归档
-python3 tools/build_lha_experiment.py /path/to/lha-source.tar.gz build/lha-local
+python3 tools/build_lha_experiment.py /path/to/lha-source.tar.gz build/lha-repro
 python3 tools/build_opening.py /path/to/original.iso build/opening-repro \
-  --lha build/lha-local/lha-8192 --tracer build/lha-local/lha-tracer
+  --lha build/lha-repro/lha-8192 --tracer build/lha-repro/lha-tracer
 ```
 
 构建还需要 Python 3.11+、Pillow、fontTools、系统 libarchive、C 编译器和 `fonts/NotoSansCJKsc-Regular.otf`。字体的来源和 OFL 许可见 `font_and_elf.md`。运行时内存地址只经过开场有限测试；生成的 ISO 仍非正式中文版本。
