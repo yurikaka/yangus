@@ -69,7 +69,9 @@ def fandom_search(ja: str) -> list[str]:
     data = api_get(FANDOM_API, {
         "action": "query", "list": "search", "srsearch": ja, "srlimit": "20"},
         ua=DQWIKI_UA)
-    return [hit["title"] for hit in data.get("query", {}).get("search", [])]
+    titles = [hit["title"] for hit in data.get("query", {}).get("search", [])]
+    # 本体词条名通常比列表页短，短标题优先
+    return sorted(titles, key=len)
 
 
 def cached_wikitext(cache_dir: Path, api: str, title: str,
@@ -77,24 +79,28 @@ def cached_wikitext(cache_dir: Path, api: str, title: str,
     cache_dir.mkdir(exist_ok=True)
     cache_file = cache_dir / (urllib.parse.quote(title, safe="") + ".json")
     if cache_file.exists():
-        return json.loads(cache_file.read_text(encoding="utf-8"))["wikitext"]
+        return json.loads(cache_file.read_text(encoding="utf-8"))["wikitext"], True
     try:
         data = api_get(api, {"action": "parse", "page": title,
                              "prop": "wikitext"}, ua=ua)
     except Exception:
-        return None
+        return None, False
     text = data.get("parse", {}).get("wikitext", {}).get("*")
     if text is None:
-        return None
+        return None, False
     cache_file.write_text(json.dumps({"title": title, "wikitext": text},
                                      ensure_ascii=False, indent=1),
                           encoding="utf-8")
-    return text
+    return text, False
 
 
 def clean_name(value: str) -> str:
     value = re.sub(r"\{\{tt\|([^|}]*)\|[^}]*\}\}", r"\1", value)
     value = re.sub(r"\{\{[^}]*\}\}", "", value)
+    value = value.split("<br>")[0]          # 多版本写法取第一种
+    value = re.sub(r"\|[^=]*=$", "", value)  # 模板残片如 |Korean =
+    value = value.rstrip("} ").strip()
+    value = re.sub(r"\s*\([^)]*\)$", "", value)  # 尾部括号标注
     value = value.split(",")[0]
     return value.strip().strip("''").strip()
 
@@ -120,9 +126,10 @@ def main() -> int:
         ja_forms = [ja] + (parts[3].split(",") if len(parts) > 3 else [])
 
         def try_dqwiki(title: str, depth: int = 0) -> bool:
-            time.sleep(DELAY)
-            text = cached_wikitext(DQWIKI_CACHE, DQWIKI_API, title,
-                                   ua=DQWIKI_UA)
+            text, hit = cached_wikitext(DQWIKI_CACHE, DQWIKI_API, title,
+                                        ua=DQWIKI_UA)
+            if not hit:
+                time.sleep(DELAY)
             if text is None:
                 return False
             redir = re.match(r"#REDIRECT\s*\[\[([^\]]+)\]\]", text)
@@ -160,15 +167,18 @@ def main() -> int:
             ja_field = re.compile(r"\|\s*japanese\s*=\s*" + re.escape(ja) +
                                   r"\s*(?:\n|\|)", re.I)
             for title in titles:
-                time.sleep(DELAY)
-                text = cached_wikitext(FANDOM_CACHE, FANDOM_API, title,
-                                       ua=DQWIKI_UA)
+                text, hit = cached_wikitext(FANDOM_CACHE, FANDOM_API, title,
+                                            ua=DQWIKI_UA)
+                if not hit:
+                    time.sleep(DELAY)
                 if text is None or not ja_field.search(text):
                     continue
                 rec["fandom_page"] = title
                 zh_field = field(text, "Chinese")
                 if zh_field:
-                    rec["fandom_zh"] = clean_name(zh_field)
+                    zh = clean_name(zh_field)
+                    if re.search(r"[一-鿿]", zh):
+                        rec["fandom_zh"] = zh
                 break
             if rec["fandom_page"] is None:
                 rec["status"] = "no-fandom-kanji-match" if titles else "not-found"
@@ -181,6 +191,8 @@ def main() -> int:
                     pass
             if rec["status"] in ("not-found",) and rec["fandom_page"]:
                 rec["status"] = "dqwiki-page-missing"
+            if rec["status"] == "dqwiki-page-missing" and not rec["fandom_zh"]:
+                rec["status"] = "no-zh-anywhere"
         if rec["status"] not in ("verified",) and rec["fandom_zh"]:
             rec["zh"] = rec["fandom_zh"]
             rec["status"] = "fandom-chinese"
