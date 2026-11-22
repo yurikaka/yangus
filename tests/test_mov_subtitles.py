@@ -37,3 +37,37 @@ class RenderTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+MANIFEST = json.loads(Path('translation/mov_scripts/manifest.json').read_text(encoding='utf-8'))
+
+
+def script_source(key):
+    if key == 'mov00_prologue':
+        return 'MOV00JP.BIN', 0
+    mov, idx = key.split('_')
+    return f'{mov.upper()}JP.BIN', int(idx)
+
+
+class AllDraftsTest(unittest.TestCase):
+    def test_registry_and_manifest_cover_same_scripts(self):
+        self.assertEqual(set(patch_mov_subtitles.SCRIPTS), set(MANIFEST))
+
+    def test_all_drafts_match_inventory_and_fit(self):
+        inventory = json.loads(Path('reports/mov_subtitle_scripts.json').read_text(encoding='utf-8'))
+        total = 0
+        for key, rel in MANIFEST.items():
+            draft = json.loads((Path('translation/mov_scripts') / rel).resolve().read_text(encoding='utf-8'))
+            mov, idx = script_source(key)
+            entries = inventory[mov][idx]['entries']
+            self.assertEqual(len(draft), len(entries), key)
+            for orig, edit in zip(entries, draft):
+                self.assertEqual(set(edit), {'start_frame', 'duration', 'source', 'translation'}, key)
+                self.assertEqual(orig['start_frame'], edit['start_frame'], key)
+                self.assertEqual(orig['duration'], edit['duration'], key)
+                self.assertEqual(orig['text'], edit['source'], key)
+                self.assertTrue(edit['translation'].strip(), key)
+            rendered = patch_mov_subtitles.render(draft)
+            self.assertLessEqual(len(rendered), patch_mov_subtitles.SCRIPTS[key]['length'], key)
+            total += len(draft)
+        self.assertEqual(total, 545)
+
