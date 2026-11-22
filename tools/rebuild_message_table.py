@@ -6,25 +6,44 @@ import message_table as m
 def rebuild(table,edits):
     parsed=m.parse(table); lookup={r['id']:r for r in parsed['messages']}
     if len(lookup)!=len(parsed['messages']):raise ValueError('ambiguous record IDs')
-    changes={}
+    changes={};raw_changes={}
     for edit in edits:
-        if set(edit)!={'id','span','source','translation'}:raise ValueError('edit requires exactly id, span, source, translation')
-        key=(edit['id'],edit['span'])
-        if key in changes:raise ValueError('duplicate edit')
-        r=lookup.get(edit['id']);i=edit['span']
-        if not r or type(i)!=int or i<0 or i>=len(r['candidate_text']):raise ValueError('unknown message span')
-        if r['candidate_text'][i]['text']!=edit['source']:raise ValueError('source mismatch for '+str(key))
-        if not isinstance(edit['translation'],str):raise ValueError('translation must be a string')
-        encoded=edit['translation'].encode('utf-16-be');n=len(encoded)//2
-        if n>255:raise ValueError('translation exceeds 255 UTF-16 code units')
-        changes[key]=b'\xff\xff'+bytes([n])+encoded
+        if set(edit)=={'id','span','source','translation'}:
+            key=(edit['id'],edit['span'])
+            if key in changes:raise ValueError('duplicate edit')
+            r=lookup.get(edit['id']);i=edit['span']
+            if not r or type(i)!=int or i<0 or i>=len(r['candidate_text']):raise ValueError('unknown message span')
+            if r['candidate_text'][i]['text']!=edit['source']:raise ValueError('source mismatch for '+str(key))
+            if not isinstance(edit['translation'],str):raise ValueError('translation must be a string')
+            encoded=edit['translation'].encode('utf-16-be');n=len(encoded)//2
+            if n>255:raise ValueError('translation exceeds 255 UTF-16 code units')
+            changes[key]=b'\xff\xff'+bytes([n])+encoded
+        elif set(edit)=={'id','offset','source_hex','translation'}:
+            r=lookup.get(edit['id'])
+            if not r:raise ValueError('unknown message id')
+            raw=bytes.fromhex(r['raw_hex']);src=bytes.fromhex(edit['source_hex']);off=edit['offset']
+            if not src:raise ValueError('empty raw source')
+            if type(off)!=int or off<0 or off+len(src)>len(raw):raise ValueError('raw edit outside record')
+            if raw[off:off+len(src)]!=src:raise ValueError('raw source mismatch for '+edit['id'])
+            if not isinstance(edit['translation'],str):raise ValueError('translation must be a string')
+            for span in r['candidate_text']:
+                s0=span['record_offset'];s1=s0+3+2*span['utf16_code_units']
+                if off<s1 and s0<off+len(src):raise ValueError('raw edit overlaps candidate span')
+            raw_changes.setdefault(edit['id'],[]).append((off,off+len(src),edit['translation'].encode('utf-8')))
+        else:raise ValueError('edit requires id, span, source, translation or id, offset, source_hex, translation')
     head=bytearray(table[:parsed['payload_offset']]);payload=bytearray();used=set()
     for rec in parsed['messages']:
-        raw=bytes.fromhex(rec['raw_hex']);p=0;new=bytearray()
+        raw=bytes.fromhex(rec['raw_hex']);p=0;new=bytearray();spliced=[]
         for i,span in enumerate(rec['candidate_text']):
             start=span['record_offset'];end=start+3+2*span['utf16_code_units'];key=(rec['id'],i)
-            new.extend(raw[p:start]);new.extend(changes.get(key,raw[start:end]));p=end
-            if key in changes:used.add(key)
+            data=changes.get(key)
+            if data is None:continue
+            spliced.append((start,end,data));used.add(key)
+        spliced+=raw_changes.get(rec['id'],[]);spliced.sort()
+        for (a,b,_),(c,d,_) in zip(spliced,spliced[1:]):
+            if c<b:raise ValueError('overlapping edits in '+rec['id'])
+        for start,end,data in spliced:
+            new.extend(raw[p:start]);new.extend(data);p=end
         new.extend(raw[p:]);struct.pack_into('<I',head,rec['index_offset'],len(head)+len(payload));payload.extend(new)
     if used!=set(changes):raise ValueError('unused edits')
     struct.pack_into('<I',head,8,len(payload));end=parsed['payload_offset']+parsed['payload_size']
