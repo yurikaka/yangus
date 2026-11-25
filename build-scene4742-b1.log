@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/yurikaka/dev/yangus/tools/build_core_menu.py", line 120, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/yurikaka/dev/yangus/tools/build_core_menu.py", line 106, in main
+    nextarc=out/f'IMAGE-after-{n}.BIN';call(scripts/'replace_fpk_entry.py',current,n,v3,raw,nextarc);current=nextarc
+                                       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yurikaka/dev/yangus/tools/build_core_menu.py", line 20, in call
+    result=base.run(args);logs.append({'command':[str(x) for x in args],'stdout':result});return result
+  File "/home/yurikaka/dev/yangus/tools/build_opening.py", line 21, in run
+    return subprocess.run([sys.executable,*map(str,args)],cwd=ROOT,check=True,text=True,capture_output=True).stdout
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '/home/yurikaka/dev/yangus/tools/replace_fpk_entry.py', '/home/yurikaka/dev/yangus/build/scene4742-b1/original.BIN', '154', '/home/yurikaka/dev/yangus/build/scene4742-b1/154-translated.v3a', '/home/yurikaka/dev/yangus/build/scene4742-b1/154-translated.bin', '/home/yurikaka/dev/yangus/build/scene4742-b1/IMAGE-after-154.BIN']' returned non-zero exit status 1.

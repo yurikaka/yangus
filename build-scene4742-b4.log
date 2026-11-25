@@ -1,0 +1,7692 @@
+{
+  "source_iso_sha256": "e2d02ccd0ea70c8ed91cd6ea05f142139e51b7f70db06cd15d0fbd4f8fa9464d",
+  "opening_sha256": "6569d4772d0e30fa327bd8a0dfc5ce1d0edc44a0b90370321e710f601798b217",
+  "menu_sha256": "ffb135d6491840d2a54d2883d844dab08bb216829e12035bcc999812a4a77326",
+  "font_sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+  "encoder_sha256": "5b648237b77fec26e7085e5695d860e64ffe9ad22434364d45488604297a8fa3",
+  "tracer_sha256": "58790d935f904253038da0683e30701a4bf1c85353232849c99f473331343d03",
+  "added_glyphs": 1828,
+  "lh5_blocks": {
+    "154": 164,
+    "4748": 2,
+    "4767": 24,
+    "4787": 7,
+    "4788": 2,
+    "4742": 9,
+    "4759": 9,
+    "4760": 9,
+    "4761": 9,
+    "4762": 9,
+    "4763": 9,
+    "4764": 9,
+    "4765": 9,
+    "4743": 1,
+    "4744": 3,
+    "4756": 3,
+    "4745": 2,
+    "4746": 4,
+    "4747": 2,
+    "4750": 3,
+    "4751": 2,
+    "4752": 2,
+    "4753": 4,
+    "4754": 2,
+    "4755": 1,
+    "4757": 2,
+    "4758": 3,
+    "4766": 1,
+    "4768": 5,
+    "4769": 4,
+    "4770": 4,
+    "4771": 4,
+    "4772": 4,
+    "4773": 4,
+    "4774": 4,
+    "4775": 4,
+    "4776": 4,
+    "4777": 4,
+    "4778": 4,
+    "4779": 4,
+    "4780": 5,
+    "4781": 4,
+    "4782": 4,
+    "4783": 4,
+    "4784": 4,
+    "4785": 4,
+    "4786": 4,
+    "4749": 2
+  },
+  "checks": {
+    "opening": {
+      "record_count": 305,
+      "edited_records": 257,
+      "edited_spans": 483,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "embedded_menu": {
+      "record_count": 649,
+      "edited_records": 429,
+      "edited_spans": 573,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [
+        {
+          "id": "f2:0118",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "f2:0119",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "f2:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "f2:0121",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "f2:0122",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "f2:0135",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "f2:0136",
+          "span": 0,
+          "estimated_width": 38
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "standalone_menu": {
+      "record_count": 649,
+      "edited_records": 429,
+      "edited_spans": 573,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [
+        {
+          "id": "f2:0118",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "f2:0119",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "f2:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "f2:0121",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "f2:0122",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "f2:0135",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "f2:0136",
+          "span": 0,
+          "estimated_width": 38
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "embedded_items": {
+      "record_count": 3461,
+      "edited_records": 3226,
+      "edited_spans": 4709,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [
+        {
+          "id": "64:0035",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "6e:0021",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "6e:0022",
+          "span": 1,
+          "estimated_width": 40
+        },
+        {
+          "id": "6e:0025",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "6e:0025",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "6f:0010",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "6f:0020",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "6f:0046",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "71:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "71:0001",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "71:0002",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "71:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "71:0004",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "78:0000",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "78:0001",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "78:0002",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "79:0005",
+          "span": 3,
+          "estimated_width": 34
+        },
+        {
+          "id": "79:0005",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "79:0018",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "79:0027",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "79:0028",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "79:0029",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "79:0030",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0005",
+          "span": 4,
+          "estimated_width": 35
+        },
+        {
+          "id": "eb:0005",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0007",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0007",
+          "span": 1,
+          "estimated_width": 31
+        },
+        {
+          "id": "eb:0008",
+          "span": 4,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0009",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0009",
+          "span": 4,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0010",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0010",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0011",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0015",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0017",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0017",
+          "span": 4,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0019",
+          "span": 5,
+          "estimated_width": 46
+        },
+        {
+          "id": "eb:0021",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "eb:0021",
+          "span": 6,
+          "estimated_width": 44
+        },
+        {
+          "id": "eb:0021",
+          "span": 7,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0023",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0023",
+          "span": 7,
+          "estimated_width": 38
+        },
+        {
+          "id": "eb:0025",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0025",
+          "span": 5,
+          "estimated_width": 38
+        },
+        {
+          "id": "eb:0028",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "eb:0030",
+          "span": 4,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0030",
+          "span": 7,
+          "estimated_width": 40
+        },
+        {
+          "id": "eb:0031",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0033",
+          "span": 9,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0035",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0035",
+          "span": 4,
+          "estimated_width": 52
+        },
+        {
+          "id": "eb:0035",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0035",
+          "span": 9,
+          "estimated_width": 48
+        },
+        {
+          "id": "eb:0036",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0037",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0037",
+          "span": 4,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0037",
+          "span": 9,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0038",
+          "span": 5,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0040",
+          "span": 9,
+          "estimated_width": 32
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "standalone_items": {
+      "record_count": 3461,
+      "edited_records": 3226,
+      "edited_spans": 4709,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [
+        {
+          "id": "64:0035",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "6e:0021",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "6e:0022",
+          "span": 1,
+          "estimated_width": 40
+        },
+        {
+          "id": "6e:0025",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "6e:0025",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "6f:0010",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "6f:0020",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "6f:0046",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "71:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "71:0001",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "71:0002",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "71:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "71:0004",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "78:0000",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "78:0001",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "78:0002",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "79:0005",
+          "span": 3,
+          "estimated_width": 34
+        },
+        {
+          "id": "79:0005",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "79:0018",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "79:0027",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "79:0028",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "79:0029",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "79:0030",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0005",
+          "span": 4,
+          "estimated_width": 35
+        },
+        {
+          "id": "eb:0005",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0007",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0007",
+          "span": 1,
+          "estimated_width": 31
+        },
+        {
+          "id": "eb:0008",
+          "span": 4,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0009",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0009",
+          "span": 4,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0010",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0010",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0011",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0015",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0017",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0017",
+          "span": 4,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0019",
+          "span": 5,
+          "estimated_width": 46
+        },
+        {
+          "id": "eb:0021",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "eb:0021",
+          "span": 6,
+          "estimated_width": 44
+        },
+        {
+          "id": "eb:0021",
+          "span": 7,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0023",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0023",
+          "span": 7,
+          "estimated_width": 38
+        },
+        {
+          "id": "eb:0025",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0025",
+          "span": 5,
+          "estimated_width": 38
+        },
+        {
+          "id": "eb:0028",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "eb:0030",
+          "span": 4,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0030",
+          "span": 7,
+          "estimated_width": 40
+        },
+        {
+          "id": "eb:0031",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0033",
+          "span": 9,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0035",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0035",
+          "span": 4,
+          "estimated_width": 52
+        },
+        {
+          "id": "eb:0035",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0035",
+          "span": 9,
+          "estimated_width": 48
+        },
+        {
+          "id": "eb:0036",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0037",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0037",
+          "span": 4,
+          "estimated_width": 34
+        },
+        {
+          "id": "eb:0037",
+          "span": 9,
+          "estimated_width": 32
+        },
+        {
+          "id": "eb:0038",
+          "span": 5,
+          "estimated_width": 36
+        },
+        {
+          "id": "eb:0040",
+          "span": 9,
+          "estimated_width": 32
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "embedded_battle": {
+      "record_count": 5254,
+      "edited_records": 5254,
+      "edited_spans": 13977,
+      "edited_raw_bytes": 463,
+      "estimated_width_warnings": [
+        {
+          "id": "81:0390",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "81:0400",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "81:0473",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "81:0473",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "81:0479",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0000",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0004",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0005",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0022",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0041",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0044",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0051",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0053",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0059",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0062",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0068",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0072",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0073",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "82:0074",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0081",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0101",
+          "span": 2,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0105",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0107",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0116",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0127",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0131",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0135",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0148",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0165",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0172",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0173",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0174",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0176",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0178",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0185",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0194",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0209",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0222",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "82:0238",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0275",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0289",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0290",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0302",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0310",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0372",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0391",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0392",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0397",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0407",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0446",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0473",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0475",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0502",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0547",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "84:0008",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "84:0010",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "84:0019",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "84:0024",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "84:0026",
+          "span": 2,
+          "estimated_width": 38
+        },
+        {
+          "id": "84:0027",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "84:0028",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "84:0031",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "84:0033",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "84:0034",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:0174",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0307",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0340",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0342",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0374",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0461",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0462",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0463",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0490",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0494",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0518",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0534",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0588",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0640",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0642",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:0728",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0738",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0746",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0770",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "8c:0778",
+          "span": 2,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:0783",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "8c:0833",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:0888",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0951",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1002",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1041",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1062",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1066",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1078",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1086",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1126",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1136",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1178",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1210",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1214",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:1230",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1250",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1253",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1254",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1256",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1282",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:1298",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1322",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1398",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1418",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1420",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1430",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1438",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1485",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1530",
+          "span": 1,
+          "estimated_width": 40
+        },
+        {
+          "id": "8c:1550",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1560",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1582",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1585",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:1586",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1598",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1622",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1625",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1634",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1642",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1646",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1653",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1688",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1697",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1748",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1753",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1771",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1813",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1826",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:1826",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1861",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1930",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1966",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1983",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2030",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2062",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2078",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2086",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2110",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2123",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2124",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2208",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2217",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2218",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2237",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2266",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2298",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2330",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2366",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2397",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2422",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2454",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2510",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2550",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2554",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2598",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:2614",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2622",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2682",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2706",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2742",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2770",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2778",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2780",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2784",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2838",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2930",
+          "span": 3,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2938",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2942",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2949",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2976",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3038",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3138",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3190",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3253",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3302",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3334",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3368",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3562",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3570",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3582",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3597",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3638",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3693",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3706",
+          "span": 2,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:3716",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3738",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3766",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:3910",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:3964",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3986",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:4012",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:4016",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:4019",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:4026",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:4038",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:4046",
+          "span": 3,
+          "estimated_width": 38
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "standalone_battle": {
+      "record_count": 5254,
+      "edited_records": 5254,
+      "edited_spans": 13977,
+      "edited_raw_bytes": 463,
+      "estimated_width_warnings": [
+        {
+          "id": "81:0390",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "81:0400",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "81:0473",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "81:0473",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "81:0479",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0000",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0004",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0005",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0022",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0041",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0044",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0051",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0053",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0059",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0062",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0068",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0072",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0073",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "82:0074",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0081",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0101",
+          "span": 2,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0105",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0107",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0116",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0127",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0131",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0135",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0148",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0165",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0172",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0173",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0174",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0176",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0178",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0185",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0194",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0209",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0222",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "82:0238",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0275",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0289",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "82:0290",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0302",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0310",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0372",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0391",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0392",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0397",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "82:0407",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0446",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0473",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0475",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "82:0502",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "82:0547",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "84:0008",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "84:0010",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "84:0019",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "84:0024",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "84:0026",
+          "span": 2,
+          "estimated_width": 38
+        },
+        {
+          "id": "84:0027",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "84:0028",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "84:0031",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "84:0033",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "84:0034",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:0174",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0307",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0340",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0342",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0374",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0461",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0462",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0463",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0490",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0494",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0518",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0534",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0588",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0640",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0642",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:0728",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0738",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0746",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:0770",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "8c:0778",
+          "span": 2,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:0783",
+          "span": 2,
+          "estimated_width": 40
+        },
+        {
+          "id": "8c:0833",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:0888",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:0951",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1002",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1041",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1062",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1066",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1078",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1086",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1126",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1136",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1178",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1210",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1214",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:1230",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1250",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1253",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1254",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1256",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1282",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:1298",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1322",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1398",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1418",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1420",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1430",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1438",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1485",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1530",
+          "span": 1,
+          "estimated_width": 40
+        },
+        {
+          "id": "8c:1550",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1560",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1582",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1585",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:1586",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1598",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1622",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1625",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1634",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1642",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1646",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1653",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1688",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1697",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1748",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1753",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1771",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1813",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1826",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:1826",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1861",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1930",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:1966",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:1983",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2030",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2062",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2078",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2086",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2110",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2123",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2124",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2208",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2217",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2218",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2237",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2266",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2298",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2330",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2366",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2397",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2422",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2454",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2510",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2550",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2554",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2598",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:2614",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2622",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2682",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2706",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2742",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2770",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2778",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2780",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2784",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2838",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:2930",
+          "span": 3,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:2938",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2942",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2949",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:2976",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3038",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3138",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3190",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3253",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3302",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3334",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3368",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3562",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3570",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3582",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3597",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3638",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3693",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3706",
+          "span": 2,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:3716",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:3738",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3766",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:3910",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:3964",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:3986",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:4012",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "8c:4016",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "8c:4019",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "8c:4026",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:4038",
+          "span": 3,
+          "estimated_width": 36
+        },
+        {
+          "id": "8c:4046",
+          "span": 3,
+          "estimated_width": 38
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4742": {
+      "record_count": 2054,
+      "edited_records": 1226,
+      "edited_spans": 2772,
+      "edited_raw_bytes": 20,
+      "estimated_width_warnings": [
+        {
+          "id": "83:0002",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0043",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0044",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0102",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0130",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0138",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0142",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0143",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0152",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0155",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0161",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0166",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0168",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0182",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0260",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0268",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0270",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0272",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0277",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0282",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0287",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0304",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0310",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0329",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0334",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0339",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0350",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0350",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0364",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0372",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0372",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0377",
+          "span": 0,
+          "estimated_width": 58
+        },
+        {
+          "id": "83:0379",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0379",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0395",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0403",
+          "span": 0,
+          "estimated_width": 54
+        },
+        {
+          "id": "83:0441",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0450",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0451",
+          "span": 0,
+          "estimated_width": 50
+        },
+        {
+          "id": "83:0490",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0514",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "83:0530",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0552",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0554",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0559",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0603",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0609",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0610",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0630",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0645",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0657",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0659",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0659",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0666",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0674",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0709",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0714",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0715",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0738",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0762",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0771",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0774",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0781",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0785",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0799",
+          "span": 3,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0804",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0806",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0808",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0822",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0831",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0836",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0836",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0842",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0859",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0860",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0884",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0885",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0890",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:1942",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0001",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0002",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "7c:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0004",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "7c:0005",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0006",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0014",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0016",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0017",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0018",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0030",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 4,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 6,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0048",
+          "span": 1,
+          "estimated_width": 34
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4759": {
+      "record_count": 2054,
+      "edited_records": 1226,
+      "edited_spans": 2772,
+      "edited_raw_bytes": 20,
+      "estimated_width_warnings": [
+        {
+          "id": "83:0002",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0043",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0044",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0102",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0130",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0138",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0142",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0143",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0152",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0155",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0161",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0166",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0168",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0182",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0260",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0268",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0270",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0272",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0277",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0282",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0287",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0304",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0310",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0329",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0334",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0339",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0350",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0350",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0364",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0372",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0372",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0377",
+          "span": 0,
+          "estimated_width": 58
+        },
+        {
+          "id": "83:0379",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0379",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0395",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0403",
+          "span": 0,
+          "estimated_width": 54
+        },
+        {
+          "id": "83:0441",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0450",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0451",
+          "span": 0,
+          "estimated_width": 50
+        },
+        {
+          "id": "83:0490",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0514",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "83:0530",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0552",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0554",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0559",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0603",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0609",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0610",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0630",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0645",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0657",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0659",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0659",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0666",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0674",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0709",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0714",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0715",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0738",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0762",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0771",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0774",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0781",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0785",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0799",
+          "span": 3,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0804",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0806",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0808",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0822",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0831",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0836",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0836",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0842",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0859",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0860",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0884",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0885",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0890",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:1942",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0001",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0002",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "7c:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0004",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "7c:0005",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0006",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0014",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0016",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0017",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0018",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0030",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 4,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 6,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0048",
+          "span": 1,
+          "estimated_width": 34
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4760": {
+      "record_count": 2054,
+      "edited_records": 1226,
+      "edited_spans": 2772,
+      "edited_raw_bytes": 20,
+      "estimated_width_warnings": [
+        {
+          "id": "83:0002",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0043",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0044",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0102",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0130",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0138",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0142",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0143",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0152",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0155",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0161",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0166",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0168",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0182",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0260",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0268",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0270",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0272",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0277",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0282",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0287",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0304",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0310",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0329",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0334",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0339",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0350",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0350",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0364",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0372",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0372",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0377",
+          "span": 0,
+          "estimated_width": 58
+        },
+        {
+          "id": "83:0379",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0379",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0395",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0403",
+          "span": 0,
+          "estimated_width": 54
+        },
+        {
+          "id": "83:0441",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0450",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0451",
+          "span": 0,
+          "estimated_width": 50
+        },
+        {
+          "id": "83:0490",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0514",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "83:0530",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0552",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0554",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0559",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0603",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0609",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0610",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0630",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0645",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0657",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0659",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0659",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0666",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0674",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0709",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0714",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0715",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0738",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0762",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0771",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0774",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0781",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0785",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0799",
+          "span": 3,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0804",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0806",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0808",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0822",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0831",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0836",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0836",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0842",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0859",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0860",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0884",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0885",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0890",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:1942",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0001",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0002",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "7c:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0004",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "7c:0005",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0006",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0014",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0016",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0017",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0018",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0030",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 4,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 6,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0048",
+          "span": 1,
+          "estimated_width": 34
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4761": {
+      "record_count": 2054,
+      "edited_records": 1226,
+      "edited_spans": 2772,
+      "edited_raw_bytes": 20,
+      "estimated_width_warnings": [
+        {
+          "id": "83:0002",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0043",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0044",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0102",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0130",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0138",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0142",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0143",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0152",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0155",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0161",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0166",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0168",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0182",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0260",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0268",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0270",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0272",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0277",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0282",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0287",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0304",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0310",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0329",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0334",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0339",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0350",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0350",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0364",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0372",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0372",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0377",
+          "span": 0,
+          "estimated_width": 58
+        },
+        {
+          "id": "83:0379",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0379",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0395",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0403",
+          "span": 0,
+          "estimated_width": 54
+        },
+        {
+          "id": "83:0441",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0450",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0451",
+          "span": 0,
+          "estimated_width": 50
+        },
+        {
+          "id": "83:0490",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0514",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "83:0530",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0552",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0554",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0559",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0603",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0609",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0610",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0630",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0645",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0657",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0659",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0659",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0666",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0674",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0709",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0714",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0715",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0738",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0762",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0771",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0774",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0781",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0785",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0799",
+          "span": 3,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0804",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0806",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0808",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0822",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0831",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0836",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0836",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0842",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0859",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0860",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0884",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0885",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0890",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:1942",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0001",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0002",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "7c:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0004",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "7c:0005",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0006",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0014",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0016",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0017",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0018",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0030",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 4,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 6,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0048",
+          "span": 1,
+          "estimated_width": 34
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4762": {
+      "record_count": 2054,
+      "edited_records": 1226,
+      "edited_spans": 2772,
+      "edited_raw_bytes": 20,
+      "estimated_width_warnings": [
+        {
+          "id": "83:0002",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0043",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0044",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0102",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0130",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0138",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0142",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0143",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0152",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0155",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0161",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0166",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0168",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0182",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0260",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0268",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0270",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0272",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0277",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0282",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0287",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0304",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0310",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0329",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0334",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0339",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0350",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0350",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0364",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0372",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0372",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0377",
+          "span": 0,
+          "estimated_width": 58
+        },
+        {
+          "id": "83:0379",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0379",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0395",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0403",
+          "span": 0,
+          "estimated_width": 54
+        },
+        {
+          "id": "83:0441",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0450",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0451",
+          "span": 0,
+          "estimated_width": 50
+        },
+        {
+          "id": "83:0490",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0514",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "83:0530",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0552",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0554",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0559",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0603",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0609",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0610",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0630",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0645",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0657",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0659",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0659",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0666",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0674",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0709",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0714",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0715",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0738",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0762",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0771",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0774",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0781",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0785",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0799",
+          "span": 3,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0804",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0806",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0808",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0822",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0831",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0836",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0836",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0842",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0859",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0860",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0884",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0885",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0890",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:1942",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0001",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0002",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "7c:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0004",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "7c:0005",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0006",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0014",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0016",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0017",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0018",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0030",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 4,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 6,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0048",
+          "span": 1,
+          "estimated_width": 34
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4763": {
+      "record_count": 2054,
+      "edited_records": 1226,
+      "edited_spans": 2772,
+      "edited_raw_bytes": 20,
+      "estimated_width_warnings": [
+        {
+          "id": "83:0002",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0043",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0044",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0102",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0130",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0138",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0142",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0143",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0152",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0155",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0161",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0166",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0168",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0182",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0260",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0268",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0270",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0272",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0277",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0282",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0287",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0304",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0310",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0329",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0334",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0339",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0350",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0350",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0364",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0372",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0372",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0377",
+          "span": 0,
+          "estimated_width": 58
+        },
+        {
+          "id": "83:0379",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0379",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0395",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0403",
+          "span": 0,
+          "estimated_width": 54
+        },
+        {
+          "id": "83:0441",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0450",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0451",
+          "span": 0,
+          "estimated_width": 50
+        },
+        {
+          "id": "83:0490",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0514",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "83:0530",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0552",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0554",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0559",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0603",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0609",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0610",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0630",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0645",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0657",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0659",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0659",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0666",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0674",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0709",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0714",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0715",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0738",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0762",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0771",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0774",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0781",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0785",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0799",
+          "span": 3,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0804",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0806",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0808",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0822",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0831",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0836",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0836",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0842",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0859",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0860",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0884",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0885",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0890",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:1942",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0001",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0002",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "7c:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0004",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "7c:0005",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0006",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0014",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0016",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0017",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0018",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0030",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 4,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 6,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0048",
+          "span": 1,
+          "estimated_width": 34
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4764": {
+      "record_count": 2054,
+      "edited_records": 1226,
+      "edited_spans": 2772,
+      "edited_raw_bytes": 20,
+      "estimated_width_warnings": [
+        {
+          "id": "83:0002",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0043",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0044",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0102",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0130",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0138",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0142",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0143",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0152",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0155",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0161",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0166",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0168",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0182",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0260",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0268",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0270",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0272",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0277",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0282",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0287",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0304",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0310",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0329",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0334",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0339",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0350",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0350",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0364",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0372",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0372",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0377",
+          "span": 0,
+          "estimated_width": 58
+        },
+        {
+          "id": "83:0379",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0379",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0395",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0403",
+          "span": 0,
+          "estimated_width": 54
+        },
+        {
+          "id": "83:0441",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0450",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0451",
+          "span": 0,
+          "estimated_width": 50
+        },
+        {
+          "id": "83:0490",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0514",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "83:0530",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0552",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0554",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0559",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0603",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0609",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0610",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0630",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0645",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0657",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0659",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0659",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0666",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0674",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0709",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0714",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0715",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0738",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0762",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0771",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0774",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0781",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0785",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0799",
+          "span": 3,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0804",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0806",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0808",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0822",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0831",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0836",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0836",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0842",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0859",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0860",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0884",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0885",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0890",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:1942",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0001",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0002",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "7c:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0004",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "7c:0005",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0006",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0014",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0016",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0017",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0018",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0030",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 4,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 6,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0048",
+          "span": 1,
+          "estimated_width": 34
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4765": {
+      "record_count": 2054,
+      "edited_records": 1226,
+      "edited_spans": 2772,
+      "edited_raw_bytes": 20,
+      "estimated_width_warnings": [
+        {
+          "id": "83:0002",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0017",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0043",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0044",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0102",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0120",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0130",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0138",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0142",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0143",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0152",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0155",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0161",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0162",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0166",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0168",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0182",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0260",
+          "span": 2,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0268",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0270",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0272",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0277",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0282",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0287",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0304",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0310",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0329",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0334",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0339",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0350",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0350",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0364",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0372",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0372",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0377",
+          "span": 0,
+          "estimated_width": 58
+        },
+        {
+          "id": "83:0379",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0379",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0395",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0403",
+          "span": 0,
+          "estimated_width": 54
+        },
+        {
+          "id": "83:0441",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0450",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0451",
+          "span": 0,
+          "estimated_width": 50
+        },
+        {
+          "id": "83:0490",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0514",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "83:0530",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0552",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0554",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0559",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0603",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0609",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0610",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0630",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0645",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0657",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0659",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0659",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0666",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0674",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0709",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0714",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0715",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0738",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0762",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0771",
+          "span": 1,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0774",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:0781",
+          "span": 1,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0785",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0799",
+          "span": 3,
+          "estimated_width": 42
+        },
+        {
+          "id": "83:0804",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0806",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0808",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0822",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0831",
+          "span": 4,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0836",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0836",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0842",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0859",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0860",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "83:0884",
+          "span": 1,
+          "estimated_width": 32
+        },
+        {
+          "id": "83:0885",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "83:0890",
+          "span": 1,
+          "estimated_width": 36
+        },
+        {
+          "id": "83:1942",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0000",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0001",
+          "span": 2,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0002",
+          "span": 0,
+          "estimated_width": 42
+        },
+        {
+          "id": "7c:0002",
+          "span": 2,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0003",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0004",
+          "span": 0,
+          "estimated_width": 38
+        },
+        {
+          "id": "7c:0005",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0006",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0014",
+          "span": 0,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0016",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0017",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0018",
+          "span": 0,
+          "estimated_width": 36
+        },
+        {
+          "id": "7c:0030",
+          "span": 5,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 0,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 3,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0038",
+          "span": 4,
+          "estimated_width": 40
+        },
+        {
+          "id": "7c:0038",
+          "span": 6,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 0,
+          "estimated_width": 34
+        },
+        {
+          "id": "7c:0039",
+          "span": 6,
+          "estimated_width": 32
+        },
+        {
+          "id": "7c:0048",
+          "span": 1,
+          "estimated_width": 34
+        }
+      ],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4743": {
+      "record_count": 238,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4744": {
+      "record_count": 567,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4756": {
+      "record_count": 567,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4745": {
+      "record_count": 476,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4746": {
+      "record_count": 785,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4747": {
+      "record_count": 447,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4750": {
+      "record_count": 574,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4751": {
+      "record_count": 533,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4752": {
+      "record_count": 353,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4753": {
+      "record_count": 831,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4754": {
+      "record_count": 365,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4755": {
+      "record_count": 237,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4757": {
+      "record_count": 338,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4758": {
+      "record_count": 553,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4766": {
+      "record_count": 241,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4768": {
+      "record_count": 1177,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4769": {
+      "record_count": 952,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4770": {
+      "record_count": 956,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4771": {
+      "record_count": 957,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4772": {
+      "record_count": 968,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4773": {
+      "record_count": 952,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4774": {
+      "record_count": 946,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4775": {
+      "record_count": 954,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4776": {
+      "record_count": 955,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4777": {
+      "record_count": 963,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4778": {
+      "record_count": 955,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4779": {
+      "record_count": 971,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4780": {
+      "record_count": 1066,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4781": {
+      "record_count": 957,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4782": {
+      "record_count": 953,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4783": {
+      "record_count": 959,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4784": {
+      "record_count": 945,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4785": {
+      "record_count": 944,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4786": {
+      "record_count": 901,
+      "edited_records": 188,
+      "edited_spans": 333,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    },
+    "extra_4749": {
+      "record_count": 313,
+      "edited_records": 262,
+      "edited_spans": 484,
+      "edited_raw_bytes": 0,
+      "estimated_width_warnings": [],
+      "warning": "Width is only an East Asian character-count heuristic; actual UI rendering must be tested."
+    }
+  },
+  "output_iso_sha256": "d2f7963353d2a7098a91c3db76b00d9a26a6e17c1be9a22db37e7ed16c87f3d2",
+  "warning": "Research build; menu context, UI layouts, runtime memory and hardware compatibility unverified.",
+  "items_sha256": "61bce204844a640b3c21e4c9f23c7e5eccad7e00eb9eb170559ce4a1096b1e69",
+  "battle_sha256": "dd9f6215e3db46a11fd6176dc0f25c40e994a8af1a286eadb5f7e7ce27d5727c",
+  "extra_manifest_sha256": "b6d2b7b695b208d4271c7a5423ceba02bd6a75c0cc35c9900dd00f1f33671901",
+  "extra_edits": [
+    {
+      "slots": [
+        4742,
+        4759,
+        4760,
+        4761,
+        4762,
+        4763,
+        4764,
+        4765
+      ],
+      "sha256": "a1464f4ce2512a64ccd7b8812538a5925771dad61f389783d4471c576ac78de8"
+    },
+    {
+      "slots": [
+        4743
+      ],
+      "sha256": "d911c1b9699b2ef558a71e1400a0bf6bf6456f386cd3d50108f6c79f94718d49"
+    },
+    {
+      "slots": [
+        4744,
+        4756
+      ],
+      "sha256": "0262356ea67e4cfff99156cfc358f96b0fe9ab7839c3e549d6451b6c2063feb0"
+    },
+    {
+      "slots": [
+        4745
+      ],
+      "sha256": "aebe4d88deb808b48e9eae9cf46009d2c3b9f5b2cae494d09edffcd3f108d076"
+    },
+    {
+      "slots": [
+        4746
+      ],
+      "sha256": "0dfdeb1f477eb6a4042c4ed115eda3050a591b282d37061f31d808efbfbd5372"
+    },
+    {
+      "slots": [
+        4747
+      ],
+      "sha256": "0aabd45ff2ded2328e1a8402cb8ac7e57d95914eb057563de75b3d4d163a12a2"
+    },
+    {
+      "slots": [
+        4750
+      ],
+      "sha256": "f5c431689b186dff09657006ecd22ea581a5c156413853e9d98aa8fc3f5c1b16"
+    },
+    {
+      "slots": [
+        4751
+      ],
+      "sha256": "7e5d2b05e987bc2ed9cb4a3263c6ddff98600daade7990e620ba6526ec3d62be"
+    },
+    {
+      "slots": [
+        4752
+      ],
+      "sha256": "b3ce737d61d4e662ff8f36d3d6ab4537befa28d0324f89204c53f44efca6674e"
+    },
+    {
+      "slots": [
+        4753
+      ],
+      "sha256": "23f2e57104b57c05abe308456a6b56318e17d22cbbf2e021103d4f241d234a5d"
+    },
+    {
+      "slots": [
+        4754
+      ],
+      "sha256": "386c92f2457fb415cef5c8d0dd2d95a29d2dfd954701ffea47c3c352241c8a80"
+    },
+    {
+      "slots": [
+        4755
+      ],
+      "sha256": "bdf88e9eb42befb287a9cff12dc6307d0dc41eed3953de86c6bfb11011a36f65"
+    },
+    {
+      "slots": [
+        4757
+      ],
+      "sha256": "f90f03a1793c1af0770ecdec0eacb37cd283c0a288f9dc2faffc68e355048553"
+    },
+    {
+      "slots": [
+        4758
+      ],
+      "sha256": "64909b5dbc2234e8899020328385e0273ef9e4d64e7a30daea2416eb240a3884"
+    },
+    {
+      "slots": [
+        4766
+      ],
+      "sha256": "1d8f03bc5a10a79259f7d0039a5e49e3400894b92c0d3308616fcbc25004fa3b"
+    },
+    {
+      "slots": [
+        4768
+      ],
+      "sha256": "0a4ee33329f35325dceba3bd23cbc1ff350cb335de2e6b2de78672edce45e3ac"
+    },
+    {
+      "slots": [
+        4769
+      ],
+      "sha256": "218b71787645c450df2a619fdf1cdd24555b525f00823feb6a085944b32e3142"
+    },
+    {
+      "slots": [
+        4770
+      ],
+      "sha256": "91d1086003c2d7500922e2a5c7b31886877a1164f6d03fae31998ac34bfec462"
+    },
+    {
+      "slots": [
+        4771
+      ],
+      "sha256": "8f3f6af4384a13c068ca8213d0b32c5501c526d4e52babe8821fb2e39adcddbd"
+    },
+    {
+      "slots": [
+        4772
+      ],
+      "sha256": "b297e7902d109b3a4d705a7843a2b2f399e4351f600716f09430d63fd8c65413"
+    },
+    {
+      "slots": [
+        4773
+      ],
+      "sha256": "218b71787645c450df2a619fdf1cdd24555b525f00823feb6a085944b32e3142"
+    },
+    {
+      "slots": [
+        4774
+      ],
+      "sha256": "06ebbde1abd2fa3bff752ff57626716280b0809f7daea1c51dc8b35609ba24e7"
+    },
+    {
+      "slots": [
+        4775
+      ],
+      "sha256": "f58fa3ea788307c96406a89214c87afa41e3f752495b09b8444ad21ce062af2a"
+    },
+    {
+      "slots": [
+        4776
+      ],
+      "sha256": "92318b444bbc27d2329e4299642add7387c0ba6f94ed93d57ed1079eb66fa2e7"
+    },
+    {
+      "slots": [
+        4777
+      ],
+      "sha256": "49f1fa5f149cab357bffe144bd62ce033c361e8dab8669485cb45c784b9d5406"
+    },
+    {
+      "slots": [
+        4778
+      ],
+      "sha256": "92318b444bbc27d2329e4299642add7387c0ba6f94ed93d57ed1079eb66fa2e7"
+    },
+    {
+      "slots": [
+        4779
+      ],
+      "sha256": "c4b4fc3a878102a5af992c2e004c3837a28adf0eb67c31c7266be34e2b7c890b"
+    },
+    {
+      "slots": [
+        4780
+      ],
+      "sha256": "b592e28357f22018598b9b74c5776acabedd9b84f3e88dd54baa3d141fc0084c"
+    },
+    {
+      "slots": [
+        4781
+      ],
+      "sha256": "8f3f6af4384a13c068ca8213d0b32c5501c526d4e52babe8821fb2e39adcddbd"
+    },
+    {
+      "slots": [
+        4782
+      ],
+      "sha256": "84a470f4b5bc0e81fdab2077a1a96a67d0f7da8a35ea30f5083ccd0bd6c63b7b"
+    },
+    {
+      "slots": [
+        4783
+      ],
+      "sha256": "efd21bb3ab0640ffb61e91b46bf5933ff99c9833bcff77754a4bf38363d70933"
+    },
+    {
+      "slots": [
+        4784
+      ],
+      "sha256": "d486c13cca6ad89a49ff800d806279d946320a60699b276d8a2150933c864c87"
+    },
+    {
+      "slots": [
+        4785
+      ],
+      "sha256": "ed939d6a2e8349ce4d71a1e99dc08ec3493376184a8f554ae94599ff4be11bff"
+    },
+    {
+      "slots": [
+        4786
+      ],
+      "sha256": "a451d05d69e3c733c5c594afa5b5585f7cefad4ae58ec8997b9b35938abeb1cc"
+    },
+    {
+      "slots": [
+        4749
+      ],
+      "sha256": "d68e91107dceb48073f19be2105f3407df9341ce35653fcf9903bb9e2bba5e9b"
+    }
+  ],
+  "mov_scripts": [
+    {
+      "script": "mov00_prologue",
+      "sha256": "c18f77492c5943eef3f23d6f80d2df3d17616c40bd3af91175b83a33c8531699"
+    },
+    {
+      "script": "mov00_01",
+      "sha256": "9594e0b04f9ae6264f96d799a60f04a8c5b3f89ee1cdfe58cb2fc7249a368896"
+    },
+    {
+      "script": "mov00_02",
+      "sha256": "48b2f96619406ba2b964904f31d9ed275389c24e45e2fbe203be52c19bc0317b"
+    },
+    {
+      "script": "mov00_03",
+      "sha256": "6ecc3df3be8b637804376ef2c67d77704423ed87af379a60348cdc87fb3c4b71"
+    },
+    {
+      "script": "mov00_04",
+      "sha256": "01c72d4b94137c5b9c773cd7a3cc34d3c7f468434ec87e69f0312089f247253b"
+    },
+    {
+      "script": "mov00_05",
+      "sha256": "ea88a8f5e1a471b25a94c76211cbc29c40cf7d18e0ee48d89d9bca8c946ea766"
+    },
+    {
+      "script": "mov00_06",
+      "sha256": "47c6cee7907313300f42a735bbb709f1f1b996712b12034fd23a0f3b41ba88b3"
+    },
+    {
+      "script": "mov00_07",
+      "sha256": "cbb05d0cb227f1ec076d2e897fb1ed6f987b87ba486a1f49574e7fd280f8a93f"
+    },
+    {
+      "script": "mov00_08",
+      "sha256": "3dc9bf7675964c69292a0db65b08156d6e7b99f718c67e4a4aef6d7c017017ae"
+    },
+    {
+      "script": "mov00_09",
+      "sha256": "70dea3b485f26fe7788fd1eada2905006a968dab18ac1f5d223053ad8923ec58"
+    },
+    {
+      "script": "mov00_10",
+      "sha256": "16b14bff8cc6cd381835a985adbb1586f6a6e3ee6d4be2a81e5d194dfd086b19"
+    },
+    {
+      "script": "mov00_11",
+      "sha256": "bfb5894195f40a98f5a91766613b5ae86f4e7b8b5748645f6d397c3dc9a53666"
+    },
+    {
+      "script": "mov00_12",
+      "sha256": "309a71951ff6fde58e168a06e161f64b26da76ae7cfd1d6f98e0cc12cdbe14d1"
+    },
+    {
+      "script": "mov01_00",
+      "sha256": "7b3e719bfdf4c3480f08da34655790093083b9efdf3e05a571e3709f580ad50b"
+    },
+    {
+      "script": "mov01_01",
+      "sha256": "8ad4d179892bfa14ec8731ea6cd89d5ee62b5568c31283777767e21175982c03"
+    },
+    {
+      "script": "mov01_02",
+      "sha256": "9dc6c6e5877fdafd17c797ccbd16c173b6637250eb03e526fca4fc2bc452e6f7"
+    },
+    {
+      "script": "mov01_03",
+      "sha256": "dca29c035212b7ffb57631a704695ef5b06104e796ab7dc5986f0e35cd7eb1b7"
+    },
+    {
+      "script": "mov01_04",
+      "sha256": "eab8c63c449ffec1699ce6d66bc950d8bc2d797000a891a325ae3f16e3c2259e"
+    },
+    {
+      "script": "mov01_05",
+      "sha256": "86f12f3a8306f0cf2c2a7de3b8ebee23b45d07cd33f1a0ed783bd4454cb2b6e2"
+    },
+    {
+      "script": "mov01_06",
+      "sha256": "8c119ef50fdd4269c06ba55b1fe03a0202eb157d6a64d837dc2231ff0a518fdb"
+    },
+    {
+      "script": "mov01_07",
+      "sha256": "f925813340e1a237174ed17d495294eb07c2f4c2ad63f30ceb6f583649f10558"
+    },
+    {
+      "script": "mov01_08",
+      "sha256": "6b5f225b0921e940955ebbf48c84a0a4c3f54eed4cc2908f6d1d41ae4f2f69ae"
+    },
+    {
+      "script": "mov01_09",
+      "sha256": "7093df94fc2031863992317c3d8783462dc972b9ca9af407744a080dd50f28bd"
+    },
+    {
+      "script": "mov01_10",
+      "sha256": "f3d64abb71f80fea281e7c780ddb1005a1103a3bc7d190c2fc142e64229eaa24"
+    },
+    {
+      "script": "mov01_11",
+      "sha256": "2558806129ab33c6eff211b02690039e22245dca325ef3cdb3a17a65b7045d13"
+    },
+    {
+      "script": "mov01_12",
+      "sha256": "c9423e5914c7246602b3007963d289e16a31271596deb38844db32bc7ebb4780"
+    },
+    {
+      "script": "mov01_13",
+      "sha256": "1c60e9c10ceb66fd74e5af45ed2a98dccf0d7e4ca32c8885f86a71b8e7d2549c"
+    },
+    {
+      "script": "mov01_14",
+      "sha256": "fdda1f924bb54d3a0b3dbd86c80757ae8e9a340784e37b69ac13aaeb7ef81d85"
+    },
+    {
+      "script": "mov01_15",
+      "sha256": "9bf9a3e48b2ec3e6edd60314634bae8da648ed0f7256b360495a1155bdb8ce99"
+    },
+    {
+      "script": "mov02_00",
+      "sha256": "a47f0700405be048e217486f64a566b8d253f41936d4e3c3cfe9a77b8a2909f6"
+    }
+  ]
+}
