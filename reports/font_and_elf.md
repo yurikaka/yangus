@@ -65,3 +65,13 @@ python3 tools/expand_font.py extracted/SLPM_663.63 0x2efe40 translation/sample_g
 游戏只有一套字体（ELF 0x2efe40；全部数据槽扫描无其他 `font` 资源）。译文混排两类字形：常用汉字多为日文同形字（我/的/了/不/有/要等），直接沿用原版 fref 映射；简体独有字由扩容追加。实测原版汉字油墨高 28–31px、底边 y≈29–30、顶边 y≈1–3、advance 33；此前新增字形按 28 号渲染并以油墨包围盒居中（高 24–27px、底边参差），实显为明显的「大小字」混排（用户报告，例：字幕行 我(原版) 大于 也(新增)）。
 
 修复：tools/rasterize_glyph.py 现以 30 号、anchor='ms'、基线 y=26 渲染。全部 1926 个新增字形复核：高集中 28–30、底边 29–30、顶边 0–2，无 32×32 溢出。build/font-metrics-v1 经 PCSX2 菜单实显确认新旧字形大小一致（道具/伙伴/移动/战术）。
+
+## 全汉字统一思源黑体 600 字重（2026-11-25 更新）
+
+用户决定全部中文汉字统一字体。实现：
+
+- 字体源：Google Fonts 官方仓库 ofl/notosanssc/NotoSansSC[wght].ttf 可变字体（wght 轴 100–900，SIL OFL 1.1，SHA-256 a3041811a78c361b…，本地持有未入库）；fontTools varLib.instancer 按 {'wght':600} 实例化并写回 usWeightClass=600，存 fonts/NotoSansSC-wght600.ttf（SHA-256 4e1b7f7ad7a4c609249e3639c4fada3d71531467ad906f2d2a9aceba9e24593f，构建输入，已入库）。
+- build_core_menu.py：译文中 2,479 个 CJK 汉字分两类处理——原 fref 已有的 560 键（日文同形字）用 font_glyph.replace 原位替换像素（fref 映射、advance、配对字形不变；替换集外全部原版字形逐键像素复核一致），新出现的 1,926 字照旧追加 528 字节双字形记录。
+- add_font_load_segment.py：新增 --allow-glyph-changes（默认保持原有「原版字形像素不变」检查并拒绝）。
+- 度量沿用 30 号、anchor='ms'、基线 y=26；600 字重全字符离线复核无溢出。
+- 数字、英文、标点保留原版字形；横幅图形（wzim_banner.py）随构建同步改用该字体。

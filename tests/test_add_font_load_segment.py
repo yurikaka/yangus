@@ -21,6 +21,13 @@ class SegmentTests(unittest.TestCase):
    self.assertEqual(struct.unpack_from('<8I',out,148),(1,off,0x01800000,0x01800000,len(font),len(font),6,4096))
    self.assertEqual(out[0x75fd8:0x75fdc],bytes.fromhex('8001053c'))
    self.assertEqual(out[segment.FONT_OFFSET:len(elf)],elf[segment.FONT_OFFSET:])
+ def test_glyph_changes_require_flag(self):
+  elf=elf_fixture()
+  changed=bytearray(sample());changed[40]^=1
+  with patch.object(segment,'SOURCE',hashlib.sha256(elf).hexdigest()):
+   with self.assertRaises(ValueError):segment.build(elf,bytes(changed),0x01800000)
+   out,off=segment.build(elf,bytes(changed),0x01800000,allow_glyph_changes=True)
+   self.assertEqual(out[off:],bytes(changed))
  def test_reject_overlap_and_alignment(self):
   elf=elf_fixture()
   with patch.object(segment,'SOURCE',hashlib.sha256(elf).hexdigest()):

@@ -14,14 +14,14 @@ ISO_HASH='e2d02ccd0ea70c8ed91cd6ea05f142139e51b7f70db06cd15d0fbd4f8fa9464d'
 ELF_HASH='9e3fb22cf3fc67a36f565d9295331473a5b1a94710daec286bd470da649d0829'
 ARCHIVE_HASH='19b54d85caef2bbd8e78ec05b9263a280d0b75f3ca9feaaf6325f51dc22fa764'
 TABLE_HASH='03b9fa60da4f30a2a6d56fc98884002552985b1d392b32dace8105e97e3625ff'
-FONT_HASH='2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b'
+FONT_HASH='4e1b7f7ad7a4c609249e3639c4fada3d71531467ad906f2d2a9aceba9e24593f'  # NotoSansSC-wght600.ttf (variable instance, wght=600)
 def sha(path):
  with open(path,'rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def run(args):
  return subprocess.run([sys.executable,*map(str,args)],cwd=ROOT,check=True,text=True,capture_output=True).stdout
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansCJKsc-Regular.otf');p.add_argument('--translation',type=Path,default=ROOT/'translation/opening_draft.json');a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansSC-wght600.ttf');p.add_argument('--translation',type=Path,default=ROOT/'translation/opening_draft.json');a=p.parse_args()
  iso=a.iso.resolve();out=a.outdir.resolve();font=a.font.resolve();encoder=a.lha.resolve();tracer=a.tracer.resolve()
  if sha(iso)!=ISO_HASH or sha(font)!=FONT_HASH:raise ValueError('unexpected original ISO or font hash')
  out.mkdir(parents=True,exist_ok=False)

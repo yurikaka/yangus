@@ -11,7 +11,7 @@ SOURCE='9e3fb22cf3fc67a36f565d9295331473a5b1a94710daec286bd470da649d0829'
 FONT_OFFSET=0x2efe40
 BASE=0x01e00000
 
-def build(elf,font,base=BASE):
+def build(elf,font,base=BASE,allow_glyph_changes=False):
  if hashlib.sha256(elf).hexdigest()!=SOURCE:raise ValueError('unexpected source ELF')
  oldfont=inspect_font.inspect(elf,FONT_OFFSET);newfont=inspect_font.inspect(font,0)
  if newfont['size']!=len(font):raise ValueError('font contains trailing bytes')
@@ -20,7 +20,7 @@ def build(elf,font,base=BASE):
  for k,v in oldmap.items():
   expected=(newfont['fimg_size_including_header']<<4) if v==end_marker else v
   if newmap.get(k)!=expected:raise ValueError('original font mapping changed')
- if font[16:oldfont['fref_offset']-FONT_OFFSET]!=elf[FONT_OFFSET+16:oldfont['fref_offset']]:raise ValueError('original glyph bytes changed')
+ if not allow_glyph_changes and font[16:oldfont['fref_offset']-FONT_OFFSET]!=elf[FONT_OFFSET+16:oldfont['fref_offset']]:raise ValueError('original glyph bytes changed')
  if elf[:6]!=b'\x7fELF\x01\x01':raise ValueError('unsupported ELF')
  phoff=struct.unpack_from('<I',elf,28)[0];phentsize,phnum=struct.unpack_from('<HH',elf,42)
  if phentsize!=32 or phnum!=3 or phoff!=52:raise ValueError('unexpected program headers')
@@ -41,10 +41,10 @@ def build(elf,font,base=BASE):
  return bytes(out),aligned
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('elf');p.add_argument('font');p.add_argument('output');p.add_argument('--load-address',type=lambda x:int(x,0),default=BASE);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('elf');p.add_argument('font');p.add_argument('output');p.add_argument('--load-address',type=lambda x:int(x,0),default=BASE);p.add_argument('--allow-glyph-changes',action='store_true');a=p.parse_args()
  with open(a.elf,'rb') as f:elf=f.read()
  with open(a.font,'rb') as f:font=f.read()
- out,off=build(elf,font,a.load_address)
+ out,off=build(elf,font,a.load_address,allow_glyph_changes=a.allow_glyph_changes)
  with open(a.output,'xb') as f:f.write(out)
  print(json.dumps({'source_sha256':SOURCE,'output_sha256':hashlib.sha256(out).hexdigest(),'output_size':len(out),'new_file_offset':off,'new_vaddr':a.load_address,'font_bytes':len(font),'warning':'Experimental: dynamic memory overlap and runtime loader behavior unverified'},indent=2))
 if __name__=='__main__':main()

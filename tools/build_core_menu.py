@@ -3,7 +3,7 @@
 import argparse,hashlib,json,subprocess,sys
 from pathlib import Path
 from fontTools.ttLib import TTFont
-import build_opening as base,check_translation,expand_font,inspect_font,message_table,pack_v3a,rasterize_glyph,rebuild_message_table,replace_slot_part,wzim,wzim_banner
+import build_opening as base,check_translation,expand_font,font_glyph,inspect_font,message_table,pack_v3a,rasterize_glyph,rebuild_message_table,replace_slot_part,wzim,wzim_banner
 ROOT=base.ROOT
 
 def require_matching_records(left,right):
@@ -12,7 +12,7 @@ def require_matching_records(left,right):
  return len(a)
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansCJKsc-Regular.otf');p.add_argument('--opening',type=Path,default=ROOT/'translation/opening_draft.json');p.add_argument('--menu',type=Path,default=ROOT/'translation/menu_draft.json');p.add_argument('--items',type=Path);p.add_argument('--battle',type=Path);p.add_argument('--extra-manifest',type=Path,help='JSON array of {slots: [integer, ...], edits: path relative to manifest}');p.add_argument('--mov00',type=Path,help='MOV00 prologue subtitle draft JSON');p.add_argument('--mov-manifest',type=Path,help='JSON object mapping subtitle script name to draft JSON path');p.add_argument('--banners',type=Path,help='JSON object mapping area-banner slot id to {source, translation}');a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansSC-wght600.ttf');p.add_argument('--opening',type=Path,default=ROOT/'translation/opening_draft.json');p.add_argument('--menu',type=Path,default=ROOT/'translation/menu_draft.json');p.add_argument('--items',type=Path);p.add_argument('--battle',type=Path);p.add_argument('--extra-manifest',type=Path,help='JSON array of {slots: [integer, ...], edits: path relative to manifest}');p.add_argument('--mov00',type=Path,help='MOV00 prologue subtitle draft JSON');p.add_argument('--mov-manifest',type=Path,help='JSON object mapping subtitle script name to draft JSON path');p.add_argument('--banners',type=Path,help='JSON object mapping area-banner slot id to {source, translation}');a=p.parse_args()
  iso=a.iso.resolve();out=a.outdir.resolve();font=a.font.resolve();lha=a.lha.resolve();tracer=a.tracer.resolve();opening=a.opening.resolve();menu=a.menu.resolve()
  if base.sha(iso)!=base.ISO_HASH or base.sha(font)!=base.FONT_HASH:raise ValueError('unexpected original ISO or font hash')
  out.mkdir(parents=True,exist_ok=False);scripts=ROOT/'tools';logs=[]
@@ -107,20 +107,43 @@ def main():
   mov_edits.append((name,path,entries))
  mov00_glyph_edits=[{**e,'translation':e['translation'].replace('\t','')} for _,_,entries in mov_edits for e in entries]
  edits=opening_edits+menu_edits+item_edits+battle_edits+[e for _,_,entries in extras for e in entries]+mov00_glyph_edits
- chars=list(dict.fromkeys(c for e in edits for c in e['translation'] if ord(c) not in existing))
+ def is_cjk(c):
+  code=ord(c);return 0x3400<=code<=0x4dbf or 0x4e00<=code<=0x9fff or 0xf900<=code<=0xfaff
+ allchars=list(dict.fromkeys(c for e in edits for c in e['translation']))
+ # All CJK ideographs used in translations are re-rendered from the Noto
+ # source font (wght 600 instance) so that every Chinese character shares
+ # one typeface; existing keys are replaced in place, new keys appended.
+ replace_chars=[c for c in allchars if is_cjk(c) and ord(c) in existing]
+ chars=[c for c in allchars if ord(c) not in existing]
  if len(chars)%2:
   with TTFont(str(font),lazy=True) as face:cmap=face.getBestCmap()
   for code in range(0x4e00,0xa000):
    if code in cmap and code not in existing and chr(code) not in chars:chars.append(chr(code));break
   else:raise ValueError('no padding character')
- fontdata=expand_font.expand(font0,[(ord(c),rasterize_glyph.rasterize(str(font),c)) for c in chars]);(out/'font.bin').write_bytes(fontdata)
+ fontdata=expand_font.expand(font0,[(ord(c),rasterize_glyph.rasterize(str(font),c)) for c in chars])
+ for c in replace_chars:
+  gi=font_glyph.glyph_info(fontdata,0,ord(c))
+  if gi['width']!=32:raise ValueError('unexpected glyph width for '+repr(c))
+  fontdata=font_glyph.replace(fontdata,gi,rasterize_glyph.rasterize(str(font),c))
+ # In-place replacement must not touch any glyph outside the replace set:
+ # verify every other original key decodes to identical pixels.
+ replace_set={ord(c) for c in replace_chars}
+ for e in fi['entries']:
+  if e['key'] in replace_set:continue
+  try:
+   before=font_glyph.decode(font0,font_glyph.glyph_info(font0,0,e['key']))
+   after=font_glyph.decode(fontdata,font_glyph.glyph_info(fontdata,0,e['key']))
+  except ValueError:
+   continue
+  if before!=after:raise ValueError('glyph outside replace set changed: %#x'%e['key'])
+ (out/'font.bin').write_bytes(fontdata)
  keys={x['key'] for x in inspect_font.inspect(fontdata,0)['entries']}
  if any(ord(c) not in keys for e in edits for c in e['translation']):raise ValueError('missing glyph')
  current=arc;blocks={}
  for n in slots:
   raw=out/f'{n}-translated.bin';v3=out/f'{n}-translated.v3a';raw.write_bytes(changed[n]);packed,count=pack_v3a.pack(changed[n],str(lha),str(tracer));v3.write_bytes(packed);blocks[str(n)]=count
   nextarc=out/f'IMAGE-after-{n}.BIN';call(scripts/'replace_fpk_entry.py',current,n,v3,raw,nextarc);current=nextarc
- call(scripts/'add_font_load_segment.py',elf,out/'font.bin',out/'translated.elf','--load-address','0x01800000')
+ call(scripts/'add_font_load_segment.py',elf,out/'font.bin',out/'translated.elf','--load-address','0x01800000','--allow-glyph-changes')
  stage=out/'stage.iso';result=out/'core-menu-research.iso'
  call(scripts/'replace_iso_file.py',iso,'/IMAGE.BIN;1',current,stage)
  call(scripts/'relocate_iso_file.py',stage,'/SLPM_663.63;1',out/'translated.elf',result,'--source-sha256',base.sha(stage))
