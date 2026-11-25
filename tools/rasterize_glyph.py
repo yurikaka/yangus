@@ -1,24 +1,36 @@
 #!/usr/bin/env python3
-"""Rasterize one licensed TrueType/OpenType glyph to the experimental 2-bpp grid."""
+"""Rasterize one licensed TrueType/OpenType glyph to the experimental 2-bpp grid.
+
+Glyph placement matches the original game font metrics: original kanji ink
+spans 28-31 px with bottoms at y=29-30 in the 32-px cell (see
+reports/font_and_elf.md).  We therefore render with the Noto baseline at
+y=26 (ideograph ink lands at top 0-2 / bottom 29-30) at size 30, centered
+horizontally on the baseline anchor.  The previous version centered each
+glyph's ink bounding box, which made added glyphs visibly smaller and
+ragged next to original kanji (e.g. 也 vs 我).
+"""
 import argparse,hashlib,json
 from PIL import Image,ImageDraw,ImageFont
 from fontTools.ttLib import TTFont
 
-def rasterize(font_path,char,width=32,height=32,size=28):
+def rasterize(font_path,char,width=32,height=32,size=30):
  if len(char)!=1:raise ValueError('expected one Unicode character')
  with TTFont(font_path,lazy=True) as font:
   if ord(char) not in font.getBestCmap():raise ValueError('character missing in font cmap')
- ft=ImageFont.truetype(font_path,size);box=ft.getbbox(char)
- if not box:raise ValueError('empty glyph bounding box')
- l,t,r,b=box;w,h=r-l,b-t
- if w>width or h>height or w<=0 or h<=0:raise ValueError('glyph does not fit canvas')
- canvas=Image.new('L',(width,height));ImageDraw.Draw(canvas).text(((width-w)//2-l,(height-h)//2-t),char,font=ft,fill=255)
+ ft=ImageFont.truetype(font_path,size)
+ baseline=round(height*26/32)
+ canvas=Image.new('L',(width,height))
+ ImageDraw.Draw(canvas).text((width//2,baseline),char,font=ft,fill=255,anchor='ms')
+ box=canvas.getbbox()
+ if not box:raise ValueError('glyph rasterized empty')
+ l,t,r,b=box
+ if l<0 or t<0 or r>width or b>height:raise ValueError('glyph does not fit canvas: %r %r'%(char,box))
  values=bytes((x*3+127)//255 for x in canvas.tobytes())
  if not any(values):raise ValueError('glyph rasterized empty')
  return values
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('font');p.add_argument('character');p.add_argument('output');p.add_argument('--width',type=int,default=32);p.add_argument('--size',type=int,default=28);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('font');p.add_argument('character');p.add_argument('output');p.add_argument('--width',type=int,default=32);p.add_argument('--size',type=int,default=30);a=p.parse_args()
  if a.width not in (16,24,32):raise ValueError('unsupported width')
  pixels=rasterize(a.font,a.character,a.width,32,a.size)
  with open(a.output,'xb') as f:f.write(pixels)

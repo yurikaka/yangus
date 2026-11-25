@@ -59,3 +59,9 @@ python3 tools/rasterize_glyph.py fonts/NotoSansCJKsc-Regular.otf 捡 extracted/j
 python3 tools/rasterize_glyph.py fonts/NotoSansCJKsc-Regular.otf 这 extracted/zhe-32.raw
 python3 tools/expand_font.py extracted/SLPM_663.63 0x2efe40 translation/sample_glyphs.json extracted/expanded-font.bin --source-sha256 9e3fb22cf3fc67a36f565d9295331473a5b1a94710daec286bd470da649d0829
 ```
+
+## 新增字形度量（2026-11-25 更新）
+
+游戏只有一套字体（ELF 0x2efe40；全部数据槽扫描无其他 `font` 资源）。译文混排两类字形：常用汉字多为日文同形字（我/的/了/不/有/要等），直接沿用原版 fref 映射；简体独有字由扩容追加。实测原版汉字油墨高 28–31px、底边 y≈29–30、顶边 y≈1–3、advance 33；此前新增字形按 28 号渲染并以油墨包围盒居中（高 24–27px、底边参差），实显为明显的「大小字」混排（用户报告，例：字幕行 我(原版) 大于 也(新增)）。
+
+修复：tools/rasterize_glyph.py 现以 30 号、anchor='ms'、基线 y=26 渲染。全部 1926 个新增字形复核：高集中 28–30、底边 29–30、顶边 0–2，无 32×32 溢出。build/font-metrics-v1 经 PCSX2 菜单实显确认新旧字形大小一致（道具/伙伴/移动/战术）。
