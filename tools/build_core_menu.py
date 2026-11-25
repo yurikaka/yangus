@@ -3,7 +3,7 @@
 import argparse,hashlib,json,subprocess,sys
 from pathlib import Path
 from fontTools.ttLib import TTFont
-import build_opening as base,check_translation,expand_font,inspect_font,message_table,pack_v3a,rasterize_glyph,rebuild_message_table,replace_slot_part
+import build_opening as base,check_translation,expand_font,inspect_font,message_table,pack_v3a,rasterize_glyph,rebuild_message_table,replace_slot_part,wzim,wzim_banner
 ROOT=base.ROOT
 
 def require_matching_records(left,right):
@@ -12,7 +12,7 @@ def require_matching_records(left,right):
  return len(a)
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansCJKsc-Regular.otf');p.add_argument('--opening',type=Path,default=ROOT/'translation/opening_draft.json');p.add_argument('--menu',type=Path,default=ROOT/'translation/menu_draft.json');p.add_argument('--items',type=Path);p.add_argument('--battle',type=Path);p.add_argument('--extra-manifest',type=Path,help='JSON array of {slots: [integer, ...], edits: path relative to manifest}');p.add_argument('--mov00',type=Path,help='MOV00 prologue subtitle draft JSON');p.add_argument('--mov-manifest',type=Path,help='JSON object mapping subtitle script name to draft JSON path');a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansCJKsc-Regular.otf');p.add_argument('--opening',type=Path,default=ROOT/'translation/opening_draft.json');p.add_argument('--menu',type=Path,default=ROOT/'translation/menu_draft.json');p.add_argument('--items',type=Path);p.add_argument('--battle',type=Path);p.add_argument('--extra-manifest',type=Path,help='JSON array of {slots: [integer, ...], edits: path relative to manifest}');p.add_argument('--mov00',type=Path,help='MOV00 prologue subtitle draft JSON');p.add_argument('--mov-manifest',type=Path,help='JSON object mapping subtitle script name to draft JSON path');p.add_argument('--banners',type=Path,help='JSON object mapping area-banner slot id to {source, translation}');a=p.parse_args()
  iso=a.iso.resolve();out=a.outdir.resolve();font=a.font.resolve();lha=a.lha.resolve();tracer=a.tracer.resolve();opening=a.opening.resolve();menu=a.menu.resolve()
  if base.sha(iso)!=base.ISO_HASH or base.sha(font)!=base.FONT_HASH:raise ValueError('unexpected original ISO or font hash')
  out.mkdir(parents=True,exist_ok=False);scripts=ROOT/'tools';logs=[]
@@ -22,6 +22,13 @@ def main():
  call(scripts/'iso9660.py',iso,'extract','/IMAGE.BIN;1',arc);call(scripts/'iso9660.py',iso,'extract','/SLPM_663.63;1',elf)
  if base.sha(arc)!=base.ARCHIVE_HASH or base.sha(elf)!=base.ELF_HASH:raise ValueError('extracted source hashes mismatch')
  slots=(154,4748)+((4767,) if a.battle else ())+((4787,) if a.items else ())+(4788,)
+ banner_map={}
+ if a.banners:
+  banner_path=a.banners.resolve();banner_map=json.loads(banner_path.read_text(encoding='utf-8'))
+  if not isinstance(banner_map,dict) or not banner_map:raise ValueError('empty banner map')
+  banner_slots=tuple(sorted(int(k) for k in banner_map))
+  if any(n in slots for n in banner_slots):raise ValueError('banner slot collides with message slot')
+  slots+=banner_slots
  extras=[]
  if a.extra_manifest:
   manifest_path=a.extra_manifest.resolve();spec=json.loads(manifest_path.read_text(encoding='utf-8'))
@@ -76,6 +83,15 @@ def main():
    if new_first is None:new_first=translated
    else:require_matching_records(new_first,translated)
    changed[n]=translated
+ if banner_map:
+  for n in banner_slots:
+   raw=(out/f'{n}.bin').read_bytes();blobs=list(wzim.blobs(raw))
+   if not blobs:raise ValueError(f'no wZIM blob in banner slot {n}')
+   blob=blobs[0][2];patched=wzim_banner.patch(blob,banner_map[str(n)]['translation'],str(font))
+   at=raw.find(blob)
+   if at<0:raise ValueError(f'banner blob not located in slot {n}')
+   changed[n]=raw[:at]+patched+raw[at+len(blob):]
+   checks[f'banner_{n}']={'slot':n,'translation':banner_map[str(n)]['translation'],'blob_bytes':len(blob)}
  originalelf=elf.read_bytes();fi=inspect_font.inspect(originalelf,0x2efe40);font0=originalelf[0x2efe40:0x2efe40+fi['size']];existing={x['key'] for x in fi['entries']};mov_specs=[]
  if a.mov00:mov_specs.append(('mov00_prologue',a.mov00.resolve()))
  if a.mov_manifest:
@@ -115,6 +131,7 @@ def main():
  if a.battle:manifest['battle_sha256']=base.sha(a.battle)
  if a.extra_manifest:manifest['extra_manifest_sha256']=base.sha(a.extra_manifest);manifest['extra_edits']=[{'slots':ns,'sha256':base.sha(path)} for ns,path,_ in extras]
  if mov_edits:manifest['mov_scripts']=[{'script':name,'sha256':base.sha(path)} for name,path,_entries in mov_edits];manifest['output_iso_sha256']=base.sha(result)
+ if banner_map:manifest['banners_sha256']=base.sha(a.banners);manifest['banner_slots']=len(banner_map)
  (out/'build-log.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(json.dumps({k:v for k,v in manifest.items() if k!='commands'},ensure_ascii=False,indent=2))
 if __name__=='__main__':main()
