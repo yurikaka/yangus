@@ -75,3 +75,11 @@ python3 tools/expand_font.py extracted/SLPM_663.63 0x2efe40 translation/sample_g
 - add_font_load_segment.py：新增 --allow-glyph-changes（默认保持原有「原版字形像素不变」检查并拒绝）。
 - 度量沿用 30 号、anchor='ms'、基线 y=26；600 字重全字符离线复核无溢出。
 - 数字、英文、标点保留原版字形；横幅图形（wzim_banner.py）随构建同步改用该字体。
+
+## 字重与圆度对比定稿：思源黑体 500（2026-11-25 更新）
+
+对比候选：Noto Sans SC wght500 / wght600（可变字体实例化）；资源圆体（Resource Han Rounded）0.990 静态 Medium（usWeightClass 500）及其 1.910 CFF2 可变字体（wght 200–900 轴 + ROND 0–100 圆度轴）实例化的 ROND=20/60/100 三档（wght=500）。各候选均构建完整镜像（font-w500-allnoto-v1、font-w600-allnoto-v1、font-rhr500-v1、font-rond{20,60,100}-v1）并经 PCSX2 冷启动同场景截图验证（开场字幕「总有一天 我也要成为了不起的盗贼！」与游戏内菜单），无缺字、无 32×32 溢出、度量一致；对比图存 verify/font-compare/（all_offline.png 离线渲染对照最清晰）。
+
+技术备注：RHR 1.910 实例化用 fontTools varLib.instancer（optimize=False 并剥离 GPOS/GDEF——其 PairPos 合并触发 fontTools 现有 InconsistentGlyphOrder 缺陷；游戏用 fref 固定步进不走字体 kerning，无影响）。RHR 0.990 静态 Medium 与 ROND=100 实显观感一致。ROND 各档实例 SHA-256：20=d4f55440…f1264、60=c7bcbb9a…5e940、100=ea919d16…4ff88；0.990 静态 Medium=b2ec1727…20143f。
+
+决定：用户选定思源黑体 500 为正式字体——fonts/NotoSansSC-wght500.ttf（SHA-256 56121560131141c9975e0ff54aa600732367e411667342222bf6bf37a21bf2be，usWeightClass=500），由 fonts/NotoSansSC-variable.ttf（Google Fonts ofl/notosanssc/NotoSansSC[wght].ttf，SHA-256 a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da，OFL 1.1）以 varLib.instancer {'wght':500} 实例化。tools/build_opening.py 的 FONT_HASH 与 tools/build_core_menu.py 默认 --font 均已固定到该文件。当前定稿镜像 build/font-w500-allnoto-v1。未选中的对比镜像（font-rhr500-v1、font-rond{20,60,100}-v1）已删除，可用同一构建命令加 --font 复现；fonts/ResourceHanRoundedCN-Medium.ttf 未入库。
