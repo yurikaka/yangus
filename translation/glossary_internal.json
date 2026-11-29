@@ -1,0 +1,2771 @@
+{
+  "version": 1,
+  "description": "项目内部暂定译名和上下文用法；不表示官方。存在多个翻译表示允许依语境使用，强制检查仅对明确列出的旧译法。",
+  "entries": [
+    {
+      "source": "アムズ",
+      "translations": [
+        "阿姆斯"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。工匠人名。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "インへーラー",
+      "translations": [
+        "因海勒"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "原文同时使用平假名へ和片假名ヘ两种同音写法；剧情 82:0237–0241 与名册、魔石对应同一角色，均译因海勒。保留原文两种写法供匹配；中文译名为项目暂定，未宣称官方。"
+    },
+    {
+      "source": "インヘーラー",
+      "translations": [
+        "因海勒"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "原文同时使用平假名へ和片假名ヘ两种同音写法；剧情 82:0237–0241 与名册、魔石对应同一角色，均译因海勒。保留原文两种写法供匹配；中文译名为项目暂定，未宣称官方。"
+    },
+    {
+      "source": "カーペー",
+      "translations": [
+        "卡培"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。波塔尔族一员。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "キュリオ",
+      "translations": [
+        "库里奥"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。道具屋的人物。中文为项目内部现用译法，不宣称官方。 项目统一译名；仅在同一来源文本明确出现该日文时检查已知旧译法。",
+      "disallowed_variants": [
+        "奇利欧"
+      ]
+    },
+    {
+      "source": "シュロ",
+      "translations": [
+        "修罗"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。波塔大树村长。中文为项目内部现用译法，不宣称官方；本作官方译名未确认。"
+    },
+    {
+      "source": "ブラミ",
+      "translations": [
+        "布拉米"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。鍛冶屋工匠人名。中文为项目内部现用译法，无官方来源。"
+    },
+    {
+      "source": "ポッピ",
+      "translations": [
+        "波比"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。mov01_14:3 为复数形 ポッピたち（波比他们），按单数收录。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "マギー",
+      "translations": [
+        "麦基"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。魔法屋（魔法店）的店主名。中文为项目内部现用译法，不宣称官方；术语来源说明已写明本作角色名无官方来源。 项目统一译名；仅在同一来源文本明确出现该日文时检查已知旧译法。 4742:1105、1125、1129、1130 的连续剧情指向魔法店的麦基是其儿子要寻找的母亲；中文称呼不应使用男性“先生”。",
+      "disallowed_variants": [
+        "玛姬"
+      ]
+    },
+    {
+      "source": "ヤンガスたち",
+      "translations": [
+        "杨格斯一行人",
+        "杨格斯一行"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "两种译法“杨格斯一行人”“杨格斯一行”可依句子使用。地名ヤンガスたちのいえ单独登记为“杨格斯一行人的家”；与字幕中视语境使用“他们”不构成冲突。项目译法不宣称官方。"
+    },
+    {
+      "source": "ヤンパー",
+      "translations": [
+        "杨帕"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（character，状态 not-found），无中文；其余 3 份无此条。术语来源说明已写明本作角色与地名无官方来源，杨帕为项目现用暂定译法，不宣称官方。mov01_13:3 作“杨帕大人”、:6 作“杨帕他们”，仅称呼后缀变化。",
+      "disallowed_variants": [
+        "扬帕"
+      ]
+    },
+    {
+      "source": "ランス",
+      "translations": [
+        "兰斯"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。制壶歌中登场的彫刻家（雕刻家）。中文为项目内部现用译法，无官方来源。"
+    },
+    {
+      "source": "パルミド地方",
+      "translations": [
+        "帕尔米德地区"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有 location パルミド（英文条目 Pickham），状态 dqwiki-no-zh-cn，无中文；其余 3 份无此条。字幕在库内词形 パルミド 后加地方后缀，译为“帕尔米德地区”。中文为项目内部现用译法，不宣称官方。需裁定登记词形用 パルミド地方 还是只登记本体 パルミド。"
+    },
+    {
+      "source": "ポタの大樹",
+      "translations": [
+        "波塔大树"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无 ポタの大樹 独立条目；项目地名映射_非官方依据.tsv 有以其开头的复合地名（ポタの大樹の地下牢／村長の家／兵士宿舎，均译“波塔大树·……”），译法一致，可佐证但本身未立条目。mov00_08:3 一处为总协调员跨批复核补入（S02 批曾凭复合地名前缀判在库内，未单列；合并时按裸词条未收录处理）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "不思議の壷の世界",
+      "translations": [
+        "不可思议的壶中世界"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "由不思議の壷构成的世界名称；单独保留完整短语以检查壶中世界的连贯译法，同时保留壶的短词条。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "すてきなハンマー",
+      "translations": [
+        "漂亮的锤子"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "好锤子",
+        "漂亮锤子"
+      ]
+    },
+    {
+      "source": "すてきな水差し",
+      "translations": [
+        "漂亮的水壶"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 not-found），无中文；其余 3 份无此条。中间产物，区别于注入魔法之水后才成为的成品“大樹の水差し”。中文为项目内部现用译法，不宣称官方。",
+      "disallowed_variants": [
+        "漂亮水壶"
+      ]
+    },
+    {
+      "source": "みごとな持ち柄",
+      "translations": [
+        "精美的锤柄"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
+      "disallowed_variants": [
+        "漂亮的握柄",
+        "漂亮的壶柄",
+        "漂亮的锤柄"
+      ]
+    },
+    {
+      "source": "ゲルダのピアス",
+      "translations": [
+        "歌尔达的耳环"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
+      "disallowed_variants": [
+        "格尔达的耳饰",
+        "歌尔达的耳饰"
+      ]
+    },
+    {
+      "source": "ハンマーヘッド",
+      "translations": [
+        "锤头"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。造锤部件名。mov00_11:5 一处为总协调员跨批复核补入（S03 批未单列）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "パデキアの根っこ",
+      "translations": [
+        "帕德奇亚之根"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 no-fandom-kanji-match），无中文；其余 3 份无此条。重要道具名。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "ピアス",
+      "translations": [
+        "耳环"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
+      "disallowed_variants": [
+        "耳饰"
+      ]
+    },
+    {
+      "source": "リレミトの巻物",
+      "translations": [
+        "里雷米特卷轴"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 not-found），无中文；其余 3 份无此条。与咒文条 リレミト 共用“里雷米特”译名，两条需同步裁定。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "不思議のハンマー",
+      "translations": [
+        "不可思议之锤"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 no-fandom-kanji-match），无中文；其余 3 份无此条。刻入“復活の銘”后的成品锤，须与中间产物“すてきなハンマー”区分登记。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "不思議の壷",
+      "translations": [
+        "不可思议的壶"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "不可思议之壶",
+        "不思议之壶",
+        "神奇之壶"
+      ]
+    },
+    {
+      "source": "大樹の水差し",
+      "translations": [
+        "大树的水壶"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 not-found），无中文；其余 3 份无此条。本片核心道具。中文为项目内部现用译法，不宣称官方；术语来源说明已写明其在术语表中状态为 not-found，项目现用“大树的水壶”不宣称官方。 项目统一译名；仅在同一来源文本明确出现该日文时检查已知旧译法。",
+      "disallowed_variants": [
+        "大树水壶"
+      ]
+    },
+    {
+      "source": "持ち柄",
+      "translations": [
+        "锤柄"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
+      "disallowed_variants": [
+        "握柄",
+        "壶柄"
+      ]
+    },
+    {
+      "source": "魔法の原木",
+      "translations": [
+        "魔法原木"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。制壶歌中的材料名，与 魔法の木材 为同一制作流程的前后形态（原木刨制成木材）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "魔法の木材",
+      "translations": [
+        "魔法木材"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 not-found），无中文；其余 3 份无此条。制壶歌中的材料名（魔法の原木加工后的形态）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "魔法の水",
+      "translations": [
+        "魔法之水"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。造壶收尾材料。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "魔法の鉱石",
+      "translations": [
+        "魔法矿石"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文（全部术语只有近似条“魔法の木材”，不视为同一条）。制壶歌材料名。类别说明：S04 批原列为“其他”，S06 批列为“道具”，合并取“道具”。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "ドリー",
+      "translations": [
+        "多利"
+      ],
+      "category": "怪物",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。莫利壶中之龙的个体名。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "リレミト",
+      "translations": [
+        "里雷米特"
+      ],
+      "category": "咒文",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（spell，状态 no-fandom-kanji-match），无中文；其余 3 份无此条。中文为项目内部现用译法，不宣称官方。需裁定：建议按鲁拉等咒文的核对方式核对官方简中名后定名；与道具条 リレミトの巻物 同步。"
+    },
+    {
+      "source": "復活の魔法",
+      "translations": [
+        "复活魔法"
+      ],
+      "category": "咒文",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。mov01_00:19 写作“復活魔法”（省 の），与“復活の魔法”同译。描述性短语，非ホイミ类正式咒文名，需裁定是否登记为术语。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "ヤングライオン団",
+      "translations": [
+        "幼狮团"
+      ],
+      "category": "组织",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（organization，状态 not-found），无中文；其余 3 份无此条。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "六職人",
+      "translations": [
+        "六职人"
+      ],
+      "category": "组织",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。指造大树水壶的六位职人集体称呼。中文为项目内部现用译法，不宣称官方。 项目统一译名；仅在同一来源文本明确出现该日文时检查已知旧译法。",
+      "disallowed_variants": [
+        "六位工匠"
+      ]
+    },
+    {
+      "source": "盗賊団",
+      "translations": [
+        "盗贼团"
+      ],
+      "category": "组织",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文（全部术语仅有 ヤングライオン団 一组织条目，状态 not-found）。杨帕率领的盗贼团。类别说明：S01 批原按通用名词排除（未收录），S09/S10 批按组织收录；合并时按组织收录（与 ヤングライオン団、六職人 同口径），8 次全列。需裁定与“盗贼王”称谓体系是否同一。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "スーパーモリー合体",
+      "translations": [
+        "超级莫力合体"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。莫利与龙合体时的喊名（合体技名）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "ポッタル族",
+      "translations": [
+        "波塔鲁族"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定：波塔鲁族，与地名波塔鲁之地统一；原日文ポタの大樹保留波塔大树。",
+      "disallowed_variants": [
+        "波塔尔族"
+      ]
+    },
+    {
+      "source": "不思議のダンジョンマスター",
+      "translations": [
+        "不可思议的迷宫大师"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。托尔内科的称号。中文为项目内部现用译法，不宣称官方。",
+      "disallowed_variants": [
+        "不可思议迷宫大师",
+        "不思议迷宫大师"
+      ]
+    },
+    {
+      "source": "伝説の大盗賊",
+      "translations": [
+        "传说的大盗贼",
+        "传说中的大盗贼"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "指犍陀多的描述性称呼；“传说的”和“传说中的”可依句子使用。“大盗贼”与原文另一称号“盗贼王”保留区别；未宣称官方。"
+    },
+    {
+      "source": "伝説の盗賊王",
+      "translations": [
+        "传说盗贼王"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文（术语库另有“盗賊王のあかし”及地名“盗賊王の迷宮／盗賊王の大宮殿”，但“盗賊王”单独作称号未收录）。称号，指カンダタ。需裁定称号译法与上述复合词是否统一。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "大工",
+      "translations": [
+        "木匠"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
+      "disallowed_variants": [
+        "木工"
+      ]
+    },
+    {
+      "source": "大盗賊",
+      "translations": [
+        "大盗贼"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。カンダタ的称号（カンダタ本身在库，verified 犍陀多，仅称号部分未收录）。mov01_13:35（“大盗贼犍陀多”）一处为总协调员跨批复核补入（S09 批未单列）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "彫刻家",
+      "translations": [
+        "雕刻家"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。六職人之一的职人称号。mov01_01:10（“该我雕刻家出场”）一处为总协调员跨批复核补入（S04 批未单列）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "復活の儀",
+      "translations": [
+        "复活仪式"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。仪式名（特指使波塔大树复活的仪式）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "復活の銘",
+      "translations": [
+        "复活之铭"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。刻于“すてきなハンマー”之上的铭文。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "水差しつくり歌",
+      "translations": [
+        "造壶歌"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。制壶歌（造壶歌）的歌名，术语性专名。中文为项目内部现用译法，不宣称官方。 项目统一译名；仅在同一来源文本明确出现该日文时检查已知旧译法。",
+      "disallowed_variants": [
+        "制壶歌",
+        "运水工之歌"
+      ]
+    },
+    {
+      "source": "盗めないモノ",
+      "translations": [
+        "不可盗之物"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。剧情关键概念。另见 mov01_09:17 以动词短语 盗めなかったモノ（译“唯一没能盗走的东西”）表述同一概念，日文不同，不构成同名异译，译法是否统一需裁定。中文为项目内部现用译法，不宣称官方。",
+      "disallowed_variants": [
+        "偷不到的东西"
+      ]
+    },
+    {
+      "source": "証",
+      "translations": [
+        "证明"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。通用名词，但在本批中作剧情关键概念使用（门要求的“盗走了不可盗之物的证明”），是否入术语库请裁定。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "鍛冶屋",
+      "translations": [
+        "铁匠",
+        "铁匠铺"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "人物为铁匠，场所为铁匠铺；语境不明时人工核对。",
+      "variant_replacements": {
+        "锻冶师": "铁匠",
+        "锻冶店": "铁匠铺"
+      }
+    },
+    {
+      "source": "ポッタルランドの屋外",
+      "translations": [
+        "波塔鲁之地·屋外"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "牧舎",
+      "translations": [
+        "牧舍"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "牧场"
+      ]
+    },
+    {
+      "source": "牧舎の居間",
+      "translations": [
+        "牧舍·客厅"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "牧舎の配合所",
+      "translations": [
+        "牧舍·配合所"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "ヤンガスたちのいえ",
+      "translations": [
+        "杨格斯一行人的家"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "项目选定地名“杨格斯一行人的家”；用户提供的 r23 图片修订包已替换旧字样并纳入构建。字幕中的自分たちの家依语境译为“他们的家”，不强制逐字套用地名。"
+    },
+    {
+      "source": "武器屋",
+      "translations": [
+        "武器店",
+        "武器商"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "场所为店，职业或人物为商；依语境区分。"
+    },
+    {
+      "source": "ポタの大樹の地下牢",
+      "translations": [
+        "波塔大树·地下牢"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "道具屋",
+      "translations": [
+        "道具店",
+        "道具商"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "场所为店，职业或人物为商；依语境区分。"
+    },
+    {
+      "source": "ポタの大樹の村長の家",
+      "translations": [
+        "波塔大树·村长的家"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "牧舎の安眠所の2階",
+      "translations": [
+        "牧舍安眠所·2层"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "牧舎の安眠所の1階",
+      "translations": [
+        "牧舍安眠所·1层"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "ポタの大樹の兵士宿舎",
+      "translations": [
+        "波塔大树·士兵宿舍"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "魔法屋",
+      "translations": [
+        "魔法店",
+        "魔法商"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "场所为店，职业或人物为商；依语境区分。"
+    },
+    {
+      "source": "秘密の通路",
+      "translations": [
+        "秘密通道"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "まどわしの森",
+      "translations": [
+        "迷幻之森"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "カンダタ遺跡 昼の間",
+      "translations": [
+        "犍陀多遗迹·白昼"
+      ],
+      "category": "地名",
+      "status": "项目审查定稿",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "カンダタ遺跡 夜の間",
+      "translations": [
+        "犍陀多遗迹·黑夜"
+      ],
+      "category": "地名",
+      "status": "项目审查定稿",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "あやしの地下水道",
+      "translations": [
+        "诡异地下水道"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "可疑地下水道",
+        "诡异的地下水道"
+      ]
+    },
+    {
+      "source": "ならくの洞くつ",
+      "translations": [
+        "奈落洞窟"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "しゃくねつのほら穴",
+      "translations": [
+        "灼热洞穴"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "灼热的洞窟"
+      ]
+    },
+    {
+      "source": "ようがんどうくつ",
+      "translations": [
+        "灼热洞穴"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "4768 83:0182 与 4788 f3:0008 的入口标签对照",
+      "notes": "两张入口列表同一位置均关联古代斗技场，中文沿用地名灼热洞穴。"
+    },
+    {
+      "source": "まぼろし雪の迷宮",
+      "translations": [
+        "幻雪迷宫"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "梦幻雪之迷宫"
+      ]
+    },
+    {
+      "source": "ちょっと不思議の森",
+      "translations": [
+        "有点小不可思议的森林"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "盗賊王の迷宮",
+      "translations": [
+        "盗贼王的迷宫"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "盗贼王迷宫"
+      ]
+    },
+    {
+      "source": "盗賊王の大宮殿",
+      "translations": [
+        "盗贼王的大宫殿"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "いにしえの闘技場",
+      "translations": [
+        "古代斗技场"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "远古斗技场"
+      ]
+    },
+    {
+      "source": "のろわれた地下庭園",
+      "translations": [
+        "被诅咒的地下庭园"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "竜骨の宝物庫",
+      "translations": [
+        "龙骨宝物库"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "夢幻の宝物庫",
+      "translations": [
+        "梦幻宝物库"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "しゃくねつの大洞くつ",
+      "translations": [
+        "灼热大洞窟"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "おそろしの大下水道",
+      "translations": [
+        "恐怖大下水道"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "魔導の宝物庫",
+      "translations": [
+        "魔导宝物库"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。 曲目及调试文本写作「魔道の宝物庫」，同指此迷宫，统一译为魔导宝物库。"
+    },
+    {
+      "source": "まぼろしの大雪道",
+      "translations": [
+        "幻之大雪道"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "幻影大雪道"
+      ]
+    },
+    {
+      "source": "もっとまどわしの森",
+      "translations": [
+        "更深迷幻之森"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目地名映射_非官方依据.tsv",
+      "notes": "地名；非官方译名。"
+    },
+    {
+      "source": "インパスの壷",
+      "translations": [
+        "伊恩帕斯之壶"
+      ],
+      "category": "道具",
+      "status": "项目审查定稿",
+      "basis": "part21_full_draft.json 0c:0000、03:0000、ee:0072；glossary_official.tsv 的同词咒文",
+      "notes": "壶说明明确用于鉴定放入的道具；同一构建表中咒文及护符已使用伊恩帕斯。道具名为项目统一译法，外部条目所载译名对应咒文。",
+      "disallowed_variants": [
+        "因帕斯之壶"
+      ]
+    },
+    {
+      "source": "マーマン",
+      "translations": [
+        "半鱼人"
+      ],
+      "category": "怪物",
+      "status": "参考既有来源",
+      "basis": "主文本4742／4743审查；对照既有外部词表",
+      "notes": "已有 translation/glossary_official.tsv monster 条目，Dragon Quest Wiki Merman 记录半鱼人；勿据此断言已核对游戏内一手官方译文。"
+    },
+    {
+      "source": "夜の間",
+      "translations": [
+        "黑夜"
+      ],
+      "category": "地点简称",
+      "status": "项目审查定稿",
+      "basis": "主文本4742／4743审查；对照既有外部词表",
+      "notes": "明确指犍陀多遗迹分区时用「黑夜」。原文写出遗迹名时用完整地名「犍陀多遗迹·黑夜」，已明确所指的对白简称用「黑夜」。",
+      "disallowed_variants": [
+        "夜之间"
+      ]
+    },
+    {
+      "source": "昼の間",
+      "translations": [
+        "白昼"
+      ],
+      "category": "地点简称",
+      "status": "项目审查定稿",
+      "basis": "主文本4742／4743审查；对照既有外部词表",
+      "notes": "明确指犍陀多遗迹分区时用「白昼」。原文写出遗迹名时用完整地名「犍陀多遗迹·白昼」，已明确所指的对白简称用「白昼」。",
+      "disallowed_variants": [
+        "昼之间"
+      ]
+    },
+    {
+      "source": "ネネ",
+      "translations": [
+        "妮妮"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "主文本4742／4743审查；对照既有外部词表",
+      "notes": "本作对话现译；既有外部表未检出此日文条目，不宣称官方。"
+    },
+    {
+      "source": "ポポロ",
+      "translations": [
+        "波波洛"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "主文本4742／4743审查；对照既有外部词表",
+      "notes": "已有外部表只列日文且无中文；当前翻译沿用波波洛，未核实一手官方名。"
+    },
+    {
+      "source": "ハニー",
+      "translations": [
+        "亲爱的"
+      ],
+      "category": "亲昵称呼",
+      "status": "项目审查定稿",
+      "basis": "slot-4742.json 83:1068／1070／1195／1200；slot-4758.json 83:0303；对照项目既有术语表",
+      "notes": "「うちのハニー」「ワシのハニー」均译「我家亲爱的」。诗句「おおハニー　いとしのマイラブッポ」可译「啊，亲爱的，我的心上人波」。省略原句没有明示的性别代词。",
+      "disallowed_variants": [
+        "哈尼"
+      ]
+    },
+    {
+      "source": "トーヘンボク",
+      "translations": [
+        "榆木脑袋"
+      ],
+      "category": "称呼",
+      "status": "项目审查定稿",
+      "basis": "4742 83:0481／0508／0630 与 4750 83:0155／0215",
+      "notes": "「うちのトーヘンボク」是对家里人的打趣。沿用肉店对白的说法。",
+      "disallowed_variants": [
+        "井底之蛙"
+      ]
+    },
+    {
+      "source": "安眠の壷",
+      "translations": [
+        "安眠之壶"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "共享场景中的 5 处均作“安眠之壶”；未发现独立界面名称，当前用语内部一致，不以此声称已核实官方。"
+    },
+    {
+      "source": "モリーの壷",
+      "translations": [
+        "莫力之壶"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "外部术语表未收录该全称；名称含角色莫利。"
+    },
+    {
+      "source": "上モリーの壷",
+      "translations": [
+        "高级莫力之壶"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "与普通莫利之壶区分；外部术语表未收录该全称。"
+    },
+    {
+      "source": "牧舎めいぼ",
+      "translations": [
+        "牧舍名册"
+      ],
+      "category": "系统",
+      "status": "项目暂定",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "游戏系统标签，实际显示应进一步核对。"
+    },
+    {
+      "source": "仲間モンスター",
+      "translations": [
+        "伙伴怪物"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "伙伴系统中与「仲間の魔物」指同一类伙伴，按原文用词区分。另见「仲間のモンスター」。",
+      "disallowed_variants": [
+        "伙伴魔物",
+        "同伴魔物",
+        "魔物伙伴",
+        "伙伴的魔物"
+      ]
+    },
+    {
+      "source": "ほし草",
+      "translations": [
+        "干草"
+      ],
+      "category": "道具",
+      "status": "项目统一",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "场景调查中的干草，按普通名词处理；よくかわいた保留干透的意思。"
+    },
+    {
+      "source": "モンスターブック",
+      "translations": [
+        "怪物图鉴"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "菜单 f2:0113 与玩法说明 eb:0036 使用怪物图鉴。原文普通行文中的「魔物」保留为魔物。"
+    },
+    {
+      "source": "ものしりの杖",
+      "translations": [
+        "博识之杖"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "外部术语表有日文但无中文；现用译法非官方认证。"
+    },
+    {
+      "source": "スノキアの根っこ",
+      "translations": [
+        "斯诺奇亚之根"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "报告列为外部有日文无中文；与帕德奇亚之根是不同词条，须核实剧情。"
+    },
+    {
+      "source": "配合",
+      "translations": [
+        "配合"
+      ],
+      "category": "系统",
+      "status": "项目暂定",
+      "basis": "主文本4745审查；对照外部词表",
+      "notes": "怪物系统术语，结合界面与上下文；并非普通动词一律固定译法。"
+    },
+    {
+      "source": "血統",
+      "translations": [
+        "血统"
+      ],
+      "category": "系统",
+      "status": "项目暂定",
+      "basis": "主文本4745审查；对照外部词表",
+      "notes": "配合界面术语，当前图片与文本使用血统。"
+    },
+    {
+      "source": "おくりもの",
+      "translations": [
+        "礼物",
+        "赠礼",
+        "贺礼"
+      ],
+      "category": "系统",
+      "status": "按语境",
+      "basis": "主文本4745审查；对照外部词表",
+      "notes": "配合菜单的栏目采用“礼物”；喜事相关剧情可说“贺礼”，也可按口吻使用“赠礼”。"
+    },
+    {
+      "source": "好物",
+      "translations": [
+        "喜欢"
+      ],
+      "category": "配合送礼",
+      "status": "按语境",
+      "basis": "战斗对白4767，8c:0934、8c:1494、8c:1498、8c:1542",
+      "notes": "送礼玩法对白中，用于表示怪物喜欢的礼物或礼物类别，例如「僵尸系魔物喜欢盾」。"
+    },
+    {
+      "source": "大好物",
+      "translations": [
+        "最爱"
+      ],
+      "category": "配合送礼",
+      "status": "按语境",
+      "basis": "战斗对白4767，8c:0938",
+      "notes": "送礼玩法对白中，用于表示个体特别喜欢的那一件礼物。"
+    },
+    {
+      "source": "パラメーター",
+      "translations": [
+        "参数",
+        "能力值"
+      ],
+      "category": "系统",
+      "status": "按语境",
+      "basis": "主文本4745审查；对照外部词表",
+      "notes": "配合说明和游戏帮助里说明可变数值时用「参数」；泛指角色多项数值时可以用「能力值」。"
+    },
+    {
+      "source": "ギガントビートル",
+      "translations": [
+        "巨型甲虫"
+      ],
+      "category": "怪物",
+      "status": "项目暂定",
+      "basis": "4767审查及 translation/glossary_official.tsv 对照",
+      "notes": "外部词表提供英文 Giant beetle，暂无中文来源。怪物名册和战斗提示按巨型甲虫统一。",
+      "disallowed_variants": [
+        "千兆甲虫"
+      ]
+    },
+    {
+      "source": "れんごくちょう",
+      "translations": [
+        "炼狱鸟"
+      ],
+      "category": "怪物",
+      "status": "项目暂定",
+      "basis": "4767审查及 translation/glossary_official.tsv 对照",
+      "notes": "外部 Fandom 中文暴雪鹰为已发现错配，详见 reports/roster_seals_v1.md；勿据误匹配覆盖。"
+    },
+    {
+      "source": "パペットマン",
+      "translations": [
+        "木偶人"
+      ],
+      "category": "怪物",
+      "status": "项目统一",
+      "basis": "4767审查及 translation/glossary_official.tsv 对照",
+      "notes": "怪物名册和配合对白统一为木偶人；参考旧词表及社区转录。",
+      "disallowed_variants": [
+        "提线木偶人"
+      ]
+    },
+    {
+      "source": "マペットマン",
+      "translations": [
+        "提线木偶人"
+      ],
+      "category": "怪物",
+      "status": "项目统一",
+      "basis": "4787 怪物名册与 4767 配合对白；旧表英文 Puppet player",
+      "notes": "与パペットマン为两个怪物，项目用提线木偶人与木偶人区分。"
+    },
+    {
+      "source": "トロール",
+      "translations": [
+        "大食人魔"
+      ],
+      "category": "怪物",
+      "status": "项目审查定稿",
+      "basis": "4767审查及 translation/glossary_official.tsv 对照",
+      "notes": "8c:0600 明确区分食人魔（トロル，分家）与大食人魔（トロール，本家）。本规则用于该对白中的家系；图鉴名「ボストロール」仍为食人魔头目。"
+    },
+    {
+      "source": "大きめんどうし",
+      "translations": [
+        "大鬼面道士"
+      ],
+      "category": "怪物",
+      "status": "项目审查定稿",
+      "basis": "4767审查及 translation/glossary_official.tsv 对照",
+      "notes": "图鉴 80:0205 与战斗提示 82:0348 一致，也延续 80:0100「きめんどうし」的命名。外部词表仅提供英文 Great caregiver。"
+    },
+    {
+      "source": "安眠所",
+      "translations": [
+        "安眠所"
+      ],
+      "category": "地点",
+      "status": "项目暂定",
+      "basis": "项目关键术语.tsv；共享文本 7b:0030、7b:0031",
+      "notes": "旧项目关键术语表已有“安眠所”；地名映射含牧舍安眠所·1层和·2层。项目用法，非官方来源。"
+    },
+    {
+      "source": "ポッタルランド",
+      "translations": [
+        "波塔鲁之地"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "项目关键术语.tsv；translation/glossary_official.tsv；共享文本 83:0171",
+      "notes": "旧表均标为项目暂定，并非已核实官方译名；与波塔鲁族的词根统一。"
+    },
+    {
+      "source": "不思議のダンジョン",
+      "translations": [
+        "不可思议的迷宫"
+      ],
+      "category": "系统与地名",
+      "status": "项目审查定稿",
+      "basis": "共享文本 83:0272；字幕内部术语表“不思議のダンジョンマスター”",
+      "notes": "标题图片译文与字幕称号均作“不可思议的迷宫”；主文本及部分系统用“不可思议迷宫”，建议统一补“的”。项目定稿，不宣称官方。需编辑构建源并检查宽度。"
+    },
+    {
+      "source": "不思議のパンの実",
+      "translations": [
+        "不可思议的面包果实"
+      ],
+      "category": "重要物品",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0362、0366、0367；全部术语及来源状态.tsv",
+      "notes": "旧表日文有条目但无中文、来源状态 not-found；为本项目当前译法，不代表官方。"
+    },
+    {
+      "source": "兵士の剣",
+      "translations": [
+        "士兵的剑"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0411；全部术语及来源状态.tsv",
+      "notes": "旧表给出“士兵的剑”，来源为 Dragon Quest Wiki 社区条目；旧表 verified 不等于已核实官方简体译名。"
+    },
+    {
+      "source": "やくそう",
+      "translations": [
+        "药草"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0327；全部术语及来源状态.tsv",
+      "notes": "旧表给出“药草”，来源为 Dragon Quest Wiki 社区条目；不据此宣称官方简体译名。"
+    },
+    {
+      "source": "テンション",
+      "translations": [
+        "斗志"
+      ],
+      "category": "战斗系统",
+      "status": "项目暂定",
+      "basis": "4787 的斗志菜单标签及四阶段说明、4767 战斗反馈和教程",
+      "notes": "状态、数值和明确的战斗技巧用斗志；ためる可译积蓄斗志，描述动作时可按语境说蓄力。闲聊中只表示来劲或兴奋时，随角色口吻处理。旧表有日文无中文。"
+    },
+    {
+      "source": "ポッタル",
+      "translations": [
+        "波塔鲁"
+      ],
+      "category": "族名和地名词根",
+      "status": "项目暂定",
+      "basis": "ポッタル族、ポッタルランド现有项目术语；共享文本 83:0455",
+      "notes": "在族群或地名缩称中与“波塔鲁族”“波塔鲁之地”统一；复合词应优先按完整词条判断，不以短词规则机械替换。旧字幕术语表的波塔尔族为已登记旧异译。"
+    },
+    {
+      "source": "倉庫のカギ",
+      "translations": [
+        "仓库钥匙"
+      ],
+      "category": "重要物品",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0572、0573；全部术语及来源状态.tsv",
+      "notes": "旧表有日文但无中文，来源状态 not-found；现为项目译法，不代表官方。"
+    },
+    {
+      "source": "保存の壷",
+      "translations": [
+        "保存之壶"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0664；translation/items_draft.json",
+      "notes": "现有道具表使用保存之壶；本条说明它能装非壶物品。未核实本作官方简体译名。"
+    },
+    {
+      "source": "モリー",
+      "translations": [
+        "莫力"
+      ],
+      "category": "人名",
+      "status": "用户指定官方名称，来源待独立核证",
+      "basis": "用户提供官方中文名称，具体作品及出处尚待核证",
+      "notes": "按用户指示统一使用莫力；此前项目译名为莫利。",
+      "disallowed_variants": [
+        "莫利"
+      ]
+    },
+    {
+      "source": "アイアンアント",
+      "translations": [
+        "铁蚁"
+      ],
+      "category": "怪物",
+      "status": "项目暂定",
+      "basis": "全部术语及来源状态.tsv；共享文本 83:0783",
+      "notes": "旧表中文铁蚁来自 Dragon Quest Wiki 社区条目，verified 并不证明官方简体。"
+    },
+    {
+      "source": "かべこわし",
+      "translations": [
+        "破坏墙壁"
+      ],
+      "category": "怪物能力",
+      "status": "项目审查定稿",
+      "basis": "共享文本 83:0784",
+      "notes": "道具／技能表 ee:0095 正式显示“破坏墙壁”，与 83:0784 说明一致。"
+    },
+    {
+      "source": "旅のトビラ",
+      "translations": [
+        "旅之门"
+      ],
+      "category": "设施",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0818；旧术语表对照",
+      "notes": "本段当前用“旅之门”；与其他表及设施图片应统一，未确认官方中文。"
+    },
+    {
+      "source": "旅の石版",
+      "translations": [
+        "旅之石板"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0819；全部术语及来源状态.tsv",
+      "notes": "旧表有日文无中文（not-found）；项目现译旅之石板。"
+    },
+    {
+      "source": "ダンジョンじいさん",
+      "translations": [
+        "迷宫老人"
+      ],
+      "category": "角色称呼",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0820；全部术语及来源状态.tsv",
+      "notes": "旧表有日文但无中文；与人物图鉴、其他对话核对，非官方译名。"
+    },
+    {
+      "source": "ガーゴイル",
+      "translations": [
+        "石像鬼"
+      ],
+      "category": "怪物",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0855；全部术语及来源状态.tsv",
+      "notes": "旧表中文来自 Dragon Quest Wiki 社区条目；不据此宣称官方简体。"
+    },
+    {
+      "source": "水のこころ",
+      "translations": [
+        "水之心"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0989；全部术语及来源状态.tsv",
+      "notes": "旧表有日文无中文，状态 not-found；与合体命令关联，项目现译，非官方依据。"
+    },
+    {
+      "source": "植物のこころ",
+      "translations": [
+        "植物之心"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0989；全部术语及来源状态.tsv",
+      "notes": "旧表有日文无中文，状态 no-fandom-kanji-match；项目现译，非官方依据。"
+    },
+    {
+      "source": "スカイフロッグ",
+      "translations": [
+        "天空蛙"
+      ],
+      "category": "怪物",
+      "status": "项目暂定",
+      "basis": "共享文本 83:1022；全部术语及来源状态.tsv",
+      "notes": "旧表仅有英文 Floating bloater，未有中文；项目现译需与图鉴核对，不声称官方。"
+    },
+    {
+      "source": "ぐんたいガニ",
+      "translations": [
+        "军队蟹"
+      ],
+      "category": "怪物",
+      "status": "项目暂定",
+      "basis": "共享文本 83:1022；全部术语及来源状态.tsv",
+      "notes": "旧表为军队蟹，来源 Dragon Quest Wiki 社区条目；不据此认定官方简体。"
+    },
+    {
+      "source": "ゾンビのこころ",
+      "translations": [
+        "僵尸之心"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:1133；全部术语及来源状态.tsv",
+      "notes": "旧表有日文无中文（not-found），项目当前译名；需检查道具图标与名称。"
+    },
+    {
+      "source": "鳥のこころ",
+      "translations": [
+        "鸟之心"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:1136；全部术语及来源状态.tsv",
+      "notes": "旧表有日文无中文（not-found），项目当前译名；需检查道具图标与名称。"
+    },
+    {
+      "source": "マヒのたね",
+      "translations": [
+        "麻痹种子"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:1082、1141；现有道具译文",
+      "notes": "现有剧情译名；应与道具表和商店界面核对，非官方译名证据。"
+    },
+    {
+      "source": "つかまる",
+      "translations": [
+        "抓附"
+      ],
+      "category": "怪物能力",
+      "status": "项目审查定稿",
+      "basis": "共享文本 83:1137、1138",
+      "notes": "菜单 e6:0019“［抓附系］”，道具／技能表 ea:0026“合体状态「抓附」”，与 83:1137／1138 一致；仅限定该能力义项。"
+    },
+    {
+      "source": "モンスターハウス",
+      "translations": [
+        "怪物屋"
+      ],
+      "category": "迷宫机制",
+      "status": "项目审查定稿",
+      "basis": "共享文本 83:1197、1262；既有术语对照",
+      "notes": "菜单 f3:0015 实际译名为“怪物屋”，与主文本一致；这是固定机制名，不因一般叙述使用“魔物”而强制改成魔物屋。"
+    },
+    {
+      "source": "ドラゴンのこころ",
+      "translations": [
+        "龙之心"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:1365、1366；全部术语及来源状态.tsv",
+      "notes": "旧表仅日文无中文（no-fandom-kanji-match）；同水之心、鸟之心的命名模式，需核对道具界面。"
+    },
+    {
+      "source": "配合所",
+      "translations": [
+        "配合所"
+      ],
+      "category": "设施",
+      "status": "项目暂定",
+      "basis": "项目关键术语.tsv；共享文本 83:1342",
+      "notes": "旧项目词表与牧舍·配合所复合地名均一致；项目用语，非官方来源。"
+    },
+    {
+      "source": "仲間の魔物",
+      "translations": [
+        "伙伴魔物"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "translation/part21_full_draft.json 系统说明；battle_messages_draft.json",
+      "notes": "伙伴系统中与「仲間モンスター」指同一类伙伴，按原文用词区分。普通叙事中的所属关系可按句意展开。",
+      "disallowed_variants": [
+        "伙伴怪物",
+        "同伴魔物",
+        "魔物伙伴",
+        "伙伴的魔物"
+      ]
+    },
+    {
+      "source": "乗る",
+      "category": "合体系统",
+      "basis": "menu_settings_draft.json；part21_full_draft.json",
+      "translations": [
+        "骑乘"
+      ],
+      "status": "项目审查定稿",
+      "notes": "杨格斯骑在魔物身上。菜单 f3:0161 与合体状态 ea:0024 已一致。"
+    },
+    {
+      "source": "乗せる",
+      "category": "合体系统",
+      "basis": "menu_settings_draft.json；part21_full_draft.json",
+      "translations": [
+        "头顶"
+      ],
+      "status": "项目审查定稿",
+      "notes": "魔物坐在杨格斯头上，玩法说明 eb:0023 明确方向。槽 4787 的合体状态 ea:0023、槽 4788 的菜单 f3:0163 和图鉴分类 e6:0020 均使用“头顶”。"
+    },
+    {
+      "source": "キングマーマン",
+      "translations": [
+        "人鱼王"
+      ],
+      "category": "怪物",
+      "status": "项目审查定稿",
+      "basis": "translation/part21_full_draft.json；translation/glossary_official.tsv",
+      "notes": "80:0258 的个体名；8c:2598 和 8c:2606 的配合公式相同，证明「マーマンの王様」同指人鱼王。一般族称「マーマン」仍为半鱼人。外部依据为社区译名。"
+    },
+    {
+      "source": "グレイトマーマン",
+      "translations": [
+        "大师人鱼怪"
+      ],
+      "category": "怪物",
+      "status": "项目审查定稿",
+      "basis": "translation/part21_full_draft.json；translation/glossary_official.tsv",
+      "notes": "80:0259 的个体名；8c:1890 和 8c:1902 的配合公式相同，证明「グレイトなマーマン」同指大师人鱼怪。外部依据为社区译名。"
+    },
+    {
+      "source": "銘",
+      "category": "系统机制",
+      "basis": "4746 雕刻家对话与 7c 说明；复活之铭为既定机制名",
+      "translations": [
+        "铭文"
+      ],
+      "status": "项目审查定稿",
+      "notes": "装备刻字、出售提示和雕刻服务说明统一用“铭文”。完整机制专名“復活の銘”固定为“复活之铭”。根据共享文本 7b:0039、7b:0040、7c:0040 和 4746 雕刻对话作项目编辑判断。"
+    },
+    {
+      "source": "魔物",
+      "translations": [
+        "魔物"
+      ],
+      "category": "生物类别",
+      "status": "项目审查定稿",
+      "basis": "slot-4772.json 83:0516；part21_full_draft.json 79:0002、eb:0017；slot-4772.json 7c:0010",
+      "notes": "保留原文用词。与「モンスター」在本作的指称范围重叠，原文并未建立两种生物分类。完整名称按对应条目处理。"
+    },
+    {
+      "source": "モンスター",
+      "translations": [
+        "怪物"
+      ],
+      "category": "生物类别",
+      "status": "项目审查定稿",
+      "basis": "slot-4772.json 83:0516；part21_full_draft.json 79:0002、eb:0017；slot-4772.json 7c:0010",
+      "notes": "保留原文用词。与「魔物」在本作的指称范围重叠，原文并未建立两种生物分类。完整名称按对应条目处理。"
+    },
+    {
+      "source": "仲間のモンスター",
+      "translations": [
+        "伙伴怪物"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "battle_messages_draft.json 82:0484；slot-4745.json 83:0121",
+      "notes": "与「仲間モンスター」同译伙伴怪物。",
+      "disallowed_variants": [
+        "伙伴魔物",
+        "同伴魔物",
+        "魔物伙伴",
+        "伙伴的魔物"
+      ]
+    },
+    {
+      "source": "ハウス",
+      "translations": [
+        "小屋"
+      ],
+      "category": "地点名称后缀",
+      "status": "项目审查定稿",
+      "basis": "原版 403000000000 动态前缀；4742 83:0506／1053／1667，4746 83:0421／0430，4753 83:0363",
+      "notes": "在这些地点相关记录中作为 403000000000 动态前缀之后的屋名后缀。保留前缀变量，其他复合名称另按完整词条处理。"
+    },
+    {
+      "source": "タホ",
+      "translations": [
+        "塔霍"
+      ],
+      "category": "怪物名词根",
+      "status": "项目审查定稿",
+      "basis": "part21_full_draft.json 80:0266；battle_messages_draft.json 8c:1746／3152",
+      "notes": "图鉴「塔霍多拉奇」使用该词根。对白 8c:3152 直接问它是什么意思，因此相关笑话保留音译。",
+      "disallowed_variants": [
+        "头巾"
+      ]
+    },
+    {
+      "source": "マヒ",
+      "translations": [
+        "麻痹"
+      ],
+      "category": "异常状态",
+      "status": "项目审查定稿",
+      "basis": "战斗对白 8c:2152／2210／2222；part21_full_draft.json 状态与道具表",
+      "notes": "简体写作「麻痹」，针和种子等复合名称沿用完整词条。",
+      "variant_replacements": {
+        "麻痺": "麻痹"
+      }
+    },
+    {
+      "source": "カンダタ様",
+      "translations": [
+        "犍陀多大人"
+      ],
+      "category": "人物敬称",
+      "status": "项目审查定稿",
+      "basis": "slot-4744.json 83:0230／0269／0280；基础名沿用カンダタ既定译法",
+      "notes": "用于村民、波比等人物称呼犍陀多时的敬称，完整称号按各自原文处理。沿用本项目「勇者大人」等敬称形式。",
+      "disallowed_variants": [
+        "犍陀多大王"
+      ]
+    },
+    {
+      "source": "ポポー日",
+      "translations": [
+        "波波—日"
+      ],
+      "category": "虚构日期",
+      "status": "项目审查定稿",
+      "basis": "slot-4753.json 83:0487，与公告和相邻日记的ポポ日／ポポポ日对照",
+      "notes": "保留长音带来的日期区别。",
+      "disallowed_variants": [
+        "波普日"
+      ]
+    },
+    {
+      "source": "早食い大会",
+      "translations": [
+        "吃得快大赛"
+      ],
+      "category": "活动名称",
+      "status": "项目审查定稿",
+      "basis": "4755 83:0099、4766 83:0103 等构建主文本告示",
+      "notes": "比赛看谁吃得快。保留告示的夺冠祝贺及村长署名。",
+      "disallowed_variants": [
+        "速食比赛",
+        "吃饭速度比赛"
+      ]
+    },
+    {
+      "source": "もっと不思議のダンジョン",
+      "translations": [
+        "更加不可思议的迷宫"
+      ],
+      "category": "迷宫名称",
+      "status": "项目审查定稿",
+      "basis": "菜单 f3:0011；4742 83:1534；4781 83:0153",
+      "notes": "菜单与对白中的同名迷宫用同一译法。",
+      "disallowed_variants": [
+        "更深处的不可思议迷宫",
+        "更深不思议迷宫",
+        "更不可思议的迷宫"
+      ]
+    },
+    {
+      "source": "モンスター・バトルロード",
+      "translations": [
+        "怪物斗技大会"
+      ],
+      "category": "活动名称",
+      "status": "项目审查定稿",
+      "basis": "4745 83:0210／0211／0217／0219",
+      "notes": "全称随原文采用「怪物」，简称「バトルロード」沿用「斗技大会」。",
+      "disallowed_variants": [
+        "魔物斗技大会"
+      ]
+    },
+    {
+      "source": "モンスターのこころ",
+      "translations": [
+        "怪物之心"
+      ],
+      "category": "道具类别",
+      "status": "项目审查定稿",
+      "basis": "4787 eb:0021；4744 83:0105",
+      "notes": "玩法说明采用怪物之心，莫利对白沿用同一名称。各具体名称按道具表。",
+      "disallowed_variants": [
+        "魔物之心"
+      ]
+    },
+    {
+      "source": "未識別",
+      "translations": [
+        "未鉴定"
+      ],
+      "category": "道具状态",
+      "status": "项目统一",
+      "basis": "4788 设置项、4787 道具帮助与伊恩帕斯之壶效果",
+      "notes": "道具未知真名的状态统一为未鉴定。",
+      "disallowed_variants": [
+        "未识别"
+      ]
+    },
+    {
+      "source": "たびの扉",
+      "translations": [
+        "旅之门"
+      ],
+      "category": "设施",
+      "status": "项目统一",
+      "basis": "4788 菜单标签与 4787 游戏帮助对照",
+      "disallowed_variants": [
+        "旅途之门"
+      ]
+    },
+    {
+      "source": "たびのせきばん",
+      "translations": [
+        "旅之石板"
+      ],
+      "category": "道具",
+      "status": "项目统一",
+      "basis": "4788 菜单标签与 4787 游戏帮助对照",
+      "disallowed_variants": [
+        "旅途石板"
+      ]
+    },
+    {
+      "source": "めいをほる",
+      "translations": [
+        "刻铭文"
+      ],
+      "category": "菜单指令",
+      "status": "项目统一",
+      "basis": "4788 菜单标签与 4787 游戏帮助对照",
+      "disallowed_variants": [
+        "刻名字"
+      ]
+    },
+    {
+      "source": "さくせん",
+      "translations": [
+        "战术",
+        "作战"
+      ],
+      "category": "菜单",
+      "status": "项目统一",
+      "basis": "4788 菜单与 4787 重要道具说明及剧情对白对照",
+      "notes": "菜单标签用战术；剧情中按语境用作战、计划等。带引号的菜单名称另有检查规则。"
+    },
+    {
+      "source": "『さくせん』",
+      "translations": [
+        "战术"
+      ],
+      "category": "菜单",
+      "status": "项目统一",
+      "basis": "4788 战术菜单标签",
+      "disallowed_variants": [
+        "作战"
+      ]
+    },
+    {
+      "source": "「さくせん」",
+      "translations": [
+        "战术"
+      ],
+      "category": "菜单",
+      "status": "项目统一",
+      "basis": "4788 战术菜单标签",
+      "disallowed_variants": [
+        "作战"
+      ]
+    },
+    {
+      "source": "聖なる宝",
+      "translations": [
+        "圣宝"
+      ],
+      "category": "剧情道具",
+      "status": "项目统一",
+      "basis": "4788 菜单与 4787 重要道具说明及剧情对白对照",
+      "disallowed_variants": [
+        "神圣宝物"
+      ],
+      "notes": "82:0117、0125 与道具说明均采用“圣宝”；剧情指集齐三件后开启通路。"
+    },
+    {
+      "source": "からぶり状態",
+      "translations": [
+        "打空状态"
+      ],
+      "category": "战斗状态",
+      "status": "项目统一",
+      "basis": "4787 状态名称、道具与能力说明",
+      "disallowed_variants": [
+        "落空状态"
+      ]
+    },
+    {
+      "source": "めつぶし状態",
+      "translations": [
+        "目盲状态"
+      ],
+      "category": "战斗状态",
+      "status": "项目统一",
+      "basis": "4787 状态名称、道具与能力说明",
+      "disallowed_variants": [
+        "失明状态"
+      ]
+    },
+    {
+      "source": "魔法の石",
+      "category": "道具",
+      "translations": [
+        "魔法之石"
+      ],
+      "status": "项目统一",
+      "basis": "道具栏、剧情和战斗提示对照",
+      "disallowed_variants": [
+        "魔法石"
+      ]
+    },
+    {
+      "source": "マヌーサの杖",
+      "category": "道具",
+      "translations": [
+        "玛努萨之杖"
+      ],
+      "status": "项目统一",
+      "basis": "道具栏、剧情和战斗提示对照",
+      "disallowed_variants": [
+        "马努撒之杖"
+      ]
+    },
+    {
+      "source": "大宮殿のカギ",
+      "category": "道具",
+      "translations": [
+        "大宫殿钥匙"
+      ],
+      "status": "项目统一",
+      "basis": "道具栏、剧情和战斗提示对照",
+      "disallowed_variants": [
+        "大宫殿的钥匙"
+      ]
+    },
+    {
+      "source": "つるはし",
+      "category": "道具",
+      "translations": [
+        "铁镐"
+      ],
+      "status": "项目统一",
+      "basis": "道具栏、剧情和战斗提示对照",
+      "disallowed_variants": [
+        "锄头"
+      ]
+    },
+    {
+      "source": "黄金のつるはし",
+      "category": "道具",
+      "translations": [
+        "黄金镐"
+      ],
+      "status": "项目统一",
+      "basis": "道具栏、剧情和战斗提示对照",
+      "disallowed_variants": [
+        "黄金铁镐",
+        "黄金锄头"
+      ]
+    },
+    {
+      "source": "カンダタのオーブ",
+      "category": "道具",
+      "translations": [
+        "犍陀多的宝珠"
+      ],
+      "status": "项目统一",
+      "basis": "道具栏、剧情和战斗提示对照",
+      "disallowed_variants": [
+        "犍陀多宝珠"
+      ]
+    },
+    {
+      "source": "ぬれた巻物",
+      "category": "道具",
+      "translations": [
+        "浸湿的卷轴"
+      ],
+      "status": "项目统一",
+      "basis": "道具栏、剧情和战斗提示对照",
+      "disallowed_variants": [
+        "淋湿的卷轴"
+      ]
+    },
+    {
+      "source": "賢者の石",
+      "translations": [
+        "贤者之石"
+      ],
+      "category": "道具",
+      "status": "项目统一",
+      "basis": "物品表 4787 06:0003 和金库奖励 4742 83:1949",
+      "notes": "现行道具名与所有构建源中的同词片段一致。外部术语表已有日文记录，中文栏为空。"
+    },
+    {
+      "source": "値切りのお守り",
+      "translations": [
+        "砍价护符"
+      ],
+      "category": "道具",
+      "status": "项目统一",
+      "basis": "物品表 4787 03:0008 和金库奖励 4742 83:1954",
+      "notes": "现行道具名与所有构建源中的同词片段一致。外部术语表已有日文记录，中文栏为空。"
+    },
+    {
+      "source": "正義のそろばん",
+      "translations": [
+        "正义算盘"
+      ],
+      "category": "道具",
+      "status": "项目统一",
+      "basis": "物品表 4787 00:0016 和金库奖励 4742 83:1955",
+      "notes": "现行道具名与所有构建源中的同词片段一致。外部术语表已有日文记录，中文栏为空。"
+    },
+    {
+      "source": "くさった死体",
+      "translations": [
+        "腐烂尸体"
+      ],
+      "category": "怪物名称",
+      "status": "DQM4图鉴",
+      "basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/walking-corpse/",
+      "disallowed_variants": [
+        "食尸鬼"
+      ],
+      "notes": "DQM4与DQM3均列为腐烂尸体，与グール（食尸鬼）是不同怪物。"
+    },
+    {
+      "source": "メルもん",
+      "translations": [
+        "梅尔蒙"
+      ],
+      "category": "怪物名称",
+      "status": "项目统一",
+      "basis": "4787 7e:0217 为名字，区别于 80:0200 的怪物种族名",
+      "disallowed_variants": [
+        "小法师"
+      ]
+    },
+    {
+      "source": "マリー",
+      "translations": [
+        "玛丽"
+      ],
+      "category": "角色名",
+      "status": "项目统一",
+      "basis": "4787 80:0046、7d:0046、7e:0046",
+      "notes": "外部术语表无同文条目。区分 マリー 和 メアリー 两个名称条目。"
+    },
+    {
+      "source": "メアリー",
+      "translations": [
+        "梅娅丽"
+      ],
+      "category": "角色名",
+      "status": "项目统一",
+      "basis": "4787 7e:0145",
+      "notes": "外部术语表无同文条目。区分 マリー 和 メアリー 两个名称条目。",
+      "disallowed_variants": [
+        "玛丽"
+      ]
+    },
+    {
+      "source": "マージリンリン",
+      "translations": [
+        "法师铃铃"
+      ],
+      "category": "怪物名",
+      "status": "项目统一",
+      "basis": "图鉴与伙伴配合提示",
+      "disallowed_variants": [
+        "玛吉琳琳"
+      ]
+    },
+    {
+      "source": "まーじりんりん",
+      "translations": [
+        "法师铃铃"
+      ],
+      "category": "怪物名",
+      "status": "项目统一",
+      "basis": "图鉴与伙伴配合提示",
+      "disallowed_variants": [
+        "玛吉琳琳"
+      ]
+    },
+    {
+      "source": "ミルドラース",
+      "translations": [
+        "米尔德拉斯"
+      ],
+      "category": "怪物",
+      "status": "DQM3图鉴；DQM4列表无对应中文",
+      "basis": "https://wiki.biligame.com/dqm3/米尔德拉斯",
+      "notes": "DQM3图鉴编号514与日文数据库匹配；用户提供的DQM4列表未收录该日文中文条目。",
+      "disallowed_variants": [
+        "米尔多拉斯"
+      ]
+    },
+    {
+      "source": "木の階段",
+      "translations": [
+        "木楼梯"
+      ],
+      "category": "迷宫",
+      "status": "项目暂定",
+      "basis": "战斗对白4767，8c:1910、8c:1914、8c:2790、8c:2798、8c:3110、8c:3114",
+      "notes": "植物系、兽系和鸟系伙伴对白均提到寻找木楼梯。原文提到隐藏时写「隐藏的木楼梯」。",
+      "disallowed_variants": [
+        "木之楼梯"
+      ]
+    },
+    {
+      "source": "クリスタルの階段",
+      "translations": [
+        "水晶楼梯"
+      ],
+      "category": "迷宫",
+      "status": "项目暂定",
+      "basis": "战斗对白4767，8c:2230、8c:2238、8c:3254、8c:3258、8c:3558、8c:3566",
+      "notes": "恶魔系、龙系和僵尸系伙伴对白均提到可寻找水晶楼梯。原文提到隐藏时写「隐藏的水晶楼梯」。"
+    },
+    {
+      "source": "プチコロ",
+      "translations": [
+        "迷你族、小个子族"
+      ],
+      "category": "怪物族系",
+      "status": "项目暂定",
+      "basis": "4787 技能说明 ef:0049、4767 伙伴对白 8c:2614、8c:2622及图鉴名称",
+      "notes": "指迷你英雄、小英雄等两组名称分别以迷你、小开头的怪物。米纳迪恩对白另说明，小战士和迷你战士不计入增伤。",
+      "disallowed_variants": [
+        "普奇可罗"
+      ]
+    },
+    {
+      "source": "鉄の階段",
+      "translations": [
+        "铁楼梯"
+      ],
+      "category": "迷宫",
+      "status": "项目暂定",
+      "basis": "战斗对白4767，8c:2998、8c:3006及水系伙伴同类提示",
+      "notes": "用于水系魔物能够找到的迷宫铁楼梯。原文提到隐藏时写「隐藏的铁楼梯」。"
+    },
+    {
+      "source": "装備はずしのワナ",
+      "translations": [
+        "卸除装备陷阱"
+      ],
+      "category": "陷阱",
+      "status": "项目暂定",
+      "basis": "战斗对白4767，8c:3010、8c:3018及陷阱表",
+      "notes": "沿用陷阱表现行名称。伙伴对白说明受诅咒的武器或盾牌也能被卸下。"
+    },
+    {
+      "source": "冒険の書",
+      "translations": [
+        "冒险之书"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "4767 系统提示、4788 菜单及既有术语表对照",
+      "notes": "指游戏内存档槽对应的冒险之书。"
+    },
+    {
+      "source": "メモリーカード",
+      "translations": [
+        "记忆卡"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "4767 系统提示、4788 菜单及既有术语表对照",
+      "notes": "有 PS2 后缀时，保留后缀并紧跟记忆卡。"
+    },
+    {
+      "source": "すてる",
+      "translations": [
+        "丢弃"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "4767 系统提示、4788 菜单及既有术语表对照",
+      "notes": "作为道具操作指令或对应确认提示时，沿用菜单译名。"
+    },
+    {
+      "source": "おなかの最大値",
+      "translations": [
+        "饱腹度上限"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "战斗消息 81:0103–0104、槽 4787 道具说明及 HUD 标签对照",
+      "notes": "正文属性采用“饱腹度上限”；HUD 的「おなか」是短标签，作“饱腹”。",
+      "disallowed_variants": [
+        "饱腹度最大值"
+      ]
+    },
+    {
+      "source": "みかわしきゃく",
+      "translations": [
+        "闪避步法"
+      ],
+      "category": "技能",
+      "status": "项目审查定稿",
+      "basis": "4787 技能表 ee:0063 和战斗状态提示 81:0203"
+    },
+    {
+      "source": "デロデロ　カイダーン",
+      "translations": [
+        "黏糊糊　阶梯—"
+      ],
+      "category": "剧情咒语",
+      "status": "项目审查定稿",
+      "basis": "共享场景 4757 槽 83:0094 和剧情战斗 82:0086"
+    },
+    {
+      "source": "ためる",
+      "translations": [
+        "蓄力"
+      ],
+      "category": "菜单指令",
+      "status": "项目审查定稿",
+      "basis": "槽 4788 主菜单及槽 4767 教学提示",
+      "notes": "指主菜单命令时使用“蓄力”。描述提升斗志的动作时，可说“积蓄斗志”。"
+    },
+    {
+      "source": "満腹度",
+      "translations": [
+        "饱腹度"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "槽 4788 状态和槽 4787 说明；HUD 缩写为“饱腹”"
+    },
+    {
+      "source": "ロトの剣",
+      "translations": [
+        "洛特之剑"
+      ],
+      "category": "装备",
+      "status": "项目审查定稿",
+      "basis": "槽4787装备名及外部术语表对照",
+      "notes": "外部旧表仅列日文，无中文。与同源洛特系列名称统一。"
+    },
+    {
+      "source": "ロトの盾",
+      "translations": [
+        "洛特之盾"
+      ],
+      "category": "装备",
+      "status": "项目审查定稿",
+      "basis": "槽4787装备名及外部术语表对照",
+      "notes": "外部旧表仅列日文，无中文。与同源洛特系列名称统一。",
+      "disallowed_variants": [
+        "罗德之盾"
+      ]
+    },
+    {
+      "source": "ミズスマシ",
+      "translations": [
+        "豉甲"
+      ],
+      "category": "未鉴定道具名称",
+      "status": "项目审查定稿",
+      "basis": "槽4787未鉴定道具名称日文对照",
+      "notes": "本条限定自然物名称语境。"
+    },
+    {
+      "source": "アメンボ",
+      "translations": [
+        "水黾"
+      ],
+      "category": "未鉴定道具名称",
+      "status": "项目审查定稿",
+      "basis": "槽4787未鉴定道具名称日文对照",
+      "notes": "本条限定自然物名称语境。"
+    },
+    {
+      "source": "タイコウチ",
+      "translations": [
+        "水螳螂"
+      ],
+      "category": "未鉴定道具名称",
+      "status": "项目审查定稿",
+      "basis": "槽4787未鉴定道具名称日文对照",
+      "notes": "本条限定自然物名称语境。"
+    },
+    {
+      "source": "カツラ",
+      "translations": [
+        "连香树"
+      ],
+      "category": "未鉴定道具名称",
+      "status": "项目审查定稿",
+      "basis": "槽4787未鉴定道具名称日文对照",
+      "notes": "本条限定自然物名称语境。"
+    },
+    {
+      "source": "エノキ",
+      "translations": [
+        "朴树"
+      ],
+      "category": "未鉴定道具名称",
+      "status": "项目审查定稿",
+      "basis": "槽4787未鉴定道具名称日文对照",
+      "notes": "本条限定自然物名称语境。"
+    },
+    {
+      "source": "魔道の宝物庫",
+      "translations": [
+        "魔导宝物库"
+      ],
+      "category": "迷宫",
+      "status": "项目审查定稿",
+      "basis": "4788 曲目、4768 调试文本及图鉴地名对照",
+      "notes": "与「魔導の宝物庫」同指一处迷宫。"
+    },
+    {
+      "source": "シドー",
+      "translations": [
+        "席德"
+      ],
+      "category": "怪物",
+      "status": "项目审查定稿",
+      "basis": "槽4787怪物名称及外部术语表",
+      "notes": "怪物席德沿用已有外部表中文；魔石名称为项目译名。"
+    },
+    {
+      "source": "シドーの魔石",
+      "translations": [
+        "席德魔石"
+      ],
+      "category": "道具",
+      "status": "项目审查定稿",
+      "basis": "槽4787怪物名称及外部术语表",
+      "notes": "怪物席德沿用已有外部表中文；魔石名称为项目译名。"
+    },
+    {
+      "source": "バズズ",
+      "translations": [
+        "帕祖祖"
+      ],
+      "category": "怪物",
+      "status": "项目审查定稿",
+      "basis": "DQTACT 玩家维护中文图鉴 No.716，日文与中文同页列示；既有外部术语表",
+      "notes": "玩家图鉴使用“帕祖祖”，页面不证明为官方译名或能代表使用频率。来源 https://wiki.biligame.com/dqtact/Characters/number716"
+    },
+    {
+      "source": "グランバズズ",
+      "translations": [
+        "大帕祖祖"
+      ],
+      "category": "怪物",
+      "status": "项目暂定",
+      "basis": "槽4787怪物名与外部术语表",
+      "notes": "同词根バズズ有玩家图鉴译名“帕祖祖”；大帕祖祖为本项目按系列统一的暂定译名，尚未找到该名称的中文独立来源。"
+    },
+    {
+      "source": "デスニャーゴ",
+      "translations": [
+        "亡灵咪"
+      ],
+      "category": "怪物",
+      "status": "玩家图鉴参考",
+      "basis": "https://wiki.biligame.com/dqtact/Characters/number772",
+      "notes": "项目初版死亡喵列在手动未有中文来源的名称表；用户认可图鉴覆盖纯项目原创译名。",
+      "disallowed_variants": [
+        "死亡喵"
+      ]
+    },
+    {
+      "source": "ファーラット",
+      "translations": [
+        "毛毛鼠"
+      ],
+      "category": "怪物",
+      "status": "DQM4图鉴",
+      "basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/feralball/",
+      "notes": "用户提供的DQM4列表页面同时列出日文ファーラット与中文毛毛鼠；DQM3编号213也对应毛毛鼠。",
+      "disallowed_variants": [
+        "野性鼠",
+        "绿毛三眼鼠"
+      ]
+    },
+    {
+      "source": "モコモコじゅう",
+      "translations": [
+        "蓬毛兽"
+      ],
+      "category": "怪物",
+      "status": "DQM3图鉴；DQM4列表无对应中文",
+      "basis": "https://wiki.biligame.com/dqm3/蓬毛兽",
+      "notes": "DQM3图鉴编号238与日文数据库匹配；用户提供的DQM4列表未收录该日文中文条目。",
+      "disallowed_variants": [
+        "茸茸兽"
+      ]
+    },
+    {
+      "source": "ベロニャーゴ",
+      "translations": [
+        "条纹咪"
+      ],
+      "category": "怪物",
+      "status": "玩家图鉴参考",
+      "basis": "https://wiki.biligame.com/dqtact/Characters/number521",
+      "notes": "项目原手动译名，既有术语资料未登记中文；依用户规则采用图鉴。",
+      "disallowed_variants": [
+        "舔舔喵"
+      ]
+    },
+    {
+      "source": "いたずらもぐら",
+      "translations": [
+        "捣蛋鼹鼠"
+      ],
+      "category": "怪物",
+      "status": "DQM4图鉴",
+      "basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/mischievous-mole/",
+      "notes": "用户提供的DQM4图鉴日文名称与中文名称直接对应。",
+      "disallowed_variants": [
+        "淘气鼹鼠"
+      ]
+    },
+    {
+      "source": "さまようよろい",
+      "translations": [
+        "彷徨甲胄"
+      ],
+      "category": "怪物",
+      "status": "DQM4图鉴",
+      "basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/restless-armour/",
+      "notes": "用户提供的DQM4图鉴日文名称与中文名称直接对应。",
+      "disallowed_variants": [
+        "彷徨甲冑"
+      ]
+    },
+    {
+      "source": "オニオーン",
+      "translations": [
+        "鬼洋葱"
+      ],
+      "category": "怪物",
+      "status": "DQM4图鉴",
+      "basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/ornery-onion/",
+      "notes": "用户提供的DQM4图鉴日文名称与中文名称直接对应。",
+      "disallowed_variants": [
+        "洋葱人"
+      ]
+    },
+    {
+      "source": "ベビーサタン",
+      "translations": [
+        "撒旦宝宝"
+      ],
+      "category": "怪物",
+      "status": "DQM4图鉴",
+      "basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/imp/",
+      "notes": "用户提供的DQM4图鉴日文名称与中文名称直接对应。",
+      "disallowed_variants": [
+        "魔王宝宝"
+      ]
+    },
+    {
+      "source": "プリズニャン",
+      "translations": [
+        "监狱猫"
+      ],
+      "category": "怪物",
+      "status": "DQM4图鉴",
+      "basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/jailcat/",
+      "notes": "用户提供的DQM4图鉴日文名称与中文名称直接对应。",
+      "disallowed_variants": [
+        "条纹喵"
+      ]
+    },
+    {
+      "source": "キャタピラー",
+      "translations": [
+        "毛虫怪"
+      ],
+      "category": "怪物",
+      "status": "DQM4图鉴",
+      "basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/killerpillar/",
+      "notes": "用户提供的DQM4图鉴日文名称与中文名称直接对应。",
+      "disallowed_variants": [
+        "毛毛虫"
+      ]
+    },
+    {
+      "source": "びっくりサタン",
+      "translations": [
+        "吓人撒旦"
+      ],
+      "category": "怪物",
+      "status": "DQM4图鉴",
+      "basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/dancing-devil/",
+      "notes": "用户提供的DQM4图鉴日文名称与中文名称直接对应。",
+      "disallowed_variants": [
+        "吓人魔王"
+      ]
+    },
+    {
+      "source": "がいこつけんし",
+      "translations": [
+        "骸骨剑士"
+      ],
+      "category": "怪物",
+      "status": "DQM3图鉴；DQM4列表无对应中文",
+      "basis": "https://wiki.biligame.com/dqm3/骸骨剑士",
+      "notes": "DQM3图鉴编号460与日文数据库匹配；用户提供的DQM4列表未收录该日文中文条目。",
+      "disallowed_variants": [
+        "骷髅剑士"
+      ]
+    },
+    {
+      "source": "ベリアル",
+      "translations": [
+        "贝利亚"
+      ],
+      "category": "怪物",
+      "status": "DQM3图鉴；DQM4列表无对应中文",
+      "basis": "https://wiki.biligame.com/dqm3/贝利亚",
+      "notes": "DQM3图鉴编号424与日文数据库匹配；用户提供的DQM4列表未收录该日文中文条目。",
+      "disallowed_variants": [
+        "贝利亚尔"
+      ]
+    },
+    {
+      "source": "スモールグール",
+      "translations": [
+        "小型食尸鬼"
+      ],
+      "category": "怪物",
+      "status": "DQM3图鉴；DQM4列表无对应中文",
+      "basis": "https://wiki.biligame.com/dqm3/小型食尸鬼",
+      "notes": "DQM3图鉴编号483与日文数据库匹配；用户提供的DQM4列表未收录该日文中文条目。",
+      "disallowed_variants": [
+        "残暴食尸鬼"
+      ]
+    },
+    {
+      "source": "じごくのハサミ",
+      "translations": [
+        "地狱大钳"
+      ],
+      "category": "怪物",
+      "status": "DQM3图鉴；DQM4列表无对应中文",
+      "basis": "https://wiki.biligame.com/dqm3/地狱大钳",
+      "notes": "DQM3图鉴编号183与日文数据库匹配；用户提供的DQM4列表未收录该日文中文条目。",
+      "disallowed_variants": [
+        "地狱剪刀"
+      ]
+    },
+    {
+      "source": "ランドアーマー",
+      "translations": [
+        "装甲陆龟"
+      ],
+      "category": "怪物",
+      "status": "DQM3图鉴；DQM4列表无对应中文",
+      "basis": "https://wiki.biligame.com/dqm3/装甲陆龟",
+      "notes": "DQM3图鉴编号117与日文数据库匹配；用户提供的DQM4列表未收录该日文中文条目。",
+      "disallowed_variants": [
+        "陆地铠甲"
+      ]
+    },
+    {
+      "source": "スペクテット",
+      "translations": [
+        "冲锋大眼球"
+      ],
+      "category": "怪物",
+      "status": "DQM3图鉴；DQM4列表无对应中文",
+      "basis": "https://wiki.biligame.com/dqm3/冲锋大眼球",
+      "notes": "DQM3图鉴编号379与日文数据库匹配；用户提供的DQM4列表未收录该日文中文条目。",
+      "disallowed_variants": [
+        "幽灵怪"
+      ]
+    },
+    {
+      "source": "ブチュチュンパ",
+      "translations": [
+        "啾啾亲吻怪"
+      ],
+      "category": "怪物",
+      "status": "DQM3图鉴；DQM4列表无对应中文",
+      "basis": "https://wiki.biligame.com/dqm3/啾啾亲吻怪",
+      "notes": "DQM3图鉴编号388与日文数据库匹配；用户提供的DQM4列表未收录该日文中文条目。",
+      "disallowed_variants": [
+        "波波怪"
+      ]
+    },
+    {
+      "source": "ゲルダ",
+      "translations": [
+        "歌尔达"
+      ],
+      "category": "角色",
+      "status": "用户指定官方名称，来源待独立核证",
+      "basis": "用户提供官方中文名称，具体作品及出处尚待核证",
+      "notes": "按用户指示统一使用歌尔达；此前项目译名为格尔达。",
+      "disallowed_variants": [
+        "格尔达"
+      ]
+    },
+    {
+      "source": "じごくのよろい",
+      "translations": [
+        "地狱甲胄"
+      ],
+      "category": "怪物",
+      "status": "用户提供的官方译名，待独立核证",
+      "basis": "用户提供：《勇者斗恶龙III HD-2D》简体中文怪物图鉴 No.085（2024）；日中条目尚待独立回读",
+      "notes": "按用户指定优先级采用；具体出处及日文对应尚待独立核证。",
+      "disallowed_variants": [
+        "地狱铠甲"
+      ]
+    },
+    {
+      "source": "かげのきし",
+      "translations": [
+        "阴影骑士"
+      ],
+      "category": "怪物",
+      "status": "用户提供的官方译名，待独立核证",
+      "basis": "用户提供：《勇者斗恶龙I HD-2D》简中实机图文攻略及 Dragon Quest Wiki 多语言图鉴；具体页面尚待独立回读",
+      "notes": "按用户指定优先级采用；具体出处及日文对应尚待独立核证。",
+      "disallowed_variants": [
+        "影之骑士"
+      ]
+    },
+    {
+      "source": "系統（モンスター）",
+      "translations": [
+        "系别"
+      ],
+      "category": "怪物配合术语",
+      "status": "项目统一",
+      "basis": "配合说明中同じ系統／別系統对应同一系别／其他系别",
+      "notes": "此为语境限定条目；日文原词系統在其他上下文可译系统，不作全局替换。"
+    },
+    {
+      "source": "ゲルダからもらったピアス。",
+      "translations": [
+        "歌尔达送的耳环。"
+      ],
+      "category": "道具说明",
+      "status": "项目统一",
+      "basis": "与ゲルダのピアス的项目定译“歌尔达的耳环”一致",
+      "disallowed_variants": [
+        "歌尔达送的耳饰"
+      ],
+      "notes": "道具说明与名称保持一致。"
+    },
+    {
+      "source": "こうらがえし",
+      "translations": [
+        "翻壳"
+      ],
+      "category": "能力名",
+      "status": "项目暂定",
+      "basis": "4787 能力名称及对应能力说明",
+      "notes": "原文为翻转甲壳；能力说明为对虫系造成大伤害，未说明反击。",
+      "disallowed_variants": [
+        "甲壳反击"
+      ]
+    },
+    {
+      "source": "どくこうげき",
+      "translations": [
+        "毒攻击"
+      ],
+      "category": "能力名",
+      "status": "项目暂定",
+      "basis": "4787 能力名称及对应能力说明",
+      "notes": "日文及能力说明均为毒，未说明猛毒。",
+      "disallowed_variants": [
+        "猛毒攻击"
+      ]
+    },
+    {
+      "source": "くちをふさぐ",
+      "translations": [
+        "堵住嘴"
+      ],
+      "category": "能力名",
+      "status": "项目暂定",
+      "basis": "4787 能力名称及对应能力说明",
+      "notes": "动作是堵住对方嘴，能力说明也明确如此。",
+      "disallowed_variants": [
+        "封堵之口"
+      ]
+    },
+    {
+      "source": "スキや　スコップが　立てかけられている。",
+      "translations": [
+        "这里靠着犁和铲子。"
+      ],
+      "category": "场景描述",
+      "status": "项目暂定",
+      "basis": "日文农具名 スキ（鋤）与 スコップ",
+      "notes": "同一句在开场、监狱和多个共享场景重复；分别译为犁与铲子。",
+      "disallowed_variants": [
+        "铁锹和铲子",
+        "锄头和铲子"
+      ]
+    },
+    {
+      "source": "飛び道具",
+      "translations": [
+        "飞行道具",
+        "远程武器"
+      ],
+      "category": "道具类别",
+      "status": "项目暂定",
+      "basis": "游戏心得 eb:0027 包括回旋镖、石头及射出的箭",
+      "notes": "标准类别名为飞行道具；怪物对自身的口语描述可用远程武器。避免“投掷道具”排除射箭。",
+      "disallowed_variants": [
+        "投掷道具"
+      ]
+    },
+    {
+      "source": "こげパン",
+      "translations": [
+        "焦香面包"
+      ],
+      "category": "道具名",
+      "status": "项目暂定",
+      "basis": "日文こげ及6c:0007的美味烤制说明；韩文道具名 탄 빵（烤焦的面包），说明同样说烤得美味。",
+      "disallowed_variants": [
+        "烤面包",
+        "焦面包"
+      ]
+    },
+    {
+      "source": "アストロンのたね",
+      "translations": [
+        "阿斯托罗恩种子"
+      ],
+      "category": "道具名",
+      "status": "项目暂定",
+      "basis": "与项目采用的アストロン咒文名阿斯托罗恩一致。",
+      "disallowed_variants": [
+        "阿斯特隆种子"
+      ]
+    },
+    {
+      "source": "キュリオ「母ちゃん　ほったらかし",
+      "translations": [
+        "库里奥「一直把老婆"
+      ],
+      "category": "人物称谓",
+      "status": "上下文判断",
+      "basis": "韩文译为 아내（妻子）；同场景 83:0662 有人称库里奥为自家丈夫。",
+      "notes": "仅针对这句的母ちゃん，不泛化到其他角色。",
+      "disallowed_variants": [
+        "老妈"
+      ]
+    }
+  ],
+  "reference_policy": {
+    "DQTACT玩家图鉴": {
+      "url": "https://wiki.biligame.com/dqtact/",
+      "status": "用户认可的玩家维护术语来源",
+      "usage": "仅覆盖经核实为纯项目原创且无外部已有译名依据的译名；已采用官方或其他外部已有译名的条目保持原样。来源不清先查证；逐条核对日文和语境，标注玩家图鉴来源。"
+    },
+    "用户指定图鉴": {
+      "DQM4": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/",
+      "DQM3": "https://wiki.biligame.com/dqm3/角色列表",
+      "rule": "DQM4中文名最高、DQM3中文名次之；仅当条目有明确中文且日文身份匹配时采用。DQM4仅英文时不采用、不覆盖DQM3中文；逐项记录来源，不自动标为官方。"
+    }
+  },
+  "reference_priority": [
+    "DQM4图鉴",
+    "DQM3图鉴",
+    "既有外部译名（包括此前确认的官方译名）",
+    "DQTACT玩家图鉴",
+    "项目原创"
+  ]
+}

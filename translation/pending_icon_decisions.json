@@ -1,0 +1,21 @@
+{
+  "description": "图片译文决策，等待用户编辑原图并将对应映射与图片加入构建；不改变当前 ISO。",
+  "entries": [
+    {
+      "id": "4737-30-0",
+      "source": "い",
+      "meaning_source": "いちかばちかの印",
+      "meaning_zh": "听天由命之印",
+      "translation": "命",
+      "basis": "用户明确选定"
+    },
+    {
+      "id": "4737-61-0",
+      "source": "貫",
+      "meaning_source": "貫通の金印",
+      "meaning_zh": "贯通之金印",
+      "translation": "贯",
+      "basis": "修正原导出文件名对字形的误识别"
+    }
+  ]
+}

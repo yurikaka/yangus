@@ -1,0 +1,31 @@
+{
+  "9": {
+    "0": {"clear": [[100, 5, 411, 153], [50, 165, 460, 210]], "transparent": 254, "black": 24, "white": 255,
+      "text": [
+        {"translation":"勇者斗恶龙","box":[125, 11, 386, 40]},
+        {"translation":"少年杨格斯","box":[105, 43, 405, 100]},
+        {"translation":"与不可思议的迷宫","box":[105, 106, 405, 145]},
+        {"translation":"按下开始键","box":[55, 167, 455, 208],"ink":"white"}
+      ]}
+  },
+  "153": {
+    "0": {"clear": [[84, 52, 410, 184]], "transparent": 248, "black": 3, "white": 255,
+      "text": [
+        {"translation":"勇者斗恶龙","box":[125, 58, 370, 89]},
+        {"translation":"少年杨格斯","box":[90, 93, 405, 157]}
+      ]},
+    "1": {"bits":4, "clear": [[56, 4, 450, 59]], "transparent": 0, "black": 8, "white": 15,
+      "text": [{"translation":"按下开始键","box":[58, 6, 448, 57],"ink":"white"}]},
+    "2": {"clear": [[0, 0, 255, 127]], "transparent": 185, "black": 0, "white": 255,
+      "text": [
+        {"translation":"不可思议的迷宫","box":[5, 0, 250, 40]},
+        {"translation":"不可思议的盗贼王","box":[5, 43, 250, 82]},
+        {"translation":"更不可思议的冒险记","box":[5, 86, 250, 126]}
+      ]},
+    "4": {"clear": [[0, 129, 335, 255], [337, 129, 468, 165]], "transparent": 249, "black": 4, "white": 255,
+      "text": [
+        {"translation":"少年杨格斯","box":[3, 145, 329, 231]},
+        {"translation":"勇者斗恶龙","box":[339, 130, 467, 161]}
+      ]}
+  }
+}

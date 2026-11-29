@@ -37,6 +37,15 @@ class RebuildTests(unittest.TestCase):
         out=r.rebuild(data,edits);parsed=m.parse(out);changed=bytes.fromhex(parsed['messages'][0]['raw_hex'])
         self.assertEqual(changed[:4],records[0][2:6])
         self.assertEqual(parsed['messages'][0]['candidate_text'][0]['text'],'你好。')
+    def test_prefix_text_preserves_dynamic_command(self):
+        data,records=sample()
+        edit={'id':'81:0000','offset':0,'source_hex':'4011',
+              'translation':'捡起了','suffix_hex':'4011'}
+        out=r.rebuild(data,[edit]);changed=bytes.fromhex(m.parse(out)['messages'][0]['raw_hex'])
+        self.assertEqual(changed,'捡起了'.encode('utf-8')+records[0])
+        import check_translation
+        check_translation.check(data,out,[edit])
+        with self.assertRaises(ValueError):r.rebuild(data,[dict(edit,suffix_hex='4012')])
     def test_raw_edit_rejects_bad_input(self):
         data,_=sample()
         with self.assertRaises(ValueError):r.rebuild(data,[{'id':'81:0000','offset':2,'source_hex':'1111','translation':'x'}])

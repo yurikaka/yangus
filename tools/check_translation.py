@@ -32,7 +32,7 @@ def check(before,after,edits,width_limit=30):
  seen=set();seen_raw=set();warnings=[]
  for x,y in zip(a['messages'],b['messages']):
   if x['id']!=y['id']:raise ValueError('record identity changed: '+x['id'])
-  raw_edits=[(k[1],bytes.fromhex(k[2]),raw_targets[k]['translation'].encode('utf-8')) for k in raw_targets if k[0]==x['id']]
+  raw_edits=[(k[1],bytes.fromhex(k[2]),raw_targets[k]['translation'].encode('utf-8')+bytes.fromhex(raw_targets[k].get('suffix_hex',''))) for k in raw_targets if k[0]==x['id']]
   seen_raw|={k for k in raw_targets if k[0]==x['id']}
   if skeleton(apply_raw_edits(bytes.fromhex(x['raw_hex']),raw_edits))!=skeleton(bytes.fromhex(y['raw_hex'])):raise ValueError('record identity or opaque bytes changed: '+x['id'])
   if len(x['candidate_text'])!=len(y['candidate_text']):raise ValueError('text span count changed: '+x['id'])

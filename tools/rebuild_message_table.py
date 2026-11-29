@@ -18,7 +18,7 @@ def rebuild(table,edits):
             encoded=edit['translation'].encode('utf-16-be');n=len(encoded)//2
             if n>255:raise ValueError('translation exceeds 255 UTF-16 code units')
             changes[key]=b'\xff\xff'+bytes([n])+encoded
-        elif set(edit)=={'id','offset','source_hex','translation'}:
+        elif set(edit) in ({'id','offset','source_hex','translation'}, {'id','offset','source_hex','translation','suffix_hex'}):
             r=lookup.get(edit['id'])
             if not r:raise ValueError('unknown message id')
             raw=bytes.fromhex(r['raw_hex']);src=bytes.fromhex(edit['source_hex']);off=edit['offset']
@@ -29,7 +29,9 @@ def rebuild(table,edits):
             for span in r['candidate_text']:
                 s0=span['record_offset'];s1=s0+3+2*span['utf16_code_units']
                 if off<s1 and s0<off+len(src):raise ValueError('raw edit overlaps candidate span')
-            raw_changes.setdefault(edit['id'],[]).append((off,off+len(src),edit['translation'].encode('utf-8')))
+            suffix=bytes.fromhex(edit.get('suffix_hex',''))
+            if suffix and suffix!=src:raise ValueError('control suffix must preserve the exact source bytes')
+            raw_changes.setdefault(edit['id'],[]).append((off,off+len(src),edit['translation'].encode('utf-8')+suffix))
         else:raise ValueError('edit requires id, span, source, translation or id, offset, source_hex, translation')
     head=bytearray(table[:parsed['payload_offset']]);payload=bytearray();used=set()
     for rec in parsed['messages']:

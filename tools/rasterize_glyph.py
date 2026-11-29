@@ -9,15 +9,23 @@ horizontally on the baseline anchor.  The previous version centered each
 glyph's ink bounding box, which made added glyphs visibly smaller and
 ragged next to original kanji (e.g. 也 vs 我).
 """
-import argparse,hashlib,json
+import argparse,functools,hashlib,json,os
 from PIL import Image,ImageDraw,ImageFont
 from fontTools.ttLib import TTFont
 
+@functools.lru_cache(maxsize=8)
+def _font_cmap(font_path,mtime_ns,file_size):
+ with TTFont(font_path,lazy=True) as font:return frozenset(font.getBestCmap())
+
+@functools.lru_cache(maxsize=16)
+def _pillow_font(font_path,mtime_ns,file_size,size):
+ return ImageFont.truetype(font_path,size)
+
 def rasterize(font_path,char,width=32,height=32,size=30):
  if len(char)!=1:raise ValueError('expected one Unicode character')
- with TTFont(font_path,lazy=True) as font:
-  if ord(char) not in font.getBestCmap():raise ValueError('character missing in font cmap')
- ft=ImageFont.truetype(font_path,size)
+ font_path=os.fspath(font_path);st=os.stat(font_path)
+ if ord(char) not in _font_cmap(font_path,st.st_mtime_ns,st.st_size):raise ValueError('character missing in font cmap')
+ ft=_pillow_font(font_path,st.st_mtime_ns,st.st_size,size)
  baseline=round(height*26/32)
  canvas=Image.new('L',(width,height))
  ImageDraw.Draw(canvas).text((width//2,baseline),char,font=ft,fill=255,anchor='ms')
