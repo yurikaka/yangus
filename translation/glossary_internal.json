@@ -2747,6 +2747,26 @@
       "disallowed_variants": [
         "老妈"
       ]
+    },
+    {
+      "source": "おびえの杖",
+      "translations": [
+        "恐惧之杖"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "4758:83:0140、0149、0154 和道具表现用；glossary_official.tsv 未找到对应中文",
+      "notes": "当前项目用名，暂未核实官方中文；若发现可靠对应日文的更高优先级来源再复核。"
+    },
+    {
+      "source": "物質系",
+      "translations": [
+        "物质系"
+      ],
+      "category": "怪物系别",
+      "status": "项目暂定",
+      "basis": "4758:83:0148、菜单 menu_catalog_draft 与道具说明现用",
+      "notes": "当前项目用名，不宣称官方；用于对应日文物質系，魔物或怪物按原文及语境处理。"
     }
   ],
   "reference_policy": {
