@@ -3087,7 +3087,7 @@
     "id": "83:0089",
     "span": 0,
     "source": "を倉庫に　あずけますか？",
-    "translation": "要存进仓库吗？"
+    "translation": "存进仓库吗？"
   },
   {
     "id": "83:0090",
@@ -3099,7 +3099,7 @@
     "id": "83:0091",
     "span": 0,
     "source": "倉庫から　取り出しますか？",
-    "translation": "要从仓库取出来吗？"
+    "translation": "从仓库取出来吗？"
   },
   {
     "id": "83:0092",
@@ -11036,5 +11036,19 @@
     "offset": 70,
     "source_hex": "4000",
     "translation": ""
+  },
+  {
+    "id": "83:0089",
+    "offset": 0,
+    "source_hex": "401100000000",
+    "translation": "要把",
+    "suffix_hex": "401100000000"
+  },
+  {
+    "id": "83:0091",
+    "offset": 0,
+    "source_hex": "401100000000",
+    "translation": "要把",
+    "suffix_hex": "401100000000"
   }
 ]
