@@ -117,7 +117,7 @@ def main():
  p=argparse.ArgumentParser();p.add_argument('--output',type=Path,default=ROOT/'build/hanhua191-original-palette-v1');p.add_argument('--source-archive',type=Path,default=SOURCE_ARCHIVE);p.add_argument('--base-archive',type=Path,default=CURRENT_ARCHIVE);p.add_argument('--images',type=Path,default=INPUTS);p.add_argument('--manifest',type=Path,default=MANIFEST);p.add_argument('--font',type=Path,default=FONT);p.add_argument('--lha',type=Path,default=ENCODER);p.add_argument('--tracer',type=Path,default=TRACER);args=p.parse_args();out=args.output.resolve()
  source_archive=args.source_archive.resolve();current_archive=args.base_archive.resolve();images=args.images.resolve()
  if sha(source_archive)!=ORIG_HASH:raise ValueError(f'unexpected original archive hash {source_archive}')
- out.mkdir(parents=True,exist_ok=False);comparisons=out/'颜色对比图/逐张';comparisons.mkdir(parents=True)
+ out.mkdir(parents=True,exist_ok=False)
  if args.manifest.resolve() != images / 'manifest.json':raise ValueError('manifest must belong to the structured texture directory')
  manifest,files=prepare_confirmed_images.load(images)
  expected=236 if manifest.get('source_archives') else 191
@@ -125,54 +125,40 @@ def main():
  groups=collections.defaultdict(list);ids=set()
  for e,path in files:
   name=e['filename'];a,b,c,d=e['box_inclusive']
-  with Image.open(path) as im:im.load();arr=np.asarray(im.convert('RGBA')).copy()
-  if arr.shape!=(d-b+1,c-a+1,4):raise ValueError(f'bad dimensions {name} {arr.shape}')
+  indices=np.frombuffer(path.read_bytes(),dtype=np.uint8).reshape(d-b+1,c-a+1).copy()
   ident=e['id']
   if ident in ids:raise ValueError('duplicate ID '+ident)
-  ids.add(ident);groups[(e['slot'],e['outer'],e['inner'])].append((e,name,arr))
+  ids.add(ident);groups[(e['slot'],e['outer'],e['inner'])].append((e,name,indices))
  expected_textures=199 if expected==236 else 154
  if len(groups)!=expected_textures:raise ValueError(f'expected {expected_textures} target textures, got {len(groups)}')
  slots=sorted({k[0] for k in groups});before=read_slots(current_archive,slots+[154]);original=read_slots(source_archive,slots)
  origloc={s:locations(original[s]) for s in slots};curloc={s:locations(before[s]) for s in slots}
- per_slot={s:bytearray(before[s]) for s in slots};stats=[];modified={};tsv_path=out/'颜色调整明细.tsv';summary_csv=out/'颜色调整汇总.tsv'
- font=ImageFont.truetype(str(args.font),16)
- with tsv_path.open('w',encoding='utf-8',newline='') as detail,summary_csv.open('w',encoding='utf-8',newline='') as table:
-  dw=csv.writer(detail,delimiter='\t',lineterminator='\n');sw=csv.writer(table,delimiter='\t',lineterminator='\n')
-  dw.writerow(['图片ID','文件名','原RGBA','适配后RGBA','原色板索引','像素数','RGB或透明度字节有差异','完全透明时仅隐藏RGB变化'])
-  sw.writerow(['图片ID','文件名','资源槽','纹理','色板数','像素数','RGBA字节变化像素','可见颜色/透明度变化像素(>1/255)','平均视觉误差(0-255)','最大视觉误差(0-255)','对比图'])
-  for key,patches in sorted(groups.items()):
-   slot,o,i=key
-   if (o,i) not in origloc[slot] or (o,i) not in curloc[slot]:raise ValueError(f'missing texture {key}')
-   oa,ob=origloc[slot][(o,i)];ca,cb=curloc[slot][(o,i)];blob=original[slot][oa:ob];current=before[slot][ca:cb]
-   if len(blob)!=len(current):raise ValueError(f'texture size differs {key}')
-   meta=decode_blob(blob);plane=meta['index'];covered=np.zeros(plane.shape,dtype=bool)
-   for e,name,png in sorted(patches,key=lambda item:item[0]['id']):
-    x0,y0,x1,y1=e['box_inclusive'];region=np.s_[y0:y1+1,x0:x1+1]
-    if not(0<=x0<=x1<meta['width'] and 0<=y0<=y1<meta['height']):raise ValueError('box outside texture '+name)
-    if covered[region].any():raise ValueError('overlapping image boxes '+name)
-    covered[region]=True;chosen,target,error,colors,inverse=quantize(png,meta['palette'],plane[region])
-    plane[region]=chosen
-    ident=e['id'];preview_name=ident+'_调整前后.png';comparison(png,target,ident,comparisons/preview_name,font)
-    change=np.any(png!=target,axis=2);visible=error.reshape(png.shape[:2])>1.0
-    # Group each source RGBA + actual selected palette index; ties may preserve original index.
-    rgba=png.reshape(-1,4).astype(np.uint64);packed=(rgba[:,0]<<24)|(rgba[:,1]<<16)|(rgba[:,2]<<8)|rgba[:,3]
-    pairs=(packed<<8)|chosen.reshape(-1).astype(np.uint64);values,counts=np.unique(pairs,return_counts=True)
-    for val,count in zip(values.tolist(),counts.tolist()):
-     palidx=val&255;color=val>>8;source=np.array([(color>>24)&255,(color>>16)&255,(color>>8)&255,color&255],dtype=np.uint8);dest=meta['palette'][palidx]
-     differs=bool(np.any(source!=dest));hidden=bool(source[3]==0 and dest[3]==0 and differs)
-     dw.writerow([ident,name,rgba_hex(source),rgba_hex(dest),palidx,count,int(differs),int(hidden)])
-    row={'id':ident,'filename':name,'slot':slot,'outer':o,'inner':i,'box_inclusive':e['box_inclusive'],'bits':meta['bits'],'pixel_count':int(png.shape[0]*png.shape[1]),
-         'rgba_changed_pixels':int(change.sum()),'visible_changed_pixels':int(visible.sum()),'mean_composite_error':round(float(error.mean()),4),'max_composite_error':round(float(error.max()),4),'comparison':str(Path('颜色对比图/逐张')/preview_name)}
-    sw.writerow([ident,name,slot,f'{o}-{i}',len(meta['palette']),row['pixel_count'],row['rgba_changed_pixels'],row['visible_changed_pixels'],row['mean_composite_error'],row['max_composite_error'],row['comparison']]);stats.append(row)
-   indices=plane.reshape(-1);pixeldata=indices.tobytes() if meta['bits']==8 else bytes(indices[0::2]|(indices[1::2]<<4))
-   new=bytearray(blob);n=meta['pixel_bytes'];new[0x160:0x160+n]=pixeldata
-   # All bytes except pixel payload must equal the untouched original blob.
-   if new[:0x160]!=blob[:0x160] or new[0x160+n:]!=blob[0x160+n:]:raise ValueError('metadata/CLUT changed')
-   # Even inside the pixel plane, anything outside user rectangles must be original.
-   result=decode_blob(new)
-   if not np.array_equal(result['index'][~covered],meta['index'][~covered]):raise ValueError('unselected pixels changed')
-   per_slot[slot][ca:cb]=new;modified[key]={'region_count':len(patches),'original_sha256':hashlib.sha256(blob).hexdigest(),'output_sha256':hashlib.sha256(new).hexdigest(),'bits':meta['bits'],'palette_equal_original':True,'outside_boxes_equal_original':True}
-   print('texture',slot,o,i,'images',len(patches),flush=True)
+ per_slot={s:bytearray(before[s]) for s in slots};stats=[];modified={}
+ for key,patches in sorted(groups.items()):
+  slot,o,i=key
+  if (o,i) not in origloc[slot] or (o,i) not in curloc[slot]:raise ValueError(f'missing texture {key}')
+  oa,ob=origloc[slot][(o,i)];ca,cb=curloc[slot][(o,i)];blob=original[slot][oa:ob];current=before[slot][ca:cb]
+  if len(blob)!=len(current):raise ValueError(f'texture size differs {key}')
+  meta=decode_blob(blob);plane=meta['index'].copy();covered=np.zeros(plane.shape,dtype=bool)
+  texture_sha=hashlib.sha256(blob).hexdigest()
+  palette_sha=hashlib.sha256(blob[meta['clut_offset']:meta['clut_offset']+meta['clut_size']]).hexdigest()
+  for e,name,chosen in sorted(patches,key=lambda item:item[0]['id']):
+   x0,y0,x1,y1=e['box_inclusive'];region=np.s_[y0:y1+1,x0:x1+1]
+   if not(0<=x0<=x1<meta['width'] and 0<=y0<=y1<meta['height']):raise ValueError('box outside texture '+name)
+   if e['original_texture_sha256']!=texture_sha or e['palette_sha256']!=palette_sha or e['bits']!=meta['bits']:
+    raise ValueError('original texture or palette mismatch '+name)
+   if covered[region].any():raise ValueError('overlapping image boxes '+name)
+   covered[region]=True;plane[region]=chosen
+   stats.append({'id':e['id'],'filename':name,'index_sha256':e['index_sha256'],'palette_sha256':palette_sha})
+  indices=plane.reshape(-1);pixeldata=indices.tobytes() if meta['bits']==8 else bytes(indices[0::2]|(indices[1::2]<<4))
+  new=bytearray(blob);n=meta['pixel_bytes'];new[0x160:0x160+n]=pixeldata
+  # All bytes except pixel payload must equal the untouched original blob.
+  if new[:0x160]!=blob[:0x160] or new[0x160+n:]!=blob[0x160+n:]:raise ValueError('metadata/CLUT changed')
+  # Even inside the pixel plane, anything outside user rectangles must be original.
+  result=decode_blob(new)
+  if not np.array_equal(result['index'][~covered],meta['index'][~covered]):raise ValueError('unselected pixels changed')
+  per_slot[slot][ca:cb]=new;modified[key]={'region_count':len(patches),'original_sha256':hashlib.sha256(blob).hexdigest(),'output_sha256':hashlib.sha256(new).hexdigest(),'bits':meta['bits'],'palette_equal_original':True,'outside_boxes_equal_original':True}
+  print('texture',slot,o,i,'images',len(patches),flush=True)
  if len(stats)!=expected or len(modified)!=expected_textures:raise ValueError('not all images handled')
  # Untouched textures in targeted slots must match the current build byte-for-byte.
  changed={}
@@ -210,13 +196,12 @@ def main():
  over={s:d for s,d in compression.items() if d['packed']>d['capacity']}
  metadata={'source_images_sha256':prepare_confirmed_images.digest(files),'source_archives':manifest.get('source_archives',{}),'source_archive_sha256':sha(source_archive),'base_archive_sha256':sha(current_archive),'manifest_sha256':sha(args.manifest),'image_count':len(stats),'texture_count':len(modified),'slot_count':len(changed),'entries':stats,
            'textures':[{'slot':k[0],'outer':k[1],'inner':k[2],**v} for k,v in sorted(modified.items())], 'compression':compression,'overflows':over,
-           'limitations':['preview uses original palette and approximate PS2 alpha conversion; runtime blend and UV remain to be tested','per-color mapping can change displayed appearance where original palette lacks input color','untouched pixels in target textures are original JP, not previous black overlay']}
+           'limitations':['pre-adapted palette indices; runtime blend and UV remain to be tested','untouched pixels in target textures are original JP, not previous black overlay']}
  (out/'构建与颜色报告.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  if over:
   print('OVERFLOW',json.dumps(over),flush=True);return 2
  result=replace_fpk_entries.replace_many(current_archive,rep,out/'IMAGE-191.BIN')
  (out/'archive-check.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
- (out/'颜色对比图/说明.md').write_text('''# 图片色板适配对比\n\n逐张文件左侧是用户 PNG，右侧是仅使用对应日版原始调色板适配后的结果；棋盘底色用于观察透明度。PNG 本身显示的颜色根据原始 RGBA 调色板和 PS2 alpha 近似换算生成，游戏内混合与 UV 尚须验证。\n\n上一层“颜色调整明细.tsv”逐文件列出每种输入 RGBA 到原色板 RGBA 的映射和像素数；“颜色调整汇总.tsv”提供逐图变化量、误差和对应的对比文件。\n''',encoding='utf-8')
  print('COMPLETE archive',json.dumps(result,ensure_ascii=False),'images',len(stats),'textures',len(modified),'slots',len(changed),flush=True)
  return 0
 if __name__=='__main__':raise SystemExit(main())

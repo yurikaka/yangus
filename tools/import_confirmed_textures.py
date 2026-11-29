@@ -36,7 +36,9 @@ def main():
             if not content.startswith(b'\x89PNG\r\n\x1a\n'):
                 raise ValueError(f'Not a PNG: {entry["filename"]}')
             merged = dict(old)
-            merged.update({k: v for k, v in entry.items() if k not in ('asset', 'asset_sha256')})
+            merged.update({k: v for k, v in entry.items() if k not in ('asset', 'asset_sha256', 'index_asset', 'index_sha256')})
+            for key in ('index_asset', 'index_sha256', 'source_png_sha256', 'original_texture_sha256', 'palette_sha256', 'bits'):
+                merged.pop(key, None)
             updates.append((old, merged, asset, content))
     for old, merged, asset, content in updates:
         asset.write_bytes(content)
