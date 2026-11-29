@@ -6,7 +6,7 @@ not proof that every occurrence or the pixels of an edited image are correct.
 """
 import argparse
 import json
-import zipfile
+import prepare_confirmed_images
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,7 +41,7 @@ def pairs(value, location=''):
             yield from pairs(child, f'{location}/{index}')
 
 
-def check(glossary, inputs, image_zip=None, image_manifest=None):
+def check(glossary, inputs, image_inputs=None, image_manifest=None):
     atlas = {}
     for entry in json.loads(MONSTER_ATLAS.read_text(encoding='utf-8'))['entries']:
         source, translation = entry['source'], entry['translation']
@@ -111,25 +111,21 @@ def check(glossary, inputs, image_zip=None, image_manifest=None):
                 issues.append({'file': str(path.relative_to(ROOT)), 'id': ident,
                                'source': source, 'found': translation,
                                'preferred': [atlas[source]]})
-    if image_zip:
+    if image_inputs:
         if image_manifest is None:
             raise ValueError('image manifest required')
-        mapping = {e['filename']: e for e in json.loads(image_manifest.read_text(encoding='utf-8'))['entries']}
-        with zipfile.ZipFile(image_zip) as archive:
-            for item in archive.infolist():
-                if item.is_dir():
-                    continue
-                if item.filename not in mapping:
-                    raise ValueError('unmapped image: ' + item.filename)
-                entry = mapping[item.filename]
-                inspect(image_zip, entry['id'], entry.get('source', ''), entry.get('translation', ''))
+        if image_manifest.resolve() != Path(image_inputs).resolve() / 'manifest.json':
+            raise ValueError('image manifest must belong to the structured texture directory')
+        _, files = prepare_confirmed_images.load(image_inputs)
+        for entry, _ in files:
+            inspect(image_inputs, entry['id'], entry.get('source', ''), entry.get('translation', ''))
     return issues
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--images', type=Path)
-    parser.add_argument('--image-manifest', type=Path, default=ROOT / 'assets/confirmed_textures/source_catalog.json')
+    parser.add_argument('--image-manifest', type=Path, default=ROOT / 'assets/confirmed_textures/manifest.json')
     args = parser.parse_args()
     glossary = json.loads(GLOSSARY.read_text(encoding='utf-8'))
     issues = check(glossary, build_inputs(), args.images, args.image_manifest)

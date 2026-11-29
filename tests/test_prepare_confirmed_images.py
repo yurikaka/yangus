@@ -20,11 +20,14 @@ class TextureInputsTest(unittest.TestCase):
             def write(entries):
                 manifest.write_text(json.dumps({'entries': entries}), encoding='utf-8')
             write([entry])
-            subject.prepare(root, inputs)
+            _, files = subject.load(inputs)
+            before = subject.digest(files)
+            (inputs / 'images/a.png').write_bytes(b'edited png')
+            self.assertNotEqual(before, subject.digest(files))
             for bad in ([entry, dict(entry)],
                         [entry, dict(entry, id='b', asset='images/b.png')],
                         [dict(entry, asset='../outside.png')],
                         [dict(entry, asset='images/missing.png')]):
                 write(bad)
                 with self.assertRaises(ValueError):
-                    subject.prepare(root, inputs)
+                    subject.load(inputs)

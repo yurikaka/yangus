@@ -5,8 +5,6 @@ import hashlib
 import json
 import subprocess
 import sys
-import zipfile
-from tempfile import TemporaryDirectory
 from pathlib import Path
 import check_internal_glossary
 import prepare_confirmed_images
@@ -21,9 +19,10 @@ def main():
     parser.add_argument('--lha', type=Path, default=ROOT / 'build/lha-repro/lha-8192')
     parser.add_argument('--tracer', type=Path, default=ROOT / 'build/lha-repro/lha-tracer')
     args = parser.parse_args()
-    with TemporaryDirectory(prefix="yangus-confirmed-images-") as temp:
-        args.user_images, args.user_image_manifest = prepare_confirmed_images.prepare(Path(temp))
-        build(args)
+    args.user_images = prepare_confirmed_images.INPUTS
+    args.user_image_manifest = args.user_images / "manifest.json"
+    prepare_confirmed_images.load(args.user_images)
+    build(args)
 
 
 def build(args):
@@ -56,8 +55,8 @@ def build(args):
     pending_path = ROOT / 'assets/confirmed_textures/revision_catalog.json'
     pending = []
     if pending_path.exists():
-        with zipfile.ZipFile(args.user_images.resolve()) as archive:
-            image_names = set(archive.namelist())
+        _, files = prepare_confirmed_images.load(args.user_images)
+        image_names = {entry['filename'] for entry, _ in files}
         pending = [e for e in json.loads(pending_path.read_text(encoding='utf-8'))['entries']
                    if e.get('previous_filename') in image_names]
     if pending:

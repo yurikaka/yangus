@@ -1,19 +1,18 @@
-"""Package the versioned texture inputs for the existing image encoder."""
+"""Validate and enumerate the structured texture build inputs."""
+import hashlib
 import json
-import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 INPUTS = ROOT / 'assets/confirmed_textures'
 
 
-def prepare(directory, inputs=INPUTS):
+def load(inputs=INPUTS):
     inputs = Path(inputs).resolve()
     data = json.loads((inputs / 'manifest.json').read_text(encoding='utf-8'))
-    entries = data['entries']
     ids, names, paths = set(), set(), set()
-    files = {}
-    for entry in entries:
+    files = []
+    for entry in data['entries']:
         ident, name, asset = entry['id'], entry['filename'], entry['asset']
         path = (inputs / asset).resolve()
         if not path.is_relative_to(inputs / 'images') or not path.is_file():
@@ -23,11 +22,16 @@ def prepare(directory, inputs=INPUTS):
         if Path(name).name != name or not name.endswith('.png'):
             raise ValueError(f'Invalid texture filename: {name}')
         ids.add(ident); names.add(name); paths.add(path)
-        files[name] = path.read_bytes()
-    images = directory / 'confirmed-images.zip'
-    manifest = directory / 'confirmed-images.json'
-    with zipfile.ZipFile(images, 'w', compression=zipfile.ZIP_DEFLATED) as archive:
-        for name in sorted(files):
-            archive.writestr(zipfile.ZipInfo(name), files[name], compress_type=zipfile.ZIP_DEFLATED)
-    manifest.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    return images, manifest
+        files.append((entry, path))
+    return data, files
+
+
+def digest(files):
+    """Hash each named asset unambiguously in stable order."""
+    result = hashlib.sha256()
+    for entry, path in sorted(files, key=lambda item: item[0]['filename']):
+        name = entry['filename'].encode('utf-8')
+        content = path.read_bytes()
+        result.update(len(name).to_bytes(8, 'big')); result.update(name)
+        result.update(len(content).to_bytes(8, 'big')); result.update(content)
+    return result.hexdigest()

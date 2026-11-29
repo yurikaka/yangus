@@ -5,23 +5,21 @@ Inputs are mapped by the existing export manifest. Existing non-target textures,
 FPK slots and the 154 message tables are preserved. Before every target PNG is
 applied its entire wZIM blob is reset from the original Japanese archive.
 """
-import argparse,collections,csv,hashlib,json,struct,zipfile
-from io import BytesIO
+import argparse,collections,csv,hashlib,json,struct
 from pathlib import Path
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
-import fpk,v3a,wzim,pack_v3a,replace_fpk_entries
+import fpk,v3a,wzim,pack_v3a,replace_fpk_entries,prepare_confirmed_images
 
 ROOT=Path(__file__).resolve().parent.parent
 SOURCE_ARCHIVE=ROOT/'extracted/IMAGE.BIN'
 CURRENT_ARCHIVE=ROOT/'build/bird-quiz-fixed-v1/IMAGE-fixed.BIN'
-INPUT_ZIP=ROOT/'hanhua_final_191_latest.zip'
-MANIFEST=ROOT/'assets/confirmed_textures/source_catalog.json'
+INPUTS=prepare_confirmed_images.INPUTS
+MANIFEST=INPUTS/'manifest.json'
 FONT=ROOT/'fonts/NotoSansSC-wght500.ttf'
 ENCODER=ROOT/'build/lha-repro/lha-8192';TRACER=ROOT/'build/lha-repro/lha-tracer'
 ORIG_HASH='19b54d85caef2bbd8e78ec05b9263a280d0b75f3ca9feaaf6325f51dc22fa764'
 CURRENT_HASH='df4a9b0293f93b07851b7bcd7a063e5402417f98a86c59f8691c9ea34f8aa776'
-ZIP_HASH='c38ede7e5e44eec6fa7d4ce08ec4d69d32ae9766297b73232b1c0eed9fc5e889'
 
 def sha(path):
  with path.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
@@ -116,26 +114,22 @@ def comparison(src,dst,ident,path,font):
  draw.text((2,3),f'{ident} 调整前',font=font,fill='black');draw.text((panel+gap+2,3),'原色板适配后',font=font,fill='black');canvas.save(path)
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--output',type=Path,default=ROOT/'build/hanhua191-original-palette-v1');p.add_argument('--source-archive',type=Path,default=SOURCE_ARCHIVE);p.add_argument('--base-archive',type=Path,default=CURRENT_ARCHIVE);p.add_argument('--images',type=Path,default=INPUT_ZIP);p.add_argument('--manifest',type=Path,default=MANIFEST);p.add_argument('--font',type=Path,default=FONT);p.add_argument('--lha',type=Path,default=ENCODER);p.add_argument('--tracer',type=Path,default=TRACER);args=p.parse_args();out=args.output.resolve()
+ p=argparse.ArgumentParser();p.add_argument('--output',type=Path,default=ROOT/'build/hanhua191-original-palette-v1');p.add_argument('--source-archive',type=Path,default=SOURCE_ARCHIVE);p.add_argument('--base-archive',type=Path,default=CURRENT_ARCHIVE);p.add_argument('--images',type=Path,default=INPUTS);p.add_argument('--manifest',type=Path,default=MANIFEST);p.add_argument('--font',type=Path,default=FONT);p.add_argument('--lha',type=Path,default=ENCODER);p.add_argument('--tracer',type=Path,default=TRACER);args=p.parse_args();out=args.output.resolve()
  source_archive=args.source_archive.resolve();current_archive=args.base_archive.resolve();images=args.images.resolve()
  if sha(source_archive)!=ORIG_HASH:raise ValueError(f'unexpected original archive hash {source_archive}')
  out.mkdir(parents=True,exist_ok=False);comparisons=out/'颜色对比图/逐张';comparisons.mkdir(parents=True)
- manifest=json.loads(args.manifest.read_text(encoding='utf-8'));entries=manifest['entries'];mapping={e['filename']:e for e in entries}
- if len(mapping)!=len(entries):raise ValueError('duplicate manifest filename')
+ if args.manifest.resolve() != images / 'manifest.json':raise ValueError('manifest must belong to the structured texture directory')
+ manifest,files=prepare_confirmed_images.load(images)
+ expected=236 if manifest.get('source_archives') else 191
+ if len(files)!=expected:raise ValueError(f'expected exactly {expected} PNGs')
  groups=collections.defaultdict(list);ids=set()
- with zipfile.ZipFile(images) as z:
-  files=[i for i in z.infolist() if not i.is_dir()]
-  expected=236 if manifest.get('source_archives') else 191
-  if len(files)!=expected or len({i.filename for i in files})!=expected:raise ValueError(f'expected exactly {expected} unique PNGs')
-  for f in files:
-   name=f.filename
-   if Path(name).name!=name or name not in mapping or not name.endswith('.png'):raise ValueError('unmapped filename '+name)
-   e=mapping[name];a,b,c,d=e['box_inclusive']
-   with Image.open(BytesIO(z.read(f))) as im:im.load();arr=np.asarray(im.convert('RGBA')).copy()
-   if arr.shape!=(d-b+1,c-a+1,4):raise ValueError(f'bad dimensions {name} {arr.shape}')
-   ident=e['id']
-   if ident in ids:raise ValueError('duplicate ID '+ident)
-   ids.add(ident);groups[(e['slot'],e['outer'],e['inner'])].append((e,name,arr))
+ for e,path in files:
+  name=e['filename'];a,b,c,d=e['box_inclusive']
+  with Image.open(path) as im:im.load();arr=np.asarray(im.convert('RGBA')).copy()
+  if arr.shape!=(d-b+1,c-a+1,4):raise ValueError(f'bad dimensions {name} {arr.shape}')
+  ident=e['id']
+  if ident in ids:raise ValueError('duplicate ID '+ident)
+  ids.add(ident);groups[(e['slot'],e['outer'],e['inner'])].append((e,name,arr))
  expected_textures=199 if expected==236 else 154
  if len(groups)!=expected_textures:raise ValueError(f'expected {expected_textures} target textures, got {len(groups)}')
  slots=sorted({k[0] for k in groups});before=read_slots(current_archive,slots+[154]);original=read_slots(source_archive,slots)
@@ -214,7 +208,7 @@ def main():
   (out/f'{slot}.bin').write_bytes(data);(out/f'{slot}.v3a').write_bytes(packed)
   print('packed slot',slot,len(packed),'capacity',capacity,flush=True)
  over={s:d for s,d in compression.items() if d['packed']>d['capacity']}
- metadata={'source_zip_sha256':sha(images),'source_archives':manifest.get('source_archives',{}),'source_archive_sha256':sha(source_archive),'base_archive_sha256':sha(current_archive),'manifest_sha256':sha(args.manifest),'image_count':len(stats),'texture_count':len(modified),'slot_count':len(changed),'entries':stats,
+ metadata={'source_images_sha256':prepare_confirmed_images.digest(files),'source_archives':manifest.get('source_archives',{}),'source_archive_sha256':sha(source_archive),'base_archive_sha256':sha(current_archive),'manifest_sha256':sha(args.manifest),'image_count':len(stats),'texture_count':len(modified),'slot_count':len(changed),'entries':stats,
            'textures':[{'slot':k[0],'outer':k[1],'inner':k[2],**v} for k,v in sorted(modified.items())], 'compression':compression,'overflows':over,
            'limitations':['preview uses original palette and approximate PS2 alpha conversion; runtime blend and UV remain to be tested','per-color mapping can change displayed appearance where original palette lacks input color','untouched pixels in target textures are original JP, not previous black overlay']}
  (out/'构建与颜色报告.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
