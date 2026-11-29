@@ -15,7 +15,7 @@ import message_table
 from build_battle_messages_draft import GAP_DEFAULT, assert_no_japanese, find_particles
 
 GAP_OVERRIDES = {
-    '8c:2209': ['也'],
+    '8c:2209': [''],
 }
 LO, HI = 1960, 2459
 
