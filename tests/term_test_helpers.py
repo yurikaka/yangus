@@ -87,11 +87,16 @@ LOCATION_TERMS=json.loads((ROOT/'reports/遗迹与试炼之门等完整地名绑
 LOCATION_TERMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in LOCATION_TERMS}
 REGISTRATION_BADGE=json.loads((ROOT/'reports/登记徽章系统术语绑定.json').read_text(encoding='utf-8'))['changes']
 REGISTRATION_BADGE_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in REGISTRATION_BADGE}
+KID_ADDRESS=json.loads((ROOT/'reports/莫力称呼キッド术语绑定.json').read_text(encoding='utf-8'))['changes']
+KID_ADDRESS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in KID_ADDRESS}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in KID_ADDRESS_BEFORE:
+  before,after=KID_ADDRESS_BEFORE[key]
+  if value==after:value=before
  if key in REGISTRATION_BADGE_BEFORE:
   before,after=REGISTRATION_BADGE_BEFORE[key]
   if value==after:value=before

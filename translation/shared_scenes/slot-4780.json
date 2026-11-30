@@ -3531,7 +3531,7 @@
     "id": "83:0061",
     "span": 2,
     "source": "　　さあ　さっそく　ためしてみるのだ　キッド！",
-    "translation": "　　好了，马上来试试吧，小子！"
+    "translation": "　　好了，马上来试试吧，{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0062",
@@ -3561,7 +3561,7 @@
     "id": "83:0063",
     "span": 1,
     "source": "　　くわしい　せつめいを聞くか　キッド？",
-    "translation": "　　关于{{term:internal:おくりもの|1}}的详细说明，小子？"
+    "translation": "　　关于{{term:internal:おくりもの|1}}的详细说明，{{term:internal:キッド|0}}？"
   },
   {
     "id": "83:0064",
@@ -3597,7 +3597,7 @@
     "id": "83:0066",
     "span": 2,
     "source": "　　まあいい　また会おう　キッド！",
-    "translation": "　　算了，后会有期，小子！"
+    "translation": "　　算了，后会有期，{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0067",
@@ -3627,7 +3627,7 @@
     "id": "83:0068",
     "span": 3,
     "source": "　　それでも　かまわないか　キッド？",
-    "translation": "　　这样也没关系吗，小子？"
+    "translation": "　　这样也没关系吗，{{term:internal:キッド|0}}？"
   },
   {
     "id": "83:0069",
@@ -3675,7 +3675,7 @@
     "id": "83:0072",
     "span": 0,
     "source": "モリー「すまぬ　キッドよ……。",
-    "translation": "{{term:atlas:モリー}}「抱歉啊，小子……。"
+    "translation": "{{term:atlas:モリー}}「抱歉啊，{{term:internal:キッド|0}}……。"
   },
   {
     "id": "83:0072",
@@ -3705,7 +3705,7 @@
     "id": "83:0074",
     "span": 0,
     "source": "モリー「キッド……お金が足りないようだ。",
-    "translation": "{{term:atlas:モリー}}「小子……钱好像不够啊。"
+    "translation": "{{term:atlas:モリー}}「{{term:internal:キッド|0}}……钱好像不够啊。"
   },
   {
     "id": "83:0074",
@@ -3735,7 +3735,7 @@
     "id": "83:0076",
     "span": 1,
     "source": "　　お祝いの　おくりものをするか　キッド？",
-    "translation": "　　送上{{term:internal:おくりもの|2}}吗，小子？"
+    "translation": "　　送上{{term:internal:おくりもの|2}}吗，{{term:internal:キッド|0}}？"
   },
   {
     "id": "83:0077",
@@ -3777,7 +3777,7 @@
     "id": "83:0079",
     "span": 1,
     "source": "　　この夫婦に　おくってもよいか　キッド？",
-    "translation": "　　送给这对夫妇吗，小子？"
+    "translation": "　　送给这对夫妇吗，{{term:internal:キッド|0}}？"
   },
   {
     "id": "83:0080",
@@ -3837,7 +3837,7 @@
     "id": "83:0083",
     "span": 1,
     "source": "　　キッドは　おくりものに　できそうなものを",
-    "translation": "　　小子你不是什么能当{{term:internal:おくりもの|1}}的东西"
+    "translation": "　　{{term:internal:キッド|0}}你不是什么能当{{term:internal:おくりもの|1}}的东西"
   },
   {
     "id": "83:0083",
@@ -3867,7 +3867,7 @@
     "id": "83:0085",
     "span": 0,
     "source": "モリー「どうした　キッド？",
-    "translation": "{{term:atlas:モリー}}「怎么了，小子？"
+    "translation": "{{term:atlas:モリー}}「怎么了，{{term:internal:キッド|0}}？"
   },
   {
     "id": "83:0085",
@@ -3909,7 +3909,7 @@
     "id": "83:0087",
     "span": 2,
     "source": "　　それでも　かまわんか　キッド？",
-    "translation": "　　这样也没关系吗，小子？"
+    "translation": "　　这样也没关系吗，{{term:internal:キッド|0}}？"
   },
   {
     "id": "83:0088",
@@ -3957,7 +3957,7 @@
     "id": "83:0090",
     "span": 0,
     "source": "モリー「おめでとう　キッド！",
-    "translation": "{{term:atlas:モリー}}「恭喜你，小子！"
+    "translation": "{{term:atlas:モリー}}「恭喜你，{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0090",
@@ -3993,7 +3993,7 @@
     "id": "83:0092",
     "span": 0,
     "source": "モリー「キッド……ふざけている場合ではないぞ。",
-    "translation": "{{term:atlas:モリー}}「小子……现在可不是胡闹的时候。"
+    "translation": "{{term:atlas:モリー}}「{{term:internal:キッド|0}}……现在可不是胡闹的时候。"
   },
   {
     "id": "83:0092",
@@ -4029,7 +4029,7 @@
     "id": "83:0094",
     "span": 2,
     "source": "　　はぐれないよう　気をつけるのだ　キッド。",
-    "translation": "　　小心别让他走丢了，小子。"
+    "translation": "　　小心别让他走丢了，{{term:internal:キッド|0}}。"
   },
   {
     "id": "83:0095",
@@ -4065,13 +4065,13 @@
     "id": "83:0096",
     "span": 2,
     "source": "　　連れていくか　キッド？",
-    "translation": "　　冒险吗，小子？"
+    "translation": "　　冒险吗，{{term:internal:キッド|0}}？"
   },
   {
     "id": "83:0097",
     "span": 0,
     "source": "モリー「よーし　キッド　よくやった！",
-    "translation": "{{term:atlas:モリー}}「好嘞，小子，干得漂亮！"
+    "translation": "{{term:atlas:モリー}}「好嘞，{{term:internal:キッド|0}}，干得漂亮！"
   },
   {
     "id": "83:0097",
@@ -4083,7 +4083,7 @@
     "id": "83:0098",
     "span": 0,
     "source": "モリー「他に　何か用はあるか　キッド？",
-    "translation": "{{term:atlas:モリー}}「还有什么事吗，小子？"
+    "translation": "{{term:atlas:モリー}}「还有什么事吗，{{term:internal:キッド|0}}？"
   },
   {
     "id": "83:0099",
@@ -4101,7 +4101,7 @@
     "id": "83:0100",
     "span": 0,
     "source": "モリー「むう？　キッドはこれ以上　仲間を",
-    "translation": "{{term:atlas:モリー}}「唔？小子好像没法再带"
+    "translation": "{{term:atlas:モリー}}「唔？{{term:internal:キッド|0}}好像没法再带"
   },
   {
     "id": "83:0100",
@@ -4245,7 +4245,7 @@
     "id": "83:0108",
     "span": 0,
     "source": "モリー「おめでとう　キッド！",
-    "translation": "{{term:atlas:モリー}}「恭喜你，小子！"
+    "translation": "{{term:atlas:モリー}}「恭喜你，{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0108",
@@ -4281,7 +4281,7 @@
     "id": "83:0109",
     "span": 2,
     "source": "　　キッドよ……。",
-    "translation": "　　还是别用为好，小子……。"
+    "translation": "　　还是别用为好，{{term:internal:キッド|0}}……。"
   },
   {
     "id": "83:0110",
@@ -4299,7 +4299,7 @@
     "id": "83:0110",
     "span": 2,
     "source": "　　仲間は　すでにいるようだぞ　キッド。",
-    "translation": "　　小子，"
+    "translation": "　　{{term:internal:キッド|0}}，"
   },
   {
     "id": "83:0110",
@@ -4311,7 +4311,7 @@
     "id": "83:0111",
     "span": 0,
     "source": "モリー「どうだ　キッド。突然変異について",
-    "translation": "{{term:atlas:モリー}}「怎么样，小子。想不想"
+    "translation": "{{term:atlas:モリー}}「怎么样，{{term:internal:キッド|0}}。想不想"
   },
   {
     "id": "83:0111",
@@ -4413,7 +4413,7 @@
     "id": "83:0117",
     "span": 0,
     "source": "モリー「キッドよ。今なら　生まれてくる",
-    "translation": "{{term:atlas:モリー}}「小子。现在可以把要出生的"
+    "translation": "{{term:atlas:モリー}}「{{term:internal:キッド|0}}。现在可以把要出生的"
   },
   {
     "id": "83:0117",
@@ -4437,7 +4437,7 @@
     "id": "83:0118",
     "span": 0,
     "source": "モリー「キッドよ。今なら　生まれてくる",
-    "translation": "{{term:atlas:モリー}}「小子。现在可以把要出生的"
+    "translation": "{{term:atlas:モリー}}「{{term:internal:キッド|0}}。现在可以把要出生的"
   },
   {
     "id": "83:0118",
@@ -4461,7 +4461,7 @@
     "id": "83:0119",
     "span": 0,
     "source": "モリー「キッドよ。今なら　生まれてくる",
-    "translation": "{{term:atlas:モリー}}「小子。现在可以把要出生的"
+    "translation": "{{term:atlas:モリー}}「{{term:internal:キッド|0}}。现在可以把要出生的"
   },
   {
     "id": "83:0119",
@@ -4479,7 +4479,7 @@
     "id": "83:0120",
     "span": 0,
     "source": "モリー「キッドよ。今なら　生まれてくる",
-    "translation": "{{term:atlas:モリー}}「小子。现在可以把要出生的"
+    "translation": "{{term:atlas:モリー}}「{{term:internal:キッド|0}}。现在可以把要出生的"
   },
   {
     "id": "83:0120",
@@ -4509,7 +4509,7 @@
     "id": "83:0122",
     "span": 0,
     "source": "モリー「うむ。ではキッドよ！",
-    "translation": "{{term:atlas:モリー}}「嗯。那么小子！"
+    "translation": "{{term:atlas:モリー}}「嗯。那么{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0122",
@@ -4551,13 +4551,13 @@
     "id": "83:0124",
     "span": 2,
     "source": "　　今から　おまえは　キッドの仲間となった。",
-    "translation": "　　从现在起，你就是小子的伙伴了。"
+    "translation": "　　从现在起，你就是{{term:internal:キッド|0}}的伙伴了。"
   },
   {
     "id": "83:0124",
     "span": 3,
     "source": "　　キッドと　ともに　がんばるのだぞ！！",
-    "translation": "　　要和小子一起加油哦！！"
+    "translation": "　　要和{{term:internal:キッド|0}}一起加油哦！！"
   },
   {
     "id": "83:0125",
@@ -4569,7 +4569,7 @@
     "id": "83:0125",
     "span": 1,
     "source": "　　キッドが持っている　",
-    "translation": "　　放进小子带着的"
+    "translation": "　　放进{{term:internal:キッド|0}}带着的"
   },
   {
     "id": "83:0125",
@@ -4695,7 +4695,7 @@
     "id": "83:0133",
     "span": 1,
     "source": "　　愛の結晶だぞ　キッド。",
-    "translation": "　　爱的结晶啊，小子。"
+    "translation": "　　爱的结晶啊，{{term:internal:キッド|0}}。"
   },
   {
     "id": "83:0134",
@@ -4869,7 +4869,7 @@
     "id": "83:0145",
     "span": 3,
     "source": "　　気をつけるのだ　キッド。",
-    "translation": "　　走散了，小子。"
+    "translation": "　　走散了，{{term:internal:キッド|0}}。"
   },
   {
     "id": "83:0146",
@@ -4989,7 +4989,7 @@
     "id": "83:0281",
     "span": 0,
     "source": "モリー「おお　キッドか！",
-    "translation": "{{term:atlas:モリー}}「哦哦，小子你来了！"
+    "translation": "{{term:atlas:モリー}}「哦哦，{{term:internal:キッド|0}}你来了！"
   },
   {
     "id": "83:0281",
@@ -5043,7 +5043,7 @@
     "id": "83:0284",
     "span": 0,
     "source": "モリー「どうだ　キッド　感じないか？",
-    "translation": "{{term:atlas:モリー}}「怎么样，小子，感受不到吗？"
+    "translation": "{{term:atlas:モリー}}「怎么样，{{term:internal:キッド|0}}，感受不到吗？"
   },
   {
     "id": "83:0284",
@@ -5139,7 +5139,7 @@
     "id": "83:0290",
     "span": 0,
     "source": "モリー「おお　キッド！",
-    "translation": "{{term:atlas:モリー}}「哦哦，小子！"
+    "translation": "{{term:atlas:モリー}}「哦哦，{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0290",
@@ -5295,7 +5295,7 @@
     "id": "83:0300",
     "span": 0,
     "source": "モリー「おお　キッド！",
-    "translation": "{{term:atlas:モリー}}「哦哦，小子！"
+    "translation": "{{term:atlas:モリー}}「哦哦，{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0300",
@@ -5433,13 +5433,13 @@
     "id": "83:0310",
     "span": 1,
     "source": "　　これは運命だ！　なぁ　キッド！",
-    "translation": "　　这是命运！对吧，小子！"
+    "translation": "　　这是命运！对吧，{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0311",
     "span": 0,
     "source": "モリー「どうした　キッド？",
-    "translation": "{{term:atlas:モリー}}「怎么了，小子？"
+    "translation": "{{term:atlas:モリー}}「怎么了，{{term:internal:キッド|0}}？"
   },
   {
     "id": "83:0311",
@@ -5469,7 +5469,7 @@
     "id": "83:0313",
     "span": 0,
     "source": "モリー「キッドも　女性のひとりやふたりに",
-    "translation": "{{term:atlas:モリー}}「小子也要成为能被"
+    "translation": "{{term:atlas:モリー}}「{{term:internal:キッド|0}}也要成为能被"
   },
   {
     "id": "83:0313",
@@ -5601,7 +5601,7 @@
     "id": "83:0321",
     "span": 0,
     "source": "モリー「おお　キッド！",
-    "translation": "{{term:atlas:モリー}}「哦哦，小子！"
+    "translation": "{{term:atlas:モリー}}「哦哦，{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0321",
@@ -5895,7 +5895,7 @@
     "id": "83:0341",
     "span": 0,
     "source": "モリー「おお　キッド！",
-    "translation": "{{term:atlas:モリー}}「哦哦，小子！"
+    "translation": "{{term:atlas:モリー}}「哦哦，{{term:internal:キッド|0}}！"
   },
   {
     "id": "83:0341",

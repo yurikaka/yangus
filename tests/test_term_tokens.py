@@ -284,6 +284,18 @@ class TermTokenTests(unittest.TestCase):
    if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
    row=files[path][change['entry']]
    self.assertIn('新徽章',term_tokens.expand(row['translation'],registry))
+ def test_kid_address_variants_update_all_bound_occurrences(self):
+  registry=term_tokens.load_registry();registry['internal']['キッド']=['新称呼甲','新称呼乙']
+  report=json.loads((ROOT/'reports/莫力称呼キッド术语绑定.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(report['changes']),911)
+  self.assertEqual(len(report['not_bound']),99)
+  files={}
+  for change in report['changes']:
+   path=change['path']
+   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
+   row=files[path][change['entry']]
+   variant=1 if '{{term:internal:キッド|1}}' in row['translation'] else 0
+   self.assertIn(registry['internal']['キッド'][variant],term_tokens.expand(row['translation'],registry))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'
