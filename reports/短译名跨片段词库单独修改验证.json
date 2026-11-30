@@ -1,0 +1,18 @@
+{
+  "method": "只在内存中将术语あやしの地下水道改为一字井，结构化文本不改；使用原始4742消息资源重建并回读全部记录与翻译。",
+  "limitations": "仅验证消息资源编码和回读，未启动模拟器验证画面；正式词库未改变。",
+  "text_sha256": "5ff2beefaa011887696a9c4a96d4e1714f12f1b2479f121a90a3ee3256ea0ec8",
+  "source_sha256": "5de107b29937afb1e1acdac171b976ca6d6dd3191aedbe7666e0036901e7cccf",
+  "result_sha256": "e4515c06084e84421e2c20878275f5e6309c3ff053c231f76a5bbcad31707371",
+  "record": "83:0897",
+  "readback_spans": [
+    "歌尔达「据传闻说，井",
+    "　　里有几段通往",
+    "秘密通道",
+    "的楼梯。"
+  ],
+  "record_count": 2054,
+  "edited_records": 2026,
+  "edited_spans": 4903,
+  "all_registered_rows_expanded": 87883
+}

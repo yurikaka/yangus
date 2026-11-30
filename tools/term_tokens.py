@@ -36,8 +36,10 @@ def expand(text,registry,_stack=()):
   if n>=len(values):raise ValueError(f'terminology variant out of range: {domain}:{key}|{n}')
   value=expand(values[n],registry,_stack+(ref,))
   if start is None:return value
-  first=int(start);last=int(end) if end else len(value)
-  if first>=last or last>len(value):raise ValueError(f'term slice out of range: {domain}:{key}#{start}:{end}')
+  first=int(start);last=int(end) if end else None
+  if last is not None and first>=last:raise ValueError(f'invalid term slice: {domain}:{key}#{start}:{end}')
+  # A shortened name can leave a later fragment empty. Python's bounded
+  # slices preserve the name exactly while retaining the original controls.
   return value[first:last]
  result=MARKER.sub(replace,text)
  if '{{term:' in result:raise ValueError('malformed or unresolved terminology reference')

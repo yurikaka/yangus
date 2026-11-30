@@ -89,7 +89,9 @@ class TermTokenTests(unittest.TestCase):
   self.registry['internal']['地下水道']=['可疑地下水道']
   self.assertEqual(term_tokens.expand(first,self.registry)+term_tokens.expand(second,self.registry),'可疑地下水道')
   self.registry['internal']['地下水道']=['短']
-  with self.assertRaises(ValueError):term_tokens.expand(first,self.registry)
+  self.assertEqual(term_tokens.expand(first,self.registry),'短')
+  self.assertEqual(term_tokens.expand(second,self.registry),'')
+  with self.assertRaises(ValueError):term_tokens.expand('{{term:internal:地下水道#2:1}}',self.registry)
  def test_subtitle_renders_expanded_term(self):
   with patch.object(term_tokens,'load_registry',return_value=self.registry):
    data=patch_mov_subtitles.render([{'start_frame':1,'duration':2,'translation':'{{term:atlas:スライム}}'}])
