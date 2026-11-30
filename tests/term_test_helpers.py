@@ -79,11 +79,16 @@ NAME_LABELS=json.loads((ROOT/'reports/名称表固定角色标签术语绑定.js
 NAME_LABELS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in NAME_LABELS}
 PRISON_GUARD=json.loads((ROOT/'reports/牢番对白术语绑定.json').read_text(encoding='utf-8'))['changes']
 PRISON_GUARD_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PRISON_GUARD}
+ROLE_FOLLOWUP=json.loads((ROOT/'reports/角色称谓漏绑补充.json').read_text(encoding='utf-8'))['changes']
+ROLE_FOLLOWUP_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ROLE_FOLLOWUP}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in ROLE_FOLLOWUP_BEFORE:
+  before,after=ROLE_FOLLOWUP_BEFORE[key]
+  if value==after:value=before
  if key in PRISON_GUARD_BEFORE:
   before,after=PRISON_GUARD_BEFORE[key]
   if value==after:value=before

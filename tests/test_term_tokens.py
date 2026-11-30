@@ -233,6 +233,18 @@ class TermTokenTests(unittest.TestCase):
    row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
    marker=next(m for m in term_tokens.MARKER.finditer(row['translation']) if m.group(2)=='牢番')
    self.assertIn(registry['internal']['牢番'][int(marker.group(3))],term_tokens.expand(row['translation'],registry))
+ def test_role_followup_updates_from_full_term(self):
+  registry=term_tokens.load_registry()
+  changes=json.loads((ROOT/'reports/角色称谓漏绑补充.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),3)
+  for change in changes:
+   row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
+   marker=next(m for m in term_tokens.MARKER.finditer(change['after']) if m.group(0) not in change['before'])
+   key,index=marker.group(2),int(marker.group(3) or 0)
+   previous=registry['internal'][key][index]
+   registry['internal'][key][index]='更新的完整称谓'
+   self.assertIn('更新的完整称谓',term_tokens.expand(row['translation'],registry))
+   registry['internal'][key][index]=previous
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

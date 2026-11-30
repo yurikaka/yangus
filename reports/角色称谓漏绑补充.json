@@ -1,0 +1,32 @@
+{
+  "scope": "已登记术语重扫中发现的三处角色称谓引用。",
+  "changes": [
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 504,
+      "id": "83:0013",
+      "span": 0,
+      "before": "{{term:internal:ポッピ}}「不过，这个狱卒好像总是",
+      "after": "{{term:internal:ポッピ}}「不过，这个{{term:internal:牢番|0}}好像总是",
+      "reason": "牢番同句描述正在睡觉的狱卒，绑定现有变体。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 820,
+      "id": "83:0136",
+      "span": 1,
+      "before": "　　老夫是{{term:internal:ポッピ}}的爷爷波。",
+      "after": "　　老夫是{{term:internal:ポッピの祖父}}波。",
+      "reason": "原文完整角色称谓，保留内层人物术语依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 726,
+      "id": "83:0139",
+      "span": 0,
+      "before": "{{term:internal:ブラミ}}「原来如此，{{term:internal:魔法屋|0}}的儿子",
+      "after": "{{term:internal:ブラミ}}「原来如此，{{term:internal:魔法屋の息子|1}}",
+      "reason": "原文完整角色称谓，使用保持现用译法的变体。"
+    }
+  ]
+}
