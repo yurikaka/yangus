@@ -1,0 +1,257 @@
+{
+  "scope": "完整命名功能及已绑定类别名称重复指代的补充；仅改变标记结构，保留当前译文和文本片段边界。",
+  "changes": [
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1071,
+      "id": "83:0226",
+      "span": 0,
+      "before": "{{term:internal:ポッピ}}「{{term:internal:おくりもの|1}}{{term:internal:配合}}啊波。",
+      "after": "{{term:internal:ポッピ}}「{{term:internal:おくりもの配合}}啊波。",
+      "reason": "原文完整功能名称，改用递归组合词条，保持现有两部分依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 834,
+      "id": "83:0140",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「{{term:internal:おくりもの|1}}{{term:internal:配合}}……就先",
+      "after": "{{term:atlas:モリー}}「{{term:internal:おくりもの配合}}……就先",
+      "reason": "原文完整功能名称，改用递归组合词条，保持现有两部分依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 839,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「{{term:internal:おくりもの|1}}{{term:internal:配合}}……就先",
+      "after": "{{term:atlas:モリー}}「{{term:internal:おくりもの配合}}……就先",
+      "reason": "原文完整功能名称，改用递归组合词条，保持现有两部分依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 884,
+      "id": "83:0158",
+      "span": 1,
+      "before": "「{{term:internal:おくりもの|1}}配合」了！",
+      "after": "「{{term:internal:おくりもの配合}}」了！",
+      "reason": "同一功能名称跨原有片段，保留片段边界并引用完整名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 990,
+      "id": "83:0194",
+      "span": 1,
+      "before": "「{{term:internal:おくりもの|1}}配合」了！",
+      "after": "「{{term:internal:おくりもの配合}}」了！",
+      "reason": "同一功能名称跨原有片段，保留片段边界并引用完整名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 703,
+      "id": "7c:0006",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 622,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2302,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2302,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "span": 2,
+      "before": "完全不同的新怪物。",
+      "after": "完全不同的新{{term:internal:モンスター}}。",
+      "reason": "原文该处新モンスター；同条说明其余重复名称已绑定，补齐这一处。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3699,
+      "id": "eb:0017",
+      "span": 3,
+      "before": "{{term:internal:信頼度}}低的时候，魔物不愿从壶里出来；",
+      "after": "{{term:internal:信頼度}}低的时候，{{term:internal:魔物}}不愿从壶里出来；",
+      "reason": "前文仲間の魔物的重复指代，译文补出魔物。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3774,
+      "id": "eb:0026",
+      "span": 2,
+      "before": "跟着魔物在空中移动。",
+      "after": "跟着{{term:internal:魔物}}在空中移动。",
+      "reason": "前文飞行魔物的重复指代，译文补出魔物。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2073,
+      "id": "82:0209",
+      "span": 1,
+      "before": "用『{{term:internal:モンスターブック}}』查看成为伙伴的怪物",
+      "after": "用『{{term:internal:モンスターブック}}』查看成为伙伴的{{term:internal:モンスター}}",
+      "reason": "原文仲間にしたモンスター，直接对应怪物。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7861,
+      "id": "8c:1438",
+      "span": 1,
+      "before": "　　任选一种{{term:atlas:スライム}}系魔物作{{term:internal:血統}}，",
+      "after": "　　任选一种{{term:atlas:スライム}}系{{term:internal:魔物}}作{{term:internal:血統}}，",
+      "reason": "配方两亲本均描述为魔物，译文在第一亲本补出类别称谓。"
+    }
+  ]
+}

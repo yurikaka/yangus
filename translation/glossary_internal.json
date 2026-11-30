@@ -13764,6 +13764,16 @@
       "status": "名称表现用译名，待语义和来源审查",
       "basis": "translation/part21_full_draft.json 原版名称表",
       "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
+    },
+    {
+      "source": "おくりもの配合",
+      "translations": [
+        "{{term:internal:おくりもの|1}}{{term:internal:配合}}"
+      ],
+      "category": "系统名称",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "slot-4745 83:0140 莫力明确将该功能命名",
+      "notes": "完整功能名称；默认递归使用赠礼和配合词条，也可单独覆盖完整译名。"
     }
   ],
   "reference_policy": {

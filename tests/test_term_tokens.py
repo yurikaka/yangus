@@ -245,6 +245,18 @@ class TermTokenTests(unittest.TestCase):
    registry['internal'][key][index]='更新的完整称谓'
    self.assertIn('更新的完整称谓',term_tokens.expand(row['translation'],registry))
    registry['internal'][key][index]=previous
+ def test_gift_breeding_complete_term_and_components(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:おくりもの配合}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'赠礼配合')
+  registry['internal']['配合']=['新配合']
+  self.assertEqual(term_tokens.expand(marker,registry),'赠礼新配合')
+  registry['internal']['おくりもの配合']=['功能新名称']
+  changes=json.loads((ROOT/'reports/完整赠礼配合与重复类别术语绑定.json').read_text(encoding='utf-8'))['changes']
+  bound=[c for c in changes if marker in c['after']]
+  self.assertEqual(len(bound),5)
+  for c in bound:
+   row=json.loads((ROOT/c['path']).read_text(encoding='utf-8'))[c['entry']]
+   self.assertIn('功能新名称',term_tokens.expand(row['translation'],registry))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'
