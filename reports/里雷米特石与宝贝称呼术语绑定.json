@@ -1,0 +1,298 @@
+{
+  "scope": "リレミトストーン完整名称、莫力对歌尔达的称呼及登记徽章图标的异体标签；保持现用译文。",
+  "counts": {
+    "stone": 10,
+    "baby": 21,
+    "badge": 1
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 315,
+      "id": "f0:0033",
+      "span": 0,
+      "before": "{{term:internal:リレミト}}石",
+      "after": "{{term:internal:リレミトストーン}}",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1745,
+      "id": "82:0072",
+      "span": 0,
+      "before": "{{term:internal:カーペー}}「这块石头叫{{term:internal:リレミト}}石，站上去",
+      "after": "{{term:internal:カーペー}}「这块石头叫{{term:internal:リレミトストーン}}，站上去",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1786,
+      "id": "82:0088",
+      "span": 0,
+      "before": "{{term:internal:リレミト}}石竟然",
+      "after": "{{term:internal:リレミトストーン}}竟然",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1822,
+      "id": "82:0104",
+      "span": 1,
+      "before": "{{term:internal:リレミト}}石波……去看看波。",
+      "after": "{{term:internal:リレミトストーン}}波……去看看波。",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1833,
+      "id": "82:0109",
+      "span": 1,
+      "before": "{{term:internal:リレミト}}石波。",
+      "after": "{{term:internal:リレミトストーン}}波。",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1864,
+      "id": "82:0121",
+      "span": 0,
+      "before": "{{term:atlas:カンダタ}}「那里的{{term:internal:リレミト}}石",
+      "after": "{{term:atlas:カンダタ}}「那里的{{term:internal:リレミトストーン}}",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2015,
+      "id": "82:0183",
+      "span": 0,
+      "before": "{{term:internal:リレミト}}石竟然",
+      "after": "{{term:internal:リレミトストーン}}竟然",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2096,
+      "id": "82:0219",
+      "span": 0,
+      "before": "{{term:internal:リレミト}}石竟然",
+      "after": "{{term:internal:リレミトストーン}}竟然",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2133,
+      "id": "82:0235",
+      "span": 0,
+      "before": "{{term:internal:リレミト}}石竟然",
+      "after": "{{term:internal:リレミトストーン}}竟然",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 648,
+      "id": "83:0216",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 538,
+      "id": "83:0041",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「……很遗憾，宝贝。",
+      "after": "{{term:atlas:モリー}}「……很遗憾，{{term:internal:ベイビー}}。",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 683,
+      "id": "83:0095",
+      "span": 0,
+      "before": "＊「喵—哇！{{term:internal:リレミト}}石",
+      "after": "＊「喵—哇！{{term:internal:リレミトストーン}}",
+      "reason": "完整设施名称引用独立术语，保留咒文递归依赖和原有文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1012,
+      "id": "83:0438",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 948,
+      "id": "83:0213",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 948,
+      "id": "83:0217",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 948,
+      "id": "83:0218",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 949,
+      "id": "83:0229",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 948,
+      "id": "83:0213",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 948,
+      "id": "83:0207",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 948,
+      "id": "83:0215",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 948,
+      "id": "83:0216",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 948,
+      "id": "83:0224",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 948,
+      "id": "83:0216",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 949,
+      "id": "83:0232",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 948,
+      "id": "83:0327",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2633,
+      "id": "83:0260",
+      "span": 0,
+      "before": "特殊：登记徽章",
+      "after": "特殊：{{term:internal:とうろくバッジ}}",
+      "reason": "特殊图标说明中的登録バッチ对应登记徽章，沿用同一词条；保留原文拼写。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 948,
+      "id": "83:0218",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 948,
+      "id": "83:0214",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 948,
+      "id": "83:0220",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 948,
+      "id": "83:0206",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 948,
+      "id": "83:0205",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 919,
+      "id": "83:0198",
+      "span": 1,
+      "before": "　　看来宝贝你",
+      "after": "　　看来{{term:internal:ベイビー}}你",
+      "reason": "莫力对歌尔达的称呼，保留现用译法。"
+    }
+  ]
+}

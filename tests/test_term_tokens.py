@@ -296,6 +296,22 @@ class TermTokenTests(unittest.TestCase):
    row=files[path][change['entry']]
    variant=1 if '{{term:internal:キッド|1}}' in row['translation'] else 0
    self.assertIn(registry['internal']['キッド'][variant],term_tokens.expand(row['translation'],registry))
+ def test_stone_and_baby_terms_update_reviewed_text(self):
+  registry=term_tokens.load_registry()
+  self.assertEqual(term_tokens.expand('{{term:internal:リレミトストーン}}',registry),'里雷米特石')
+  registry['internal']['リレミト']=['新咒文']
+  self.assertEqual(term_tokens.expand('{{term:internal:リレミトストーン}}',registry),'新咒文石')
+  names={'リレミトストーン':'新设施','ベイビー':'新称呼','とうろくバッジ':'新徽章'}
+  for key,value in names.items():registry['internal'][key]=[value]
+  changes=json.loads((ROOT/'reports/里雷米特石与宝贝称呼术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),32)
+  files={}
+  for change in changes:
+   path=change['path']
+   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
+   row=files[path][change['entry']]
+   key=next(k for k in names if '{{term:internal:'+k+'}}' in row['translation'])
+   self.assertIn(names[key],term_tokens.expand(row['translation'],registry))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'
