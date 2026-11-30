@@ -947,7 +947,7 @@
     {
       "source": "インパスの壷",
       "translations": [
-        "伊恩帕斯之壶"
+        "{{term:internal:インパス}}之壶"
       ],
       "category": "道具",
       "status": "项目审查定稿",
@@ -1380,7 +1380,7 @@
     {
       "source": "アイアンアント",
       "translations": [
-        "铁蚁"
+        "{{term:internal:アンアン}}"
       ],
       "category": "怪物",
       "status": "项目暂定",
@@ -2729,7 +2729,7 @@
     {
       "source": "アストロンのたね",
       "translations": [
-        "阿斯托罗恩种子"
+        "{{term:internal:アストロン}}种子"
       ],
       "category": "道具名",
       "status": "项目暂定",
@@ -2854,7 +2854,7 @@
     {
       "source": "ホイミの杖",
       "translations": [
-        "霍伊米之杖"
+        "{{term:internal:ホイミ}}之杖"
       ],
       "category": "道具",
       "status": "项目暂定",
@@ -3134,7 +3134,7 @@
     {
       "source": "ぼくしゃめいぼ",
       "translations": [
-        "{{term:internal:牧舎めいぼ}}"
+        "{{term:internal:ぼくしゃ}}名册"
       ],
       "category": "系统",
       "status": "原文表记变体",
@@ -3240,6 +3240,536 @@
       "status": "项目现译，待语义复核",
       "basis": "4768 83:0225、0243 当前文本，原文写法独立管理。",
       "notes": "为保留现有译文的独立条目；不因中文同形而自动合并不同日文。"
+    },
+    {
+      "source": "ホイミ",
+      "translations": [
+        "霍伊米"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Heal",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ルーラ",
+      "translations": [
+        "鲁拉"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Zoom",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ラリホー",
+      "translations": [
+        "拉里霍"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Snooze",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "メダパニ",
+      "translations": [
+        "美达帕尼"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Fuddle",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ザメハ",
+      "translations": [
+        "扎美哈"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Cock-a-doodle-doo",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "インパス",
+      "translations": [
+        "伊恩帕斯"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Peep",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "アストロン",
+      "translations": [
+        "阿斯托罗恩"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Kaclang",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "マホトーン",
+      "translations": [
+        "玛霍托恩"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Fizzle",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "世界樹の葉",
+      "translations": [
+        "世界树之叶"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Yggdrasil_leaf",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "命の木の実",
+      "translations": [
+        "生命果实"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Seed_of_life",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ちからのたね",
+      "translations": [
+        "力量种子"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Seed_of_strength",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "まもりのたね",
+      "translations": [
+        "防御种子"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Seed_of_defence",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "すばやさのたね",
+      "translations": [
+        "敏捷种子"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Seed_of_agility",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "毒消し草",
+      "translations": [
+        "解毒草"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Antidotal_herb",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "賢者の杖",
+      "translations": [
+        "贤者法杖"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Sage%27s_staff",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "オーガシールド",
+      "translations": [
+        "巨魔盾"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Ogre_shield",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "こうらの盾",
+      "translations": [
+        "甲壳盾"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Shell_shield",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ちからの盾",
+      "translations": [
+        "力量之盾"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Power_shield",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "はぐれメタルの盾",
+      "translations": [
+        "{{term:atlas:はぐれメタル}}盾"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Liquid_metal_shield",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "メタルキングの盾",
+      "translations": [
+        "{{term:atlas:メタルキング}}盾"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Metal_king_shield",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "シャーマン",
+      "translations": [
+        "萨满"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Heedoo_voodoo",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "おおナメクジ",
+      "translations": [
+        "巨型蛞蝓"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Maulusc",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ぐんたいアリ",
+      "translations": [
+        "军队蚁"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Army_ant",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "バーサーカー",
+      "translations": [
+        "狂战士"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Berserker",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ゾンビマスター",
+      "translations": [
+        "僵尸操纵者"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Voodoogooder",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "マクロベータ",
+      "translations": [
+        "马克洛贝塔"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Troobloovoodoo",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "うみうし",
+      "translations": [
+        "海蛞蝓"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Merlusc",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ゆうれい",
+      "translations": [
+        "幽灵"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Spirit",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ホロゴースト",
+      "translations": [
+        "残暴{{term:atlas:ゴースト}}"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Silhouette",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ラリホーアント",
+      "translations": [
+        "{{term:internal:ラリホー}}蚁"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Somnol_ant",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ディープバイター",
+      "translations": [
+        "深海撕咬者"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Plated_goretoise",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ベビーニュート",
+      "translations": [
+        "幼崽龙"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 fandom-chinese；https://dragon-quest.org/wiki/Sizzard",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "メラリザード",
+      "translations": [
+        "美拉蜥蜴"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 fandom-chinese；https://dragon-quest.org/wiki/Frizzard",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "アイスビックル",
+      "translations": [
+        "冰雪钩爪"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 fandom-chinese；https://dragon-quest.org/wiki/Icikiller",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "クローハンズ",
+      "translations": [
+        "钩爪手"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 fandom-chinese；https://dragon-quest.org/wiki/Claws_%28monster%29",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "オーシャンクロー",
+      "translations": [
+        "海洋钩爪"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 fandom-chinese；https://dragon-quest.org/wiki/Riptide",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ダークナイト",
+      "translations": [
+        "暗黑骑士"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 fandom-chinese；https://dragon-quest.org/wiki/Dark_slime_knight",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "デスカイザー",
+      "translations": [
+        "死亡凯撒"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 fandom-chinese；https://dragon-quest.org/wiki/Master_moosifer",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "タップデビル",
+      "translations": [
+        "跳舞恶魔"
+      ],
+      "category": "怪物",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Tap_devil",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "メガザル",
+      "translations": [
+        "美加扎尔"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Kerplunk",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "マジックバリア",
+      "translations": [
+        "魔法屏障"
+      ],
+      "category": "咒文",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Magic_Barrier",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ウォーハンマー",
+      "translations": [
+        "战锤"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/War_hammer",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "グリンガムのムチ",
+      "translations": [
+        "古林盖姆之鞭"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Gringham_whip",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "こおりのやいば",
+      "translations": [
+        "冰刃"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Icicle_dirk",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "こんぼう",
+      "translations": [
+        "棍棒"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Oaken_club",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ゾンビキラー",
+      "translations": [
+        "斩尸剑"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Zombiesbane_%28Weapon%29",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "デーモンスピア",
+      "translations": [
+        "恶魔之矛"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Demon_spear",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "どうのつるぎ",
+      "translations": [
+        "铜剑"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Copper_sword",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "どくばり",
+      "translations": [
+        "毒针"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Poison_needle",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ドラゴンキラー",
+      "translations": [
+        "斩{{term:atlas:ドラゴン}}剑"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Dragonsbane_%28Weapon%29",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "はおうのオノ",
+      "translations": [
+        "霸王之斧"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Conqueror%27s_axe",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "はがねのはりせん",
+      "translations": [
+        "钢铁折扇"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Slapstick",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "まじんのオノ",
+      "translations": [
+        "魔神之斧"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Headsman%27s_axe",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
     }
   ],
   "reference_policy": {

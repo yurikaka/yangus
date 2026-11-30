@@ -23,9 +23,14 @@ EXTRA_BEFORE={}
 for e in EXTRA:EXTRA_BEFORE.setdefault((e['path'],e['entry']),[]).append((e['before'],e['after']))
 LITERAL=json.loads((ROOT/'reports/术语标记同形候选逐项绑定.json').read_text(encoding='utf-8'))['changes']
 LITERAL_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in LITERAL}
+EXTERNAL=json.loads((ROOT/'reports/已有外部术语补充绑定记录.json').read_text(encoding='utf-8'))['entries']
+EXTERNAL_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in EXTERNAL}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in EXTERNAL_BEFORE:
+  before,after=EXTERNAL_BEFORE[key]
+  if value==after:value=before
  if key in LITERAL_BEFORE:
   before,after=LITERAL_BEFORE[key]
   if value==after:value=before
