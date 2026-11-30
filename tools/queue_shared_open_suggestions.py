@@ -19,7 +19,7 @@ def main():
    for n in pos['证据'].get(kind,[]):
     r=documents[kind]['项目'][n]
     for item in r['证据']:later.append({'映射':kind,'序号':n,'报告':item.get('报告'),'判断':item.get('判断'),'理由':item.get('理由')})
-  for kind in ('three','exceptions','seven'):
+  for kind in ('three','exceptions','seven','replacement_candidates'):
    for n in pos['证据'].get(kind,[]):later.append({'映射':kind,'序号':n,'说明':'完整记录修正或关联线索，需读原报告'})
   if later:counts['具备其他完整记录证据']+=1
   else:counts['暂无其他完整记录证据']+=1
