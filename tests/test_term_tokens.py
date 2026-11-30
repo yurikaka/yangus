@@ -82,6 +82,12 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),original)
   registry['internal']['マンドラゴラ']=['另一名称']
   self.assertEqual(term_tokens.expand(marker,registry),'另一名称')
+ def test_distinct_atlas_names_do_not_follow_accidental_substrings(self):
+  registry=term_tokens.load_registry()
+  for whole,part in [('ジャミラス','ジャミ'),('マカロン','カロン')]:
+   marker='{{term:atlas:'+whole+'}}';before=term_tokens.expand(marker,registry)
+   registry['atlas'][part]=['不相关的新名字']
+   self.assertEqual(term_tokens.expand(marker,registry),before)
  def test_spell_tiers_and_distinct_monsters_are_independent(self):
   registry=term_tokens.load_registry()
   spell='{{term:internal:ベホイミ}}';monster='{{term:atlas:ベホイミスライム}}'
