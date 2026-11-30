@@ -181,6 +181,21 @@ class TermTokenTests(unittest.TestCase):
   registry['internal']['モンスターじいさん']=['怪物爷爷']
   self.assertEqual(term_tokens.expand(preset,registry),'怪物爷爷')
   self.assertEqual(term_tokens.expand('{{term:internal:怪物预设昵称:7e:0154}}',registry),'怪物爷爷')
+ def test_role_title_updates_every_reviewed_dialogue_and_subtitle(self):
+  registry=term_tokens.load_registry();root=ROOT
+  changes=json.loads((root/'reports/角色完整称谓对白字幕补充绑定.json').read_text(encoding='utf-8'))['changes']
+  before={key:term_tokens.expand('{{term:internal:'+key+'}}',registry) for key in ('村長シュロ','大工のカーペー')}
+  registry['internal']['村長シュロ']=['新村长称谓'];registry['internal']['大工のカーペー']=['新木匠称谓']
+  counts={'村長シュロ':0,'大工のカーペー':0}
+  for change in changes:
+   row=json.loads((root/change['path']).read_text(encoding='utf-8'))[change['entry']]
+   marker=next(key for key in counts if '{{term:internal:'+key+'}}' in row['translation'])
+   result=term_tokens.expand(row['translation'],registry)
+   self.assertIn(registry['internal'][marker][0],result)
+   self.assertNotIn(before[marker],result)
+   counts[marker]+=1
+  self.assertEqual(sum(counts.values()),46)
+  self.assertTrue(all(counts.values()))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

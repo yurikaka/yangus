@@ -1,0 +1,373 @@
+{
+  "method": "对整条记录原文与译文逐项核对，完整称谓替换为对应词条；包含字幕及原文跨片段情况。",
+  "changes": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 329,
+      "id": "83:0167",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1744,
+      "id": "82:0071",
+      "before": "{{term:atlas:ヤンガス}}救出了{{term:internal:大工}}{{term:internal:カーペー}}！！",
+      "after": "{{term:atlas:ヤンガス}}救出了{{term:internal:大工のカーペー}}！！",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 179,
+      "id": "83:1818",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1648,
+      "id": "83:0470",
+      "before": "　　{{term:internal:大工}}{{term:internal:カーペー}}先生吗波！？",
+      "after": "　　{{term:internal:大工のカーペー}}先生吗波！？",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1683,
+      "id": "83:0481",
+      "before": "＊「{{term:internal:大工}}{{term:internal:カーペー}}先生都回来了，",
+      "after": "＊「{{term:internal:大工のカーペー}}先生都回来了，",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1701,
+      "id": "83:0487",
+      "before": "　　{{term:internal:大工}}{{term:internal:カーペー}}波……。",
+      "after": "　　{{term:internal:大工のカーペー}}波……。",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1718,
+      "id": "83:0495",
+      "before": "　　就一直没消息的{{term:internal:大工}}{{term:internal:カーペー}}",
+      "after": "　　就一直没消息的{{term:internal:大工のカーペー}}",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1754,
+      "id": "83:0508",
+      "before": "＊「{{term:internal:大工}}{{term:internal:カーペー}}先生都回来了，",
+      "after": "＊「{{term:internal:大工のカーペー}}先生都回来了，",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2056,
+      "id": "83:0621",
+      "before": "＊「听说是{{term:internal:大工}}{{term:internal:カーペー}}为了你们",
+      "after": "＊「听说是{{term:internal:大工のカーペー}}为了你们",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4874,
+      "id": "83:1671",
+      "before": "「{{term:internal:大工}}{{term:internal:カーペー}}」。",
+      "after": "「{{term:internal:大工のカーペー}}」。",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 179,
+      "id": "83:0100",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 179,
+      "id": "83:0401",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 179,
+      "id": "83:0322",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 179,
+      "id": "83:0549",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 179,
+      "id": "83:0301",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 179,
+      "id": "83:0410",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 179,
+      "id": "83:0371",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 179,
+      "id": "83:0215",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 179,
+      "id": "83:0595",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1082,
+      "id": "83:0201",
+      "before": "{{term:internal:シュロ}}「承蒙相救的{{term:internal:大工}}{{term:internal:カーペー}}，",
+      "after": "{{term:internal:シュロ}}「承蒙相救的{{term:internal:大工のカーペー}}，",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 179,
+      "id": "83:0221",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 179,
+      "id": "83:0099",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 179,
+      "id": "83:0200",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 179,
+      "id": "83:0403",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 179,
+      "id": "83:0103",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 179,
+      "id": "83:1003",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 179,
+      "id": "83:0778",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 179,
+      "id": "83:0782",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 179,
+      "id": "83:0783",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 179,
+      "id": "83:0794",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 179,
+      "id": "83:0778",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 179,
+      "id": "83:0772",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 179,
+      "id": "83:0780",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 179,
+      "id": "83:0781",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 179,
+      "id": "83:0789",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 179,
+      "id": "83:0781",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 179,
+      "id": "83:0797",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 179,
+      "id": "83:0892",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 179,
+      "id": "83:0783",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 179,
+      "id": "83:0779",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 179,
+      "id": "83:0785",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 179,
+      "id": "83:0771",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 179,
+      "id": "83:0770",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 179,
+      "id": "83:0763",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 254,
+      "id": "83:0175",
+      "before": "　　　　村长{{term:internal:シュロ}}敬上』",
+      "after": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 0,
+      "id": "#0",
+      "before": "在村长{{term:internal:シュロ}}的召集下",
+      "after": "在{{term:internal:村長シュロ}}的召集下",
+      "reason": "同记录原文确认完整角色称谓，替换原有组成词组合并保留递归依赖。"
+    }
+  ]
+}

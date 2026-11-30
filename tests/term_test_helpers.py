@@ -69,9 +69,14 @@ DEFAULT_NICKNAMES=json.loads((ROOT/'reports/怪物预设昵称术语绑定.json'
 DEFAULT_NICKNAMES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in DEFAULT_NICKNAMES}
 ROLE_NAMES=json.loads((ROOT/'reports/角色完整称谓术语绑定.json').read_text(encoding='utf-8'))['changes']
 ROLE_NAMES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ROLE_NAMES}
+ROLE_DIALOGUE=json.loads((ROOT/'reports/角色完整称谓对白字幕补充绑定.json').read_text(encoding='utf-8'))['changes']
+ROLE_DIALOGUE_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ROLE_DIALOGUE}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in ROLE_DIALOGUE_BEFORE:
+  before,after=ROLE_DIALOGUE_BEFORE[key]
+  if value==after:value=before
  if key in ROLE_NAMES_BEFORE:
   before,after=ROLE_NAMES_BEFORE[key]
   if value==after:value=before
