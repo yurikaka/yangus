@@ -1,4 +1,4 @@
-import sys,unittest
+import json,sys,unittest
 from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
@@ -43,6 +43,22 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'莫力之壶')
   registry['atlas']['モリー']=['新名字']
   self.assertEqual(term_tokens.expand(marker,registry),'新名字之壶')
+ def test_real_compound_binding_can_be_updated_independently(self):
+  registry=term_tokens.load_registry()
+  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
+  text=rows[379]['translation']
+  self.assertEqual(text,'{{term:internal:メタルキングの盾}}')
+  self.assertEqual(term_tokens.expand(text,registry),'金属史莱姆王盾')
+  registry['atlas']['メタルキング']=['金属王']
+  self.assertEqual(term_tokens.expand(text,registry),'金属王盾')
+  registry['internal']['メタルキングの盾']=['王者之盾']
+  self.assertEqual(term_tokens.expand(text,registry),'王者之盾')
+ def test_antidote_kana_alias_tracks_canonical_name(self):
+  registry=term_tokens.load_registry()
+  marker='{{term:internal:どくけしそう}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'解毒草')
+  registry['internal']['毒消し草']=['解毒药草']
+  self.assertEqual(term_tokens.expand(marker,registry),'解毒药草')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

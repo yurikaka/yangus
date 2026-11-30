@@ -1,0 +1,77 @@
+{
+  "method": "逐条核查同记录日文与中文；将完整名称绑定到独立词条，展开前后相等。美加扎尔原文两次而译文一次，绑定实际译文一次。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 364,
+      "id": "01:0012",
+      "before": "{{term:atlas:はぐれメタル}}盾",
+      "after": "{{term:internal:はぐれメタルの盾}}",
+      "reason": "按同记录日文及上下文确认完整名称；保留词库内已有组合依赖，允许单独更新完整名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 379,
+      "id": "01:0016",
+      "before": "{{term:atlas:メタルキング}}盾",
+      "after": "{{term:internal:メタルキングの盾}}",
+      "reason": "按同记录日文及上下文确认完整名称；保留词库内已有组合依赖，允许单独更新完整名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 442,
+      "id": "00:0025",
+      "before": "斩{{term:atlas:ドラゴン}}剑",
+      "after": "{{term:internal:ドラゴンキラー}}",
+      "reason": "按同记录日文及上下文确认完整名称；保留词库内已有组合依赖，允许单独更新完整名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1852,
+      "id": "80:0160",
+      "before": "残暴{{term:atlas:ゴースト}}",
+      "after": "{{term:internal:ホロゴースト}}",
+      "reason": "按同记录日文及上下文确认完整名称；保留词库内已有组合依赖，允许单独更新完整名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7912,
+      "id": "8c:1456",
+      "before": "　　这就是残暴{{term:atlas:ゴースト}}。",
+      "after": "　　这就是{{term:internal:ホロゴースト}}。",
+      "reason": "按同记录日文及上下文确认完整名称；保留词库内已有组合依赖，允许单独更新完整名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8291,
+      "id": "8c:1586",
+      "before": "{{term:atlas:メタルキング}}盾，",
+      "after": "{{term:internal:メタルキングの盾}}，",
+      "reason": "按同记录日文及上下文确认完整名称；保留词库内已有组合依赖，允许单独更新完整名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8417,
+      "id": "8c:1632",
+      "before": "「要我放美加扎尔吗？",
+      "after": "「要我放{{term:internal:メガザル}}吗？",
+      "reason": "按同记录日文及上下文确认完整名称；保留词库内已有组合依赖，允许单独更新完整名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13550,
+      "id": "8c:3574",
+      "before": "　　就会生出残暴{{term:atlas:ゴースト}}……。",
+      "after": "　　就会生出{{term:internal:ホロゴースト}}……。",
+      "reason": "按同记录日文及上下文确认完整名称；保留词库内已有组合依赖，允许单独更新完整名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13571,
+      "id": "8c:3582",
+      "before": "　　就能生出残暴{{term:atlas:ゴースト}}……。",
+      "after": "　　就能生出{{term:internal:ホロゴースト}}……。",
+      "reason": "按同记录日文及上下文确认完整名称；保留词库内已有组合依赖，允许单独更新完整名称。"
+    }
+  ]
+}

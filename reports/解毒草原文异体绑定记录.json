@@ -1,0 +1,807 @@
+{
+  "method": "按同一资源记录，限定日文名称与中文译名出现次数相同且未引用次数与可定位中文字面数一致；仅替换单个文本片段内唯一、非标记的中文字面，重叠候选跳过；展开前后必须一致。",
+  "limitations": "不处理含歧义或多次重复的候选；跨资源同文不自动传播。",
+  "skipped": {
+    "候选中文范围重叠": 0
+  },
+  "entries": [
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2084,
+      "id": "83:0811",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2085,
+      "id": "83:0812",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2116,
+      "id": "83:0824",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2020,
+      "id": "83:0586",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2021,
+      "id": "83:0587",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2052,
+      "id": "83:0599",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2020,
+      "id": "83:0590",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2021,
+      "id": "83:0591",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2052,
+      "id": "83:0603",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2020,
+      "id": "83:0591",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2021,
+      "id": "83:0592",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2052,
+      "id": "83:0604",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2021,
+      "id": "83:0602",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2022,
+      "id": "83:0603",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2053,
+      "id": "83:0615",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2020,
+      "id": "83:0586",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2021,
+      "id": "83:0587",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2052,
+      "id": "83:0599",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2020,
+      "id": "83:0580",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2021,
+      "id": "83:0581",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2052,
+      "id": "83:0593",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2020,
+      "id": "83:0588",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2021,
+      "id": "83:0589",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2052,
+      "id": "83:0601",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2020,
+      "id": "83:0589",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2021,
+      "id": "83:0590",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2052,
+      "id": "83:0602",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2020,
+      "id": "83:0597",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2021,
+      "id": "83:0598",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2052,
+      "id": "83:0610",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2020,
+      "id": "83:0589",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2021,
+      "id": "83:0590",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2052,
+      "id": "83:0602",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2021,
+      "id": "83:0605",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2022,
+      "id": "83:0606",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2053,
+      "id": "83:0618",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2020,
+      "id": "83:0700",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2021,
+      "id": "83:0701",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2052,
+      "id": "83:0713",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2020,
+      "id": "83:0591",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2021,
+      "id": "83:0592",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2052,
+      "id": "83:0604",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2020,
+      "id": "83:0587",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2021,
+      "id": "83:0588",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2052,
+      "id": "83:0600",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2020,
+      "id": "83:0593",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2021,
+      "id": "83:0594",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2052,
+      "id": "83:0606",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2020,
+      "id": "83:0579",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2021,
+      "id": "83:0580",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2052,
+      "id": "83:0592",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2020,
+      "id": "83:0578",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2021,
+      "id": "83:0579",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2052,
+      "id": "83:0591",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1991,
+      "id": "83:0571",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1992,
+      "id": "83:0572",
+      "before": "解毒草",
+      "after": "{{term:internal:どくけしそう}}",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2023,
+      "id": "83:0584",
+      "before": "　　但和解毒草一起",
+      "after": "　　但和{{term:internal:どくけしそう}}一起",
+      "bindings": [
+        {
+          "source": "どくけしそう",
+          "translation": "解毒草",
+          "marker": "{{term:internal:どくけしそう}}"
+        }
+      ]
+    }
+  ]
+}
