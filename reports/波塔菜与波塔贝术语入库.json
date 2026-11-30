@@ -1,0 +1,25 @@
+{
+  "reason": "相同食材及菜名在多个场景重复出现，菜名与食材分别管理，保留现用译名。",
+  "entries": [
+    {
+      "source": "ポッタ菜",
+      "translation": "波塔菜",
+      "category": "食材"
+    },
+    {
+      "source": "ポタル貝",
+      "translation": "波塔贝",
+      "category": "食材"
+    },
+    {
+      "source": "ポッタ菜のソテー",
+      "translation": "黄油炒{{term:internal:ポッタ菜}}",
+      "category": "菜名"
+    },
+    {
+      "source": "ポタル貝の壷焼き",
+      "translation": "壶烤{{term:internal:ポタル貝}}",
+      "category": "菜名"
+    }
+  ]
+}

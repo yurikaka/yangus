@@ -100,6 +100,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'新名字的面具')
   registry['internal']['カンダタのマスク']=['特殊面具']
   self.assertEqual(term_tokens.expand(marker,registry),'特殊面具')
+ def test_food_and_dish_can_be_edited_independently(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:ポッタ菜のソテー}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'黄油炒波塔菜')
+  registry['internal']['ポッタ菜']=['新菜名']
+  self.assertEqual(term_tokens.expand(marker,registry),'黄油炒新菜名')
+  registry['internal']['ポッタ菜のソテー']=['特别料理']
+  self.assertEqual(term_tokens.expand(marker,registry),'特别料理')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

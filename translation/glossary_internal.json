@@ -8530,6 +8530,46 @@
       "status": "游戏名称表现用译名，待语义和来源审查",
       "basis": "translation/part21_full_draft.json 游戏名称表",
       "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "ポッタ菜",
+      "translations": [
+        "波塔菜"
+      ],
+      "category": "食材",
+      "status": "游戏对白现用译名，待来源及语义审查",
+      "basis": "场景对话及选项对同一食材和菜名的说明",
+      "notes": "保留现用译文；菜名递归引用相应食材词条。"
+    },
+    {
+      "source": "ポタル貝",
+      "translations": [
+        "波塔贝"
+      ],
+      "category": "食材",
+      "status": "游戏对白现用译名，待来源及语义审查",
+      "basis": "场景对话及选项对同一食材和菜名的说明",
+      "notes": "保留现用译文；菜名递归引用相应食材词条。"
+    },
+    {
+      "source": "ポッタ菜のソテー",
+      "translations": [
+        "黄油炒{{term:internal:ポッタ菜}}"
+      ],
+      "category": "菜名",
+      "status": "游戏对白现用译名，待来源及语义审查",
+      "basis": "场景对话及选项对同一食材和菜名的说明",
+      "notes": "保留现用译文；菜名递归引用相应食材词条。"
+    },
+    {
+      "source": "ポタル貝の壷焼き",
+      "translations": [
+        "壶烤{{term:internal:ポタル貝}}"
+      ],
+      "category": "菜名",
+      "status": "游戏对白现用译名，待来源及语义审查",
+      "basis": "场景对话及选项对同一食材和菜名的说明",
+      "notes": "保留现用译文；菜名递归引用相应食材词条。"
     }
   ],
   "reference_policy": {
