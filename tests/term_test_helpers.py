@@ -59,9 +59,14 @@ SYSTEM_REMAIN=json.loads((ROOT/'reports/系统复合名称剩余绑定.json').re
 SYSTEM_REMAIN_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in SYSTEM_REMAIN}
 FOODS=json.loads((ROOT/'reports/波塔菜与波塔贝术语绑定.json').read_text(encoding='utf-8'))['entries']
 FOODS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in FOODS}
+CONTEXT_VARIANTS=json.loads((ROOT/'reports/异体及省略名称上下文绑定.json').read_text(encoding='utf-8'))['changes']
+CONTEXT_VARIANTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in CONTEXT_VARIANTS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in CONTEXT_VARIANTS_BEFORE:
+  before,after=CONTEXT_VARIANTS_BEFORE[key]
+  if value==after:value=before
  if key in FOODS_BEFORE:
   before,after=FOODS_BEFORE[key]
   if value==after:value=before

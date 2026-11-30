@@ -1,0 +1,133 @@
+{
+  "method": "逐条核查平假名、混合假名与同记录中省略或分片的名称，不依赖中文同形独自判定。",
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 82,
+      "id": "f2:0084",
+      "before": "创建冒险之书",
+      "after": "创建{{term:internal:冒険の書}}",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 83,
+      "id": "f2:0085",
+      "before": "删除冒险之书",
+      "after": "删除{{term:internal:冒険の書}}",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 84,
+      "id": "f2:0086",
+      "before": "冒险之书１",
+      "after": "{{term:internal:冒険の書}}１",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 85,
+      "id": "f2:0087",
+      "before": "冒险之书２",
+      "after": "{{term:internal:冒険の書}}２",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 86,
+      "id": "f2:0088",
+      "before": "冒险之书３",
+      "after": "{{term:internal:冒険の書}}３",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5355,
+      "id": "8c:0502",
+      "before": "　　魔法，是迷你英雄",
+      "after": "　　魔法，是{{term:internal:プチヒーロー}}",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9948,
+      "id": "8c:2160",
+      "before": "「贝霍玛这东西，",
+      "after": "「{{term:internal:ベホマ}}这东西，",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9960,
+      "id": "8c:2164",
+      "before": "　　依赖贝霍玛，",
+      "after": "　　依赖{{term:internal:ベホマ}}，",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9970,
+      "id": "8c:2167",
+      "before": "　　老是只放贝霍玛，",
+      "after": "　　老是只放{{term:internal:ベホマ}}，",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10992,
+      "id": "8c:2614",
+      "before": "「除了小战士和迷你战士，",
+      "after": "「除了{{term:internal:コロファイター}}和{{term:internal:プチファイター}}，",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11015,
+      "id": "8c:2622",
+      "before": "　　小战士和迷你战士除外。",
+      "after": "　　{{term:internal:コロファイター}}和{{term:internal:プチファイター}}除外。",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11379,
+      "id": "8c:2770",
+      "before": "　　再配上迷你战士或小战士，",
+      "after": "　　再配上{{term:internal:プチファイター}}或{{term:internal:コロファイター}}，",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11403,
+      "id": "8c:2778",
+      "before": "　　配上迷你战士或小战士就会现身哦。",
+      "after": "　　配上{{term:internal:プチファイター}}或{{term:internal:コロファイター}}就会现身哦。",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11925,
+      "id": "8c:2966",
+      "before": "　　配上跳舞胡萝卜或剧毒胡萝卜，",
+      "after": "　　配上{{term:internal:ダンスキャロット}}或{{term:internal:ポイズンキャロット}}，",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11950,
+      "id": "8c:2974",
+      "before": "　　给{{term:internal:テンツク}}配上跳舞胡萝卜",
+      "after": "　　给{{term:internal:テンツク}}配上{{term:internal:ダンスキャロット}}",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11951,
+      "id": "8c:2974",
+      "before": "　　或剧毒胡萝卜，就能生出来啾。",
+      "after": "　　或{{term:internal:ポイズンキャロット}}，就能生出来啾。",
+      "reason": "同记录日文异体或省略表达与上下文确定对应，完整名称引用规范词条。"
+    }
+  ]
+}
