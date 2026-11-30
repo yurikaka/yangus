@@ -48,14 +48,20 @@ def main():
    print(log.read_text(encoding='utf-8')[-12000:],file=sys.stderr)
    raise RuntimeError(f'isolated build failed: {result.returncode}')
   actual_changes={};unexpected=[]
-  for slot in range(4742,4789):
-   old={e['id']:e for e in message_table.parse((BASE/f'{slot}-translated.bin').read_bytes())['messages']};new={e['id']:e for e in message_table.parse((OUTPUT/f'{slot}-translated.bin').read_bytes())['messages']}
-   if old.keys()!=new.keys():raise ValueError(f'record ids changed: {slot}')
+  def compare(label,olddata,newdata):
+   old={e['id']:e for e in message_table.parse(olddata)['messages']};new={e['id']:e for e in message_table.parse(newdata)['messages']}
+   if old.keys()!=new.keys():raise ValueError(f'record ids changed: {label}')
    for ident,record in old.items():
     if record['raw_hex']==new[ident]['raw_hex']:continue
     oldraw=bytes.fromhex(record['raw_hex']);newraw=bytes.fromhex(new[ident]['raw_hex'])
-    if replace_name_in_record(oldraw,'莫力','莫利力')!=newraw:unexpected.append([slot,ident])
-    actual_changes.setdefault(str(slot),[]).append(ident)
+    if replace_name_in_record(oldraw,'莫力','莫利力')!=newraw:unexpected.append([label,ident])
+    actual_changes.setdefault(str(label),[]).append(ident)
+  for slot in range(4742,4789):
+   compare(str(slot),(BASE/f'{slot}-translated.bin').read_bytes(),(OUTPUT/f'{slot}-translated.bin').read_bytes())
+  old154=(BASE/'154-translated.bin').read_bytes();new154=(OUTPUT/'154-translated.bin').read_bytes()
+  for part in (20,21,22):
+   a,b=message_table.locate(old154,part);c,d=message_table.locate(new154,part)
+   compare(f'154:{part}',old154[a:b],new154[c:d])
   if not actual_changes or unexpected:raise ValueError(f'unexpected changed records: {unexpected[:10]}')
   subtitle_report=scratch/'subtitle.json'
   subprocess.run([sys.executable,str(scratch/'tools/verify_built_mov.py'),str(ORIGINAL),str(OUTPUT/'core-menu-research.iso'),str(subtitle_report),'--manifest',str(scratch/'translation/mov_scripts/manifest.json')],cwd=scratch,check=True,stdout=subprocess.DEVNULL)
@@ -63,7 +69,7 @@ def main():
    if sha(ROOT/name)!=digest or sha(scratch/name)!=digest:raise ValueError('structured text changed: '+name)
   iso=OUTPUT/'core-menu-research.iso';baseline=BASE/'core-menu-research.iso'
   if sha(iso)==sha(baseline):raise ValueError('ISO did not change')
-  report={'method':'复制工具和构建输入，仅将临时图鉴中莫力改为三字测试名莫利力；标准构建，核查所有登记文本的展开差异、47个场景消息资源的每个记录字节及字幕回读。对于变化记录，按原消息中的UTF-8文本和带长度的UTF-16BE文本重建预期替换，再逐字节比对。','limitations':'逐字节检查覆盖47个场景消息资源，不覆盖其他消息资源；未测试游戏画面和其他术语。正式词库和文本未更改。','test_name':'莫利力','input_count':len(before),'input_sha256':before,'changed_expanded_rows':expected_rows,'changed_scene_records':sum(map(len,actual_changes.values())),'changed_scene_slots':{k:len(v) for k,v in actual_changes.items()},'unexpected_records':unexpected,'base_iso_sha256':sha(baseline),'test_iso_sha256':sha(iso),'subtitle_verification':json.loads(subtitle_report.read_text(encoding='utf-8'))}
-  REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print('verified changed rows',expected_rows,'scene records',report['changed_scene_records'],flush=True)
+  report={'method':'复制工具和构建输入，仅将临时图鉴中莫力改为三字测试名莫利力；标准构建，核查所有登记文本展开差异、4742至4788共47个独立消息资源（含开场、战斗、道具、菜单）及154内三份对应消息表的每个记录字节，并回读字幕。对于变化记录，按原消息中的UTF-8文本和带长度的UTF-16BE文本重建预期替换，再逐字节比对。','limitations':'逐记录检查消息文本资源，不证明消息表外其他资源逐字节不变；未测试游戏画面和其他术语。正式词库和文本未更改。','test_name':'莫利力','input_count':len(before),'input_sha256':before,'changed_expanded_rows':expected_rows,'changed_resource_records':sum(map(len,actual_changes.values())),'changed_resources':{k:len(v) for k,v in actual_changes.items()},'unexpected_records':unexpected,'base_iso_sha256':sha(baseline),'test_iso_sha256':sha(iso),'subtitle_verification':json.loads(subtitle_report.read_text(encoding='utf-8'))}
+  REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print('verified changed rows',expected_rows,'resource records',report['changed_resource_records'],flush=True)
  shutil.rmtree(OUTPUT)
 if __name__=='__main__':main()
