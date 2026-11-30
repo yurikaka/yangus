@@ -1,0 +1,883 @@
+{
+  "method": "按文件、编号、原文词条或中文候选与既有逐项判断对照，并单列四个新增同形候选；所有当前扫描候选均保留决定和原因。",
+  "limitations": "只汇总这三类扫描的当前结果；不能覆盖未入库专名、未匹配简称、扫描误差或其他历史报告中的候选。暂不绑定表示当前缺证据，不是已证实对象无关。",
+  "source_sha256": {
+    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形文本候选.json": "ec1109a3f32c2fb9d4cafde960d7d6c69f82e34d45e0ab494e4d28401d53a45b",
+    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形候选判断.json": "c4cbfb1e7f86817ec8fcaf296479768ef65112ed9fd0e513ef48215be7597160",
+    "/home/yurikaka/dev/yangus/reports/能力术语剩余候选语境判断.json": "f1c7d064e43453ba5173c0197b86409d67859e8acb30b501d6361722911bff1a",
+    "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "438e3fcc2b85f05bda09a001a9b9b8402033a759011ab45e66623f4b3c8fd13b",
+    "/home/yurikaka/dev/yangus/reports/术语假名异体候选判断.json": "30831e8374f6c771e8adc5f6db4177e573b05df01e629c0d4b6008725f676de9",
+    "reports/当前术语原文匹配候选.json": "d947c08e21554690aa63bebf00d71480c2c5992f93d3234ddc758eca8458c1bc"
+  },
+  "counts": {
+    "不绑定": 91,
+    "暂不绑定": 3,
+    "待机制证据": 3,
+    "未判断": 0
+  },
+  "entries": [
+    {
+      "kind": "中文同形",
+      "file": "translation/menu_settings_draft.json",
+      "id": "f1:0039",
+      "entry": 168,
+      "candidate": "药草",
+      "status": "不绑定",
+      "reason": "原文为草或药草的类别、描述或其他特定药草；不能仅凭中文相同绑定道具やくそう。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/part21_full_draft.json",
+      "id": "6c:0004",
+      "entry": 183,
+      "candidate": "面包",
+      "status": "不绑定",
+      "reason": "此处是「くさりきったパン」道具说明中对该道具的描述，不是普通「パン」的完整名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0170",
+      "entry": 4518,
+      "candidate": "大恶魔",
+      "status": "不绑定",
+      "reason": "原文大悪魔是类别、称谓或巴兹兹的描述，不能等同怪物ギガデーモン。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0175",
+      "entry": 4533,
+      "candidate": "大恶魔",
+      "status": "不绑定",
+      "reason": "原文大悪魔是类别、称谓或巴兹兹的描述，不能等同怪物ギガデーモン。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0365",
+      "entry": 5058,
+      "candidate": "炸弹",
+      "status": "不绑定",
+      "reason": "原文ばくだん为炸弹一般概念，不能等同怪物ボム。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0495",
+      "entry": 5331,
+      "candidate": "大恶魔",
+      "status": "不绑定",
+      "reason": "原文大悪魔是类别、称谓或巴兹兹的描述，不能等同怪物ギガデーモン。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0692",
+      "entry": 5895,
+      "candidate": "毒箭",
+      "status": "暂不绑定",
+      "reason": "射手谈论毒矢，一般描述；没有证据确认是玩家道具「毒の矢」。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0819",
+      "entry": 6254,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0831",
+      "entry": 6289,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0868",
+      "entry": 6397,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0870",
+      "entry": 6404,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0878",
+      "entry": 6425,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0980",
+      "entry": 6722,
+      "candidate": "暴风雪",
+      "status": "不绑定",
+      "reason": "原文ふぶき为天气、攻击或装备描述，不是怪物ブリザード。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:1235",
+      "entry": 7440,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:1968",
+      "entry": 9400,
+      "candidate": "大恶魔",
+      "status": "不绑定",
+      "reason": "原文大悪魔是类别、称谓或巴兹兹的描述，不能等同怪物ギガデーモン。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:1974",
+      "entry": 9418,
+      "candidate": "大恶魔",
+      "status": "不绑定",
+      "reason": "原文大悪魔是类别、称谓或巴兹兹的描述，不能等同怪物ギガデーモン。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:1983",
+      "entry": 9446,
+      "candidate": "大恶魔",
+      "status": "不绑定",
+      "reason": "原文大悪魔是类别、称谓或巴兹兹的描述，不能等同怪物ギガデーモン。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:2096",
+      "entry": 9768,
+      "candidate": "魔法师",
+      "status": "不绑定",
+      "reason": "原文明确说职业，不能等同怪物まほうつかい。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:2602",
+      "entry": 10958,
+      "candidate": "亲爱的",
+      "status": "不绑定",
+      "reason": "原文だいじな修饰朋友，并非人物称呼ハニー。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:2787",
+      "entry": 11424,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:3270",
+      "entry": 12730,
+      "candidate": "小恶魔",
+      "status": "待机制证据",
+      "reason": "原文小悪魔是描述性称呼，具体配方对象是否为インプ仍须语境／机制证据，不绑定怪物专名。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:3278",
+      "entry": 12753,
+      "candidate": "小恶魔",
+      "status": "待机制证据",
+      "reason": "原文小悪魔是描述性称呼，具体配方对象是否为インプ仍须语境／机制证据，不绑定怪物专名。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:3662",
+      "entry": 13798,
+      "candidate": "大恶魔",
+      "status": "不绑定",
+      "reason": "原文大悪魔是类别、称谓或巴兹兹的描述，不能等同怪物ギガデーモン。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0556",
+      "entry": 1859,
+      "candidate": "小屋",
+      "status": "不绑定",
+      "reason": "原文小屋为普通建筑描述，不能等同地点ハウス。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0136",
+      "entry": 819,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0154",
+      "entry": 863,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0177",
+      "entry": 1023,
+      "candidate": "药草",
+      "status": "不绑定",
+      "reason": "原文为草或药草的类别、描述或其他特定药草；不能仅凭中文相同绑定道具やくそう。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4747.json",
+      "id": "7c:0003",
+      "entry": 503,
+      "candidate": "药草",
+      "status": "不绑定",
+      "reason": "原文为草或药草的类别、描述或其他特定药草；不能仅凭中文相同绑定道具やくそう。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4750.json",
+      "id": "7c:0000",
+      "entry": 1163,
+      "candidate": "药草",
+      "status": "不绑定",
+      "reason": "原文为草或药草的类别、描述或其他特定药草；不能仅凭中文相同绑定道具やくそう。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0200",
+      "entry": 878,
+      "candidate": "药草",
+      "status": "不绑定",
+      "reason": "原文为草或药草的类别、描述或其他特定药草；不能仅凭中文相同绑定道具やくそう。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0213",
+      "entry": 909,
+      "candidate": "药草",
+      "status": "不绑定",
+      "reason": "原文为草或药草的类别、描述或其他特定药草；不能仅凭中文相同绑定道具やくそう。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0225",
+      "entry": 939,
+      "candidate": "药草",
+      "status": "不绑定",
+      "reason": "原文为草或药草的类别、描述或其他特定药草；不能仅凭中文相同绑定道具やくそう。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0235",
+      "entry": 965,
+      "candidate": "药草",
+      "status": "不绑定",
+      "reason": "原文为草或药草的类别、描述或其他特定药草；不能仅凭中文相同绑定道具やくそう。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0409",
+      "entry": 942,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0735",
+      "entry": 1913,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0184",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0510",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0151",
+      "entry": 2314,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0163",
+      "entry": 2340,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0188",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0514",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0167",
+      "entry": 2344,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0189",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0515",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0167",
+      "entry": 2346,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0168",
+      "entry": 2354,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0200",
+      "entry": 879,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0526",
+      "entry": 1850,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0178",
+      "entry": 2391,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0179",
+      "entry": 2399,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0184",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0510",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0178",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0504",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0151",
+      "entry": 2314,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0186",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0512",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0187",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0513",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0195",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0521",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0187",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0513",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0203",
+      "entry": 879,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0529",
+      "entry": 1850,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0151",
+      "entry": 2315,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0179",
+      "entry": 2373,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0298",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0624",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0151",
+      "entry": 2314,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0153",
+      "entry": 2319,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0186",
+      "entry": 2403,
+      "candidate": "毒箭",
+      "status": "暂不绑定",
+      "reason": "回忆标题中的敌人毒矢，不能仅凭中文同形认定为道具「毒の矢」。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0219",
+      "entry": 2502,
+      "candidate": "毒箭",
+      "status": "暂不绑定",
+      "reason": "同一回忆标题的确认文本；敌人毒矢是否等同玩家道具缺少机制证据。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0244",
+      "entry": 2576,
+      "candidate": "药草",
+      "status": "不绑定",
+      "reason": "原文为草或药草的类别、描述或其他特定药草；不能仅凭中文相同绑定道具やくそう。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0189",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0515",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0185",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0511",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0191",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0517",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0177",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0503",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0176",
+      "entry": 878,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0502",
+      "entry": 1849,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0151",
+      "entry": 2314,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0169",
+      "entry": 849,
+      "candidate": "吼吼",
+      "status": "不绑定",
+      "reason": "原文为笑声或感叹，不是怪物ゲレゲレ的名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0495",
+      "entry": 1820,
+      "candidate": "黑夜",
+      "status": "不绑定",
+      "reason": "原文为一天中的昼夜时间，不是地点简称夜の間。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/part21_full_draft.json",
+      "id": "ef:0022",
+      "candidate": "ジャンプ",
+      "status": "不绑定",
+      "reason": "技能说明中的普通动作描述"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/part21_full_draft.json",
+      "id": "ef:0091",
+      "candidate": "にらみつけ",
+      "status": "不绑定",
+      "reason": "技能说明中的普通动作描述"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/part21_full_draft.json",
+      "id": "ef:0130",
+      "candidate": "ぶんれつ",
+      "status": "不绑定",
+      "reason": "技能说明中的普通动作描述"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/battle_messages_draft.json",
+      "id": "81:0312",
+      "candidate": "ぶんれつ",
+      "status": "待机制证据",
+      "reason": "普通动作描述，是否应作为技能名称需进一步证据"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0125",
+      "candidate": "つきとばし",
+      "status": "不绑定",
+      "reason": "普通动作描述"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:1086",
+      "candidate": "ホイミ",
+      "status": "不绑定",
+      "reason": "怪物简称，已绑定贝霍伊米史莱姆；霍伊米属于名称子串"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:1134",
+      "candidate": "ベホイミ",
+      "status": "不绑定",
+      "reason": "怪物名称而非咒文，已绑定完整怪物名"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:1154",
+      "candidate": "テンツク",
+      "status": "不绑定",
+      "reason": "已绑定终极打击蛞蝓，基础名是子串"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:1720",
+      "candidate": "ジャンプ",
+      "status": "不绑定",
+      "reason": "跳舞动作而非技能名称"
+    },
+    {
+      "kind": "假名异体",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:3337",
+      "candidate": "かおをあらう",
+      "status": "不绑定",
+      "reason": "普通动作描述：猫说自己洗脸后会下雨，不足以确认是在称呼技能名；不绑定。"
+    }
+  ]
+}
