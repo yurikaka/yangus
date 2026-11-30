@@ -1,0 +1,383 @@
+{
+  "scope": "原版名称表固定角色标签；不同日文独立入库。牢番其他语境的牢头不在本批绑定范围。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1717,
+      "id": "80:0009",
+      "span": 0,
+      "before": "盗贼手下Ａ",
+      "after": "{{term:internal:盗賊子分Ａ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1718,
+      "id": "80:0010",
+      "span": 0,
+      "before": "盗贼手下Ｂ",
+      "after": "{{term:internal:盗賊子分Ｂ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1719,
+      "id": "80:0011",
+      "span": 0,
+      "before": "士兵长",
+      "after": "{{term:internal:兵士長}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1720,
+      "id": "80:0012",
+      "span": 0,
+      "before": "狱卒",
+      "after": "{{term:internal:牢番}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1721,
+      "id": "80:0013",
+      "span": 0,
+      "before": "士兵哥哥",
+      "after": "{{term:internal:兵士兄}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1722,
+      "id": "80:0014",
+      "span": 0,
+      "before": "士兵弟弟",
+      "after": "{{term:internal:兵士弟}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1744,
+      "id": "80:0036",
+      "span": 0,
+      "before": "猫Ａ",
+      "after": "{{term:internal:ネコＡ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1745,
+      "id": "80:0037",
+      "span": 0,
+      "before": "猫Ｂ",
+      "after": "{{term:internal:ネコＢ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1746,
+      "id": "80:0038",
+      "span": 0,
+      "before": "猫Ｃ",
+      "after": "{{term:internal:ネコＣ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1747,
+      "id": "80:0039",
+      "span": 0,
+      "before": "猫Ｄ",
+      "after": "{{term:internal:ネコＤ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1763,
+      "id": "80:0057",
+      "span": 0,
+      "before": "士兵哥哥",
+      "after": "{{term:internal:兵士兄}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1764,
+      "id": "80:0058",
+      "span": 0,
+      "before": "士兵弟弟",
+      "after": "{{term:internal:兵士弟}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1765,
+      "id": "80:0059",
+      "span": 0,
+      "before": "士兵长",
+      "after": "{{term:internal:兵士長}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1772,
+      "id": "80:0066",
+      "span": 0,
+      "before": "猫Ｂ",
+      "after": "{{term:internal:猫Ｂ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2419,
+      "id": "7d:0009",
+      "span": 0,
+      "before": "盗贼手下Ａ",
+      "after": "{{term:internal:盗賊子分Ａ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2420,
+      "id": "7d:0010",
+      "span": 0,
+      "before": "盗贼手下Ｂ",
+      "after": "{{term:internal:盗賊子分Ｂ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2421,
+      "id": "7d:0011",
+      "span": 0,
+      "before": "士兵长",
+      "after": "{{term:internal:兵士長}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2422,
+      "id": "7d:0012",
+      "span": 0,
+      "before": "狱卒",
+      "after": "{{term:internal:牢番}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2423,
+      "id": "7d:0013",
+      "span": 0,
+      "before": "士兵哥哥",
+      "after": "{{term:internal:兵士兄}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2424,
+      "id": "7d:0014",
+      "span": 0,
+      "before": "士兵弟弟",
+      "after": "{{term:internal:兵士弟}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2446,
+      "id": "7d:0036",
+      "span": 0,
+      "before": "猫Ａ",
+      "after": "{{term:internal:ネコＡ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2447,
+      "id": "7d:0037",
+      "span": 0,
+      "before": "猫Ｂ",
+      "after": "{{term:internal:ネコＢ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2448,
+      "id": "7d:0038",
+      "span": 0,
+      "before": "猫Ｃ",
+      "after": "{{term:internal:ネコＣ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2449,
+      "id": "7d:0039",
+      "span": 0,
+      "before": "猫Ｄ",
+      "after": "{{term:internal:ネコＤ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2465,
+      "id": "7d:0057",
+      "span": 0,
+      "before": "士兵哥哥",
+      "after": "{{term:internal:兵士兄}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2466,
+      "id": "7d:0058",
+      "span": 0,
+      "before": "士兵弟弟",
+      "after": "{{term:internal:兵士弟}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2467,
+      "id": "7d:0059",
+      "span": 0,
+      "before": "士兵长",
+      "after": "{{term:internal:兵士長}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2474,
+      "id": "7d:0066",
+      "span": 0,
+      "before": "猫Ｂ",
+      "after": "{{term:internal:猫Ｂ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2727,
+      "id": "7e:0009",
+      "span": 0,
+      "before": "盗贼手下Ａ",
+      "after": "{{term:internal:盗賊子分Ａ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2728,
+      "id": "7e:0010",
+      "span": 0,
+      "before": "盗贼手下Ｂ",
+      "after": "{{term:internal:盗賊子分Ｂ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2729,
+      "id": "7e:0011",
+      "span": 0,
+      "before": "士兵长",
+      "after": "{{term:internal:兵士長}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2730,
+      "id": "7e:0012",
+      "span": 0,
+      "before": "狱卒",
+      "after": "{{term:internal:牢番}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2731,
+      "id": "7e:0013",
+      "span": 0,
+      "before": "士兵哥哥",
+      "after": "{{term:internal:兵士兄}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2732,
+      "id": "7e:0014",
+      "span": 0,
+      "before": "士兵弟弟",
+      "after": "{{term:internal:兵士弟}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2754,
+      "id": "7e:0036",
+      "span": 0,
+      "before": "猫Ａ",
+      "after": "{{term:internal:ネコＡ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2755,
+      "id": "7e:0037",
+      "span": 0,
+      "before": "猫Ｂ",
+      "after": "{{term:internal:ネコＢ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2756,
+      "id": "7e:0038",
+      "span": 0,
+      "before": "猫Ｃ",
+      "after": "{{term:internal:ネコＣ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2757,
+      "id": "7e:0039",
+      "span": 0,
+      "before": "猫Ｄ",
+      "after": "{{term:internal:ネコＤ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2773,
+      "id": "7e:0057",
+      "span": 0,
+      "before": "士兵哥哥",
+      "after": "{{term:internal:兵士兄}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2774,
+      "id": "7e:0058",
+      "span": 0,
+      "before": "士兵弟弟",
+      "after": "{{term:internal:兵士弟}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2775,
+      "id": "7e:0059",
+      "span": 0,
+      "before": "士兵长",
+      "after": "{{term:internal:兵士長}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2782,
+      "id": "7e:0066",
+      "span": 0,
+      "before": "猫Ｂ",
+      "after": "{{term:internal:猫Ｂ}}",
+      "reason": "名称表固定角色标签，保持现有译文；仅替换该文本片段，保留其他片段与控制数据。"
+    }
+  ]
+}

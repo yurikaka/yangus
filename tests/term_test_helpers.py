@@ -75,11 +75,16 @@ MYSTERY_OBJECTS=json.loads((ROOT/'reports/不可思议物件名称术语绑定.j
 MYSTERY_OBJECTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MYSTERY_OBJECTS}
 FAMILY_ROLES=json.loads((ROOT/'reports/角色亲属称谓术语绑定.json').read_text(encoding='utf-8'))['changes']
 FAMILY_ROLES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in FAMILY_ROLES}
+NAME_LABELS=json.loads((ROOT/'reports/名称表固定角色标签术语绑定.json').read_text(encoding='utf-8'))['changes']
+NAME_LABELS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in NAME_LABELS}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in NAME_LABELS_BEFORE:
+  before,after=NAME_LABELS_BEFORE[key]
+  if value==after:value=before
  if key in FAMILY_ROLES_BEFORE:
   before,after=FAMILY_ROLES_BEFORE[key]
   if value==after:value=before
