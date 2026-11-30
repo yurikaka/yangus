@@ -1,0 +1,25 @@
+{
+  "source_iso_sha256": "e2d02ccd0ea70c8ed91cd6ea05f142139e51b7f70db06cd15d0fbd4f8fa9464d",
+  "target_iso_sha256": "bcbe3816f7baa93f51d54352ad0b01bab9bd3aac8dab919c6cf3c5d43c98151d",
+  "files": {
+    "/MOV00JP.BIN;1": {
+      "scripts": 13,
+      "entries": 175,
+      "movie_bytes": 1319010304,
+      "other_bytes_match": true
+    },
+    "/MOV01JP.BIN;1": {
+      "scripts": 16,
+      "entries": 358,
+      "movie_bytes": 1566857216,
+      "other_bytes_match": true
+    },
+    "/MOV02JP.BIN;1": {
+      "scripts": 1,
+      "entries": 12,
+      "movie_bytes": 589672448,
+      "other_bytes_match": true
+    }
+  },
+  "limitations": "Verifies registered byte regions, not subtitle display, sync, audio playback, or unregistered text formats."
+}
