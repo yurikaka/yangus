@@ -10,6 +10,8 @@ class TermTokenTests(unittest.TestCase):
  def test_kana_variant_normalization_preserves_identity(self):
   self.assertEqual(audit_kana_variants.normalize('ｶｵをアラウ'),audit_kana_variants.normalize('かおをあらう'))
   self.assertNotEqual(audit_kana_variants.normalize('ホイミ'),audit_kana_variants.normalize('ベホイミ'))
+  self.assertTrue(audit_kana_variants.has_variant('ホイミとほいみ','ホイミ'))
+  self.assertFalse(audit_kana_variants.has_variant('ホイミとホイミ','ホイミ'))
  def test_texture_metadata_audit_detects_glossary_only_update(self):
   registry={'atlas':{'人物':['旧名']},'internal':{'人物の家':['{{term:atlas:人物}}的家']}}
   entries=[{'id':'1','source':'人物の家','translation':'旧名的家'}, {'id':'2','source':'未知','translation':'未知'}]
