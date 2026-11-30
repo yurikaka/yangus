@@ -5,7 +5,7 @@
     "translation/opening_events_draft.json": "7225ca7d5350d85d5ce89e4944f3eb36fcb67f9b4a6a04fd0f7c33af06c1f3fd",
     "translation/menu_settings_draft.json": "b137c361ba0c3c43c3a83f14bef3bf87537e4982583c199c88836379dae836be",
     "translation/part21_full_draft.json": "2e3b8468ec2cb9cf212c9d405cb28a1b50904d335d301afc9fdb1a5c353cf88a",
-    "translation/battle_messages_draft.json": "a530164ab519dbfd46a3a13c1022fe7a917cd6182db4f2a5cb92e30e8efc26f5",
+    "translation/battle_messages_draft.json": "d969b50228349d5daf46cb58af0f17f3251a87895ed50a29d5b0c9014c9e25e6",
     "translation/shared_scenes/slot-4742.json": "5ff2beefaa011887696a9c4a96d4e1714f12f1b2479f121a90a3ee3256ea0ec8",
     "translation/shared_scenes/slot-4743.json": "796a3695d90258587ddcaf01d2f2221fa0c912bcd08cf45a8e21f996447b1541",
     "translation/shared_scenes/slot-4744.json": "1ad21f4dfb41fa16d8de2ebaadf645656efaaa97fee48523c0a394f29b2ee4bb",
@@ -74,11 +74,11 @@
   },
   "术语库SHA256": {
     "atlas": "d3053cd7aaca8a65f42177e9249ceebd4d5e6785ceb26625377670229c65e20b",
-    "internal": "89d165c5d4aabb23bdccb0a1fdefd27cb3f00c1fe9f571938ca22ec8393df13b"
+    "internal": "f7170dcd01fe565c8b3c66fb1b4934f0b2a08378eb7562490c38c2bcf60e7229"
   },
   "统计": {
-    "出现次数": 92,
-    "不同文字": 13
+    "出现次数": 90,
+    "不同文字": 12
   },
   "候选": [
     {
@@ -476,44 +476,6 @@
         {
           "字典": "atlas",
           "日文": "まほうつかい",
-          "变体": 0
-        }
-      ]
-    },
-    {
-      "文件": "translation/battle_messages_draft.json",
-      "序号": 9783,
-      "id": "8c:2102",
-      "原文": "「ピオリムやホイミの杖は",
-      "当前片段": "「皮欧利姆之杖和{{term:internal:ホイミの杖}}，",
-      "字面文字": "皮欧利姆之杖",
-      "位置": [
-        1,
-        7
-      ],
-      "候选术语": [
-        {
-          "字典": "internal",
-          "日文": "ピオリムの杖",
-          "变体": 0
-        }
-      ]
-    },
-    {
-      "文件": "translation/battle_messages_draft.json",
-      "序号": 9809,
-      "id": "8c:2110",
-      "原文": "　　ピオリムやホイミの杖をふれば",
-      "当前片段": "　　挥舞皮欧利姆之杖或{{term:internal:ホイミの杖}}，",
-      "字面文字": "皮欧利姆之杖",
-      "位置": [
-        4,
-        10
-      ],
-      "候选术语": [
-        {
-          "字典": "internal",
-          "日文": "ピオリムの杖",
           "变体": 0
         }
       ]

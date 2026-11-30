@@ -74,6 +74,14 @@ class TermTokenTests(unittest.TestCase):
   registry['internal']['トルネコ']=['新名字']
   self.assertEqual(term_tokens.expand(text,registry),'新名字来了。')
   self.assertEqual(text,'{{term:internal:トルネコ}}来了。')
+ def test_distinct_mandra_names_remain_independent(self):
+  registry=term_tokens.load_registry()
+  marker='{{term:internal:マンドラゴラ}}'
+  original=term_tokens.expand(marker,registry)
+  registry['atlas']['マンドラ']=['新名称']
+  self.assertEqual(term_tokens.expand(marker,registry),original)
+  registry['internal']['マンドラゴラ']=['另一名称']
+  self.assertEqual(term_tokens.expand(marker,registry),'另一名称')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

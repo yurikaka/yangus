@@ -1,7 +1,7 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "d3053cd7aaca8a65f42177e9249ceebd4d5e6785ceb26625377670229c65e20b",
-  "internal_sha256": "89d165c5d4aabb23bdccb0a1fdefd27cb3f00c1fe9f571938ca22ec8393df13b",
+  "internal_sha256": "f7170dcd01fe565c8b3c66fb1b4934f0b2a08378eb7562490c38c2bcf60e7229",
   "method": "从Git读取转换前每一份结构化消息及登记字幕；将当前输入按术语库展开后比较完整JSON数据。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
@@ -38,7 +38,7 @@
     {
       "path": "translation/battle_messages_draft.json",
       "baseline_sha256": "ae71e05da288e5237695e3f980681a9ac9dece5cffd70a9a189d60902c9b5dc1",
-      "tagged_sha256": "a530164ab519dbfd46a3a13c1022fe7a917cd6182db4f2a5cb92e30e8efc26f5",
+      "tagged_sha256": "d969b50228349d5daf46cb58af0f17f3251a87895ed50a29d5b0c9014c9e25e6",
       "rows": 14889,
       "expanded_equals_baseline": true,
       "tagged_rows": 2287

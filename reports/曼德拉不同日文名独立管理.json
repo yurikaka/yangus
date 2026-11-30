@@ -1,0 +1,23 @@
+{
+  "reason": "不同日文名称无充分证据判为相同词条，保持当前译文但允许各自修订。",
+  "glossary_before": "{{term:atlas:マンドラ}}",
+  "glossary_after": "曼德拉草",
+  "changes": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8052,
+      "id": "8c:1506",
+      "before": "「以{{term:atlas:マンドラ}}为{{term:internal:血統}}，",
+      "after": "「以{{term:internal:マンドラゴラ}}为{{term:internal:血統}}，",
+      "reason": "原文为マンドラゴラ，独立于不同日文名マンドラ；当前显示不变。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8076,
+      "id": "8c:1514",
+      "before": "　　给{{term:atlas:マンドラ}}配上{{term:internal:おおナメクジ}}",
+      "after": "　　给{{term:internal:マンドラゴラ}}配上{{term:internal:おおナメクジ}}",
+      "reason": "原文为マンドラゴラ，独立于不同日文名マンドラ；当前显示不变。"
+    }
+  ]
+}

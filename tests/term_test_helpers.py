@@ -41,9 +41,19 @@ CHAR_CROSS=json.loads((ROOT/'reports/角色怪物术语跨文本绑定记录.jso
 CHAR_CROSS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in CHAR_CROSS}
 CHAR_REMAIN=json.loads((ROOT/'reports/角色怪物剩余候选绑定.json').read_text(encoding='utf-8'))['changes']
 CHAR_REMAIN_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in CHAR_REMAIN}
+MANDRA=json.loads((ROOT/'reports/曼德拉不同日文名独立管理.json').read_text(encoding='utf-8'))['changes']
+MANDRA_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MANDRA}
+PIORIM=json.loads((ROOT/'reports/皮欧利姆并列省略名称绑定.json').read_text(encoding='utf-8'))['changes']
+PIORIM_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PIORIM}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PIORIM_BEFORE:
+  before,after=PIORIM_BEFORE[key]
+  if value==after:value=before
+ if key in MANDRA_BEFORE:
+  before,after=MANDRA_BEFORE[key]
+  if value==after:value=before
  if key in CHAR_REMAIN_BEFORE:
   before,after=CHAR_REMAIN_BEFORE[key]
   if value==after:value=before
