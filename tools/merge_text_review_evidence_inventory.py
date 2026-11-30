@@ -4,7 +4,7 @@ import collections, hashlib, json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 BASE='reports/文本审查总基线r327.json'
-FILES={'individual':'reports/文本审查基线逐项证据映射第一批.json','shared':'reports/文本审查基线主线共享证据映射.json','three':'reports/文本基线三项旧报告变化修正证据.json','exceptions':'reports/文本基线主线共享例外46项修正追溯.json','battle':'reports/战斗历史修改片段与r327映射.json','items':'reports/道具技能历史修改片段与r327映射.json','item_scope':'reports/道具技能名册历史范围索引r327核对.json'}
+FILES={'additional':'reports/文本语义逐项历史证据扩展映射.json','individual':'reports/文本审查基线逐项证据映射第一批.json','shared':'reports/文本审查基线主线共享证据映射.json','three':'reports/文本基线三项旧报告变化修正证据.json','exceptions':'reports/文本基线主线共享例外46项修正追溯.json','battle':'reports/战斗历史修改片段与r327映射.json','items':'reports/道具技能历史修改片段与r327映射.json','item_scope':'reports/道具技能名册历史范围索引r327核对.json'}
 def raw(path):return (ROOT/path).read_bytes()
 def sha(b):return hashlib.sha256(b).hexdigest()
 def main():
@@ -16,11 +16,11 @@ def main():
             loc[key]={'资源':key[0],'编号':key[1],'类别':group['类别'],'原版记录SHA256':group['原版记录SHA256'],'构建记录SHA256':group['构建记录SHA256'],'无日文候选片段':not bool(group['日文候选片段']),'证据':{}}
             order.append(key)
     data={name:json.loads(raw(path)) for name,path in FILES.items()}
-    for name in ('individual','shared','exceptions','battle','items','item_scope'):assert data[name]['基线SHA256']==baseline_sha
+    for name in ('additional','individual','shared','exceptions','battle','items','item_scope'):assert data[name]['基线SHA256']==baseline_sha
     def add(key,kind,index):
         if key not in loc: raise ValueError(('unknown location',key,kind,index))
         loc[key]['证据'].setdefault(kind,[]).append(index)
-    for name in ('individual','shared'):
+    for name in ('additional','individual','shared'):
         for i,row in enumerate(data[name]['项目']):
             key=(row['资源'],row['编号']);g=loc[key]
             assert row['原版记录SHA256']==g['原版记录SHA256'] and row['构建记录SHA256']==g['构建记录SHA256']
@@ -40,7 +40,7 @@ def main():
     counts=collections.defaultdict(collections.Counter)
     for key in sorted(order):
         row=loc[key];e=row['证据'];c=counts[row['类别']];c['记录']+=1
-        full=any(k in e for k in ('individual','shared','three','exceptions'));fragment=any(k in e for k in ('battle','items'));scope='item_scope' in e
+        full=any(k in e for k in ('additional','individual','shared','three','exceptions'));fragment=any(k in e for k in ('battle','items'));scope='item_scope' in e
         if full:c['有当前完整字节定位的判断或修正证据']+=1
         if fragment:c['有当前一致的历史修改片段']+=1
         if scope:c['有历史范围索引']+=1
