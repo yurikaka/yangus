@@ -198,6 +198,18 @@ class TermTokenTests(unittest.TestCase):
    counts[marker]+=1
   self.assertEqual(sum(counts.values()),46)
   self.assertTrue(all(counts.values()))
+ def test_contextual_item_and_subtitle_bindings_follow_terms(self):
+  registry=term_tokens.load_registry()
+  changes=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
+  for change in changes:
+   row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
+   # The dialogue can also contain unrelated markers; select the new one.
+   marker=next(m for m in term_tokens.MARKER.finditer(change['after']) if m.group(0) not in change['before'])
+   key=marker.group(2);before=term_tokens.expand(row['translation'],registry)
+   saved=registry['internal'][key];registry['internal'][key]=['新术语']
+   self.assertIn('新术语',term_tokens.expand(row['translation'],registry))
+   self.assertNotEqual(before,term_tokens.expand(row['translation'],registry))
+   registry['internal'][key]=saved
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

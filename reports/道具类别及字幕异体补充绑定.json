@@ -1,0 +1,37 @@
+{
+  "method": "核对原文与整条记录上下文，绑定对白中省略的怪物之心、对应道具说明中的名称及已审字幕同义表达。",
+  "changes": [
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 724,
+      "id": "83:0108",
+      "before": "{{term:atlas:モリー}}「再多找到些『怪物之心』，",
+      "after": "{{term:atlas:モリー}}「再多找到些『{{term:internal:モンスターのこころ}}』，",
+      "reason": "同记录语境确认是现有术语，保留当前译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1575,
+      "id": "78:0001",
+      "before": "让{{term:internal:魔物}}满足的带骨肉。",
+      "after": "让{{term:internal:魔物}}满足的{{term:internal:ほねつきにく}}。",
+      "reason": "同记录语境确认是现有术语，保留当前译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1578,
+      "id": "78:0002",
+      "before": "豪华的霜降肉。",
+      "after": "豪华的{{term:internal:しもふりにく}}。",
+      "reason": "同记录语境确认是现有术语，保留当前译文。"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_00.json",
+      "entry": 19,
+      "id": 1872,
+      "before": "「复活魔法　来不及了蟹！\t呜哇！！」",
+      "after": "「{{term:internal:復活の魔法}}　来不及了蟹！\t呜哇！！」",
+      "reason": "同记录语境确认是现有术语，保留当前译文。"
+    }
+  ]
+}

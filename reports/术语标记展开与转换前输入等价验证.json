@@ -7,7 +7,7 @@
   "count": {
     "files": 69,
     "rows": 87883,
-    "tagged_rows": 32795,
+    "tagged_rows": 32797,
     "mismatched_files": 0
   },
   "files": [
@@ -30,10 +30,10 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "a0d36d8e133631a203d8bf7f178739683dc93f5f1401a8aaaeac214f4b3ab3ae",
+      "tagged_sha256": "5d264ad2da13f75a6714265c85dfa9579aa842e26870b20128b21cff328b1dbb",
       "rows": 4885,
       "expanded_equals_baseline": true,
-      "tagged_rows": 2082
+      "tagged_rows": 2083
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -62,7 +62,7 @@
     {
       "path": "translation/shared_scenes/slot-4744.json",
       "baseline_sha256": "2eb5befeeb29e88a74fdc9780d956428ff97ba370ad8ae85fe47e993ca6d3804",
-      "tagged_sha256": "2cb78e3c93fedca3fcfe3a3348ad40714242e3fad5851c0d1578aa80ef75e25e",
+      "tagged_sha256": "6eb682e33448d4eeb2ff4d13831eaaaf1e4c124f6ddf879a86c85279eff00c9f",
       "rows": 1338,
       "expanded_equals_baseline": true,
       "tagged_rows": 612
@@ -430,10 +430,10 @@
     {
       "path": "translation/mov_scripts/mov01_00.json",
       "baseline_sha256": "0fa1cf4e316e8aa7e1b6fa943184dbf8736275b561e360ed991581ee20a0a088",
-      "tagged_sha256": "3a4ab83373c2103bc99a2cae8be0bdc5b3af682983e3939d43ab1240c7ed60db",
+      "tagged_sha256": "979abb68fffdf71212f14bb9c8a70f089762fcc005b42be2eafe86da0bd70001",
       "rows": 21,
       "expanded_equals_baseline": true,
-      "tagged_rows": 8
+      "tagged_rows": 9
     },
     {
       "path": "translation/mov_scripts/mov01_01.json",
