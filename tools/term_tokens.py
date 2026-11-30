@@ -19,6 +19,9 @@ def load_registry(atlas_path=ATLAS,internal_path=INTERNAL):
    if not isinstance(key,str) or not key or key in terms or any(not isinstance(v,str) or not v for v in values):raise ValueError(f'invalid {domain} term: {key!r}')
    if values:terms[key]=values
   result[domain]=terms
+ for key in result['atlas'].keys() & result['internal'].keys():
+  if result['internal'][key]!=['{{term:atlas:'+key+'}}']:
+   raise ValueError(f'duplicate terminology must refer to atlas entry: {key}')
  return result
 
 def expand(text,registry,_stack=()):

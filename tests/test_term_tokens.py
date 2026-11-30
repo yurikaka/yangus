@@ -1,4 +1,4 @@
-import json,sys,unittest
+import json,sys,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
@@ -88,6 +88,22 @@ class TermTokenTests(unittest.TestCase):
    marker='{{term:atlas:'+whole+'}}';before=term_tokens.expand(marker,registry)
    registry['atlas'][part]=['不相关的新名字']
    self.assertEqual(term_tokens.expand(marker,registry),before)
+ def test_duplicate_internal_keys_follow_atlas_translation(self):
+  registry=term_tokens.load_registry()
+  duplicates=set(registry['atlas']) & set(registry['internal'])
+  self.assertTrue(duplicates)
+  for key in duplicates:
+   with self.subTest(key=key):
+    self.assertEqual(registry['internal'][key],['{{term:atlas:'+key+'}}'])
+    registry['atlas'][key]=['测试译名']
+    self.assertEqual(term_tokens.expand('{{term:internal:'+key+'}}',registry),'测试译名')
+ def test_conflicting_duplicate_dictionary_entries_fail(self):
+  with tempfile.TemporaryDirectory() as directory:
+   atlas=Path(directory)/'atlas.json';internal=Path(directory)/'internal.json'
+   atlas.write_text(json.dumps({'entries':[{'source':'同名','translation':'甲'}]}))
+   internal.write_text(json.dumps({'entries':[{'source':'同名','translations':['乙']}]}))
+   with self.assertRaisesRegex(ValueError,'duplicate terminology'):
+    term_tokens.load_registry(atlas,internal)
  def test_spell_tiers_and_distinct_monsters_are_independent(self):
   registry=term_tokens.load_registry()
   spell='{{term:internal:ベホイミ}}';monster='{{term:atlas:ベホイミスライム}}'
