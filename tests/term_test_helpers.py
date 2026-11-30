@@ -29,9 +29,24 @@ PENDING=json.loads((ROOT/'reports/外部术语剩余候选逐项绑定.json').re
 PENDING_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PENDING}
 ANTIDOTE=json.loads((ROOT/'reports/解毒草原文异体绑定记录.json').read_text(encoding='utf-8'))['entries']
 ANTIDOTE_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ANTIDOTE}
+ITEM_NAMES=json.loads((ROOT/'reports/道具名称表完整术语绑定.json').read_text(encoding='utf-8'))['changes']
+ITEM_NAMES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_NAMES}
+ITEM_CROSS=json.loads((ROOT/'reports/道具术语跨文本绑定记录.json').read_text(encoding='utf-8'))['entries']
+ITEM_CROSS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CROSS}
+ITEM_REMAIN=json.loads((ROOT/'reports/道具复合名称剩余绑定.json').read_text(encoding='utf-8'))['changes']
+ITEM_REMAIN_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_REMAIN}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in ITEM_REMAIN_BEFORE:
+  before,after=ITEM_REMAIN_BEFORE[key]
+  if value==after:value=before
+ if key in ITEM_CROSS_BEFORE:
+  before,after=ITEM_CROSS_BEFORE[key]
+  if value==after:value=before
+ if key in ITEM_NAMES_BEFORE:
+  before,after=ITEM_NAMES_BEFORE[key]
+  if value==after:value=before
  if key in ANTIDOTE_BEFORE:
   before,after=ANTIDOTE_BEFORE[key]
   if value==after:value=before

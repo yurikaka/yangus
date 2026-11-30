@@ -59,6 +59,14 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'解毒草')
   registry['internal']['毒消し草']=['解毒药草']
   self.assertEqual(term_tokens.expand(marker,registry),'解毒药草')
+ def test_item_names_and_composites_follow_glossary_updates(self):
+  registry=term_tokens.load_registry()
+  item='{{term:internal:ゲルダの焼き立てパン}}'
+  self.assertEqual(term_tokens.expand(item,registry),'歌尔达的现烤面包')
+  registry['atlas']['ゲルダ']=['新名字']
+  self.assertEqual(term_tokens.expand(item,registry),'新名字的现烤面包')
+  registry['internal']['ゲルダの焼き立てパン']=['特制面包']
+  self.assertEqual(term_tokens.expand(item,registry),'特制面包')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

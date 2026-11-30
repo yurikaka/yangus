@@ -2,45 +2,45 @@
   "方法": "在现有术语标记以外的文字中查找与怪物库或内部专名相同的中文，最长词优先；仅生成待判断候选。",
   "限制": "同形词可能是普通词、笑声或另一名词；源词可能被省略、改写或跨控制符。本清单既不是遗漏清单，也不能证明未列出的词均已绑定；必须看上下文和日文再决定。",
   "输入SHA256": {
-    "translation/opening_events_draft.json": "9136b2a6001f29ef480cd0c6861bf81f872f824e3e020e52b2dec1835f9bf33f",
+    "translation/opening_events_draft.json": "648c100da44f7003070ef373c38dedc60513e04eb866869bb65eacba17ef3159",
     "translation/menu_settings_draft.json": "431e87c452e657dd6f482ed05003692646b089ccc99bebe227cc6e9cbd9cb120",
-    "translation/part21_full_draft.json": "8d798eb00b5ab1dda0ce653d30881c7ebc49492db085430e8460247482d0ae86",
-    "translation/battle_messages_draft.json": "9683dc49ca9cc4e3a9fc9dd348df3a2145d927afecf5dda6c1b2c16b31be2195",
-    "translation/shared_scenes/slot-4742.json": "84294596e3a171f9a4fb6c7300a43624996f2ed65f9ac062d07d73b5803ee6e3",
-    "translation/shared_scenes/slot-4743.json": "429940478aaafcbb3d6b155875154deaa4ce402f98e4b002e79e5a807b5aab00",
-    "translation/shared_scenes/slot-4744.json": "ca4aeea985734b02d8328e061c4d93cff1c34531ae069141e534523309ab774a",
-    "translation/shared_scenes/slot-4745.json": "2859ab05d7b35ac8daf9e021033a76f9b5e7aa5ec58bc7774fabdf515c214b83",
-    "translation/shared_scenes/slot-4746.json": "5fd798364204c929c3a5c6bff3c39b905621e2be15bb16e1808b7831a7f1ea7d",
-    "translation/shared_scenes/slot-4747.json": "042baa0a715548799fb9d8747e1d647ae9e29ddee99a24b40948b49646f0d3bc",
-    "translation/shared_scenes/slot-4750.json": "37cfed2e111075d9af4c108fea356a04bf752610f7b827fc0569583c345d28de",
-    "translation/shared_scenes/slot-4751.json": "8ec578eeb5b2a334f7aeee29cff1c0f8125de11b957fbfceea57f71a41349da3",
-    "translation/shared_scenes/slot-4752.json": "3b57ed6229062610910e0efb14b192b0d28665f352ddfb1778727242a4d05290",
-    "translation/shared_scenes/slot-4753.json": "2fa6042896340b64c53d150e309f32afaac598309928589d0497657170fbf94f",
-    "translation/shared_scenes/slot-4754.json": "4b2a523a361785ce7de4f3ebeefc1345c0beccdae6463a49bb537bd9a9787613",
-    "translation/shared_scenes/slot-4755.json": "e4628f59c3b373ded94f2774cdc5b9b12bb32ccf9d205b7b027fc1725f9ed5c4",
-    "translation/shared_scenes/slot-4757.json": "918d0911ca126563af667920cde87befbcf56898571389b6e308324513f502d8",
-    "translation/shared_scenes/slot-4758.json": "3f7737a3408d90d7cadcc2c475bdba1cac714251bc8f49cc22defccbb6bcddbb",
-    "translation/shared_scenes/slot-4766.json": "cb1cbc7720a42afca1c3593a15bd7a2650e3de01a5d5625c9bdea5516bf289fb",
-    "translation/shared_scenes/slot-4768.json": "bf91a08fdf7b3232638392f06bac0006b4facb204ade6456a5a6f890eb65c84f",
-    "translation/shared_scenes/slot-4769.json": "c3fe3807f86b07fb8f253dcb5eededed86b1f15964f6379a808e5b97bba061f6",
-    "translation/shared_scenes/slot-4770.json": "2e17b2a57a6fcf73ba6a698748ba3837a8b90ea227d0513f4508da0d67fc4176",
-    "translation/shared_scenes/slot-4771.json": "c34985f9dc1299908f576c49e63d099c10de580cbafe27fab6ca27eb37ad6fe7",
-    "translation/shared_scenes/slot-4772.json": "43f83b8cfff898db211875ad555e54147027ee30c9767c47bd56994771e4fdb5",
-    "translation/shared_scenes/slot-4773.json": "dc6020e1505acab44bfb04ad61fe3428d9234612c56f4c247c8b56d3e5ed7633",
-    "translation/shared_scenes/slot-4774.json": "eba232567dd93ffc25a1f2369c059e4f97e0ba065aefd7efd3ba42dce54fcabe",
-    "translation/shared_scenes/slot-4775.json": "85d75044f97b7cc5cd9175da5ae8d87ba8036157416cfaf2b626bbe0df5463bd",
-    "translation/shared_scenes/slot-4776.json": "513be54842ca0d96ec669167b93d05b3511f8ef97185af78b9d4d45527d3e714",
-    "translation/shared_scenes/slot-4777.json": "483c60e51a12df03cdd1f56b76a86f7fe63154c4c32d201355188b390422725d",
-    "translation/shared_scenes/slot-4778.json": "0c6d7b132ff99d68fcbd11c3165a79bcf77463a643947c71c64959fdabe3324d",
-    "translation/shared_scenes/slot-4779.json": "27b3043c852b1b7903b0fa2636014f274fb93b8f66063cf896435163c0141616",
-    "translation/shared_scenes/slot-4780.json": "72956c7e6371b8e365f6c5027cbf23a6c5f8e38f61758378bbe9137de7548fc5",
-    "translation/shared_scenes/slot-4781.json": "2efe8e130eefd86a44b11d6ecd81e7678937b3d41c020f88542a7d90ade94557",
-    "translation/shared_scenes/slot-4782.json": "f4409b62cb78e25f3d9983aed776b19cca80f9dd221386d0b838d757e5aa552f",
-    "translation/shared_scenes/slot-4783.json": "6c53df8d870af0bb35a892b75dc6df3ba40409b1b95cb57f5b69bcd9cea925ed",
-    "translation/shared_scenes/slot-4784.json": "67a8d2f31a121ad93b66e046a8d2e4832ce90adffd546e1cabe4124178a82a04",
-    "translation/shared_scenes/slot-4785.json": "3237784d5624224719a124657ebf204fb36d9fba10bd795826e67a13b945d5fa",
-    "translation/shared_scenes/slot-4786.json": "5e2834677780ad209eca640ada3d5ec72ef0cce0f73425c2e30b9b1217298d3c",
-    "translation/prison_dialogue_draft.json": "9d310a0d34aafb7a705fcbf45c2132f90f84b2b15446c41801ab6beb44f9d8a2",
+    "translation/part21_full_draft.json": "956f138338c7431edfc6b55af80a27f768b1493abae8818072328b1485529f8b",
+    "translation/battle_messages_draft.json": "c724400610fe3de7fdb6f71356f493437ed2803e00ed5b9bf11963fa76568b5d",
+    "translation/shared_scenes/slot-4742.json": "aa959e921b925e1d6e9857352524df128d4e4db0ac4e03342819264b3ba1b951",
+    "translation/shared_scenes/slot-4743.json": "bf7e239fe7b38c10a19b4034a240340bc3f7010885eaea6bbf55389ce048fdbf",
+    "translation/shared_scenes/slot-4744.json": "95402d9b663366bee3c8b78908a99b92d27141a619afc16108f91dbfa09ffb35",
+    "translation/shared_scenes/slot-4745.json": "e59adfe7929990620ddb67dea547598c1d903122dc40c6990f8489d255769056",
+    "translation/shared_scenes/slot-4746.json": "c7b2246510c962b96f225aa412cb9c0ddccc182ae76b5a5220ac95832d12342b",
+    "translation/shared_scenes/slot-4747.json": "b411368c7aeac821f9a9c828d613461857446b7862f415820da9c27f475ebb9a",
+    "translation/shared_scenes/slot-4750.json": "935318a47db8e866f47effe4634943f9defa653b8122004b541f339a3138285a",
+    "translation/shared_scenes/slot-4751.json": "783811fead4132c6021c8a645121ae100d9bc691eb19ceb78760461c6ee5d3ca",
+    "translation/shared_scenes/slot-4752.json": "bbb6a5191e33cb6a654611c162d225101078e4160ee98624e3549deac0e1e9b4",
+    "translation/shared_scenes/slot-4753.json": "47132fda29b8d7ac7b3054473ff3fe72a09604138520d974b2f82ecdaf33c339",
+    "translation/shared_scenes/slot-4754.json": "5abbfc3875e4abb1710d865f57de0cdaf13a815ceb11e5e42f3e279a91567ac3",
+    "translation/shared_scenes/slot-4755.json": "0118531a316d42a76cc8aaa6c352d4cb479d6e96cafd17fee250e91aa2dce29a",
+    "translation/shared_scenes/slot-4757.json": "a6421d228106d703205877905d3de1da2b765d03dc85aaf55feab7cf1fa33907",
+    "translation/shared_scenes/slot-4758.json": "b1bb5c31b8bcd1fa3e0ec5c3fffd75ae363e1f18086e3390217994347687ec0c",
+    "translation/shared_scenes/slot-4766.json": "cdb41105296e17b6c9951b4f9c1abf724f40f2da6ace119d94901b8ca4ba6390",
+    "translation/shared_scenes/slot-4768.json": "3e4c7905ccdd4582387aaa4f89cde71da31e60c31f72607747ac9d92394e0f69",
+    "translation/shared_scenes/slot-4769.json": "e499cddd239e1ea4313bc54d00d9436dbdfde0bef26bac834b75b30286d67f04",
+    "translation/shared_scenes/slot-4770.json": "b8e4ef1300e7b1fc3f8daacef24507d24f7af7a7be84149b0c1e6be5a6aed312",
+    "translation/shared_scenes/slot-4771.json": "7d9a6044e41f745235829496c6ee012e79f45145e30a5c70a293d0e9b2ca4c32",
+    "translation/shared_scenes/slot-4772.json": "8ddde6e0e735e5e1060767f5323c96f408b3e0eba818cb098a9fa137e6a06aa9",
+    "translation/shared_scenes/slot-4773.json": "3a0fee66581885472bff3c0e2ced7a6ca7ced95926bcc91238ad8108836fc917",
+    "translation/shared_scenes/slot-4774.json": "d3b9b75cc73f12be58594d8c88866b3d9af01e4ccd6bbbfb4079723f8eb4a834",
+    "translation/shared_scenes/slot-4775.json": "b1b2c028aedbbb915fc996cd783486efa6be52636fdeca5c2fc9baf065a343b3",
+    "translation/shared_scenes/slot-4776.json": "121ac6ef5a606573a41b7ec508397b1edcf342e6f4395de479f9364a314e0a45",
+    "translation/shared_scenes/slot-4777.json": "cc0e036bd550efadbf3e0d13312d1446df71e57d80b89fca9fa1356bc088e8a4",
+    "translation/shared_scenes/slot-4778.json": "3f7d7adeab81719797bd10415067c8ea93528099a8663323da010fa69319c80f",
+    "translation/shared_scenes/slot-4779.json": "88430016dcbd9702f74de78d6a946ea5d07cc1ed8a45d07047c59e84ca4f83c6",
+    "translation/shared_scenes/slot-4780.json": "45d32b0f93bf612547a64690de31294a15d129ff7aa4fc35e997218bdbe69bdf",
+    "translation/shared_scenes/slot-4781.json": "a5182df5078152e08e9fa34dcfc1a2cfad6fc32773f001e6deed198ddd0fc247",
+    "translation/shared_scenes/slot-4782.json": "5172424ec464816a523451a8100522fdb9f54d16a05f443795b20259d04654f7",
+    "translation/shared_scenes/slot-4783.json": "ac3abcefa33c227e69da31a2a347aefeeb2c7ddcc5cb6e3d68827ec69390bd83",
+    "translation/shared_scenes/slot-4784.json": "5d55a89d3921e5f618e040a3a3f02aa07791a820d7df2a5bef273de366a9fb6d",
+    "translation/shared_scenes/slot-4785.json": "ed75ff5340c581cc058d62001535dd568515bf0a8af711ec5c4a0a027a905a54",
+    "translation/shared_scenes/slot-4786.json": "abae812711097cbe95a1d2c40adfb83f717a0d347e784bef912826ea8225a77f",
+    "translation/prison_dialogue_draft.json": "cee7956623ce76e437aa8aadf8e82a77602044ccbc20aa124571270eb5b97679",
     "translation/mov00_prologue_draft.json": "3c8c67bcbc077c2928ef6d1ae84ead2e56e86d824498f18c044f3b7f548b1db2",
     "translation/mov_scripts/mov00_01.json": "189c91fbf917aac8303aded5f191d743b5ecd6a913e36d9f42f9e8a721addf03",
     "translation/mov_scripts/mov00_02.json": "3bbf5cc97fd39452db19c2057373b3096b60f57bc1fd43552b1db9c6d28e254a",
@@ -74,11 +74,11 @@
   },
   "术语库SHA256": {
     "atlas": "d3053cd7aaca8a65f42177e9249ceebd4d5e6785ceb26625377670229c65e20b",
-    "internal": "5156badf43d3437c10bc3de80741fcb00e0187e821a48f6507f31707d6a28f6f"
+    "internal": "20a0b627c558bbe706bda8eae78fa4275f746c603a20b97b9eb756e3659bfb7f"
   },
   "统计": {
-    "出现次数": 88,
-    "不同文字": 10
+    "出现次数": 92,
+    "不同文字": 13
   },
   "候选": [
     {
@@ -102,38 +102,19 @@
     },
     {
       "文件": "translation/part21_full_draft.json",
-      "序号": 368,
-      "id": "01:0013",
-      "原文": "ふぶきの盾",
-      "当前片段": "暴风雪之盾",
-      "字面文字": "暴风雪",
+      "序号": 183,
+      "id": "6c:0004",
+      "原文": "くさりきって　べちょべちょにぬれたパン。",
+      "当前片段": "彻底腐烂、湿得黏糊糊的面包。",
+      "字面文字": "面包",
       "位置": [
-        0,
-        3
+        11,
+        13
       ],
       "候选术语": [
         {
-          "字典": "atlas",
-          "日文": "ブリザード",
-          "变体": 0
-        }
-      ]
-    },
-    {
-      "文件": "translation/part21_full_draft.json",
-      "序号": 654,
-      "id": "0b:0013",
-      "原文": "こごえる吹雪の杖",
-      "当前片段": "刺骨暴风雪之杖",
-      "字面文字": "暴风雪",
-      "位置": [
-        2,
-        5
-      ],
-      "候选术语": [
-        {
-          "字典": "atlas",
-          "日文": "ブリザード",
+          "字典": "internal",
+          "日文": "パン",
           "变体": 0
         }
       ]
@@ -267,6 +248,25 @@
         {
           "字典": "atlas",
           "日文": "ギガデーモン",
+          "变体": 0
+        }
+      ]
+    },
+    {
+      "文件": "translation/battle_messages_draft.json",
+      "序号": 5895,
+      "id": "8c:0692",
+      "原文": "「毒矢は　ひきょう？",
+      "当前片段": "「毒箭卑鄙？",
+      "字面文字": "毒箭",
+      "位置": [
+        1,
+        3
+      ],
+      "候选术语": [
+        {
+          "字典": "internal",
+          "日文": "毒の矢",
           "变体": 0
         }
       ]
@@ -482,6 +482,44 @@
     },
     {
       "文件": "translation/battle_messages_draft.json",
+      "序号": 9783,
+      "id": "8c:2102",
+      "原文": "「ピオリムやホイミの杖は",
+      "当前片段": "「皮欧利姆之杖和{{term:internal:ホイミの杖}}，",
+      "字面文字": "皮欧利姆之杖",
+      "位置": [
+        1,
+        7
+      ],
+      "候选术语": [
+        {
+          "字典": "internal",
+          "日文": "ピオリムの杖",
+          "变体": 0
+        }
+      ]
+    },
+    {
+      "文件": "translation/battle_messages_draft.json",
+      "序号": 9809,
+      "id": "8c:2110",
+      "原文": "　　ピオリムやホイミの杖をふれば",
+      "当前片段": "　　挥舞皮欧利姆之杖或{{term:internal:ホイミの杖}}，",
+      "字面文字": "皮欧利姆之杖",
+      "位置": [
+        4,
+        10
+      ],
+      "候选术语": [
+        {
+          "字典": "internal",
+          "日文": "ピオリムの杖",
+          "变体": 0
+        }
+      ]
+    },
+    {
+      "文件": "translation/battle_messages_draft.json",
       "序号": 10958,
       "id": "8c:2602",
       "原文": "「だいじな　お友だち",
@@ -656,7 +694,7 @@
       "序号": 503,
       "id": "7c:0003",
       "原文": "道具屋では　草やパンなどの　冒険に役立つ",
-      "当前片段": "{{term:internal:道具屋|0}}里可以买到药草和面包等",
+      "当前片段": "{{term:internal:道具屋|0}}里可以买到药草和{{term:internal:パン}}等",
       "字面文字": "药草",
       "位置": [
         28,
@@ -675,7 +713,7 @@
       "序号": 1163,
       "id": "7c:0000",
       "原文": "道具屋では　草やパンなどの　冒険に役立つ",
-      "当前片段": "{{term:internal:道具屋|0}}里可以买到药草和面包等",
+      "当前片段": "{{term:internal:道具屋|0}}里可以买到药草和{{term:internal:パン}}等",
       "字面文字": "药草",
       "位置": [
         28,
@@ -1483,6 +1521,44 @@
         {
           "字典": "atlas",
           "日文": "ゲレゲレ",
+          "变体": 0
+        }
+      ]
+    },
+    {
+      "文件": "translation/shared_scenes/slot-4780.json",
+      "序号": 2403,
+      "id": "83:0186",
+      "原文": "「ラストキラーマシンの毒矢」",
+      "当前片段": "「终极{{term:atlas:キラーマシン}}的毒箭」",
+      "字面文字": "毒箭",
+      "位置": [
+        25,
+        27
+      ],
+      "候选术语": [
+        {
+          "字典": "internal",
+          "日文": "毒の矢",
+          "变体": 0
+        }
+      ]
+    },
+    {
+      "文件": "translation/shared_scenes/slot-4780.json",
+      "序号": 2502,
+      "id": "83:0219",
+      "原文": "「ラストキラーマシンの毒矢」",
+      "当前片段": "「终极{{term:atlas:キラーマシン}}的毒箭」",
+      "字面文字": "毒箭",
+      "位置": [
+        25,
+        27
+      ],
+      "候选术语": [
+        {
+          "字典": "internal",
+          "日文": "毒の矢",
           "变体": 0
         }
       ]

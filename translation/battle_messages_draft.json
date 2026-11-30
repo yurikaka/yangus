@@ -69,7 +69,7 @@
     "id": "81:0155",
     "span": 0,
     "source": "パンがくさってしまった！",
-    "translation": "面包腐烂了！"
+    "translation": "{{term:internal:パン}}腐烂了！"
   },
   {
     "id": "81:0156",
@@ -81,7 +81,7 @@
     "id": "81:0161",
     "span": 0,
     "source": "パンがぬれてしまった！",
-    "translation": "面包被打湿了！"
+    "translation": "{{term:internal:パン}}被打湿了！"
   },
   {
     "id": "81:0162",
@@ -285,19 +285,19 @@
     "id": "81:0452",
     "span": 0,
     "source": "木の矢が飛んできた！",
-    "translation": "木箭飞过来了！"
+    "translation": "{{term:internal:木の矢}}飞过来了！"
   },
   {
     "id": "81:0453",
     "span": 0,
     "source": "鉄の矢が飛んできた！",
-    "translation": "铁箭飞过来了！"
+    "translation": "{{term:internal:鉄の矢}}飞过来了！"
   },
   {
     "id": "81:0454",
     "span": 0,
     "source": "毒の矢が飛んできた！",
-    "translation": "毒箭飞过来了！"
+    "translation": "{{term:internal:毒の矢}}飞过来了！"
   },
   {
     "id": "81:0455",
@@ -315,7 +315,7 @@
     "id": "81:0464",
     "span": 0,
     "source": "もっていたパンがこげてしまった！",
-    "translation": "身上的面包烤焦了！"
+    "translation": "身上的{{term:internal:パン}}烤焦了！"
   },
   {
     "id": "81:0000",
@@ -1989,7 +1989,7 @@
     "id": "81:0140",
     "span": 0,
     "source": "パンになった。",
-    "translation": "变成了面包。"
+    "translation": "变成了{{term:internal:パン}}。"
   },
   {
     "id": "81:0140",
@@ -9777,13 +9777,13 @@
     "id": "82:0019",
     "span": 1,
     "source": "ラリホー草を投げた。",
-    "translation": "{{term:internal:ラリホー}}草。"
+    "translation": "{{term:internal:ラリホー草}}。"
   },
   {
     "id": "82:0020",
     "span": 0,
     "source": "ラリホー草は",
-    "translation": "{{term:internal:ラリホー}}草砸中了"
+    "translation": "{{term:internal:ラリホー草}}砸中了"
   },
   {
     "id": "82:0020",
@@ -9807,7 +9807,7 @@
     "id": "82:0021",
     "span": 1,
     "source": "ラリホー草で　動きをとめる！",
-    "translation": "{{term:internal:ラリホー}}草让它动弹不得！"
+    "translation": "{{term:internal:ラリホー草}}让它动弹不得！"
   },
   {
     "id": "82:0022",
@@ -10533,7 +10533,7 @@
     "id": "82:0076",
     "span": 0,
     "source": "ベビーフォーク（仮）　を手にいれた！",
-    "translation": "宝贝叉（临时）！"
+    "translation": "{{term:internal:ベビーフォーク}}（临时）！"
   },
   {
     "id": "82:0077",
@@ -10593,7 +10593,7 @@
     "id": "82:0081",
     "span": 0,
     "source": "トルネコ「ラリホー草を　投げつければ",
-    "translation": "特鲁尼克「只要把{{term:internal:ラリホー}}草扔过去，"
+    "translation": "特鲁尼克「只要把{{term:internal:ラリホー草}}扔过去，"
   },
   {
     "id": "82:0081",
@@ -11043,7 +11043,7 @@
     "id": "82:0113",
     "span": 0,
     "source": "のこぎりがたな（仮）　を手にいれた！",
-    "translation": "锯刀（临时）！"
+    "translation": "{{term:internal:のこぎりがたな}}（临时）！"
   },
   {
     "id": "82:0114",
@@ -12027,7 +12027,7 @@
     "id": "82:0179",
     "span": 0,
     "source": "ウィンドスピア（仮？）",
-    "translation": "风之矛（临时？）"
+    "translation": "{{term:internal:ウィンドスピア}}（临时？）"
   },
   {
     "id": "82:0179",
@@ -12453,7 +12453,7 @@
     "id": "82:0210",
     "span": 0,
     "source": "インセクトキラー（仮）　を手にいれた！",
-    "translation": "杀虫剑（临时）！"
+    "translation": "{{term:internal:インセクトキラー}}（临时）！"
   },
   {
     "id": "82:0211",
@@ -13533,7 +13533,7 @@
     "id": "82:0288",
     "span": 0,
     "source": "妖精の剣（仮）　を手にいれた！",
-    "translation": "妖精之剑（临时）！"
+    "translation": "{{term:internal:妖精の剣}}（临时）！"
   },
   {
     "id": "82:0289",
@@ -13701,7 +13701,7 @@
     "id": "82:0302",
     "span": 0,
     "source": "メタルキングの剣（仮）　を手にいれた！",
-    "translation": "{{term:atlas:メタルキング}}之剑（临时）！"
+    "translation": "{{term:internal:メタルキングの剣}}（临时）！"
   },
   {
     "id": "82:0303",
@@ -13797,7 +13797,7 @@
     "id": "82:0309",
     "span": 0,
     "source": "会心の指輪（仮）　を手にいれた！",
-    "translation": "会心之戒（临时）！"
+    "translation": "{{term:internal:会心の指輪}}（临时）！"
   },
   {
     "id": "82:0310",
@@ -14679,7 +14679,7 @@
     "id": "82:0379",
     "span": 1,
     "source": "パンだな。",
-    "translation": "面包啊。"
+    "translation": "{{term:internal:パン}}啊。"
   },
   {
     "id": "82:0380",
@@ -14721,7 +14721,7 @@
     "id": "82:0382",
     "span": 1,
     "source": "パンを　食べれば",
-    "translation": "面包"
+    "translation": "{{term:internal:パン}}"
   },
   {
     "id": "82:0382",
@@ -14733,7 +14733,7 @@
     "id": "82:0383",
     "span": 0,
     "source": "トルネコ「パンなどのアイテムは　▲",
-    "translation": "特鲁尼克「面包这类道具，按▲"
+    "translation": "特鲁尼克「{{term:internal:パン}}这类道具，按▲"
   },
   {
     "id": "82:0383",
@@ -15159,7 +15159,7 @@
     "id": "82:0404",
     "span": 1,
     "source": "パンを　使った！",
-    "translation": "面包！"
+    "translation": "{{term:internal:パン}}！"
   },
   {
     "id": "82:0405",
@@ -15237,7 +15237,7 @@
     "id": "82:0410",
     "span": 1,
     "source": "ラリホー草だな。",
-    "translation": "{{term:internal:ラリホー}}草啊。"
+    "translation": "{{term:internal:ラリホー草}}啊。"
   },
   {
     "id": "82:0410",
@@ -15315,7 +15315,7 @@
     "id": "82:0413",
     "span": 3,
     "source": "ラリホー草を　つかってみよう！",
-    "translation": "{{term:internal:ラリホー}}草吧！"
+    "translation": "{{term:internal:ラリホー草}}吧！"
   },
   {
     "id": "82:0414",
@@ -16029,7 +16029,7 @@
     "id": "82:0454",
     "span": 2,
     "source": "パンを　持っていくといい。",
-    "translation": "面包带上吧。"
+    "translation": "{{term:internal:パン}}带上吧。"
   },
   {
     "id": "82:0455",
@@ -16041,7 +16041,7 @@
     "id": "82:0455",
     "span": 1,
     "source": "パンをひとつ　もらった！",
-    "translation": "一个面包！"
+    "translation": "一个{{term:internal:パン}}！"
   },
   {
     "id": "82:0456",
@@ -16527,7 +16527,7 @@
     "id": "82:0486",
     "span": 2,
     "source": "パンを　ひろっていきたまえ！",
-    "translation": "面包！"
+    "translation": "{{term:internal:パン}}！"
   },
   {
     "id": "82:0486",
@@ -16545,7 +16545,7 @@
     "id": "82:0487",
     "span": 1,
     "source": "パンだな。",
-    "translation": "面包啊。"
+    "translation": "{{term:internal:パン}}啊。"
   },
   {
     "id": "82:0488",
@@ -28107,7 +28107,7 @@
     "id": "8c:0230",
     "span": 1,
     "source": "　　みんな　パンが大好きなんだ。",
-    "translation": "全都最爱面包了。"
+    "translation": "全都最爱{{term:internal:パン}}了。"
   },
   {
     "id": "8c:0230",
@@ -28251,7 +28251,7 @@
     "id": "8c:0238",
     "span": 2,
     "source": "　　パンに　目がないのよねえ。",
-    "translation": "就是对面包毫无抵抗力呢。"
+    "translation": "就是对{{term:internal:パン}}毫无抵抗力呢。"
   },
   {
     "id": "8c:0239",
@@ -29787,7 +29787,7 @@
     "id": "8c:0326",
     "span": 0,
     "source": "「くさったパンでも",
-    "translation": "「就算是腐烂的面包，"
+    "translation": "「就算是{{term:internal:くさったパン}}，"
   },
   {
     "id": "8c:0326",
@@ -29919,7 +29919,7 @@
     "id": "8c:0334",
     "span": 0,
     "source": "「くさったパンから",
-    "translation": "「想去掉腐烂的面包里的毒，"
+    "translation": "「想去掉{{term:internal:くさったパン}}里的毒，"
   },
   {
     "id": "8c:0334",
@@ -32355,7 +32355,7 @@
     "id": "8c:0515",
     "span": 2,
     "source": "　　したいが……ムリか？",
-    "translation": "　　木箭毕业了吧……不行吗？"
+    "translation": "　　{{term:internal:木の矢}}毕业了吧……不行吗？"
   },
   {
     "id": "8c:0516",
@@ -35055,7 +35055,7 @@
     "id": "8c:0674",
     "span": 3,
     "source": "大部屋の巻物をよむんだ！ふふふ。",
-    "translation": "大房间卷轴！呵呵呵。"
+    "translation": "{{term:internal:大部屋の巻物}}！呵呵呵。"
   },
   {
     "id": "8c:0675",
@@ -35079,7 +35079,7 @@
     "id": "8c:0676",
     "span": 1,
     "source": "　　鉄の矢の　いりょく　見てくれた？",
-    "translation": "　　铁箭的威力看到了吗？"
+    "translation": "　　{{term:internal:鉄の矢}}的威力看到了吗？"
   },
   {
     "id": "8c:0676",
@@ -35199,7 +35199,7 @@
     "id": "8c:0682",
     "span": 2,
     "source": "大部屋の巻物を使うの。そのあと",
-    "translation": "大房间卷轴。然后"
+    "translation": "{{term:internal:大部屋の巻物}}。然后"
   },
   {
     "id": "8c:0682",
@@ -37317,7 +37317,7 @@
     "id": "8c:0806",
     "span": 3,
     "source": "パンを　落とすかもしれないおに。",
-    "translation": "面包哦，洋葱。"
+    "translation": "{{term:internal:パン}}哦，洋葱。"
   },
   {
     "id": "8c:0807",
@@ -37377,7 +37377,7 @@
     "id": "8c:0810",
     "span": 2,
     "source": "パンを持って　歩いてることが多いの。",
-    "translation": "面包当便当哦。"
+    "translation": "{{term:internal:パン}}当便当哦。"
   },
   {
     "id": "8c:0811",
@@ -44073,7 +44073,7 @@
     "id": "8c:1202",
     "span": 2,
     "source": "毒の矢』を配合すると",
-    "translation": "毒箭』，"
+    "translation": "{{term:internal:毒の矢}}』，"
   },
   {
     "id": "8c:1202",
@@ -44217,7 +44217,7 @@
     "id": "8c:1210",
     "span": 3,
     "source": "毒の矢』を配合すると　生まれるらしい。",
-    "translation": "毒箭』，听说就会诞生。"
+    "translation": "{{term:internal:毒の矢}}』，听说就会诞生。"
   },
   {
     "id": "8c:1211",
@@ -45885,7 +45885,7 @@
     "id": "8c:1318",
     "span": 2,
     "source": "黄金の矢』を",
-    "translation": "黄金箭』，"
+    "translation": "{{term:internal:黄金の矢}}』，"
   },
   {
     "id": "8c:1318",
@@ -45969,7 +45969,7 @@
     "id": "8c:1322",
     "span": 2,
     "source": "黄金の矢』",
-    "translation": "黄金箭』"
+    "translation": "{{term:internal:黄金の矢}}』"
   },
   {
     "id": "8c:1322",
@@ -49449,7 +49449,7 @@
     "id": "8c:1570",
     "span": 2,
     "source": "黄金のパン』を",
-    "translation": "黄金面包』当礼物，"
+    "translation": "{{term:internal:黄金のパン}}』当礼物，"
   },
   {
     "id": "8c:1570",
@@ -49677,7 +49677,7 @@
     "id": "8c:1582",
     "span": 3,
     "source": "黄金のパン』をあたえれば　よいとか。",
-    "translation": "黄金面包』就能生出来。"
+    "translation": "{{term:internal:黄金のパン}}』就能生出来。"
   },
   {
     "id": "8c:1583",
@@ -52275,7 +52275,7 @@
     "id": "8c:1734",
     "span": 3,
     "source": "毒の矢を　おくるとよいらしいです。",
-    "translation": "毒箭。"
+    "translation": "{{term:internal:毒の矢}}。"
   },
   {
     "id": "8c:1735",
@@ -52401,7 +52401,7 @@
     "id": "8c:1742",
     "span": 1,
     "source": "毒の矢を",
-    "translation": "毒箭当作{{term:internal:おくりもの|0}}，"
+    "translation": "{{term:internal:毒の矢}}当作{{term:internal:おくりもの|0}}，"
   },
   {
     "id": "8c:1742",
@@ -53037,7 +53037,7 @@
     "id": "8c:1778",
     "span": 2,
     "source": "大部屋の巻物を……",
-    "translation": "大房间卷轴……"
+    "translation": "{{term:internal:大部屋の巻物}}……"
   },
   {
     "id": "8c:1778",
@@ -53193,7 +53193,7 @@
     "id": "8c:1786",
     "span": 2,
     "source": "大部屋の巻物を",
-    "translation": "大房间卷轴"
+    "translation": "{{term:internal:大部屋の巻物}}"
   },
   {
     "id": "8c:1786",
@@ -53667,7 +53667,7 @@
     "id": "8c:1814",
     "span": 0,
     "source": "ボミオスの杖を当てたら",
-    "translation": "波米欧斯之杖命中后，"
+    "translation": "{{term:internal:ボミオスの杖}}命中后，"
   },
   {
     "id": "8c:1814",
@@ -53811,7 +53811,7 @@
     "id": "8c:1822",
     "span": 0,
     "source": "ボミオスの杖をふったら",
-    "translation": "波米欧斯之杖，"
+    "translation": "{{term:internal:ボミオスの杖}}，"
   },
   {
     "id": "8c:1822",
@@ -55947,7 +55947,7 @@
     "id": "8c:1942",
     "span": 0,
     "source": "遠投のお守りを",
-    "translation": "远投护符后，"
+    "translation": "{{term:internal:遠投のお守り}}后，"
   },
   {
     "id": "8c:1942",
@@ -56091,7 +56091,7 @@
     "id": "8c:1950",
     "span": 2,
     "source": "遠投のお守りを装備して",
-    "translation": "远投护符，再投出"
+    "translation": "{{term:internal:遠投のお守り}}，再投出"
   },
   {
     "id": "8c:1950",
@@ -57777,7 +57777,7 @@
     "id": "8c:2050",
     "span": 1,
     "source": "黄金の壷』と",
-    "translation": "黄金之壶』的东西，"
+    "translation": "{{term:internal:黄金の壷}}』的东西，"
   },
   {
     "id": "8c:2050",
@@ -57981,7 +57981,7 @@
     "id": "8c:2062",
     "span": 1,
     "source": "黄金の壷』を",
-    "translation": "黄金之壶』的话，"
+    "translation": "{{term:internal:黄金の壷}}』的话，"
   },
   {
     "id": "8c:2062",
@@ -62235,7 +62235,7 @@
     "id": "8c:2325",
     "span": 0,
     "source": "「おいらの　銀の矢で",
-    "translation": "「用俺的银箭"
+    "translation": "「用俺的{{term:internal:銀の矢}}"
   },
   {
     "id": "8c:2325",
@@ -62355,7 +62355,7 @@
     "id": "8c:2332",
     "span": 1,
     "source": "　　銀の矢が　あなたを　グサッと",
-    "translation": "　　小心被银箭"
+    "translation": "　　小心被{{term:internal:銀の矢}}"
   },
   {
     "id": "8c:2332",
@@ -62385,7 +62385,7 @@
     "id": "8c:2334",
     "span": 1,
     "source": "　　この銀の矢が　つきるまで",
-    "translation": "　　我会把银箭"
+    "translation": "　　我会把{{term:internal:銀の矢}}"
   },
   {
     "id": "8c:2334",
@@ -70965,7 +70965,7 @@
     "id": "8c:2930",
     "span": 2,
     "source": "ブレッドハンド』を",
-    "translation": "面包手』当礼物，"
+    "translation": "{{term:internal:ブレッドハンド}}』当礼物，"
   },
   {
     "id": "8c:2930",
@@ -71169,7 +71169,7 @@
     "id": "8c:2942",
     "span": 3,
     "source": "ブレッドハンド』を使うの。",
-    "translation": "面包手』当礼物。"
+    "translation": "{{term:internal:ブレッドハンド}}』当礼物。"
   },
   {
     "id": "8c:2943",
@@ -77463,7 +77463,7 @@
     "id": "8c:3334",
     "span": 2,
     "source": "　　パンなんだみゃ～　じゅるり……。",
-    "translation": "　　面包喵～吸溜……。"
+    "translation": "　　{{term:internal:パン}}喵～吸溜……。"
   },
   {
     "id": "8c:3335",
@@ -77523,7 +77523,7 @@
     "id": "8c:3338",
     "span": 1,
     "source": "　　好物のパンが　コイしいのみゃ。",
-    "translation": "　　咱又馋面包了喵。"
+    "translation": "　　咱又馋{{term:internal:パン}}了喵。"
   },
   {
     "id": "8c:3338",
@@ -86469,7 +86469,7 @@
     "id": "8c:4038",
     "span": 1,
     "source": "合成の壷』",
-    "translation": "合成之壶』，"
+    "translation": "{{term:internal:合成の壷}}』，"
   },
   {
     "id": "8c:4038",
@@ -86613,7 +86613,7 @@
     "id": "8c:4046",
     "span": 1,
     "source": "合成の壷』には",
-    "translation": "合成之壶』，"
+    "translation": "{{term:internal:合成の壷}}』，"
   },
   {
     "id": "8c:4046",
