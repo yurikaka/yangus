@@ -15,7 +15,7 @@ def main():
  for e in review['项目']:
   if not e['列出片段均一致'] or e['历史判断'] not in ('建议修正','建议润色','建议统一用语'):continue
   pos=positions[(4742,e['编号'])];later=[]
-  for kind in ('individual','shared','additional'):
+  for kind in ('individual','shared','additional','current_records'):
    for n in pos['证据'].get(kind,[]):
     r=documents[kind]['项目'][n]
     for item in r['证据']:later.append({'映射':kind,'序号':n,'报告':item.get('报告'),'判断':item.get('判断'),'理由':item.get('理由')})
