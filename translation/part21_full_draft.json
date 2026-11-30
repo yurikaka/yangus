@@ -27,7 +27,7 @@
     "id": "09:0009",
     "span": 0,
     "source": "しあわせのたね",
-    "translation": "幸福种子"
+    "translation": "{{term:internal:しあわせのたね}}"
   },
   {
     "id": "09:0011",
@@ -63,7 +63,7 @@
     "id": "09:0029",
     "span": 0,
     "source": "やくそう",
-    "translation": "药草"
+    "translation": "{{term:internal:やくそう}}"
   },
   {
     "id": "09:0030",
@@ -81,37 +81,37 @@
     "id": "0b:0035",
     "span": 0,
     "source": "ホイミの杖",
-    "translation": "霍伊米之杖"
+    "translation": "{{term:internal:ホイミの杖}}"
   },
   {
     "id": "0c:0007",
     "span": 0,
     "source": "モリーの壷",
-    "translation": "莫力之壶"
+    "translation": "{{term:internal:モリーの壷}}"
   },
   {
     "id": "0c:0009",
     "span": 0,
     "source": "モリーの壷",
-    "translation": "莫力之壶"
+    "translation": "{{term:internal:モリーの壷}}"
   },
   {
     "id": "0c:0012",
     "span": 0,
     "source": "保存の壷",
-    "translation": "保存之壶"
+    "translation": "{{term:internal:保存の壷}}"
   },
   {
     "id": "0c:0015",
     "span": 0,
     "source": "モリーの壷",
-    "translation": "莫力之壶"
+    "translation": "{{term:internal:モリーの壷}}"
   },
   {
     "id": "68:0002",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0002",
@@ -129,7 +129,7 @@
     "id": "68:0004",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0004",
@@ -165,13 +165,13 @@
     "id": "6d:0002",
     "span": 2,
     "source": "モンスターに投げるとＨＰが回復してしまうぞ。",
-    "translation": "扔向怪物会使其恢复ＨＰ。"
+    "translation": "扔向{{term:internal:モンスター}}会使其恢复ＨＰ。"
   },
   {
     "id": "6d:0002",
     "span": 3,
     "source": "仲間モンスターに投げるとつかれを少し取るぞ。",
-    "translation": "扔向伙伴怪物可略微消除疲劳。"
+    "translation": "扔向{{term:internal:仲間モンスター}}可略微消除疲劳。"
   },
   {
     "id": "6d:0009",
@@ -201,13 +201,13 @@
     "id": "6d:0011",
     "span": 2,
     "source": "モンスターに投げるとＨＰが回復してしまうぞ。",
-    "translation": "扔向怪物会使其恢复ＨＰ。"
+    "translation": "扔向{{term:internal:モンスター}}会使其恢复ＨＰ。"
   },
   {
     "id": "6d:0011",
     "span": 3,
     "source": "仲間モンスターに投げるとつかれを完全に取るぞ。",
-    "translation": "扔向伙伴怪物可完全消除疲劳。"
+    "translation": "扔向{{term:internal:仲間モンスター}}可完全消除疲劳。"
   },
   {
     "id": "6d:0013",
@@ -297,7 +297,7 @@
     "id": "6d:0029",
     "span": 2,
     "source": "モンスターに投げるとＨＰが回復してしまうぞ。",
-    "translation": "扔向怪物会使其恢复ＨＰ。"
+    "translation": "扔向{{term:internal:モンスター}}会使其恢复ＨＰ。"
   },
   {
     "id": "6d:0030",
@@ -315,19 +315,19 @@
     "id": "6f:0009",
     "span": 0,
     "source": "モンスターのＨＰを　すごく回復させてしまうぞ。",
-    "translation": "会使怪物大量恢复ＨＰ。"
+    "translation": "会使{{term:internal:モンスター}}大量恢复ＨＰ。"
   },
   {
     "id": "6f:0035",
     "span": 0,
     "source": "モンスターのＨＰを　少し回復させてしまうぞ。",
-    "translation": "会使怪物略微恢复ＨＰ。"
+    "translation": "会使{{term:internal:モンスター}}略微恢复ＨＰ。"
   },
   {
     "id": "70:0007",
     "span": 0,
     "source": "ちょっと遠くのモンスターをつかまえて",
-    "translation": "可以捕捉稍远处的怪物，"
+    "translation": "可以捕捉稍远处的{{term:internal:モンスター}}，"
   },
   {
     "id": "70:0007",
@@ -351,7 +351,7 @@
     "id": "70:0009",
     "span": 0,
     "source": "遠くのモンスターをつかまえて",
-    "translation": "可以捕捉远处的怪物，"
+    "translation": "可以捕捉远处的{{term:internal:モンスター}}，"
   },
   {
     "id": "70:0009",
@@ -411,7 +411,7 @@
     "id": "70:0015",
     "span": 0,
     "source": "モンスターをつかまえて",
-    "translation": "可以捕捉怪物，"
+    "translation": "可以捕捉{{term:internal:モンスター}}，"
   },
   {
     "id": "70:0015",
@@ -441,7 +441,7 @@
     "id": "09:0003",
     "span": 0,
     "source": "黄金の草",
-    "translation": "黄金草"
+    "translation": "{{term:internal:黄金の草}}"
   },
   {
     "id": "6d:0003",
@@ -465,13 +465,13 @@
     "id": "09:0004",
     "span": 0,
     "source": "踊り草",
-    "translation": "舞蹈草"
+    "translation": "{{term:internal:踊り草}}"
   },
   {
     "id": "6d:0004",
     "span": 0,
     "source": "モンスターに投げて飲ませると",
-    "translation": "扔给怪物服用后，"
+    "translation": "扔给{{term:internal:モンスター}}服用后，"
   },
   {
     "id": "6d:0004",
@@ -507,7 +507,7 @@
     "id": "6d:0005",
     "span": 2,
     "source": "正面のモンスターを攻撃するぞ。",
-    "translation": "攻击正面的怪物。"
+    "translation": "攻击正面的{{term:internal:モンスター}}。"
   },
   {
     "id": "09:0007",
@@ -543,13 +543,13 @@
     "id": "6d:0010",
     "span": 1,
     "source": "マヒ攻撃に　たえることができるようになるぞ。",
-    "translation": "能够抵抗麻痹攻击。"
+    "translation": "能够抵抗{{term:internal:マヒ}}攻击。"
   },
   {
     "id": "09:0012",
     "span": 0,
     "source": "上やくそう",
-    "translation": "上等药草"
+    "translation": "{{term:internal:上やくそう}}"
   },
   {
     "id": "6d:0012",
@@ -567,7 +567,7 @@
     "id": "6d:0012",
     "span": 2,
     "source": "モンスターに投げるとＨＰが回復してしまうぞ。",
-    "translation": "扔向怪物会使其恢复ＨＰ。"
+    "translation": "扔向{{term:internal:モンスター}}会使其恢复ＨＰ。"
   },
   {
     "id": "09:0016",
@@ -591,7 +591,7 @@
     "id": "09:0017",
     "span": 0,
     "source": "特やくそう",
-    "translation": "特级药草"
+    "translation": "{{term:internal:特やくそう}}"
   },
   {
     "id": "6d:0017",
@@ -609,7 +609,7 @@
     "id": "6d:0017",
     "span": 2,
     "source": "モンスターに投げるとＨＰが回復してしまうぞ。",
-    "translation": "扔向怪物会使其恢复ＨＰ。"
+    "translation": "扔向{{term:internal:モンスター}}会使其恢复ＨＰ。"
   },
   {
     "id": "09:0018",
@@ -639,7 +639,7 @@
     "id": "6d:0019",
     "span": 0,
     "source": "モンスターに投げて飲ませると",
-    "translation": "扔给怪物服用后，"
+    "translation": "扔给{{term:internal:モンスター}}服用后，"
   },
   {
     "id": "6d:0019",
@@ -669,7 +669,7 @@
     "id": "6d:0020",
     "span": 2,
     "source": "おなかの最大値が　少し下がってしまうぞ。",
-    "translation": "饱腹度上限也会略微下降。"
+    "translation": "{{term:internal:おなかの最大値}}也会略微下降。"
   },
   {
     "id": "09:0021",
@@ -711,19 +711,19 @@
     "id": "09:0023",
     "span": 0,
     "source": "マヒのたね",
-    "translation": "麻痹种子"
+    "translation": "{{term:internal:マヒのたね}}"
   },
   {
     "id": "6d:0023",
     "span": 0,
     "source": "モンスターに投げて飲ませると",
-    "translation": "扔给怪物服用后，"
+    "translation": "扔给{{term:internal:モンスター}}服用后，"
   },
   {
     "id": "6d:0023",
     "span": 1,
     "source": "しばらく「マヒ状態」にして",
-    "translation": "可使其暂时陷入「麻痹状态」，"
+    "translation": "可使其暂时陷入「{{term:internal:マヒ}}状态」，"
   },
   {
     "id": "6d:0023",
@@ -747,7 +747,7 @@
     "id": "6d:0025",
     "span": 1,
     "source": "おなかの最大値が",
-    "translation": "饱腹度上限"
+    "translation": "{{term:internal:おなかの最大値}}"
   },
   {
     "id": "6d:0025",
@@ -795,13 +795,13 @@
     "id": "6d:0028",
     "span": 0,
     "source": "モンスターに投げて飲ませると",
-    "translation": "扔给怪物服用后，"
+    "translation": "扔给{{term:internal:モンスター}}服用后，"
   },
   {
     "id": "6d:0028",
     "span": 1,
     "source": "「めつぶし状態」にして",
-    "translation": "可使其陷入「目盲状态」，"
+    "translation": "可使其陷入「{{term:internal:めつぶし状態}}」，"
   },
   {
     "id": "6d:0028",
@@ -819,7 +819,7 @@
     "id": "68:0000",
     "span": 0,
     "source": "モンスターに当てても　はずれて落ちて",
-    "translation": "即使射中怪物也会掉落，"
+    "translation": "即使射中{{term:internal:モンスター}}也会掉落，"
   },
   {
     "id": "68:0000",
@@ -849,7 +849,7 @@
     "id": "68:0001",
     "span": 1,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0001",
@@ -867,13 +867,13 @@
     "id": "68:0003",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0003",
     "span": 1,
     "source": "当たるとモンスターが「はりつけ状態」になるぞ。",
-    "translation": "命中后使怪物陷入「定身状态」。"
+    "translation": "命中后使{{term:internal:モンスター}}陷入「定身状态」。"
   },
   {
     "id": "68:0003",
@@ -891,13 +891,13 @@
     "id": "68:0005",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0005",
     "span": 1,
     "source": "カベをつきぬけてモンスターを攻撃できるぞ。",
-    "translation": "可以穿过墙壁攻击怪物。"
+    "translation": "可以穿过墙壁攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0005",
@@ -915,7 +915,7 @@
     "id": "68:0006",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0006",
@@ -933,13 +933,13 @@
     "id": "68:0007",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0007",
     "span": 1,
     "source": "当たるとモンスターが「毒状態」になるぞ。",
-    "translation": "命中后使怪物陷入「中毒状态」。"
+    "translation": "命中后使{{term:internal:モンスター}}陷入「中毒状态」。"
   },
   {
     "id": "68:0007",
@@ -957,13 +957,13 @@
     "id": "68:0008",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0008",
     "span": 1,
     "source": "当たるとモンスターをふきとばすことができるぞ。",
-    "translation": "命中后可以击飞怪物。"
+    "translation": "命中后可以击飞{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0008",
@@ -981,13 +981,13 @@
     "id": "68:0009",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0009",
     "span": 1,
     "source": "当たるとモンスターを一撃で倒すことができるぞ。",
-    "translation": "命中后可以一击打倒怪物。"
+    "translation": "命中后可以一击打倒{{term:internal:モンスター}}。"
   },
   {
     "id": "68:0009",
@@ -1065,7 +1065,7 @@
     "id": "6c:0002",
     "span": 2,
     "source": "おなかの最大値もふえるぞ。",
-    "translation": "还会提高饱腹度上限。"
+    "translation": "还会提高{{term:internal:おなかの最大値}}。"
   },
   {
     "id": "08:0003",
@@ -1143,13 +1143,13 @@
     "id": "08:0006",
     "span": 0,
     "source": "ゲルダの焼き立てパン",
-    "translation": "歌尔达的现烤面包"
+    "translation": "{{term:atlas:ゲルダ}}的现烤面包"
   },
   {
     "id": "6c:0006",
     "span": 0,
     "source": "ゲルダが焼いてくれた",
-    "translation": "歌尔达烤的"
+    "translation": "{{term:atlas:ゲルダ}}烤的"
   },
   {
     "id": "6c:0006",
@@ -1167,7 +1167,7 @@
     "id": "08:0007",
     "span": 0,
     "source": "こげパン",
-    "translation": "焦香面包"
+    "translation": "{{term:internal:こげパン}}"
   },
   {
     "id": "6c:0007",
@@ -1395,13 +1395,13 @@
     "id": "09:0000",
     "span": 0,
     "source": "アストロンのたね",
-    "translation": "阿斯托罗恩种子"
+    "translation": "{{term:internal:アストロンのたね}}"
   },
   {
     "id": "6d:0000",
     "span": 0,
     "source": "モンスターに投げて飲ませると",
-    "translation": "扔给怪物服用后，"
+    "translation": "扔给{{term:internal:モンスター}}服用后，"
   },
   {
     "id": "6d:0000",
@@ -1479,7 +1479,7 @@
     "id": "6d:0027",
     "span": 0,
     "source": "モンスターに投げて飲ませると",
-    "translation": "扔给怪物服用后，"
+    "translation": "扔给{{term:internal:モンスター}}服用后，"
   },
   {
     "id": "6d:0027",
@@ -1503,7 +1503,7 @@
     "id": "6d:0031",
     "span": 0,
     "source": "モンスターに投げて飲ませると",
-    "translation": "扔给怪物服用后，"
+    "translation": "扔给{{term:internal:モンスター}}服用后，"
   },
   {
     "id": "6d:0031",
@@ -1539,7 +1539,7 @@
     "id": "05:0001",
     "span": 0,
     "source": "魔法の石",
-    "translation": "魔法之石"
+    "translation": "{{term:internal:魔法の石}}"
   },
   {
     "id": "69:0001",
@@ -1551,7 +1551,7 @@
     "id": "69:0001",
     "span": 1,
     "source": "飛んでいくぞ。",
-    "translation": "附近的怪物。"
+    "translation": "附近的{{term:internal:モンスター}}。"
   },
   {
     "id": "05:0002",
@@ -1605,7 +1605,7 @@
     "id": "6b:0000",
     "span": 1,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "6b:0000",
@@ -1623,7 +1623,7 @@
     "id": "6b:0001",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "6b:0001",
@@ -1647,13 +1647,13 @@
     "id": "6b:0002",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "6b:0002",
     "span": 1,
     "source": "カベをつきぬけてモンスターを攻撃できるぞ。",
-    "translation": "可以穿过墙壁攻击怪物。"
+    "translation": "可以穿过墙壁攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "6b:0002",
@@ -1671,7 +1671,7 @@
     "id": "6b:0003",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "6b:0003",
@@ -1695,13 +1695,13 @@
     "id": "6b:0004",
     "span": 0,
     "source": "遠くからモンスターを攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "6b:0004",
     "span": 1,
     "source": "モンスターに当たると「混乱状態」にするぞ。",
-    "translation": "击中怪物会使其陷入「混乱状态」。"
+    "translation": "击中{{term:internal:モンスター}}会使其陷入「混乱状态」。"
   },
   {
     "id": "6b:0004",
@@ -1719,7 +1719,7 @@
     "id": "0c:0000",
     "span": 0,
     "source": "インパスの壷",
-    "translation": "伊恩帕斯之壶"
+    "translation": "{{term:internal:インパスの壷}}"
   },
   {
     "id": "70:0000",
@@ -1923,7 +1923,7 @@
     "id": "70:0013",
     "span": 0,
     "source": "中にモンスターが入っているぞ。",
-    "translation": "里面装着怪物。"
+    "translation": "里面装着{{term:internal:モンスター}}。"
   },
   {
     "id": "0c:0014",
@@ -2085,7 +2085,7 @@
     "id": "65:0006",
     "span": 1,
     "source": "モンスターから攻撃を受けると",
-    "translation": "受到怪物攻击时，"
+    "translation": "受到{{term:internal:モンスター}}攻击时，"
   },
   {
     "id": "65:0006",
@@ -2163,7 +2163,7 @@
     "id": "65:0010",
     "span": 1,
     "source": "モンスターからの攻撃ダメージを",
-    "translation": "吸收少量来自怪物的"
+    "translation": "吸收少量来自{{term:internal:モンスター}}的"
   },
   {
     "id": "65:0010",
@@ -2187,7 +2187,7 @@
     "id": "01:0012",
     "span": 0,
     "source": "はぐれメタルの盾",
-    "translation": "流浪金属史莱姆盾"
+    "translation": "{{term:atlas:はぐれメタル}}盾"
   },
   {
     "id": "65:0012",
@@ -2277,7 +2277,7 @@
     "id": "01:0016",
     "span": 0,
     "source": "メタルキングの盾",
-    "translation": "金属史莱姆王盾"
+    "translation": "{{term:atlas:メタルキング}}盾"
   },
   {
     "id": "65:0016",
@@ -2313,7 +2313,7 @@
     "id": "65:0017",
     "span": 1,
     "source": "モンスターからの攻撃ダメージを",
-    "translation": "能反弹少量来自怪物的"
+    "translation": "能反弹少量来自{{term:internal:モンスター}}的"
   },
   {
     "id": "65:0017",
@@ -2337,7 +2337,7 @@
     "id": "01:0019",
     "span": 0,
     "source": "ロトの盾",
-    "translation": "洛特之盾"
+    "translation": "{{term:internal:ロトの盾}}"
   },
   {
     "id": "65:0019",
@@ -2361,145 +2361,145 @@
     "id": "80:0071",
     "span": 0,
     "source": "スライム",
-    "translation": "史莱姆"
+    "translation": "{{term:atlas:スライム}}"
   },
   {
     "id": "80:0074",
     "span": 0,
     "source": "バブルスライム",
-    "translation": "泡沫史莱姆"
+    "translation": "{{term:atlas:バブルスライム}}"
   },
   {
     "id": "80:0078",
     "span": 0,
     "source": "キングスライム",
-    "translation": "史莱姆王"
+    "translation": "{{term:atlas:キングスライム}}"
   },
   {
     "id": "80:0080",
     "span": 0,
     "source": "キラーパンサー",
-    "translation": "杀人豹"
+    "translation": "{{term:atlas:キラーパンサー}}"
   },
   {
     "id": "80:0127",
     "span": 0,
     "source": "スライムベス",
-    "translation": "史莱姆贝斯"
+    "translation": "{{term:atlas:スライムベス}}"
   },
   {
     "id": "80:0128",
     "span": 0,
     "source": "スライム",
-    "translation": "史莱姆"
+    "translation": "{{term:atlas:スライム}}"
   },
   {
     "id": "80:0129",
     "span": 0,
     "source": "メタルスライム",
-    "translation": "金属史莱姆"
+    "translation": "{{term:atlas:メタルスライム}}"
   },
   {
     "id": "80:0263",
     "span": 0,
     "source": "ドラキー",
-    "translation": "多拉奇"
+    "translation": "{{term:atlas:ドラキー}}"
   },
   {
     "id": "80:0277",
     "span": 0,
     "source": "しましまキャット",
-    "translation": "条纹猫"
+    "translation": "{{term:atlas:しましまキャット}}"
   },
   {
     "id": "80:0070",
     "span": 0,
     "source": "ゴーレム",
-    "translation": "巨像兵"
+    "translation": "{{term:atlas:ゴーレム}}"
   },
   {
     "id": "80:0072",
     "span": 0,
     "source": "フレイム",
-    "translation": "烈焰怪"
+    "translation": "{{term:atlas:フレイム}}"
   },
   {
     "id": "80:0086",
     "span": 0,
     "source": "くさった死体",
-    "translation": "腐烂尸体"
+    "translation": "{{term:atlas:くさった死体}}"
   },
   {
     "id": "80:0087",
     "span": 0,
     "source": "キラーマシン",
-    "translation": "杀戮机器"
+    "translation": "{{term:atlas:キラーマシン}}"
   },
   {
     "id": "80:0088",
     "span": 0,
     "source": "マドハンド",
-    "translation": "泥手"
+    "translation": "{{term:atlas:マドハンド}}"
   },
   {
     "id": "80:0096",
     "span": 0,
     "source": "キメラ",
-    "translation": "奇美拉"
+    "translation": "{{term:atlas:キメラ}}"
   },
   {
     "id": "80:0101",
     "span": 0,
     "source": "リリパット",
-    "translation": "鼠射手"
+    "translation": "{{term:atlas:リリパット}}"
   },
   {
     "id": "80:0109",
     "span": 0,
     "source": "ひとくいばこ",
-    "translation": "食人箱"
+    "translation": "{{term:atlas:ひとくいばこ}}"
   },
   {
     "id": "80:0193",
     "span": 0,
     "source": "おおきづち",
-    "translation": "大木锤"
+    "translation": "{{term:atlas:おおきづち}}"
   },
   {
     "id": "80:0201",
     "span": 0,
     "source": "ホイミスライム",
-    "translation": "霍伊米史莱姆"
+    "translation": "{{term:atlas:ホイミスライム}}"
   },
   {
     "id": "80:0207",
     "span": 0,
     "source": "スライムつむり",
-    "translation": "贝壳史莱姆"
+    "translation": "{{term:atlas:スライムつむり}}"
   },
   {
     "id": "80:0215",
     "span": 0,
     "source": "ももんじゃ",
-    "translation": "绒绒鸭"
+    "translation": "{{term:atlas:ももんじゃ}}"
   },
   {
     "id": "80:0243",
     "span": 0,
     "source": "いたずらもぐら",
-    "translation": "捣蛋鼹鼠"
+    "translation": "{{term:atlas:いたずらもぐら}}"
   },
   {
     "id": "80:0264",
     "span": 0,
     "source": "メイジドラキー",
-    "translation": "法师多拉奇"
+    "translation": "{{term:atlas:メイジドラキー}}"
   },
   {
     "id": "80:0266",
     "span": 0,
     "source": "タホドラキー",
-    "translation": "塔霍多拉奇"
+    "translation": "{{term:atlas:タホドラキー}}"
   },
   {
     "id": "00:0000",
@@ -2535,13 +2535,13 @@
     "id": "00:0005",
     "span": 0,
     "source": "黄金のつるはし",
-    "translation": "黄金镐"
+    "translation": "{{term:internal:黄金のつるはし}}"
   },
   {
     "id": "00:0006",
     "span": 0,
     "source": "おおかなづち",
-    "translation": "大铁锤"
+    "translation": "{{term:internal:おおかなづち}}"
   },
   {
     "id": "00:0007",
@@ -2595,13 +2595,13 @@
     "id": "00:0015",
     "span": 0,
     "source": "スライムハンマー",
-    "translation": "史莱姆锤"
+    "translation": "{{term:atlas:スライム}}锤"
   },
   {
     "id": "00:0016",
     "span": 0,
     "source": "正義のそろばん",
-    "translation": "正义算盘"
+    "translation": "{{term:internal:正義のそろばん}}"
   },
   {
     "id": "00:0017",
@@ -2613,7 +2613,7 @@
     "id": "00:0018",
     "span": 0,
     "source": "つるはし",
-    "translation": "铁镐"
+    "translation": "{{term:internal:つるはし}}"
   },
   {
     "id": "00:0019",
@@ -2655,7 +2655,7 @@
     "id": "00:0025",
     "span": 0,
     "source": "ドラゴンキラー",
-    "translation": "斩龙剑"
+    "translation": "斩{{term:atlas:ドラゴン}}剑"
   },
   {
     "id": "00:0026",
@@ -2691,7 +2691,7 @@
     "id": "00:0031",
     "span": 0,
     "source": "はぐれメタルの剣",
-    "translation": "流浪金属史莱姆之剑"
+    "translation": "{{term:atlas:はぐれメタル}}之剑"
   },
   {
     "id": "00:0032",
@@ -2727,7 +2727,7 @@
     "id": "00:0037",
     "span": 0,
     "source": "兵士の剣",
-    "translation": "士兵的剑"
+    "translation": "{{term:internal:兵士の剣}}"
   },
   {
     "id": "00:0038",
@@ -2763,13 +2763,13 @@
     "id": "00:0043",
     "span": 0,
     "source": "メタルキングの剣",
-    "translation": "金属史莱姆王之剑"
+    "translation": "{{term:atlas:メタルキング}}之剑"
   },
   {
     "id": "00:0044",
     "span": 0,
     "source": "メタルキングの槍",
-    "translation": "金属史莱姆王之枪"
+    "translation": "{{term:atlas:メタルキング}}之枪"
   },
   {
     "id": "00:0045",
@@ -2781,7 +2781,7 @@
     "id": "00:0046",
     "span": 0,
     "source": "ロトの剣",
-    "translation": "洛特之剑"
+    "translation": "{{term:internal:ロトの剣}}"
   },
   {
     "id": "00:0047",
@@ -3111,7 +3111,7 @@
     "id": "03:0008",
     "span": 0,
     "source": "値切りのお守り",
-    "translation": "砍价护符"
+    "translation": "{{term:internal:値切りのお守り}}"
   },
   {
     "id": "03:0009",
@@ -3345,13 +3345,13 @@
     "id": "06:0000",
     "span": 0,
     "source": "インヘーラーの魔石",
-    "translation": "因海勒魔石"
+    "translation": "{{term:internal:インヘーラー}}魔石"
   },
   {
     "id": "06:0001",
     "span": 0,
     "source": "エスタークの魔石",
-    "translation": "艾斯塔克魔石"
+    "translation": "{{term:atlas:エスターク}}魔石"
   },
   {
     "id": "06:0002",
@@ -3363,85 +3363,85 @@
     "id": "06:0003",
     "span": 0,
     "source": "賢者の石",
-    "translation": "贤者之石"
+    "translation": "{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0004",
     "span": 0,
     "source": "シドーの魔石",
-    "translation": "席德魔石"
+    "translation": "{{term:internal:シドーの魔石}}"
   },
   {
     "id": "06:0005",
     "span": 0,
     "source": "デスピサロの魔石",
-    "translation": "死亡皮萨罗魔石"
+    "translation": "{{term:atlas:デスピサロ}}魔石"
   },
   {
     "id": "06:0006",
     "span": 0,
     "source": "ミルドラースの魔石",
-    "translation": "米尔德拉斯魔石"
+    "translation": "{{term:atlas:ミルドラース}}魔石"
   },
   {
     "id": "06:0007",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0008",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0009",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0010",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0011",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0012",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0013",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0014",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0015",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "06:0016",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "07:0005",
@@ -3627,7 +3627,7 @@
     "id": "0a:0000",
     "span": 0,
     "source": "イオの巻物",
-    "translation": "伊欧卷轴"
+    "translation": "{{term:internal:イオの巻物}}"
   },
   {
     "id": "0a:0001",
@@ -3657,7 +3657,7 @@
     "id": "0a:0005",
     "span": 0,
     "source": "聖域の巻物",
-    "translation": "圣域卷轴"
+    "translation": "{{term:internal:聖域の巻物}}"
   },
   {
     "id": "0a:0006",
@@ -3669,85 +3669,85 @@
     "id": "0a:0007",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0008",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0009",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0010",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0011",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0012",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0013",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0014",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0015",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0016",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0017",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0018",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0019",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0020",
     "span": 0,
     "source": "ぬれた巻物",
-    "translation": "浸湿的卷轴"
+    "translation": "{{term:internal:ぬれた巻物}}"
   },
   {
     "id": "0a:0021",
@@ -3765,13 +3765,13 @@
     "id": "0a:0023",
     "span": 0,
     "source": "ベホマラーの巻物",
-    "translation": "贝霍玛拉卷轴"
+    "translation": "{{term:internal:ベホマラーの巻物}}"
   },
   {
     "id": "0a:0024",
     "span": 0,
     "source": "マヒの巻物",
-    "translation": "麻痹卷轴"
+    "translation": "{{term:internal:マヒ}}卷轴"
   },
   {
     "id": "0a:0025",
@@ -3783,7 +3783,7 @@
     "id": "0a:0026",
     "span": 0,
     "source": "リレミトの巻物",
-    "translation": "里雷米特卷轴"
+    "translation": "{{term:internal:リレミトの巻物}}"
   },
   {
     "id": "0a:0027",
@@ -3855,7 +3855,7 @@
     "id": "0b:0000",
     "span": 0,
     "source": "いかずちの杖",
-    "translation": "雷鸣之杖"
+    "translation": "{{term:internal:いかずちの杖}}"
   },
   {
     "id": "0b:0001",
@@ -3867,7 +3867,7 @@
     "id": "0b:0002",
     "span": 0,
     "source": "おびえの杖",
-    "translation": "恐惧之杖"
+    "translation": "{{term:internal:おびえの杖}}"
   },
   {
     "id": "0b:0003",
@@ -3963,7 +3963,7 @@
     "id": "0b:0019",
     "span": 0,
     "source": "じばくの杖",
-    "translation": "自爆之杖"
+    "translation": "{{term:internal:じばくの杖}}"
   },
   {
     "id": "0b:0020",
@@ -3987,7 +3987,7 @@
     "id": "0b:0023",
     "span": 0,
     "source": "ドルイドの杖",
-    "translation": "德鲁伊之杖"
+    "translation": "{{term:atlas:ドルイド}}之杖"
   },
   {
     "id": "0b:0024",
@@ -4065,13 +4065,13 @@
     "id": "0b:0037",
     "span": 0,
     "source": "マヌーサの杖",
-    "translation": "玛努萨之杖"
+    "translation": "{{term:internal:マヌーサの杖}}"
   },
   {
     "id": "0b:0038",
     "span": 0,
     "source": "マヒの杖",
-    "translation": "麻痹之杖"
+    "translation": "{{term:internal:マヒ}}之杖"
   },
   {
     "id": "0b:0039",
@@ -4101,7 +4101,7 @@
     "id": "0b:0043",
     "span": 0,
     "source": "ものしりの杖",
-    "translation": "博识之杖"
+    "translation": "{{term:internal:ものしりの杖}}"
   },
   {
     "id": "0b:0044",
@@ -4395,67 +4395,67 @@
     "id": "0f:0000",
     "span": 0,
     "source": "ちいさなメダル",
-    "translation": "小徽章"
+    "translation": "{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0001",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0002",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0003",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0004",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0005",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0006",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0007",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0008",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0009",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "0f:0010",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "10:0000",
@@ -4485,61 +4485,61 @@
     "id": "15:0000",
     "span": 0,
     "source": "不思議のパンの実",
-    "translation": "不可思议的面包果实"
+    "translation": "{{term:internal:不思議のパンの実}}"
   },
   {
     "id": "15:0001",
     "span": 0,
     "source": "倉庫のカギ",
-    "translation": "仓库钥匙"
+    "translation": "{{term:internal:倉庫のカギ}}"
   },
   {
     "id": "15:0002",
     "span": 0,
     "source": "スライムのこころ",
-    "translation": "史莱姆之心"
+    "translation": "{{term:atlas:スライム}}之心"
   },
   {
     "id": "15:0003",
     "span": 0,
     "source": "モンスターブック",
-    "translation": "怪物图鉴"
+    "translation": "{{term:internal:モンスターブック}}"
   },
   {
     "id": "15:0004",
     "span": 0,
     "source": "獣のこころ",
-    "translation": "兽之心"
+    "translation": "{{term:internal:獣のこころ}}"
   },
   {
     "id": "15:0005",
     "span": 0,
     "source": "旅の石版",
-    "translation": "旅之石板"
+    "translation": "{{term:internal:旅の石版}}"
   },
   {
     "id": "15:0006",
     "span": 0,
     "source": "虫のこころ",
-    "translation": "虫之心"
+    "translation": "{{term:internal:虫のこころ}}"
   },
   {
     "id": "15:0007",
     "span": 0,
     "source": "植物のこころ",
-    "translation": "植物之心"
+    "translation": "{{term:internal:植物のこころ}}"
   },
   {
     "id": "15:0008",
     "span": 0,
     "source": "水のこころ",
-    "translation": "水之心"
+    "translation": "{{term:internal:水のこころ}}"
   },
   {
     "id": "15:0009",
     "span": 0,
     "source": "鳥のこころ",
-    "translation": "鸟之心"
+    "translation": "{{term:internal:鳥のこころ}}"
   },
   {
     "id": "15:0010",
@@ -4557,25 +4557,25 @@
     "id": "15:0012",
     "span": 0,
     "source": "ゾンビのこころ",
-    "translation": "僵尸之心"
+    "translation": "{{term:internal:ゾンビのこころ}}"
   },
   {
     "id": "15:0013",
     "span": 0,
     "source": "パデキアの根っこ",
-    "translation": "帕德奇亚之根"
+    "translation": "{{term:internal:パデキアの根っこ}}"
   },
   {
     "id": "15:0014",
     "span": 0,
     "source": "スノキアの根っこ",
-    "translation": "斯诺奇亚之根"
+    "translation": "{{term:internal:スノキアの根っこ}}"
   },
   {
     "id": "15:0015",
     "span": 0,
     "source": "ドラゴンのこころ",
-    "translation": "龙之心"
+    "translation": "{{term:internal:ドラゴンのこころ}}"
   },
   {
     "id": "15:0016",
@@ -4587,37 +4587,37 @@
     "id": "15:0017",
     "span": 0,
     "source": "カンダタのオーブ",
-    "translation": "犍陀多的宝珠"
+    "translation": "{{term:internal:カンダタのオーブ}}"
   },
   {
     "id": "15:0018",
     "span": 0,
     "source": "大宮殿のカギ",
-    "translation": "大宫殿钥匙"
+    "translation": "{{term:internal:大宮殿のカギ}}"
   },
   {
     "id": "15:0019",
     "span": 0,
     "source": "カンダタのマスク",
-    "translation": "犍陀多的面具"
+    "translation": "{{term:atlas:カンダタ}}的面具"
   },
   {
     "id": "15:0020",
     "span": 0,
     "source": "カンダタのマント",
-    "translation": "犍陀多的披风"
+    "translation": "{{term:atlas:カンダタ}}的披风"
   },
   {
     "id": "15:0021",
     "span": 0,
     "source": "カンダタのパンツ",
-    "translation": "犍陀多的内裤"
+    "translation": "{{term:atlas:カンダタ}}的内裤"
   },
   {
     "id": "15:0022",
     "span": 0,
     "source": "盗賊王のあかし",
-    "translation": "盗贼王的证明"
+    "translation": "{{term:internal:盗賊王のあかし}}"
   },
   {
     "id": "15:0023",
@@ -4647,43 +4647,43 @@
     "id": "15:0027",
     "span": 0,
     "source": "魔法の木材",
-    "translation": "魔法木材"
+    "translation": "{{term:internal:魔法の木材}}"
   },
   {
     "id": "15:0028",
     "span": 0,
     "source": "みごとな持ち柄",
-    "translation": "精美的锤柄"
+    "translation": "{{term:internal:みごとな持ち柄}}"
   },
   {
     "id": "15:0029",
     "span": 0,
     "source": "すてきなハンマー",
-    "translation": "漂亮的锤子"
+    "translation": "{{term:internal:すてきなハンマー}}"
   },
   {
     "id": "15:0030",
     "span": 0,
     "source": "不思議のハンマー",
-    "translation": "不可思议之锤"
+    "translation": "{{term:internal:不思議のハンマー}}"
   },
   {
     "id": "15:0031",
     "span": 0,
     "source": "すてきな水差し",
-    "translation": "漂亮的水壶"
+    "translation": "{{term:internal:すてきな水差し}}"
   },
   {
     "id": "15:0032",
     "span": 0,
     "source": "大樹の水差し",
-    "translation": "大树的水壶"
+    "translation": "{{term:internal:大樹の水差し}}"
   },
   {
     "id": "15:0033",
     "span": 0,
     "source": "ゲルダのピアス",
-    "translation": "歌尔达的耳环"
+    "translation": "{{term:internal:ゲルダのピアス}}"
   },
   {
     "id": "15:0034",
@@ -4929,7 +4929,7 @@
     "id": "64:0001",
     "span": 1,
     "source": "水系のモンスターに",
-    "translation": "对水系怪物"
+    "translation": "对水系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0001",
@@ -4947,7 +4947,7 @@
     "id": "64:0002",
     "span": 1,
     "source": "虫系のモンスターに",
-    "translation": "对虫系怪物"
+    "translation": "对虫系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0002",
@@ -4965,7 +4965,7 @@
     "id": "64:0003",
     "span": 1,
     "source": "鳥系のモンスターに",
-    "translation": "对鸟系怪物"
+    "translation": "对鸟系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0003",
@@ -4983,7 +4983,7 @@
     "id": "64:0004",
     "span": 1,
     "source": "物質系のモンスターに",
-    "translation": "对物质系怪物"
+    "translation": "对{{term:internal:物質系}}{{term:internal:モンスター}}"
   },
   {
     "id": "64:0004",
@@ -5055,7 +5055,7 @@
     "id": "64:0008",
     "span": 2,
     "source": "モンスターが",
-    "translation": "怪物"
+    "translation": "{{term:internal:モンスター}}"
   },
   {
     "id": "64:0008",
@@ -5091,7 +5091,7 @@
     "id": "64:0010",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "64:0010",
@@ -5109,13 +5109,13 @@
     "id": "64:0011",
     "span": 1,
     "source": "水系のモンスターや",
-    "translation": "对水系怪物和"
+    "translation": "对水系{{term:internal:モンスター}}和"
   },
   {
     "id": "64:0011",
     "span": 2,
     "source": "炎をまとったモンスターに",
-    "translation": "缠绕火焰的怪物"
+    "translation": "缠绕火焰的{{term:internal:モンスター}}"
   },
   {
     "id": "64:0011",
@@ -5151,7 +5151,7 @@
     "id": "64:0013",
     "span": 1,
     "source": "モンスターを「からぶり状態」にして",
-    "translation": "有时会让怪物陷入「打空状态」，"
+    "translation": "有时会让{{term:internal:モンスター}}陷入「{{term:internal:からぶり状態}}」，"
   },
   {
     "id": "64:0013",
@@ -5175,13 +5175,13 @@
     "id": "64:0014",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "64:0014",
     "span": 3,
     "source": "「マヒ状態」にすることがあるぞ。",
-    "translation": "陷入「麻痹状态」。"
+    "translation": "陷入「{{term:internal:マヒ}}状态」。"
   },
   {
     "id": "64:0015",
@@ -5193,7 +5193,7 @@
     "id": "64:0015",
     "span": 1,
     "source": "スライム系のモンスターに",
-    "translation": "对史莱姆系怪物"
+    "translation": "对{{term:atlas:スライム}}系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0015",
@@ -5217,7 +5217,7 @@
     "id": "64:0016",
     "span": 2,
     "source": "モンスターが",
-    "translation": "怪物"
+    "translation": "{{term:internal:モンスター}}"
   },
   {
     "id": "64:0016",
@@ -5235,7 +5235,7 @@
     "id": "64:0017",
     "span": 1,
     "source": "ゾンビ系のモンスターに",
-    "translation": "对僵尸系怪物"
+    "translation": "对僵尸系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0017",
@@ -5289,7 +5289,7 @@
     "id": "64:0021",
     "span": 1,
     "source": "悪魔系のモンスターに",
-    "translation": "对恶魔系怪物"
+    "translation": "对恶魔系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0021",
@@ -5307,7 +5307,7 @@
     "id": "64:0022",
     "span": 1,
     "source": "モンスターを攻撃すると",
-    "translation": "攻击怪物后"
+    "translation": "攻击{{term:internal:モンスター}}后"
   },
   {
     "id": "64:0022",
@@ -5331,7 +5331,7 @@
     "id": "64:0024",
     "span": 1,
     "source": "たまにモンスターの急所をついて",
-    "translation": "偶尔会刺中怪物要害，"
+    "translation": "偶尔会刺中{{term:internal:モンスター}}要害，"
   },
   {
     "id": "64:0024",
@@ -5349,7 +5349,7 @@
     "id": "64:0025",
     "span": 1,
     "source": "ドラゴン系のモンスターに",
-    "translation": "对龙系怪物"
+    "translation": "对{{term:atlas:ドラゴン}}系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0025",
@@ -5367,7 +5367,7 @@
     "id": "64:0026",
     "span": 1,
     "source": "植物系には大ダメージを与えるぞ。",
-    "translation": "对植物系造成巨大伤害。"
+    "translation": "对植物系造成{{term:internal:大ダメージ}}。"
   },
   {
     "id": "64:0027",
@@ -5415,7 +5415,7 @@
     "id": "64:0030",
     "span": 1,
     "source": "モンスターからアイテムを",
-    "translation": "可以把怪物身上的道具"
+    "translation": "可以把{{term:internal:モンスター}}身上的道具"
   },
   {
     "id": "64:0030",
@@ -5433,7 +5433,7 @@
     "id": "64:0031",
     "span": 1,
     "source": "メタル系のモンスターに",
-    "translation": "对金属系怪物"
+    "translation": "对金属系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0031",
@@ -5457,7 +5457,7 @@
     "id": "64:0032",
     "span": 2,
     "source": "モンスターを攻撃できるぞ。",
-    "translation": "攻击怪物２次。"
+    "translation": "攻击{{term:internal:モンスター}}２次。"
   },
   {
     "id": "64:0033",
@@ -5469,7 +5469,7 @@
     "id": "64:0033",
     "span": 1,
     "source": "攻撃したモンスターのＨＰを",
-    "translation": "把被攻击怪物的ＨＰ"
+    "translation": "把被攻击{{term:internal:モンスター}}的ＨＰ"
   },
   {
     "id": "64:0033",
@@ -5487,7 +5487,7 @@
     "id": "64:0034",
     "span": 1,
     "source": "獣系のモンスターに",
-    "translation": "对兽系怪物"
+    "translation": "对兽系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0034",
@@ -5505,7 +5505,7 @@
     "id": "64:0035",
     "span": 1,
     "source": "モンスターを「封印状態」にして　能力や",
-    "translation": "有时会让怪物陷入「封印状态」，"
+    "translation": "有时会让{{term:internal:モンスター}}陷入「封印状态」，"
   },
   {
     "id": "64:0035",
@@ -5529,7 +5529,7 @@
     "id": "64:0036",
     "span": 2,
     "source": "モンスターが",
-    "translation": "怪物"
+    "translation": "{{term:internal:モンスター}}"
   },
   {
     "id": "64:0036",
@@ -5571,7 +5571,7 @@
     "id": "64:0038",
     "span": 2,
     "source": "モンスターが",
-    "translation": "怪物"
+    "translation": "{{term:internal:モンスター}}"
   },
   {
     "id": "64:0038",
@@ -5589,7 +5589,7 @@
     "id": "64:0039",
     "span": 1,
     "source": "炎の力で植物系のモンスターに",
-    "translation": "以火焰之力对植物系怪物"
+    "translation": "以火焰之力对植物系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0039",
@@ -5643,7 +5643,7 @@
     "id": "64:0042",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "64:0042",
@@ -5661,7 +5661,7 @@
     "id": "64:0043",
     "span": 1,
     "source": "メタル系のモンスターに",
-    "translation": "对金属系怪物"
+    "translation": "对金属系{{term:internal:モンスター}}"
   },
   {
     "id": "64:0043",
@@ -5967,7 +5967,7 @@
     "id": "66:0001",
     "span": 0,
     "source": "モンスターを倒したときに",
-    "translation": "打倒怪物时"
+    "translation": "打倒{{term:internal:モンスター}}时"
   },
   {
     "id": "66:0001",
@@ -6003,7 +6003,7 @@
     "id": "66:0004",
     "span": 2,
     "source": "モンスターに当たりやすくなるぞ。",
-    "translation": "更容易命中怪物。"
+    "translation": "更容易命中{{term:internal:モンスター}}。"
   },
   {
     "id": "66:0005",
@@ -6033,7 +6033,7 @@
     "id": "66:0008",
     "span": 0,
     "source": "モンスターから攻撃されると",
-    "translation": "被怪物攻击时"
+    "translation": "被{{term:internal:モンスター}}攻击时"
   },
   {
     "id": "66:0008",
@@ -6261,7 +6261,7 @@
     "id": "67:0004",
     "span": 0,
     "source": "マヒすることがなくなるぞ。",
-    "translation": "不会麻痹。"
+    "translation": "不会{{term:internal:マヒ}}。"
   },
   {
     "id": "67:0005",
@@ -6279,7 +6279,7 @@
     "id": "67:0007",
     "span": 0,
     "source": "モンスターから　アイテムや",
-    "translation": "不会被怪物偷走"
+    "translation": "不会被{{term:internal:モンスター}}偷走"
   },
   {
     "id": "67:0007",
@@ -6345,7 +6345,7 @@
     "id": "67:0012",
     "span": 2,
     "source": "必ずモンスターに当たるようになるぞ。",
-    "translation": "必定命中怪物。"
+    "translation": "必定命中{{term:internal:モンスター}}。"
   },
   {
     "id": "67:0013",
@@ -6357,7 +6357,7 @@
     "id": "67:0013",
     "span": 1,
     "source": "当たらなくなるぞ。",
-    "translation": "无法命中怪物。"
+    "translation": "无法命中{{term:internal:モンスター}}。"
   },
   {
     "id": "67:0014",
@@ -6369,7 +6369,7 @@
     "id": "67:0014",
     "span": 1,
     "source": "テンションを　ためたときは",
-    "translation": "积蓄斗志时"
+    "translation": "积蓄{{term:internal:テンション}}时"
   },
   {
     "id": "67:0014",
@@ -6381,7 +6381,7 @@
     "id": "67:0015",
     "span": 0,
     "source": "ワナや見えないモンスターが",
-    "translation": "陷阱和看不见的怪物"
+    "translation": "陷阱和看不见的{{term:internal:モンスター}}"
   },
   {
     "id": "67:0015",
@@ -6645,7 +6645,7 @@
     "id": "69:0000",
     "span": 1,
     "source": "ねらって攻撃することができるぞ。",
-    "translation": "怪物进行攻击。"
+    "translation": "{{term:internal:モンスター}}进行攻击。"
   },
   {
     "id": "69:0003",
@@ -6771,13 +6771,13 @@
     "id": "6a:0000",
     "span": 0,
     "source": "ある配合の時に使えば",
-    "translation": "据说在特定配合中使用，"
+    "translation": "据说在特定{{term:internal:配合}}中使用，"
   },
   {
     "id": "6a:0000",
     "span": 1,
     "source": "インヘーラーを",
-    "translation": "可培育出因海勒"
+    "translation": "可培育出{{term:internal:インヘーラー}}"
   },
   {
     "id": "6a:0000",
@@ -6795,13 +6795,13 @@
     "id": "6a:0001",
     "span": 0,
     "source": "ある配合の時に使えば",
-    "translation": "据说在特定配合中使用，"
+    "translation": "据说在特定{{term:internal:配合}}中使用，"
   },
   {
     "id": "6a:0001",
     "span": 1,
     "source": "エスタークを",
-    "translation": "可培育出艾斯塔克"
+    "translation": "可培育出{{term:atlas:エスターク}}"
   },
   {
     "id": "6a:0001",
@@ -6819,7 +6819,7 @@
     "id": "6a:0002",
     "span": 0,
     "source": "ある配合の時に使えば",
-    "translation": "据说在特定配合中使用，"
+    "translation": "据说在特定{{term:internal:配合}}中使用，"
   },
   {
     "id": "6a:0002",
@@ -6861,13 +6861,13 @@
     "id": "6a:0004",
     "span": 0,
     "source": "ある配合の時に使えば",
-    "translation": "据说在特定配合中使用，"
+    "translation": "据说在特定{{term:internal:配合}}中使用，"
   },
   {
     "id": "6a:0004",
     "span": 1,
     "source": "シドーを",
-    "translation": "可培育出席德"
+    "translation": "可培育出{{term:atlas:シドー}}"
   },
   {
     "id": "6a:0004",
@@ -6885,13 +6885,13 @@
     "id": "6a:0005",
     "span": 0,
     "source": "ある配合の時に使えば",
-    "translation": "据说在特定配合中使用，"
+    "translation": "据说在特定{{term:internal:配合}}中使用，"
   },
   {
     "id": "6a:0005",
     "span": 1,
     "source": "デスピサロを",
-    "translation": "可培育出死亡皮萨罗"
+    "translation": "可培育出{{term:atlas:デスピサロ}}"
   },
   {
     "id": "6a:0005",
@@ -6909,13 +6909,13 @@
     "id": "6a:0006",
     "span": 0,
     "source": "ある配合の時に使えば",
-    "translation": "据说在特定配合中使用，"
+    "translation": "据说在特定{{term:internal:配合}}中使用，"
   },
   {
     "id": "6a:0006",
     "span": 1,
     "source": "ミルドラースを",
-    "translation": "可培育出米尔德拉斯"
+    "translation": "可培育出{{term:atlas:ミルドラース}}"
   },
   {
     "id": "6a:0006",
@@ -6933,7 +6933,7 @@
     "id": "6a:0007",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0007",
@@ -6945,7 +6945,7 @@
     "id": "6a:0008",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0008",
@@ -6957,7 +6957,7 @@
     "id": "6a:0009",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0009",
@@ -6969,7 +6969,7 @@
     "id": "6a:0010",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0010",
@@ -6981,7 +6981,7 @@
     "id": "6a:0011",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0011",
@@ -6993,7 +6993,7 @@
     "id": "6a:0012",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0012",
@@ -7005,7 +7005,7 @@
     "id": "6a:0013",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0013",
@@ -7017,7 +7017,7 @@
     "id": "6a:0014",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0014",
@@ -7029,7 +7029,7 @@
     "id": "6a:0015",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0015",
@@ -7041,7 +7041,7 @@
     "id": "6a:0016",
     "span": 0,
     "source": "ダミーの賢者の石",
-    "translation": "占位贤者之石"
+    "translation": "占位{{term:internal:賢者の石}}"
   },
   {
     "id": "6a:0016",
@@ -7413,7 +7413,7 @@
     "id": "6e:0000",
     "span": 0,
     "source": "部屋内の敵モンスターにダメージを与えるぞ。",
-    "translation": "对房间内的敌方怪物造成伤害。"
+    "translation": "对房间内的敌方{{term:internal:モンスター}}造成伤害。"
   },
   {
     "id": "6e:0000",
@@ -7425,7 +7425,7 @@
     "id": "6e:0000",
     "span": 2,
     "source": "周囲の敵モンスターに",
-    "translation": "对周围的敌方怪物"
+    "translation": "对周围的敌方{{term:internal:モンスター}}"
   },
   {
     "id": "6e:0000",
@@ -7443,7 +7443,7 @@
     "id": "6e:0001",
     "span": 1,
     "source": "数ターンの間　となりにいるモンスターは",
-    "translation": "数回合内，相邻的怪物"
+    "translation": "数回合内，相邻的{{term:internal:モンスター}}"
   },
   {
     "id": "6e:0001",
@@ -7479,7 +7479,7 @@
     "id": "6e:0003",
     "span": 1,
     "source": "モンスターが",
-    "translation": "怪物"
+    "translation": "{{term:internal:モンスター}}"
   },
   {
     "id": "6e:0003",
@@ -7533,7 +7533,7 @@
     "id": "6e:0005",
     "span": 2,
     "source": "ふつうの攻撃を受けつけなくなるぞ。",
-    "translation": "怪物的普通攻击。"
+    "translation": "{{term:internal:モンスター}}的普通攻击。"
   },
   {
     "id": "6e:0005",
@@ -7911,7 +7911,7 @@
     "id": "6e:0021",
     "span": 1,
     "source": "部屋中のモンスターを「はりつけ状態」",
-    "translation": "让房间内的怪物陷入「定身状态」，"
+    "translation": "让房间内的{{term:internal:モンスター}}陷入「定身状态」，"
   },
   {
     "id": "6e:0021",
@@ -7923,7 +7923,7 @@
     "id": "6e:0021",
     "span": 3,
     "source": "暗い場所では周囲の敵モンスターに効果があるぞ。",
-    "translation": "在黑暗处对周围的敌方怪物有效。"
+    "translation": "在黑暗处对周围的敌方{{term:internal:モンスター}}有效。"
   },
   {
     "id": "6e:0022",
@@ -7947,7 +7947,7 @@
     "id": "6e:0022",
     "span": 3,
     "source": "暗い場所では周囲の敵モンスターに効果があるぞ。",
-    "translation": "在黑暗处，对周围的敌方怪物有效。"
+    "translation": "在黑暗处，对周围的敌方{{term:internal:モンスター}}有效。"
   },
   {
     "id": "6e:0023",
@@ -7959,7 +7959,7 @@
     "id": "6e:0023",
     "span": 1,
     "source": "自分だけでなく部屋内のモンスターの",
-    "translation": "自己和房间内的怪物"
+    "translation": "自己和房间内的{{term:internal:モンスター}}"
   },
   {
     "id": "6e:0023",
@@ -7971,7 +7971,7 @@
     "id": "6e:0023",
     "span": 3,
     "source": "周囲のモンスターに　効果があるぞ。",
-    "translation": "对周围的怪物有效。"
+    "translation": "对周围的{{term:internal:モンスター}}有效。"
   },
   {
     "id": "6e:0024",
@@ -7983,7 +7983,7 @@
     "id": "6e:0024",
     "span": 1,
     "source": "となりにいるモンスターを「マヒ状態」に",
-    "translation": "让相邻的怪物陷入「麻痹状态」，"
+    "translation": "让相邻的{{term:internal:モンスター}}陷入「{{term:internal:マヒ}}状态」，"
   },
   {
     "id": "6e:0024",
@@ -8007,7 +8007,7 @@
     "id": "6e:0025",
     "span": 1,
     "source": "部屋中のモンスターを「混乱状態」に",
-    "translation": "让房间内的怪物陷入「混乱状态」，"
+    "translation": "让房间内的{{term:internal:モンスター}}陷入「混乱状态」，"
   },
   {
     "id": "6e:0025",
@@ -8019,7 +8019,7 @@
     "id": "6e:0025",
     "span": 3,
     "source": "周囲の敵モンスターに　効果があるぞ。",
-    "translation": "对周围的敌方怪物有效。"
+    "translation": "对周围的敌方{{term:internal:モンスター}}有效。"
   },
   {
     "id": "6e:0026",
@@ -8049,7 +8049,7 @@
     "id": "6e:0027",
     "span": 2,
     "source": "モンスターやアイテムの位置が",
-    "translation": "以及怪物和道具的位置，"
+    "translation": "以及{{term:internal:モンスター}}和道具的位置，"
   },
   {
     "id": "6e:0027",
@@ -8181,7 +8181,7 @@
     "id": "6f:0000",
     "span": 0,
     "source": "モンスターを遠くから攻撃できるぞ。",
-    "translation": "可以从远处攻击怪物。"
+    "translation": "可以从远处攻击{{term:internal:モンスター}}。"
   },
   {
     "id": "6f:0001",
@@ -8193,7 +8193,7 @@
     "id": "6f:0001",
     "span": 1,
     "source": "モンスターに向かってふると命をうばい",
-    "translation": "对怪物挥舞会夺其性命，"
+    "translation": "对{{term:internal:モンスター}}挥舞会夺其性命，"
   },
   {
     "id": "6f:0001",
@@ -8211,7 +8211,7 @@
     "id": "6f:0002",
     "span": 0,
     "source": "モンスターが「おびえ状態」になって",
-    "translation": "让怪物陷入「恐惧状态」"
+    "translation": "让{{term:internal:モンスター}}陷入「恐惧状态」"
   },
   {
     "id": "6f:0002",
@@ -8259,7 +8259,7 @@
     "id": "6f:0008",
     "span": 0,
     "source": "モンスターのＨＰを",
-    "translation": "可以把怪物的ＨＰ"
+    "translation": "可以把{{term:internal:モンスター}}的ＨＰ"
   },
   {
     "id": "6f:0008",
@@ -8271,7 +8271,7 @@
     "id": "6f:0010",
     "span": 0,
     "source": "モンスターにこの杖をふると「ゲキド状態」",
-    "translation": "对怪物挥杖后，怪物会陷入「激怒状态」，"
+    "translation": "对{{term:internal:モンスター}}挥杖后，{{term:internal:モンスター}}会陷入「激怒状态」，"
   },
   {
     "id": "6f:0010",
@@ -8295,7 +8295,7 @@
     "id": "6f:0011",
     "span": 0,
     "source": "モンスターを「マヒ状態」にして",
-    "translation": "让怪物陷入「麻痹状态」，"
+    "translation": "让{{term:internal:モンスター}}陷入「{{term:internal:マヒ}}状态」，"
   },
   {
     "id": "6f:0011",
@@ -8319,7 +8319,7 @@
     "id": "6f:0014",
     "span": 0,
     "source": "モンスターを一撃で",
-    "translation": "有时能对怪物造成伤害，"
+    "translation": "有时能对{{term:internal:モンスター}}造成伤害，"
   },
   {
     "id": "6f:0014",
@@ -8331,7 +8331,7 @@
     "id": "6f:0015",
     "span": 0,
     "source": "モンスターを一撃で",
-    "translation": "有时能对怪物造成"
+    "translation": "有时能对{{term:internal:モンスター}}造成"
   },
   {
     "id": "6f:0015",
@@ -8343,7 +8343,7 @@
     "id": "6f:0016",
     "span": 0,
     "source": "モンスターを強くしてしまうぞ。",
-    "translation": "会使怪物变强。"
+    "translation": "会使{{term:internal:モンスター}}变强。"
   },
   {
     "id": "6f:0017",
@@ -8403,7 +8403,7 @@
     "id": "6f:0023",
     "span": 0,
     "source": "モンスターを「睡眠状態」にして",
-    "translation": "让怪物陷入「睡眠状态」，"
+    "translation": "让{{term:internal:モンスター}}陷入「睡眠状态」，"
   },
   {
     "id": "6f:0023",
@@ -8427,7 +8427,7 @@
     "id": "6f:0026",
     "span": 0,
     "source": "モンスターと自分の位置が",
-    "translation": "怪物和自己的位置"
+    "translation": "{{term:internal:モンスター}}和自己的位置"
   },
   {
     "id": "6f:0026",
@@ -8439,13 +8439,13 @@
     "id": "6f:0027",
     "span": 0,
     "source": "モンスターをワープさせることができるぞ。",
-    "translation": "可以把怪物传送到别处。"
+    "translation": "可以把{{term:internal:モンスター}}传送到别处。"
   },
   {
     "id": "6f:0028",
     "span": 0,
     "source": "モンスターのさまざまな状態を",
-    "translation": "使怪物从各种状态中"
+    "translation": "使{{term:internal:モンスター}}从各种状态中"
   },
   {
     "id": "6f:0028",
@@ -8493,7 +8493,7 @@
     "id": "6f:0032",
     "span": 0,
     "source": "モンスターやアイテムを",
-    "translation": "可以把怪物或道具"
+    "translation": "可以把{{term:internal:モンスター}}或道具"
   },
   {
     "id": "6f:0032",
@@ -8505,13 +8505,13 @@
     "id": "6f:0033",
     "span": 0,
     "source": "モンスターが弱くなるぞ。",
-    "translation": "可以削弱已经变强的怪物。"
+    "translation": "可以削弱已经变强的{{term:internal:モンスター}}。"
   },
   {
     "id": "6f:0033",
     "span": 1,
     "source": "強くなっていないモンスターには",
-    "translation": "对尚未变强的怪物，"
+    "translation": "对尚未变强的{{term:internal:モンスター}}，"
   },
   {
     "id": "6f:0033",
@@ -8523,7 +8523,7 @@
     "id": "6f:0034",
     "span": 0,
     "source": "モンスターを分裂させてしまうぞ。",
-    "translation": "会让怪物分裂。"
+    "translation": "会让{{term:internal:モンスター}}分裂。"
   },
   {
     "id": "6f:0036",
@@ -8547,7 +8547,7 @@
     "id": "6f:0037",
     "span": 0,
     "source": "ふった相手を「からぶり状態」にして",
-    "translation": "对目标挥杖后，目标进入「打空状态」，"
+    "translation": "对目标挥杖后，目标进入「{{term:internal:からぶり状態}}」，"
   },
   {
     "id": "6f:0037",
@@ -8565,7 +8565,7 @@
     "id": "6f:0038",
     "span": 1,
     "source": "「マヒ状態」にすることができるぞ。",
-    "translation": "目标暂时陷入「麻痹状态」。"
+    "translation": "目标暂时陷入「{{term:internal:マヒ}}状态」。"
   },
   {
     "id": "6f:0039",
@@ -8601,7 +8601,7 @@
     "id": "6f:0043",
     "span": 0,
     "source": "モンスターの秘密がわかるぞ。",
-    "translation": "可以得知怪物的秘密。"
+    "translation": "可以得知{{term:internal:モンスター}}的秘密。"
   },
   {
     "id": "6f:0044",
@@ -8619,7 +8619,7 @@
     "id": "6f:0045",
     "span": 0,
     "source": "モンスターを少しの間",
-    "translation": "让怪物暂时"
+    "translation": "让{{term:internal:モンスター}}暂时"
   },
   {
     "id": "6f:0045",
@@ -8889,7 +8889,7 @@
     "id": "71:0000",
     "span": 0,
     "source": "この世界のお金。ポッタルランドでも使えるぞ。",
-    "translation": "这个世界的钱。在波塔鲁之地也能用。"
+    "translation": "这个世界的钱。在{{term:internal:ポッタルランド}}也能用。"
   },
   {
     "id": "71:0000",
@@ -8919,7 +8919,7 @@
     "id": "71:0001",
     "span": 0,
     "source": "この世界のお金。ポッタルランドでも使えるぞ。",
-    "translation": "这个世界的钱。在波塔鲁之地也能用。"
+    "translation": "这个世界的钱。在{{term:internal:ポッタルランド}}也能用。"
   },
   {
     "id": "71:0001",
@@ -8949,7 +8949,7 @@
     "id": "71:0002",
     "span": 0,
     "source": "この世界のお金。ポッタルランドでも使えるぞ。",
-    "translation": "这个世界的钱。在波塔鲁之地也能用。"
+    "translation": "这个世界的钱。在{{term:internal:ポッタルランド}}也能用。"
   },
   {
     "id": "71:0002",
@@ -8979,7 +8979,7 @@
     "id": "71:0003",
     "span": 0,
     "source": "この世界のお金。ポッタルランドでも使えるぞ。",
-    "translation": "这个世界的钱。在波塔鲁之地也能用。"
+    "translation": "这个世界的钱。在{{term:internal:ポッタルランド}}也能用。"
   },
   {
     "id": "71:0003",
@@ -9009,7 +9009,7 @@
     "id": "71:0004",
     "span": 0,
     "source": "この世界のお金。ポッタルランドでも使えるぞ。",
-    "translation": "这个世界的钱。在波塔鲁之地也能用。"
+    "translation": "这个世界的钱。在{{term:internal:ポッタルランド}}也能用。"
   },
   {
     "id": "71:0004",
@@ -9303,7 +9303,7 @@
     "id": "73:0001",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0001",
@@ -9315,7 +9315,7 @@
     "id": "73:0002",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0002",
@@ -9327,7 +9327,7 @@
     "id": "73:0003",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0003",
@@ -9339,7 +9339,7 @@
     "id": "73:0004",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0004",
@@ -9351,7 +9351,7 @@
     "id": "73:0005",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0005",
@@ -9363,7 +9363,7 @@
     "id": "73:0006",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0006",
@@ -9375,7 +9375,7 @@
     "id": "73:0007",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0007",
@@ -9387,7 +9387,7 @@
     "id": "73:0008",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0008",
@@ -9399,7 +9399,7 @@
     "id": "73:0009",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0009",
@@ -9411,7 +9411,7 @@
     "id": "73:0010",
     "span": 0,
     "source": "ダミーのちいさなメダル",
-    "translation": "占位小徽章"
+    "translation": "占位{{term:internal:ちいさなメダル}}"
   },
   {
     "id": "73:0010",
@@ -9441,31 +9441,31 @@
     "id": "78:0000",
     "span": 1,
     "source": "これひとつで　牧舎の中にいる仲間全員の",
-    "translation": "只用一块，就能让牧舍里所有伙伴的"
+    "translation": "只用一块，就能让{{term:internal:牧舎}}里所有伙伴的"
   },
   {
     "id": "78:0000",
     "span": 2,
     "source": "信頼度が　ちょっぴり　あがるぞ。",
-    "translation": "信赖度稍微提升。"
+    "translation": "{{term:internal:信頼度}}稍微提升。"
   },
   {
     "id": "78:0001",
     "span": 0,
     "source": "魔物まんぞくの　ほねがついた　おにくだぞ。",
-    "translation": "让魔物满足的带骨肉。"
+    "translation": "让{{term:internal:魔物}}满足的带骨肉。"
   },
   {
     "id": "78:0001",
     "span": 1,
     "source": "これひとつで　牧舎の中にいる仲間全員の",
-    "translation": "只用一块，就能让牧舍里所有伙伴的"
+    "translation": "只用一块，就能让{{term:internal:牧舎}}里所有伙伴的"
   },
   {
     "id": "78:0001",
     "span": 2,
     "source": "信頼度が　ほどよく　あがるぞ。",
-    "translation": "信赖度适度提升。"
+    "translation": "{{term:internal:信頼度}}适度提升。"
   },
   {
     "id": "78:0002",
@@ -9477,13 +9477,13 @@
     "id": "78:0002",
     "span": 1,
     "source": "これひとつで　牧舎の中にいる仲間全員の",
-    "translation": "只用一块，就能让牧舍里所有伙伴的"
+    "translation": "只用一块，就能让{{term:internal:牧舎}}里所有伙伴的"
   },
   {
     "id": "78:0002",
     "span": 2,
     "source": "信頼度が　とっても　あがるぞ。",
-    "translation": "信赖度大幅提升。"
+    "translation": "{{term:internal:信頼度}}大幅提升。"
   },
   {
     "id": "79:0000",
@@ -9519,7 +9519,7 @@
     "id": "79:0002",
     "span": 0,
     "source": "スライム系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对史莱姆系怪物"
+    "translation": "可以对{{term:atlas:スライム}}系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0002",
@@ -9531,25 +9531,25 @@
     "id": "79:0003",
     "span": 0,
     "source": "「さくせん」メニューに「モンスターブック」が",
-    "translation": "「战术」菜单会新增"
+    "translation": "「{{term:internal:「さくせん」}}」菜单会新增"
   },
   {
     "id": "79:0003",
     "span": 1,
     "source": "追加される。仲間にしたり　配合で生み出した",
-    "translation": "「怪物图鉴」，可查看曾收为伙伴"
+    "translation": "「{{term:internal:モンスターブック}}」，可查看曾收为伙伴"
   },
   {
     "id": "79:0003",
     "span": 2,
     "source": "モンスターのじょうほうを見ることができる。",
-    "translation": "或通过配合诞生的怪物信息。"
+    "translation": "或通过{{term:internal:配合}}诞生的{{term:internal:モンスター}}信息。"
   },
   {
     "id": "79:0004",
     "span": 0,
     "source": "獣系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对兽系怪物"
+    "translation": "可以对兽系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0004",
@@ -9591,7 +9591,7 @@
     "id": "79:0005",
     "span": 5,
     "source": "さらに　いちど行ったことのあるダンジョンに",
-    "translation": "还可以使用「旅之门」，"
+    "translation": "还可以使用「{{term:internal:旅のトビラ}}」，"
   },
   {
     "id": "79:0005",
@@ -9609,7 +9609,7 @@
     "id": "79:0006",
     "span": 0,
     "source": "虫系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对虫系怪物"
+    "translation": "可以对虫系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0006",
@@ -9621,7 +9621,7 @@
     "id": "79:0007",
     "span": 0,
     "source": "植物系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对植物系怪物"
+    "translation": "可以对植物系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0007",
@@ -9633,7 +9633,7 @@
     "id": "79:0008",
     "span": 0,
     "source": "水系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对水系怪物"
+    "translation": "可以对水系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0008",
@@ -9645,7 +9645,7 @@
     "id": "79:0009",
     "span": 0,
     "source": "鳥系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对鸟系怪物"
+    "translation": "可以对鸟系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0009",
@@ -9657,7 +9657,7 @@
     "id": "79:0010",
     "span": 0,
     "source": "物質系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对物质系怪物"
+    "translation": "可以对{{term:internal:物質系}}{{term:internal:モンスター}}"
   },
   {
     "id": "79:0010",
@@ -9669,7 +9669,7 @@
     "id": "79:0011",
     "span": 0,
     "source": "悪魔系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对恶魔系怪物"
+    "translation": "可以对恶魔系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0011",
@@ -9681,7 +9681,7 @@
     "id": "79:0012",
     "span": 0,
     "source": "ゾンビ系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对僵尸系怪物"
+    "translation": "可以对僵尸系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0012",
@@ -9699,7 +9699,7 @@
     "id": "79:0014",
     "span": 0,
     "source": "パデキアの根っこと並び称される",
-    "translation": "与帕德奇亚之根齐名的"
+    "translation": "与{{term:internal:パデキアの根っこ}}齐名的"
   },
   {
     "id": "79:0014",
@@ -9717,7 +9717,7 @@
     "id": "79:0015",
     "span": 0,
     "source": "ドラゴン系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对龙系怪物"
+    "translation": "可以对{{term:atlas:ドラゴン}}系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0015",
@@ -9729,7 +9729,7 @@
     "id": "79:0016",
     "span": 0,
     "source": "？？？系のモンスターに「がったいしようぜ」の",
-    "translation": "可以对？？？系怪物"
+    "translation": "可以对？？？系{{term:internal:モンスター}}"
   },
   {
     "id": "79:0016",
@@ -9741,7 +9741,7 @@
     "id": "79:0017",
     "span": 0,
     "source": "カンダタにもらった魔法のオーブ。",
-    "translation": "从犍陀多那里得到的魔法宝珠。"
+    "translation": "从{{term:atlas:カンダタ}}那里得到的魔法宝珠。"
   },
   {
     "id": "79:0017",
@@ -9753,13 +9753,13 @@
     "id": "79:0018",
     "span": 0,
     "source": "カンダタの３つの聖なる宝から生まれた魔法のカギ。",
-    "translation": "由犍陀多的３件圣宝诞生的魔法钥匙。"
+    "translation": "由{{term:atlas:カンダタ}}的３件{{term:internal:聖なる宝}}诞生的魔法钥匙。"
   },
   {
     "id": "79:0018",
     "span": 1,
     "source": "「盗賊王の大宮殿」や　そのほかの閉ざされた",
-    "translation": "可以打开「盗贼王的大宫殿」"
+    "translation": "可以打开「{{term:internal:盗賊王の大宮殿}}」"
   },
   {
     "id": "79:0018",
@@ -9771,43 +9771,43 @@
     "id": "79:0019",
     "span": 0,
     "source": "カンダタの３つの聖なる宝のひとつ。",
-    "translation": "犍陀多的３件圣宝之一。"
+    "translation": "{{term:atlas:カンダタ}}的３件{{term:internal:聖なる宝}}之一。"
   },
   {
     "id": "79:0019",
     "span": 1,
     "source": "３つの聖なる宝をすべて集めると……。",
-    "translation": "集齐３件圣宝的话……。"
+    "translation": "集齐３件{{term:internal:聖なる宝}}的话……。"
   },
   {
     "id": "79:0020",
     "span": 0,
     "source": "カンダタの３つの聖なる宝のひとつ。",
-    "translation": "犍陀多的３件圣宝之一。"
+    "translation": "{{term:atlas:カンダタ}}的３件{{term:internal:聖なる宝}}之一。"
   },
   {
     "id": "79:0020",
     "span": 1,
     "source": "３つの聖なる宝をすべて集めると……。",
-    "translation": "集齐３件圣宝的话……。"
+    "translation": "集齐３件{{term:internal:聖なる宝}}的话……。"
   },
   {
     "id": "79:0021",
     "span": 0,
     "source": "カンダタの３つの聖なる宝のひとつ。",
-    "translation": "犍陀多的３件圣宝之一。"
+    "translation": "{{term:atlas:カンダタ}}的３件{{term:internal:聖なる宝}}之一。"
   },
   {
     "id": "79:0021",
     "span": 1,
     "source": "３つの聖なる宝をすべて集めると……。",
-    "translation": "集齐３件圣宝的话……。"
+    "translation": "集齐３件{{term:internal:聖なる宝}}的话……。"
   },
   {
     "id": "79:0022",
     "span": 0,
     "source": "カンダタからもらった魔法のカギ。",
-    "translation": "从犍陀多那里得到的魔法钥匙。"
+    "translation": "从{{term:atlas:カンダタ}}那里得到的魔法钥匙。"
   },
   {
     "id": "79:0022",
@@ -9837,7 +9837,7 @@
     "id": "79:0024",
     "span": 0,
     "source": "ポッタルランドで　はやっている「カギ日記」を",
-    "translation": "可以阅读在波塔鲁之地流行的"
+    "translation": "可以阅读在{{term:internal:ポッタルランド}}流行的"
   },
   {
     "id": "79:0024",
@@ -9849,7 +9849,7 @@
     "id": "79:0025",
     "span": 0,
     "source": "ポッタルランドで　はやっている「カギ日記」を",
-    "translation": "可以阅读在波塔鲁之地流行的"
+    "translation": "可以阅读在{{term:internal:ポッタルランド}}流行的"
   },
   {
     "id": "79:0025",
@@ -9861,7 +9861,7 @@
     "id": "79:0026",
     "span": 0,
     "source": "ポッタルランドで　はやっている「カギ日記」を",
-    "translation": "可以阅读在波塔鲁之地流行的"
+    "translation": "可以阅读在{{term:internal:ポッタルランド}}流行的"
   },
   {
     "id": "79:0026",
@@ -9873,7 +9873,7 @@
     "id": "79:0027",
     "span": 0,
     "source": "大樹の水差しを作る過程でできた　魔法の木材。",
-    "translation": "制作大树的水壶过程中产生的魔法木材。"
+    "translation": "制作{{term:internal:大樹の水差し}}过程中产生的{{term:internal:魔法の木材}}。"
   },
   {
     "id": "79:0027",
@@ -9885,13 +9885,13 @@
     "id": "79:0028",
     "span": 0,
     "source": "大樹の水差しを作る過程で　魔法の木材からできた",
-    "translation": "制作大树的水壶的过程中，用魔法木材做成的"
+    "translation": "制作{{term:internal:大樹の水差し}}的过程中，用{{term:internal:魔法の木材}}做成的"
   },
   {
     "id": "79:0028",
     "span": 1,
     "source": "ハンマーの持ち柄。ひじょうにみごとな細工が",
-    "translation": "锤柄，上面的工艺"
+    "translation": "{{term:internal:持ち柄}}，上面的工艺"
   },
   {
     "id": "79:0028",
@@ -9903,19 +9903,19 @@
     "id": "79:0029",
     "span": 0,
     "source": "大樹の水差しを作る過程で　みごとな持ち柄に",
-    "translation": "制作大树的水壶的过程中，给精美的锤柄"
+    "translation": "制作{{term:internal:大樹の水差し}}的过程中，给{{term:internal:みごとな持ち柄}}"
   },
   {
     "id": "79:0029",
     "span": 1,
     "source": "ハンマーヘッドをくっつけてつくりあげた",
-    "translation": "装上锤头制成的"
+    "translation": "装上{{term:internal:ハンマーヘッド}}制成的"
   },
   {
     "id": "79:0029",
     "span": 2,
     "source": "すてきなハンマー。すてきすぎるほどに",
-    "translation": "漂亮的锤子，漂亮得"
+    "translation": "{{term:internal:すてきなハンマー}}，漂亮得"
   },
   {
     "id": "79:0029",
@@ -9927,13 +9927,13 @@
     "id": "79:0030",
     "span": 0,
     "source": "大樹の水差しを作る過程でできた　魔法のハンマー。",
-    "translation": "制作大树的水壶过程中产生的魔法锤子。"
+    "translation": "制作{{term:internal:大樹の水差し}}过程中产生的魔法锤子。"
   },
   {
     "id": "79:0030",
     "span": 1,
     "source": "すてきなハンマーに『復活の銘』をほったもので",
-    "translation": "在漂亮的锤子上刻了『复活之铭』，"
+    "translation": "在{{term:internal:すてきなハンマー}}上刻了『{{term:internal:復活の銘}}』，"
   },
   {
     "id": "79:0030",
@@ -9945,13 +9945,13 @@
     "id": "79:0031",
     "span": 0,
     "source": "大樹の水差しを作る過程でできた　水差し。",
-    "translation": "制作大树的水壶过程中产生的水壶。"
+    "translation": "制作{{term:internal:大樹の水差し}}过程中产生的水壶。"
   },
   {
     "id": "79:0031",
     "span": 1,
     "source": "不思議のハンマーで　魔法の鉱石を",
-    "translation": "用不可思议之锤把魔法矿石"
+    "translation": "用{{term:internal:不思議のハンマー}}把{{term:internal:魔法の鉱石}}"
   },
   {
     "id": "79:0031",
@@ -9969,13 +9969,13 @@
     "id": "79:0032",
     "span": 0,
     "source": "すてきな水差しに　魔法の水を入れることで",
-    "translation": "在漂亮的水壶中注入魔法之水"
+    "translation": "在{{term:internal:すてきな水差し}}中注入{{term:internal:魔法の水}}"
   },
   {
     "id": "79:0032",
     "span": 1,
     "source": "できた魔法の水差し。ポタの大樹を成長",
-    "translation": "而成的魔法水壶。可以让波塔大树"
+    "translation": "而成的魔法水壶。可以让{{term:internal:ポタの大樹}}"
   },
   {
     "id": "79:0032",
@@ -9987,7 +9987,7 @@
     "id": "79:0033",
     "span": 0,
     "source": "ゲルダからもらったピアス。",
-    "translation": "歌尔达送的耳环。"
+    "translation": "{{term:internal:ゲルダからもらったピアス。}}"
   },
   {
     "id": "79:0033",
@@ -10251,31 +10251,31 @@
     "id": "80:0000",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "80:0001",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "80:0002",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "80:0003",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "80:0004",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "80:0005",
@@ -10293,13 +10293,13 @@
     "id": "80:0007",
     "span": 0,
     "source": "不思議の壷",
-    "translation": "不可思议的壶"
+    "translation": "{{term:internal:不思議の壷}}"
   },
   {
     "id": "80:0008",
     "span": 0,
     "source": "ヤンパー",
-    "translation": "杨帕"
+    "translation": "{{term:internal:ヤンパー}}"
   },
   {
     "id": "80:0009",
@@ -10341,103 +10341,103 @@
     "id": "80:0015",
     "span": 0,
     "source": "ポッピ",
-    "translation": "波比"
+    "translation": "{{term:internal:ポッピ}}"
   },
   {
     "id": "80:0016",
     "span": 0,
     "source": "道具屋の息子",
-    "translation": "道具店老板的儿子"
+    "translation": "{{term:internal:道具屋|0}}老板的儿子"
   },
   {
     "id": "80:0017",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "木匠卡培"
+    "translation": "{{term:internal:大工}}{{term:internal:カーペー}}"
   },
   {
     "id": "80:0018",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "道具店库里奥"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "80:0019",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "武器店阿姆斯"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "80:0020",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "铁匠布拉米"
+    "translation": "{{term:internal:鍛冶屋|0}}{{term:internal:ブラミ}}"
   },
   {
     "id": "80:0021",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "村长修罗"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "80:0022",
     "span": 0,
     "source": "ポッピの祖父",
-    "translation": "波比的爷爷"
+    "translation": "{{term:internal:ポッピ}}的爷爷"
   },
   {
     "id": "80:0023",
     "span": 0,
     "source": "魔法屋の夫",
-    "translation": "魔法店老板的丈夫"
+    "translation": "{{term:internal:魔法屋|0}}老板的丈夫"
   },
   {
     "id": "80:0024",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "保险店兰斯"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "80:0025",
     "span": 0,
     "source": "魔法屋の息子",
-    "translation": "魔法店老板的儿子"
+    "translation": "{{term:internal:魔法屋|0}}老板的儿子"
   },
   {
     "id": "80:0026",
     "span": 0,
     "source": "魔法屋マギー",
-    "translation": "魔法店麦基"
+    "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
   },
   {
     "id": "80:0027",
     "span": 0,
     "source": "武器屋の母",
-    "translation": "武器店老板的母亲"
+    "translation": "{{term:internal:武器屋|0}}老板的母亲"
   },
   {
     "id": "80:0028",
     "span": 0,
     "source": "ゆれるカンダタ",
-    "translation": "摇晃的犍陀多"
+    "translation": "摇晃的{{term:atlas:カンダタ}}"
   },
   {
     "id": "80:0029",
     "span": 0,
     "source": "メダル王",
-    "translation": "徽章王"
+    "translation": "{{term:internal:メダル王}}"
   },
   {
     "id": "80:0030",
     "span": 0,
     "source": "鍛冶屋の妻",
-    "translation": "铁匠的妻子"
+    "translation": "{{term:internal:鍛冶屋|0}}的妻子"
   },
   {
     "id": "80:0031",
     "span": 0,
     "source": "道具屋の妻",
-    "translation": "道具店老板娘"
+    "translation": "{{term:internal:道具屋|0}}老板娘"
   },
   {
     "id": "80:0032",
@@ -10449,7 +10449,7 @@
     "id": "80:0033",
     "span": 0,
     "source": "武器屋の娘",
-    "translation": "武器店老板的女儿"
+    "translation": "{{term:internal:武器屋|0}}老板的女儿"
   },
   {
     "id": "80:0034",
@@ -10461,7 +10461,7 @@
     "id": "80:0035",
     "span": 0,
     "source": "鍛冶屋の娘",
-    "translation": "铁匠的女儿"
+    "translation": "{{term:internal:鍛冶屋|0}}的女儿"
   },
   {
     "id": "80:0036",
@@ -10491,7 +10491,7 @@
     "id": "80:0042",
     "span": 0,
     "source": "ももんじゃ",
-    "translation": "绒绒鸭"
+    "translation": "{{term:atlas:ももんじゃ}}"
   },
   {
     "id": "80:0043",
@@ -10503,19 +10503,19 @@
     "id": "80:0044",
     "span": 0,
     "source": "モリー",
-    "translation": "莫力"
+    "translation": "{{term:atlas:モリー}}"
   },
   {
     "id": "80:0045",
     "span": 0,
     "source": "モリー（ドラゴン用）",
-    "translation": "莫力（龙用）"
+    "translation": "{{term:atlas:モリー}}（{{term:atlas:ドラゴン}}用）"
   },
   {
     "id": "80:0046",
     "span": 0,
     "source": "マリー",
-    "translation": "玛丽"
+    "translation": "{{term:internal:マリー}}"
   },
   {
     "id": "80:0047",
@@ -10527,7 +10527,7 @@
     "id": "80:0048",
     "span": 0,
     "source": "ドリー",
-    "translation": "多利"
+    "translation": "{{term:internal:ドリー}}"
   },
   {
     "id": "80:0049",
@@ -10563,19 +10563,19 @@
     "id": "80:0054",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "80:0055",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "80:0056",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "80:0057",
@@ -10599,37 +10599,37 @@
     "id": "80:0060",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "木匠卡培"
+    "translation": "{{term:internal:大工}}{{term:internal:カーペー}}"
   },
   {
     "id": "80:0061",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "道具店库里奥"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "80:0062",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "武器店阿姆斯"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "80:0063",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "铁匠布拉米"
+    "translation": "{{term:internal:鍛冶屋|0}}{{term:internal:ブラミ}}"
   },
   {
     "id": "80:0064",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "村长修罗"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "80:0065",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "保险店兰斯"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "80:0066",
@@ -10665,37 +10665,37 @@
     "id": "80:0073",
     "span": 0,
     "source": "ギズモ",
-    "translation": "云雾怪"
+    "translation": "{{term:atlas:ギズモ}}"
   },
   {
     "id": "80:0075",
     "span": 0,
     "source": "さまようよろい",
-    "translation": "彷徨甲胄"
+    "translation": "{{term:atlas:さまようよろい}}"
   },
   {
     "id": "80:0076",
     "span": 0,
     "source": "ダッシュラン",
-    "translation": "冲锋龙"
+    "translation": "{{term:atlas:ダッシュラン}}"
   },
   {
     "id": "80:0077",
     "span": 0,
     "source": "ひくいどり",
-    "translation": "食火鸟"
+    "translation": "{{term:atlas:ひくいどり}}"
   },
   {
     "id": "80:0079",
     "span": 0,
     "source": "アークデーモン",
-    "translation": "上级恶魔"
+    "translation": "{{term:atlas:アークデーモン}}"
   },
   {
     "id": "80:0081",
     "span": 0,
     "source": "シドー",
-    "translation": "席德"
+    "translation": "{{term:atlas:シドー}}"
   },
   {
     "id": "80:0082",
@@ -10707,7 +10707,7 @@
     "id": "80:0083",
     "span": 0,
     "source": "スカイフロッグ",
-    "translation": "天空蛙"
+    "translation": "{{term:internal:スカイフロッグ}}"
   },
   {
     "id": "80:0084",
@@ -10719,25 +10719,25 @@
     "id": "80:0085",
     "span": 0,
     "source": "がいこつけんし",
-    "translation": "骸骨剑士"
+    "translation": "{{term:atlas:がいこつけんし}}"
   },
   {
     "id": "80:0089",
     "span": 0,
     "source": "スライムエンペラー",
-    "translation": "史莱姆帝王"
+    "translation": "{{term:atlas:スライムエンペラー}}"
   },
   {
     "id": "80:0090",
     "span": 0,
     "source": "ドラゴン",
-    "translation": "龙"
+    "translation": "{{term:atlas:ドラゴン}}"
   },
   {
     "id": "80:0091",
     "span": 0,
     "source": "ばくだん岩",
-    "translation": "炸弹岩"
+    "translation": "{{term:atlas:ばくだん岩}}"
   },
   {
     "id": "80:0092",
@@ -10749,49 +10749,49 @@
     "id": "80:0093",
     "span": 0,
     "source": "ミルドラース",
-    "translation": "米尔德拉斯"
+    "translation": "{{term:atlas:ミルドラース}}"
   },
   {
     "id": "80:0094",
     "span": 0,
     "source": "ダンジョンじいさん",
-    "translation": "迷宫老人"
+    "translation": "{{term:internal:ダンジョンじいさん}}"
   },
   {
     "id": "80:0095",
     "span": 0,
     "source": "ガーゴイル",
-    "translation": "石像鬼"
+    "translation": "{{term:atlas:ガーゴイル}}"
   },
   {
     "id": "80:0097",
     "span": 0,
     "source": "ミミック",
-    "translation": "宝箱怪"
+    "translation": "{{term:atlas:ミミック}}"
   },
   {
     "id": "80:0098",
     "span": 0,
     "source": "トロル",
-    "translation": "食人魔"
+    "translation": "{{term:atlas:トロル}}"
   },
   {
     "id": "80:0099",
     "span": 0,
     "source": "ミニデーモン",
-    "translation": "迷你恶魔"
+    "translation": "{{term:atlas:ミニデーモン}}"
   },
   {
     "id": "80:0100",
     "span": 0,
     "source": "きめんどうし",
-    "translation": "鬼面道士"
+    "translation": "{{term:atlas:きめんどうし}}"
   },
   {
     "id": "80:0102",
     "span": 0,
     "source": "イエティ",
-    "translation": "雪怪"
+    "translation": "{{term:atlas:イエティ}}"
   },
   {
     "id": "80:0103",
@@ -10809,19 +10809,19 @@
     "id": "80:0105",
     "span": 0,
     "source": "トロルボンバー",
-    "translation": "暴风食人魔"
+    "translation": "{{term:atlas:トロルボンバー}}"
   },
   {
     "id": "80:0106",
     "span": 0,
     "source": "ボストロール",
-    "translation": "食人魔头目"
+    "translation": "{{term:atlas:ボストロール}}"
   },
   {
     "id": "80:0107",
     "span": 0,
     "source": "トロルキング",
-    "translation": "食人魔大王"
+    "translation": "{{term:atlas:トロルキング}}"
   },
   {
     "id": "80:0108",
@@ -10833,73 +10833,73 @@
     "id": "80:0110",
     "span": 0,
     "source": "パンドラボックス",
-    "translation": "潘多拉盒"
+    "translation": "{{term:atlas:パンドラボックス}}"
   },
   {
     "id": "80:0111",
     "span": 0,
     "source": "アローインプ",
-    "translation": "小恶魔射手"
+    "translation": "{{term:atlas:アローインプ}}"
   },
   {
     "id": "80:0112",
     "span": 0,
     "source": "どくやずきん",
-    "translation": "剧毒鼠射手"
+    "translation": "{{term:atlas:どくやずきん}}"
   },
   {
     "id": "80:0113",
     "span": 0,
     "source": "くびかりぞく",
-    "translation": "猎首族"
+    "translation": "{{term:atlas:くびかりぞく}}"
   },
   {
     "id": "80:0114",
     "span": 0,
     "source": "デザートゴースト",
-    "translation": "沙漠幽灵"
+    "translation": "{{term:atlas:デザートゴースト}}"
   },
   {
     "id": "80:0115",
     "span": 0,
     "source": "ビッグスロース",
-    "translation": "诞雪怪"
+    "translation": "{{term:atlas:ビッグスロース}}"
   },
   {
     "id": "80:0116",
     "span": 0,
     "source": "ドルイド",
-    "translation": "德鲁伊"
+    "translation": "{{term:atlas:ドルイド}}"
   },
   {
     "id": "80:0117",
     "span": 0,
     "source": "げんじゅつし",
-    "translation": "幻术士"
+    "translation": "{{term:atlas:げんじゅつし}}"
   },
   {
     "id": "80:0118",
     "span": 0,
     "source": "ファーラット",
-    "translation": "毛毛鼠"
+    "translation": "{{term:atlas:ファーラット}}"
   },
   {
     "id": "80:0119",
     "span": 0,
     "source": "オニオーン",
-    "translation": "鬼洋葱"
+    "translation": "{{term:atlas:オニオーン}}"
   },
   {
     "id": "80:0120",
     "span": 0,
     "source": "どろにんぎょう",
-    "translation": "泥人偶"
+    "translation": "{{term:atlas:どろにんぎょう}}"
   },
   {
     "id": "80:0121",
     "span": 0,
     "source": "おどる宝石",
-    "translation": "舞动宝石"
+    "translation": "{{term:internal:おどる宝石}}"
   },
   {
     "id": "80:0122",
@@ -10917,43 +10917,43 @@
     "id": "80:0124",
     "span": 0,
     "source": "ゴールドマン",
-    "translation": "黄金人"
+    "translation": "{{term:atlas:ゴールドマン}}"
   },
   {
     "id": "80:0125",
     "span": 0,
     "source": "ストーンマン",
-    "translation": "石头人"
+    "translation": "{{term:atlas:ストーンマン}}"
   },
   {
     "id": "80:0126",
     "span": 0,
     "source": "メガゴーレム",
-    "translation": "超级巨像兵"
+    "translation": "超级{{term:atlas:ゴーレム}}"
   },
   {
     "id": "80:0130",
     "span": 0,
     "source": "ブリザード",
-    "translation": "暴风雪"
+    "translation": "{{term:atlas:ブリザード}}"
   },
   {
     "id": "80:0131",
     "span": 0,
     "source": "じごくのよろい",
-    "translation": "地狱甲胄"
+    "translation": "{{term:atlas:じごくのよろい}}"
   },
   {
     "id": "80:0132",
     "span": 0,
     "source": "キラーアーマー",
-    "translation": "杀人铠甲"
+    "translation": "{{term:atlas:キラーアーマー}}"
   },
   {
     "id": "80:0133",
     "span": 0,
     "source": "テラノライナー",
-    "translation": "霸王龙"
+    "translation": "{{term:atlas:テラノライナー}}"
   },
   {
     "id": "80:0134",
@@ -10965,19 +10965,19 @@
     "id": "80:0135",
     "span": 0,
     "source": "ホークブリザード",
-    "translation": "暴雪鹰"
+    "translation": "{{term:atlas:ホークブリザード}}"
   },
   {
     "id": "80:0136",
     "span": 0,
     "source": "れんごくちょう",
-    "translation": "炼狱鸟"
+    "translation": "{{term:atlas:れんごくちょう}}"
   },
   {
     "id": "80:0137",
     "span": 0,
     "source": "ベリアル",
-    "translation": "贝利亚"
+    "translation": "{{term:atlas:ベリアル}}"
   },
   {
     "id": "80:0138",
@@ -10989,7 +10989,7 @@
     "id": "80:0139",
     "span": 0,
     "source": "ファイヤーケロッグ",
-    "translation": "烈火蛙"
+    "translation": "{{term:internal:ファイヤーケロッグ}}"
   },
   {
     "id": "80:0140",
@@ -11013,79 +11013,79 @@
     "id": "80:0143",
     "span": 0,
     "source": "かげのきし",
-    "translation": "阴影骑士"
+    "translation": "{{term:atlas:かげのきし}}"
   },
   {
     "id": "80:0144",
     "span": 0,
     "source": "しりょうのきし",
-    "translation": "死灵骑士"
+    "translation": "{{term:atlas:しりょうのきし}}"
   },
   {
     "id": "80:0145",
     "span": 0,
     "source": "リビングデッド",
-    "translation": "行尸"
+    "translation": "{{term:atlas:リビングデッド}}"
   },
   {
     "id": "80:0146",
     "span": 0,
     "source": "どくどくゾンビ",
-    "translation": "剧毒僵尸"
+    "translation": "{{term:atlas:どくどくゾンビ}}"
   },
   {
     "id": "80:0147",
     "span": 0,
     "source": "グール",
-    "translation": "食尸鬼"
+    "translation": "{{term:atlas:グール}}"
   },
   {
     "id": "80:0148",
     "span": 0,
     "source": "メタルハンター",
-    "translation": "金属猎人"
+    "translation": "{{term:atlas:メタルハンター}}"
   },
   {
     "id": "80:0149",
     "span": 0,
     "source": "ブラッドハンド",
-    "translation": "血手"
+    "translation": "{{term:atlas:ブラッドハンド}}"
   },
   {
     "id": "80:0150",
     "span": 0,
     "source": "キースドラゴン",
-    "translation": "蓝龙"
+    "translation": "{{term:atlas:キースドラゴン}}"
   },
   {
     "id": "80:0151",
     "span": 0,
     "source": "ダースドラゴン",
-    "translation": "红龙"
+    "translation": "{{term:atlas:ダースドラゴン}}"
   },
   {
     "id": "80:0152",
     "span": 0,
     "source": "モンスターじいさん",
-    "translation": "怪物老人"
+    "translation": "{{term:internal:モンスター}}老人"
   },
   {
     "id": "80:0153",
     "span": 0,
     "source": "モンスターじいさん",
-    "translation": "怪物老人"
+    "translation": "{{term:internal:モンスター}}老人"
   },
   {
     "id": "80:0154",
     "span": 0,
     "source": "モンスターじいさん",
-    "translation": "怪物老人"
+    "translation": "{{term:internal:モンスター}}老人"
   },
   {
     "id": "80:0155",
     "span": 0,
     "source": "モコモコじゅう",
-    "translation": "蓬毛兽"
+    "translation": "{{term:atlas:モコモコじゅう}}"
   },
   {
     "id": "80:0156",
@@ -11103,7 +11103,7 @@
     "id": "80:0158",
     "span": 0,
     "source": "シャドー",
-    "translation": "阴影"
+    "translation": "{{term:atlas:シャドー}}"
   },
   {
     "id": "80:0159",
@@ -11115,55 +11115,55 @@
     "id": "80:0160",
     "span": 0,
     "source": "ホロゴースト",
-    "translation": "残暴鬼魂"
+    "translation": "残暴{{term:atlas:ゴースト}}"
   },
   {
     "id": "80:0161",
     "span": 0,
     "source": "まおうのかげ",
-    "translation": "魔王之影"
+    "translation": "{{term:atlas:まおうのかげ}}"
   },
   {
     "id": "80:0162",
     "span": 0,
     "source": "スモールグール",
-    "translation": "小型食尸鬼"
+    "translation": "{{term:atlas:スモールグール}}"
   },
   {
     "id": "80:0163",
     "span": 0,
     "source": "ぐんたいガニ",
-    "translation": "军队蟹"
+    "translation": "{{term:atlas:ぐんたいガニ}}"
   },
   {
     "id": "80:0164",
     "span": 0,
     "source": "はぐれメタル",
-    "translation": "流浪金属史莱姆"
+    "translation": "{{term:atlas:はぐれメタル}}"
   },
   {
     "id": "80:0165",
     "span": 0,
     "source": "カンダタ子分",
-    "translation": "犍陀多手下"
+    "translation": "{{term:atlas:カンダタ}}手下"
   },
   {
     "id": "80:0166",
     "span": 0,
     "source": "スライムベホマズン",
-    "translation": "史莱姆贝霍玛曾"
+    "translation": "{{term:atlas:スライムベホマズン}}"
   },
   {
     "id": "80:0167",
     "span": 0,
     "source": "メタルキング",
-    "translation": "金属史莱姆王"
+    "translation": "{{term:atlas:メタルキング}}"
   },
   {
     "id": "80:0168",
     "span": 0,
     "source": "ゴールデンスライム",
-    "translation": "黄金史莱姆"
+    "translation": "{{term:atlas:ゴールデンスライム}}"
   },
   {
     "id": "80:0169",
@@ -11175,19 +11175,19 @@
     "id": "80:0170",
     "span": 0,
     "source": "スマイルロック",
-    "translation": "笑面岩"
+    "translation": "{{term:atlas:スマイルロック}}"
   },
   {
     "id": "80:0171",
     "span": 0,
     "source": "メガザルロック",
-    "translation": "美加扎尔岩"
+    "translation": "{{term:atlas:メガザルロック}}"
   },
   {
     "id": "80:0172",
     "span": 0,
     "source": "アイアンアント",
-    "translation": "铁蚁"
+    "translation": "{{term:internal:アイアンアント}}"
   },
   {
     "id": "80:0173",
@@ -11199,13 +11199,13 @@
     "id": "80:0174",
     "span": 0,
     "source": "つかいま",
-    "translation": "使魔"
+    "translation": "{{term:atlas:つかいま}}"
   },
   {
     "id": "80:0175",
     "span": 0,
     "source": "ベビーサタン",
-    "translation": "撒旦宝宝"
+    "translation": "{{term:atlas:ベビーサタン}}"
   },
   {
     "id": "80:0176",
@@ -11217,37 +11217,37 @@
     "id": "80:0177",
     "span": 0,
     "source": "ホークマン",
-    "translation": "鹰人"
+    "translation": "{{term:atlas:ホークマン}}"
   },
   {
     "id": "80:0178",
     "span": 0,
     "source": "メイジキメラ",
-    "translation": "法师奇美拉"
+    "translation": "{{term:atlas:メイジキメラ}}"
   },
   {
     "id": "80:0179",
     "span": 0,
     "source": "スターキメラ",
-    "translation": "明星奇美拉"
+    "translation": "{{term:atlas:スターキメラ}}"
   },
   {
     "id": "80:0180",
     "span": 0,
     "source": "笑いぶくろ",
-    "translation": "笑面口袋"
+    "translation": "{{term:internal:笑いぶくろ}}"
   },
   {
     "id": "80:0181",
     "span": 0,
     "source": "パペットマン",
-    "translation": "木偶人"
+    "translation": "{{term:atlas:パペットマン}}"
   },
   {
     "id": "80:0182",
     "span": 0,
     "source": "しにがみ",
-    "translation": "死神"
+    "translation": "{{term:atlas:しにがみ}}"
   },
   {
     "id": "80:0183",
@@ -11259,25 +11259,25 @@
     "id": "80:0184",
     "span": 0,
     "source": "じごくのたまねぎ",
-    "translation": "地狱洋葱"
+    "translation": "{{term:atlas:じごくのたまねぎ}}"
   },
   {
     "id": "80:0185",
     "span": 0,
     "source": "ベロベロ",
-    "translation": "长舌怪"
+    "translation": "{{term:atlas:ベロベロ}}"
   },
   {
     "id": "80:0186",
     "span": 0,
     "source": "じごくのハサミ",
-    "translation": "地狱大钳"
+    "translation": "{{term:atlas:じごくのハサミ}}"
   },
   {
     "id": "80:0187",
     "span": 0,
     "source": "ガニラス",
-    "translation": "愤怒蟹"
+    "translation": "{{term:atlas:ガニラス}}"
   },
   {
     "id": "80:0188",
@@ -11295,43 +11295,43 @@
     "id": "80:0190",
     "span": 0,
     "source": "シルバーデビル",
-    "translation": "白银恶魔"
+    "translation": "{{term:atlas:シルバーデビル}}"
   },
   {
     "id": "80:0191",
     "span": 0,
     "source": "デビルロード",
-    "translation": "恶魔领主"
+    "translation": "{{term:atlas:デビルロード}}"
   },
   {
     "id": "80:0192",
     "span": 0,
     "source": "バズズ",
-    "translation": "帕祖祖"
+    "translation": "{{term:atlas:バズズ}}"
   },
   {
     "id": "80:0194",
     "span": 0,
     "source": "ブラウニー",
-    "translation": "大铁锤"
+    "translation": "{{term:atlas:ブラウニー}}"
   },
   {
     "id": "80:0195",
     "span": 0,
     "source": "デンデン竜",
-    "translation": "点点龙"
+    "translation": "{{term:atlas:デンデン竜}}"
   },
   {
     "id": "80:0196",
     "span": 0,
     "source": "ドラゴンバゲージ",
-    "translation": "包包龙"
+    "translation": "{{term:atlas:ドラゴンバゲージ}}"
   },
   {
     "id": "80:0197",
     "span": 0,
     "source": "ボボンガー",
-    "translation": "罐罐龙"
+    "translation": "{{term:atlas:ボボンガー}}"
   },
   {
     "id": "80:0198",
@@ -11355,37 +11355,37 @@
     "id": "80:0202",
     "span": 0,
     "source": "ベホイミスライム",
-    "translation": "贝霍伊米史莱姆"
+    "translation": "{{term:atlas:ベホイミスライム}}"
   },
   {
     "id": "80:0203",
     "span": 0,
     "source": "しびれくらげ",
-    "translation": "麻痹水母"
+    "translation": "{{term:atlas:しびれくらげ}}"
   },
   {
     "id": "80:0204",
     "span": 0,
     "source": "ベホマスライム",
-    "translation": "贝霍玛史莱姆"
+    "translation": "{{term:atlas:ベホマスライム}}"
   },
   {
     "id": "80:0205",
     "span": 0,
     "source": "大きめんどうし",
-    "translation": "大鬼面道士"
+    "translation": "{{term:internal:大きめんどうし}}"
   },
   {
     "id": "80:0206",
     "span": 0,
     "source": "アイアンタートル",
-    "translation": "钢铁甲龟"
+    "translation": "{{term:atlas:アイアンタートル}}"
   },
   {
     "id": "80:0208",
     "span": 0,
     "source": "おおめだま",
-    "translation": "大眼球"
+    "translation": "{{term:atlas:おおめだま}}"
   },
   {
     "id": "80:0209",
@@ -11397,19 +11397,19 @@
     "id": "80:0210",
     "span": 0,
     "source": "おばけキノコ",
-    "translation": "妖怪蘑菇"
+    "translation": "{{term:atlas:おばけキノコ}}"
   },
   {
     "id": "80:0211",
     "span": 0,
     "source": "マタンゴ",
-    "translation": "幻觉菇"
+    "translation": "{{term:atlas:マタンゴ}}"
   },
   {
     "id": "80:0212",
     "span": 0,
     "source": "マージマタンゴ",
-    "translation": "幻觉菇术士"
+    "translation": "{{term:atlas:マージマタンゴ}}"
   },
   {
     "id": "80:0213",
@@ -11427,37 +11427,37 @@
     "id": "80:0216",
     "span": 0,
     "source": "ダックスビル",
-    "translation": "鸭嘴怪"
+    "translation": "{{term:atlas:ダックスビル}}"
   },
   {
     "id": "80:0217",
     "span": 0,
     "source": "メイジももんじゃ",
-    "translation": "法师绒绒鸭"
+    "translation": "{{term:atlas:メイジももんじゃ}}"
   },
   {
     "id": "80:0218",
     "span": 0,
     "source": "ごろつき",
-    "translation": "无赖汉"
+    "translation": "{{term:atlas:ごろつき}}"
   },
   {
     "id": "80:0219",
     "span": 0,
     "source": "エリミネーター",
-    "translation": "处刑人"
+    "translation": "{{term:atlas:エリミネーター}}"
   },
   {
     "id": "80:0220",
     "span": 0,
     "source": "デスストーカー",
-    "translation": "死亡追踪者"
+    "translation": "{{term:atlas:デスストーカー}}"
   },
   {
     "id": "80:0221",
     "span": 0,
     "source": "カンダタ",
-    "translation": "犍陀多"
+    "translation": "{{term:atlas:カンダタ}}"
   },
   {
     "id": "80:0222",
@@ -11481,31 +11481,31 @@
     "id": "80:0225",
     "span": 0,
     "source": "ブラックルーン",
-    "translation": "黑符文"
+    "translation": "{{term:internal:ブラックルーン}}"
   },
   {
     "id": "80:0226",
     "span": 0,
     "source": "エスターク",
-    "translation": "艾斯塔克"
+    "translation": "{{term:atlas:エスターク}}"
   },
   {
     "id": "80:0227",
     "span": 0,
     "source": "フロストギズモ",
-    "translation": "霜云怪"
+    "translation": "{{term:atlas:フロストギズモ}}"
   },
   {
     "id": "80:0228",
     "span": 0,
     "source": "ヒートギズモ",
-    "translation": "热云怪"
+    "translation": "{{term:atlas:ヒートギズモ}}"
   },
   {
     "id": "80:0229",
     "span": 0,
     "source": "ラストキラーマシン",
-    "translation": "终极杀戮机器"
+    "translation": "终极{{term:atlas:キラーマシン}}"
   },
   {
     "id": "80:0230",
@@ -11517,7 +11517,7 @@
     "id": "80:0231",
     "span": 0,
     "source": "マリンスライム",
-    "translation": "海生史莱姆"
+    "translation": "{{term:atlas:マリンスライム}}"
   },
   {
     "id": "80:0232",
@@ -11541,13 +11541,13 @@
     "id": "80:0235",
     "span": 0,
     "source": "ランドアーマー",
-    "translation": "装甲陆龟"
+    "translation": "{{term:atlas:ランドアーマー}}"
   },
   {
     "id": "80:0236",
     "span": 0,
     "source": "スペクテット",
-    "translation": "冲锋大眼球"
+    "translation": "{{term:atlas:スペクテット}}"
   },
   {
     "id": "80:0237",
@@ -11559,7 +11559,7 @@
     "id": "80:0238",
     "span": 0,
     "source": "プラズママウス",
-    "translation": "等离子鼠"
+    "translation": "{{term:internal:プラズママウス}}"
   },
   {
     "id": "80:0239",
@@ -11571,37 +11571,37 @@
     "id": "80:0240",
     "span": 0,
     "source": "ゴースト",
-    "translation": "鬼魂"
+    "translation": "{{term:atlas:ゴースト}}"
   },
   {
     "id": "80:0241",
     "span": 0,
     "source": "メトロゴースト",
-    "translation": "恶作剧鬼魂"
+    "translation": "{{term:atlas:メトロゴースト}}"
   },
   {
     "id": "80:0242",
     "span": 0,
     "source": "ヘルゴースト",
-    "translation": "地狱鬼魂"
+    "translation": "{{term:atlas:ヘルゴースト}}"
   },
   {
     "id": "80:0244",
     "span": 0,
     "source": "キラースコップ",
-    "translation": "疯狂铁锹"
+    "translation": "{{term:atlas:キラースコップ}}"
   },
   {
     "id": "80:0245",
     "span": 0,
     "source": "メタルドラゴン",
-    "translation": "金属龙"
+    "translation": "{{term:atlas:メタルドラゴン}}"
   },
   {
     "id": "80:0246",
     "span": 0,
     "source": "メカバーン",
-    "translation": "机械暴龙"
+    "translation": "{{term:atlas:メカバーン}}"
   },
   {
     "id": "80:0247",
@@ -11619,13 +11619,13 @@
     "id": "80:0249",
     "span": 0,
     "source": "ドラゴンキッズ",
-    "translation": "迷你龙"
+    "translation": "{{term:atlas:ドラゴンキッズ}}"
   },
   {
     "id": "80:0250",
     "span": 0,
     "source": "マンドラゴラ",
-    "translation": "曼德拉草"
+    "translation": "{{term:atlas:マンドラ}}"
   },
   {
     "id": "80:0251",
@@ -11643,73 +11643,73 @@
     "id": "80:0253",
     "span": 0,
     "source": "リップス",
-    "translation": "厚唇蛞蝓"
+    "translation": "{{term:atlas:リップス}}"
   },
   {
     "id": "80:0254",
     "span": 0,
     "source": "ブチュチュンパ",
-    "translation": "啾啾亲吻怪"
+    "translation": "{{term:atlas:ブチュチュンパ}}"
   },
   {
     "id": "80:0255",
     "span": 0,
     "source": "マジックリップス",
-    "translation": "魔法厚唇蛞蝓"
+    "translation": "{{term:atlas:マジックリップス}}"
   },
   {
     "id": "80:0256",
     "span": 0,
     "source": "マーマン",
-    "translation": "半鱼人"
+    "translation": "{{term:atlas:マーマン}}"
   },
   {
     "id": "80:0257",
     "span": 0,
     "source": "マーマンダイン",
-    "translation": "达因半鱼人"
+    "translation": "{{term:atlas:マーマンダイン}}"
   },
   {
     "id": "80:0258",
     "span": 0,
     "source": "キングマーマン",
-    "translation": "人鱼王"
+    "translation": "{{term:atlas:キングマーマン}}"
   },
   {
     "id": "80:0259",
     "span": 0,
     "source": "グレイトマーマン",
-    "translation": "大师人鱼怪"
+    "translation": "{{term:internal:グレイトマーマン}}"
   },
   {
     "id": "80:0260",
     "span": 0,
     "source": "サイクロプス",
-    "translation": "独眼巨人"
+    "translation": "{{term:atlas:サイクロプス}}"
   },
   {
     "id": "80:0261",
     "span": 0,
     "source": "ギガンテス",
-    "translation": "癸干忒斯"
+    "translation": "{{term:atlas:ギガンテス}}"
   },
   {
     "id": "80:0262",
     "span": 0,
     "source": "アトラス",
-    "translation": "阿特拉斯"
+    "translation": "{{term:atlas:アトラス}}"
   },
   {
     "id": "80:0265",
     "span": 0,
     "source": "ドラキーマ",
-    "translation": "多拉奇玛"
+    "translation": "{{term:atlas:ドラキーマ}}"
   },
   {
     "id": "80:0267",
     "span": 0,
     "source": "インヘーラー",
-    "translation": "因海勒"
+    "translation": "{{term:internal:インヘーラー}}"
   },
   {
     "id": "80:0268",
@@ -11721,7 +11721,7 @@
     "id": "80:0269",
     "span": 0,
     "source": "マージリンリン",
-    "translation": "法师铃铃"
+    "translation": "{{term:internal:マージリンリン}}"
   },
   {
     "id": "80:0270",
@@ -11733,7 +11733,7 @@
     "id": "80:0271",
     "span": 0,
     "source": "いばらドラゴン",
-    "translation": "荆棘龙"
+    "translation": "{{term:atlas:いばらドラゴン}}"
   },
   {
     "id": "80:0272",
@@ -11745,7 +11745,7 @@
     "id": "80:0273",
     "span": 0,
     "source": "ドラゴンブッシュ",
-    "translation": "龙草"
+    "translation": "{{term:internal:ドラゴンブッシュ}}"
   },
   {
     "id": "80:0274",
@@ -11769,13 +11769,13 @@
     "id": "80:0278",
     "span": 0,
     "source": "プリズニャン",
-    "translation": "监狱猫"
+    "translation": "{{term:atlas:プリズニャン}}"
   },
   {
     "id": "80:0279",
     "span": 0,
     "source": "ベロニャーゴ",
-    "translation": "条纹咪"
+    "translation": "{{term:atlas:ベロニャーゴ}}"
   },
   {
     "id": "80:0280",
@@ -11799,19 +11799,19 @@
     "id": "80:0283",
     "span": 0,
     "source": "メタッピー",
-    "translation": "机械鸟"
+    "translation": "{{term:atlas:メタッピー}}"
   },
   {
     "id": "80:0284",
     "span": 0,
     "source": "ガチャコッコ",
-    "translation": "机械鹰"
+    "translation": "{{term:atlas:ガチャコッコ}}"
   },
   {
     "id": "80:0285",
     "span": 0,
     "source": "アイアンクック",
-    "translation": "钢铁鸟"
+    "translation": "{{term:atlas:アイアンクック}}"
   },
   {
     "id": "80:0286",
@@ -11841,13 +11841,13 @@
     "id": "80:0290",
     "span": 0,
     "source": "ぼうれい剣士",
-    "translation": "亡灵剑士"
+    "translation": "{{term:atlas:ぼうれい剣士}}"
   },
   {
     "id": "80:0291",
     "span": 0,
     "source": "ソードファントム",
-    "translation": "幽灵剑客"
+    "translation": "{{term:atlas:ソードファントム}}"
   },
   {
     "id": "80:0292",
@@ -11859,25 +11859,25 @@
     "id": "80:0293",
     "span": 0,
     "source": "プチアーノン",
-    "translation": "小乌贼"
+    "translation": "{{term:atlas:プチアーノン}}"
   },
   {
     "id": "80:0294",
     "span": 0,
     "source": "だいおうキッズ",
-    "translation": "幼年大王乌贼"
+    "translation": "{{term:atlas:だいおうキッズ}}"
   },
   {
     "id": "80:0295",
     "span": 0,
     "source": "アンクルホーン",
-    "translation": "巨角兽人"
+    "translation": "{{term:atlas:アンクルホーン}}"
   },
   {
     "id": "80:0296",
     "span": 0,
     "source": "ヘルバトラー",
-    "translation": "地狱斗士"
+    "translation": "{{term:atlas:ヘルバトラー}}"
   },
   {
     "id": "80:0297",
@@ -11889,25 +11889,25 @@
     "id": "80:0298",
     "span": 0,
     "source": "インヘーラー",
-    "translation": "因海勒"
+    "translation": "{{term:internal:インヘーラー}}"
   },
   {
     "id": "80:0299",
     "span": 0,
     "source": "キャタピラー",
-    "translation": "毛虫怪"
+    "translation": "{{term:atlas:キャタピラー}}"
   },
   {
     "id": "80:0300",
     "span": 0,
     "source": "どくイモムシ",
-    "translation": "毒青虫"
+    "translation": "{{term:atlas:どくイモムシ}}"
   },
   {
     "id": "80:0301",
     "span": 0,
     "source": "かえんムカデ",
-    "translation": "火焰蜈蚣"
+    "translation": "{{term:atlas:かえんムカデ}}"
   },
   {
     "id": "80:0302",
@@ -11919,13 +11919,13 @@
     "id": "80:0303",
     "span": 0,
     "source": "ゴールデンドラゴン",
-    "translation": "黄金龙"
+    "translation": "黄金{{term:atlas:ドラゴン}}"
   },
   {
     "id": "80:0304",
     "span": 0,
     "source": "ミルドラース",
-    "translation": "米尔德拉斯"
+    "translation": "{{term:atlas:ミルドラース}}"
   },
   {
     "id": "80:0305",
@@ -11937,7 +11937,7 @@
     "id": "80:0306",
     "span": 0,
     "source": "グランバズズ",
-    "translation": "大帕祖祖"
+    "translation": "{{term:internal:グランバズズ}}"
   },
   {
     "id": "80:0307",
@@ -11949,19 +11949,19 @@
     "id": "80:0308",
     "span": 0,
     "source": "デスニャーゴ",
-    "translation": "亡灵咪"
+    "translation": "{{term:atlas:デスニャーゴ}}"
   },
   {
     "id": "80:0309",
     "span": 0,
     "source": "ギガントビートル",
-    "translation": "巨型甲虫"
+    "translation": "{{term:internal:ギガントビートル}}"
   },
   {
     "id": "80:0310",
     "span": 0,
     "source": "エスターク",
-    "translation": "艾斯塔克"
+    "translation": "{{term:atlas:エスターク}}"
   },
   {
     "id": "80:0311",
@@ -11979,7 +11979,7 @@
     "id": "80:0313",
     "span": 0,
     "source": "インヘーラー",
-    "translation": "因海勒"
+    "translation": "{{term:internal:インヘーラー}}"
   },
   {
     "id": "80:0314",
@@ -11991,7 +11991,7 @@
     "id": "80:0315",
     "span": 0,
     "source": "びっくりサタン",
-    "translation": "吓人撒旦"
+    "translation": "{{term:atlas:びっくりサタン}}"
   },
   {
     "id": "80:0316",
@@ -12003,19 +12003,19 @@
     "id": "80:0317",
     "span": 0,
     "source": "グリゴンダンス",
-    "translation": "格里贡舞者"
+    "translation": "{{term:internal:グリゴンダンス}}"
   },
   {
     "id": "80:0318",
     "span": 0,
     "source": "パペットこぞう",
-    "translation": "木偶小子"
+    "translation": "{{term:atlas:パペットこぞう}}"
   },
   {
     "id": "80:0319",
     "span": 0,
     "source": "マペットマン",
-    "translation": "提线木偶人"
+    "translation": "{{term:internal:マペットマン}}"
   },
   {
     "id": "80:0320",
@@ -12027,7 +12027,7 @@
     "id": "80:0321",
     "span": 0,
     "source": "デスピサロ",
-    "translation": "死亡皮萨罗"
+    "translation": "{{term:atlas:デスピサロ}}"
   },
   {
     "id": "8d:0000",
@@ -12057,7 +12057,7 @@
     "id": "8d:0001",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0001",
@@ -12081,7 +12081,7 @@
     "id": "8d:0002",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0002",
@@ -12099,7 +12099,7 @@
     "id": "8d:0003",
     "span": 1,
     "source": "たまにモンスターの急所をついて",
-    "translation": "偶尔会刺中怪物要害，"
+    "translation": "偶尔会刺中{{term:internal:モンスター}}要害，"
   },
   {
     "id": "8d:0003",
@@ -12123,7 +12123,7 @@
     "id": "8d:0004",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0004",
@@ -12135,7 +12135,7 @@
     "id": "8d:0005",
     "span": 0,
     "source": "＜マヒの印＞",
-    "translation": "＜麻痹之印＞"
+    "translation": "＜{{term:internal:マヒ}}之印＞"
   },
   {
     "id": "8d:0005",
@@ -12147,13 +12147,13 @@
     "id": "8d:0005",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0005",
     "span": 3,
     "source": "「マヒ状態」にすることがある。",
-    "translation": "陷入「麻痹状态」。"
+    "translation": "陷入「{{term:internal:マヒ}}状态」。"
   },
   {
     "id": "8d:0006",
@@ -12171,7 +12171,7 @@
     "id": "8d:0006",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0006",
@@ -12195,7 +12195,7 @@
     "id": "8d:0007",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0007",
@@ -12219,7 +12219,7 @@
     "id": "8d:0008",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0008",
@@ -12243,7 +12243,7 @@
     "id": "8d:0009",
     "span": 2,
     "source": "モンスターが",
-    "translation": "怪物"
+    "translation": "{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0009",
@@ -12267,7 +12267,7 @@
     "id": "8d:0010",
     "span": 2,
     "source": "モンスターがゴールドを",
-    "translation": "怪物更容易"
+    "translation": "{{term:internal:モンスター}}更容易"
   },
   {
     "id": "8d:0010",
@@ -12291,7 +12291,7 @@
     "id": "8d:0011",
     "span": 2,
     "source": "モンスターがアイテムを",
-    "translation": "怪物更容易"
+    "translation": "{{term:internal:モンスター}}更容易"
   },
   {
     "id": "8d:0011",
@@ -12315,7 +12315,7 @@
     "id": "8d:0012",
     "span": 2,
     "source": "モンスターがパンを落としやすくなる。",
-    "translation": "怪物更容易掉落面包。"
+    "translation": "{{term:internal:モンスター}}更容易掉落面包。"
   },
   {
     "id": "8d:0013",
@@ -12333,13 +12333,13 @@
     "id": "8d:0013",
     "span": 2,
     "source": "モンスターを",
-    "translation": "有时会让怪物"
+    "translation": "有时会让{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0013",
     "span": 3,
     "source": "「からぶり状態」にすることがある。",
-    "translation": "陷入「打空状态」。"
+    "translation": "陷入「{{term:internal:からぶり状態}}」。"
   },
   {
     "id": "8d:0014",
@@ -12351,7 +12351,7 @@
     "id": "8d:0014",
     "span": 1,
     "source": "ドラゴン系のモンスターに",
-    "translation": "对龙系怪物"
+    "translation": "对{{term:atlas:ドラゴン}}系{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0014",
@@ -12369,7 +12369,7 @@
     "id": "8d:0015",
     "span": 1,
     "source": "ゾンビ系のモンスターに",
-    "translation": "对僵尸系怪物"
+    "translation": "对僵尸系{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0015",
@@ -12387,7 +12387,7 @@
     "id": "8d:0016",
     "span": 1,
     "source": "悪魔系のモンスターに",
-    "translation": "对恶魔系怪物"
+    "translation": "对恶魔系{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0016",
@@ -12405,13 +12405,13 @@
     "id": "8d:0017",
     "span": 1,
     "source": "水系のモンスターや",
-    "translation": "对水系怪物和"
+    "translation": "对水系{{term:internal:モンスター}}和"
   },
   {
     "id": "8d:0017",
     "span": 2,
     "source": "炎をまとったモンスターに",
-    "translation": "缠绕火焰的怪物"
+    "translation": "缠绕火焰的{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0017",
@@ -12429,7 +12429,7 @@
     "id": "8d:0018",
     "span": 1,
     "source": "獣系のモンスターに",
-    "translation": "对兽系怪物"
+    "translation": "对兽系{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0018",
@@ -12447,7 +12447,7 @@
     "id": "8d:0019",
     "span": 1,
     "source": "虫系のモンスターに",
-    "translation": "对虫系怪物"
+    "translation": "对虫系{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0019",
@@ -12471,7 +12471,7 @@
     "id": "8d:0020",
     "span": 2,
     "source": "冷気をまとったモンスターに",
-    "translation": "缠绕冷气的怪物"
+    "translation": "缠绕冷气的{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0020",
@@ -12489,7 +12489,7 @@
     "id": "8d:0021",
     "span": 1,
     "source": "鳥系のモンスターに",
-    "translation": "对鸟系怪物"
+    "translation": "对鸟系{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0021",
@@ -12507,7 +12507,7 @@
     "id": "8d:0022",
     "span": 1,
     "source": "体がメタルでできたモンスターに",
-    "translation": "对身体由金属构成的怪物"
+    "translation": "对身体由金属构成的{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0022",
@@ -12525,7 +12525,7 @@
     "id": "8d:0023",
     "span": 1,
     "source": "水系のモンスターに",
-    "translation": "对水系怪物"
+    "translation": "对水系{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0023",
@@ -12537,13 +12537,13 @@
     "id": "8d:0024",
     "span": 0,
     "source": "＜スライム殺しの印＞",
-    "translation": "＜史莱姆杀手之印＞"
+    "translation": "＜{{term:atlas:スライム}}杀手之印＞"
   },
   {
     "id": "8d:0024",
     "span": 1,
     "source": "スライム系のモンスターに",
-    "translation": "对史莱姆系怪物"
+    "translation": "对{{term:atlas:スライム}}系{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0024",
@@ -12561,7 +12561,7 @@
     "id": "8d:0025",
     "span": 1,
     "source": "物質系のモンスターに",
-    "translation": "对物质系怪物"
+    "translation": "对{{term:internal:物質系}}{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0025",
@@ -12579,7 +12579,7 @@
     "id": "8d:0026",
     "span": 1,
     "source": "攻撃したモンスターのＨＰを半分にする。",
-    "translation": "把被攻击怪物的ＨＰ减半。"
+    "translation": "把被攻击{{term:internal:モンスター}}的ＨＰ减半。"
   },
   {
     "id": "8d:0026",
@@ -12603,7 +12603,7 @@
     "id": "8d:0027",
     "span": 1,
     "source": "モンスターに",
-    "translation": "对怪物"
+    "translation": "对{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0027",
@@ -12771,7 +12771,7 @@
     "id": "8d:0037",
     "span": 1,
     "source": "体がメタルでできたモンスターに",
-    "translation": "对身体由金属构成的怪物"
+    "translation": "对身体由金属构成的{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0037",
@@ -12837,7 +12837,7 @@
     "id": "8d:0040",
     "span": 1,
     "source": "攻撃をしてきたモンスターを",
-    "translation": "有时会让攻击自己的怪物"
+    "translation": "有时会让攻击自己的{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0040",
@@ -12849,19 +12849,19 @@
     "id": "8d:0041",
     "span": 0,
     "source": "＜マヒの印＞",
-    "translation": "＜麻痹之印＞"
+    "translation": "＜{{term:internal:マヒ}}之印＞"
   },
   {
     "id": "8d:0041",
     "span": 1,
     "source": "攻撃をしてきたモンスターを",
-    "translation": "有时会让攻击自己的怪物"
+    "translation": "有时会让攻击自己的{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0041",
     "span": 2,
     "source": "「マヒ状態」にすることがある。",
-    "translation": "陷入「麻痹状态」。"
+    "translation": "陷入「{{term:internal:マヒ}}状态」。"
   },
   {
     "id": "8d:0042",
@@ -12873,7 +12873,7 @@
     "id": "8d:0042",
     "span": 1,
     "source": "攻撃をしてきたモンスターを",
-    "translation": "有时会让攻击自己的怪物"
+    "translation": "有时会让攻击自己的{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0042",
@@ -12891,7 +12891,7 @@
     "id": "8d:0043",
     "span": 1,
     "source": "攻撃をしてきたモンスターを",
-    "translation": "有时会让攻击自己的怪物"
+    "translation": "有时会让攻击自己的{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0043",
@@ -12909,7 +12909,7 @@
     "id": "8d:0044",
     "span": 1,
     "source": "モンスターから攻撃を受けると",
-    "translation": "受到怪物攻击时"
+    "translation": "受到{{term:internal:モンスター}}攻击时"
   },
   {
     "id": "8d:0044",
@@ -12927,7 +12927,7 @@
     "id": "8d:0045",
     "span": 1,
     "source": "モンスターから攻撃を受けると",
-    "translation": "受到怪物攻击时"
+    "translation": "受到{{term:internal:モンスター}}攻击时"
   },
   {
     "id": "8d:0045",
@@ -12945,7 +12945,7 @@
     "id": "8d:0046",
     "span": 1,
     "source": "モンスターからの攻撃ダメージを",
-    "translation": "吸收怪物攻击造成的少量伤害，"
+    "translation": "吸收{{term:internal:モンスター}}攻击造成的少量伤害，"
   },
   {
     "id": "8d:0046",
@@ -12963,7 +12963,7 @@
     "id": "8d:0047",
     "span": 1,
     "source": "モンスターから攻撃を受けると",
-    "translation": "受到怪物攻击时"
+    "translation": "受到{{term:internal:モンスター}}攻击时"
   },
   {
     "id": "8d:0047",
@@ -12981,7 +12981,7 @@
     "id": "8d:0048",
     "span": 1,
     "source": "モンスターからの攻撃ダメージの一部を",
-    "translation": "把怪物攻击伤害的一部分"
+    "translation": "把{{term:internal:モンスター}}攻击伤害的一部分"
   },
   {
     "id": "8d:0048",
@@ -13035,7 +13035,7 @@
     "id": "8d:0051",
     "span": 1,
     "source": "モンスターから",
-    "translation": "不会被怪物"
+    "translation": "不会被{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0051",
@@ -13089,7 +13089,7 @@
     "id": "8d:0054",
     "span": 1,
     "source": "仲間モンスターに投げ当てると",
-    "translation": "投中伙伴怪物后"
+    "translation": "投中{{term:internal:仲間モンスター}}后"
   },
   {
     "id": "8d:0054",
@@ -13131,7 +13131,7 @@
     "id": "8d:0056",
     "span": 1,
     "source": "植物系のモンスターに",
-    "translation": "对植物系怪物"
+    "translation": "对植物系{{term:internal:モンスター}}"
   },
   {
     "id": "8d:0056",
@@ -13227,7 +13227,7 @@
     "id": "8d:0060",
     "span": 2,
     "source": "モンスターを攻撃できる。",
-    "translation": "攻击怪物２次。"
+    "translation": "攻击{{term:internal:モンスター}}２次。"
   },
   {
     "id": "8d:0060",
@@ -13293,7 +13293,7 @@
     "id": "8d:0063",
     "span": 1,
     "source": "全系統のモンスターに大きなダメージを与える。",
-    "translation": "对所有系别的怪物造成巨大伤害。"
+    "translation": "对所有系别的{{term:internal:モンスター}}造成巨大伤害。"
   },
   {
     "id": "8d:0063",
@@ -13377,7 +13377,7 @@
     "id": "8e:0005",
     "span": 0,
     "source": "マヒの印",
-    "translation": "麻痹之印"
+    "translation": "{{term:internal:マヒ}}之印"
   },
   {
     "id": "8e:0006",
@@ -13491,7 +13491,7 @@
     "id": "8e:0024",
     "span": 0,
     "source": "スライム殺しの印",
-    "translation": "史莱姆杀手之印"
+    "translation": "{{term:atlas:スライム}}杀手之印"
   },
   {
     "id": "8e:0025",
@@ -13593,7 +13593,7 @@
     "id": "8e:0041",
     "span": 0,
     "source": "マヒの印",
-    "translation": "麻痹之印"
+    "translation": "{{term:internal:マヒ}}之印"
   },
   {
     "id": "8e:0042",
@@ -13743,181 +13743,181 @@
     "id": "8f:0000",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0001",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0002",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0003",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0004",
     "span": 0,
     "source": "カンダタ遺跡・昼の間",
-    "translation": "犍陀多遗迹·白昼"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}"
   },
   {
     "id": "8f:0005",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0006",
     "span": 0,
     "source": "カンダタ遺跡・夜の間",
-    "translation": "犍陀多遗迹·黑夜"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}"
   },
   {
     "id": "8f:0007",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0008",
     "span": 0,
     "source": "あやしの地下水道",
-    "translation": "诡异地下水道"
+    "translation": "{{term:internal:あやしの地下水道}}"
   },
   {
     "id": "8f:0009",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0010",
     "span": 0,
     "source": "ならくの洞くつ",
-    "translation": "奈落洞窟"
+    "translation": "{{term:internal:ならくの洞くつ}}"
   },
   {
     "id": "8f:0011",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0012",
     "span": 0,
     "source": "しゃくねつのほら穴",
-    "translation": "灼热洞穴"
+    "translation": "{{term:internal:しゃくねつのほら穴}}"
   },
   {
     "id": "8f:0013",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0014",
     "span": 0,
     "source": "まぼろし雪の迷宮",
-    "translation": "幻雪迷宫"
+    "translation": "{{term:internal:まぼろし雪の迷宮}}"
   },
   {
     "id": "8f:0015",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0016",
     "span": 0,
     "source": "盗賊王の迷宮",
-    "translation": "盗贼王的迷宫"
+    "translation": "{{term:internal:盗賊王の迷宮}}"
   },
   {
     "id": "8f:0017",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0018",
     "span": 0,
     "source": "盗賊王の大宮殿",
-    "translation": "盗贼王的大宫殿"
+    "translation": "{{term:internal:盗賊王の大宮殿}}"
   },
   {
     "id": "8f:0019",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0020",
     "span": 0,
     "source": "いにしえの闘技場",
-    "translation": "古代斗技场"
+    "translation": "{{term:internal:いにしえの闘技場}}"
   },
   {
     "id": "8f:0021",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0022",
     "span": 0,
     "source": "のろわれた地下庭園",
-    "translation": "被诅咒的地下庭园"
+    "translation": "{{term:internal:のろわれた地下庭園}}"
   },
   {
     "id": "8f:0023",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0024",
     "span": 0,
     "source": "竜骨の宝物庫",
-    "translation": "龙骨宝物库"
+    "translation": "{{term:internal:竜骨の宝物庫}}"
   },
   {
     "id": "8f:0025",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0026",
     "span": 0,
     "source": "夢幻の宝物庫",
-    "translation": "梦幻宝物库"
+    "translation": "{{term:internal:夢幻の宝物庫}}"
   },
   {
     "id": "8f:0027",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0028",
     "span": 0,
     "source": "しゃくねつの大洞くつ",
-    "translation": "灼热大洞窟"
+    "translation": "{{term:internal:しゃくねつの大洞くつ}}"
   },
   {
     "id": "8f:0029",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0030",
@@ -13929,151 +13929,151 @@
     "id": "8f:0031",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0032",
     "span": 0,
     "source": "魔導の宝物庫",
-    "translation": "魔导宝物库"
+    "translation": "{{term:internal:魔導の宝物庫}}"
   },
   {
     "id": "8f:0033",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0034",
     "span": 0,
     "source": "まぼろしの大雪道",
-    "translation": "幻之大雪道"
+    "translation": "{{term:internal:まぼろしの大雪道}}"
   },
   {
     "id": "8f:0035",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0036",
     "span": 0,
     "source": "もっとまどわしの森",
-    "translation": "更深迷幻之森"
+    "translation": "{{term:internal:もっとまどわしの森}}"
   },
   {
     "id": "8f:0037",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0038",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0039",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "8f:0040",
     "span": 0,
     "source": "カンダタ遺跡・昼の間",
-    "translation": "犍陀多遗迹·白昼"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}"
   },
   {
     "id": "8f:0041",
     "span": 0,
     "source": "ならくの洞くつ",
-    "translation": "奈落洞窟"
+    "translation": "{{term:internal:ならくの洞くつ}}"
   },
   {
     "id": "8f:0042",
     "span": 0,
     "source": "あやしの地下水道",
-    "translation": "诡异地下水道"
+    "translation": "{{term:internal:あやしの地下水道}}"
   },
   {
     "id": "8f:0043",
     "span": 0,
     "source": "しゃくねつのほら穴",
-    "translation": "灼热洞穴"
+    "translation": "{{term:internal:しゃくねつのほら穴}}"
   },
   {
     "id": "8f:0044",
     "span": 0,
     "source": "まぼろし雪の迷宮",
-    "translation": "幻雪迷宫"
+    "translation": "{{term:internal:まぼろし雪の迷宮}}"
   },
   {
     "id": "8f:0045",
     "span": 0,
     "source": "盗賊王の迷宮",
-    "translation": "盗贼王的迷宫"
+    "translation": "{{term:internal:盗賊王の迷宮}}"
   },
   {
     "id": "8f:0046",
     "span": 0,
     "source": "いにしえの闘技場",
-    "translation": "古代斗技场"
+    "translation": "{{term:internal:いにしえの闘技場}}"
   },
   {
     "id": "8f:0047",
     "span": 0,
     "source": "のろわれた地下庭園",
-    "translation": "被诅咒的地下庭园"
+    "translation": "{{term:internal:のろわれた地下庭園}}"
   },
   {
     "id": "8f:0048",
     "span": 0,
     "source": "竜骨の宝物庫",
-    "translation": "龙骨宝物库"
+    "translation": "{{term:internal:竜骨の宝物庫}}"
   },
   {
     "id": "8f:0049",
     "span": 0,
     "source": "しゃくねつの大洞くつ",
-    "translation": "灼热大洞窟"
+    "translation": "{{term:internal:しゃくねつの大洞くつ}}"
   },
   {
     "id": "8f:0050",
     "span": 0,
     "source": "夢幻の宝物庫",
-    "translation": "梦幻宝物库"
+    "translation": "{{term:internal:夢幻の宝物庫}}"
   },
   {
     "id": "8f:0051",
     "span": 0,
     "source": "カンダタ遺跡・夜の間",
-    "translation": "犍陀多遗迹·黑夜"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}"
   },
   {
     "id": "8f:0052",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0053",
     "span": 0,
     "source": "盗賊王の大宮殿",
-    "translation": "盗贼王的大宫殿"
+    "translation": "{{term:internal:盗賊王の大宮殿}}"
   },
   {
     "id": "8f:0054",
     "span": 0,
     "source": "魔導の宝物庫",
-    "translation": "魔导宝物库"
+    "translation": "{{term:internal:魔導の宝物庫}}"
   },
   {
     "id": "8f:0055",
     "span": 0,
     "source": "まぼろしの大雪道",
-    "translation": "幻之大雪道"
+    "translation": "{{term:internal:まぼろしの大雪道}}"
   },
   {
     "id": "8f:0056",
@@ -14085,109 +14085,109 @@
     "id": "8f:0057",
     "span": 0,
     "source": "もっとまどわしの森",
-    "translation": "更深迷幻之森"
+    "translation": "{{term:internal:もっとまどわしの森}}"
   },
   {
     "id": "8f:0058",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0059",
     "span": 0,
     "source": "カンダタ遺跡・昼の間",
-    "translation": "犍陀多遗迹·白昼"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}"
   },
   {
     "id": "8f:0060",
     "span": 0,
     "source": "ならくの洞くつ",
-    "translation": "奈落洞窟"
+    "translation": "{{term:internal:ならくの洞くつ}}"
   },
   {
     "id": "8f:0061",
     "span": 0,
     "source": "あやしの地下水道",
-    "translation": "诡异地下水道"
+    "translation": "{{term:internal:あやしの地下水道}}"
   },
   {
     "id": "8f:0062",
     "span": 0,
     "source": "しゃくねつのほら穴",
-    "translation": "灼热洞穴"
+    "translation": "{{term:internal:しゃくねつのほら穴}}"
   },
   {
     "id": "8f:0063",
     "span": 0,
     "source": "まぼろし雪の迷宮",
-    "translation": "幻雪迷宫"
+    "translation": "{{term:internal:まぼろし雪の迷宮}}"
   },
   {
     "id": "8f:0064",
     "span": 0,
     "source": "盗賊王の迷宮",
-    "translation": "盗贼王的迷宫"
+    "translation": "{{term:internal:盗賊王の迷宮}}"
   },
   {
     "id": "8f:0065",
     "span": 0,
     "source": "いにしえの闘技場",
-    "translation": "古代斗技场"
+    "translation": "{{term:internal:いにしえの闘技場}}"
   },
   {
     "id": "8f:0066",
     "span": 0,
     "source": "のろわれた地下庭園",
-    "translation": "被诅咒的地下庭园"
+    "translation": "{{term:internal:のろわれた地下庭園}}"
   },
   {
     "id": "8f:0067",
     "span": 0,
     "source": "竜骨の宝物庫",
-    "translation": "龙骨宝物库"
+    "translation": "{{term:internal:竜骨の宝物庫}}"
   },
   {
     "id": "8f:0068",
     "span": 0,
     "source": "しゃくねつの大洞くつ",
-    "translation": "灼热大洞窟"
+    "translation": "{{term:internal:しゃくねつの大洞くつ}}"
   },
   {
     "id": "8f:0069",
     "span": 0,
     "source": "夢幻の宝物庫",
-    "translation": "梦幻宝物库"
+    "translation": "{{term:internal:夢幻の宝物庫}}"
   },
   {
     "id": "8f:0070",
     "span": 0,
     "source": "カンダタ遺跡・夜の間",
-    "translation": "犍陀多遗迹·黑夜"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}"
   },
   {
     "id": "8f:0071",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0072",
     "span": 0,
     "source": "盗賊王の大宮殿",
-    "translation": "盗贼王的大宫殿"
+    "translation": "{{term:internal:盗賊王の大宮殿}}"
   },
   {
     "id": "8f:0073",
     "span": 0,
     "source": "魔導の宝物庫",
-    "translation": "魔导宝物库"
+    "translation": "{{term:internal:魔導の宝物庫}}"
   },
   {
     "id": "8f:0074",
     "span": 0,
     "source": "まぼろしの大雪道",
-    "translation": "幻之大雪道"
+    "translation": "{{term:internal:まぼろしの大雪道}}"
   },
   {
     "id": "8f:0075",
@@ -14199,109 +14199,109 @@
     "id": "8f:0076",
     "span": 0,
     "source": "もっとまどわしの森",
-    "translation": "更深迷幻之森"
+    "translation": "{{term:internal:もっとまどわしの森}}"
   },
   {
     "id": "8f:0077",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0078",
     "span": 0,
     "source": "カンダタ遺跡・昼の間",
-    "translation": "犍陀多遗迹·白昼"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}"
   },
   {
     "id": "8f:0079",
     "span": 0,
     "source": "ならくの洞くつ",
-    "translation": "奈落洞窟"
+    "translation": "{{term:internal:ならくの洞くつ}}"
   },
   {
     "id": "8f:0080",
     "span": 0,
     "source": "あやしの地下水道",
-    "translation": "诡异地下水道"
+    "translation": "{{term:internal:あやしの地下水道}}"
   },
   {
     "id": "8f:0081",
     "span": 0,
     "source": "しゃくねつのほら穴",
-    "translation": "灼热洞穴"
+    "translation": "{{term:internal:しゃくねつのほら穴}}"
   },
   {
     "id": "8f:0082",
     "span": 0,
     "source": "まぼろし雪の迷宮",
-    "translation": "幻雪迷宫"
+    "translation": "{{term:internal:まぼろし雪の迷宮}}"
   },
   {
     "id": "8f:0083",
     "span": 0,
     "source": "盗賊王の迷宮",
-    "translation": "盗贼王的迷宫"
+    "translation": "{{term:internal:盗賊王の迷宮}}"
   },
   {
     "id": "8f:0084",
     "span": 0,
     "source": "いにしえの闘技場",
-    "translation": "古代斗技场"
+    "translation": "{{term:internal:いにしえの闘技場}}"
   },
   {
     "id": "8f:0085",
     "span": 0,
     "source": "のろわれた地下庭園",
-    "translation": "被诅咒的地下庭园"
+    "translation": "{{term:internal:のろわれた地下庭園}}"
   },
   {
     "id": "8f:0086",
     "span": 0,
     "source": "竜骨の宝物庫",
-    "translation": "龙骨宝物库"
+    "translation": "{{term:internal:竜骨の宝物庫}}"
   },
   {
     "id": "8f:0087",
     "span": 0,
     "source": "しゃくねつの大洞くつ",
-    "translation": "灼热大洞窟"
+    "translation": "{{term:internal:しゃくねつの大洞くつ}}"
   },
   {
     "id": "8f:0088",
     "span": 0,
     "source": "夢幻の宝物庫",
-    "translation": "梦幻宝物库"
+    "translation": "{{term:internal:夢幻の宝物庫}}"
   },
   {
     "id": "8f:0089",
     "span": 0,
     "source": "カンダタ遺跡・夜の間",
-    "translation": "犍陀多遗迹·黑夜"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}"
   },
   {
     "id": "8f:0090",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0091",
     "span": 0,
     "source": "盗賊王の大宮殿",
-    "translation": "盗贼王的大宫殿"
+    "translation": "{{term:internal:盗賊王の大宮殿}}"
   },
   {
     "id": "8f:0092",
     "span": 0,
     "source": "魔導の宝物庫",
-    "translation": "魔导宝物库"
+    "translation": "{{term:internal:魔導の宝物庫}}"
   },
   {
     "id": "8f:0093",
     "span": 0,
     "source": "まぼろしの大雪道",
-    "translation": "幻之大雪道"
+    "translation": "{{term:internal:まぼろしの大雪道}}"
   },
   {
     "id": "8f:0094",
@@ -14313,109 +14313,109 @@
     "id": "8f:0095",
     "span": 0,
     "source": "もっとまどわしの森",
-    "translation": "更深迷幻之森"
+    "translation": "{{term:internal:もっとまどわしの森}}"
   },
   {
     "id": "8f:0096",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0097",
     "span": 0,
     "source": "カンダタ遺跡・昼の間",
-    "translation": "犍陀多遗迹·白昼"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}"
   },
   {
     "id": "8f:0098",
     "span": 0,
     "source": "ならくの洞くつ",
-    "translation": "奈落洞窟"
+    "translation": "{{term:internal:ならくの洞くつ}}"
   },
   {
     "id": "8f:0099",
     "span": 0,
     "source": "あやしの地下水道",
-    "translation": "诡异地下水道"
+    "translation": "{{term:internal:あやしの地下水道}}"
   },
   {
     "id": "8f:0100",
     "span": 0,
     "source": "しゃくねつのほら穴",
-    "translation": "灼热洞穴"
+    "translation": "{{term:internal:しゃくねつのほら穴}}"
   },
   {
     "id": "8f:0101",
     "span": 0,
     "source": "まぼろし雪の迷宮",
-    "translation": "幻雪迷宫"
+    "translation": "{{term:internal:まぼろし雪の迷宮}}"
   },
   {
     "id": "8f:0102",
     "span": 0,
     "source": "盗賊王の迷宮",
-    "translation": "盗贼王的迷宫"
+    "translation": "{{term:internal:盗賊王の迷宮}}"
   },
   {
     "id": "8f:0103",
     "span": 0,
     "source": "いにしえの闘技場",
-    "translation": "古代斗技场"
+    "translation": "{{term:internal:いにしえの闘技場}}"
   },
   {
     "id": "8f:0104",
     "span": 0,
     "source": "のろわれた地下庭園",
-    "translation": "被诅咒的地下庭园"
+    "translation": "{{term:internal:のろわれた地下庭園}}"
   },
   {
     "id": "8f:0105",
     "span": 0,
     "source": "竜骨の宝物庫",
-    "translation": "龙骨宝物库"
+    "translation": "{{term:internal:竜骨の宝物庫}}"
   },
   {
     "id": "8f:0106",
     "span": 0,
     "source": "しゃくねつの大洞くつ",
-    "translation": "灼热大洞窟"
+    "translation": "{{term:internal:しゃくねつの大洞くつ}}"
   },
   {
     "id": "8f:0107",
     "span": 0,
     "source": "夢幻の宝物庫",
-    "translation": "梦幻宝物库"
+    "translation": "{{term:internal:夢幻の宝物庫}}"
   },
   {
     "id": "8f:0108",
     "span": 0,
     "source": "カンダタ遺跡・夜の間",
-    "translation": "犍陀多遗迹·黑夜"
+    "translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}"
   },
   {
     "id": "8f:0109",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0110",
     "span": 0,
     "source": "盗賊王の大宮殿",
-    "translation": "盗贼王的大宫殿"
+    "translation": "{{term:internal:盗賊王の大宮殿}}"
   },
   {
     "id": "8f:0111",
     "span": 0,
     "source": "魔導の宝物庫",
-    "translation": "魔导宝物库"
+    "translation": "{{term:internal:魔導の宝物庫}}"
   },
   {
     "id": "8f:0112",
     "span": 0,
     "source": "まぼろしの大雪道",
-    "translation": "幻之大雪道"
+    "translation": "{{term:internal:まぼろしの大雪道}}"
   },
   {
     "id": "8f:0113",
@@ -14427,13 +14427,13 @@
     "id": "8f:0114",
     "span": 0,
     "source": "もっとまどわしの森",
-    "translation": "更深迷幻之森"
+    "translation": "{{term:internal:もっとまどわしの森}}"
   },
   {
     "id": "8f:0115",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "8f:0116",
@@ -14445,49 +14445,49 @@
     "id": "90:0000",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "90:0001",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "90:0002",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "7d:0000",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "7d:0001",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "7d:0002",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "7d:0003",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "7d:0004",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "7d:0005",
@@ -14505,13 +14505,13 @@
     "id": "7d:0007",
     "span": 0,
     "source": "不思議の壷",
-    "translation": "不可思议的壶"
+    "translation": "{{term:internal:不思議の壷}}"
   },
   {
     "id": "7d:0008",
     "span": 0,
     "source": "ヤンパー",
-    "translation": "杨帕"
+    "translation": "{{term:internal:ヤンパー}}"
   },
   {
     "id": "7d:0009",
@@ -14553,103 +14553,103 @@
     "id": "7d:0015",
     "span": 0,
     "source": "ポッピ",
-    "translation": "波比"
+    "translation": "{{term:internal:ポッピ}}"
   },
   {
     "id": "7d:0016",
     "span": 0,
     "source": "道具屋の息子",
-    "translation": "道具店老板的儿子"
+    "translation": "{{term:internal:道具屋|0}}老板的儿子"
   },
   {
     "id": "7d:0017",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "木匠卡培"
+    "translation": "{{term:internal:大工}}{{term:internal:カーペー}}"
   },
   {
     "id": "7d:0018",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "道具店库里奥"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "7d:0019",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "武器店阿姆斯"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "7d:0020",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "铁匠布拉米"
+    "translation": "{{term:internal:鍛冶屋|0}}{{term:internal:ブラミ}}"
   },
   {
     "id": "7d:0021",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "村长修罗"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "7d:0022",
     "span": 0,
     "source": "ポッピの祖父",
-    "translation": "波比的爷爷"
+    "translation": "{{term:internal:ポッピ}}的爷爷"
   },
   {
     "id": "7d:0023",
     "span": 0,
     "source": "魔法屋の夫",
-    "translation": "魔法店老板的丈夫"
+    "translation": "{{term:internal:魔法屋|0}}老板的丈夫"
   },
   {
     "id": "7d:0024",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "保险店兰斯"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "7d:0025",
     "span": 0,
     "source": "魔法屋の息子",
-    "translation": "魔法店老板的儿子"
+    "translation": "{{term:internal:魔法屋|0}}老板的儿子"
   },
   {
     "id": "7d:0026",
     "span": 0,
     "source": "魔法屋マギー",
-    "translation": "魔法店麦基"
+    "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
   },
   {
     "id": "7d:0027",
     "span": 0,
     "source": "武器屋の母",
-    "translation": "武器店老板的母亲"
+    "translation": "{{term:internal:武器屋|0}}老板的母亲"
   },
   {
     "id": "7d:0028",
     "span": 0,
     "source": "ゆれるカンダタ",
-    "translation": "摇晃的犍陀多"
+    "translation": "摇晃的{{term:atlas:カンダタ}}"
   },
   {
     "id": "7d:0029",
     "span": 0,
     "source": "メダル王",
-    "translation": "徽章王"
+    "translation": "{{term:internal:メダル王}}"
   },
   {
     "id": "7d:0030",
     "span": 0,
     "source": "鍛冶屋の妻",
-    "translation": "铁匠的妻子"
+    "translation": "{{term:internal:鍛冶屋|0}}的妻子"
   },
   {
     "id": "7d:0031",
     "span": 0,
     "source": "道具屋の妻",
-    "translation": "道具店老板娘"
+    "translation": "{{term:internal:道具屋|0}}老板娘"
   },
   {
     "id": "7d:0032",
@@ -14661,7 +14661,7 @@
     "id": "7d:0033",
     "span": 0,
     "source": "武器屋の娘",
-    "translation": "武器店老板的女儿"
+    "translation": "{{term:internal:武器屋|0}}老板的女儿"
   },
   {
     "id": "7d:0034",
@@ -14673,7 +14673,7 @@
     "id": "7d:0035",
     "span": 0,
     "source": "鍛冶屋の娘",
-    "translation": "铁匠的女儿"
+    "translation": "{{term:internal:鍛冶屋|0}}的女儿"
   },
   {
     "id": "7d:0036",
@@ -14703,7 +14703,7 @@
     "id": "7d:0042",
     "span": 0,
     "source": "ももんじゃ",
-    "translation": "绒绒鸭"
+    "translation": "{{term:atlas:ももんじゃ}}"
   },
   {
     "id": "7d:0043",
@@ -14715,19 +14715,19 @@
     "id": "7d:0044",
     "span": 0,
     "source": "モリー",
-    "translation": "莫力"
+    "translation": "{{term:atlas:モリー}}"
   },
   {
     "id": "7d:0045",
     "span": 0,
     "source": "モリー（ドラゴン用）",
-    "translation": "莫力（龙用）"
+    "translation": "{{term:atlas:モリー}}（{{term:atlas:ドラゴン}}用）"
   },
   {
     "id": "7d:0046",
     "span": 0,
     "source": "マリー",
-    "translation": "玛丽"
+    "translation": "{{term:internal:マリー}}"
   },
   {
     "id": "7d:0047",
@@ -14739,7 +14739,7 @@
     "id": "7d:0048",
     "span": 0,
     "source": "ドリー",
-    "translation": "多利"
+    "translation": "{{term:internal:ドリー}}"
   },
   {
     "id": "7d:0049",
@@ -14775,19 +14775,19 @@
     "id": "7d:0054",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "7d:0055",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "7d:0056",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "7d:0057",
@@ -14811,37 +14811,37 @@
     "id": "7d:0060",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "木匠卡培"
+    "translation": "{{term:internal:大工}}{{term:internal:カーペー}}"
   },
   {
     "id": "7d:0061",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "道具店库里奥"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "7d:0062",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "武器店阿姆斯"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "7d:0063",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "铁匠布拉米"
+    "translation": "{{term:internal:鍛冶屋|0}}{{term:internal:ブラミ}}"
   },
   {
     "id": "7d:0064",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "村长修罗"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "7d:0065",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "保险店兰斯"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "7d:0066",
@@ -15369,19 +15369,19 @@
     "id": "7d:0152",
     "span": 0,
     "source": "モンスターじいさん",
-    "translation": "怪物老人"
+    "translation": "{{term:internal:モンスター}}老人"
   },
   {
     "id": "7d:0153",
     "span": 0,
     "source": "モンスターじいさん",
-    "translation": "怪物老人"
+    "translation": "{{term:internal:モンスター}}老人"
   },
   {
     "id": "7d:0154",
     "span": 0,
     "source": "モンスターじいさん",
-    "translation": "怪物老人"
+    "translation": "{{term:internal:モンスター}}老人"
   },
   {
     "id": "7d:0155",
@@ -16311,31 +16311,31 @@
     "id": "7e:0000",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "7e:0001",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "7e:0002",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "7e:0003",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "7e:0004",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "7e:0005",
@@ -16353,13 +16353,13 @@
     "id": "7e:0007",
     "span": 0,
     "source": "不思議の壷",
-    "translation": "不可思议的壶"
+    "translation": "{{term:internal:不思議の壷}}"
   },
   {
     "id": "7e:0008",
     "span": 0,
     "source": "ヤンパー",
-    "translation": "杨帕"
+    "translation": "{{term:internal:ヤンパー}}"
   },
   {
     "id": "7e:0009",
@@ -16401,103 +16401,103 @@
     "id": "7e:0015",
     "span": 0,
     "source": "ポッピ",
-    "translation": "波比"
+    "translation": "{{term:internal:ポッピ}}"
   },
   {
     "id": "7e:0016",
     "span": 0,
     "source": "道具屋の息子",
-    "translation": "道具店老板的儿子"
+    "translation": "{{term:internal:道具屋|0}}老板的儿子"
   },
   {
     "id": "7e:0017",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "木匠卡培"
+    "translation": "{{term:internal:大工}}{{term:internal:カーペー}}"
   },
   {
     "id": "7e:0018",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "道具店库里奥"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "7e:0019",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "武器店阿姆斯"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "7e:0020",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "铁匠布拉米"
+    "translation": "{{term:internal:鍛冶屋|0}}{{term:internal:ブラミ}}"
   },
   {
     "id": "7e:0021",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "村长修罗"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "7e:0022",
     "span": 0,
     "source": "ポッピの祖父",
-    "translation": "波比的爷爷"
+    "translation": "{{term:internal:ポッピ}}的爷爷"
   },
   {
     "id": "7e:0023",
     "span": 0,
     "source": "魔法屋の夫",
-    "translation": "魔法店老板的丈夫"
+    "translation": "{{term:internal:魔法屋|0}}老板的丈夫"
   },
   {
     "id": "7e:0024",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "保险店兰斯"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "7e:0025",
     "span": 0,
     "source": "魔法屋の息子",
-    "translation": "魔法店老板的儿子"
+    "translation": "{{term:internal:魔法屋|0}}老板的儿子"
   },
   {
     "id": "7e:0026",
     "span": 0,
     "source": "魔法屋マギー",
-    "translation": "魔法店麦基"
+    "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
   },
   {
     "id": "7e:0027",
     "span": 0,
     "source": "武器屋の母",
-    "translation": "武器店老板的母亲"
+    "translation": "{{term:internal:武器屋|0}}老板的母亲"
   },
   {
     "id": "7e:0028",
     "span": 0,
     "source": "ゆれるカンダタ",
-    "translation": "摇晃的犍陀多"
+    "translation": "摇晃的{{term:atlas:カンダタ}}"
   },
   {
     "id": "7e:0029",
     "span": 0,
     "source": "メダル王",
-    "translation": "徽章王"
+    "translation": "{{term:internal:メダル王}}"
   },
   {
     "id": "7e:0030",
     "span": 0,
     "source": "鍛冶屋の妻",
-    "translation": "铁匠的妻子"
+    "translation": "{{term:internal:鍛冶屋|0}}的妻子"
   },
   {
     "id": "7e:0031",
     "span": 0,
     "source": "道具屋の妻",
-    "translation": "道具店老板娘"
+    "translation": "{{term:internal:道具屋|0}}老板娘"
   },
   {
     "id": "7e:0032",
@@ -16509,7 +16509,7 @@
     "id": "7e:0033",
     "span": 0,
     "source": "武器屋の娘",
-    "translation": "武器店老板的女儿"
+    "translation": "{{term:internal:武器屋|0}}老板的女儿"
   },
   {
     "id": "7e:0034",
@@ -16521,7 +16521,7 @@
     "id": "7e:0035",
     "span": 0,
     "source": "鍛冶屋の娘",
-    "translation": "铁匠的女儿"
+    "translation": "{{term:internal:鍛冶屋|0}}的女儿"
   },
   {
     "id": "7e:0036",
@@ -16551,7 +16551,7 @@
     "id": "7e:0042",
     "span": 0,
     "source": "ももんじゃ",
-    "translation": "绒绒鸭"
+    "translation": "{{term:atlas:ももんじゃ}}"
   },
   {
     "id": "7e:0043",
@@ -16563,19 +16563,19 @@
     "id": "7e:0044",
     "span": 0,
     "source": "モリー",
-    "translation": "莫力"
+    "translation": "{{term:atlas:モリー}}"
   },
   {
     "id": "7e:0045",
     "span": 0,
     "source": "モリー（ドラゴン用）",
-    "translation": "莫力（龙用）"
+    "translation": "{{term:atlas:モリー}}（{{term:atlas:ドラゴン}}用）"
   },
   {
     "id": "7e:0046",
     "span": 0,
     "source": "マリー",
-    "translation": "玛丽"
+    "translation": "{{term:internal:マリー}}"
   },
   {
     "id": "7e:0047",
@@ -16587,7 +16587,7 @@
     "id": "7e:0048",
     "span": 0,
     "source": "ドリー",
-    "translation": "多利"
+    "translation": "{{term:internal:ドリー}}"
   },
   {
     "id": "7e:0049",
@@ -16623,19 +16623,19 @@
     "id": "7e:0054",
     "span": 0,
     "source": "ヤンガス",
-    "translation": "杨格斯"
+    "translation": "{{term:atlas:ヤンガス}}"
   },
   {
     "id": "7e:0055",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "7e:0056",
     "span": 0,
     "source": "ゲルダ",
-    "translation": "歌尔达"
+    "translation": "{{term:atlas:ゲルダ}}"
   },
   {
     "id": "7e:0057",
@@ -16659,37 +16659,37 @@
     "id": "7e:0060",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "木匠卡培"
+    "translation": "{{term:internal:大工}}{{term:internal:カーペー}}"
   },
   {
     "id": "7e:0061",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "道具店库里奥"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "7e:0062",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "武器店阿姆斯"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "7e:0063",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "铁匠布拉米"
+    "translation": "{{term:internal:鍛冶屋|0}}{{term:internal:ブラミ}}"
   },
   {
     "id": "7e:0064",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "村长修罗"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "7e:0065",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "保险店兰斯"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "7e:0066",
@@ -17175,7 +17175,7 @@
     "id": "7e:0145",
     "span": 0,
     "source": "メアリー",
-    "translation": "梅娅丽"
+    "translation": "{{term:internal:メアリー}}"
   },
   {
     "id": "7e:0146",
@@ -17217,19 +17217,19 @@
     "id": "7e:0152",
     "span": 0,
     "source": "モンスターじいさん",
-    "translation": "怪物老人"
+    "translation": "{{term:internal:モンスター}}老人"
   },
   {
     "id": "7e:0153",
     "span": 0,
     "source": "モンスターじいさん",
-    "translation": "怪物老人"
+    "translation": "{{term:internal:モンスター}}老人"
   },
   {
     "id": "7e:0154",
     "span": 0,
     "source": "モンスターじいさん",
-    "translation": "怪物老人"
+    "translation": "{{term:internal:モンスター}}老人"
   },
   {
     "id": "7e:0155",
@@ -17337,7 +17337,7 @@
     "id": "7e:0172",
     "span": 0,
     "source": "アンアン",
-    "translation": "铁蚁"
+    "translation": "{{term:internal:アンアン}}"
   },
   {
     "id": "7e:0173",
@@ -17607,7 +17607,7 @@
     "id": "7e:0217",
     "span": 0,
     "source": "メルもん",
-    "translation": "梅尔蒙"
+    "translation": "{{term:internal:メルもん}}"
   },
   {
     "id": "7e:0218",
@@ -19185,13 +19185,13 @@
     "id": "35:0021",
     "span": 0,
     "source": "ミズスマシのお守り",
-    "translation": "豉甲护符"
+    "translation": "{{term:internal:ミズスマシ}}护符"
   },
   {
     "id": "35:0022",
     "span": 0,
     "source": "アメンボのお守り",
-    "translation": "水黾护符"
+    "translation": "{{term:internal:アメンボ}}护符"
   },
   {
     "id": "35:0023",
@@ -19341,7 +19341,7 @@
     "id": "35:0047",
     "span": 0,
     "source": "タイコウチのお守り",
-    "translation": "水螳螂护符"
+    "translation": "{{term:internal:タイコウチ}}护符"
   },
   {
     "id": "35:0048",
@@ -19359,31 +19359,31 @@
     "id": "36:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位未鉴定箭"
+    "translation": "占位{{term:internal:未識別}}箭"
   },
   {
     "id": "37:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位未鉴定箭"
+    "translation": "占位{{term:internal:未識別}}箭"
   },
   {
     "id": "38:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位未鉴定箭"
+    "translation": "占位{{term:internal:未識別}}箭"
   },
   {
     "id": "39:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位未鉴定箭"
+    "translation": "占位{{term:internal:未識別}}箭"
   },
   {
     "id": "3a:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位未鉴定箭"
+    "translation": "占位{{term:internal:未識別}}箭"
   },
   {
     "id": "3b:0000",
@@ -19905,7 +19905,7 @@
     "id": "3c:0036",
     "span": 0,
     "source": "アシカの巻物",
-    "translation": "海狮的卷轴"
+    "translation": "{{term:internal:アシカの巻物}}"
   },
   {
     "id": "3c:0037",
@@ -20163,7 +20163,7 @@
     "id": "3d:0029",
     "span": 0,
     "source": "カツラの杖",
-    "translation": "连香树之杖"
+    "translation": "{{term:internal:カツラ}}之杖"
   },
   {
     "id": "3d:0030",
@@ -20223,7 +20223,7 @@
     "id": "3d:0039",
     "span": 0,
     "source": "エノキの杖",
-    "translation": "朴树之杖"
+    "translation": "{{term:internal:エノキ}}之杖"
   },
   {
     "id": "3d:0040",
@@ -20613,7 +20613,7 @@
     "id": "e9:0003",
     "span": 0,
     "source": "マヒ",
-    "translation": "麻痹"
+    "translation": "{{term:internal:マヒ}}"
   },
   {
     "id": "e9:0004",
@@ -20637,7 +20637,7 @@
     "id": "e9:0007",
     "span": 0,
     "source": "テンション",
-    "translation": "斗志"
+    "translation": "{{term:internal:テンション}}"
   },
   {
     "id": "e9:0008",
@@ -21231,7 +21231,7 @@
     "id": "ea:0008",
     "span": 0,
     "source": "テンション",
-    "translation": "斗志"
+    "translation": "{{term:internal:テンション}}"
   },
   {
     "id": "ea:0009",
@@ -21243,13 +21243,13 @@
     "id": "ea:0010",
     "span": 0,
     "source": "中断セーブ",
-    "translation": "中断存档"
+    "translation": "{{term:internal:中断セーブ}}"
   },
   {
     "id": "ea:0011",
     "span": 0,
     "source": "ヤンガスのレベル",
-    "translation": "杨格斯的等级"
+    "translation": "{{term:atlas:ヤンガス}}的等级"
   },
   {
     "id": "ea:0012",
@@ -21273,7 +21273,7 @@
     "id": "ea:0015",
     "span": 0,
     "source": "モンスターを仲間にする",
-    "translation": "让怪物成为伙伴"
+    "translation": "让{{term:internal:モンスター}}成为伙伴"
   },
   {
     "id": "ea:0016",
@@ -21285,7 +21285,7 @@
     "id": "ea:0017",
     "span": 0,
     "source": "仲間の信頼度",
-    "translation": "伙伴的信赖度"
+    "translation": "伙伴的{{term:internal:信頼度}}"
   },
   {
     "id": "ea:0018",
@@ -21321,13 +21321,13 @@
     "id": "ea:0023",
     "span": 0,
     "source": "がったい状態「乗せる」",
-    "translation": "合体状态「头顶」"
+    "translation": "合体状态「{{term:internal:乗せる}}」"
   },
   {
     "id": "ea:0024",
     "span": 0,
     "source": "がったい状態「乗る」",
-    "translation": "合体状态「骑乘」"
+    "translation": "合体状态「{{term:internal:乗る}}」"
   },
   {
     "id": "ea:0025",
@@ -21339,31 +21339,31 @@
     "id": "ea:0026",
     "span": 0,
     "source": "がったい状態「つかまる」",
-    "translation": "合体状态「抓附」"
+    "translation": "合体状态「{{term:internal:つかまる}}」"
   },
   {
     "id": "ea:0027",
     "span": 0,
     "source": "飛び道具",
-    "translation": "飞行道具"
+    "translation": "{{term:internal:飛び道具|0}}"
   },
   {
     "id": "ea:0028",
     "span": 0,
     "source": "旅の石版",
-    "translation": "旅之石板"
+    "translation": "{{term:internal:旅の石版}}"
   },
   {
     "id": "ea:0029",
     "span": 0,
     "source": "旅のトビラ",
-    "translation": "旅之门"
+    "translation": "{{term:internal:旅のトビラ}}"
   },
   {
     "id": "ea:0030",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "ea:0031",
@@ -21393,19 +21393,19 @@
     "id": "ea:0035",
     "span": 0,
     "source": "隠し秘密の通路の見つけ方",
-    "translation": "隐藏秘密通道的寻找方法"
+    "translation": "隐藏{{term:internal:秘密の通路}}的寻找方法"
   },
   {
     "id": "ea:0036",
     "span": 0,
     "source": "モンスターブック",
-    "translation": "怪物图鉴"
+    "translation": "{{term:internal:モンスターブック}}"
   },
   {
     "id": "ea:0037",
     "span": 0,
     "source": "未識別アイテム",
-    "translation": "未鉴定道具"
+    "translation": "{{term:internal:未識別}}道具"
   },
   {
     "id": "ea:0038",
@@ -21711,7 +21711,7 @@
     "id": "eb:0006",
     "span": 3,
     "source": "ゴールドは　魔物にうばわれて　半分なくなって",
-    "translation": "金币会被魔物抢走，"
+    "translation": "金币会被{{term:internal:魔物}}抢走，"
   },
   {
     "id": "eb:0006",
@@ -21741,7 +21741,7 @@
     "id": "eb:0008",
     "span": 0,
     "source": "メインメニューの「ためる」を選ぶと　",
-    "translation": "选择主菜单的「蓄力」，"
+    "translation": "选择主菜单的「{{term:internal:ためる}}」，"
   },
   {
     "id": "eb:0008",
@@ -21753,13 +21753,13 @@
     "id": "eb:0008",
     "span": 2,
     "source": "上げることができます。",
-    "translation": "使斗志提升１个阶段。"
+    "translation": "使{{term:internal:テンション}}提升１个阶段。"
   },
   {
     "id": "eb:0008",
     "span": 3,
     "source": "テンションを上げると攻撃力が上がって　次の",
-    "translation": "斗志提升后攻击力会上升，"
+    "translation": "{{term:internal:テンション}}提升后攻击力会上升，"
   },
   {
     "id": "eb:0008",
@@ -21771,7 +21771,7 @@
     "id": "eb:0008",
     "span": 5,
     "source": "テンションには４段階あり　４段階目は",
-    "translation": "斗志共有４个阶段，第４阶段"
+    "translation": "{{term:internal:テンション}}共有４个阶段，第４阶段"
   },
   {
     "id": "eb:0008",
@@ -21783,13 +21783,13 @@
     "id": "eb:0008",
     "span": 7,
     "source": "テンションが上がっているときに移動してしまうと",
-    "translation": "斗志提升时如果移动，"
+    "translation": "{{term:internal:テンション}}提升时如果移动，"
   },
   {
     "id": "eb:0008",
     "span": 8,
     "source": "上がったテンションが　元に戻ってしまいます。",
-    "translation": "提升的斗志就会复原。"
+    "translation": "提升的{{term:internal:テンション}}就会复原。"
   },
   {
     "id": "eb:0009",
@@ -21843,25 +21843,25 @@
     "id": "eb:0010",
     "span": 1,
     "source": "のチカラで　そのときの状態を記録する",
-    "translation": "可以借助不可思议的迷宫的力量，"
+    "translation": "可以借助{{term:internal:不思議のダンジョン}}的力量，"
   },
   {
     "id": "eb:0010",
     "span": 2,
     "source": "「中断セーブ」をすることができます。",
-    "translation": "进行记录当前状态的「中断存档」。"
+    "translation": "进行记录当前状态的「{{term:internal:中断セーブ}}」。"
   },
   {
     "id": "eb:0010",
     "span": 3,
     "source": "ただし「中断セーブ」の記録は　いちどしか記録",
-    "translation": "不过「中断存档」的记录只能保存一次，"
+    "translation": "不过「{{term:internal:中断セーブ}}」的记录只能保存一次，"
   },
   {
     "id": "eb:0010",
     "span": 4,
     "source": "することができず　「中断セーブ」からの",
-    "translation": "而且从「中断存档」"
+    "translation": "而且从「{{term:internal:中断セーブ}}」"
   },
   {
     "id": "eb:0010",
@@ -21873,7 +21873,7 @@
     "id": "eb:0010",
     "span": 6,
     "source": "不思議のダンジョンのチカラがきえて　",
-    "translation": "不可思议的迷宫的力量就会消失，"
+    "translation": "{{term:internal:不思議のダンジョン}}的力量就会消失，"
   },
   {
     "id": "eb:0010",
@@ -21909,7 +21909,7 @@
     "id": "eb:0011",
     "span": 3,
     "source": "パラメーターが上がります。",
-    "translation": "参数都会提升。"
+    "translation": "{{term:internal:パラメーター|0}}都会提升。"
   },
   {
     "id": "eb:0011",
@@ -21933,7 +21933,7 @@
     "id": "eb:0012",
     "span": 0,
     "source": "倉庫のカギ」などの　重要アイテムは",
-    "translation": "仓库钥匙」等重要道具"
+    "translation": "{{term:internal:倉庫のカギ}}」等重要道具"
   },
   {
     "id": "eb:0012",
@@ -21969,7 +21969,7 @@
     "id": "eb:0012",
     "span": 6,
     "source": "から見ることができます。",
-    "translation": "「战术」菜单中查看。"
+    "translation": "「{{term:internal:「さくせん」}}」菜单中查看。"
   },
   {
     "id": "eb:0013",
@@ -22071,13 +22071,13 @@
     "id": "eb:0015",
     "span": 2,
     "source": "壷マークが表示された魔物を「",
-    "translation": "对显示了壶标记的魔物使用「"
+    "translation": "对显示了壶标记的{{term:internal:魔物}}使用「"
   },
   {
     "id": "eb:0015",
     "span": 3,
     "source": "モリーの壷」",
-    "translation": "莫力之壶"
+    "translation": "{{term:internal:モリーの壷}}"
   },
   {
     "id": "eb:0015",
@@ -22089,7 +22089,7 @@
     "id": "eb:0015",
     "span": 5,
     "source": "魔物の中には　体力をへらしただけでは",
-    "translation": "似乎有些魔物只靠削减体力"
+    "translation": "似乎有些{{term:internal:魔物}}只靠削减体力"
   },
   {
     "id": "eb:0015",
@@ -22179,13 +22179,13 @@
     "id": "eb:0017",
     "span": 0,
     "source": "仲間の魔物には「信頼度」というパラメーターが",
-    "translation": "伙伴魔物有名为「信赖度」的参数。"
+    "translation": "{{term:internal:仲間の魔物}}有名为「{{term:internal:信頼度}}」的{{term:internal:パラメーター|0}}。"
   },
   {
     "id": "eb:0017",
     "span": 1,
     "source": "あります。この信頼度は　仲間のレベルを上げたり　",
-    "translation": "信赖度会在伙伴升级"
+    "translation": "{{term:internal:信頼度}}会在伙伴升级"
   },
   {
     "id": "eb:0017",
@@ -22197,19 +22197,19 @@
     "id": "eb:0017",
     "span": 3,
     "source": "信頼度が低いうちは　壷から出てくれませんが　",
-    "translation": "信赖度低的时候，魔物不愿从壶里出来；"
+    "translation": "{{term:internal:信頼度}}低的时候，魔物不愿从壶里出来；"
   },
   {
     "id": "eb:0017",
     "span": 4,
     "source": "逆に信頼度が高ければ　与えられる命令が",
-    "translation": "相反，信赖度高的话，可以下达的指令"
+    "translation": "相反，{{term:internal:信頼度}}高的话，可以下达的指令"
   },
   {
     "id": "eb:0017",
     "span": 5,
     "source": "ふえたり　その仲間のパラメーターがアップしたり",
-    "translation": "会增加，伙伴的参数也会"
+    "translation": "会增加，伙伴的{{term:internal:パラメーター|0}}也会"
   },
   {
     "id": "eb:0017",
@@ -22227,7 +22227,7 @@
     "id": "eb:0018",
     "span": 1,
     "source": "メニューから仲間の魔物に命令を出すこと",
-    "translation": "可以向伙伴魔物"
+    "translation": "可以向{{term:internal:仲間の魔物}}"
   },
   {
     "id": "eb:0018",
@@ -22245,7 +22245,7 @@
     "id": "eb:0018",
     "span": 4,
     "source": "信頼度を上げると　あたらしい命令を",
-    "translation": "提升信赖度后，"
+    "translation": "提升{{term:internal:信頼度}}后，"
   },
   {
     "id": "eb:0018",
@@ -22269,19 +22269,19 @@
     "id": "eb:0019",
     "span": 0,
     "source": "仲間の魔物のレベルが上がると",
-    "translation": "伙伴魔物升级后，"
+    "translation": "{{term:internal:仲間の魔物}}升级后，"
   },
   {
     "id": "eb:0019",
     "span": 1,
     "source": "ＨＰや　つよさなどのパラメーターが上がります。",
-    "translation": "ＨＰ和强度等参数都会提升。"
+    "translation": "ＨＰ和强度等{{term:internal:パラメーター|0}}都会提升。"
   },
   {
     "id": "eb:0019",
     "span": 2,
     "source": "また　仲間の魔物は　レベルが上がると　",
-    "translation": "此外，伙伴魔物升级后"
+    "translation": "此外，{{term:internal:仲間の魔物}}升级后"
   },
   {
     "id": "eb:0019",
@@ -22299,7 +22299,7 @@
     "id": "eb:0019",
     "span": 5,
     "source": "仲間の魔物は　ヤンガスとちがい　ぶじに地上へ",
-    "translation": "作为不可思议的迷宫居民的伙伴魔物，与杨格斯不同，"
+    "translation": "作为{{term:internal:不思議のダンジョン}}居民的{{term:internal:仲間の魔物}}，与{{term:atlas:ヤンガス}}不同，"
   },
   {
     "id": "eb:0019",
@@ -22323,19 +22323,19 @@
     "id": "eb:0020",
     "span": 1,
     "source": "その魔物は　『大混乱状態』に",
-    "translation": "魔物就会陷入"
+    "translation": "{{term:internal:魔物}}就会陷入"
   },
   {
     "id": "eb:0020",
     "span": 2,
     "source": "なってしまいます。",
-    "translation": "『大混乱状态』。"
+    "translation": "『{{term:internal:大混乱状態}}』。"
   },
   {
     "id": "eb:0020",
     "span": 3,
     "source": "大混乱状態に　なってしまったときは",
-    "translation": "陷入大混乱状态后，"
+    "translation": "陷入{{term:internal:大混乱状態}}后，"
   },
   {
     "id": "eb:0020",
@@ -22353,7 +22353,7 @@
     "id": "eb:0020",
     "span": 6,
     "source": "大混乱状態のまま　次のフロアに移動して",
-    "translation": "如果在大混乱状态下"
+    "translation": "如果在{{term:internal:大混乱状態}}下"
   },
   {
     "id": "eb:0020",
@@ -22371,7 +22371,7 @@
     "id": "eb:0021",
     "span": 0,
     "source": "「モンスターのこころ」を手にいれて　その",
-    "translation": "获得「怪物之心」后，"
+    "translation": "获得「{{term:internal:モンスターのこころ}}」后，"
   },
   {
     "id": "eb:0021",
@@ -22473,43 +22473,43 @@
     "id": "eb:0022",
     "span": 7,
     "source": "になってしまいます。",
-    "translation": "伙伴就会陷入大混乱状态。"
+    "translation": "伙伴就会陷入{{term:internal:大混乱状態}}。"
   },
   {
     "id": "eb:0023",
     "span": 0,
     "source": "おもに身体の小さい魔物との合体状態で",
-    "translation": "「头顶」主要适用于体型小的魔物。"
+    "translation": "「{{term:internal:乗せる}}」主要适用于体型小的{{term:internal:魔物}}。"
   },
   {
     "id": "eb:0023",
     "span": 1,
     "source": "ヤンガスの頭の上に　魔物を乗せることが",
-    "translation": "合体后，可以让魔物"
+    "translation": "合体后，可以让{{term:internal:魔物}}"
   },
   {
     "id": "eb:0023",
     "span": 2,
     "source": "できます。",
-    "translation": "坐在杨格斯头上。"
+    "translation": "坐在{{term:atlas:ヤンガス}}头上。"
   },
   {
     "id": "eb:0023",
     "span": 3,
     "source": "「のせる」タイプの魔物と　合体中は　",
-    "translation": "与「头顶」型的魔物合体时，"
+    "translation": "与「{{term:internal:乗せる}}」型的{{term:internal:魔物}}合体时，"
   },
   {
     "id": "eb:0023",
     "span": 4,
     "source": "ヤンガスが攻撃すると　つづけて　乗せた魔物も",
-    "translation": "杨格斯攻击后，"
+    "translation": "{{term:atlas:ヤンガス}}攻击后，"
   },
   {
     "id": "eb:0023",
     "span": 5,
     "source": "攻撃してくれます。",
-    "translation": "头顶的魔物也会接着攻击。"
+    "translation": "{{term:internal:乗せる}}的{{term:internal:魔物}}也会接着攻击。"
   },
   {
     "id": "eb:0023",
@@ -22527,13 +22527,13 @@
     "id": "eb:0024",
     "span": 0,
     "source": "おもに４本足の魔物との合体状態で",
-    "translation": "「骑乘」主要适用于四足魔物。"
+    "translation": "「{{term:internal:乗る}}」主要适用于四足{{term:internal:魔物}}。"
   },
   {
     "id": "eb:0024",
     "span": 1,
     "source": "ヤンガスが魔物の上に　乗ることができます。",
-    "translation": "合体后，杨格斯可以骑在魔物背上。"
+    "translation": "合体后，{{term:atlas:ヤンガス}}可以骑在{{term:internal:魔物}}背上。"
   },
   {
     "id": "eb:0024",
@@ -22551,7 +22551,7 @@
     "id": "eb:0024",
     "span": 4,
     "source": "乗る魔物の　のうりょくによっては　水路などの",
-    "translation": "根据所骑魔物的能力，"
+    "translation": "根据所骑{{term:internal:魔物}}的能力，"
   },
   {
     "id": "eb:0024",
@@ -22581,19 +22581,19 @@
     "id": "eb:0025",
     "span": 0,
     "source": "おもに大きめなヒト型や　ガスやドロなど不定形な",
-    "translation": "「融合」主要适用于较大的人形魔物，"
+    "translation": "「融合」主要适用于较大的人形{{term:internal:魔物}}，"
   },
   {
     "id": "eb:0025",
     "span": 1,
     "source": "魔物との合体状態で　ヤンガスと魔物が",
-    "translation": "或气体、泥浆等不定形魔物。"
+    "translation": "或气体、泥浆等不定形{{term:internal:魔物}}。"
   },
   {
     "id": "eb:0025",
     "span": 2,
     "source": "一体化することができます。",
-    "translation": "杨格斯可以与魔物融为一体。"
+    "translation": "{{term:atlas:ヤンガス}}可以与{{term:internal:魔物}}融为一体。"
   },
   {
     "id": "eb:0025",
@@ -22635,13 +22635,13 @@
     "id": "eb:0026",
     "span": 0,
     "source": "おもに空を飛んでいる魔物との合体状態",
-    "translation": "「抓附」主要适用于飞行魔物。"
+    "translation": "「抓附」主要适用于飞行{{term:internal:魔物}}。"
   },
   {
     "id": "eb:0026",
     "span": 1,
     "source": "でヤンガスも空中を移動することができるように",
-    "translation": "合体后，杨格斯可以"
+    "translation": "合体后，{{term:atlas:ヤンガス}}可以"
   },
   {
     "id": "eb:0026",
@@ -22725,7 +22725,7 @@
     "id": "eb:0027",
     "span": 6,
     "source": "飛び道具は　仲間の魔物にも当たりますので",
-    "translation": "飞行道具也会打到伙伴魔物，"
+    "translation": "{{term:internal:飛び道具|0}}也会打到{{term:internal:仲間の魔物}}，"
   },
   {
     "id": "eb:0027",
@@ -22737,7 +22737,7 @@
     "id": "eb:0028",
     "span": 0,
     "source": "旅の石版には　行ったことのあるダンジョンの",
-    "translation": "旅之石板上刻着"
+    "translation": "{{term:internal:旅の石版}}上刻着"
   },
   {
     "id": "eb:0028",
@@ -22755,25 +22755,25 @@
     "id": "eb:0028",
     "span": 3,
     "source": "旅の石版は　「さくせん」メニューから",
-    "translation": "旅之石板可以从"
+    "translation": "{{term:internal:旅の石版}}可以从"
   },
   {
     "id": "eb:0028",
     "span": 4,
     "source": "見ることができます。",
-    "translation": "「战术」菜单查看。"
+    "translation": "「{{term:internal:「さくせん」}}」菜单查看。"
   },
   {
     "id": "eb:0028",
     "span": 5,
     "source": "旅の石版は　旅のトビラを使うためのカギでも",
-    "translation": "旅之石板也是"
+    "translation": "{{term:internal:旅の石版}}也是"
   },
   {
     "id": "eb:0028",
     "span": 6,
     "source": "あります。",
-    "translation": "使用旅之门的钥匙。"
+    "translation": "使用{{term:internal:旅のトビラ}}的钥匙。"
   },
   {
     "id": "eb:0029",
@@ -22803,13 +22803,13 @@
     "id": "eb:0030",
     "span": 2,
     "source": "ことがあります。秘密の通路への階段は　その",
-    "translation": "「秘密通道」的楼梯。"
+    "translation": "「{{term:internal:秘密の通路}}」的楼梯。"
   },
   {
     "id": "eb:0030",
     "span": 3,
     "source": "ダンジョンにあるふつうの階段とは　ちょっと",
-    "translation": "通往秘密通道的楼梯，"
+    "translation": "通往{{term:internal:秘密の通路}}的楼梯，"
   },
   {
     "id": "eb:0030",
@@ -22821,7 +22821,7 @@
     "id": "eb:0030",
     "span": 5,
     "source": "秘密の通路では　ちょっといいアイテムが落ちて",
-    "translation": "秘密通道里"
+    "translation": "{{term:internal:秘密の通路}}里"
   },
   {
     "id": "eb:0030",
@@ -22839,7 +22839,7 @@
     "id": "eb:0030",
     "span": 8,
     "source": "秘密の通路を進み終わると　元のダンジョンに",
-    "translation": "走完秘密通道后，"
+    "translation": "走完{{term:internal:秘密の通路}}后，"
   },
   {
     "id": "eb:0030",
@@ -22863,7 +22863,7 @@
     "id": "eb:0031",
     "span": 2,
     "source": "のうりょくで「すいちゅういどう」を持っている",
-    "translation": "只有拥有「水中移动」能力的魔物"
+    "translation": "只有拥有「水中移动」能力的{{term:internal:魔物}}"
   },
   {
     "id": "eb:0031",
@@ -23007,7 +23007,7 @@
     "id": "eb:0035",
     "span": 1,
     "source": "あり　床に向かって攻撃するとワナとおなじように",
-    "translation": "通往秘密通道。"
+    "translation": "通往{{term:internal:秘密の通路}}。"
   },
   {
     "id": "eb:0035",
@@ -23019,7 +23019,7 @@
     "id": "eb:0035",
     "span": 3,
     "source": "隠し階段の材質のニオイをかぎつけて　教えて",
-    "translation": "伙伴的信赖度高的话，"
+    "translation": "伙伴的{{term:internal:信頼度}}高的话，"
   },
   {
     "id": "eb:0035",
@@ -23037,7 +23037,7 @@
     "id": "eb:0035",
     "span": 6,
     "source": "に　かぎつけられる材質がちがいます。",
-    "translation": "不同系别的魔物能闻出不同的材质。"
+    "translation": "不同系别的{{term:internal:魔物}}能闻出不同的材质。"
   },
   {
     "id": "eb:0035",
@@ -23061,37 +23061,37 @@
     "id": "eb:0036",
     "span": 0,
     "source": "≪モンスターブックには　仲間にしたことのある",
-    "translation": "≪怪物图鉴中记载着"
+    "translation": "≪{{term:internal:モンスターブック}}中记载着"
   },
   {
     "id": "eb:0036",
     "span": 1,
     "source": "魔物や「",
-    "translation": "曾成为伙伴的魔物，以及被「"
+    "translation": "曾成为伙伴的{{term:internal:魔物}}，以及被「"
   },
   {
     "id": "eb:0036",
     "span": 2,
     "source": "ものしりの杖」から放たれる魔法の弾",
-    "translation": "博识之杖"
+    "translation": "{{term:internal:ものしりの杖}}"
   },
   {
     "id": "eb:0036",
     "span": 3,
     "source": "を当てた魔物の情報が　のっています。",
-    "translation": "」射出的魔法弹击中的魔物的信息。"
+    "translation": "」射出的魔法弹击中的{{term:internal:魔物}}的信息。"
   },
   {
     "id": "eb:0036",
     "span": 4,
     "source": "モンスターブックは　「さくせん」メニューから",
-    "translation": "怪物图鉴可以从"
+    "translation": "{{term:internal:モンスターブック}}可以从"
   },
   {
     "id": "eb:0036",
     "span": 5,
     "source": "いつでも　見ることができます。",
-    "translation": "「战术」菜单随时查看。"
+    "translation": "「{{term:internal:「さくせん」}}」菜单随时查看。"
   },
   {
     "id": "eb:0037",
@@ -23115,7 +23115,7 @@
     "id": "eb:0037",
     "span": 3,
     "source": "落ちていることがあります。未識別アイテムは　",
-    "translation": "这就是未鉴定道具。"
+    "translation": "这就是{{term:internal:未識別}}道具。"
   },
   {
     "id": "eb:0037",
@@ -23151,7 +23151,7 @@
     "id": "eb:0037",
     "span": 9,
     "source": "地上に持って帰ると識別されます。",
-    "translation": "未鉴定道具带回地面后会自动鉴定。"
+    "translation": "{{term:internal:未識別}}道具带回地面后会自动鉴定。"
   },
   {
     "id": "eb:0038",
@@ -23379,7 +23379,7 @@
     "id": "ec:0000",
     "span": 0,
     "source": "牧舎",
-    "translation": "牧舍"
+    "translation": "{{term:internal:牧舎}}"
   },
   {
     "id": "ec:0001",
@@ -23391,43 +23391,43 @@
     "id": "ec:0002",
     "span": 0,
     "source": "大工",
-    "translation": "木匠"
+    "translation": "{{term:internal:大工}}"
   },
   {
     "id": "ec:0003",
     "span": 0,
     "source": "道具屋",
-    "translation": "道具店"
+    "translation": "{{term:internal:道具屋|0}}"
   },
   {
     "id": "ec:0004",
     "span": 0,
     "source": "武器屋",
-    "translation": "武器店"
+    "translation": "{{term:internal:武器屋|0}}"
   },
   {
     "id": "ec:0005",
     "span": 0,
     "source": "彫刻家",
-    "translation": "雕刻家"
+    "translation": "{{term:internal:彫刻家}}"
   },
   {
     "id": "ec:0006",
     "span": 0,
     "source": "鍛冶屋",
-    "translation": "铁匠铺"
+    "translation": "{{term:internal:鍛冶屋|1}}"
   },
   {
     "id": "ec:0007",
     "span": 0,
     "source": "魔法屋",
-    "translation": "魔法店"
+    "translation": "{{term:internal:魔法屋|0}}"
   },
   {
     "id": "ec:0008",
     "span": 0,
     "source": "カンダタ遺跡",
-    "translation": "犍陀多遗迹"
+    "translation": "{{term:atlas:カンダタ}}遗迹"
   },
   {
     "id": "ec:0008",
@@ -23439,7 +23439,7 @@
     "id": "ec:0009",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "ec:0009",
@@ -23451,7 +23451,7 @@
     "id": "ec:0010",
     "span": 0,
     "source": "ポタの大樹",
-    "translation": "波塔大树"
+    "translation": "{{term:internal:ポタの大樹}}"
   },
   {
     "id": "ec:0011",
@@ -23469,7 +23469,7 @@
     "id": "ec:0013",
     "span": 0,
     "source": "地下配合所",
-    "translation": "地下配合所"
+    "translation": "地下{{term:internal:配合所}}"
   },
   {
     "id": "ec:0014",
@@ -23487,25 +23487,25 @@
     "id": "ec:0016",
     "span": 0,
     "source": "牧舎　安眠室あり",
-    "translation": "牧舍　带安眠室"
+    "translation": "{{term:internal:牧舎}}　带安眠室"
   },
   {
     "id": "ec:0017",
     "span": 0,
     "source": "モンスター配合所",
-    "translation": "怪物配合所"
+    "translation": "{{term:internal:モンスター}}{{term:internal:配合所}}"
   },
   {
     "id": "ec:0018",
     "span": 0,
     "source": "ヤンガスハウス",
-    "translation": "杨格斯之家"
+    "translation": "{{term:atlas:ヤンガス}}之家"
   },
   {
     "id": "ec:0019",
     "span": 0,
     "source": "武器屋",
-    "translation": "武器店"
+    "translation": "{{term:internal:武器屋|0}}"
   },
   {
     "id": "ec:0020",
@@ -23523,13 +23523,13 @@
     "id": "ec:0022",
     "span": 0,
     "source": "道具屋",
-    "translation": "道具店"
+    "translation": "{{term:internal:道具屋|0}}"
   },
   {
     "id": "ec:0023",
     "span": 0,
     "source": "鍛冶屋",
-    "translation": "铁匠铺"
+    "translation": "{{term:internal:鍛冶屋|1}}"
   },
   {
     "id": "ec:0024",
@@ -23547,19 +23547,19 @@
     "id": "ec:0026",
     "span": 0,
     "source": "安眠所２Ｆ",
-    "translation": "安眠所２Ｆ"
+    "translation": "{{term:internal:安眠所}}２Ｆ"
   },
   {
     "id": "ec:0027",
     "span": 0,
     "source": "安眠所１Ｆ",
-    "translation": "安眠所１Ｆ"
+    "translation": "{{term:internal:安眠所}}１Ｆ"
   },
   {
     "id": "ec:0028",
     "span": 0,
     "source": "牧舎　安眠室なし",
-    "translation": "牧舍　无安眠室"
+    "translation": "{{term:internal:牧舎}}　无安眠室"
   },
   {
     "id": "ec:0029",
@@ -23571,7 +23571,7 @@
     "id": "ec:0030",
     "span": 0,
     "source": "魔法屋",
-    "translation": "魔法店"
+    "translation": "{{term:internal:魔法屋|0}}"
   },
   {
     "id": "ec:0031",
@@ -23619,13 +23619,13 @@
     "id": "ec:0038",
     "span": 0,
     "source": "ヤンガスの夢",
-    "translation": "杨格斯的梦"
+    "translation": "{{term:atlas:ヤンガス}}的梦"
   },
   {
     "id": "ec:0039",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "ec:0039",
@@ -23649,19 +23649,19 @@
     "id": "ec:0042",
     "span": 0,
     "source": "配合所",
-    "translation": "配合所"
+    "translation": "{{term:internal:配合所}}"
   },
   {
     "id": "ed:0000",
     "span": 0,
     "source": "スライム",
-    "translation": "史莱姆"
+    "translation": "{{term:atlas:スライム}}"
   },
   {
     "id": "ed:0001",
     "span": 0,
     "source": "ドラゴン",
-    "translation": "龙"
+    "translation": "{{term:atlas:ドラゴン}}"
   },
   {
     "id": "ed:0004",
@@ -23733,13 +23733,13 @@
     "id": "ee:0005",
     "span": 0,
     "source": "こうらがえし",
-    "translation": "翻壳"
+    "translation": "{{term:internal:こうらがえし}}"
   },
   {
     "id": "ee:0006",
     "span": 0,
     "source": "スライムたたき",
-    "translation": "痛打史莱姆"
+    "translation": "痛打{{term:atlas:スライム}}"
   },
   {
     "id": "ee:0007",
@@ -23763,7 +23763,7 @@
     "id": "ee:0010",
     "span": 0,
     "source": "ドラゴンぎり",
-    "translation": "斩龙"
+    "translation": "斩{{term:atlas:ドラゴン}}"
   },
   {
     "id": "ee:0011",
@@ -23793,7 +23793,7 @@
     "id": "ee:0015",
     "span": 0,
     "source": "どくこうげき",
-    "translation": "毒攻击"
+    "translation": "{{term:internal:どくこうげき}}"
   },
   {
     "id": "ee:0016",
@@ -23853,7 +23853,7 @@
     "id": "ee:0025",
     "span": 0,
     "source": "ちからをためる",
-    "translation": "蓄力"
+    "translation": "{{term:internal:ためる}}"
   },
   {
     "id": "ee:0026",
@@ -24081,7 +24081,7 @@
     "id": "ee:0063",
     "span": 0,
     "source": "みかわしきゃく",
-    "translation": "闪避步法"
+    "translation": "{{term:internal:みかわしきゃく}}"
   },
   {
     "id": "ee:0064",
@@ -24273,7 +24273,7 @@
     "id": "ee:0095",
     "span": 0,
     "source": "かべこわし",
-    "translation": "破坏墙壁"
+    "translation": "{{term:internal:かべこわし}}"
   },
   {
     "id": "ee:0096",
@@ -24285,7 +24285,7 @@
     "id": "ee:0097",
     "span": 0,
     "source": "くちをふさぐ",
-    "translation": "堵住嘴"
+    "translation": "{{term:internal:くちをふさぐ}}"
   },
   {
     "id": "ee:0098",
@@ -24369,7 +24369,7 @@
     "id": "ee:0111",
     "span": 0,
     "source": "リレミト",
-    "translation": "里雷米特"
+    "translation": "{{term:internal:リレミト}}"
   },
   {
     "id": "ee:0112",
@@ -24429,7 +24429,7 @@
     "id": "ee:0121",
     "span": 0,
     "source": "マヒむこう",
-    "translation": "麻痹无效"
+    "translation": "{{term:internal:マヒ}}无效"
   },
   {
     "id": "ee:0122",
@@ -24699,7 +24699,7 @@
     "id": "ef:0001",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0002",
@@ -24711,7 +24711,7 @@
     "id": "ef:0002",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0003",
@@ -24723,7 +24723,7 @@
     "id": "ef:0003",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0004",
@@ -24735,7 +24735,7 @@
     "id": "ef:0004",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0005",
@@ -24747,19 +24747,19 @@
     "id": "ef:0005",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0006",
     "span": 0,
     "source": "スライム系に",
-    "translation": "对史莱姆系"
+    "translation": "对{{term:atlas:スライム}}系"
   },
   {
     "id": "ef:0006",
     "span": 1,
     "source": "大ダメージを",
-    "translation": "造成巨大伤害的"
+    "translation": "造成{{term:internal:大ダメージ}}的"
   },
   {
     "id": "ef:0006",
@@ -24777,19 +24777,19 @@
     "id": "ef:0007",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0008",
     "span": 0,
     "source": "物質系に",
-    "translation": "对物质系"
+    "translation": "对{{term:internal:物質系}}"
   },
   {
     "id": "ef:0008",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0009",
@@ -24801,19 +24801,19 @@
     "id": "ef:0009",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0010",
     "span": 0,
     "source": "ドラゴン系に",
-    "translation": "对龙系"
+    "translation": "对{{term:atlas:ドラゴン}}系"
   },
   {
     "id": "ef:0010",
     "span": 1,
     "source": "大ダメージを",
-    "translation": "造成巨大伤害的"
+    "translation": "造成{{term:internal:大ダメージ}}的"
   },
   {
     "id": "ef:0010",
@@ -24825,49 +24825,49 @@
     "id": "ef:0011",
     "span": 0,
     "source": "炎が弱点のモンスターに",
-    "translation": "对怕火的怪物"
+    "translation": "对怕火的{{term:internal:モンスター}}"
   },
   {
     "id": "ef:0011",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0012",
     "span": 0,
     "source": "氷が弱点のモンスターに",
-    "translation": "对怕冰的怪物"
+    "translation": "对怕冰的{{term:internal:モンスター}}"
   },
   {
     "id": "ef:0012",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0013",
     "span": 0,
     "source": "飛んでいるモンスターに",
-    "translation": "对飞行中的怪物"
+    "translation": "对飞行中的{{term:internal:モンスター}}"
   },
   {
     "id": "ef:0013",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0014",
     "span": 0,
     "source": "体がメタルのモンスターに",
-    "translation": "对金属身体的怪物"
+    "translation": "对金属身体的{{term:internal:モンスター}}"
   },
   {
     "id": "ef:0014",
     "span": 1,
     "source": "大ダメージを与える攻撃。",
-    "translation": "造成巨大伤害的攻击。"
+    "translation": "造成{{term:internal:大ダメージ}}的攻击。"
   },
   {
     "id": "ef:0015",
@@ -25065,7 +25065,7 @@
     "id": "ef:0025",
     "span": 1,
     "source": "テンションをあげる。",
-    "translation": "提升斗志。"
+    "translation": "提升{{term:internal:テンション}}。"
   },
   {
     "id": "ef:0026",
@@ -25089,7 +25089,7 @@
     "id": "ef:0026",
     "span": 3,
     "source": "スーパーハイテンション状態",
-    "translation": "进入超级斗志高昂状态"
+    "translation": "进入超级{{term:internal:テンション}}高昂状态"
   },
   {
     "id": "ef:0026",
@@ -25587,7 +25587,7 @@
     "id": "ef:0049",
     "span": 0,
     "source": "プチコロのチカラを集めて",
-    "translation": "汇集迷你族、小个子族伙伴的力量，"
+    "translation": "汇集{{term:internal:プチコロ}}伙伴的力量，"
   },
   {
     "id": "ef:0049",
@@ -25935,7 +25935,7 @@
     "id": "ef:0070",
     "span": 0,
     "source": "仲間のマヒ状態を治す。",
-    "translation": "治疗伙伴的麻痹状态。"
+    "translation": "治疗伙伴的{{term:internal:マヒ}}状态。"
   },
   {
     "id": "ef:0071",
@@ -25953,7 +25953,7 @@
     "id": "ef:0072",
     "span": 0,
     "source": "未識別のアイテムを鑑定する。",
-    "translation": "鉴定未鉴定的道具。"
+    "translation": "鉴定{{term:internal:未識別}}的道具。"
   },
   {
     "id": "ef:0073",
@@ -25995,7 +25995,7 @@
     "id": "ef:0075",
     "span": 1,
     "source": "感知する。",
-    "translation": "怪物。"
+    "translation": "{{term:internal:モンスター}}。"
   },
   {
     "id": "ef:0076",
@@ -26085,7 +26085,7 @@
     "id": "ef:0080",
     "span": 3,
     "source": "テンションを上げる。",
-    "translation": "斗志提升。"
+    "translation": "{{term:internal:テンション}}提升。"
   },
   {
     "id": "ef:0081",
@@ -26109,7 +26109,7 @@
     "id": "ef:0081",
     "span": 3,
     "source": "テンションを下げる。",
-    "translation": "斗志下降。"
+    "translation": "{{term:internal:テンション}}下降。"
   },
   {
     "id": "ef:0082",
@@ -26289,13 +26289,13 @@
     "id": "ef:0092",
     "span": 1,
     "source": "相手をマヒ状態にする。",
-    "translation": "使对方麻痹。"
+    "translation": "使对方{{term:internal:マヒ}}。"
   },
   {
     "id": "ef:0093",
     "span": 0,
     "source": "魔法で相手を　からぶり状態",
-    "translation": "用魔法使对方陷入打空状态，"
+    "translation": "用魔法使对方陷入{{term:internal:からぶり状態}}，"
   },
   {
     "id": "ef:0093",
@@ -26355,7 +26355,7 @@
     "id": "ef:0096",
     "span": 3,
     "source": "モンスターにあびせると",
-    "translation": "泼向怪物时，"
+    "translation": "泼向{{term:internal:モンスター}}时，"
   },
   {
     "id": "ef:0096",
@@ -26403,7 +26403,7 @@
     "id": "ef:0098",
     "span": 3,
     "source": "めつぶし状態にする。",
-    "translation": "陷入目盲状态。"
+    "translation": "陷入{{term:internal:めつぶし状態}}。"
   },
   {
     "id": "ef:0099",
@@ -26463,7 +26463,7 @@
     "id": "ef:0102",
     "span": 3,
     "source": "モンスターにかけると",
-    "translation": "对怪物使用时，"
+    "translation": "对{{term:internal:モンスター}}使用时，"
   },
   {
     "id": "ef:0102",
@@ -26493,7 +26493,7 @@
     "id": "ef:0103",
     "span": 3,
     "source": "モンスターにかけると",
-    "translation": "对怪物使用时，"
+    "translation": "对{{term:internal:モンスター}}使用时，"
   },
   {
     "id": "ef:0103",
@@ -26523,7 +26523,7 @@
     "id": "ef:0104",
     "span": 3,
     "source": "モンスターにかけると",
-    "translation": "对怪物使用时，"
+    "translation": "对{{term:internal:モンスター}}使用时，"
   },
   {
     "id": "ef:0104",
@@ -26853,7 +26853,7 @@
     "id": "ef:0121",
     "span": 0,
     "source": "マヒ状態にならなくなる。",
-    "translation": "不会陷入麻痹状态。"
+    "translation": "不会陷入{{term:internal:マヒ}}状态。"
   },
   {
     "id": "ef:0121",
@@ -26955,7 +26955,7 @@
     "id": "ef:0125",
     "span": 4,
     "source": "乗る",
-    "translation": "「骑乘」"
+    "translation": "「{{term:internal:乗る}}」"
   },
   {
     "id": "ef:0125",
@@ -27633,7 +27633,7 @@
     "id": "ef:0144",
     "span": 5,
     "source": "乗る",
-    "translation": "「骑乘」"
+    "translation": "「{{term:internal:乗る}}」"
   },
   {
     "id": "ef:0144",
@@ -27687,7 +27687,7 @@
     "id": "ef:0145",
     "span": 4,
     "source": "乗る",
-    "translation": "「骑乘」"
+    "translation": "「{{term:internal:乗る}}」"
   },
   {
     "id": "ef:0145",
@@ -27771,7 +27771,7 @@
     "id": "ef:0147",
     "span": 3,
     "source": "乗る",
-    "translation": "「骑乘」"
+    "translation": "「{{term:internal:乗る}}」"
   },
   {
     "id": "ef:0147",
@@ -28065,7 +28065,7 @@
     "id": "f5:0005",
     "span": 0,
     "source": "装備はずしのワナ",
-    "translation": "卸除装备陷阱"
+    "translation": "{{term:internal:装備はずしのワナ}}"
   },
   {
     "id": "f5:0006",
@@ -28149,7 +28149,7 @@
     "id": "f5:0019",
     "span": 0,
     "source": "モンスター化のワナ",
-    "translation": "怪物化陷阱"
+    "translation": "{{term:internal:モンスター}}化陷阱"
   },
   {
     "id": "f5:0020",
@@ -28257,19 +28257,19 @@
     "id": "3f:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位未鉴定箭"
+    "translation": "占位{{term:internal:未識別}}箭"
   },
   {
     "id": "40:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位未鉴定箭"
+    "translation": "占位{{term:internal:未識別}}箭"
   },
   {
     "id": "41:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位未鉴定箭"
+    "translation": "占位{{term:internal:未識別}}箭"
   },
   {
     "id": "eb:0015",

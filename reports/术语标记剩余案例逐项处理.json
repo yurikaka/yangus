@@ -1,0 +1,157 @@
+{
+  "scope": "对未自动绑定候选的逐项语境判断；拆分标记保留原有文本控制边界。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1378,
+      "id": "6f:0010",
+      "before": "对怪物挥杖后，怪物会陷入「激怒状态」，",
+      "after": "对{{term:internal:モンスター}}挥杖后，{{term:internal:モンスター}}会陷入「激怒状态」，",
+      "reason": "同一句重复指同一怪物，保留两次称谓。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3746,
+      "id": "eb:0023",
+      "before": "「头顶」主要适用于体型小的{{term:internal:魔物}}。",
+      "after": "「{{term:internal:乗せる}}」主要适用于体型小的{{term:internal:魔物}}。",
+      "reason": "合体类型名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3749,
+      "id": "eb:0023",
+      "before": "与「头顶」型的{{term:internal:魔物}}合体时，",
+      "after": "与「{{term:internal:乗せる}}」型的{{term:internal:魔物}}合体时，",
+      "reason": "同一合体类型的名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3751,
+      "id": "eb:0023",
+      "before": "头顶的{{term:internal:魔物}}也会接着攻击。",
+      "after": "{{term:internal:乗せる}}的{{term:internal:魔物}}也会接着攻击。",
+      "reason": "指头顶合体的魔物。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3754,
+      "id": "eb:0024",
+      "before": "「骑乘」主要适用于四足{{term:internal:魔物}}。",
+      "after": "「{{term:internal:乗る}}」主要适用于四足{{term:internal:魔物}}。",
+      "reason": "合体类型名称；后文骑在背上为动词，不强行绑定。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3763,
+      "id": "eb:0025",
+      "before": "「融合」主要适用于较大的人形魔物，",
+      "after": "「融合」主要适用于较大的人形{{term:internal:魔物}}，",
+      "reason": "原文同句泛指魔物。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3764,
+      "id": "eb:0025",
+      "before": "或气体、泥浆等不定形魔物。",
+      "after": "或气体、泥浆等不定形{{term:internal:魔物}}。",
+      "reason": "原文同句泛指魔物。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3765,
+      "id": "eb:0025",
+      "before": "{{term:atlas:ヤンガス}}可以与魔物融为一体。",
+      "after": "{{term:atlas:ヤンガス}}可以与{{term:internal:魔物}}融为一体。",
+      "reason": "译文复述同句魔物对象。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3858,
+      "id": "eb:0037",
+      "before": "未鉴定道具带回地面后会自动鉴定。",
+      "after": "{{term:internal:未識別}}道具带回地面后会自动鉴定。",
+      "reason": "对应该句未識別道具。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5629,
+      "id": "8c:0600",
+      "before": "「食人魔和{{term:internal:トロール}}，",
+      "after": "「{{term:atlas:トロル}}和{{term:internal:トロール}}，",
+      "reason": "区分トロル与已绑定的大食人魔トロール。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2782,
+      "id": "83:0897",
+      "before": "{{term:atlas:ゲルダ}}「据传闻说，诡异",
+      "after": "{{term:atlas:ゲルダ}}「据传闻说，{{term:internal:あやしの地下水道#0:2}}",
+      "reason": "地名跨原有文本片段及控制符；保留前两字。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2783,
+      "id": "83:0897",
+      "before": "　　地下水道里有几段通往",
+      "after": "　　{{term:internal:あやしの地下水道#2:}}里有几段通往",
+      "reason": "地名跨原有文本片段及控制符；保留余下部分。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 468,
+      "id": "7c:0008",
+      "before": "用这个命令可以把牧舍的伙伴",
+      "after": "用这个命令可以把{{term:internal:牧舎}}的伙伴",
+      "reason": "该菜单三处指同一牧舍。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 469,
+      "id": "7c:0008",
+      "before": "从牧舍转移到{{term:internal:安眠所}}，或从{{term:internal:安眠所}}",
+      "after": "从{{term:internal:牧舎}}转移到{{term:internal:安眠所}}，或从{{term:internal:安眠所}}",
+      "reason": "该菜单三处指同一牧舍。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 470,
+      "id": "7c:0008",
+      "before": "转移到牧舍。",
+      "after": "转移到{{term:internal:牧舎}}。",
+      "reason": "该菜单三处指同一牧舍。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 726,
+      "id": "83:0108",
+      "before": "　　和更多怪物合体了！",
+      "after": "　　和更多{{term:internal:モンスター}}合体了！",
+      "reason": "对应多くのモンスター；前文怪物之心是另一概念。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1419,
+      "id": "83:0358",
+      "before": "　　伙伴{{term:internal:魔物}}吧。打算怎么",
+      "after": "　　{{term:internal:仲間の魔物}}吧。打算怎么",
+      "reason": "完整伙伴魔物为独立术语，区分普通魔物。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2340,
+      "id": "83:0164",
+      "before": "＊「靠这只{{term:internal:魔物}}，诡异",
+      "after": "＊「靠这只{{term:internal:魔物}}，{{term:internal:あやしの地下水道#0:2}}",
+      "reason": "地名跨原有文本片段及控制符；保留前两字。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2341,
+      "id": "83:0164",
+      "before": "　　地下水道里的冰柱什么的咻地",
+      "after": "　　{{term:internal:あやしの地下水道#2:}}里的冰柱什么的咻地",
+      "reason": "地名跨原有文本片段及控制符；保留余下部分。"
+    }
+  ]
+}

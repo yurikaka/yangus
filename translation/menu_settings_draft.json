@@ -135,7 +135,7 @@
     "id": "f2:0022",
     "span": 0,
     "source": "すてる",
-    "translation": "丢弃"
+    "translation": "{{term:internal:すてる}}"
   },
   {
     "id": "f2:0023",
@@ -183,7 +183,7 @@
     "id": "f2:0030",
     "span": 0,
     "source": "たびの扉",
-    "translation": "旅之门"
+    "translation": "{{term:internal:たびの扉}}"
   },
   {
     "id": "f2:0031",
@@ -201,7 +201,7 @@
     "id": "f2:0033",
     "span": 0,
     "source": "わかれる",
-    "translation": "分别"
+    "translation": "{{term:internal:わかれる}}"
   },
   {
     "id": "f2:0034",
@@ -267,7 +267,7 @@
     "id": "f2:0044",
     "span": 0,
     "source": "ぼくしゃめいぼ",
-    "translation": "牧舍名册"
+    "translation": "{{term:internal:ぼくしゃめいぼ}}"
   },
   {
     "id": "f2:0045",
@@ -393,13 +393,13 @@
     "id": "f2:0066",
     "span": 0,
     "source": "ぼくしゃ",
-    "translation": "牧舍"
+    "translation": "{{term:internal:ぼくしゃ}}"
   },
   {
     "id": "f2:0067",
     "span": 0,
     "source": "あんみんじょ",
-    "translation": "安眠所"
+    "translation": "{{term:internal:あんみんじょ}}"
   },
   {
     "id": "f2:0068",
@@ -417,13 +417,13 @@
     "id": "f2:0070",
     "span": 0,
     "source": "ぼくしゃ→あんみんじょ",
-    "translation": "牧舍→安眠所"
+    "translation": "{{term:internal:ぼくしゃ}}→{{term:internal:あんみんじょ}}"
   },
   {
     "id": "f2:0071",
     "span": 0,
     "source": "あんみんじょ→ぼくしゃ",
-    "translation": "安眠所→牧舍"
+    "translation": "{{term:internal:あんみんじょ}}→{{term:internal:ぼくしゃ}}"
   },
   {
     "id": "f2:0072",
@@ -465,13 +465,13 @@
     "id": "f2:0078",
     "span": 0,
     "source": "さくせん",
-    "translation": "战术"
+    "translation": "{{term:internal:さくせん|0}}"
   },
   {
     "id": "f2:0079",
     "span": 0,
     "source": "ためる",
-    "translation": "蓄力"
+    "translation": "{{term:internal:ためる}}"
   },
   {
     "id": "f2:0081",
@@ -525,7 +525,7 @@
     "id": "f2:0089",
     "span": 0,
     "source": "おくりもの",
-    "translation": "礼物"
+    "translation": "{{term:internal:おくりもの|0}}"
   },
   {
     "id": "f2:0090",
@@ -627,7 +627,7 @@
     "id": "f2:0106",
     "span": 0,
     "source": "あんみんじょかくちょう",
-    "translation": "扩建安眠所"
+    "translation": "扩建{{term:internal:あんみんじょ}}"
   },
   {
     "id": "f2:0107",
@@ -669,13 +669,13 @@
     "id": "f2:0113",
     "span": 0,
     "source": "モンスターブック",
-    "translation": "怪物图鉴"
+    "translation": "{{term:internal:モンスターブック}}"
   },
   {
     "id": "f2:0114",
     "span": 0,
     "source": "たびのせきばん",
-    "translation": "旅之石板"
+    "translation": "{{term:internal:たびのせきばん}}"
   },
   {
     "id": "f2:0115",
@@ -717,7 +717,7 @@
     "id": "f2:0128",
     "span": 0,
     "source": "きたえる",
-    "translation": "强化"
+    "translation": "{{term:internal:きたえる}}"
   },
   {
     "id": "f2:0129",
@@ -735,7 +735,7 @@
     "id": "f2:0131",
     "span": 0,
     "source": "めいをほる",
-    "translation": "刻铭文"
+    "translation": "{{term:internal:めいをほる}}"
   },
   {
     "id": "f2:0132",
@@ -765,13 +765,13 @@
     "id": "f2:0138",
     "span": 0,
     "source": "ぼくしゃのようす",
-    "translation": "牧舍状态"
+    "translation": "{{term:internal:ぼくしゃ}}状态"
   },
   {
     "id": "f2:0139",
     "span": 0,
     "source": "このモンスターが成長した！",
-    "translation": "这只怪物成长了！"
+    "translation": "这只{{term:internal:モンスター}}成长了！"
   },
   {
     "id": "f2:0140",
@@ -795,7 +795,7 @@
     "id": "f1:0002",
     "span": 0,
     "source": "未識別のアイテムを拾うと識別できる",
-    "translation": "捡起未鉴定道具时可以鉴定"
+    "translation": "捡起{{term:internal:未識別}}道具时可以鉴定"
   },
   {
     "id": "f1:0003",
@@ -807,7 +807,7 @@
     "id": "f1:0004",
     "span": 0,
     "source": "モンスターを起こさず歩ける",
-    "translation": "走动时不会惊醒怪物"
+    "translation": "走动时不会惊醒{{term:internal:モンスター}}"
   },
   {
     "id": "f1:0005",
@@ -993,7 +993,7 @@
     "id": "f1:0035",
     "span": 0,
     "source": "何を食べても満腹度が上がらない",
-    "translation": "吃任何东西都无法恢复饱腹度"
+    "translation": "吃任何东西都无法恢复{{term:internal:満腹度}}"
   },
   {
     "id": "f1:0036",
@@ -1035,7 +1035,7 @@
     "id": "f1:0043",
     "span": 0,
     "source": "全体マップでモンスターが見える",
-    "translation": "能在全地图上看见怪物"
+    "translation": "能在全地图上看见{{term:internal:モンスター}}"
   },
   {
     "id": "f1:0044",
@@ -1119,7 +1119,7 @@
     "id": "f1:0059",
     "span": 0,
     "source": "絶対にマヒしない",
-    "translation": "绝对不会麻痹"
+    "translation": "绝对不会{{term:internal:マヒ}}"
   },
   {
     "id": "f1:0060",
@@ -1131,7 +1131,7 @@
     "id": "e6:0005",
     "span": 0,
     "source": "モンスターブック",
-    "translation": "怪物图鉴"
+    "translation": "{{term:internal:モンスターブック}}"
   },
   {
     "id": "e6:0006",
@@ -1143,7 +1143,7 @@
     "id": "e6:0007",
     "span": 0,
     "source": "スライム系",
-    "translation": "史莱姆系"
+    "translation": "{{term:atlas:スライム}}系"
   },
   {
     "id": "e6:0008",
@@ -1167,7 +1167,7 @@
     "id": "e6:0011",
     "span": 0,
     "source": "ドラゴン系",
-    "translation": "龙系"
+    "translation": "{{term:atlas:ドラゴン}}系"
   },
   {
     "id": "e6:0012",
@@ -1197,7 +1197,7 @@
     "id": "e6:0016",
     "span": 0,
     "source": "物質系",
-    "translation": "物质系"
+    "translation": "{{term:internal:物質系}}"
   },
   {
     "id": "e6:0022",
@@ -1281,19 +1281,19 @@
     "id": "e6:0018",
     "span": 0,
     "source": "　　［乗る系］",
-    "translation": "　　［骑乘系］"
+    "translation": "　　［{{term:internal:乗る}}系］"
   },
   {
     "id": "e6:0019",
     "span": 0,
     "source": "［つかまる系］",
-    "translation": "［抓附系］"
+    "translation": "［{{term:internal:つかまる}}系］"
   },
   {
     "id": "e6:0020",
     "span": 0,
     "source": "　［乗せる系］",
-    "translation": "　［头顶系］"
+    "translation": "　［{{term:internal:乗せる}}系］"
   },
   {
     "id": "e6:0021",
@@ -1539,13 +1539,13 @@
     "id": "f0:0012",
     "span": 0,
     "source": "ぼくしゃ",
-    "translation": "牧舍"
+    "translation": "{{term:internal:ぼくしゃ}}"
   },
   {
     "id": "f0:0012",
     "span": 1,
     "source": "あんみんじょ",
-    "translation": "安眠所"
+    "translation": "{{term:internal:あんみんじょ}}"
   },
   {
     "id": "f0:0012",
@@ -1599,7 +1599,7 @@
     "id": "f0:0013",
     "span": 4,
     "source": "満腹度",
-    "translation": "饱腹度"
+    "translation": "{{term:internal:満腹度}}"
   },
   {
     "id": "f0:0013",
@@ -1815,7 +1815,7 @@
     "id": "f0:0026",
     "span": 7,
     "source": "信頼度",
-    "translation": "信赖度"
+    "translation": "{{term:internal:信頼度}}"
   },
   {
     "id": "f0:0026",
@@ -1893,7 +1893,7 @@
     "id": "f0:0033",
     "span": 0,
     "source": "リレミトストーン",
-    "translation": "里雷米特石"
+    "translation": "{{term:internal:リレミト}}石"
   },
   {
     "id": "f0:0033",
@@ -1917,7 +1917,7 @@
     "id": "f0:0036",
     "span": 0,
     "source": "冒険の書",
-    "translation": "冒险之书"
+    "translation": "{{term:internal:冒険の書}}"
   },
   {
     "id": "f0:0037",
@@ -2049,7 +2049,7 @@
     "id": "f0:0042",
     "span": 7,
     "source": "信頼度",
-    "translation": "信赖度"
+    "translation": "{{term:internal:信頼度}}"
   },
   {
     "id": "f0:0042",
@@ -2217,7 +2217,7 @@
     "id": "f0:0059",
     "span": 0,
     "source": "渡したメダルの数",
-    "translation": "已交出的小徽章数"
+    "translation": "已交出的{{term:internal:ちいさなメダル}}数"
   },
   {
     "id": "f0:0061",
@@ -2439,7 +2439,7 @@
     "id": "f2:0080",
     "span": 0,
     "source": "リレミト",
-    "translation": "里雷米特"
+    "translation": "{{term:internal:リレミト}}"
   },
   {
     "id": "f2:0141",
@@ -2463,67 +2463,67 @@
     "id": "f3:0001",
     "span": 0,
     "source": "モリーのテーマ",
-    "translation": "莫力主题曲"
+    "translation": "{{term:atlas:モリー}}主题曲"
   },
   {
     "id": "f3:0002",
     "span": 0,
     "source": "ポッタル族のテーマ",
-    "translation": "波塔鲁族主题曲"
+    "translation": "{{term:internal:ポッタル族}}主题曲"
   },
   {
     "id": "f3:0003",
     "span": 0,
     "source": "少年ヤンガスのテーマ",
-    "translation": "少年杨格斯主题曲"
+    "translation": "少年{{term:atlas:ヤンガス}}主题曲"
   },
   {
     "id": "f3:0004",
     "span": 0,
     "source": "少女ゲルダのテーマ",
-    "translation": "少女歌尔达主题曲"
+    "translation": "少女{{term:atlas:ゲルダ}}主题曲"
   },
   {
     "id": "f3:0005",
     "span": 0,
     "source": "カンダタ遺跡",
-    "translation": "犍陀多遗迹"
+    "translation": "{{term:atlas:カンダタ}}遗迹"
   },
   {
     "id": "f3:0006",
     "span": 0,
     "source": "あやしの地下水道（竜骨の宝物庫）",
-    "translation": "诡异地下水道（龙骨宝物库）"
+    "translation": "{{term:internal:あやしの地下水道}}（{{term:internal:竜骨の宝物庫}}）"
   },
   {
     "id": "f3:0007",
     "span": 0,
     "source": "ならくの洞くつ（のろわれた地下庭園）",
-    "translation": "奈落洞窟（被诅咒的地下庭园）"
+    "translation": "{{term:internal:ならくの洞くつ}}（{{term:internal:のろわれた地下庭園}}）"
   },
   {
     "id": "f3:0008",
     "span": 0,
     "source": "しゃくねつのほら穴（いにしえの闘技場）",
-    "translation": "灼热洞穴（古代斗技场）"
+    "translation": "{{term:internal:しゃくねつのほら穴}}（{{term:internal:いにしえの闘技場}}）"
   },
   {
     "id": "f3:0009",
     "span": 0,
     "source": "まぼろし雪の迷宮（夢幻の宝物庫）",
-    "translation": "幻雪迷宫（梦幻宝物库）"
+    "translation": "{{term:internal:まぼろし雪の迷宮}}（{{term:internal:夢幻の宝物庫}}）"
   },
   {
     "id": "f3:0010",
     "span": 0,
     "source": "盗賊王の迷宮（魔道の宝物庫）",
-    "translation": "盗贼王的迷宫（魔导宝物库）"
+    "translation": "{{term:internal:盗賊王の迷宮}}（{{term:internal:魔道の宝物庫}}）"
   },
   {
     "id": "f3:0011",
     "span": 0,
     "source": "もっと不思議のダンジョン",
-    "translation": "更加不可思议的迷宫"
+    "translation": "{{term:internal:もっと不思議のダンジョン}}"
   },
   {
     "id": "f3:0012",
@@ -2547,7 +2547,7 @@
     "id": "f3:0015",
     "span": 0,
     "source": "モンスターハウス",
-    "translation": "怪物屋"
+    "translation": "{{term:internal:モンスターハウス}}"
   },
   {
     "id": "f3:0016",
@@ -2595,7 +2595,7 @@
     "id": "f3:0023",
     "span": 0,
     "source": "盗賊団のテーマ",
-    "translation": "盗贼团主题曲"
+    "translation": "{{term:internal:盗賊団}}主题曲"
   },
   {
     "id": "f3:0024",
@@ -2643,7 +2643,7 @@
     "id": "f3:0031",
     "span": 0,
     "source": "水差しつくり歌",
-    "translation": "造壶歌"
+    "translation": "{{term:internal:水差しつくり歌}}"
   },
   {
     "id": "f3:0032",
@@ -2721,7 +2721,7 @@
     "id": "f3:0044",
     "span": 0,
     "source": "魔物出現",
-    "translation": "魔物出现"
+    "translation": "{{term:internal:魔物}}出现"
   },
   {
     "id": "f3:0045",
@@ -3195,7 +3195,7 @@
     "id": "f3:0123",
     "span": 0,
     "source": "ヤンガスハウス",
-    "translation": "杨格斯之家"
+    "translation": "{{term:atlas:ヤンガス}}之家"
   },
   {
     "id": "f3:0124",
@@ -3207,7 +3207,7 @@
     "id": "f3:0125",
     "span": 0,
     "source": "まどわしの森",
-    "translation": "迷幻之森"
+    "translation": "{{term:internal:まどわしの森}}"
   },
   {
     "id": "f3:0125",
@@ -3231,7 +3231,7 @@
     "id": "f3:0128",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "f3:0128",
@@ -3339,7 +3339,7 @@
     "id": "f3:0145",
     "span": 0,
     "source": "秘密の通路",
-    "translation": "秘密通道"
+    "translation": "{{term:internal:秘密の通路}}"
   },
   {
     "id": "f3:0146",
@@ -3363,7 +3363,7 @@
     "id": "f3:0161",
     "span": 0,
     "source": "乗る",
-    "translation": "骑乘"
+    "translation": "{{term:internal:乗る}}"
   },
   {
     "id": "f3:0162",
@@ -3375,7 +3375,7 @@
     "id": "f3:0163",
     "span": 0,
     "source": "乗せる",
-    "translation": "头顶"
+    "translation": "{{term:internal:乗せる}}"
   },
   {
     "id": "f3:0164",

@@ -1,0 +1,58 @@
+import sys,unittest
+from pathlib import Path
+from unittest.mock import patch
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'tools'))
+import term_tokens,patch_mov_subtitles,rebuild_message_table,message_table
+from test_message_table import sample
+
+class TermTokenTests(unittest.TestCase):
+ def setUp(self):self.registry={'atlas':{'スライム':['史莱姆']},'internal':{'鍛冶屋':['铁匠','铁匠铺']}}
+ def test_glossary_update_changes_all_uses(self):
+  text='{{term:atlas:スライム}}和{{term:atlas:スライム}}'
+  self.assertEqual(term_tokens.expand(text,self.registry),'史莱姆和史莱姆')
+  self.registry['atlas']['スライム']=['黏液怪']
+  self.assertEqual(term_tokens.expand(text,self.registry),'黏液怪和黏液怪')
+ def test_glossary_update_rebuilds_message_without_editing_input(self):
+  source,_=sample()
+  tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]
+  before=rebuild_message_table.rebuild(source,term_tokens.expand_entries(tagged,self.registry))
+  self.registry['atlas']['スライム']=['黏液怪']
+  after=rebuild_message_table.rebuild(source,term_tokens.expand_entries(tagged,self.registry))
+  self.assertNotEqual(before,after)
+  self.assertEqual(message_table.parse(after)['messages'][0]['candidate_text'][0]['text'],'黏液怪。')
+  self.assertEqual(tagged[0]['translation'],'{{term:atlas:スライム}}。')
+ def test_context_variant_must_be_explicit(self):
+  with self.assertRaises(ValueError):term_tokens.expand('{{term:internal:鍛冶屋}}',self.registry)
+  self.assertEqual(term_tokens.expand('{{term:internal:鍛冶屋|1}}',self.registry),'铁匠铺')
+ def test_unknown_and_malformed_fail_closed(self):
+  for s in ('{{term:atlas:不存在}}','{{term:atlas:スライム','{{term:internal:鍛冶屋|9}}'):
+   with self.subTest(s=s),self.assertRaises(ValueError):term_tokens.expand(s,self.registry)
+ def test_composite_follows_base_term_and_cycles_fail(self):
+  self.registry['internal']['スライムの壷']=['{{term:atlas:スライム}}之壶']
+  text='{{term:internal:スライムの壷}}'
+  self.assertEqual(term_tokens.expand(text,self.registry),'史莱姆之壶')
+  self.registry['atlas']['スライム']=['黏液怪']
+  self.assertEqual(term_tokens.expand(text,self.registry),'黏液怪之壶')
+  self.registry['atlas']['スライム']=[text]
+  with self.assertRaises(ValueError):term_tokens.expand(text,self.registry)
+ def test_actual_morrie_pot_remains_an_independent_composite_entry(self):
+  registry=term_tokens.load_registry()
+  self.assertIn('モリーの壷',registry['internal'])
+  marker='{{term:internal:モリーの壷}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'莫力之壶')
+  registry['atlas']['モリー']=['新名字']
+  self.assertEqual(term_tokens.expand(marker,registry),'新名字之壶')
+ def test_split_term_can_span_game_text_fragments(self):
+  self.registry['internal']['地下水道']=['诡异地下水道']
+  first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'
+  self.assertEqual(term_tokens.expand(first,self.registry)+term_tokens.expand(second,self.registry),'诡异地下水道')
+  self.registry['internal']['地下水道']=['可疑地下水道']
+  self.assertEqual(term_tokens.expand(first,self.registry)+term_tokens.expand(second,self.registry),'可疑地下水道')
+  self.registry['internal']['地下水道']=['短']
+  with self.assertRaises(ValueError):term_tokens.expand(first,self.registry)
+ def test_subtitle_renders_expanded_term(self):
+  with patch.object(term_tokens,'load_registry',return_value=self.registry):
+   data=patch_mov_subtitles.render([{'start_frame':1,'duration':2,'translation':'{{term:atlas:スライム}}'}])
+  self.assertEqual(data.decode(),'1\t2\t史莱姆')
+if __name__=='__main__':unittest.main()

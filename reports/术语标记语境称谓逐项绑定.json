@@ -1,0 +1,285 @@
+{
+  "scope": "原文假名变体、省略主语和配方简称的人工绑定；不改变现有译文。",
+  "changes": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4862,
+      "id": "8c:0289",
+      "before": "　　判定为杨格斯。",
+      "after": "　　判定为{{term:internal:やんがす}}。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4864,
+      "id": "8c:0290",
+      "before": "　　杨格斯，确认。",
+      "after": "　　{{term:internal:やんがす}}，确认。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4872,
+      "id": "8c:0293",
+      "before": "　　杨格斯，胖了１公斤。",
+      "after": "　　{{term:internal:やんがす}}，胖了１公斤。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4882,
+      "id": "8c:0297",
+      "before": "「杨格斯先生，感觉",
+      "after": "「{{term:internal:やんがす}}先生，感觉",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4886,
+      "id": "8c:0298",
+      "before": "　　杨格斯先生杨格斯先生，",
+      "after": "　　{{term:internal:やんがす}}先生{{term:internal:やんがす}}先生，",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4890,
+      "id": "8c:0300",
+      "before": "「发现杨格斯先生。",
+      "after": "「发现{{term:internal:やんがす}}先生。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6527,
+      "id": "8c:0914",
+      "before": "「姆嘎！杨格斯！",
+      "after": "「姆嘎！{{term:internal:やんがす}}！",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6538,
+      "id": "8c:0918",
+      "before": "　　有杨格斯在，幸福。",
+      "after": "　　有{{term:internal:やんがす}}在，幸福。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7517,
+      "id": "8c:1265",
+      "before": "「发现杨格斯。",
+      "after": "「发现{{term:internal:やんがす}}。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7527,
+      "id": "8c:1269",
+      "before": "　　确认杨格斯存活。",
+      "after": "　　确认{{term:internal:やんがす}}存活。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7529,
+      "id": "8c:1270",
+      "before": "「哔哔！将杨格斯",
+      "after": "「哔哔！将{{term:internal:やんがす}}",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7537,
+      "id": "8c:1273",
+      "before": "　　代号杨格斯的说。",
+      "after": "　　代号{{term:internal:やんがす}}的说。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7539,
+      "id": "8c:1274",
+      "before": "　　正在等待杨格斯主人的",
+      "after": "　　正在等待{{term:internal:やんがす}}主人的",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13225,
+      "id": "8c:3441",
+      "before": "　　发现杨格斯！",
+      "after": "　　发现{{term:internal:やんがす}}！",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13226,
+      "id": "8c:3441",
+      "before": "　　发现杨格斯！！",
+      "after": "　　发现{{term:internal:やんがす}}！！",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13227,
+      "id": "8c:3442",
+      "before": "「杨格斯，主人！",
+      "after": "「{{term:internal:やんがす}}，主人！",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13245,
+      "id": "8c:3449",
+      "before": "　　你是……杨格斯，对吧。",
+      "after": "　　你是……{{term:internal:やんがす}}，对吧。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13496,
+      "id": "8c:3554",
+      "before": "　　好温暖……杨格斯。",
+      "after": "　　好温暖……{{term:internal:やんがす}}。",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13524,
+      "id": "8c:3565",
+      "before": "「杨格斯",
+      "after": "「{{term:internal:やんがす}}",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13530,
+      "id": "8c:3567",
+      "before": "「杨格斯，开心吗？",
+      "after": "「{{term:internal:やんがす}}，开心吗？",
+      "reason": "やんがす为ヤンガス的平假名写法，指同一角色。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 628,
+      "id": "83:0071",
+      "before": "　　莫力就坐不住了，",
+      "after": "　　{{term:atlas:モリー}}就坐不住了，",
+      "reason": "中文明确指莫力，原文由上下文省略主语。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 635,
+      "id": "83:0074",
+      "before": "　　莫力就坐不住了，",
+      "after": "　　{{term:atlas:モリー}}就坐不住了，",
+      "reason": "中文明确指莫力，原文由上下文省略主语。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13518,
+      "id": "8c:3562",
+      "before": "　　看着杨格斯哦……呵呵。",
+      "after": "　　看着{{term:atlas:ヤンガス}}哦……呵呵。",
+      "reason": "中文明确指杨格斯，日文由上下文省略对象。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1674,
+      "id": "82:0041",
+      "before": "{{term:atlas:ヤンガス}}告诉歌尔达，特鲁尼克受了伤，",
+      "after": "{{term:atlas:ヤンガス}}告诉{{term:atlas:ゲルダ}}，特鲁尼克受了伤，",
+      "reason": "中文明确写出告知对象歌尔达；不改变现译判断。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1362,
+      "id": "83:0322",
+      "before": "歌尔达交给{{term:atlas:ヤンガス}}▼",
+      "after": "{{term:atlas:ゲルダ}}交给{{term:atlas:ヤンガス}}▼",
+      "reason": "中文明确写出歌尔达；保留动态道具标记。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1855,
+      "id": "82:0119",
+      "before": "{{term:atlas:ヤンガス}}从犍陀多得到了≫",
+      "after": "{{term:atlas:ヤンガス}}从{{term:atlas:カンダタ}}得到了≫",
+      "reason": "中文明确写出授予者犍陀多；保留原有动态名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4335,
+      "id": "83:1441",
+      "before": "　　犍陀多遗迹·{{term:internal:昼の間}}波。",
+      "after": "　　{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}波。",
+      "reason": "地名中包含犍陀多，后部昼之间保持独立术语。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7014,
+      "id": "8c:1086",
+      "before": "「以史莱姆王或",
+      "after": "「以{{term:atlas:キングスライム}}或",
+      "reason": "キング为史莱姆王的简称，配方对白指该怪物。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7015,
+      "id": "8c:1086",
+      "before": "　　史莱姆帝王为血统，再配上带翅膀的",
+      "after": "　　{{term:atlas:スライムエンペラー}}为血统，再配上带翅膀的",
+      "reason": "エンペラー为史莱姆帝王的简称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7016,
+      "id": "8c:1086",
+      "before": "　　{{term:internal:魔物}}，就能培育出贝霍伊米史莱姆。",
+      "after": "　　{{term:internal:魔物}}，就能培育出{{term:atlas:ベホイミスライム}}。",
+      "reason": "べホイミ为贝霍伊米史莱姆的简称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7152,
+      "id": "8c:1134",
+      "before": "「用{{term:atlas:マーマン}}配上霍伊米史莱姆",
+      "after": "「用{{term:atlas:マーマン}}配上{{term:atlas:ホイミスライム}}",
+      "reason": "ホイミ为配方中的霍伊米史莱姆简称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8259,
+      "id": "8c:1576",
+      "before": "「我乃金属史莱姆女王",
+      "after": "「我乃{{term:internal:メタルクィーン}}",
+      "reason": "原文メタルクィーン，现译为项目暂定名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8326,
+      "id": "8c:1598",
+      "before": "「想要金属史莱姆王的话，",
+      "after": "「想要{{term:atlas:メタルキング}}的话，",
+      "reason": "メタルなキング为金属史莱姆王的描述性简称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 14302,
+      "id": "8c:4002",
+      "before": "　　配上史莱姆或{{term:atlas:スライムベス}}，",
+      "after": "　　配上{{term:atlas:スライム}}或{{term:atlas:スライムベス}}，",
+      "reason": "原文明确スライム；其他同句魔物独立绑定。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 14340,
+      "id": "8c:4014",
+      "before": "　　配上史莱姆或{{term:atlas:スライムベス}}，",
+      "after": "　　配上{{term:atlas:スライム}}或{{term:atlas:スライムベス}}，",
+      "reason": "原文明确スライム；其他同句魔物独立绑定。"
+    }
+  ]
+}

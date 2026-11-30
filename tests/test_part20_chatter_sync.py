@@ -5,6 +5,7 @@ import re
 import unittest
 from collections import defaultdict
 from pathlib import Path
+from term_test_helpers import historic
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -13,9 +14,9 @@ class ChatterGeneratorSyncTest(unittest.TestCase):
     def test_literal_translations_match_build_input(self):
         records = defaultdict(dict)
         draft = json.loads((ROOT / 'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
-        for entry in draft:
+        for index, entry in enumerate(draft):
             if 'span' in entry:
-                records[entry['id']][entry['span']] = entry['translation']
+                records[entry['id']][entry['span']] = historic(ROOT / 'translation/battle_messages_draft.json', index, entry)
         paths = sorted((ROOT / 'tools').glob('build_part20_chatter_b[1-8].py'))
         self.assertEqual(len(paths), 8)
         paths.extend([ROOT / 'tools/build_battle_messages_draft.py',
@@ -51,9 +52,9 @@ class SceneGeneratorSyncTest(unittest.TestCase):
             if not draft_path.exists():
                 continue
             records = defaultdict(dict)
-            for entry in json.loads(draft_path.read_text(encoding='utf-8')):
+            for index, entry in enumerate(json.loads(draft_path.read_text(encoding='utf-8'))):
                 if 'span' in entry:
-                    records[entry['id']][entry['span']] = entry['translation']
+                    records[entry['id']][entry['span']] = historic(draft_path, index, entry)
             for node in ast.walk(ast.parse(path.read_bytes())):
                 if not isinstance(node, ast.Call) or not isinstance(node.func, ast.Name) or node.func.id != 't' or not node.args:
                     continue
@@ -89,9 +90,9 @@ class ElderGeneratorSyncTest(unittest.TestCase):
                 records = defaultdict(dict)
                 draft = ROOT / 'translation/shared_scenes' / f'slot-{slot}.json'
                 if draft.exists():
-                    for entry in json.loads(draft.read_text(encoding='utf-8')):
+                    for index, entry in enumerate(json.loads(draft.read_text(encoding='utf-8'))):
                         if 'span' in entry:
-                            records[entry['id']][entry['span']] = entry['translation']
+                            records[entry['id']][entry['span']] = historic(draft, index, entry)
                 cache[slot] = records
             expected = cache[slot].get(f'{group}:{index}')
             if expected is None:

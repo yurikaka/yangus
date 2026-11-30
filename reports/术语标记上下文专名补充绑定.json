@@ -1,0 +1,293 @@
+{
+  "scope": "按语境核对的简称、表记变体和省略对象；不改原译。",
+  "changes": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2352,
+      "id": "82:0335",
+      "before": "＊「{{term:internal:カンダタ様}}将三件圣宝中的一件托付给我，",
+      "after": "＊「{{term:internal:カンダタ様}}将三件{{term:internal:聖なる宝}}中的一件托付给我，",
+      "reason": "同一记录后句明确三件聖なる宝。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2356,
+      "id": "82:0337",
+      "before": "＊「{{term:internal:カンダタ様}}将三件圣宝中的一件托付给我，",
+      "after": "＊「{{term:internal:カンダタ様}}将三件{{term:internal:聖なる宝}}中的一件托付给我，",
+      "reason": "同一记录后句明确三件聖なる宝。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4898,
+      "id": "8c:0302",
+      "before": "　　机械鸟生出来的哦——。",
+      "after": "　　{{term:atlas:メタッピー}}生出来的哦——。",
+      "reason": "同一配方的キカイノトリ按现有中文怪物名称绑定。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6913,
+      "id": "8c:1050",
+      "before": "「蓝龙和蓝龙的",
+      "after": "「{{term:atlas:キースドラゴン}}和{{term:atlas:キースドラゴン}}的",
+      "reason": "キース为该配方中蓝龙的简称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6915,
+      "id": "8c:1050",
+      "before": "　　会变成红龙的哦！",
+      "after": "　　会变成{{term:atlas:ダースドラゴン}}的哦！",
+      "reason": "ダース为该配方中红龙的简称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7954,
+      "id": "8c:1472",
+      "before": "「我是魔王之影。",
+      "after": "「我是{{term:atlas:まおうのかげ}}。",
+      "reason": "魔王のカゲ为该怪物名的汉字与片假名写法。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9168,
+      "id": "8c:1890",
+      "before": "「以人鱼王为{{term:internal:血統}}，",
+      "after": "「以{{term:atlas:キングマーマン}}为{{term:internal:血統}}，",
+      "reason": "マーマンの王様为人鱼王的描述性简称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10212,
+      "id": "8c:2268",
+      "before": "　　叫我妖怪蘑菇，",
+      "after": "　　叫我{{term:atlas:おばけキノコ}}，",
+      "reason": "同一记录以おばけ称呼该蘑菇，现译使用妖怪蘑菇。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10108,
+      "id": "8c:2230",
+      "before": "　　水晶楼梯哦。",
+      "after": "　　{{term:internal:クリスタルの階段}}哦。",
+      "reason": "同一提示说明水晶楼梯。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11431,
+      "id": "8c:2790",
+      "before": "　　擅长找到木楼梯。",
+      "after": "　　擅长找到{{term:internal:木の階段}}。",
+      "reason": "木でできた階段为木楼梯。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12327,
+      "id": "8c:3110",
+      "before": "　　木楼梯哦～。",
+      "after": "　　{{term:internal:木の階段}}哦～。",
+      "reason": "前一片段的木でできた階段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12473,
+      "id": "8c:3162",
+      "before": "　　有木楼梯、铁楼梯和{{term:internal:クリスタルの階段}}。",
+      "after": "　　有{{term:internal:木の階段}}、铁楼梯和{{term:internal:クリスタルの階段}}。",
+      "reason": "木と鉄とクリスタルの階段中的木楼梯。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12473,
+      "id": "8c:3162",
+      "before": "　　有{{term:internal:木の階段}}、铁楼梯和{{term:internal:クリスタルの階段}}。",
+      "after": "　　有{{term:internal:木の階段}}、{{term:internal:鉄の階段}}和{{term:internal:クリスタルの階段}}。",
+      "reason": "木と鉄とクリスタルの階段中的铁楼梯。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12567,
+      "id": "8c:3214",
+      "before": "　　潘多拉盒就会打开。",
+      "after": "　　{{term:atlas:パンドラボックス}}就会打开。",
+      "reason": "同一记录的パンドラの箱。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12693,
+      "id": "8c:3258",
+      "before": "「想找水晶楼梯的话，",
+      "after": "「想找{{term:internal:クリスタルの階段}}的话，",
+      "reason": "クリスタルでできた階段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12969,
+      "id": "8c:3353",
+      "before": "　　漂亮的条纹猫当伙伴，",
+      "after": "　　漂亮的{{term:atlas:しましまキャット}}当伙伴，",
+      "reason": "同一伙伴对白描述条纹猫。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12971,
+      "id": "8c:3354",
+      "before": "「喵格斯",
+      "after": "「{{term:internal:ニャンガス}}",
+      "reason": "原文ニャンガス为独立昵称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12980,
+      "id": "8c:3357",
+      "before": "　　改名叫喵格斯",
+      "after": "　　改名叫{{term:internal:ニャンガス}}",
+      "reason": "原文ニャンガス为独立昵称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13238,
+      "id": "8c:3446",
+      "before": "　　恶魔领主，配合。",
+      "after": "　　{{term:atlas:デビルロード}}，配合。",
+      "reason": "でびるろーど为デビルロード的假名写法。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13239,
+      "id": "8c:3446",
+      "before": "　　明星奇美拉，诞生！",
+      "after": "　　{{term:atlas:スターキメラ}}，诞生！",
+      "reason": "すたーきめら为スターキメラ的假名写法。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13248,
+      "id": "8c:3450",
+      "before": "　　配上恶魔领主，",
+      "after": "　　配上{{term:atlas:デビルロード}}，",
+      "reason": "でびるろーど为デビルロード的假名写法。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13249,
+      "id": "8c:3450",
+      "before": "　　即可生出明星奇美拉。",
+      "after": "　　即可生出{{term:atlas:スターキメラ}}。",
+      "reason": "同一配方中的すたーきめら。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13508,
+      "id": "8c:3558",
+      "before": "　　水晶楼梯……。",
+      "after": "　　{{term:internal:クリスタルの階段}}……。",
+      "reason": "前一片段指水晶楼梯。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13527,
+      "id": "8c:3566",
+      "before": "「想找到水晶楼梯，",
+      "after": "「想找到{{term:internal:クリスタルの階段}}，",
+      "reason": "くりすたるノカイダン指水晶楼梯。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 980,
+      "id": "83:0192",
+      "before": "　　跑过去了，你和波比",
+      "after": "　　跑过去了，你和{{term:internal:ポッピ}}",
+      "reason": "同一记录前句明确波比。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3444,
+      "id": "83:1133",
+      "before": "麦基的儿子给了{{term:atlas:ヤンガス}}",
+      "after": "{{term:internal:マギー}}的儿子给了{{term:atlas:ヤンガス}}",
+      "reason": "现译明确指麦基的儿子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3453,
+      "id": "83:1136",
+      "before": "麦基的儿子给了{{term:atlas:ヤンガス}}",
+      "after": "{{term:internal:マギー}}的儿子给了{{term:atlas:ヤンガス}}",
+      "reason": "现译明确指麦基的儿子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3760,
+      "id": "83:1227",
+      "before": "通往幻雪迷宫",
+      "after": "通往{{term:internal:まぼろし雪の迷宮}}",
+      "reason": "当前记录指向相邻剧情中的幻雪迷宫。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3772,
+      "id": "83:1230",
+      "before": "通往幻雪迷宫",
+      "after": "通往{{term:internal:まぼろし雪の迷宮}}",
+      "reason": "当前记录指向相邻剧情中的幻雪迷宫。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3835,
+      "id": "83:1254",
+      "before": "特鲁尼克「这样啊……既然麦基",
+      "after": "特鲁尼克「这样啊……既然{{term:internal:マギー}}",
+      "reason": "現译以人物名指代魔法屋老板。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4049,
+      "id": "83:1336",
+      "before": "＊「勇者大人！听说村长和麦基女士",
+      "after": "＊「勇者大人！听说村长和{{term:internal:マギー}}女士",
+      "reason": "现译以人物名指代魔法屋老板。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4055,
+      "id": "83:1338",
+      "before": "＊「勇者大人！听说村长和麦基女士",
+      "after": "＊「勇者大人！听说村长和{{term:internal:マギー}}女士",
+      "reason": "现译以人物名指代魔法屋老板。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4078,
+      "id": "83:1345",
+      "before": "＊「勇者大人！听说村长和麦基女士",
+      "after": "＊「勇者大人！听说村长和{{term:internal:マギー}}女士",
+      "reason": "现译以人物名指代魔法屋老板。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4084,
+      "id": "83:1347",
+      "before": "＊「勇者大人！听说村长和麦基女士",
+      "after": "＊「勇者大人！听说村长和{{term:internal:マギー}}女士",
+      "reason": "现译以人物名指代魔法屋老板。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 369,
+      "id": "f0:0059",
+      "before": "已交出的小徽章数",
+      "after": "已交出的{{term:internal:ちいさなメダル}}数",
+      "reason": "已交出的小徽章数为已知界面对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 618,
+      "id": "7c:0001",
+      "before": "把你收集的小徽章兑换成",
+      "after": "把你收集的{{term:internal:ちいさなメダル}}兑换成",
+      "reason": "现译指同一徽章兑换机制。"
+    }
+  ]
+}

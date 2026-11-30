@@ -1,0 +1,13 @@
+{
+  "baseline": "build/yangus-r327-test.iso",
+  "output": "build/yangus-terms-v4.iso",
+  "baseline_sha256": "bcbe3816f7baa93f51d54352ad0b01bab9bd3aac8dab919c6cf3c5d43c98151d",
+  "output_sha256": "bcbe3816f7baa93f51d54352ad0b01bab9bd3aac8dab919c6cf3c5d43c98151d",
+  "bytewise_cmp_equal": true,
+  "verified_text_input_count": 69,
+  "verified_subtitle_scripts": 30,
+  "atlas_sha256": "4e46c5d640ccb17e193a8412aaeaa9f318627a3895a66a3ae8152f6ed7a24807",
+  "internal_sha256": "07066d90c2c86d5cd5bbca44ee83516b89a1e2aeb0f4b59df4d2f15f0da59ec4",
+  "known_glossary_conflicts": 0,
+  "limitations": "证明当前术语库下ISO逐字节一致及构建日志输入哈希一致；不证明未来更改术语的语义、版面或全部文本中没有未识别名称。"
+}

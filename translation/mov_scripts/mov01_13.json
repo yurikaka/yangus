@@ -3,7 +3,7 @@
     "start_frame": 83,
     "duration": 126,
     "source": "とつぜん　不思議の壷のクチから\t何かが　とびだしました",
-    "translation": "突然　从不可思议的壶口\t有什么东西飞了出来"
+    "translation": "突然　从{{term:internal:不思議の壷}}口\t有什么东西飞了出来"
   },
   {
     "start_frame": 209,
@@ -21,7 +21,7 @@
     "start_frame": 432,
     "duration": 104,
     "source": "「って　ヤンパー様！\tヤンガスですよっ　ヤンガスがっ!」",
-    "translation": "「啊　杨帕大人！\t是杨格斯　杨格斯回来了！」"
+    "translation": "「啊　{{term:internal:ヤンパー}}大人！\t是{{term:atlas:ヤンガス}}　{{term:atlas:ヤンガス}}回来了！」"
   },
   {
     "start_frame": 551,
@@ -33,13 +33,13 @@
     "start_frame": 581,
     "duration": 91,
     "source": "壷からあらわれたのは\tヤンガスたちでした",
-    "translation": "从壶里出来的\t正是杨格斯一行"
+    "translation": "从壶里出来的\t正是{{term:internal:ヤンガスたち|1}}"
   },
   {
     "start_frame": 704,
     "duration": 122,
     "source": "ヤンガスは　ことのしだいを\tヤンパーたちに話しました",
-    "translation": "杨格斯把事情的来龙去脉\t讲给了杨帕他们听"
+    "translation": "{{term:atlas:ヤンガス}}把事情的来龙去脉\t讲给了{{term:internal:ヤンパー}}他们听"
   },
   {
     "start_frame": 844,
@@ -81,7 +81,7 @@
     "start_frame": 1673,
     "duration": 23,
     "source": "「ヤンガス･･･」",
-    "translation": "「杨格斯……」"
+    "translation": "「{{term:atlas:ヤンガス}}……」"
   },
   {
     "start_frame": 1709,
@@ -99,7 +99,7 @@
     "start_frame": 1935,
     "duration": 82,
     "source": "ゲルダは　一刻もはやく　薬を持って",
-    "translation": "歌尔达必须　尽快带着药"
+    "translation": "{{term:atlas:ゲルダ}}必须　尽快带着药"
   },
   {
     "start_frame": 2017,
@@ -117,19 +117,19 @@
     "start_frame": 2307,
     "duration": 65,
     "source": "「ここで　お別れだ　ヤンガス」",
-    "translation": "「就在这里告别了　杨格斯」"
+    "translation": "「就在这里告别了　{{term:atlas:ヤンガス}}」"
   },
   {
     "start_frame": 2395,
     "duration": 129,
     "source": "トルネコは　ヤンガスの顔を\tじっとみつめて言いました",
-    "translation": "特鲁尼克　注视着杨格斯的脸\t说道"
+    "translation": "特鲁尼克　注视着{{term:atlas:ヤンガス}}的脸\t说道"
   },
   {
     "start_frame": 2569,
     "duration": 73,
     "source": "「不思議の壷での　できごとは」",
-    "translation": "「在不可思议的壶里经历的事」"
+    "translation": "「在{{term:internal:不思議の壷}}里经历的事」"
   },
   {
     "start_frame": 2643,
@@ -165,7 +165,7 @@
     "start_frame": 3222,
     "duration": 65,
     "source": "「また　会えるといいね　ヤンガス」",
-    "translation": "「希望还能　再见到你　杨格斯」"
+    "translation": "「希望还能　再见到你　{{term:atlas:ヤンガス}}」"
   },
   {
     "start_frame": 3328,
@@ -177,7 +177,7 @@
     "start_frame": 3364,
     "duration": 106,
     "source": "ふたりは盗賊団のアジトを　去っていきました",
-    "translation": "两人　离开了盗贼团的据点"
+    "translation": "两人　离开了{{term:internal:盗賊団}}的据点"
   },
   {
     "start_frame": 3675,
@@ -189,7 +189,7 @@
     "start_frame": 3767,
     "duration": 95,
     "source": "盗賊のひとりは　ゲルダが気になるようす",
-    "translation": "一个盗贼　似乎对歌尔达很在意"
+    "translation": "一个盗贼　似乎对{{term:atlas:ゲルダ}}很在意"
   },
   {
     "start_frame": 3896,
@@ -207,13 +207,13 @@
     "start_frame": 4055,
     "duration": 94,
     "source": "もうひとりは　不思議な壷に注目です",
-    "translation": "另一个　则盯上了不可思议的壶"
+    "translation": "另一个　则盯上了{{term:internal:不思議の壷}}"
   },
   {
     "start_frame": 4200,
     "duration": 84,
     "source": "「大盗賊カンダタの残した　お宝……」",
-    "translation": "「大盗贼犍陀多　留下的宝贝……」"
+    "translation": "「{{term:internal:大盗賊}}{{term:atlas:カンダタ}}　留下的宝贝……」"
   },
   {
     "start_frame": 4286,
@@ -225,7 +225,7 @@
     "start_frame": 4430,
     "duration": 38,
     "source": "「……ヤンガス」",
-    "translation": "「……杨格斯」"
+    "translation": "「……{{term:atlas:ヤンガス}}」"
   },
   {
     "start_frame": 4482,
@@ -243,19 +243,19 @@
     "start_frame": 4743,
     "duration": 65,
     "source": "それを聞いたヤンガスは　うれしくなって",
-    "translation": "听到这话　杨格斯高兴起来"
+    "translation": "听到这话　{{term:atlas:ヤンガス}}高兴起来"
   },
   {
     "start_frame": 4842,
     "duration": 140,
     "source": "さらに　不思議の壷での\tできごとを　話していきます",
-    "translation": "继续讲着　在不可思议的壶里的\t种种经历"
+    "translation": "继续讲着　在{{term:internal:不思議の壷}}里的\t种种经历"
   },
   {
     "start_frame": 5131,
     "duration": 95,
     "source": "ヤンガスの話は　つきることなく",
-    "translation": "杨格斯的故事　讲也讲不完"
+    "translation": "{{term:atlas:ヤンガス}}的故事　讲也讲不完"
   },
   {
     "start_frame": 5239,

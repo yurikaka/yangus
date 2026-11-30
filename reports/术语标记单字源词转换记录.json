@@ -1,0 +1,2151 @@
+{
+  "method": "按同一资源记录，限定日文名称与中文译名出现次数相同且仅剩一次未引用；仅替换单个文本片段内唯一、非标记的中文字面，重叠候选跳过；展开前后必须一致。",
+  "limitations": "不处理含歧义或多次重复的候选；跨资源同文不自动传播。",
+  "skipped": {
+    "候选中文范围重叠": 0
+  },
+  "entries": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1979,
+      "id": "82:0169",
+      "before": "我其实是刻『铭文』的专家波！",
+      "after": "我其实是刻『{{term:internal:銘}}』的专家波！",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2001,
+      "id": "82:0178",
+      "before": "{{term:atlas:ゲルダ}}「话说回来，「铭文」到底是什么呢。",
+      "after": "{{term:atlas:ゲルダ}}「话说回来，「{{term:internal:銘}}」到底是什么呢。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6578,
+      "id": "8c:0932",
+      "before": "　　不一样的证明……看着吧！",
+      "after": "　　不一样的{{term:internal:証}}……看着吧！",
+      "bindings": [
+        {
+          "source": "証",
+          "translation": "证明",
+          "marker": "{{term:internal:証}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/mov_scripts/mov01_01.json",
+      "entry": 11,
+      "id": null,
+      "before": "「千万别弄碎了　快把铭文刻上～」",
+      "after": "「千万别弄碎了　快把{{term:internal:銘}}刻上～」",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 16,
+      "id": null,
+      "before": "「千万别弄碎了　快把铭文刻上～」",
+      "after": "「千万别弄碎了　快把{{term:internal:銘}}刻上～」",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/mov_scripts/mov01_09.json",
+      "entry": 6,
+      "id": null,
+      "before": "「想过去　就出示证明」",
+      "after": "「想过去　就出示{{term:internal:証}}」",
+      "bindings": [
+        {
+          "source": "証",
+          "translation": "证明",
+          "marker": "{{term:internal:証}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/mov_scripts/mov01_09.json",
+      "entry": 7,
+      "id": null,
+      "before": "「盗走了{{term:internal:盗めないモノ}}的证明……」",
+      "after": "「盗走了{{term:internal:盗めないモノ}}的{{term:internal:証}}……」",
+      "bindings": [
+        {
+          "source": "証",
+          "translation": "证明",
+          "marker": "{{term:internal:証}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/mov_scripts/mov01_09.json",
+      "entry": 9,
+      "id": null,
+      "before": "可说到证明",
+      "after": "可说到{{term:internal:証}}",
+      "bindings": [
+        {
+          "source": "証",
+          "translation": "证明",
+          "marker": "{{term:internal:証}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 372,
+      "id": "7b:0039",
+      "before": "刻了「铭文」的物品",
+      "after": "刻了「{{term:internal:銘}}」的物品",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 373,
+      "id": "7b:0040",
+      "before": "出售刻了「铭文」的物品",
+      "after": "出售刻了「{{term:internal:銘}}」的物品",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 634,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 638,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 641,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 759,
+      "id": "83:0084",
+      "before": "刻有铭文。",
+      "after": "刻有{{term:internal:銘}}。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 762,
+      "id": "83:0085",
+      "before": "装着刻有铭文的东西。",
+      "after": "装着刻有{{term:internal:銘}}的东西。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 765,
+      "id": "83:0086",
+      "before": "有刻着铭文的。",
+      "after": "有刻着{{term:internal:銘}}的。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 768,
+      "id": "83:0087",
+      "before": "刻有铭文。",
+      "after": "刻有{{term:internal:銘}}。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 856,
+      "id": "83:0130",
+      "before": "　　关于「铭文」的事波？",
+      "after": "　　关于「{{term:internal:銘}}」的事波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 858,
+      "id": "83:0131",
+      "before": "　　靠「铭文」的力量复活了波。",
+      "after": "　　靠「{{term:internal:銘}}」的力量复活了波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 860,
+      "id": "83:0132",
+      "before": "{{term:internal:ランス}}「那么，要刻「铭文」波？",
+      "after": "{{term:internal:ランス}}「那么，要刻「{{term:internal:銘}}」波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 869,
+      "id": "83:0138",
+      "before": "{{term:internal:ランス}}「给这些装备刻铭文，",
+      "after": "{{term:internal:ランス}}「给这些装备刻{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 875,
+      "id": "83:0139",
+      "before": "　　刻着铭文波。",
+      "after": "　　刻着{{term:internal:銘}}波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 878,
+      "id": "83:0140",
+      "before": "　　等「铭文」消失了请再来波。",
+      "after": "　　等「{{term:internal:銘}}」消失了请再来波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 882,
+      "id": "83:0142",
+      "before": "　　没带什么能刻「铭文」的东西波呢。",
+      "after": "　　没带什么能刻「{{term:internal:銘}}」的东西波呢。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 883,
+      "id": "83:0143",
+      "before": "{{term:internal:ランス}}「要给哪件装备品刻「铭文」波？",
+      "after": "{{term:internal:ランス}}「要给哪件装备品刻「{{term:internal:銘}}」波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 888,
+      "id": "83:0146",
+      "before": "　　刻铭文要花",
+      "after": "　　刻{{term:internal:銘}}要花",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 894,
+      "id": "83:0148",
+      "before": "　　那我就给您刻「铭文」波哟。",
+      "after": "　　那我就给您刻「{{term:internal:銘}}」波哟。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 896,
+      "id": "83:0150",
+      "before": "{{term:internal:ランス}}「「铭文」只有在冒险期间",
+      "after": "{{term:internal:ランス}}「「{{term:internal:銘}}」只有在冒险期间",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 899,
+      "id": "83:0151",
+      "before": "　　一个「铭文」也没刻波。",
+      "after": "　　一个「{{term:internal:銘}}」也没刻波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 900,
+      "id": "83:0152",
+      "before": "{{term:internal:ランス}}「好，确实刻好「铭文」了波哟！",
+      "after": "{{term:internal:ランス}}「好，确实刻好「{{term:internal:銘}}」了波哟！",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 905,
+      "id": "83:0155",
+      "before": "{{term:internal:ランス}}「来刻「铭文」吧，咔嚓咔嚓～！",
+      "after": "{{term:internal:ランス}}「来刻「{{term:internal:銘}}」吧，咔嚓咔嚓～！",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2959,
+      "id": "83:0959",
+      "before": "＊「说到底『铭文』是什么波？",
+      "after": "＊「说到底『{{term:internal:銘}}』是什么波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3068,
+      "id": "83:0998",
+      "before": "{{term:internal:ランス}}「只要给你的装备刻上『铭文』",
+      "after": "{{term:internal:ランス}}「只要给你的装备刻上『{{term:internal:銘}}』",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3075,
+      "id": "83:1000",
+      "before": "　　刻铭文波。",
+      "after": "　　刻{{term:internal:銘}}波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3157,
+      "id": "83:1029",
+      "before": "　　有我的『铭文』，人生就是玫瑰色。",
+      "after": "　　有我的『{{term:internal:銘}}』，人生就是玫瑰色。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3416,
+      "id": "83:1122",
+      "before": "　　刻铭文了波！",
+      "after": "　　刻{{term:internal:銘}}了波！",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4383,
+      "id": "83:1461",
+      "before": "　　想念我的铭文了波。",
+      "after": "　　想念我的{{term:internal:銘}}了波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 377,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 381,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 384,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 502,
+      "id": "83:0084",
+      "before": "刻有铭文。",
+      "after": "刻有{{term:internal:銘}}。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 505,
+      "id": "83:0085",
+      "before": "装着刻有铭文的东西。",
+      "after": "装着刻有{{term:internal:銘}}的东西。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 508,
+      "id": "83:0086",
+      "before": "有刻着铭文的。",
+      "after": "有刻着{{term:internal:銘}}的。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 511,
+      "id": "83:0087",
+      "before": "刻有铭文。",
+      "after": "刻有{{term:internal:銘}}。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 597,
+      "id": "83:0130",
+      "before": "　　关于「铭文」的事波？",
+      "after": "　　关于「{{term:internal:銘}}」的事波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 599,
+      "id": "83:0131",
+      "before": "　　靠「铭文」的力量复活了波。",
+      "after": "　　靠「{{term:internal:銘}}」的力量复活了波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 601,
+      "id": "83:0132",
+      "before": "{{term:internal:ランス}}「那么，要刻「铭文」波？",
+      "after": "{{term:internal:ランス}}「那么，要刻「{{term:internal:銘}}」波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 610,
+      "id": "83:0138",
+      "before": "{{term:internal:ランス}}「给这些装备刻铭文，",
+      "after": "{{term:internal:ランス}}「给这些装备刻{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 616,
+      "id": "83:0139",
+      "before": "　　刻着铭文波。",
+      "after": "　　刻着{{term:internal:銘}}波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 619,
+      "id": "83:0140",
+      "before": "　　等「铭文」消失了请再来波。",
+      "after": "　　等「{{term:internal:銘}}」消失了请再来波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 623,
+      "id": "83:0142",
+      "before": "　　没带什么能刻「铭文」的东西波呢。",
+      "after": "　　没带什么能刻「{{term:internal:銘}}」的东西波呢。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 624,
+      "id": "83:0143",
+      "before": "{{term:internal:ランス}}「要给哪件装备品刻「铭文」波？",
+      "after": "{{term:internal:ランス}}「要给哪件装备品刻「{{term:internal:銘}}」波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 629,
+      "id": "83:0146",
+      "before": "　　刻铭文要花",
+      "after": "　　刻{{term:internal:銘}}要花",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 635,
+      "id": "83:0148",
+      "before": "　　那我就给您刻「铭文」波哟。",
+      "after": "　　那我就给您刻「{{term:internal:銘}}」波哟。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 637,
+      "id": "83:0150",
+      "before": "{{term:internal:ランス}}「「铭文」只有在冒险期间",
+      "after": "{{term:internal:ランス}}「「{{term:internal:銘}}」只有在冒险期间",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 640,
+      "id": "83:0151",
+      "before": "　　一个「铭文」也没刻波。",
+      "after": "　　一个「{{term:internal:銘}}」也没刻波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 641,
+      "id": "83:0152",
+      "before": "{{term:internal:ランス}}「好，确实刻好「铭文」了波哟！",
+      "after": "{{term:internal:ランス}}「好，确实刻好「{{term:internal:銘}}」了波哟！",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 646,
+      "id": "83:0155",
+      "before": "{{term:internal:ランス}}「来刻「铭文」吧，咔嚓咔嚓～！",
+      "after": "{{term:internal:ランス}}「来刻「{{term:internal:銘}}」吧，咔嚓咔嚓～！",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 841,
+      "id": "7b:0039",
+      "before": "刻了「铭文」的物品",
+      "after": "刻了「{{term:internal:銘}}」的物品",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 842,
+      "id": "7b:0040",
+      "before": "出售刻了「铭文」的物品",
+      "after": "出售刻了「{{term:internal:銘}}」的物品",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 562,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 566,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 569,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 558,
+      "id": "83:0024",
+      "before": "　　刻着铭文呢",
+      "after": "　　刻着{{term:internal:銘}}呢",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 562,
+      "id": "83:0025",
+      "before": "　　装着刻了铭文的东西",
+      "after": "　　装着刻了{{term:internal:銘}}的东西",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 565,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的",
+      "after": "　　有刻着{{term:internal:銘}}的",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 619,
+      "id": "83:0054",
+      "before": "　　刻着铭文呢",
+      "after": "　　刻着{{term:internal:銘}}呢",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 623,
+      "id": "83:0055",
+      "before": "　　装着刻了铭文的东西",
+      "after": "　　装着刻了{{term:internal:銘}}的东西",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 626,
+      "id": "83:0056",
+      "before": "　　有刻着铭文的",
+      "after": "　　有刻着{{term:internal:銘}}的",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 1036,
+      "id": "7b:0006",
+      "before": "带铭文道具的合成",
+      "after": "带{{term:internal:銘}}道具的合成",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 377,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 381,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 384,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 502,
+      "id": "83:0084",
+      "before": "刻有铭文。",
+      "after": "刻有{{term:internal:銘}}。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 505,
+      "id": "83:0085",
+      "before": "装着刻有铭文的东西。",
+      "after": "装着刻有{{term:internal:銘}}的东西。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 508,
+      "id": "83:0086",
+      "before": "有刻着铭文的。",
+      "after": "有刻着{{term:internal:銘}}的。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 511,
+      "id": "83:0087",
+      "before": "刻有铭文。",
+      "after": "刻有{{term:internal:銘}}。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 597,
+      "id": "83:0130",
+      "before": "　　关于「铭文」的事波？",
+      "after": "　　关于「{{term:internal:銘}}」的事波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 599,
+      "id": "83:0131",
+      "before": "　　靠「铭文」的力量复活了波。",
+      "after": "　　靠「{{term:internal:銘}}」的力量复活了波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 601,
+      "id": "83:0132",
+      "before": "{{term:internal:ランス}}「那么，要刻「铭文」波？",
+      "after": "{{term:internal:ランス}}「那么，要刻「{{term:internal:銘}}」波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 610,
+      "id": "83:0138",
+      "before": "{{term:internal:ランス}}「给这些装备刻铭文，",
+      "after": "{{term:internal:ランス}}「给这些装备刻{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 616,
+      "id": "83:0139",
+      "before": "　　刻着铭文波。",
+      "after": "　　刻着{{term:internal:銘}}波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 619,
+      "id": "83:0140",
+      "before": "　　等「铭文」消失了请再来波。",
+      "after": "　　等「{{term:internal:銘}}」消失了请再来波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 623,
+      "id": "83:0142",
+      "before": "　　没带什么能刻「铭文」的东西波呢。",
+      "after": "　　没带什么能刻「{{term:internal:銘}}」的东西波呢。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 624,
+      "id": "83:0143",
+      "before": "{{term:internal:ランス}}「要给哪件装备品刻「铭文」波？",
+      "after": "{{term:internal:ランス}}「要给哪件装备品刻「{{term:internal:銘}}」波？",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 629,
+      "id": "83:0146",
+      "before": "　　刻铭文要花",
+      "after": "　　刻{{term:internal:銘}}要花",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 635,
+      "id": "83:0148",
+      "before": "　　那我就给您刻「铭文」波哟。",
+      "after": "　　那我就给您刻「{{term:internal:銘}}」波哟。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 637,
+      "id": "83:0150",
+      "before": "{{term:internal:ランス}}「「铭文」只有在冒险期间",
+      "after": "{{term:internal:ランス}}「「{{term:internal:銘}}」只有在冒险期间",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 640,
+      "id": "83:0151",
+      "before": "　　一个「铭文」也没刻波。",
+      "after": "　　一个「{{term:internal:銘}}」也没刻波。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 641,
+      "id": "83:0152",
+      "before": "{{term:internal:ランス}}「好，确实刻好「铭文」了波哟！",
+      "after": "{{term:internal:ランス}}「好，确实刻好「{{term:internal:銘}}」了波哟！",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 646,
+      "id": "83:0155",
+      "before": "{{term:internal:ランス}}「来刻「铭文」吧，咔嚓咔嚓～！",
+      "after": "{{term:internal:ランス}}「来刻「{{term:internal:銘}}」吧，咔嚓咔嚓～！",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 861,
+      "id": "7b:0039",
+      "before": "刻了「铭文」的物品",
+      "after": "刻了「{{term:internal:銘}}」的物品",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 862,
+      "id": "7b:0040",
+      "before": "出售刻了「铭文」的物品",
+      "after": "出售刻了「{{term:internal:銘}}」的物品",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 566,
+      "id": "83:0024",
+      "before": "　　好像刻着铭文波呢。",
+      "after": "　　好像刻着{{term:internal:銘}}波呢。",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 570,
+      "id": "83:0025",
+      "before": "　　混着刻了铭文的东西波",
+      "after": "　　混着刻了{{term:internal:銘}}的东西波",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 573,
+      "id": "83:0026",
+      "before": "　　好像有刻着铭文的波",
+      "after": "　　好像有刻着{{term:internal:銘}}的波",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有铭文，",
+      "after": "　　好像刻有{{term:internal:銘}}，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有铭文的东西，",
+      "after": "　　装着刻有{{term:internal:銘}}的东西，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着铭文的，",
+      "after": "　　有刻着{{term:internal:銘}}的，",
+      "bindings": [
+        {
+          "source": "銘",
+          "translation": "铭文",
+          "marker": "{{term:internal:銘}}"
+        }
+      ]
+    }
+  ]
+}

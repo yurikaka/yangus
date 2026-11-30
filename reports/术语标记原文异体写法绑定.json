@@ -1,0 +1,896 @@
+{
+  "scope": "明确核对的六种原文写法，引用对应规范术语。",
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 44,
+      "id": "f2:0044",
+      "source": "ぼくしゃめいぼ",
+      "before": "牧舍名册",
+      "after": "{{term:internal:ぼくしゃめいぼ}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 65,
+      "id": "f2:0066",
+      "source": "ぼくしゃ",
+      "before": "牧舍",
+      "after": "{{term:internal:ぼくしゃ}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 66,
+      "id": "f2:0067",
+      "source": "あんみんじょ",
+      "before": "安眠所",
+      "after": "{{term:internal:あんみんじょ}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 69,
+      "id": "f2:0070",
+      "source": "ぼくしゃ→あんみんじょ",
+      "before": "牧舍→安眠所",
+      "after": "{{term:internal:ぼくしゃ}}→{{term:internal:あんみんじょ}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 70,
+      "id": "f2:0071",
+      "source": "あんみんじょ→ぼくしゃ",
+      "before": "安眠所→牧舍",
+      "after": "{{term:internal:あんみんじょ}}→{{term:internal:ぼくしゃ}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 104,
+      "id": "f2:0106",
+      "source": "あんみんじょかくちょう",
+      "before": "扩建安眠所",
+      "after": "扩建{{term:internal:あんみんじょ}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 127,
+      "id": "f2:0138",
+      "source": "ぼくしゃのようす",
+      "before": "牧舍状态",
+      "after": "{{term:internal:ぼくしゃ}}状态",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 256,
+      "id": "f0:0012",
+      "source": "ぼくしゃ",
+      "before": "牧舍",
+      "after": "{{term:internal:ぼくしゃ}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 257,
+      "id": "f0:0012",
+      "source": "あんみんじょ",
+      "before": "安眠所",
+      "after": "{{term:internal:あんみんじょ}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1872,
+      "id": "80:0180",
+      "source": "笑いぶくろ",
+      "before": "笑面口袋",
+      "after": "{{term:internal:笑いぶくろ}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4873,
+      "id": "8c:0294",
+      "source": "「ごーるどまんト",
+      "before": "「黄金人与",
+      "after": "「{{term:internal:ごーるどまん}}与",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4897,
+      "id": "8c:0302",
+      "source": "　　ごーるどまんニ　キカイノトリヲ",
+      "before": "　　是黄金人配上",
+      "after": "　　是{{term:internal:ごーるどまん}}配上",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5030,
+      "id": "8c:0354",
+      "source": "「笑いぶくろは",
+      "before": "「笑面口袋好像",
+      "after": "「{{term:internal:笑いぶくろ}}好像",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5060,
+      "id": "8c:0366",
+      "source": "「笑いぶくろを",
+      "before": "「想抓笑面口袋的话，",
+      "after": "「想抓{{term:internal:笑いぶくろ}}的话，",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13363,
+      "id": "8c:3490",
+      "source": "　　笑いぶくろを　配合してみなって。",
+      "before": "　　配上笑面口袋试试。",
+      "after": "　　配上{{term:internal:笑いぶくろ}}试试。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13383,
+      "id": "8c:3498",
+      "source": "　　笑いぶくろを配合してみてください。",
+      "before": "　　试着配上笑面口袋，",
+      "after": "　　试着配上{{term:internal:笑いぶくろ}}，",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 364,
+      "id": "7b:0031",
+      "source": "「あんみんじょかくちょう」",
+      "before": "「扩建安眠所」",
+      "after": "「扩建{{term:internal:あんみんじょ}}」",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 786,
+      "id": "83:0100",
+      "source": "カーぺー「……と　いうわけで　オラの店について",
+      "before": "卡培「……就是这样，要不要我",
+      "after": "{{term:internal:カーぺー}}「……就是这样，要不要我",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 788,
+      "id": "83:0101",
+      "source": "カーぺー「うーん……それにはお金が",
+      "before": "卡培「嗯……钱好像不够",
+      "after": "{{term:internal:カーぺー}}「嗯……钱好像不够",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 791,
+      "id": "83:0102",
+      "source": "カーぺー「さて　大工のオラに　どんな用ポか？",
+      "before": "卡培「那么，找我这个{{term:internal:大工}}有什么事波？",
+      "after": "{{term:internal:カーぺー}}「那么，找我这个{{term:internal:大工}}有什么事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 793,
+      "id": "83:0103",
+      "source": "カーぺー「また聞きたくなったら",
+      "before": "卡培「想再听的话",
+      "after": "{{term:internal:カーぺー}}「想再听的话",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 795,
+      "id": "83:0104",
+      "source": "カーぺー「また用があったら　いつでも",
+      "before": "卡培「再有事的话",
+      "after": "{{term:internal:カーぺー}}「再有事的话",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 797,
+      "id": "83:0105",
+      "source": "カーぺー「そうそう　安眠所の拡張について",
+      "before": "卡培「对了对了，要不要详细听听",
+      "after": "{{term:internal:カーぺー}}「对了对了，要不要详细听听",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 799,
+      "id": "83:0106",
+      "source": "カーぺー「さて　オラに用事があるのポか？",
+      "before": "卡培「那么，找我有事波？",
+      "after": "{{term:internal:カーぺー}}「那么，找我有事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 800,
+      "id": "83:0107",
+      "source": "カーぺー「だども　さっき　たのまれた",
+      "before": "卡培「可是刚才你托我",
+      "after": "{{term:internal:カーぺー}}「可是刚才你托我",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 803,
+      "id": "83:0108",
+      "source": "カーぺー「んじゃ　そっちが冒険に行っている間に",
+      "before": "卡培「那好，趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「那好，趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 806,
+      "id": "83:0109",
+      "source": "カーぺー「だども　さっき　たのまれた",
+      "before": "卡培「可是刚才你托我",
+      "after": "{{term:internal:カーぺー}}「可是刚才你托我",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 809,
+      "id": "83:0110",
+      "source": "カーぺー「んじゃ　そっちが冒険に行っている間に",
+      "before": "卡培「那好，趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「那好，趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 812,
+      "id": "83:0111",
+      "source": "カーぺー「んー　だども　倉庫も安眠所も",
+      "before": "卡培「嗯——可是仓库和{{term:internal:安眠所}}",
+      "after": "{{term:internal:カーぺー}}「嗯——可是仓库和{{term:internal:安眠所}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 815,
+      "id": "83:0112",
+      "source": "カーぺー「オラも新しいシゴトを",
+      "before": "卡培「我是不是也得去",
+      "after": "{{term:internal:カーぺー}}「我是不是也得去",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 817,
+      "id": "83:0113",
+      "source": "カーぺー「倉庫を拡張するんだポな。",
+      "before": "卡培「要扩建仓库波。",
+      "after": "{{term:internal:カーぺー}}「要扩建仓库波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 821,
+      "id": "83:0114",
+      "source": "カーぺー「そうポか……。",
+      "before": "卡培「这样波……。",
+      "after": "{{term:internal:カーぺー}}「这样波……。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 824,
+      "id": "83:0115",
+      "source": "カーぺー「他にオラに用はあるポか？",
+      "before": "卡培「找我有别的事波？",
+      "after": "{{term:internal:カーぺー}}「找我有别的事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 825,
+      "id": "83:0116",
+      "source": "カーぺー「よし　じゃあ　そっちが冒険に",
+      "before": "卡培「好，那就趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「好，那就趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 828,
+      "id": "83:0117",
+      "source": "カーぺー「他にオラに用はあるポか？",
+      "before": "卡培「找我有别的事波？",
+      "after": "{{term:internal:カーぺー}}「找我有别的事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 829,
+      "id": "83:0118",
+      "source": "カーぺー「安眠所を拡張するんだポな。",
+      "before": "卡培「要扩建{{term:internal:安眠所}}波。",
+      "after": "{{term:internal:カーぺー}}「要扩建{{term:internal:安眠所}}波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 833,
+      "id": "83:0119",
+      "source": "カーぺー「そうポか……。",
+      "before": "卡培「这样波……。",
+      "after": "{{term:internal:カーぺー}}「这样波……。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 836,
+      "id": "83:0120",
+      "source": "カーぺー「お　今回で倉庫の拡張は終わりだポな。",
+      "before": "卡培「哦，这次仓库就扩建到头了波。",
+      "after": "{{term:internal:カーぺー}}「哦，这次仓库就扩建到头了波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 838,
+      "id": "83:0121",
+      "source": "カーぺー「お　今回で安眠所の拡張は",
+      "before": "卡培「哦，这次{{term:internal:安眠所}}就扩建",
+      "after": "{{term:internal:カーぺー}}「哦，这次{{term:internal:安眠所}}就扩建",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 841,
+      "id": "83:0122",
+      "source": "カーぺー「よし　じゃあ　そっちが冒険に",
+      "before": "卡培「好，那就趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「好，那就趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 844,
+      "id": "83:0123",
+      "source": "カーぺー「どの　せつめいを聞きたいんだポ？",
+      "before": "卡培「想听哪个说明波？",
+      "after": "{{term:internal:カーぺー}}「想听哪个说明波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 848,
+      "id": "83:0127",
+      "source": "カーぺー「んん？　倉庫は　もう十分大きいポよ。",
+      "before": "卡培「嗯？仓库已经够大了波。",
+      "after": "{{term:internal:カーぺー}}「嗯？仓库已经够大了波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 850,
+      "id": "83:0128",
+      "source": "カーぺー「んん？　安眠所は",
+      "before": "卡培「嗯？{{term:internal:安眠所}}已经",
+      "after": "{{term:internal:カーぺー}}「嗯？{{term:internal:安眠所}}已经",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1623,
+      "id": "83:0459",
+      "source": "カーぺー「なんだポ　なんだポ？",
+      "before": "卡培「怎么了波？怎么了波？",
+      "after": "{{term:internal:カーぺー}}「怎么了波？怎么了波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 434,
+      "id": "7b:0005",
+      "source": "「ぼくしゃめいぼ」",
+      "before": "「牧舍名册」",
+      "after": "「{{term:internal:ぼくしゃめいぼ}}」",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 527,
+      "id": "83:0100",
+      "source": "カーぺー「……と　いうわけで　オラの店について",
+      "before": "卡培「……就是这样，要不要我",
+      "after": "{{term:internal:カーぺー}}「……就是这样，要不要我",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 529,
+      "id": "83:0101",
+      "source": "カーぺー「うーん……それにはお金が",
+      "before": "卡培「嗯……钱好像不够",
+      "after": "{{term:internal:カーぺー}}「嗯……钱好像不够",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 532,
+      "id": "83:0102",
+      "source": "カーぺー「さて　大工のオラに　どんな用ポか？",
+      "before": "卡培「那么，找我这个{{term:internal:大工}}有什么事波？",
+      "after": "{{term:internal:カーぺー}}「那么，找我这个{{term:internal:大工}}有什么事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 534,
+      "id": "83:0103",
+      "source": "カーぺー「また聞きたくなったら",
+      "before": "卡培「想再听的话",
+      "after": "{{term:internal:カーぺー}}「想再听的话",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 536,
+      "id": "83:0104",
+      "source": "カーぺー「また用があったら　いつでも",
+      "before": "卡培「再有事的话",
+      "after": "{{term:internal:カーぺー}}「再有事的话",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 538,
+      "id": "83:0105",
+      "source": "カーぺー「そうそう　安眠所の拡張について",
+      "before": "卡培「对了对了，要不要详细听听",
+      "after": "{{term:internal:カーぺー}}「对了对了，要不要详细听听",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 540,
+      "id": "83:0106",
+      "source": "カーぺー「さて　オラに用事があるのポか？",
+      "before": "卡培「那么，找我有事波？",
+      "after": "{{term:internal:カーぺー}}「那么，找我有事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 541,
+      "id": "83:0107",
+      "source": "カーぺー「だども　さっき　たのまれた",
+      "before": "卡培「可是刚才你托我",
+      "after": "{{term:internal:カーぺー}}「可是刚才你托我",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 544,
+      "id": "83:0108",
+      "source": "カーぺー「んじゃ　そっちが冒険に行っている間に",
+      "before": "卡培「那好，趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「那好，趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 547,
+      "id": "83:0109",
+      "source": "カーぺー「だども　さっき　たのまれた",
+      "before": "卡培「可是刚才你托我",
+      "after": "{{term:internal:カーぺー}}「可是刚才你托我",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 550,
+      "id": "83:0110",
+      "source": "カーぺー「んじゃ　そっちが冒険に行っている間に",
+      "before": "卡培「那好，趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「那好，趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 553,
+      "id": "83:0111",
+      "source": "カーぺー「んー　だども　倉庫も安眠所も",
+      "before": "卡培「嗯——可是仓库和{{term:internal:安眠所}}",
+      "after": "{{term:internal:カーぺー}}「嗯——可是仓库和{{term:internal:安眠所}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 556,
+      "id": "83:0112",
+      "source": "カーぺー「オラも新しいシゴトを",
+      "before": "卡培「我是不是也得去",
+      "after": "{{term:internal:カーぺー}}「我是不是也得去",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 558,
+      "id": "83:0113",
+      "source": "カーぺー「倉庫を拡張するんだポな。",
+      "before": "卡培「要扩建仓库波。",
+      "after": "{{term:internal:カーぺー}}「要扩建仓库波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 562,
+      "id": "83:0114",
+      "source": "カーぺー「そうポか……。",
+      "before": "卡培「这样波……。",
+      "after": "{{term:internal:カーぺー}}「这样波……。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 565,
+      "id": "83:0115",
+      "source": "カーぺー「他にオラに用はあるポか？",
+      "before": "卡培「找我有别的事波？",
+      "after": "{{term:internal:カーぺー}}「找我有别的事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 566,
+      "id": "83:0116",
+      "source": "カーぺー「よし　じゃあ　そっちが冒険に",
+      "before": "卡培「好，那就趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「好，那就趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 569,
+      "id": "83:0117",
+      "source": "カーぺー「他にオラに用はあるポか？",
+      "before": "卡培「找我有别的事波？",
+      "after": "{{term:internal:カーぺー}}「找我有别的事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 570,
+      "id": "83:0118",
+      "source": "カーぺー「安眠所を拡張するんだポな。",
+      "before": "卡培「要扩建{{term:internal:安眠所}}波。",
+      "after": "{{term:internal:カーぺー}}「要扩建{{term:internal:安眠所}}波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 574,
+      "id": "83:0119",
+      "source": "カーぺー「そうポか……。",
+      "before": "卡培「这样波……。",
+      "after": "{{term:internal:カーぺー}}「这样波……。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 577,
+      "id": "83:0120",
+      "source": "カーぺー「お　今回で倉庫の拡張は終わりだポな。",
+      "before": "卡培「哦，这次仓库就扩建到头了波。",
+      "after": "{{term:internal:カーぺー}}「哦，这次仓库就扩建到头了波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 579,
+      "id": "83:0121",
+      "source": "カーぺー「お　今回で安眠所の拡張は",
+      "before": "卡培「哦，这次{{term:internal:安眠所}}就扩建",
+      "after": "{{term:internal:カーぺー}}「哦，这次{{term:internal:安眠所}}就扩建",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 582,
+      "id": "83:0122",
+      "source": "カーぺー「よし　じゃあ　そっちが冒険に",
+      "before": "卡培「好，那就趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「好，那就趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 585,
+      "id": "83:0123",
+      "source": "カーぺー「どの　せつめいを聞きたいんだポ？",
+      "before": "卡培「想听哪个说明波？",
+      "after": "{{term:internal:カーぺー}}「想听哪个说明波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 589,
+      "id": "83:0127",
+      "source": "カーぺー「んん？　倉庫は　もう十分大きいポよ。",
+      "before": "卡培「嗯？仓库已经够大了波。",
+      "after": "{{term:internal:カーぺー}}「嗯？仓库已经够大了波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 591,
+      "id": "83:0128",
+      "source": "カーぺー「んん？　安眠所は",
+      "before": "卡培「嗯？{{term:internal:安眠所}}已经",
+      "after": "{{term:internal:カーぺー}}「嗯？{{term:internal:安眠所}}已经",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 833,
+      "id": "7b:0031",
+      "source": "「あんみんじょかくちょう」",
+      "before": "「扩建安眠所」",
+      "after": "「扩建{{term:internal:あんみんじょ}}」",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 527,
+      "id": "83:0100",
+      "source": "カーぺー「……と　いうわけで　オラの店について",
+      "before": "卡培「……就是这样，要不要我",
+      "after": "{{term:internal:カーぺー}}「……就是这样，要不要我",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 529,
+      "id": "83:0101",
+      "source": "カーぺー「うーん……それにはお金が",
+      "before": "卡培「嗯……钱好像不够",
+      "after": "{{term:internal:カーぺー}}「嗯……钱好像不够",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 532,
+      "id": "83:0102",
+      "source": "カーぺー「さて　大工のオラに　どんな用ポか？",
+      "before": "卡培「那么，找我这个{{term:internal:大工}}有什么事波？",
+      "after": "{{term:internal:カーぺー}}「那么，找我这个{{term:internal:大工}}有什么事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 534,
+      "id": "83:0103",
+      "source": "カーぺー「また聞きたくなったら",
+      "before": "卡培「想再听的话",
+      "after": "{{term:internal:カーぺー}}「想再听的话",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 536,
+      "id": "83:0104",
+      "source": "カーぺー「また用があったら　いつでも",
+      "before": "卡培「再有事的话",
+      "after": "{{term:internal:カーぺー}}「再有事的话",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 538,
+      "id": "83:0105",
+      "source": "カーぺー「そうそう　安眠所の拡張について",
+      "before": "卡培「对了对了，要不要详细听听",
+      "after": "{{term:internal:カーぺー}}「对了对了，要不要详细听听",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 540,
+      "id": "83:0106",
+      "source": "カーぺー「さて　オラに用事があるのポか？",
+      "before": "卡培「那么，找我有事波？",
+      "after": "{{term:internal:カーぺー}}「那么，找我有事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 541,
+      "id": "83:0107",
+      "source": "カーぺー「だども　さっき　たのまれた",
+      "before": "卡培「可是刚才你托我",
+      "after": "{{term:internal:カーぺー}}「可是刚才你托我",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 544,
+      "id": "83:0108",
+      "source": "カーぺー「んじゃ　そっちが冒険に行っている間に",
+      "before": "卡培「那好，趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「那好，趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 547,
+      "id": "83:0109",
+      "source": "カーぺー「だども　さっき　たのまれた",
+      "before": "卡培「可是刚才你托我",
+      "after": "{{term:internal:カーぺー}}「可是刚才你托我",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 550,
+      "id": "83:0110",
+      "source": "カーぺー「んじゃ　そっちが冒険に行っている間に",
+      "before": "卡培「那好，趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「那好，趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 553,
+      "id": "83:0111",
+      "source": "カーぺー「んー　だども　倉庫も安眠所も",
+      "before": "卡培「嗯——可是仓库和{{term:internal:安眠所}}",
+      "after": "{{term:internal:カーぺー}}「嗯——可是仓库和{{term:internal:安眠所}}",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 556,
+      "id": "83:0112",
+      "source": "カーぺー「オラも新しいシゴトを",
+      "before": "卡培「我是不是也得去",
+      "after": "{{term:internal:カーぺー}}「我是不是也得去",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 558,
+      "id": "83:0113",
+      "source": "カーぺー「倉庫を拡張するんだポな。",
+      "before": "卡培「要扩建仓库波。",
+      "after": "{{term:internal:カーぺー}}「要扩建仓库波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 562,
+      "id": "83:0114",
+      "source": "カーぺー「そうポか……。",
+      "before": "卡培「这样波……。",
+      "after": "{{term:internal:カーぺー}}「这样波……。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 565,
+      "id": "83:0115",
+      "source": "カーぺー「他にオラに用はあるポか？",
+      "before": "卡培「找我有别的事波？",
+      "after": "{{term:internal:カーぺー}}「找我有别的事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 566,
+      "id": "83:0116",
+      "source": "カーぺー「よし　じゃあ　そっちが冒険に",
+      "before": "卡培「好，那就趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「好，那就趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 569,
+      "id": "83:0117",
+      "source": "カーぺー「他にオラに用はあるポか？",
+      "before": "卡培「找我有别的事波？",
+      "after": "{{term:internal:カーぺー}}「找我有别的事波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 570,
+      "id": "83:0118",
+      "source": "カーぺー「安眠所を拡張するんだポな。",
+      "before": "卡培「要扩建{{term:internal:安眠所}}波。",
+      "after": "{{term:internal:カーぺー}}「要扩建{{term:internal:安眠所}}波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 574,
+      "id": "83:0119",
+      "source": "カーぺー「そうポか……。",
+      "before": "卡培「这样波……。",
+      "after": "{{term:internal:カーぺー}}「这样波……。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 577,
+      "id": "83:0120",
+      "source": "カーぺー「お　今回で倉庫の拡張は終わりだポな。",
+      "before": "卡培「哦，这次仓库就扩建到头了波。",
+      "after": "{{term:internal:カーぺー}}「哦，这次仓库就扩建到头了波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 579,
+      "id": "83:0121",
+      "source": "カーぺー「お　今回で安眠所の拡張は",
+      "before": "卡培「哦，这次{{term:internal:安眠所}}就扩建",
+      "after": "{{term:internal:カーぺー}}「哦，这次{{term:internal:安眠所}}就扩建",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 582,
+      "id": "83:0122",
+      "source": "カーぺー「よし　じゃあ　そっちが冒険に",
+      "before": "卡培「好，那就趁你去冒险的时候",
+      "after": "{{term:internal:カーぺー}}「好，那就趁你去冒险的时候",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 585,
+      "id": "83:0123",
+      "source": "カーぺー「どの　せつめいを聞きたいんだポ？",
+      "before": "卡培「想听哪个说明波？",
+      "after": "{{term:internal:カーぺー}}「想听哪个说明波？",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 589,
+      "id": "83:0127",
+      "source": "カーぺー「んん？　倉庫は　もう十分大きいポよ。",
+      "before": "卡培「嗯？仓库已经够大了波。",
+      "after": "{{term:internal:カーぺー}}「嗯？仓库已经够大了波。",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 591,
+      "id": "83:0128",
+      "source": "カーぺー「んん？　安眠所は",
+      "before": "卡培「嗯？{{term:internal:安眠所}}已经",
+      "after": "{{term:internal:カーぺー}}「嗯？{{term:internal:安眠所}}已经",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 853,
+      "id": "7b:0031",
+      "source": "「あんみんじょかくちょう」",
+      "before": "「扩建安眠所」",
+      "after": "「扩建{{term:internal:あんみんじょ}}」",
+      "reason": "原文假名或混合字形与已确认术语为同一名称。"
+    }
+  ]
+}

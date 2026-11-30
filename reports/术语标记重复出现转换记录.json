@@ -1,0 +1,570 @@
+{
+  "method": "按同一资源记录，限定日文名称与中文译名出现次数相同且仅剩一次未引用；仅替换单个文本片段内唯一、非标记的中文字面，重叠候选跳过；展开前后必须一致。",
+  "limitations": "不处理含歧义或多次重复的候选；跨资源同文不自动传播。",
+  "skipped": {
+    "候选中文范围重叠": 0,
+    "无法唯一定位独立字面文本": 3
+  },
+  "entries": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2494,
+      "id": "82:0392",
+      "before": "转向魔物哦。",
+      "after": "转向{{term:internal:魔物}}哦。",
+      "bindings": [
+        {
+          "source": "魔物",
+          "translation": "魔物",
+          "marker": "{{term:internal:魔物}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2511,
+      "id": "82:0397",
+      "before": "转向魔物哦。",
+      "after": "转向{{term:internal:魔物}}哦。",
+      "bindings": [
+        {
+          "source": "魔物",
+          "translation": "魔物",
+          "marker": "{{term:internal:魔物}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9887,
+      "id": "8c:2138",
+      "before": "　　有的魔物能拥有",
+      "after": "　　有的{{term:internal:魔物}}能拥有",
+      "bindings": [
+        {
+          "source": "魔物",
+          "translation": "魔物",
+          "marker": "{{term:internal:魔物}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10015,
+      "id": "8c:2198",
+      "before": "　　配上兽系魔物，就能生出来哦。",
+      "after": "　　配上兽系{{term:internal:魔物}}，就能生出来哦。",
+      "bindings": [
+        {
+          "source": "魔物",
+          "translation": "魔物",
+          "marker": "{{term:internal:魔物}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3625,
+      "id": "eb:0008",
+      "before": "使斗志提升１个阶段。",
+      "after": "使{{term:internal:テンション}}提升１个阶段。",
+      "bindings": [
+        {
+          "source": "テンション",
+          "translation": "斗志",
+          "marker": "{{term:internal:テンション}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3640,
+      "id": "eb:0010",
+      "before": "可以借助不可思议的迷宫的力量，",
+      "after": "可以借助{{term:internal:不思議のダンジョン}}的力量，",
+      "bindings": [
+        {
+          "source": "不思議のダンジョン",
+          "translation": "不可思议的迷宫",
+          "marker": "{{term:internal:不思議のダンジョン}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3721,
+      "id": "eb:0020",
+      "before": "『大混乱状态』。",
+      "after": "『{{term:internal:大混乱状態}}』。",
+      "bindings": [
+        {
+          "source": "大混乱状態",
+          "translation": "大混乱状态",
+          "marker": "{{term:internal:大混乱状態}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3748,
+      "id": "eb:0023",
+      "before": "坐在杨格斯头上。",
+      "after": "坐在{{term:atlas:ヤンガス}}头上。",
+      "bindings": [
+        {
+          "source": "ヤンガス",
+          "translation": "杨格斯",
+          "marker": "{{term:atlas:ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3751,
+      "id": "eb:0023",
+      "before": "头顶的魔物也会接着攻击。",
+      "after": "头顶的{{term:internal:魔物}}也会接着攻击。",
+      "bindings": [
+        {
+          "source": "魔物",
+          "translation": "魔物",
+          "marker": "{{term:internal:魔物}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3801,
+      "id": "eb:0030",
+      "before": "通往秘密通道的楼梯，",
+      "after": "通往{{term:internal:秘密の通路}}的楼梯，",
+      "bindings": [
+        {
+          "source": "秘密の通路",
+          "translation": "秘密通道",
+          "marker": "{{term:internal:秘密の通路}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2329,
+      "id": "83:0735",
+      "before": "　　抓魔物的道具才行波？",
+      "after": "　　抓{{term:internal:魔物}}的道具才行波？",
+      "bindings": [
+        {
+          "source": "魔物",
+          "translation": "魔物",
+          "marker": "{{term:internal:魔物}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2335,
+      "id": "83:0737",
+      "before": "　　抓魔物的道具才行波？",
+      "after": "　　抓{{term:internal:魔物}}的道具才行波？",
+      "bindings": [
+        {
+          "source": "魔物",
+          "translation": "魔物",
+          "marker": "{{term:internal:魔物}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4180,
+      "id": "83:1383",
+      "before": "　　杨格斯一定能办到。",
+      "after": "　　{{term:atlas:ヤンガス}}一定能办到。",
+      "bindings": [
+        {
+          "source": "ヤンガス",
+          "translation": "杨格斯",
+          "marker": "{{term:atlas:ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 461,
+      "id": "7c:0007",
+      "before": "可以寄放在安眠所。",
+      "after": "可以寄放在{{term:internal:安眠所}}。",
+      "bindings": [
+        {
+          "source": "安眠所",
+          "translation": "安眠所",
+          "marker": "{{term:internal:安眠所}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 467,
+      "id": "7c:0007",
+      "before": "会从牧舍名册中移除。",
+      "after": "会从{{term:internal:牧舎}}名册中移除。",
+      "bindings": [
+        {
+          "source": "牧舎",
+          "translation": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 478,
+      "id": "7c:0009",
+      "before": "存放在牧舍。",
+      "after": "存放在{{term:internal:牧舎}}。",
+      "bindings": [
+        {
+          "source": "牧舎",
+          "translation": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 575,
+      "id": "83:0033",
+      "before": "　　登记到牧舍名册后再带出来波？",
+      "after": "　　登记到{{term:internal:牧舎めいぼ}}后再带出来波？",
+      "bindings": [
+        {
+          "source": "牧舎めいぼ",
+          "translation": "牧舍名册",
+          "marker": "{{term:internal:牧舎めいぼ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 578,
+      "id": "83:0034",
+      "before": "　　登记到牧舍名册后再带出来波？",
+      "after": "　　登记到{{term:internal:牧舎めいぼ}}后再带出来波？",
+      "bindings": [
+        {
+          "source": "牧舎めいぼ",
+          "translation": "牧舍名册",
+          "marker": "{{term:internal:牧舎めいぼ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 702,
+      "id": "7c:0006",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 784,
+      "id": "83:0122",
+      "before": "　　配合的次数不断提升！",
+      "after": "　　{{term:internal:配合}}的次数不断提升！",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1488,
+      "id": "83:0379",
+      "before": "　　我歌尔达大人华丽的迷宫技巧。",
+      "after": "　　我{{term:atlas:ゲルダ}}大人华丽的迷宫技巧。",
+      "bindings": [
+        {
+          "source": "ゲルダ",
+          "translation": "歌尔达",
+          "marker": "{{term:atlas:ゲルダ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1527,
+      "id": "83:0401",
+      "before": "　　我歌尔达大人华丽的迷宫技巧。",
+      "after": "　　我{{term:atlas:ゲルダ}}大人华丽的迷宫技巧。",
+      "bindings": [
+        {
+          "source": "ゲルダ",
+          "translation": "歌尔达",
+          "marker": "{{term:atlas:ゲルダ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 621,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2301,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2300,
+      "id": "7c:0016",
+      "before": "与平常的配合模式",
+      "after": "与平常的{{term:internal:配合}}模式",
+      "bindings": [
+        {
+          "source": "配合",
+          "translation": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    }
+  ]
+}

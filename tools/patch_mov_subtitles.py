@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import iso9660
+import term_tokens
 
 SCRIPTS = {
     'mov00_prologue': {
@@ -201,6 +202,7 @@ SCRIPTS = {
 
 
 def render(entries):
+    entries = term_tokens.expand_entries(entries, term_tokens.load_registry())
     # Entries are "start\tduration\ttext\r\n"; the final entry ends without
     # the CRLF (both the original and the Korean patch terminate with zeros).
     lines = []
@@ -216,7 +218,7 @@ def main():
     ap.add_argument('draft', type=Path)
     args = ap.parse_args()
     spec = SCRIPTS[args.script]
-    draft = json.loads(args.draft.read_text(encoding='utf-8'))
+    draft = term_tokens.expand_entries(json.loads(args.draft.read_text(encoding='utf-8')), term_tokens.load_registry())
     if not draft:
         raise ValueError('empty draft')
     for e in draft:

@@ -1,0 +1,717 @@
+{
+  "method": "仅对日文源词包含更短词条且现有中文译名也包含对应译名的组合项建立引用；更短源词保证无自引用，展开必须完全一致。",
+  "limitations": "仅覆盖可安全自动匹配的组合；未匹配不代表不存在依赖。",
+  "changes": [
+    {
+      "source": "ヤンガスたち",
+      "variant": 0,
+      "before": "杨格斯一行人",
+      "after": "{{term:atlas:ヤンガス}}一行人",
+      "references": [
+        {
+          "source_term": "ヤンガス",
+          "prior": "杨格斯",
+          "marker": "{{term:atlas:ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "source": "ヤンガスたち",
+      "variant": 1,
+      "before": "杨格斯一行",
+      "after": "{{term:atlas:ヤンガス}}一行",
+      "references": [
+        {
+          "source_term": "ヤンガス",
+          "prior": "杨格斯",
+          "marker": "{{term:atlas:ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "source": "不思議の壷の世界",
+      "variant": 0,
+      "before": "不可思议的壶中世界",
+      "after": "{{term:internal:不思議の壷}}中世界",
+      "references": [
+        {
+          "source_term": "不思議の壷",
+          "prior": "不可思议的壶",
+          "marker": "{{term:internal:不思議の壷}}"
+        }
+      ]
+    },
+    {
+      "source": "みごとな持ち柄",
+      "variant": 0,
+      "before": "精美的锤柄",
+      "after": "精美的{{term:internal:持ち柄}}",
+      "references": [
+        {
+          "source_term": "持ち柄",
+          "prior": "锤柄",
+          "marker": "{{term:internal:持ち柄}}"
+        }
+      ]
+    },
+    {
+      "source": "ゲルダのピアス",
+      "variant": 0,
+      "before": "歌尔达的耳环",
+      "after": "{{term:atlas:ゲルダ}}的{{term:internal:ピアス}}",
+      "references": [
+        {
+          "source_term": "ゲルダ",
+          "prior": "歌尔达",
+          "marker": "{{term:atlas:ゲルダ}}"
+        },
+        {
+          "source_term": "ピアス",
+          "prior": "耳环",
+          "marker": "{{term:internal:ピアス}}"
+        }
+      ]
+    },
+    {
+      "source": "リレミトの巻物",
+      "variant": 0,
+      "before": "里雷米特卷轴",
+      "after": "{{term:internal:リレミト}}卷轴",
+      "references": [
+        {
+          "source_term": "リレミト",
+          "prior": "里雷米特",
+          "marker": "{{term:internal:リレミト}}"
+        }
+      ]
+    },
+    {
+      "source": "スーパーモリー合体",
+      "variant": 0,
+      "before": "超级莫力合体",
+      "after": "超级{{term:atlas:モリー}}合体",
+      "references": [
+        {
+          "source_term": "モリー",
+          "prior": "莫力",
+          "marker": "{{term:atlas:モリー}}"
+        }
+      ]
+    },
+    {
+      "source": "ポッタル族",
+      "variant": 0,
+      "before": "波塔鲁族",
+      "after": "{{term:internal:ポッタル}}族",
+      "references": [
+        {
+          "source_term": "ポッタル",
+          "prior": "波塔鲁",
+          "marker": "{{term:internal:ポッタル}}"
+        }
+      ]
+    },
+    {
+      "source": "不思議のダンジョンマスター",
+      "variant": 0,
+      "before": "不可思议的迷宫大师",
+      "after": "{{term:internal:不思議のダンジョン}}大师",
+      "references": [
+        {
+          "source_term": "不思議のダンジョン",
+          "prior": "不可思议的迷宫",
+          "marker": "{{term:internal:不思議のダンジョン}}"
+        }
+      ]
+    },
+    {
+      "source": "伝説の大盗賊",
+      "variant": 0,
+      "before": "传说的大盗贼",
+      "after": "传说的{{term:internal:大盗賊}}",
+      "references": [
+        {
+          "source_term": "大盗賊",
+          "prior": "大盗贼",
+          "marker": "{{term:internal:大盗賊}}"
+        }
+      ]
+    },
+    {
+      "source": "伝説の大盗賊",
+      "variant": 1,
+      "before": "传说中的大盗贼",
+      "after": "传说中的{{term:internal:大盗賊}}",
+      "references": [
+        {
+          "source_term": "大盗賊",
+          "prior": "大盗贼",
+          "marker": "{{term:internal:大盗賊}}"
+        }
+      ]
+    },
+    {
+      "source": "ポッタルランドの屋外",
+      "variant": 0,
+      "before": "波塔鲁之地·屋外",
+      "after": "{{term:internal:ポッタルランド}}·屋外",
+      "references": [
+        {
+          "source_term": "ポッタルランド",
+          "prior": "波塔鲁之地",
+          "marker": "{{term:internal:ポッタルランド}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎の居間",
+      "variant": 0,
+      "before": "牧舍·客厅",
+      "after": "{{term:internal:牧舎}}·客厅",
+      "references": [
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎の配合所",
+      "variant": 0,
+      "before": "牧舍·配合所",
+      "after": "{{term:internal:牧舎}}·{{term:internal:配合所}}",
+      "references": [
+        {
+          "source_term": "配合所",
+          "prior": "配合所",
+          "marker": "{{term:internal:配合所}}"
+        },
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "ヤンガスたちのいえ",
+      "variant": 0,
+      "before": "杨格斯一行人的家",
+      "after": "{{term:internal:ヤンガスたち|0}}的家",
+      "references": [
+        {
+          "source_term": "ヤンガスたち",
+          "prior": "杨格斯一行人",
+          "marker": "{{term:internal:ヤンガスたち|0}}"
+        }
+      ]
+    },
+    {
+      "source": "ポタの大樹の地下牢",
+      "variant": 0,
+      "before": "波塔大树·地下牢",
+      "after": "{{term:internal:ポタの大樹}}·地下牢",
+      "references": [
+        {
+          "source_term": "ポタの大樹",
+          "prior": "波塔大树",
+          "marker": "{{term:internal:ポタの大樹}}"
+        }
+      ]
+    },
+    {
+      "source": "ポタの大樹の村長の家",
+      "variant": 0,
+      "before": "波塔大树·村长的家",
+      "after": "{{term:internal:ポタの大樹}}·村长的家",
+      "references": [
+        {
+          "source_term": "ポタの大樹",
+          "prior": "波塔大树",
+          "marker": "{{term:internal:ポタの大樹}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎の安眠所の2階",
+      "variant": 0,
+      "before": "牧舍安眠所·2层",
+      "after": "{{term:internal:牧舎}}{{term:internal:安眠所}}·2层",
+      "references": [
+        {
+          "source_term": "安眠所",
+          "prior": "安眠所",
+          "marker": "{{term:internal:安眠所}}"
+        },
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎の安眠所の1階",
+      "variant": 0,
+      "before": "牧舍安眠所·1层",
+      "after": "{{term:internal:牧舎}}{{term:internal:安眠所}}·1层",
+      "references": [
+        {
+          "source_term": "安眠所",
+          "prior": "安眠所",
+          "marker": "{{term:internal:安眠所}}"
+        },
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "ポタの大樹の兵士宿舎",
+      "variant": 0,
+      "before": "波塔大树·士兵宿舍",
+      "after": "{{term:internal:ポタの大樹}}·士兵宿舍",
+      "references": [
+        {
+          "source_term": "ポタの大樹",
+          "prior": "波塔大树",
+          "marker": "{{term:internal:ポタの大樹}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ遺跡 昼の間",
+      "variant": 0,
+      "before": "犍陀多遗迹·白昼",
+      "after": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        },
+        {
+          "source_term": "昼の間",
+          "prior": "白昼",
+          "marker": "{{term:internal:昼の間}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ遺跡 夜の間",
+      "variant": 0,
+      "before": "犍陀多遗迹·黑夜",
+      "after": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        },
+        {
+          "source_term": "夜の間",
+          "prior": "黑夜",
+          "marker": "{{term:internal:夜の間}}"
+        }
+      ]
+    },
+    {
+      "source": "もっとまどわしの森",
+      "variant": 0,
+      "before": "更深迷幻之森",
+      "after": "更深{{term:internal:まどわしの森}}",
+      "references": [
+        {
+          "source_term": "まどわしの森",
+          "prior": "迷幻之森",
+          "marker": "{{term:internal:まどわしの森}}"
+        }
+      ]
+    },
+    {
+      "source": "モリーの壷",
+      "variant": 0,
+      "before": "莫力之壶",
+      "after": "{{term:atlas:モリー}}之壶",
+      "references": [
+        {
+          "source_term": "モリー",
+          "prior": "莫力",
+          "marker": "{{term:atlas:モリー}}"
+        }
+      ]
+    },
+    {
+      "source": "上モリーの壷",
+      "variant": 0,
+      "before": "高级莫力之壶",
+      "after": "高级{{term:internal:モリーの壷}}",
+      "references": [
+        {
+          "source_term": "モリーの壷",
+          "prior": "莫力之壶",
+          "marker": "{{term:internal:モリーの壷}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎めいぼ",
+      "variant": 0,
+      "before": "牧舍名册",
+      "after": "{{term:internal:牧舎}}名册",
+      "references": [
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "仲間モンスター",
+      "variant": 0,
+      "before": "伙伴怪物",
+      "after": "伙伴{{term:internal:モンスター}}",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスターブック",
+      "variant": 0,
+      "before": "怪物图鉴",
+      "after": "{{term:internal:モンスター}}图鉴",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "大きめんどうし",
+      "variant": 0,
+      "before": "大鬼面道士",
+      "after": "大{{term:atlas:きめんどうし}}",
+      "references": [
+        {
+          "source_term": "きめんどうし",
+          "prior": "鬼面道士",
+          "marker": "{{term:atlas:きめんどうし}}"
+        }
+      ]
+    },
+    {
+      "source": "ポッタルランド",
+      "variant": 0,
+      "before": "波塔鲁之地",
+      "after": "{{term:internal:ポッタル}}之地",
+      "references": [
+        {
+          "source_term": "ポッタル",
+          "prior": "波塔鲁",
+          "marker": "{{term:internal:ポッタル}}"
+        }
+      ]
+    },
+    {
+      "source": "マヒのたね",
+      "variant": 0,
+      "before": "麻痹种子",
+      "after": "{{term:internal:マヒ}}种子",
+      "references": [
+        {
+          "source_term": "マヒ",
+          "prior": "麻痹",
+          "marker": "{{term:internal:マヒ}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスターハウス",
+      "variant": 0,
+      "before": "怪物屋",
+      "after": "{{term:internal:モンスター}}屋",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "ドラゴンのこころ",
+      "variant": 0,
+      "before": "龙之心",
+      "after": "{{term:atlas:ドラゴン}}之心",
+      "references": [
+        {
+          "source_term": "ドラゴン",
+          "prior": "龙",
+          "marker": "{{term:atlas:ドラゴン}}"
+        }
+      ]
+    },
+    {
+      "source": "配合所",
+      "variant": 0,
+      "before": "配合所",
+      "after": "{{term:internal:配合}}所",
+      "references": [
+        {
+          "source_term": "配合",
+          "prior": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "source": "仲間の魔物",
+      "variant": 0,
+      "before": "伙伴魔物",
+      "after": "伙伴{{term:internal:魔物}}",
+      "references": [
+        {
+          "source_term": "魔物",
+          "prior": "魔物",
+          "marker": "{{term:internal:魔物}}"
+        }
+      ]
+    },
+    {
+      "source": "仲間のモンスター",
+      "variant": 0,
+      "before": "伙伴怪物",
+      "after": "伙伴{{term:internal:モンスター}}",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ様",
+      "variant": 0,
+      "before": "犍陀多大人",
+      "after": "{{term:atlas:カンダタ}}大人",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        }
+      ]
+    },
+    {
+      "source": "もっと不思議のダンジョン",
+      "variant": 0,
+      "before": "更加不可思议的迷宫",
+      "after": "更加{{term:internal:不思議のダンジョン}}",
+      "references": [
+        {
+          "source_term": "不思議のダンジョン",
+          "prior": "不可思议的迷宫",
+          "marker": "{{term:internal:不思議のダンジョン}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスター・バトルロード",
+      "variant": 0,
+      "before": "怪物斗技大会",
+      "after": "{{term:internal:モンスター}}斗技大会",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスターのこころ",
+      "variant": 0,
+      "before": "怪物之心",
+      "after": "{{term:internal:モンスター}}之心",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "『さくせん』",
+      "variant": 0,
+      "before": "战术",
+      "after": "{{term:internal:さくせん|0}}",
+      "references": [
+        {
+          "source_term": "さくせん",
+          "prior": "战术",
+          "marker": "{{term:internal:さくせん|0}}"
+        }
+      ]
+    },
+    {
+      "source": "「さくせん」",
+      "variant": 0,
+      "before": "战术",
+      "after": "{{term:internal:さくせん|0}}",
+      "references": [
+        {
+          "source_term": "さくせん",
+          "prior": "战术",
+          "marker": "{{term:internal:さくせん|0}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタのオーブ",
+      "variant": 0,
+      "before": "犍陀多的宝珠",
+      "after": "{{term:atlas:カンダタ}}的宝珠",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        }
+      ]
+    },
+    {
+      "source": "シドーの魔石",
+      "variant": 0,
+      "before": "席德魔石",
+      "after": "{{term:atlas:シドー}}魔石",
+      "references": [
+        {
+          "source_term": "シドー",
+          "prior": "席德",
+          "marker": "{{term:atlas:シドー}}"
+        }
+      ]
+    },
+    {
+      "source": "グランバズズ",
+      "variant": 0,
+      "before": "大帕祖祖",
+      "after": "大{{term:atlas:バズズ}}",
+      "references": [
+        {
+          "source_term": "バズズ",
+          "prior": "帕祖祖",
+          "marker": "{{term:atlas:バズズ}}"
+        }
+      ]
+    },
+    {
+      "source": "がいこつけんし",
+      "variant": 0,
+      "before": "骸骨剑士",
+      "after": "{{term:atlas:がいこつ}}剑士",
+      "references": [
+        {
+          "source_term": "がいこつ",
+          "prior": "骸骨",
+          "marker": "{{term:atlas:がいこつ}}"
+        }
+      ]
+    },
+    {
+      "source": "スモールグール",
+      "variant": 0,
+      "before": "小型食尸鬼",
+      "after": "小型{{term:atlas:グール}}",
+      "references": [
+        {
+          "source_term": "グール",
+          "prior": "食尸鬼",
+          "marker": "{{term:atlas:グール}}"
+        }
+      ]
+    },
+    {
+      "source": "ゲルダからもらったピアス。",
+      "variant": 0,
+      "before": "歌尔达送的耳环。",
+      "after": "{{term:atlas:ゲルダ}}送的{{term:internal:ピアス}}。",
+      "references": [
+        {
+          "source_term": "ゲルダ",
+          "prior": "歌尔达",
+          "marker": "{{term:atlas:ゲルダ}}"
+        },
+        {
+          "source_term": "ピアス",
+          "prior": "耳环",
+          "marker": "{{term:internal:ピアス}}"
+        }
+      ]
+    },
+    {
+      "source": "キュリオ「母ちゃん　ほったらかし",
+      "variant": 0,
+      "before": "库里奥「一直把老婆",
+      "after": "{{term:internal:キュリオ}}「一直把老婆",
+      "references": [
+        {
+          "source_term": "キュリオ",
+          "prior": "库里奥",
+          "marker": "{{term:internal:キュリオ}}"
+        }
+      ]
+    },
+    {
+      "source": "上やくそう",
+      "variant": 0,
+      "before": "上等药草",
+      "after": "上等{{term:internal:やくそう}}",
+      "references": [
+        {
+          "source_term": "やくそう",
+          "prior": "药草",
+          "marker": "{{term:internal:やくそう}}"
+        }
+      ]
+    },
+    {
+      "source": "特やくそう",
+      "variant": 0,
+      "before": "特级药草",
+      "after": "特级{{term:internal:やくそう}}",
+      "references": [
+        {
+          "source_term": "やくそう",
+          "prior": "药草",
+          "marker": "{{term:internal:やくそう}}"
+        }
+      ]
+    },
+    {
+      "source": "ドラゴンブッシュ",
+      "variant": 0,
+      "before": "龙草",
+      "after": "{{term:atlas:ドラゴン}}草",
+      "references": [
+        {
+          "source_term": "ドラゴン",
+          "prior": "龙",
+          "marker": "{{term:atlas:ドラゴン}}"
+        }
+      ]
+    }
+  ]
+}

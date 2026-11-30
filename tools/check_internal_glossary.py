@@ -7,6 +7,7 @@ not proof that every occurrence or the pixels of an edited image are correct.
 import argparse
 import json
 import prepare_confirmed_images
+import term_tokens
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,12 +43,13 @@ def pairs(value, location=''):
 
 
 def check(glossary, inputs, image_inputs=None, image_manifest=None):
+    registry = term_tokens.load_registry(MONSTER_ATLAS, GLOSSARY)
     atlas = {}
     for entry in json.loads(MONSTER_ATLAS.read_text(encoding='utf-8'))['entries']:
         source, translation = entry['source'], entry['translation']
         if not source or not translation or source in atlas:
             raise ValueError('invalid or duplicate atlas terminology: ' + source)
-        atlas[source] = translation
+        atlas[source] = term_tokens.expand(translation, registry)
     rules = [e for e in glossary['entries'] if e.get('disallowed_variants') or e.get('variant_replacements')]
     seen = set()
     for e in rules:
@@ -61,9 +63,11 @@ def check(glossary, inputs, image_inputs=None, image_manifest=None):
                 for variant, preferred in ({**{v: rule['translations'][0] for v in rule.get('disallowed_variants', [])}, **rule.get('variant_replacements', {})}).items():
                     if variant in translation:
                         issues.append({'file': str(path), 'id': ident, 'source': rule['source'],
-                                       'found': variant, 'preferred': [preferred]})
+                                       'found': variant, 'preferred': [term_tokens.expand(preferred, registry)]})
     for path in inputs:
         obj = json.loads(path.read_text(encoding='utf-8'))
+        if isinstance(obj, list):
+            obj = term_tokens.expand_entries(obj, registry)
         grouped = {}
         if path == ROOT / 'translation/title_image_labels.json':
             manifest = ROOT / 'assets/confirmed_textures/source_catalog.json'

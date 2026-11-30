@@ -3,6 +3,7 @@ import json
 import unittest
 from collections import defaultdict
 from pathlib import Path
+from term_test_helpers import historic
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -25,8 +26,8 @@ class PickupRepetitionTest(unittest.TestCase):
                 seen.add(key)
                 if path not in cache:
                     grouped = defaultdict(list)
-                    for row in json.loads((ROOT / path).read_text(encoding='utf-8')):
-                        grouped[row['id']].append(row)
+                    for index, row in enumerate(json.loads((ROOT / path).read_text(encoding='utf-8'))):
+                        grouped[row['id']].append({**row, 'translation': historic(ROOT / path, index, row)})
                     cache[path] = grouped
                 rows = cache[path][change['编号']]
                 spans = [r for r in rows if r.get('span') == change['片段']]

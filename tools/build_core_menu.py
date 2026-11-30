@@ -3,6 +3,7 @@
 import argparse,hashlib,json,subprocess,sys
 from pathlib import Path
 from fontTools.ttLib import TTFont
+import term_tokens
 import build_opening as base,check_translation,expand_font,font_glyph,inspect_font,message_table,pack_v3a,rasterize_glyph,rebuild_message_table,replace_slot_part,replace_fpk_entries,wzim,wzim_banner,wzim_picture_book,wzim_help,wzim_hud,wzim_title,wzim_icons
 ROOT=base.ROOT
 
@@ -13,6 +14,7 @@ def require_matching_records(left,right):
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansSC-wght500.ttf');p.add_argument('--opening',type=Path,default=ROOT/'translation/opening_draft.json');p.add_argument('--menu',type=Path,default=ROOT/'translation/menu_draft.json');p.add_argument('--items',type=Path);p.add_argument('--battle',type=Path);p.add_argument('--extra-manifest',type=Path,help='JSON array of {slots: [integer, ...], edits: path relative to manifest}');p.add_argument('--mov00',type=Path,help='MOV00 prologue subtitle draft JSON');p.add_argument('--mov-manifest',type=Path,help='JSON object mapping subtitle script name to draft JSON path');p.add_argument('--banners',type=Path,help='JSON object mapping area-banner slot id to {source, translation}');p.add_argument('--picture-book',type=Path,help='JSON dungeon-name atlas translations');p.add_argument('--picture-book-labels',type=Path,help='JSON picture-book label translations (requires --picture-book)');p.add_argument('--help-labels',type=Path,help='JSON help image label translations');p.add_argument('--hud-labels',type=Path,help='JSON HUD image label translations');p.add_argument('--title-labels',type=Path,help='JSON title image translations');p.add_argument('--status-icons',type=Path,help='JSON status icon translations');p.add_argument('--user-images',type=Path,help='structured texture input directory');p.add_argument('--user-image-manifest',type=Path,default=ROOT/'assets/confirmed_textures/manifest.json');a=p.parse_args()
+ registry=term_tokens.load_registry()
  iso=a.iso.resolve();out=a.outdir.resolve();font=a.font.resolve();lha=a.lha.resolve();tracer=a.tracer.resolve();opening=a.opening.resolve();menu=a.menu.resolve()
  if base.sha(iso)!=base.ISO_HASH or base.sha(font)!=base.FONT_HASH:raise ValueError('unexpected original ISO or font hash')
  out.mkdir(parents=True,exist_ok=False);scripts=ROOT/'tools';logs=[]
@@ -49,7 +51,7 @@ def main():
    if not isinstance(entry,dict) or set(entry)!={'slots','edits'} or not isinstance(entry['slots'],list) or not entry['slots'] or not isinstance(entry['edits'],str):raise ValueError('invalid extra manifest entry')
    if any(type(n)!=int or n<=0 or n in seen for n in entry['slots']) or len(set(entry['slots']))!=len(entry['slots']):raise ValueError('duplicate or invalid extra slot')
    seen.update(entry['slots']);edits_path=(manifest_path.parent/entry['edits']).resolve()
-   extra_edits=json.loads(edits_path.read_text(encoding='utf-8'))
+   extra_edits=term_tokens.expand_entries(json.loads(edits_path.read_text(encoding='utf-8')),registry)
    if not isinstance(extra_edits,list) or not extra_edits:raise ValueError('empty extra edits')
    extras.append((entry['slots'],edits_path,extra_edits));slots+=tuple(entry['slots'])
  for n in slots:
@@ -57,7 +59,7 @@ def main():
   call(scripts/'fpk.py',arc,'extract',n,out/f'{n}.v3a');call(scripts/'v3a.py',out/f'{n}.v3a',out/f'{n}.bin')
  slot=(out/'154.bin').read_bytes();a0,b0=message_table.locate(slot,22);table=slot[a0:b0];standalone=(out/'4788.bin').read_bytes()
  require_matching_records(table,standalone)
- menu_edits=json.loads(menu.read_text(encoding='utf-8'));opening_edits=json.loads(opening.read_text(encoding='utf-8'))
+ menu_edits=term_tokens.expand_entries(json.loads(menu.read_text(encoding='utf-8')),registry);opening_edits=term_tokens.expand_entries(json.loads(opening.read_text(encoding='utf-8')),registry)
  if not menu_edits or not opening_edits:raise ValueError('empty edits')
  rawopening=(out/'4748.bin').read_bytes()
  if hashlib.sha256(rawopening).hexdigest()!=base.TABLE_HASH:raise ValueError('unexpected opening table')
@@ -67,7 +69,7 @@ def main():
  require_matching_records(new_embedded,new_standalone)
  newslot=replace_slot_part.replace(slot,22,new_embedded);changed={4748:newopening,4788:new_standalone};item_edits=[]
  if a.items:
-  item_edits=json.loads(a.items.read_text(encoding='utf-8'))
+  item_edits=term_tokens.expand_entries(json.loads(a.items.read_text(encoding='utf-8')),registry)
   if not item_edits:raise ValueError('empty item edits')
   start,end=message_table.locate(slot,21);item_table=slot[start:end];item_standalone=(out/'4787.bin').read_bytes()
   require_matching_records(item_table,item_standalone)
@@ -77,7 +79,7 @@ def main():
   newslot=replace_slot_part.replace(newslot,21,new_items);changed[4787]=new_items_copy
  battle_edits=[]
  if a.battle:
-  battle_edits=json.loads(a.battle.read_text(encoding='utf-8'))
+  battle_edits=term_tokens.expand_entries(json.loads(a.battle.read_text(encoding='utf-8')),registry)
   if not battle_edits:raise ValueError('empty battle edits')
   start,end=message_table.locate(slot,20);battle_table=slot[start:end];battle_standalone=(out/'4767.bin').read_bytes()
   require_matching_records(battle_table,battle_standalone)
@@ -157,7 +159,7 @@ def main():
    mov_specs.append((name,(mp.parent/rel).resolve()))
  mov_edits=[]
  for name,path in mov_specs:
-  entries=json.loads(path.read_text(encoding='utf-8'))
+  entries=term_tokens.expand_entries(json.loads(path.read_text(encoding='utf-8')),registry)
   if not entries or any(set(e)!={'start_frame','duration','source','translation'} for e in entries):raise ValueError('invalid mov draft: '+name)
   mov_edits.append((name,path,entries))
  mov00_glyph_edits=[{**e,'translation':e['translation'].replace('\t','')} for _,_,entries in mov_edits for e in entries]

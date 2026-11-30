@@ -3,7 +3,7 @@
     "start_frame": 48,
     "duration": 53,
     "source": "「おまたせ　ヤンガス」",
-    "translation": "「久等了　杨格斯」"
+    "translation": "「久等了　{{term:atlas:ヤンガス}}」"
   },
   {
     "start_frame": 101,
@@ -15,7 +15,7 @@
     "start_frame": 195,
     "duration": 110,
     "source": "「ヤンガス！　そいつは\tただ　たおすだけじゃ　ダメだ！！」",
-    "translation": "「杨格斯！那家伙\t光是打倒可不行！！」"
+    "translation": "「{{term:atlas:ヤンガス}}！那家伙\t光是打倒可不行！！」"
   },
   {
     "start_frame": 323,
@@ -33,7 +33,7 @@
     "start_frame": 462,
     "duration": 123,
     "source": "「そいつは　あらかじめ　復活の魔法を\tかけているんだ！」",
-    "translation": "「那家伙　早就给自己\t施加了复活魔法！」"
+    "translation": "「那家伙　早就给自己\t施加了{{term:internal:復活の魔法}}！」"
   },
   {
     "start_frame": 597,
@@ -63,7 +63,7 @@
     "start_frame": 990,
     "duration": 129,
     "source": "「つまり　やつがもう一度\t復活の魔法をかける前に」",
-    "translation": "「也就是说　要赶在它\t再次施加复活魔法之前」"
+    "translation": "「也就是说　要赶在它\t再次施加{{term:internal:復活の魔法}}之前」"
   },
   {
     "start_frame": 1124,
@@ -93,13 +93,13 @@
     "start_frame": 1423,
     "duration": 30,
     "source": "「いくよ　ヤンガス！」",
-    "translation": "「要上咯　杨格斯！」"
+    "translation": "「要上咯　{{term:atlas:ヤンガス}}！」"
   },
   {
     "start_frame": 1497,
     "duration": 79,
     "source": "ふたたび　よみがえろうとする魔物に",
-    "translation": "面对正要　再次复活的魔物"
+    "translation": "面对正要　再次复活的{{term:internal:魔物}}"
   },
   {
     "start_frame": 1575,
@@ -123,6 +123,6 @@
     "start_frame": 2035,
     "duration": 111,
     "source": "それきり　魔物は　動かなくなりました",
-    "translation": "从那以后　魔物再也不动了"
+    "translation": "从那以后　{{term:internal:魔物}}再也不动了"
   }
 ]

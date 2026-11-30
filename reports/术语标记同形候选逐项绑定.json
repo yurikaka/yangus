@@ -1,0 +1,133 @@
+{
+  "scope": "人工区分同形普通词和名称后，仅绑定已明确对象；不同日文的名称保持独立。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 423,
+      "id": "00:0006",
+      "before": "大铁锤",
+      "after": "{{term:internal:おおかなづち}}",
+      "reason": "武器名，不能关联同名怪物。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2889,
+      "id": "7e:0172",
+      "before": "铁蚁",
+      "after": "{{term:internal:アンアン}}",
+      "reason": "怪物默认昵称独立于物种名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3317,
+      "id": "3c:0036",
+      "before": "海狮的卷轴",
+      "after": "{{term:internal:アシカの巻物}}",
+      "reason": "未鉴定卷轴名，不能关联同名怪物。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9137,
+      "id": "8c:1878",
+      "before": "　　就会生出烈火蛙哦。",
+      "after": "　　就会生出{{term:internal:ファイヤーケロッグ}}哦。",
+      "reason": "配方的炎のカエル为现译中的烈火蛙。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9170,
+      "id": "8c:1890",
+      "before": "　　就会生出大师人鱼怪哦！",
+      "after": "　　就会生出{{term:internal:グレイトマーマン}}哦！",
+      "reason": "同一配方中的グレイトなマーマン。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10948,
+      "id": "8c:2598",
+      "before": "「人鱼王啊，",
+      "after": "「{{term:atlas:キングマーマン}}啊，",
+      "reason": "マーマンの王様为该角色的描述性称呼。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 435,
+      "id": "7b:0006",
+      "before": "「查看牧舍」",
+      "after": "「查看{{term:internal:ぼくじょう}}」",
+      "reason": "原文ぼくじょう单独管理，不自动等同牧舎。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 441,
+      "id": "7b:0012",
+      "before": "「查看牧舍」",
+      "after": "「查看{{term:internal:ぼくじょう}}」",
+      "reason": "原文ぼくじょう单独管理，不自动等同牧舎。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2363,
+      "id": "83:0181",
+      "before": "{{term:internal:ならくの洞くつ}}（被诅咒的地下庭园）",
+      "after": "{{term:internal:ならくの洞くつ}}（{{term:internal:呪われたの地下庭園}}）",
+      "reason": "保留特殊原文独立条目；语义待复核。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2412,
+      "id": "83:0224",
+      "before": "要前往迷宫Ｇ（灼热洞穴）的",
+      "after": "要前往迷宫Ｇ（{{term:internal:しゃくねつの洞穴}}）的",
+      "reason": "原文写法单独管理。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2448,
+      "id": "83:0242",
+      "before": "设置为迷宫Ｇ（灼热洞穴）的",
+      "after": "设置为迷宫Ｇ（{{term:internal:しゃくねつの洞穴}}）的",
+      "reason": "原文写法单独管理。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2414,
+      "id": "83:0225",
+      "before": "要前往迷宫Ｈ（幻雪迷宫）的",
+      "after": "要前往迷宫Ｈ（{{term:internal:まばろし雪の迷宮}}）的",
+      "reason": "原文写法单独管理。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2450,
+      "id": "83:0243",
+      "before": "设置为迷宫Ｈ（幻雪迷宫）的",
+      "after": "设置为迷宫Ｈ（{{term:internal:まばろし雪の迷宮}}）的",
+      "reason": "原文写法单独管理。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2422,
+      "id": "83:0229",
+      "before": "要前往迷宫Ｍ（被诅咒的地下庭园）的",
+      "after": "要前往迷宫Ｍ（{{term:internal:のろわれた地下闘技場}}）的",
+      "reason": "原文是地下斗技场，与庭园不同，保留独立待复核条目。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2458,
+      "id": "83:0247",
+      "before": "设置为迷宫Ｍ（被诅咒的地下庭园）的",
+      "after": "设置为迷宫Ｍ（{{term:internal:のろわれた地下闘技場}}）的",
+      "reason": "原文是地下斗技场，与庭园不同，保留独立待复核条目。"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_13.json",
+      "entry": 34,
+      "id": null,
+      "before": "另一个　则盯上了不可思议的壶",
+      "after": "另一个　则盯上了{{term:internal:不思議の壷}}",
+      "reason": "字幕语境指同一不可思议之壶，原文为形容词短语。"
+    }
+  ]
+}

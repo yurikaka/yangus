@@ -4,6 +4,7 @@ import sys
 import unittest
 from collections import defaultdict
 from pathlib import Path
+from term_test_helpers import historic
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -13,9 +14,9 @@ import build_part21_rest_draft
 class Part21GeneratorSyncTest(unittest.TestCase):
     def test_generated_candidates_match_maintained_draft(self):
         records = defaultdict(dict)
-        for entry in json.loads((ROOT / 'translation/part21_full_draft.json').read_text(encoding='utf-8')):
+        for index, entry in enumerate(json.loads((ROOT / 'translation/part21_full_draft.json').read_text(encoding='utf-8'))):
             if 'span' in entry:
-                records[entry['id']][entry['span']] = entry['translation']
+                records[entry['id']][entry['span']] = historic(ROOT / 'translation/part21_full_draft.json', index, entry)
         checked = 0
         for group, entries in build_part21_rest_draft.DATA.items():
             for index, generated in entries.items():
