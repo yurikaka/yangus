@@ -2979,13 +2979,13 @@
     "id": "7c:0011",
     "span": 0,
     "source": "ちいさなメダルを集めている　ナゾの王様。",
-    "translation": "收集小徽章的神秘国王。"
+    "translation": "小徽章的神秘国王。"
   },
   {
     "id": "7c:0011",
     "span": 1,
     "source": "ちいさなメダルを持っていくと　メダルの枚数に",
-    "translation": "带着小徽章去找他，"
+    "translation": "小徽章去找他，"
   },
   {
     "id": "7c:0011",
@@ -6875,5 +6875,19 @@
     "offset": 41,
     "source_hex": "4000",
     "translation": ""
+  },
+  {
+    "id": "7c:0011",
+    "offset": 6,
+    "source_hex": "cea0",
+    "translation": "收集",
+    "suffix_hex": "cea0"
+  },
+  {
+    "id": "7c:0011",
+    "offset": 53,
+    "source_hex": "cea0",
+    "translation": "带着",
+    "suffix_hex": "cea0"
   }
 ]
