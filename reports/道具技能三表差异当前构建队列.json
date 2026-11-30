@@ -1,0 +1,557 @@
+{
+  "scope": "slot 4787 historical table differences, keyed by ID/span/exact Japanese source",
+  "build": "build/confirmed-r320",
+  "inputs_sha256": {
+    "items_all_draft.json": "99ac146ab7d759a75cf0e5cd0fabe7df1caef13b5a7f54c3f79e9f053ff13215",
+    "part21_ui_draft.json": "2172bc314053bceee335f42437734b9493892b0a1bfb68e0bd553e5cc1db031f",
+    "part21_full_draft.json": "7b9ab73dd2a3084d191933380f8b8634f6433aa2242c3f27f8f03d64ee069d90"
+  },
+  "original_slot_sha256": "92170c8e1967d0257c140a29131fca3525ce9b3247c9e91fbfed15e4d8aef213",
+  "archive_sha256": "b739845a7f8ee7c2b704f5910b9219517fb2fa346b6711e03fe0617717ab2884",
+  "coverage_report_sha256": "aa6b67b2f02b717ddbee1ea58eaa6ac3fd0747706c5e48721cd7748c96aeda14",
+  "coverage_note": "All 3461 IDs occur in a report range or placeholder list; this is not proof of sentence-level semantic review.",
+  "limitations": "Only shared source keys; fragment differences are candidates, not errors. Read full bytes and prior evidence before deciding.",
+  "comparisons": {
+    "items_all_vs_full": {
+      "shared_spans": 1703,
+      "different_spans": 0,
+      "unmatched_spans": 0
+    },
+    "part21_ui_vs_full": {
+      "shared_spans": 2410,
+      "different_spans": 20,
+      "unmatched_spans": 0
+    }
+  },
+  "candidate_spans": 20,
+  "candidate_records": 18,
+  "items": [
+    {
+      "id": "80:0007",
+      "span": 0,
+      "source": "不思議の壷",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "不可思议之壶",
+      "current_translation": "不可思议的壶",
+      "original_text_spans": [
+        "不思議の壷"
+      ],
+      "built_text_spans": [
+        "不可思议的壶"
+      ],
+      "original_raw_hex": "ffff054e0d601d8b70306e58f70a",
+      "built_raw_hex": "ffff064e0d53ef601d8bae768458f60a",
+      "related_reports": [
+        "怪物名册与默认称谓复核.json"
+      ],
+      "priority": "P2",
+      "status": "待按完整记录和既有报告判断"
+    },
+    {
+      "id": "80:0027",
+      "span": 0,
+      "source": "武器屋の母",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "武器店老板娘",
+      "current_translation": "武器店老板的母亲",
+      "original_text_spans": [
+        "武器屋の母"
+      ],
+      "built_text_spans": [
+        "武器店老板的母亲"
+      ],
+      "original_raw_hex": "ffff056b6656685c4b306e6bcd0a",
+      "built_raw_hex": "ffff086b6656685e978001677f76846bcd4eb20a",
+      "related_reports": [
+        "怪物名册与默认称谓复核.json"
+      ],
+      "priority": "P2",
+      "status": "待按完整记录和既有报告判断"
+    },
+    {
+      "id": "80:0066",
+      "span": 1,
+      "source": "ほえ？",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "汪？",
+      "current_translation": "咦？",
+      "original_text_spans": [
+        "猫Ｂ",
+        "ほえ？"
+      ],
+      "built_text_spans": [
+        "猫Ｂ",
+        "咦？"
+      ],
+      "original_raw_hex": "ffff02732bff227479706542ffff03307b3048ff1f0a",
+      "built_raw_hex": "ffff02732bff227479706542ffff0254a6ff1f0a",
+      "related_reports": [
+        "怪物名册与默认称谓复核.json"
+      ],
+      "priority": "P2",
+      "status": "待按完整记录和既有报告判断"
+    },
+    {
+      "id": "8d:0001",
+      "span": 2,
+      "source": "モンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "让怪物",
+      "current_translation": "有时会让怪物",
+      "original_text_spans": [
+        "＜弱化の印＞",
+        "攻撃が当たると",
+        "モンスターを",
+        "「防御力ダウン状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜弱化之印＞",
+        "攻击命中后",
+        "有时会让怪物",
+        "陷入「防御力下降状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff06ff1c5f315316306e5370ff1e4000ffff07653b6483304c5f53305f308b306820ffff0630e230f330b930bf30fc30924000ffff13300c96325fa1529b30c030a630f372b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c5f3153164e4b5370ff1e4000ffff05653b51fb547d4e2d540effff06670965f64f1a8ba9602a72694000ffff0c96775165300c96325fa1529b4e0b964d72b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0002",
+      "span": 2,
+      "source": "モンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "让怪物",
+      "current_translation": "有时会让怪物",
+      "original_text_spans": [
+        "＜封印の印＞",
+        "攻撃が当たると",
+        "モンスターを",
+        "「封印状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜封印之印＞",
+        "攻击命中后",
+        "有时会让怪物",
+        "陷入「封印状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff06ff1c5c015370306e5370ff1e4000ffff07653b6483304c5f53305f308b306820ffff0630e230f330b930bf30fc30924000ffff0f300c5c01537072b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c5c0153704e4b5370ff1e4000ffff05653b51fb547d4e2d540effff06670965f64f1a8ba9602a72694000ffff0996775165300c5c01537072b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0004",
+      "span": 2,
+      "source": "モンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "让怪物",
+      "current_translation": "有时会让怪物",
+      "original_text_spans": [
+        "＜眠りの印＞",
+        "攻撃が当たると",
+        "モンスターを",
+        "「睡眠状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜睡眠之印＞",
+        "攻击命中后",
+        "有时会让怪物",
+        "陷入「睡眠状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff06ff1c7720308a306e5370ff1e4000ffff07653b6483304c5f53305f308b306820ffff0630e230f330b930bf30fc30924000ffff0f300c7761772072b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c776177204e4b5370ff1e4000ffff05653b51fb547d4e2d540effff06670965f64f1a8ba9602a72694000ffff0996775165300c7761772072b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0005",
+      "span": 2,
+      "source": "モンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "让怪物",
+      "current_translation": "有时会让怪物",
+      "original_text_spans": [
+        "＜マヒの印＞",
+        "攻撃が当たると",
+        "モンスターを",
+        "「マヒ状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜麻痹之印＞",
+        "攻击命中后",
+        "有时会让怪物",
+        "陷入「麻痹状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff06ff1c30de30d2306e5370ff1e4000ffff07653b6483304c5f53305f308b306820ffff0630e230f330b930bf30fc30924000ffff0f300c30de30d272b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c9ebb75f94e4b5370ff1e4000ffff05653b51fb547d4e2d540effff06670965f64f1a8ba9602a72694000ffff0996775165300c9ebb75f972b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0006",
+      "span": 2,
+      "source": "モンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "让怪物",
+      "current_translation": "有时会让怪物",
+      "original_text_spans": [
+        "＜こんらんの印＞",
+        "攻撃が当たると",
+        "モンスターを",
+        "「混乱状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜混乱之印＞",
+        "攻击命中后",
+        "有时会让怪物",
+        "陷入「混乱状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff08ff1c3053309330893093306e5370ff1e4000ffff07653b6483304c5f53305f308b306820ffff0630e230f330b930bf30fc30924000ffff0f300c6df74e7172b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c6df74e714e4b5370ff1e4000ffff05653b51fb547d4e2d540effff06670965f64f1a8ba9602a72694000ffff0996775165300c6df74e7172b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0007",
+      "span": 2,
+      "source": "モンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "让怪物",
+      "current_translation": "有时会让怪物",
+      "original_text_spans": [
+        "＜おびえの印＞",
+        "攻撃が当たると",
+        "モンスターを",
+        "「おびえ状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜恐惧之印＞",
+        "攻击命中后",
+        "有时会让怪物",
+        "陷入「恐惧状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff07ff1c304a30733048306e5370ff1e4000ffff07653b6483304c5f53305f308b306820ffff0630e230f330b930bf30fc30924000ffff10300c304a3073304872b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c605060e74e4b5370ff1e4000ffff05653b51fb547d4e2d540effff06670965f64f1a8ba9602a72694000ffff0996775165300c605060e772b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0008",
+      "span": 2,
+      "source": "モンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "让怪物",
+      "current_translation": "有时会让怪物",
+      "original_text_spans": [
+        "＜ワープの印＞",
+        "攻撃が当たると",
+        "モンスターを",
+        "別の場所にワープさせることがある。"
+      ],
+      "built_text_spans": [
+        "＜传送之印＞",
+        "攻击命中后",
+        "有时会让怪物",
+        "传送到别处。"
+      ],
+      "original_raw_hex": "401100000000ffff07ff1c30ef30fc30d7306e5370ff1e4000ffff07653b6483304c5f53305f308b306820ffff0630e230f330b930bf30fc30924000ffff115225306e58346240306b30ef30fc30d73055305b308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c4f2090014e4b5370ff1e4000ffff05653b51fb547d4e2d540effff06670965f64f1a8ba9602a72694000ffff064f2090015230522b590430020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0008",
+      "span": 3,
+      "source": "別の場所にワープさせることがある。",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "有时会被传送到别处。",
+      "current_translation": "传送到别处。",
+      "original_text_spans": [
+        "＜ワープの印＞",
+        "攻撃が当たると",
+        "モンスターを",
+        "別の場所にワープさせることがある。"
+      ],
+      "built_text_spans": [
+        "＜传送之印＞",
+        "攻击命中后",
+        "有时会让怪物",
+        "传送到别处。"
+      ],
+      "original_raw_hex": "401100000000ffff07ff1c30ef30fc30d7306e5370ff1e4000ffff07653b6483304c5f53305f308b306820ffff0630e230f330b930bf30fc30924000ffff115225306e58346240306b30ef30fc30d73055305b308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c4f2090014e4b5370ff1e4000ffff05653b51fb547d4e2d540effff06670965f64f1a8ba9602a72694000ffff064f2090015230522b590430020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0011",
+      "span": 3,
+      "source": "落としやすくなる。",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "掉落金币。",
+      "current_translation": "掉落道具。",
+      "original_text_spans": [
+        "＜とうぞくの印＞",
+        "倒すと",
+        "モンスターがアイテムを",
+        "落としやすくなる。"
+      ],
+      "built_text_spans": [
+        "＜盗贼之印＞",
+        "打倒后",
+        "怪物更容易",
+        "掉落道具。"
+      ],
+      "original_raw_hex": "401100000000ffff08ff1c30683046305e304f306e5370ff1e4000ffff0350123059306820ffff0b30e230f330b930bf30fc304c30a230a430c630e030924000ffff09843d3068305730843059304f306a308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c76d78d3c4e4b5370ff1e4000ffff0362535012540effff05602a726966f45bb966134000ffff056389843d9053517730020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0013",
+      "span": 2,
+      "source": "モンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "让怪物",
+      "current_translation": "有时会让怪物",
+      "original_text_spans": [
+        "＜からぶりの印＞",
+        "攻撃が当たると",
+        "モンスターを",
+        "「からぶり状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜打空之印＞",
+        "攻击命中后",
+        "有时会让怪物",
+        "陷入「打空状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff08ff1c304b30893076308a306e5370ff1e4000ffff07653b6483304c5f53305f308b306820ffff0630e230f330b930bf30fc30924000ffff11300c304b30893076308a72b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c62537a7a4e4b5370ff1e4000ffff05653b51fb547d4e2d540effff06670965f64f1a8ba9602a72694000ffff0996775165300c62537a7a72b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0040",
+      "span": 1,
+      "source": "攻撃をしてきたモンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "把攻击自己的怪物",
+      "current_translation": "有时会让攻击自己的怪物",
+      "original_text_spans": [
+        "＜眠りの印＞",
+        "攻撃をしてきたモンスターを",
+        "「睡眠状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜睡眠之印＞",
+        "有时会让攻击自己的怪物",
+        "陷入「睡眠状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff06ff1c7720308a306e5370ff1e4000ffff0d653b6483309230573066304d305f30e230f330b930bf30fc30924000ffff0f300c7761772072b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c776177204e4b5370ff1e4000ffff0b670965f64f1a8ba9653b51fb81ea5df17684602a72694000ffff0996775165300c7761772072b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0041",
+      "span": 1,
+      "source": "攻撃をしてきたモンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "把攻击自己的怪物",
+      "current_translation": "有时会让攻击自己的怪物",
+      "original_text_spans": [
+        "＜マヒの印＞",
+        "攻撃をしてきたモンスターを",
+        "「マヒ状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜麻痹之印＞",
+        "有时会让攻击自己的怪物",
+        "陷入「麻痹状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff06ff1c30de30d2306e5370ff1e4000ffff0d653b6483309230573066304d305f30e230f330b930bf30fc30924000ffff0f300c30de30d272b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c9ebb75f94e4b5370ff1e4000ffff0b670965f64f1a8ba9653b51fb81ea5df17684602a72694000ffff0996775165300c9ebb75f972b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0042",
+      "span": 1,
+      "source": "攻撃をしてきたモンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "把攻击自己的怪物",
+      "current_translation": "有时会让攻击自己的怪物",
+      "original_text_spans": [
+        "＜こんらんの印＞",
+        "攻撃をしてきたモンスターを",
+        "「混乱状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜混乱之印＞",
+        "有时会让攻击自己的怪物",
+        "陷入「混乱状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff08ff1c3053309330893093306e5370ff1e4000ffff0d653b6483309230573066304d305f30e230f330b930bf30fc30924000ffff0f300c6df74e7172b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c6df74e714e4b5370ff1e4000ffff0b670965f64f1a8ba9653b51fb81ea5df17684602a72694000ffff0996775165300c6df74e7172b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0043",
+      "span": 1,
+      "source": "攻撃をしてきたモンスターを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "把攻击自己的怪物",
+      "current_translation": "有时会让攻击自己的怪物",
+      "original_text_spans": [
+        "＜おびえの印＞",
+        "攻撃をしてきたモンスターを",
+        "「おびえ状態」にすることがある。"
+      ],
+      "built_text_spans": [
+        "＜恐惧之印＞",
+        "有时会让攻击自己的怪物",
+        "陷入「恐惧状态」。"
+      ],
+      "original_raw_hex": "401100000000ffff07ff1c304a30733048306e5370ff1e4000ffff0d653b6483309230573066304d305f30e230f330b930bf30fc30924000ffff10300c304a3073304872b6614b300d306b3059308b30533068304c3042308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c605060e74e4b5370ff1e4000ffff0b670965f64f1a8ba9653b51fb81ea5df17684602a72694000ffff0996775165300c605060e772b66001300d30020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    },
+    {
+      "id": "8d:0046",
+      "span": 1,
+      "source": "モンスターからの攻撃ダメージを",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "把怪物攻击伤害的",
+      "current_translation": "吸收怪物攻击造成的少量伤害，",
+      "original_text_spans": [
+        "＜回復の印＞",
+        "モンスターからの攻撃ダメージを",
+        "少しだけ吸収して回復する。"
+      ],
+      "built_text_spans": [
+        "＜恢复之印＞",
+        "吸收怪物攻击造成的少量伤害，",
+        "以此恢复ＨＰ。"
+      ],
+      "original_raw_hex": "401100000000ffff06ff1c56de5fa9306e5370ff1e4000ffff0f30e230f330b930bf30fc304b3089306e653b648330c030e130fc30b830924000ffff0d5c11305730603051543853ce3057306656de5fa93059308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c6062590d4e4b5370ff1e4000ffff0e54386536602a7269653b51fb9020621076845c1191cf4f245bb3ff0c4000ffff074ee56b646062590dff28ff3030020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "待按完整记录和既有报告判断"
+    },
+    {
+      "id": "8d:0046",
+      "span": 2,
+      "source": "少しだけ吸収して回復する。",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "一小部分吸收为恢复。",
+      "current_translation": "以此恢复ＨＰ。",
+      "original_text_spans": [
+        "＜回復の印＞",
+        "モンスターからの攻撃ダメージを",
+        "少しだけ吸収して回復する。"
+      ],
+      "built_text_spans": [
+        "＜恢复之印＞",
+        "吸收怪物攻击造成的少量伤害，",
+        "以此恢复ＨＰ。"
+      ],
+      "original_raw_hex": "401100000000ffff06ff1c56de5fa9306e5370ff1e4000ffff0f30e230f330b930bf30fc304b3089306e653b648330c030e130fc30b830924000ffff0d5c11305730603051543853ce3057306656de5fa93059308b30020a",
+      "built_raw_hex": "401100000000ffff06ff1c6062590d4e4b5370ff1e4000ffff0e54386536602a7269653b51fb9020621076845c1191cf4f245bb3ff0c4000ffff074ee56b646062590dff28ff3030020a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "待按完整记录和既有报告判断"
+    },
+    {
+      "id": "8d:0063",
+      "span": 1,
+      "source": "全系統のモンスターに大きなダメージを与える。",
+      "older_table": "part21_ui_draft.json",
+      "older_translation": "对全系统的怪物造成巨大伤害。",
+      "current_translation": "对所有系别的怪物造成巨大伤害。",
+      "original_text_spans": [
+        "＜全部殺しの印＞",
+        "全系統のモンスターに大きなダメージを与える。",
+        "◆この印は",
+        "はずすことができない。"
+      ],
+      "built_text_spans": [
+        "＜全灭之印＞",
+        "对所有系别的怪物造成巨大伤害。",
+        "◆这个印记",
+        "无法取下。"
+      ],
+      "original_raw_hex": "401100000000ffff08ff1c516890e86bba3057306e5370ff1e4000ffff1651687cfb7d71306e30e230f330b930bf30fc306b5927304d306a30c030e130fc30b830924e0e3048308b300240004004ffff0525c63053306e5370306f20ffff0b306f305a305930533068304c3067304d306a3044300240010a",
+      "built_raw_hex": "401100000000ffff06ff1c5168706d4e4b5370ff1e4000ffff0f5bf9624067097cfb522b7684602a7269902062105de859274f245bb3300240004004ffff0525c68fd94e2a53708bb0ffff0565e06cd553d64e0b300240010a",
+      "related_reports": [
+        "壶金币与印记效果复核.json"
+      ],
+      "priority": "P1",
+      "status": "现译保留，机制及画面待实机",
+      "decision_report": "reports/印记概率掉落与目标旧表差异核对.json"
+    }
+  ]
+}
