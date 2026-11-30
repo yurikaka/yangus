@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "871335eacbf1a348ad4312c746a9f998a41d838cd4b351f3aa4bf773b8156eed",
+  "structured_input_sha256": "8e03ffe5fc6086e35cc52f5dab50a1cd892774acb894b4e5ad6b1e6e51346272",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "8fde0de6f32c0398682b6ee388cb7eaf1c6e4ecdaf44de3f8469cd437b068740"
+    "translation/glossary_internal.json": "56fe48fdb8c23aafe22aea3d6c784f42b1b6e1229d2c0f6251cdbd949e9bde6e"
   },
   "summary": {
     "00": {

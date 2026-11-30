@@ -1,0 +1,50 @@
+{
+  "scope": "三个已有组成词标记但缺少完整名称词条的静态名称；不修改玩家输入。",
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 532,
+      "id": "f3:0123",
+      "span": 0,
+      "before": "{{term:atlas:ヤンガス}}之家",
+      "after": "{{term:internal:ヤンガスハウス}}",
+      "reason": "原文完整名称ヤンガスハウス，绑定独立完整条目并保留组成词递归依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3916,
+      "id": "ec:0018",
+      "span": 0,
+      "before": "{{term:atlas:ヤンガス}}之家",
+      "after": "{{term:internal:ヤンガスハウス}}",
+      "reason": "原文完整名称ヤンガスハウス，绑定独立完整条目并保留组成词递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8479,
+      "id": "8c:1654",
+      "span": 2,
+      "before": "　　想不想当{{term:internal:モンスター}}大师？",
+      "after": "　　想不想当{{term:internal:モンスターマスター}}？",
+      "reason": "原文完整名称モンスターマスター，绑定独立完整条目并保留组成词递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 781,
+      "id": "83:0123",
+      "span": 2,
+      "before": "　　就去向{{term:internal:キュリオ}}先生购买吧！",
+      "after": "　　就去向{{term:internal:ミスターキュリオ}}购买吧！",
+      "reason": "原文完整名称ミスターキュリオ，绑定独立完整条目并保留组成词递归依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 787,
+      "id": "83:0125",
+      "span": 2,
+      "before": "　　就去向{{term:internal:キュリオ}}先生购买吧！",
+      "after": "　　就去向{{term:internal:ミスターキュリオ}}购买吧！",
+      "reason": "原文完整名称ミスターキュリオ，绑定独立完整条目并保留组成词递归依赖。"
+    }
+  ]
+}

@@ -312,6 +312,17 @@ class TermTokenTests(unittest.TestCase):
    row=files[path][change['entry']]
    key=next(k for k in names if '{{term:internal:'+k+'}}' in row['translation'])
    self.assertIn(names[key],term_tokens.expand(row['translation'],registry))
+ def test_compound_static_names_are_independently_configurable(self):
+  registry=term_tokens.load_registry()
+  registry['atlas']['ヤンガス']=['新杨格斯']
+  self.assertEqual(term_tokens.expand('{{term:internal:ヤンガスハウス}}',registry),'新杨格斯之家')
+  keys=('ヤンガスハウス','ミスターキュリオ','モンスターマスター')
+  for key in keys:registry['internal'][key]=['独立新名称']
+  changes=json.loads((ROOT/'reports/杨格斯之家等完整称谓术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),5)
+  for change in changes:
+   row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
+   self.assertIn('独立新名称',term_tokens.expand(row['translation'],registry))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

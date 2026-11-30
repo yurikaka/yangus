@@ -91,11 +91,16 @@ KID_ADDRESS=json.loads((ROOT/'reports/莫力称呼キッド术语绑定.json').r
 KID_ADDRESS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in KID_ADDRESS}
 STONE_BABY=json.loads((ROOT/'reports/里雷米特石与宝贝称呼术语绑定.json').read_text(encoding='utf-8'))['changes']
 STONE_BABY_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in STONE_BABY}
+COMPOUND_NAMES=json.loads((ROOT/'reports/杨格斯之家等完整称谓术语绑定.json').read_text(encoding='utf-8'))['changes']
+COMPOUND_NAMES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in COMPOUND_NAMES}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in COMPOUND_NAMES_BEFORE:
+  before,after=COMPOUND_NAMES_BEFORE[key]
+  if value==after:value=before
  if key in STONE_BABY_BEFORE:
   before,after=STONE_BABY_BEFORE[key]
   if value==after:value=before

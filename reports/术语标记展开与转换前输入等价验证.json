@@ -1,7 +1,7 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "8fde0de6f32c0398682b6ee388cb7eaf1c6e4ecdaf44de3f8469cd437b068740",
+  "internal_sha256": "56fe48fdb8c23aafe22aea3d6c784f42b1b6e1229d2c0f6251cdbd949e9bde6e",
   "method": "从Git读取转换前每一份结构化消息及登记字幕；将当前输入按术语库展开后比较完整JSON数据。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
@@ -22,7 +22,7 @@
     {
       "path": "translation/menu_settings_draft.json",
       "baseline_sha256": "e8b8f77630715f25ab78bc9b03e4de38faf918650f058526605e1eb846650a27",
-      "tagged_sha256": "20c84bc1a31d79ae7e32a44512ee7fe82a9b71308097175f78d3e039c09e8069",
+      "tagged_sha256": "c0de547f7d43e34364a9600d2c03aba28aee2915d494703560a13b4897cd126e",
       "rows": 573,
       "expanded_equals_baseline": true,
       "tagged_rows": 72
@@ -30,7 +30,7 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "871335eacbf1a348ad4312c746a9f998a41d838cd4b351f3aa4bf773b8156eed",
+      "tagged_sha256": "8e03ffe5fc6086e35cc52f5dab50a1cd892774acb894b4e5ad6b1e6e51346272",
       "rows": 4885,
       "expanded_equals_baseline": true,
       "tagged_rows": 2144
@@ -38,7 +38,7 @@
     {
       "path": "translation/battle_messages_draft.json",
       "baseline_sha256": "ae71e05da288e5237695e3f980681a9ac9dece5cffd70a9a189d60902c9b5dc1",
-      "tagged_sha256": "97bb10107d3c74538e064864659fc310cf2747252526845066b8512bb9e55d8f",
+      "tagged_sha256": "d21a75fb313b0bff07d78a0ae6bcd092580a285c8f49b769be3c1bb31d181b7a",
       "rows": 14889,
       "expanded_equals_baseline": true,
       "tagged_rows": 2383
@@ -62,7 +62,7 @@
     {
       "path": "translation/shared_scenes/slot-4744.json",
       "baseline_sha256": "2eb5befeeb29e88a74fdc9780d956428ff97ba370ad8ae85fe47e993ca6d3804",
-      "tagged_sha256": "8bf00a348a4f61bade6badfaa3362b31b5232c962348637e3070176f171c6257",
+      "tagged_sha256": "20cb3a522aab9fea9d9085b17b06b8b9e1582da5975f8fcafa6e7229afd6c08d",
       "rows": 1338,
       "expanded_equals_baseline": true,
       "tagged_rows": 617
