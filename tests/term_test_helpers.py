@@ -63,9 +63,14 @@ CONTEXT_VARIANTS=json.loads((ROOT/'reports/异体及省略名称上下文绑定.
 CONTEXT_VARIANTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in CONTEXT_VARIANTS}
 MORRIE_FLASH=json.loads((ROOT/'reports/莫力闪光招式术语绑定.json').read_text(encoding='utf-8'))['changes']
 MORRIE_FLASH_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MORRIE_FLASH}
+GAME_TITLE=json.loads((ROOT/'reports/少年杨格斯作品名称术语绑定.json').read_text(encoding='utf-8'))['changes']
+GAME_TITLE_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in GAME_TITLE}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in GAME_TITLE_BEFORE:
+  before,after=GAME_TITLE_BEFORE[key]
+  if value==after:value=before
  if key in MORRIE_FLASH_BEFORE:
   before,after=MORRIE_FLASH_BEFORE[key]
   if value==after:value=before

@@ -155,6 +155,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'基础招式·特别版')
   registry['internal']['モリー・フラッシュ・スペシャル']=['特别招式']
   self.assertEqual(term_tokens.expand(marker,registry),'特别招式')
+ def test_game_title_can_be_overridden_and_follows_component_names(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:少年ヤンガスと不思議のダンジョン}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'少年杨格斯与不可思议的迷宫')
+  registry['atlas']['ヤンガス']=['新名字']
+  self.assertEqual(term_tokens.expand(marker,registry),'少年新名字与不可思议的迷宫')
+  registry['internal']['少年ヤンガスと不思議のダンジョン']=['新作品名']
+  self.assertEqual(term_tokens.expand(marker,registry),'新作品名')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

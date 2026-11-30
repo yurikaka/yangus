@@ -1,0 +1,92 @@
+{
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 412,
+      "id": "f3:0003",
+      "before": "少年{{term:atlas:ヤンガス}}主题曲",
+      "after": "{{term:internal:少年ヤンガス}}主题曲",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1348,
+      "id": "84:0008",
+      "before": "没有《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》的",
+      "after": "没有《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1356,
+      "id": "84:0010",
+      "before": "未找到《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》的",
+      "after": "未找到《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1393,
+      "id": "84:0024",
+      "before": "要玩《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》，",
+      "after": "要玩《{{term:internal:少年ヤンガスと不思議のダンジョン}}》，",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1405,
+      "id": "84:0026",
+      "before": "将创建《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》的",
+      "after": "将创建《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1408,
+      "id": "84:0027",
+      "before": "要玩《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》，",
+      "after": "要玩《{{term:internal:少年ヤンガスと不思議のダンジョン}}》，",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1412,
+      "id": "84:0028",
+      "before": "《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》的",
+      "after": "《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1425,
+      "id": "84:0031",
+      "before": "《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》的",
+      "after": "《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1429,
+      "id": "84:0033",
+      "before": "《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》的",
+      "after": "《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1431,
+      "id": "84:0034",
+      "before": "要玩《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》，",
+      "after": "要玩《{{term:internal:少年ヤンガスと不思議のダンジョン}}》，",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1479,
+      "id": "84:0050",
+      "before": "在《少年{{term:atlas:ヤンガス}}与{{term:internal:不思議のダンジョン}}》中",
+      "after": "在《{{term:internal:少年ヤンガスと不思議のダンジョン}}》中",
+      "reason": "作品名或其组成名称在同一片段中完整对应，保留角色名和迷宫名的递归依赖。"
+    }
+  ]
+}
