@@ -1,0 +1,1295 @@
+{
+  "method": "同记录日文和译名一致，排除易为普通动作的五类待语境审查；替换前后展开一致。",
+  "entries": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 563,
+      "id": "81:0265",
+      "before": "狂风的效果消失了。",
+      "after": "{{term:internal:きょうふう}}的效果消失了。",
+      "bindings": [
+        {
+          "source": "きょうふう",
+          "translation": "狂风",
+          "marker": "{{term:internal:きょうふう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 929,
+      "id": "81:0441",
+      "before": "大防御期间",
+      "after": "{{term:internal:だいぼうぎょ}}期间",
+      "bindings": [
+        {
+          "source": "だいぼうぎょ",
+          "translation": "大防御",
+          "marker": "{{term:internal:だいぼうぎょ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4040,
+      "id": "8c:0000",
+      "before": "　　吾要举行古代仪式。",
+      "after": "　　吾要举行{{term:internal:こだいのぎしき}}。",
+      "bindings": [
+        {
+          "source": "こだいのぎしき",
+          "translation": "古代仪式",
+          "marker": "{{term:internal:こだいのぎしき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4045,
+      "id": "8c:0002",
+      "before": "「伙伴靠『留下坟墓』留下墓碑后，",
+      "after": "「伙伴靠『{{term:internal:はかおとし}}』留下墓碑后，",
+      "bindings": [
+        {
+          "source": "はかおとし",
+          "translation": "留下坟墓",
+          "marker": "{{term:internal:はかおとし}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4046,
+      "id": "8c:0002",
+      "before": "对墓碑施放『古代仪式』，",
+      "after": "对墓碑施放『{{term:internal:こだいのぎしき}}』，",
+      "bindings": [
+        {
+          "source": "こだいのぎしき",
+          "translation": "古代仪式",
+          "marker": "{{term:internal:こだいのぎしき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4064,
+      "id": "8c:0008",
+      "before": "是古代仪式哦！",
+      "after": "是{{term:internal:こだいのぎしき}}哦！",
+      "bindings": [
+        {
+          "source": "こだいのぎしき",
+          "translation": "古代仪式",
+          "marker": "{{term:internal:こだいのぎしき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4068,
+      "id": "8c:0010",
+      "before": "「伙伴靠『留下坟墓』留下墓碑后，",
+      "after": "「伙伴靠『{{term:internal:はかおとし}}』留下墓碑后，",
+      "bindings": [
+        {
+          "source": "はかおとし",
+          "translation": "留下坟墓",
+          "marker": "{{term:internal:はかおとし}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4069,
+      "id": "8c:0010",
+      "before": "对墓碑施放『古代仪式』，",
+      "after": "对墓碑施放『{{term:internal:こだいのぎしき}}』，",
+      "bindings": [
+        {
+          "source": "こだいのぎしき",
+          "translation": "古代仪式",
+          "marker": "{{term:internal:こだいのぎしき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4186,
+      "id": "8c:0054",
+      "before": "能学会『狂风』。",
+      "after": "能学会『{{term:internal:きょうふう}}』。",
+      "bindings": [
+        {
+          "source": "きょうふう",
+          "translation": "狂风",
+          "marker": "{{term:internal:きょうふう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4187,
+      "id": "8c:0054",
+      "before": "可以防住『火之气息』什么的。",
+      "after": "可以防住『{{term:internal:ひのいき}}』什么的。",
+      "bindings": [
+        {
+          "source": "ひのいき",
+          "translation": "火之气息",
+          "marker": "{{term:internal:ひのいき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4206,
+      "id": "8c:0062",
+      "before": "「有『狂风』的话，",
+      "after": "「有『{{term:internal:きょうふう}}』的话，",
+      "bindings": [
+        {
+          "source": "きょうふう",
+          "translation": "狂风",
+          "marker": "{{term:internal:きょうふう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4207,
+      "id": "8c:0062",
+      "before": "『火之气息』什么的也不可怕了。",
+      "after": "『{{term:internal:ひのいき}}』什么的也不可怕了。",
+      "bindings": [
+        {
+          "source": "ひのいき",
+          "translation": "火之气息",
+          "marker": "{{term:internal:ひのいき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4216,
+      "id": "8c:0066",
+      "before": "好像能学会『封印无效』的",
+      "after": "好像能学会『{{term:internal:ふういんむこう}}』的",
+      "bindings": [
+        {
+          "source": "ふういんむこう",
+          "translation": "封印无效",
+          "marker": "{{term:internal:ふういんむこう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4250,
+      "id": "8c:0078",
+      "before": "能学会叫做『封印无效』的",
+      "after": "能学会叫做『{{term:internal:ふういんむこう}}』的",
+      "bindings": [
+        {
+          "source": "ふういんむこう",
+          "translation": "封印无效",
+          "marker": "{{term:internal:ふういんむこう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4780,
+      "id": "8c:0262",
+      "before": "　　弹飞道具这招，",
+      "after": "　　{{term:internal:アイテムはじき}}这招，",
+      "bindings": [
+        {
+          "source": "アイテムはじき",
+          "translation": "弹飞道具",
+          "marker": "{{term:internal:アイテムはじき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4792,
+      "id": "8c:0266",
+      "before": "「对敌人用弹飞道具，",
+      "after": "「对敌人用{{term:internal:アイテムはじき}}，",
+      "bindings": [
+        {
+          "source": "アイテムはじき",
+          "translation": "弹飞道具",
+          "marker": "{{term:internal:アイテムはじき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4830,
+      "id": "8c:0278",
+      "before": "「召唤伙伴这个能力，",
+      "after": "「{{term:internal:なかまをよぶ}}这个能力，",
+      "bindings": [
+        {
+          "source": "なかまをよぶ",
+          "translation": "召唤伙伴",
+          "marker": "{{term:internal:なかまをよぶ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4854,
+      "id": "8c:0286",
+      "before": "　　就用召唤伙伴吧。",
+      "after": "　　就用{{term:internal:なかまをよぶ}}吧。",
+      "bindings": [
+        {
+          "source": "なかまをよぶ",
+          "translation": "召唤伙伴",
+          "marker": "{{term:internal:なかまをよぶ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5354,
+      "id": "8c:0502",
+      "before": "「『米纳迪恩』这个",
+      "after": "「『{{term:internal:ミナデイン}}』这个",
+      "bindings": [
+        {
+          "source": "ミナデイン",
+          "translation": "米纳迪恩",
+          "marker": "{{term:internal:ミナデイン}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5366,
+      "id": "8c:0506",
+      "before": "　　就能学会『米纳迪恩』哦。",
+      "after": "　　就能学会『{{term:internal:ミナデイン}}』哦。",
+      "bindings": [
+        {
+          "source": "ミナデイン",
+          "translation": "米纳迪恩",
+          "marker": "{{term:internal:ミナデイン}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5479,
+      "id": "8c:0546",
+      "before": "　　好像就会习得『诅咒的低语』。",
+      "after": "　　好像就会习得『{{term:internal:のろいのささやき}}』。",
+      "bindings": [
+        {
+          "source": "のろいのささやき",
+          "translation": "诅咒的低语",
+          "marker": "{{term:internal:のろいのささやき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5499,
+      "id": "8c:0554",
+      "before": "　　学会『诅咒的低语』的",
+      "after": "　　学会『{{term:internal:のろいのささやき}}』的",
+      "bindings": [
+        {
+          "source": "のろいのささやき",
+          "translation": "诅咒的低语",
+          "marker": "{{term:internal:のろいのささやき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5995,
+      "id": "8c:0726",
+      "before": "　　还是会忍不住『观察情况』。",
+      "after": "　　还是会忍不住『{{term:internal:ようすをみる}}』。",
+      "bindings": [
+        {
+          "source": "ようすをみる",
+          "translation": "观察情况",
+          "marker": "{{term:internal:ようすをみる}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6004,
+      "id": "8c:0730",
+      "before": "「『观察情况』是",
+      "after": "「『{{term:internal:ようすをみる}}』是",
+      "bindings": [
+        {
+          "source": "ようすをみる",
+          "translation": "观察情况",
+          "marker": "{{term:internal:ようすをみる}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6990,
+      "id": "8c:1077",
+      "before": "「用我的光之波动，",
+      "after": "「用我的{{term:internal:ひかりのはどう}}，",
+      "bindings": [
+        {
+          "source": "ひかりのはどう",
+          "translation": "光之波动",
+          "marker": "{{term:internal:ひかりのはどう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7519,
+      "id": "8c:1266",
+      "before": "「给持有『神速』的",
+      "after": "「给持有『{{term:internal:しんそく}}』的",
+      "bindings": [
+        {
+          "source": "しんそく",
+          "translation": "神速",
+          "marker": "{{term:internal:しんそく}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7520,
+      "id": "8c:1266",
+      "before": "　　魔物，附上『连续攻击』",
+      "after": "　　魔物，附上『{{term:internal:れんぞくこうげき}}』",
+      "bindings": [
+        {
+          "source": "れんぞくこうげき",
+          "translation": "连续攻击",
+          "marker": "{{term:internal:れんぞくこうげき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7549,
+      "id": "8c:1278",
+      "before": "「把『连续攻击』和",
+      "after": "「把『{{term:internal:れんぞくこうげき}}』和",
+      "bindings": [
+        {
+          "source": "れんぞくこうげき",
+          "translation": "连续攻击",
+          "marker": "{{term:internal:れんぞくこうげき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7550,
+      "id": "8c:1278",
+      "before": "　　『神速』组合起来。",
+      "after": "　　『{{term:internal:しんそく}}』组合起来。",
+      "bindings": [
+        {
+          "source": "しんそく",
+          "translation": "神速",
+          "marker": "{{term:internal:しんそく}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7685,
+      "id": "8c:1378",
+      "before": "　　会习得『大切断』的呢。",
+      "after": "　　会习得『{{term:internal:だいせつだん}}』的呢。",
+      "bindings": [
+        {
+          "source": "だいせつだん",
+          "translation": "大切断",
+          "marker": "{{term:internal:だいせつだん}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7718,
+      "id": "8c:1390",
+      "before": "　　会习得『大切断』的哟，",
+      "after": "　　会习得『{{term:internal:だいせつだん}}』的哟，",
+      "bindings": [
+        {
+          "source": "だいせつだん",
+          "translation": "大切断",
+          "marker": "{{term:internal:だいせつだん}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7814,
+      "id": "8c:1422",
+      "before": "「『穿墙』这个技能，",
+      "after": "「『{{term:internal:かべぬけ}}』这个技能，",
+      "bindings": [
+        {
+          "source": "かべぬけ",
+          "translation": "穿墙",
+          "marker": "{{term:internal:かべぬけ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8615,
+      "id": "8c:1702",
+      "before": "　　会学到『盗贼之鼻』。",
+      "after": "　　会学到『{{term:internal:とうぞくのはな}}』。",
+      "bindings": [
+        {
+          "source": "とうぞくのはな",
+          "translation": "盗贼之鼻",
+          "marker": "{{term:internal:とうぞくのはな}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8638,
+      "id": "8c:1710",
+      "before": "「有『盗贼之鼻』的话，",
+      "after": "「有『{{term:internal:とうぞくのはな}}』的话，",
+      "bindings": [
+        {
+          "source": "とうぞくのはな",
+          "translation": "盗贼之鼻",
+          "marker": "{{term:internal:とうぞくのはな}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8897,
+      "id": "8c:1797",
+      "before": "　　跳出不可思议之舞，",
+      "after": "　　跳出{{term:internal:ふしぎなおどり}}，",
+      "bindings": [
+        {
+          "source": "ふしぎなおどり",
+          "translation": "不可思议之舞",
+          "marker": "{{term:internal:ふしぎなおどり}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9496,
+      "id": "8c:2002",
+      "before": "　　就能学会『破坏陷阱』哦！",
+      "after": "　　就能学会『{{term:internal:ワナこわし}}』哦！",
+      "bindings": [
+        {
+          "source": "ワナこわし",
+          "translation": "破坏陷阱",
+          "marker": "{{term:internal:ワナこわし}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9519,
+      "id": "8c:2010",
+      "before": "「要是学会了『破坏陷阱』，",
+      "after": "「要是学会了『{{term:internal:ワナこわし}}』，",
+      "bindings": [
+        {
+          "source": "ワナこわし",
+          "translation": "破坏陷阱",
+          "marker": "{{term:internal:ワナこわし}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9867,
+      "id": "8c:2131",
+      "before": "　　变成贝霍玛呢……。",
+      "after": "　　变成{{term:internal:ベホマ}}呢……。",
+      "bindings": [
+        {
+          "source": "ベホマ",
+          "translation": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9869,
+      "id": "8c:2132",
+      "before": "　　又不是{{term:internal:ホイミ}}。像贝霍玛",
+      "after": "　　又不是{{term:internal:ホイミ}}。像{{term:internal:ベホマ}}",
+      "bindings": [
+        {
+          "source": "ベホマ",
+          "translation": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9870,
+      "id": "8c:2132",
+      "before": "　　又不是贝霍玛～。",
+      "after": "　　又不是{{term:internal:ベホマ}}～。",
+      "bindings": [
+        {
+          "source": "ベホマ",
+          "translation": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9881,
+      "id": "8c:2136",
+      "before": "「呐呐，贝霍玛",
+      "after": "「呐呐，{{term:internal:ベホマ}}",
+      "bindings": [
+        {
+          "source": "ベホマ",
+          "translation": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9951,
+      "id": "8c:2161",
+      "before": "「原来贝霍玛",
+      "after": "「原来{{term:internal:ベホマ}}",
+      "bindings": [
+        {
+          "source": "ベホマ",
+          "translation": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9973,
+      "id": "8c:2168",
+      "before": "　　想要贝霍玛的话，",
+      "after": "　　想要{{term:internal:ベホマ}}的话，",
+      "bindings": [
+        {
+          "source": "ベホマ",
+          "translation": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9976,
+      "id": "8c:2169",
+      "before": "　　我会给你用贝霍玛，",
+      "after": "　　我会给你用{{term:internal:ベホマ}}，",
+      "bindings": [
+        {
+          "source": "ベホマ",
+          "translation": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9986,
+      "id": "8c:2172",
+      "before": "　　只要放上贝霍玛，",
+      "after": "　　只要放上{{term:internal:ベホマ}}，",
+      "bindings": [
+        {
+          "source": "ベホマ",
+          "translation": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9989,
+      "id": "8c:2173",
+      "before": "　　但除了贝霍玛以外",
+      "after": "　　但除了{{term:internal:ベホマ}}以外",
+      "bindings": [
+        {
+          "source": "ベホマ",
+          "translation": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10333,
+      "id": "8c:2310",
+      "before": "「『观察情况』",
+      "after": "「『{{term:internal:ようすをみる}}』",
+      "bindings": [
+        {
+          "source": "ようすをみる",
+          "translation": "观察情况",
+          "marker": "{{term:internal:ようすをみる}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10343,
+      "id": "8c:2314",
+      "before": "「『观察情况』",
+      "after": "「『{{term:internal:ようすをみる}}』",
+      "bindings": [
+        {
+          "source": "ようすをみる",
+          "translation": "观察情况",
+          "marker": "{{term:internal:ようすをみる}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10377,
+      "id": "8c:2326",
+      "before": "　　会使『活力之舞』汪。",
+      "after": "　　会使『{{term:internal:ハッスルダンス}}』汪。",
+      "bindings": [
+        {
+          "source": "ハッスルダンス",
+          "translation": "活力之舞",
+          "marker": "{{term:internal:ハッスルダンス}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10386,
+      "id": "8c:2330",
+      "before": "「『活力之舞』和",
+      "after": "「『{{term:internal:ハッスルダンス}}』和",
+      "bindings": [
+        {
+          "source": "ハッスルダンス",
+          "translation": "活力之舞",
+          "marker": "{{term:internal:ハッスルダンス}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10387,
+      "id": "8c:2330",
+      "before": "　　『不可思议之舞』，你喜欢吗？",
+      "after": "　　『{{term:internal:ふしぎなおどり}}』，你喜欢吗？",
+      "bindings": [
+        {
+          "source": "ふしぎなおどり",
+          "translation": "不可思议之舞",
+          "marker": "{{term:internal:ふしぎなおどり}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10905,
+      "id": "8c:2550",
+      "before": "　　就能学会『大切断』",
+      "after": "　　就能学会『{{term:internal:だいせつだん}}』",
+      "bindings": [
+        {
+          "source": "だいせつだん",
+          "translation": "大切断",
+          "marker": "{{term:internal:だいせつだん}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10916,
+      "id": "8c:2554",
+      "before": "「『大切断』和",
+      "after": "「『{{term:internal:だいせつだん}}』和",
+      "bindings": [
+        {
+          "source": "だいせつだん",
+          "translation": "大切断",
+          "marker": "{{term:internal:だいせつだん}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10994,
+      "id": "8c:2614",
+      "before": "　　米纳迪恩的伤害就会提高咻。",
+      "after": "　　{{term:internal:ミナデイン}}的伤害就会提高咻。",
+      "bindings": [
+        {
+          "source": "ミナデイン",
+          "translation": "米纳迪恩",
+          "marker": "{{term:internal:ミナデイン}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11014,
+      "id": "8c:2622",
+      "before": "　　勇者的米纳迪恩就会更强咻。",
+      "after": "　　勇者的{{term:internal:ミナデイン}}就会更强咻。",
+      "bindings": [
+        {
+          "source": "ミナデイン",
+          "translation": "米纳迪恩",
+          "marker": "{{term:internal:ミナデイン}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11632,
+      "id": "8c:2862",
+      "before": "　　『微风加护』之类的能力。",
+      "after": "　　『{{term:internal:そよかぜのかご}}』之类的能力。",
+      "bindings": [
+        {
+          "source": "そよかぜのかご",
+          "translation": "微风加护",
+          "marker": "{{term:internal:そよかぜのかご}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12506,
+      "id": "8c:3190",
+      "before": "　　好像只有在摆出『自爆架势』的时候",
+      "after": "　　好像只有在摆出『{{term:internal:じばくのかまえ}}』的时候",
+      "bindings": [
+        {
+          "source": "じばくのかまえ",
+          "translation": "自爆架势",
+          "marker": "{{term:internal:じばくのかまえ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12517,
+      "id": "8c:3194",
+      "before": "　　『自爆架势』再动手阿鲁。",
+      "after": "　　『{{term:internal:じばくのかまえ}}』再动手阿鲁。",
+      "bindings": [
+        {
+          "source": "じばくのかまえ",
+          "translation": "自爆架势",
+          "marker": "{{term:internal:じばくのかまえ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13460,
+      "id": "8c:3542",
+      "before": "「像闪电斩这样的招式，",
+      "after": "「像{{term:internal:いなずまぎり}}这样的招式，",
+      "bindings": [
+        {
+          "source": "いなずまぎり",
+          "translation": "闪电斩",
+          "marker": "{{term:internal:いなずまぎり}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13484,
+      "id": "8c:3550",
+      "before": "　　不怕闪电，用闪电斩",
+      "after": "　　不怕闪电，用{{term:internal:いなずまぎり}}",
+      "bindings": [
+        {
+          "source": "いなずまぎり",
+          "translation": "闪电斩",
+          "marker": "{{term:internal:いなずまぎり}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1370,
+      "id": "6f:0003",
+      "before": "能喷出火焰气息的杖。",
+      "after": "能喷出{{term:internal:かえんのいき}}的杖。",
+      "bindings": [
+        {
+          "source": "かえんのいき",
+          "translation": "火焰气息",
+          "marker": "{{term:internal:かえんのいき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1371,
+      "id": "6f:0004",
+      "before": "能喷出闪耀气息的杖。",
+      "after": "能喷出{{term:internal:かがやくいき}}的杖。",
+      "bindings": [
+        {
+          "source": "かがやくいき",
+          "translation": "闪耀气息",
+          "marker": "{{term:internal:かがやくいき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1372,
+      "id": "6f:0005",
+      "before": "能放出奇亚里的杖。",
+      "after": "能放出{{term:internal:キアリー}}的杖。",
+      "bindings": [
+        {
+          "source": "キアリー",
+          "translation": "奇亚里",
+          "marker": "{{term:internal:キアリー}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1373,
+      "id": "6f:0006",
+      "before": "能力之奇亚利克专用的杖哦。",
+      "after": "能力之{{term:internal:キアリク}}专用的杖哦。",
+      "bindings": [
+        {
+          "source": "キアリク",
+          "translation": "奇亚利克",
+          "marker": "{{term:internal:キアリク}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1385,
+      "id": "6f:0013",
+      "before": "能喷出刺骨暴风雪的杖。",
+      "after": "能喷出{{term:internal:こごえるふぶき}}的杖。",
+      "bindings": [
+        {
+          "source": "こごえるふぶき",
+          "translation": "刺骨暴风雪",
+          "marker": "{{term:internal:こごえるふぶき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1392,
+      "id": "6f:0018",
+      "before": "能放出吉果斯帕克的杖。",
+      "after": "能放出{{term:internal:ジゴスパーク}}的杖。",
+      "bindings": [
+        {
+          "source": "ジゴスパーク",
+          "translation": "吉果斯帕克",
+          "marker": "{{term:internal:ジゴスパーク}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1398,
+      "id": "6f:0021",
+      "before": "能喷出冰冷气息的杖。",
+      "after": "能喷出{{term:internal:つめたいいき}}的杖。",
+      "bindings": [
+        {
+          "source": "つめたいいき",
+          "translation": "冰冷气息",
+          "marker": "{{term:internal:つめたいいき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1402,
+      "id": "6f:0024",
+      "before": "能喷出猛烈火焰的杖。",
+      "after": "能喷出{{term:internal:はげしいほのお}}的杖。",
+      "bindings": [
+        {
+          "source": "はげしいほのお",
+          "translation": "猛烈火焰",
+          "marker": "{{term:internal:はげしいほのお}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1403,
+      "id": "6f:0025",
+      "before": "能力之拜基鲁特专用的杖哦。",
+      "after": "能力之{{term:internal:バイキルト}}专用的杖哦。",
+      "bindings": [
+        {
+          "source": "バイキルト",
+          "translation": "拜基鲁特",
+          "marker": "{{term:internal:バイキルト}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1409,
+      "id": "6f:0029",
+      "before": "能喷出火之气息的杖。",
+      "after": "能喷出{{term:internal:ひのいき}}的杖。",
+      "bindings": [
+        {
+          "source": "ひのいき",
+          "translation": "火之气息",
+          "marker": "{{term:internal:ひのいき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1430,
+      "id": "6f:0040",
+      "before": "能放出美拉佐玛的杖。",
+      "after": "能放出{{term:internal:メラゾーマ}}的杖。",
+      "bindings": [
+        {
+          "source": "メラゾーマ",
+          "translation": "美拉佐玛",
+          "marker": "{{term:internal:メラゾーマ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1431,
+      "id": "6f:0041",
+      "before": "能放出美拉的杖。",
+      "after": "能放出{{term:internal:メラ}}的杖。",
+      "bindings": [
+        {
+          "source": "メラ",
+          "translation": "美拉",
+          "marker": "{{term:internal:メラ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1432,
+      "id": "6f:0042",
+      "before": "能放出美拉米的杖。",
+      "after": "能放出{{term:internal:メラミ}}的杖。",
+      "bindings": [
+        {
+          "source": "メラミ",
+          "translation": "美拉米",
+          "marker": "{{term:internal:メラミ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3810,
+      "id": "eb:0031",
+      "before": "只有拥有「水中移动」能力的{{term:internal:魔物}}",
+      "after": "只有拥有「{{term:internal:すいちゅういどう}}」能力的{{term:internal:魔物}}",
+      "bindings": [
+        {
+          "source": "すいちゅういどう",
+          "translation": "水中移动",
+          "marker": "{{term:internal:すいちゅういどう}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4195,
+      "id": "ef:0030",
+      "before": "吐出火之气息，",
+      "after": "吐出{{term:internal:ひのいき}}，",
+      "bindings": [
+        {
+          "source": "ひのいき",
+          "translation": "火之气息",
+          "marker": "{{term:internal:ひのいき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4198,
+      "id": "ef:0031",
+      "before": "吐出火焰气息，",
+      "after": "吐出{{term:internal:かえんのいき}}，",
+      "bindings": [
+        {
+          "source": "かえんのいき",
+          "translation": "火焰气息",
+          "marker": "{{term:internal:かえんのいき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4215,
+      "id": "ef:0036",
+      "before": "吐出刺骨暴风雪，",
+      "after": "吐出{{term:internal:こごえるふぶき}}，",
+      "bindings": [
+        {
+          "source": "こごえるふぶき",
+          "translation": "刺骨暴风雪",
+          "marker": "{{term:internal:こごえるふぶき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4219,
+      "id": "ef:0037",
+      "before": "吐出闪耀气息，",
+      "after": "吐出{{term:internal:かがやくいき}}，",
+      "bindings": [
+        {
+          "source": "かがやくいき",
+          "translation": "闪耀气息",
+          "marker": "{{term:internal:かがやくいき}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 587,
+      "id": "83:0033",
+      "before": "{{term:internal:マギー}}「失落的远古咒文夏纳克啊！",
+      "after": "{{term:internal:マギー}}「失落的远古咒文{{term:internal:シャナク}}啊！",
+      "bindings": [
+        {
+          "source": "シャナク",
+          "translation": "夏纳克",
+          "marker": "{{term:internal:シャナク}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 1103,
+      "id": "83:0292",
+      "before": "『对被夏德等冻住的敌人",
+      "after": "『对被{{term:internal:ヒャド}}等冻住的敌人",
+      "bindings": [
+        {
+          "source": "ヒャド",
+          "translation": "夏德",
+          "marker": "{{term:internal:ヒャド}}"
+        }
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 118,
+      "id": "81:0036",
+      "before": "发射了激光！",
+      "after": "发射了{{term:internal:レーザー}}！",
+      "bindings": [
+        {
+          "source": "レーザー",
+          "translation": "激光",
+          "marker": "{{term:internal:レーザー}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 621,
+      "id": "81:0312",
+      "before": "分裂了！",
+      "after": "{{term:internal:ぶんれつ}}了！",
+      "bindings": [
+        {
+          "source": "ぶんれつ",
+          "translation": "分裂",
+          "marker": "{{term:internal:ぶんれつ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4389,
+      "id": "8c:0125",
+      "before": "给撞飞了",
+      "after": "给{{term:internal:つきとばし}}了",
+      "bindings": [
+        {
+          "source": "つきとばし",
+          "translation": "撞飞",
+          "marker": "{{term:internal:つきとばし}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8666,
+      "id": "8c:1720",
+      "before": "「转圈！跳跃！",
+      "after": "「转圈！{{term:internal:ジャンプ}}！",
+      "bindings": [
+        {
+          "source": "ジャンプ",
+          "translation": "跳跃",
+          "marker": "{{term:internal:ジャンプ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11509,
+      "id": "8c:2818",
+      "before": "「吾已习得『激光』。",
+      "after": "「吾已习得『{{term:internal:レーザー}}』。",
+      "bindings": [
+        {
+          "source": "レーザー",
+          "translation": "激光",
+          "marker": "{{term:internal:レーザー}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11547,
+      "id": "8c:2830",
+      "before": "　　其名为『激光』哒。",
+      "after": "　　其名为『{{term:internal:レーザー}}』哒。",
+      "bindings": [
+        {
+          "source": "レーザー",
+          "translation": "激光",
+          "marker": "{{term:internal:レーザー}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11561,
+      "id": "8c:2836",
+      "before": "「激光能量",
+      "after": "「{{term:internal:レーザー}}能量",
+      "bindings": [
+        {
+          "source": "レーザー",
+          "translation": "激光",
+          "marker": "{{term:internal:レーザー}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11563,
+      "id": "8c:2837",
+      "before": "「激光准备完毕。",
+      "after": "「{{term:internal:レーザー}}准备完毕。",
+      "bindings": [
+        {
+          "source": "レーザー",
+          "translation": "激光",
+          "marker": "{{term:internal:レーザー}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4165,
+      "id": "ef:0022",
+      "before": "跳跃攻击，",
+      "after": "{{term:internal:ジャンプ}}攻击，",
+      "bindings": [
+        {
+          "source": "ジャンプ",
+          "translation": "跳跃",
+          "marker": "{{term:internal:ジャンプ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4172,
+      "id": "ef:0024",
+      "before": "高功率激光，",
+      "after": "高功率{{term:internal:レーザー}}，",
+      "bindings": [
+        {
+          "source": "レーザー",
+          "translation": "激光",
+          "marker": "{{term:internal:レーザー}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4376,
+      "id": "ef:0091",
+      "before": "眼瞳瞪视",
+      "after": "眼瞳{{term:internal:にらみつけ}}",
+      "bindings": [
+        {
+          "source": "にらみつけ",
+          "translation": "瞪视",
+          "marker": "{{term:internal:にらみつけ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4519,
+      "id": "ef:0130",
+      "before": "分裂，数量增加到",
+      "after": "{{term:internal:ぶんれつ}}，数量增加到",
+      "bindings": [
+        {
+          "source": "ぶんれつ",
+          "translation": "分裂",
+          "marker": "{{term:internal:ぶんれつ}}"
+        }
+      ]
+    }
+  ]
+}

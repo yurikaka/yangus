@@ -1,0 +1,132 @@
+{
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4172,
+      "id": "ef:0024",
+      "before": "高功率激光，",
+      "after": "高功率{{term:internal:レーザー}}，",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 118,
+      "id": "81:0036",
+      "before": "发射了激光！",
+      "after": "发射了{{term:internal:レーザー}}！",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7153,
+      "id": "8c:1134",
+      "before": "　　或贝{{term:internal:ホイミ}}{{term:atlas:スライム}}，",
+      "after": "　　或{{term:atlas:ベホイミスライム}}，",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9796,
+      "id": "8c:2106",
+      "before": "「接下来这记巴希{{term:internal:ルーラ}}，",
+      "after": "「接下来这记{{term:internal:バシルーラ}}，",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9859,
+      "id": "8c:2129",
+      "before": "「给人类放贝{{term:internal:ホイミ}}，",
+      "after": "「给人类放{{term:internal:ベホイミ}}，",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9861,
+      "id": "8c:2130",
+      "before": "「俺会用贝{{term:internal:ホイミ}}",
+      "after": "「俺会用{{term:internal:ベホイミ}}",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9866,
+      "id": "8c:2131",
+      "before": "　　哪天贝{{term:internal:ホイミ}}能不能",
+      "after": "　　哪天{{term:internal:ベホイミ}}能不能",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9883,
+      "id": "8c:2136",
+      "before": "　　贝{{term:internal:ホイミ}}就足够了吧。",
+      "after": "　　{{term:internal:ベホイミ}}就足够了吧。",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9884,
+      "id": "8c:2137",
+      "before": "「想要贝{{term:internal:ホイミ}}的话，",
+      "after": "「想要{{term:internal:ベホイミ}}的话，",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9890,
+      "id": "8c:2139",
+      "before": "　　贝{{term:internal:ホイミ}}要放个痛快咯。",
+      "after": "　　{{term:internal:ベホイミ}}要放个痛快咯。",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9892,
+      "id": "8c:2140",
+      "before": "　　给你用的贝{{term:internal:ホイミ}}，",
+      "after": "　　给你用的{{term:internal:ベホイミ}}，",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9900,
+      "id": "8c:2142",
+      "before": "　　我随时给你放贝{{term:internal:ホイミ}}哦。",
+      "after": "　　我随时给你放{{term:internal:ベホイミ}}哦。",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11509,
+      "id": "8c:2818",
+      "before": "「吾已习得『激光』。",
+      "after": "「吾已习得『{{term:internal:レーザー}}』。",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11547,
+      "id": "8c:2830",
+      "before": "　　其名为『激光』哒。",
+      "after": "　　其名为『{{term:internal:レーザー}}』哒。",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11561,
+      "id": "8c:2836",
+      "before": "「激光能量",
+      "after": "「{{term:internal:レーザー}}能量",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11563,
+      "id": "8c:2837",
+      "before": "「激光准备完毕。",
+      "after": "「{{term:internal:レーザー}}准备完毕。",
+      "reason": "语境确认完整技能或怪物名，避免引用名称内部的另一技能。"
+    }
+  ]
+}

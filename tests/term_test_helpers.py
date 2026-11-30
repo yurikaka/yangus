@@ -45,9 +45,24 @@ MANDRA=json.loads((ROOT/'reports/曼德拉不同日文名独立管理.json').rea
 MANDRA_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MANDRA}
 PIORIM=json.loads((ROOT/'reports/皮欧利姆并列省略名称绑定.json').read_text(encoding='utf-8'))['changes']
 PIORIM_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PIORIM}
+ABILITY_NAMES=json.loads((ROOT/'reports/能力名称表完整术语绑定.json').read_text(encoding='utf-8'))['changes']
+ABILITY_NAMES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_NAMES}
+ABILITY_CROSS=json.loads((ROOT/'reports/能力术语跨文本绑定记录.json').read_text(encoding='utf-8'))['entries']
+ABILITY_CROSS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_CROSS}
+ABILITY_CONTEXT=json.loads((ROOT/'reports/能力名称上下文与嵌套修正.json').read_text(encoding='utf-8'))['changes']
+ABILITY_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in ABILITY_CONTEXT_BEFORE:
+  before,after=ABILITY_CONTEXT_BEFORE[key]
+  if value==after:value=before
+ if key in ABILITY_CROSS_BEFORE:
+  before,after=ABILITY_CROSS_BEFORE[key]
+  if value==after:value=before
+ if key in ABILITY_NAMES_BEFORE:
+  before,after=ABILITY_NAMES_BEFORE[key]
+  if value==after:value=before
  if key in PIORIM_BEFORE:
   before,after=PIORIM_BEFORE[key]
   if value==after:value=before

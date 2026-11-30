@@ -711,7 +711,7 @@
     "id": "81:0036",
     "span": 0,
     "source": "レーザーをうった！",
-    "translation": "发射了激光！"
+    "translation": "发射了{{term:internal:レーザー}}！"
   },
   {
     "id": "81:0036",
@@ -3381,7 +3381,7 @@
     "id": "81:0265",
     "span": 0,
     "source": "きょうふうの効果がきれた。",
-    "translation": "狂风的效果消失了。"
+    "translation": "{{term:internal:きょうふう}}的效果消失了。"
   },
   {
     "id": "81:0265",
@@ -5577,7 +5577,7 @@
     "id": "81:0441",
     "span": 0,
     "source": "だいぼうぎょ中は",
-    "translation": "大防御期间"
+    "translation": "{{term:internal:だいぼうぎょ}}期间"
   },
   {
     "id": "81:0441",
@@ -24243,7 +24243,7 @@
     "id": "8c:0000",
     "span": 3,
     "source": "　　こだいのぎしきを　とりおこなうぞ。",
-    "translation": "　　吾要举行古代仪式。"
+    "translation": "　　吾要举行{{term:internal:こだいのぎしき}}。"
   },
   {
     "id": "8c:0001",
@@ -24273,13 +24273,13 @@
     "id": "8c:0002",
     "span": 0,
     "source": "「仲間が『はかおとし』で",
-    "translation": "「伙伴靠『留下坟墓』留下墓碑后，"
+    "translation": "「伙伴靠『{{term:internal:はかおとし}}』留下墓碑后，"
   },
   {
     "id": "8c:0002",
     "span": 1,
     "source": "　　落としたハカに　『こだいのぎしき』",
-    "translation": "对墓碑施放『古代仪式』，"
+    "translation": "对墓碑施放『{{term:internal:こだいのぎしき}}』，"
   },
   {
     "id": "8c:0002",
@@ -24387,7 +24387,7 @@
     "id": "8c:0008",
     "span": 1,
     "source": "　　こだいのぎしき　なんですよ！",
-    "translation": "是古代仪式哦！"
+    "translation": "是{{term:internal:こだいのぎしき}}哦！"
   },
   {
     "id": "8c:0008",
@@ -24411,13 +24411,13 @@
     "id": "8c:0010",
     "span": 0,
     "source": "「仲間が『はかおとし』で",
-    "translation": "「伙伴靠『留下坟墓』留下墓碑后，"
+    "translation": "「伙伴靠『{{term:internal:はかおとし}}』留下墓碑后，"
   },
   {
     "id": "8c:0010",
     "span": 1,
     "source": "　　落としたハカに　『こだいのぎしき』",
-    "translation": "对墓碑施放『古代仪式』，"
+    "translation": "对墓碑施放『{{term:internal:こだいのぎしき}}』，"
   },
   {
     "id": "8c:0010",
@@ -25119,13 +25119,13 @@
     "id": "8c:0054",
     "span": 1,
     "source": "　　『きょうふう』を　おぼえるらしい。",
-    "translation": "能学会『狂风』。"
+    "translation": "能学会『{{term:internal:きょうふう}}』。"
   },
   {
     "id": "8c:0054",
     "span": 2,
     "source": "　　『ひのいき』とかを　ふせげるんだ。",
-    "translation": "可以防住『火之气息』什么的。"
+    "translation": "可以防住『{{term:internal:ひのいき}}』什么的。"
   },
   {
     "id": "8c:0055",
@@ -25239,13 +25239,13 @@
     "id": "8c:0062",
     "span": 0,
     "source": "「『きょうふう』があれば",
-    "translation": "「有『狂风』的话，"
+    "translation": "「有『{{term:internal:きょうふう}}』的话，"
   },
   {
     "id": "8c:0062",
     "span": 1,
     "source": "　　『ひのいき』とかも　こわくないわよ。",
-    "translation": "『火之气息』什么的也不可怕了。"
+    "translation": "『{{term:internal:ひのいき}}』什么的也不可怕了。"
   },
   {
     "id": "8c:0062",
@@ -25299,7 +25299,7 @@
     "id": "8c:0066",
     "span": 1,
     "source": "　　レベルが上がると『ふういんむこう』の",
-    "translation": "好像能学会『封印无效』的"
+    "translation": "好像能学会『{{term:internal:ふういんむこう}}』的"
   },
   {
     "id": "8c:0066",
@@ -25503,7 +25503,7 @@
     "id": "8c:0078",
     "span": 1,
     "source": "　　『ふういんむこう』という　チカラを",
-    "translation": "能学会叫做『封印无效』的"
+    "translation": "能学会叫做『{{term:internal:ふういんむこう}}』的"
   },
   {
     "id": "8c:0078",
@@ -28683,7 +28683,7 @@
     "id": "8c:0262",
     "span": 1,
     "source": "　　敵に使えば　何かモノを落とすことが",
-    "translation": "　　弹飞道具这招，"
+    "translation": "　　{{term:internal:アイテムはじき}}这招，"
   },
   {
     "id": "8c:0262",
@@ -28755,7 +28755,7 @@
     "id": "8c:0266",
     "span": 0,
     "source": "「敵の魔物に",
-    "translation": "「对敌人用弹飞道具，"
+    "translation": "「对敌人用{{term:internal:アイテムはじき}}，"
   },
   {
     "id": "8c:0266",
@@ -28983,7 +28983,7 @@
     "id": "8c:0278",
     "span": 0,
     "source": "「『なかまをよぶ』は",
-    "translation": "「召唤伙伴这个能力，"
+    "translation": "「{{term:internal:なかまをよぶ}}这个能力，"
   },
   {
     "id": "8c:0278",
@@ -29127,7 +29127,7 @@
     "id": "8c:0286",
     "span": 2,
     "source": "　　『なかまをよぶ』を使うといいわ。",
-    "translation": "　　就用召唤伙伴吧。"
+    "translation": "　　就用{{term:internal:なかまをよぶ}}吧。"
   },
   {
     "id": "8c:0287",
@@ -32127,7 +32127,7 @@
     "id": "8c:0502",
     "span": 0,
     "source": "「『ミナデイン』という",
-    "translation": "「『米纳迪恩』这个"
+    "translation": "「『{{term:internal:ミナデイン}}』这个"
   },
   {
     "id": "8c:0502",
@@ -32199,7 +32199,7 @@
     "id": "8c:0506",
     "span": 2,
     "source": "　　『ミナデイン』をおぼえるんじゃ。",
-    "translation": "　　就能学会『米纳迪恩』哦。"
+    "translation": "　　就能学会『{{term:internal:ミナデイン}}』哦。"
   },
   {
     "id": "8c:0507",
@@ -32877,7 +32877,7 @@
     "id": "8c:0546",
     "span": 1,
     "source": "　　『のろいのささやき』を　おぼえるらしい。",
-    "translation": "　　好像就会习得『诅咒的低语』。"
+    "translation": "　　好像就会习得『{{term:internal:のろいのささやき}}』。"
   },
   {
     "id": "8c:0546",
@@ -32997,7 +32997,7 @@
     "id": "8c:0554",
     "span": 1,
     "source": "　　『のろいのささやき』の　のうりょくを",
-    "translation": "　　学会『诅咒的低语』的"
+    "translation": "　　学会『{{term:internal:のろいのささやき}}』的"
   },
   {
     "id": "8c:0554",
@@ -35973,7 +35973,7 @@
     "id": "8c:0726",
     "span": 1,
     "source": "　　命令されてても　やっちゃうんだってよ。",
-    "translation": "　　还是会忍不住『观察情况』。"
+    "translation": "　　还是会忍不住『{{term:internal:ようすをみる}}』。"
   },
   {
     "id": "8c:0726",
@@ -36027,7 +36027,7 @@
     "id": "8c:0730",
     "span": 0,
     "source": "「『ようすをみる』のは",
-    "translation": "「『观察情况』是"
+    "translation": "「『{{term:internal:ようすをみる}}』是"
   },
   {
     "id": "8c:0730",
@@ -41943,7 +41943,7 @@
     "id": "8c:1077",
     "span": 0,
     "source": "「私の　ひかりのはどうで",
-    "translation": "「用我的光之波动，"
+    "translation": "「用我的{{term:internal:ひかりのはどう}}，"
   },
   {
     "id": "8c:1077",
@@ -42921,7 +42921,7 @@
     "id": "8c:1134",
     "span": 1,
     "source": "　　ベホイミなスライムを配合すると",
-    "translation": "　　或贝{{term:internal:ホイミ}}{{term:atlas:スライム}}，"
+    "translation": "　　或{{term:atlas:ベホイミスライム}}，"
   },
   {
     "id": "8c:1134",
@@ -45117,13 +45117,13 @@
     "id": "8c:1266",
     "span": 0,
     "source": "「『しんそく』ヲ　モツ",
-    "translation": "「给持有『神速』的"
+    "translation": "「给持有『{{term:internal:しんそく}}』的"
   },
   {
     "id": "8c:1266",
     "span": 1,
     "source": "　　マモノニ　『れんぞくこうげき』ヲ",
-    "translation": "　　魔物，附上『连续攻击』"
+    "translation": "　　魔物，附上『{{term:internal:れんぞくこうげき}}』"
   },
   {
     "id": "8c:1266",
@@ -45297,13 +45297,13 @@
     "id": "8c:1278",
     "span": 0,
     "source": "「『れんぞくこうげき』ト",
-    "translation": "「把『连续攻击』和"
+    "translation": "「把『{{term:internal:れんぞくこうげき}}』和"
   },
   {
     "id": "8c:1278",
     "span": 1,
     "source": "　　『しんそく』ヲ　アワセルノ。",
-    "translation": "　　『神速』组合起来。"
+    "translation": "　　『{{term:internal:しんそく}}』组合起来。"
   },
   {
     "id": "8c:1278",
@@ -46113,7 +46113,7 @@
     "id": "8c:1378",
     "span": 2,
     "source": "　　おぼえるのね。",
-    "translation": "　　会习得『大切断』的呢。"
+    "translation": "　　会习得『{{term:internal:だいせつだん}}』的呢。"
   },
   {
     "id": "8c:1379",
@@ -46311,7 +46311,7 @@
     "id": "8c:1390",
     "span": 1,
     "source": "　　ダッシュランが　おぼえるのですって",
-    "translation": "　　会习得『大切断』的哟，"
+    "translation": "　　会习得『{{term:internal:だいせつだん}}』的哟，"
   },
   {
     "id": "8c:1390",
@@ -46887,7 +46887,7 @@
     "id": "8c:1422",
     "span": 0,
     "source": "「『かべぬけ』のワザは",
-    "translation": "「『穿墙』这个技能，"
+    "translation": "「『{{term:internal:かべぬけ}}』这个技能，"
   },
   {
     "id": "8c:1422",
@@ -51693,7 +51693,7 @@
     "id": "8c:1702",
     "span": 1,
     "source": "　　『とうぞくのはな』を　おぼえるんだ。",
-    "translation": "　　会学到『盗贼之鼻』。"
+    "translation": "　　会学到『{{term:internal:とうぞくのはな}}』。"
   },
   {
     "id": "8c:1702",
@@ -51831,7 +51831,7 @@
     "id": "8c:1710",
     "span": 0,
     "source": "「『とうぞくのはな』が",
-    "translation": "「有『盗贼之鼻』的话，"
+    "translation": "「有『{{term:internal:とうぞくのはな}}』的话，"
   },
   {
     "id": "8c:1710",
@@ -53385,7 +53385,7 @@
     "id": "8c:1797",
     "span": 1,
     "source": "　　ふしぎなおどりが　おどれると",
-    "translation": "　　跳出不可思议之舞，"
+    "translation": "　　跳出{{term:internal:ふしぎなおどり}}，"
   },
   {
     "id": "8c:1797",
@@ -56979,7 +56979,7 @@
     "id": "8c:2002",
     "span": 1,
     "source": "　　『ワナこわし』を　おぼえるぞ！",
-    "translation": "　　就能学会『破坏陷阱』哦！"
+    "translation": "　　就能学会『{{term:internal:ワナこわし}}』哦！"
   },
   {
     "id": "8c:2002",
@@ -57117,7 +57117,7 @@
     "id": "8c:2010",
     "span": 0,
     "source": "「『ワナこわし』を",
-    "translation": "「要是学会了『破坏陷阱』，"
+    "translation": "「要是学会了『{{term:internal:ワナこわし}}』，"
   },
   {
     "id": "8c:2010",
@@ -58779,7 +58779,7 @@
     "id": "8c:2106",
     "span": 0,
     "source": "「次のバシルーラは",
-    "translation": "「接下来这记巴希{{term:internal:ルーラ}}，"
+    "translation": "「接下来这记{{term:internal:バシルーラ}}，"
   },
   {
     "id": "8c:2106",
@@ -59157,7 +59157,7 @@
     "id": "8c:2129",
     "span": 0,
     "source": "「ニンゲンに　ベホイミ",
-    "translation": "「给人类放贝{{term:internal:ホイミ}}，"
+    "translation": "「给人类放{{term:internal:ベホイミ}}，"
   },
   {
     "id": "8c:2129",
@@ -59169,7 +59169,7 @@
     "id": "8c:2130",
     "span": 0,
     "source": "「ベホイミで　",
-    "translation": "「俺会用贝{{term:internal:ホイミ}}"
+    "translation": "「俺会用{{term:internal:ベホイミ}}"
   },
   {
     "id": "8c:2130",
@@ -59199,13 +59199,13 @@
     "id": "8c:2131",
     "span": 1,
     "source": "　　いつか　ベホイミが　ベホマに",
-    "translation": "　　哪天贝{{term:internal:ホイミ}}能不能"
+    "translation": "　　哪天{{term:internal:ベホイミ}}能不能"
   },
   {
     "id": "8c:2131",
     "span": 2,
     "source": "　　ならないかなあ……。",
-    "translation": "　　变成贝霍玛呢……。"
+    "translation": "　　变成{{term:internal:ベホマ}}呢……。"
   },
   {
     "id": "8c:2132",
@@ -59217,13 +59217,13 @@
     "id": "8c:2132",
     "span": 1,
     "source": "　　ホイミじゃない。ベホマのようで",
-    "translation": "　　又不是{{term:internal:ホイミ}}。像贝霍玛"
+    "translation": "　　又不是{{term:internal:ホイミ}}。像{{term:internal:ベホマ}}"
   },
   {
     "id": "8c:2132",
     "span": 2,
     "source": "　　ベホマじゃない～。",
-    "translation": "　　又不是贝霍玛～。"
+    "translation": "　　又不是{{term:internal:ベホマ}}～。"
   },
   {
     "id": "8c:2133",
@@ -59289,7 +59289,7 @@
     "id": "8c:2136",
     "span": 0,
     "source": "「ねえねえ　ベホマって",
-    "translation": "「呐呐，贝霍玛"
+    "translation": "「呐呐，{{term:internal:ベホマ}}"
   },
   {
     "id": "8c:2136",
@@ -59301,13 +59301,13 @@
     "id": "8c:2136",
     "span": 2,
     "source": "　　ベホイミで　じゅうぶん　だよね。",
-    "translation": "　　贝{{term:internal:ホイミ}}就足够了吧。"
+    "translation": "　　{{term:internal:ベホイミ}}就足够了吧。"
   },
   {
     "id": "8c:2137",
     "span": 0,
     "source": "「ベホイミしてほしいなら",
-    "translation": "「想要贝{{term:internal:ホイミ}}的话，"
+    "translation": "「想要{{term:internal:ベホイミ}}的话，"
   },
   {
     "id": "8c:2137",
@@ -59343,7 +59343,7 @@
     "id": "8c:2139",
     "span": 1,
     "source": "　　がんがん　ベホイミするわよっ。",
-    "translation": "　　贝{{term:internal:ホイミ}}要放个痛快咯。"
+    "translation": "　　{{term:internal:ベホイミ}}要放个痛快咯。"
   },
   {
     "id": "8c:2140",
@@ -59355,7 +59355,7 @@
     "id": "8c:2140",
     "span": 1,
     "source": "　　あなたに使う　ベホイミなんか",
-    "translation": "　　给你用的贝{{term:internal:ホイミ}}，"
+    "translation": "　　给你用的{{term:internal:ベホイミ}}，"
   },
   {
     "id": "8c:2140",
@@ -59403,7 +59403,7 @@
     "id": "8c:2142",
     "span": 3,
     "source": "　　いつでも　ベホイミするからね。",
-    "translation": "　　我随时给你放贝{{term:internal:ホイミ}}哦。"
+    "translation": "　　我随时给你放{{term:internal:ベホイミ}}哦。"
   },
   {
     "id": "8c:2143",
@@ -59709,7 +59709,7 @@
     "id": "8c:2161",
     "span": 0,
     "source": "「そっか　ニンゲンにも",
-    "translation": "「原来贝霍玛"
+    "translation": "「原来{{term:internal:ベホマ}}"
   },
   {
     "id": "8c:2161",
@@ -59841,7 +59841,7 @@
     "id": "8c:2168",
     "span": 1,
     "source": "　　ベホマしてほしいなら　もっと",
-    "translation": "　　想要贝霍玛的话，"
+    "translation": "　　想要{{term:internal:ベホマ}}的话，"
   },
   {
     "id": "8c:2168",
@@ -59859,7 +59859,7 @@
     "id": "8c:2169",
     "span": 1,
     "source": "　　ていどには　ベホマしてあげるから",
-    "translation": "　　我会给你用贝霍玛，"
+    "translation": "　　我会给你用{{term:internal:ベホマ}}，"
   },
   {
     "id": "8c:2169",
@@ -59919,7 +59919,7 @@
     "id": "8c:2172",
     "span": 1,
     "source": "　　魔物でも　ベホマをかければ",
-    "translation": "　　只要放上贝霍玛，"
+    "translation": "　　只要放上{{term:internal:ベホマ}}，"
   },
   {
     "id": "8c:2172",
@@ -59937,7 +59937,7 @@
     "id": "8c:2173",
     "span": 1,
     "source": "　　いいけど　ベホマ以外は　あたしに",
-    "translation": "　　但除了贝霍玛以外"
+    "translation": "　　但除了{{term:internal:ベホマ}}以外"
   },
   {
     "id": "8c:2173",
@@ -62001,7 +62001,7 @@
     "id": "8c:2310",
     "span": 0,
     "source": "「『ようすをみる』のは",
-    "translation": "「『观察情况』"
+    "translation": "「『{{term:internal:ようすをみる}}』"
   },
   {
     "id": "8c:2310",
@@ -62061,7 +62061,7 @@
     "id": "8c:2314",
     "span": 0,
     "source": "「『ようすをみる』のは",
-    "translation": "「『观察情况』"
+    "translation": "「『{{term:internal:ようすをみる}}』"
   },
   {
     "id": "8c:2314",
@@ -62265,7 +62265,7 @@
     "id": "8c:2326",
     "span": 2,
     "source": "　　『ハッスルダンス』の使い手ワン。",
-    "translation": "　　会使『活力之舞』汪。"
+    "translation": "　　会使『{{term:internal:ハッスルダンス}}』汪。"
   },
   {
     "id": "8c:2327",
@@ -62319,13 +62319,13 @@
     "id": "8c:2330",
     "span": 0,
     "source": "「『ハッスルダンス』や",
-    "translation": "「『活力之舞』和"
+    "translation": "「『{{term:internal:ハッスルダンス}}』和"
   },
   {
     "id": "8c:2330",
     "span": 1,
     "source": "　　『ふしぎなおどり』は　お好き？",
-    "translation": "　　『不可思议之舞』，你喜欢吗？"
+    "translation": "　　『{{term:internal:ふしぎなおどり}}』，你喜欢吗？"
   },
   {
     "id": "8c:2330",
@@ -65433,7 +65433,7 @@
     "id": "8c:2550",
     "span": 1,
     "source": "　　上がると　『だいせつだん』や",
-    "translation": "　　就能学会『大切断』"
+    "translation": "　　就能学会『{{term:internal:だいせつだん}}』"
   },
   {
     "id": "8c:2550",
@@ -65499,7 +65499,7 @@
     "id": "8c:2554",
     "span": 0,
     "source": "「『だいせつだん』や",
-    "translation": "「『大切断』和"
+    "translation": "「『{{term:internal:だいせつだん}}』和"
   },
   {
     "id": "8c:2554",
@@ -65967,7 +65967,7 @@
     "id": "8c:2614",
     "span": 2,
     "source": "　　そばにいると　ダメージアップでしゅ。　　",
-    "translation": "　　米纳迪恩的伤害就会提高咻。"
+    "translation": "　　{{term:internal:ミナデイン}}的伤害就会提高咻。"
   },
   {
     "id": "8c:2615",
@@ -66087,7 +66087,7 @@
     "id": "8c:2622",
     "span": 1,
     "source": "　　そばに　ファイター以外のプチや",
-    "translation": "　　勇者的米纳迪恩就会更强咻。"
+    "translation": "　　勇者的{{term:internal:ミナデイン}}就会更强咻。"
   },
   {
     "id": "8c:2622",
@@ -69057,7 +69057,7 @@
     "id": "8c:2818",
     "span": 0,
     "source": "「『レーザー』をおぼえた",
-    "translation": "「吾已习得『激光』。"
+    "translation": "「吾已习得『{{term:internal:レーザー}}』。"
   },
   {
     "id": "8c:2818",
@@ -69285,7 +69285,7 @@
     "id": "8c:2830",
     "span": 1,
     "source": "　　その名は『レーザー』と　いうのダ。",
-    "translation": "　　其名为『激光』哒。"
+    "translation": "　　其名为『{{term:internal:レーザー}}』哒。"
   },
   {
     "id": "8c:2831",
@@ -69369,7 +69369,7 @@
     "id": "8c:2836",
     "span": 0,
     "source": "「レーザー　エネルギー",
-    "translation": "「激光能量"
+    "translation": "「{{term:internal:レーザー}}能量"
   },
   {
     "id": "8c:2836",
@@ -69381,7 +69381,7 @@
     "id": "8c:2837",
     "span": 0,
     "source": "「レーザーじゅんび完了。",
-    "translation": "「激光准备完毕。"
+    "translation": "「{{term:internal:レーザー}}准备完毕。"
   },
   {
     "id": "8c:2837",
@@ -69795,7 +69795,7 @@
     "id": "8c:2862",
     "span": 1,
     "source": "　　はやく　おぼえたいなあ。",
-    "translation": "　　『微风加护』之类的能力。"
+    "translation": "　　『{{term:internal:そよかぜのかご}}』之类的能力。"
   },
   {
     "id": "8c:2862",
@@ -75039,7 +75039,7 @@
     "id": "8c:3190",
     "span": 1,
     "source": "　　『じばくのかまえ』をとったときにしか",
-    "translation": "　　好像只有在摆出『自爆架势』的时候"
+    "translation": "　　好像只有在摆出『{{term:internal:じばくのかまえ}}』的时候"
   },
   {
     "id": "8c:3190",
@@ -75105,7 +75105,7 @@
     "id": "8c:3194",
     "span": 2,
     "source": "　　とるタイミングを　待つことアルね。",
-    "translation": "　　『自爆架势』再动手阿鲁。"
+    "translation": "　　『{{term:internal:じばくのかまえ}}』再动手阿鲁。"
   },
   {
     "id": "8c:3195",
@@ -80763,7 +80763,7 @@
     "id": "8c:3542",
     "span": 0,
     "source": "「いなずまぎり　なんかの",
-    "translation": "「像闪电斩这样的招式，"
+    "translation": "「像{{term:internal:いなずまぎり}}这样的招式，"
   },
   {
     "id": "8c:3542",
@@ -80907,7 +80907,7 @@
     "id": "8c:3550",
     "span": 1,
     "source": "　　弱くなくても　いなずまぎり　とかを",
-    "translation": "　　不怕闪电，用闪电斩"
+    "translation": "　　不怕闪电，用{{term:internal:いなずまぎり}}"
   },
   {
     "id": "8c:3550",

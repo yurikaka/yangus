@@ -8223,25 +8223,25 @@
     "id": "6f:0003",
     "span": 0,
     "source": "かえんのいきを　出す杖だぞ。",
-    "translation": "能喷出火焰气息的杖。"
+    "translation": "能喷出{{term:internal:かえんのいき}}的杖。"
   },
   {
     "id": "6f:0004",
     "span": 0,
     "source": "かがやくいきを　出す杖だぞ。",
-    "translation": "能喷出闪耀气息的杖。"
+    "translation": "能喷出{{term:internal:かがやくいき}}的杖。"
   },
   {
     "id": "6f:0005",
     "span": 0,
     "source": "キアリーを　出すつえだぞ。",
-    "translation": "能放出奇亚里的杖。"
+    "translation": "能放出{{term:internal:キアリー}}的杖。"
   },
   {
     "id": "6f:0006",
     "span": 0,
     "source": "のうりょくのキアリク用の杖だよ。",
-    "translation": "能力之奇亚利克专用的杖哦。"
+    "translation": "能力之{{term:internal:キアリク}}专用的杖哦。"
   },
   {
     "id": "6f:0006",
@@ -8313,7 +8313,7 @@
     "id": "6f:0013",
     "span": 0,
     "source": "こごえるふぶきを　出す杖だぞ。",
-    "translation": "能喷出刺骨暴风雪的杖。"
+    "translation": "能喷出{{term:internal:こごえるふぶき}}的杖。"
   },
   {
     "id": "6f:0014",
@@ -8355,7 +8355,7 @@
     "id": "6f:0018",
     "span": 0,
     "source": "ジゴスパークを　出す杖だぞ。",
-    "translation": "能放出吉果斯帕克的杖。"
+    "translation": "能放出{{term:internal:ジゴスパーク}}的杖。"
   },
   {
     "id": "6f:0019",
@@ -8391,7 +8391,7 @@
     "id": "6f:0021",
     "span": 0,
     "source": "つめたいいきを　出す杖だぞ。",
-    "translation": "能喷出冰冷气息的杖。"
+    "translation": "能喷出{{term:internal:つめたいいき}}的杖。"
   },
   {
     "id": "6f:0022",
@@ -8415,13 +8415,13 @@
     "id": "6f:0024",
     "span": 0,
     "source": "はげしいほのおを　出す杖だぞ。",
-    "translation": "能喷出猛烈火焰的杖。"
+    "translation": "能喷出{{term:internal:はげしいほのお}}的杖。"
   },
   {
     "id": "6f:0025",
     "span": 0,
     "source": "能力のバイキルト用の杖ですよ。",
-    "translation": "能力之拜基鲁特专用的杖哦。"
+    "translation": "能力之{{term:internal:バイキルト}}专用的杖哦。"
   },
   {
     "id": "6f:0026",
@@ -8457,7 +8457,7 @@
     "id": "6f:0029",
     "span": 0,
     "source": "ひのいきを　出す杖だぞ。",
-    "translation": "能喷出火之气息的杖。"
+    "translation": "能喷出{{term:internal:ひのいき}}的杖。"
   },
   {
     "id": "6f:0030",
@@ -8583,19 +8583,19 @@
     "id": "6f:0040",
     "span": 0,
     "source": "メラゾーマを　出す杖だぞ。",
-    "translation": "能放出美拉佐玛的杖。"
+    "translation": "能放出{{term:internal:メラゾーマ}}的杖。"
   },
   {
     "id": "6f:0041",
     "span": 0,
     "source": "メラを　出す杖だぞ。",
-    "translation": "能放出美拉的杖。"
+    "translation": "能放出{{term:internal:メラ}}的杖。"
   },
   {
     "id": "6f:0042",
     "span": 0,
     "source": "メラミを　出す杖だぞ。",
-    "translation": "能放出美拉米的杖。"
+    "translation": "能放出{{term:internal:メラミ}}的杖。"
   },
   {
     "id": "6f:0043",
@@ -22863,7 +22863,7 @@
     "id": "eb:0031",
     "span": 2,
     "source": "のうりょくで「すいちゅういどう」を持っている",
-    "translation": "只有拥有「水中移动」能力的{{term:internal:魔物}}"
+    "translation": "只有拥有「{{term:internal:すいちゅういどう}}」能力的{{term:internal:魔物}}"
   },
   {
     "id": "eb:0031",
@@ -23709,25 +23709,25 @@
     "id": "ee:0001",
     "span": 0,
     "source": "あくまぎり",
-    "translation": "斩魔"
+    "translation": "{{term:internal:あくまぎり}}"
   },
   {
     "id": "ee:0002",
     "span": 0,
     "source": "いなずまぎり",
-    "translation": "闪电斩"
+    "translation": "{{term:internal:いなずまぎり}}"
   },
   {
     "id": "ee:0003",
     "span": 0,
     "source": "えだはらい",
-    "translation": "扫枝"
+    "translation": "{{term:internal:えだはらい}}"
   },
   {
     "id": "ee:0004",
     "span": 0,
     "source": "けものぎり",
-    "translation": "斩兽"
+    "translation": "{{term:internal:けものぎり}}"
   },
   {
     "id": "ee:0005",
@@ -23739,55 +23739,55 @@
     "id": "ee:0006",
     "span": 0,
     "source": "スライムたたき",
-    "translation": "痛打{{term:atlas:スライム}}"
+    "translation": "{{term:internal:スライムたたき}}"
   },
   {
     "id": "ee:0007",
     "span": 0,
     "source": "ゾンビぎり",
-    "translation": "斩僵尸"
+    "translation": "{{term:internal:ゾンビぎり}}"
   },
   {
     "id": "ee:0008",
     "span": 0,
     "source": "だいせつだん",
-    "translation": "大切断"
+    "translation": "{{term:internal:だいせつだん}}"
   },
   {
     "id": "ee:0009",
     "span": 0,
     "source": "つばめがえし",
-    "translation": "燕返"
+    "translation": "{{term:internal:つばめがえし}}"
   },
   {
     "id": "ee:0010",
     "span": 0,
     "source": "ドラゴンぎり",
-    "translation": "斩{{term:atlas:ドラゴン}}"
+    "translation": "{{term:internal:ドラゴンぎり}}"
   },
   {
     "id": "ee:0011",
     "span": 0,
     "source": "かえんぎり",
-    "translation": "火炎斩"
+    "translation": "{{term:internal:かえんぎり}}"
   },
   {
     "id": "ee:0012",
     "span": 0,
     "source": "マヒャドぎり",
-    "translation": "玛夏德斩"
+    "translation": "{{term:internal:マヒャドぎり}}"
   },
   {
     "id": "ee:0013",
     "span": 0,
     "source": "しんくうぎり",
-    "translation": "真空斩"
+    "translation": "{{term:internal:しんくうぎり}}"
   },
   {
     "id": "ee:0014",
     "span": 0,
     "source": "メタルぎり",
-    "translation": "斩金属"
+    "translation": "{{term:internal:メタルぎり}}"
   },
   {
     "id": "ee:0015",
@@ -23799,241 +23799,241 @@
     "id": "ee:0016",
     "span": 0,
     "source": "ねむりこうげき",
-    "translation": "催眠攻击"
+    "translation": "{{term:internal:ねむりこうげき}}"
   },
   {
     "id": "ee:0017",
     "span": 0,
     "source": "つきとばし",
-    "translation": "撞飞"
+    "translation": "{{term:internal:つきとばし}}"
   },
   {
     "id": "ee:0018",
     "span": 0,
     "source": "ぶちかまし",
-    "translation": "猛撞"
+    "translation": "{{term:internal:ぶちかまし}}"
   },
   {
     "id": "ee:0019",
     "span": 0,
     "source": "ぶっとばし",
-    "translation": "击飞"
+    "translation": "{{term:internal:ぶっとばし}}"
   },
   {
     "id": "ee:0020",
     "span": 0,
     "source": "しんくうは",
-    "translation": "真空波"
+    "translation": "{{term:internal:しんくうは}}"
   },
   {
     "id": "ee:0021",
     "span": 0,
     "source": "死のムチ",
-    "translation": "死亡之鞭"
+    "translation": "{{term:internal:死のムチ}}"
   },
   {
     "id": "ee:0022",
     "span": 0,
     "source": "ジャンプ",
-    "translation": "跳跃"
+    "translation": "{{term:internal:ジャンプ}}"
   },
   {
     "id": "ee:0023",
     "span": 0,
     "source": "スクリュー",
-    "translation": "螺旋突击"
+    "translation": "{{term:internal:スクリュー}}"
   },
   {
     "id": "ee:0024",
     "span": 0,
     "source": "レーザー",
-    "translation": "激光"
+    "translation": "{{term:internal:レーザー}}"
   },
   {
     "id": "ee:0025",
     "span": 0,
     "source": "ちからをためる",
-    "translation": "{{term:internal:ためる}}"
+    "translation": "{{term:internal:ちからをためる}}"
   },
   {
     "id": "ee:0026",
     "span": 0,
     "source": "れんぞくため",
-    "translation": "连续蓄力"
+    "translation": "{{term:internal:れんぞくため}}"
   },
   {
     "id": "ee:0027",
     "span": 0,
     "source": "あつあつキッス",
-    "translation": "火热之吻"
+    "translation": "{{term:internal:あつあつキッス}}"
   },
   {
     "id": "ee:0028",
     "span": 0,
     "source": "じょうねつキッス",
-    "translation": "热情之吻"
+    "translation": "{{term:internal:じょうねつキッス}}"
   },
   {
     "id": "ee:0029",
     "span": 0,
     "source": "しゃくねつキッス",
-    "translation": "灼热之吻"
+    "translation": "{{term:internal:しゃくねつキッス}}"
   },
   {
     "id": "ee:0030",
     "span": 0,
     "source": "ひのいき",
-    "translation": "火之气息"
+    "translation": "{{term:internal:ひのいき}}"
   },
   {
     "id": "ee:0031",
     "span": 0,
     "source": "かえんのいき",
-    "translation": "火焰气息"
+    "translation": "{{term:internal:かえんのいき}}"
   },
   {
     "id": "ee:0032",
     "span": 0,
     "source": "はげしいほのお",
-    "translation": "猛烈火焰"
+    "translation": "{{term:internal:はげしいほのお}}"
   },
   {
     "id": "ee:0033",
     "span": 0,
     "source": "しゃくねつ",
-    "translation": "灼热之焰"
+    "translation": "{{term:internal:しゃくねつ}}"
   },
   {
     "id": "ee:0034",
     "span": 0,
     "source": "つめたいいき",
-    "translation": "冰冷气息"
+    "translation": "{{term:internal:つめたいいき}}"
   },
   {
     "id": "ee:0035",
     "span": 0,
     "source": "こおりのいき",
-    "translation": "冰之气息"
+    "translation": "{{term:internal:こおりのいき}}"
   },
   {
     "id": "ee:0036",
     "span": 0,
     "source": "こごえるふぶき",
-    "translation": "刺骨暴风雪"
+    "translation": "{{term:internal:こごえるふぶき}}"
   },
   {
     "id": "ee:0037",
     "span": 0,
     "source": "かがやくいき",
-    "translation": "闪耀气息"
+    "translation": "{{term:internal:かがやくいき}}"
   },
   {
     "id": "ee:0038",
     "span": 0,
     "source": "つえをふる",
-    "translation": "挥杖"
+    "translation": "{{term:internal:つえをふる}}"
   },
   {
     "id": "ee:0039",
     "span": 0,
     "source": "ヒャド",
-    "translation": "夏德"
+    "translation": "{{term:internal:ヒャド}}"
   },
   {
     "id": "ee:0040",
     "span": 0,
     "source": "ヒャダルコ",
-    "translation": "夏达尔克"
+    "translation": "{{term:internal:ヒャダルコ}}"
   },
   {
     "id": "ee:0041",
     "span": 0,
     "source": "マヒャド",
-    "translation": "玛夏德"
+    "translation": "{{term:internal:マヒャド}}"
   },
   {
     "id": "ee:0042",
     "span": 0,
     "source": "メラ",
-    "translation": "美拉"
+    "translation": "{{term:internal:メラ}}"
   },
   {
     "id": "ee:0043",
     "span": 0,
     "source": "メラミ",
-    "translation": "美拉米"
+    "translation": "{{term:internal:メラミ}}"
   },
   {
     "id": "ee:0044",
     "span": 0,
     "source": "メラゾーマ",
-    "translation": "美拉佐玛"
+    "translation": "{{term:internal:メラゾーマ}}"
   },
   {
     "id": "ee:0045",
     "span": 0,
     "source": "イオ",
-    "translation": "伊欧"
+    "translation": "{{term:internal:イオ}}"
   },
   {
     "id": "ee:0046",
     "span": 0,
     "source": "イオラ",
-    "translation": "伊欧拉"
+    "translation": "{{term:internal:イオラ}}"
   },
   {
     "id": "ee:0047",
     "span": 0,
     "source": "イオナズン",
-    "translation": "伊欧纳珍"
+    "translation": "{{term:internal:イオナズン}}"
   },
   {
     "id": "ee:0048",
     "span": 0,
     "source": "ジゴスパーク",
-    "translation": "吉果斯帕克"
+    "translation": "{{term:internal:ジゴスパーク}}"
   },
   {
     "id": "ee:0049",
     "span": 0,
     "source": "ミナデイン",
-    "translation": "米纳迪恩"
+    "translation": "{{term:internal:ミナデイン}}"
   },
   {
     "id": "ee:0050",
     "span": 0,
     "source": "木の矢うち",
-    "translation": "射{{term:internal:木の矢}}"
+    "translation": "{{term:internal:木の矢うち}}"
   },
   {
     "id": "ee:0051",
     "span": 0,
     "source": "鉄の矢うち",
-    "translation": "射{{term:internal:鉄の矢}}"
+    "translation": "{{term:internal:鉄の矢うち}}"
   },
   {
     "id": "ee:0052",
     "span": 0,
     "source": "銀の矢うち",
-    "translation": "射{{term:internal:銀の矢}}"
+    "translation": "{{term:internal:銀の矢うち}}"
   },
   {
     "id": "ee:0053",
     "span": 0,
     "source": "毒の矢うち",
-    "translation": "射{{term:internal:毒の矢}}"
+    "translation": "{{term:internal:毒の矢うち}}"
   },
   {
     "id": "ee:0054",
     "span": 0,
     "source": "くびわなげ",
-    "translation": "掷项圈"
+    "translation": "{{term:internal:くびわなげ}}"
   },
   {
     "id": "ee:0055",
     "span": 0,
     "source": "銀のくびわなげ",
-    "translation": "掷银项圈"
+    "translation": "{{term:internal:銀のくびわなげ}}"
   },
   {
     "id": "ee:0056",
@@ -24045,37 +24045,37 @@
     "id": "ee:0057",
     "span": 0,
     "source": "スカラ",
-    "translation": "斯卡拉"
+    "translation": "{{term:internal:スカラ}}"
   },
   {
     "id": "ee:0058",
     "span": 0,
     "source": "スクルト",
-    "translation": "斯库尔特"
+    "translation": "{{term:internal:スクルト}}"
   },
   {
     "id": "ee:0059",
     "span": 0,
     "source": "ルカニ",
-    "translation": "鲁卡尼"
+    "translation": "{{term:internal:ルカニ}}"
   },
   {
     "id": "ee:0060",
     "span": 0,
     "source": "ルカナン",
-    "translation": "鲁卡南"
+    "translation": "{{term:internal:ルカナン}}"
   },
   {
     "id": "ee:0061",
     "span": 0,
     "source": "きょうふう",
-    "translation": "狂风"
+    "translation": "{{term:internal:きょうふう}}"
   },
   {
     "id": "ee:0062",
     "span": 0,
     "source": "だいぼうぎょ",
-    "translation": "大防御"
+    "translation": "{{term:internal:だいぼうぎょ}}"
   },
   {
     "id": "ee:0063",
@@ -24093,43 +24093,43 @@
     "id": "ee:0065",
     "span": 0,
     "source": "ベホイミ",
-    "translation": "贝{{term:internal:ホイミ}}"
+    "translation": "{{term:internal:ベホイミ}}"
   },
   {
     "id": "ee:0066",
     "span": 0,
     "source": "ベホマ",
-    "translation": "贝霍玛"
+    "translation": "{{term:internal:ベホマ}}"
   },
   {
     "id": "ee:0067",
     "span": 0,
     "source": "ベホマラー",
-    "translation": "贝霍玛拉"
+    "translation": "{{term:internal:ベホマラー}}"
   },
   {
     "id": "ee:0068",
     "span": 0,
     "source": "ベホマズン",
-    "translation": "贝霍玛曾"
+    "translation": "{{term:internal:ベホマズン}}"
   },
   {
     "id": "ee:0069",
     "span": 0,
     "source": "キアリー",
-    "translation": "奇亚里"
+    "translation": "{{term:internal:キアリー}}"
   },
   {
     "id": "ee:0070",
     "span": 0,
     "source": "キアリク",
-    "translation": "奇亚利克"
+    "translation": "{{term:internal:キアリク}}"
   },
   {
     "id": "ee:0071",
     "span": 0,
     "source": "バイキルト",
-    "translation": "拜基鲁特"
+    "translation": "{{term:internal:バイキルト}}"
   },
   {
     "id": "ee:0072",
@@ -24141,127 +24141,127 @@
     "id": "ee:0073",
     "span": 0,
     "source": "シャナク",
-    "translation": "夏纳克"
+    "translation": "{{term:internal:シャナク}}"
   },
   {
     "id": "ee:0074",
     "span": 0,
     "source": "とうぞくのはな",
-    "translation": "盗贼之鼻"
+    "translation": "{{term:internal:とうぞくのはな}}"
   },
   {
     "id": "ee:0075",
     "span": 0,
     "source": "みみうち",
-    "translation": "通风报信"
+    "translation": "{{term:internal:みみうち}}"
   },
   {
     "id": "ee:0076",
     "span": 0,
     "source": "ワナこわし",
-    "translation": "破坏陷阱"
+    "translation": "{{term:internal:ワナこわし}}"
   },
   {
     "id": "ee:0077",
     "span": 0,
     "source": "こだいのぎしき",
-    "translation": "古代仪式"
+    "translation": "{{term:internal:こだいのぎしき}}"
   },
   {
     "id": "ee:0078",
     "span": 0,
     "source": "いてつくはどう",
-    "translation": "冻结波动"
+    "translation": "{{term:internal:いてつくはどう}}"
   },
   {
     "id": "ee:0079",
     "span": 0,
     "source": "ひかりのはどう",
-    "translation": "光之波动"
+    "translation": "{{term:internal:ひかりのはどう}}"
   },
   {
     "id": "ee:0080",
     "span": 0,
     "source": "燃えるストーリー",
-    "translation": "燃烧的故事"
+    "translation": "{{term:internal:燃えるストーリー}}"
   },
   {
     "id": "ee:0081",
     "span": 0,
     "source": "冷めるストーリー",
-    "translation": "冷场的故事"
+    "translation": "{{term:internal:冷めるストーリー}}"
   },
   {
     "id": "ee:0082",
     "span": 0,
     "source": "アイテムぬすみ",
-    "translation": "偷道具"
+    "translation": "{{term:internal:アイテムぬすみ}}"
   },
   {
     "id": "ee:0083",
     "span": 0,
     "source": "アイテムはじき",
-    "translation": "弹飞道具"
+    "translation": "{{term:internal:アイテムはじき}}"
   },
   {
     "id": "ee:0084",
     "span": 0,
     "source": "ゴールドぬすみ",
-    "translation": "偷金币"
+    "translation": "{{term:internal:ゴールドぬすみ}}"
   },
   {
     "id": "ee:0085",
     "span": 0,
     "source": "あやしいおどり",
-    "translation": "诡异之舞"
+    "translation": "{{term:internal:あやしいおどり}}"
   },
   {
     "id": "ee:0086",
     "span": 0,
     "source": "さそうおどり",
-    "translation": "诱惑之舞"
+    "translation": "{{term:internal:さそうおどり}}"
   },
   {
     "id": "ee:0087",
     "span": 0,
     "source": "ふしぎなおどり",
-    "translation": "不可思议之舞"
+    "translation": "{{term:internal:ふしぎなおどり}}"
   },
   {
     "id": "ee:0088",
     "span": 0,
     "source": "ハッスルダンス",
-    "translation": "活力之舞"
+    "translation": "{{term:internal:ハッスルダンス}}"
   },
   {
     "id": "ee:0089",
     "span": 0,
     "source": "あやしいひかり",
-    "translation": "诡异之光"
+    "translation": "{{term:internal:あやしいひかり}}"
   },
   {
     "id": "ee:0090",
     "span": 0,
     "source": "まぶしいひかり",
-    "translation": "耀眼之光"
+    "translation": "{{term:internal:まぶしいひかり}}"
   },
   {
     "id": "ee:0091",
     "span": 0,
     "source": "にらみつけ",
-    "translation": "瞪视"
+    "translation": "{{term:internal:にらみつけ}}"
   },
   {
     "id": "ee:0092",
     "span": 0,
     "source": "しびれムチ",
-    "translation": "麻痹之鞭"
+    "translation": "{{term:internal:しびれムチ}}"
   },
   {
     "id": "ee:0093",
     "span": 0,
     "source": "マヌーサ",
-    "translation": "玛努萨"
+    "translation": "{{term:internal:マヌーサ}}"
   },
   {
     "id": "ee:0094",
@@ -24279,7 +24279,7 @@
     "id": "ee:0096",
     "span": 0,
     "source": "くさったえき",
-    "translation": "腐臭之液"
+    "translation": "{{term:internal:くさったえき}}"
   },
   {
     "id": "ee:0097",
@@ -24291,67 +24291,67 @@
     "id": "ee:0098",
     "span": 0,
     "source": "イカスミ",
-    "translation": "墨汁"
+    "translation": "{{term:internal:イカスミ}}"
   },
   {
     "id": "ee:0099",
     "span": 0,
     "source": "てっぽうみず",
-    "translation": "喷射水柱"
+    "translation": "{{term:internal:てっぽうみず}}"
   },
   {
     "id": "ee:0100",
     "span": 0,
     "source": "なかまをよぶ",
-    "translation": "召唤伙伴"
+    "translation": "{{term:internal:なかまをよぶ}}"
   },
   {
     "id": "ee:0101",
     "span": 0,
     "source": "なかまたちをよぶ",
-    "translation": "召唤伙伴们"
+    "translation": "{{term:internal:なかまたちをよぶ}}"
   },
   {
     "id": "ee:0102",
     "span": 0,
     "source": "のろいのささやき",
-    "translation": "诅咒的低语"
+    "translation": "{{term:internal:のろいのささやき}}"
   },
   {
     "id": "ee:0103",
     "span": 0,
     "source": "のろいのつぶやき",
-    "translation": "诅咒的碎念"
+    "translation": "{{term:internal:のろいのつぶやき}}"
   },
   {
     "id": "ee:0104",
     "span": 0,
     "source": "のろいのことだま",
-    "translation": "诅咒的言灵"
+    "translation": "{{term:internal:のろいのことだま}}"
   },
   {
     "id": "ee:0105",
     "span": 0,
     "source": "おえかき",
-    "translation": "画画"
+    "translation": "{{term:internal:おえかき}}"
   },
   {
     "id": "ee:0106",
     "span": 0,
     "source": "かおをあらう",
-    "translation": "洗脸"
+    "translation": "{{term:internal:かおをあらう}}"
   },
   {
     "id": "ee:0107",
     "span": 0,
     "source": "ピオリム",
-    "translation": "皮欧利姆"
+    "translation": "{{term:internal:ピオリム}}"
   },
   {
     "id": "ee:0108",
     "span": 0,
     "source": "ボミオス",
-    "translation": "波米欧斯"
+    "translation": "{{term:internal:ボミオス}}"
   },
   {
     "id": "ee:0109",
@@ -24363,7 +24363,7 @@
     "id": "ee:0110",
     "span": 0,
     "source": "バシルーラ",
-    "translation": "巴希{{term:internal:ルーラ}}"
+    "translation": "{{term:internal:バシルーラ}}"
   },
   {
     "id": "ee:0111",
@@ -24375,151 +24375,151 @@
     "id": "ee:0112",
     "span": 0,
     "source": "かどぬけ",
-    "translation": "钻墙角"
+    "translation": "{{term:internal:かどぬけ}}"
   },
   {
     "id": "ee:0113",
     "span": 0,
     "source": "れんぞくこうげき",
-    "translation": "连续攻击"
+    "translation": "{{term:internal:れんぞくこうげき}}"
   },
   {
     "id": "ee:0114",
     "span": 0,
     "source": "トリプルアタック",
-    "translation": "三连击"
+    "translation": "{{term:internal:トリプルアタック}}"
   },
   {
     "id": "ee:0115",
     "span": 0,
     "source": "こおりむこう",
-    "translation": "冰系无效"
+    "translation": "{{term:internal:こおりむこう}}"
   },
   {
     "id": "ee:0116",
     "span": 0,
     "source": "ほのおむこう",
-    "translation": "火系无效"
+    "translation": "{{term:internal:ほのおむこう}}"
   },
   {
     "id": "ee:0117",
     "span": 0,
     "source": "おどりむこう",
-    "translation": "跳舞无效"
+    "translation": "{{term:internal:おどりむこう}}"
   },
   {
     "id": "ee:0118",
     "span": 0,
     "source": "ふういんむこう",
-    "translation": "封印无效"
+    "translation": "{{term:internal:ふういんむこう}}"
   },
   {
     "id": "ee:0119",
     "span": 0,
     "source": "どくむこう",
-    "translation": "毒无效"
+    "translation": "{{term:internal:どくむこう}}"
   },
   {
     "id": "ee:0120",
     "span": 0,
     "source": "そくしむこう",
-    "translation": "即死无效"
+    "translation": "{{term:internal:そくしむこう}}"
   },
   {
     "id": "ee:0121",
     "span": 0,
     "source": "マヒむこう",
-    "translation": "{{term:internal:マヒ}}无效"
+    "translation": "{{term:internal:マヒむこう}}"
   },
   {
     "id": "ee:0122",
     "span": 0,
     "source": "すいみんむこう",
-    "translation": "睡眠无效"
+    "translation": "{{term:internal:すいみんむこう}}"
   },
   {
     "id": "ee:0123",
     "span": 0,
     "source": "ぬすみむこう",
-    "translation": "偷窃无效"
+    "translation": "{{term:internal:ぬすみむこう}}"
   },
   {
     "id": "ee:0124",
     "span": 0,
     "source": "まだんはんしゃ",
-    "translation": "魔弹反射"
+    "translation": "{{term:internal:まだんはんしゃ}}"
   },
   {
     "id": "ee:0125",
     "span": 0,
     "source": "ふんばる",
-    "translation": "稳住脚步"
+    "translation": "{{term:internal:ふんばる}}"
   },
   {
     "id": "ee:0126",
     "span": 0,
     "source": "そよかぜのかご",
-    "translation": "微风加护"
+    "translation": "{{term:internal:そよかぜのかご}}"
   },
   {
     "id": "ee:0127",
     "span": 0,
     "source": "つむじかぜのかご",
-    "translation": "旋风加护"
+    "translation": "{{term:internal:つむじかぜのかご}}"
   },
   {
     "id": "ee:0128",
     "span": 0,
     "source": "おいかぜのかご",
-    "translation": "顺风加护"
+    "translation": "{{term:internal:おいかぜのかご}}"
   },
   {
     "id": "ee:0129",
     "span": 0,
     "source": "かみかぜのかご",
-    "translation": "神风加护"
+    "translation": "{{term:internal:かみかぜのかご}}"
   },
   {
     "id": "ee:0130",
     "span": 0,
     "source": "ぶんれつ",
-    "translation": "分裂"
+    "translation": "{{term:internal:ぶんれつ}}"
   },
   {
     "id": "ee:0131",
     "span": 0,
     "source": "こおりでぶんれつ",
-    "translation": "受冰分裂"
+    "translation": "{{term:internal:こおりでぶんれつ}}"
   },
   {
     "id": "ee:0132",
     "span": 0,
     "source": "ほのおでぶんれつ",
-    "translation": "受火分裂"
+    "translation": "{{term:internal:ほのおでぶんれつ}}"
   },
   {
     "id": "ee:0133",
     "span": 0,
     "source": "どくでぶんれつ",
-    "translation": "受毒分裂"
+    "translation": "{{term:internal:どくでぶんれつ}}"
   },
   {
     "id": "ee:0134",
     "span": 0,
     "source": "はかおとし",
-    "translation": "留下坟墓"
+    "translation": "{{term:internal:はかおとし}}"
   },
   {
     "id": "ee:0135",
     "span": 0,
     "source": "ザオラル",
-    "translation": "扎奥拉尔"
+    "translation": "{{term:internal:ザオラル}}"
   },
   {
     "id": "ee:0136",
     "span": 0,
     "source": "ザオリク",
-    "translation": "扎奥利克"
+    "translation": "{{term:internal:ザオリク}}"
   },
   {
     "id": "ee:0137",
@@ -24531,97 +24531,97 @@
     "id": "ee:0138",
     "span": 0,
     "source": "じばくのかまえ",
-    "translation": "自爆架势"
+    "translation": "{{term:internal:じばくのかまえ}}"
   },
   {
     "id": "ee:0139",
     "span": 0,
     "source": "ゆうばく",
-    "translation": "诱爆"
+    "translation": "{{term:internal:ゆうばく}}"
   },
   {
     "id": "ee:0140",
     "span": 0,
     "source": "つえひろい",
-    "translation": "拾杖"
+    "translation": "{{term:internal:つえひろい}}"
   },
   {
     "id": "ee:0141",
     "span": 0,
     "source": "とうめい",
-    "translation": "透明"
+    "translation": "{{term:internal:とうめい}}"
   },
   {
     "id": "ee:0142",
     "span": 0,
     "source": "こうげきしっぱい",
-    "translation": "攻击失败"
+    "translation": "{{term:internal:こうげきしっぱい}}"
   },
   {
     "id": "ee:0143",
     "span": 0,
     "source": "まほうしっぱい",
-    "translation": "魔法失败"
+    "translation": "{{term:internal:まほうしっぱい}}"
   },
   {
     "id": "ee:0144",
     "span": 0,
     "source": "どんそく",
-    "translation": "钝足"
+    "translation": "{{term:internal:どんそく}}"
   },
   {
     "id": "ee:0145",
     "span": 0,
     "source": "しゅんそく",
-    "translation": "迅足"
+    "translation": "{{term:internal:しゅんそく}}"
   },
   {
     "id": "ee:0146",
     "span": 0,
     "source": "しんそく",
-    "translation": "神速"
+    "translation": "{{term:internal:しんそく}}"
   },
   {
     "id": "ee:0147",
     "span": 0,
     "source": "すいちゅういどう",
-    "translation": "水中移动"
+    "translation": "{{term:internal:すいちゅういどう}}"
   },
   {
     "id": "ee:0148",
     "span": 0,
     "source": "かべぬけ",
-    "translation": "穿墙"
+    "translation": "{{term:internal:かべぬけ}}"
   },
   {
     "id": "ee:0149",
     "span": 0,
     "source": "ふゆう",
-    "translation": "浮游"
+    "translation": "{{term:internal:ふゆう}}"
   },
   {
     "id": "ee:0150",
     "span": 0,
     "source": "きまぐれ",
-    "translation": "任性"
+    "translation": "{{term:internal:きまぐれ}}"
   },
   {
     "id": "ee:0151",
     "span": 0,
     "source": "ひっしでにげる",
-    "translation": "拼命逃跑"
+    "translation": "{{term:internal:ひっしでにげる}}"
   },
   {
     "id": "ee:0152",
     "span": 0,
     "source": "ようすをみる",
-    "translation": "观察情况"
+    "translation": "{{term:internal:ようすをみる}}"
   },
   {
     "id": "ee:0153",
     "span": 0,
     "source": "まおうのたて",
-    "translation": "魔王之盾"
+    "translation": "{{term:internal:まおうのたて}}"
   },
   {
     "id": "ee:0154",
@@ -25035,7 +25035,7 @@
     "id": "ef:0024",
     "span": 1,
     "source": "高出力のレーザーで",
-    "translation": "高功率激光，"
+    "translation": "高功率{{term:internal:レーザー}}，"
   },
   {
     "id": "ef:0024",
@@ -25173,7 +25173,7 @@
     "id": "ef:0030",
     "span": 0,
     "source": "ひのいきをはいて",
-    "translation": "吐出火之气息，"
+    "translation": "吐出{{term:internal:ひのいき}}，"
   },
   {
     "id": "ef:0030",
@@ -25191,7 +25191,7 @@
     "id": "ef:0031",
     "span": 0,
     "source": "かえんのいきをはいて",
-    "translation": "吐出火焰气息，"
+    "translation": "吐出{{term:internal:かえんのいき}}，"
   },
   {
     "id": "ef:0031",
@@ -25293,7 +25293,7 @@
     "id": "ef:0036",
     "span": 0,
     "source": "こごえるふぶきをはいて",
-    "translation": "吐出刺骨暴风雪，"
+    "translation": "吐出{{term:internal:こごえるふぶき}}，"
   },
   {
     "id": "ef:0036",
@@ -25317,7 +25317,7 @@
     "id": "ef:0037",
     "span": 0,
     "source": "かがやくいきをはいて",
-    "translation": "吐出闪耀气息，"
+    "translation": "吐出{{term:internal:かがやくいき}}，"
   },
   {
     "id": "ef:0037",

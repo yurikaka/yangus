@@ -1,13 +1,13 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
-  "atlas_sha256": "d3053cd7aaca8a65f42177e9249ceebd4d5e6785ceb26625377670229c65e20b",
-  "internal_sha256": "f7170dcd01fe565c8b3c66fb1b4934f0b2a08378eb7562490c38c2bcf60e7229",
+  "atlas_sha256": "5567bed21435773b63a353f98d5daa04183aec08cdbd97694939f5ba7f967c2a",
+  "internal_sha256": "8dd1f4d3034bfcb646a69ae566e94a4bf091275e0ce4dc7ceefb4fe108e617cf",
   "method": "从Git读取转换前每一份结构化消息及登记字幕；将当前输入按术语库展开后比较完整JSON数据。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
     "files": 69,
     "rows": 87883,
-    "tagged_rows": 31555,
+    "tagged_rows": 31769,
     "mismatched_files": 0
   },
   "files": [
@@ -30,18 +30,18 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "2e3b8468ec2cb9cf212c9d405cb28a1b50904d335d301afc9fdb1a5c353cf88a",
+      "tagged_sha256": "4092e680801c7f842e71e74065ec0602389a3215415d33331e5c3ea701b41218",
       "rows": 4885,
       "expanded_equals_baseline": true,
-      "tagged_rows": 1306
+      "tagged_rows": 1455
     },
     {
       "path": "translation/battle_messages_draft.json",
       "baseline_sha256": "ae71e05da288e5237695e3f980681a9ac9dece5cffd70a9a189d60902c9b5dc1",
-      "tagged_sha256": "d969b50228349d5daf46cb58af0f17f3251a87895ed50a29d5b0c9014c9e25e6",
+      "tagged_sha256": "1272de2dc0c14c4e491d6e2966220b6c210115ade91a4ba5b73b74b862e15e56",
       "rows": 14889,
       "expanded_equals_baseline": true,
-      "tagged_rows": 2287
+      "tagged_rows": 2351
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -150,10 +150,10 @@
     {
       "path": "translation/shared_scenes/slot-4758.json",
       "baseline_sha256": "16167c95d97d66e7c59ff50d1732d077e18a7d57bc672b9b39c294a7f0e597c9",
-      "tagged_sha256": "e8ce833551c91e27e405911cee35341e476978e79153bd0f7f7e1f6d1b54af57",
+      "tagged_sha256": "7e3c7551f285adee8cbd46f326fc6be0e43ff2ae8c4825a70ded80afcd1ffcdc",
       "rows": 1208,
       "expanded_equals_baseline": true,
-      "tagged_rows": 444
+      "tagged_rows": 445
     },
     {
       "path": "translation/shared_scenes/slot-4766.json",

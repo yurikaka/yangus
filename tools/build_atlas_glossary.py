@@ -57,6 +57,7 @@ def build(snapshot,official,internal):
  registry={'atlas':{e['source']:[e['translation']] for e in result},'internal':{e['source']:e.get('translations',[]) for e in internal['entries'] if e.get('source') and e.get('translations')}}
  for e in result:
   src=e['source']; reduced={d:{k:v for k,v in terms.items() if len(k)<len(src)} for d,terms in registry.items()}
+  if src=='ベホイミスライム':continue  # Different monster from ホイミスライム; names are independent.
   value=e['translation']; expanded=term_tokens.expand(value,registry); converted,_=tokenize_terminology.convert(src,expanded,reduced)
   if term_tokens.expand(converted,registry)!=expanded:raise ValueError('compound term output changed')
   e['translation']=converted

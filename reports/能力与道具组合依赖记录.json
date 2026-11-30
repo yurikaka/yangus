@@ -1,0 +1,137 @@
+{
+  "method": "仅绑定明确为某能力的杖、卷轴或相应斩击；不同咒文级别不自动递归依赖。",
+  "changes": [
+    {
+      "source": "マヌーサの杖",
+      "before": "玛努萨之杖",
+      "after": "{{term:internal:マヌーサ}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "イオの巻物",
+      "before": "伊欧卷轴",
+      "after": "{{term:internal:イオ}}卷轴",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "ベホマラーの巻物",
+      "before": "贝霍玛拉卷轴",
+      "after": "{{term:internal:ベホマラー}}卷轴",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "シャナクの巻物",
+      "before": "夏纳克卷轴",
+      "after": "{{term:internal:シャナク}}卷轴",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "かえんのいきの杖",
+      "before": "火焰气息之杖",
+      "after": "{{term:internal:かえんのいき}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "かがやくいきの杖",
+      "before": "闪耀气息之杖",
+      "after": "{{term:internal:かがやくいき}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "キアリーの杖",
+      "before": "奇亚里之杖",
+      "after": "{{term:internal:キアリー}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "キアリクの杖",
+      "before": "奇亚利克之杖",
+      "after": "{{term:internal:キアリク}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "ジゴスパークの杖",
+      "before": "吉果斯帕克之杖",
+      "after": "{{term:internal:ジゴスパーク}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "スカラの杖",
+      "before": "斯卡拉之杖",
+      "after": "{{term:internal:スカラ}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "つめたいいきの杖",
+      "before": "冰冷气息之杖",
+      "after": "{{term:internal:つめたいいき}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "バイキルトの杖",
+      "before": "拜基鲁特之杖",
+      "after": "{{term:internal:バイキルト}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "バシルーラの杖",
+      "before": "巴希{{term:internal:ルーラ}}之杖",
+      "after": "{{term:internal:バシルーラ}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "ひのいきの杖",
+      "before": "火之气息之杖",
+      "after": "{{term:internal:ひのいき}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "ピオリムの杖",
+      "before": "皮欧利姆之杖",
+      "after": "{{term:internal:ピオリム}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "ぶんれつの杖",
+      "before": "分裂之杖",
+      "after": "{{term:internal:ぶんれつ}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "ボミオスの杖",
+      "before": "波米欧斯之杖",
+      "after": "{{term:internal:ボミオス}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "メラゾーマの杖",
+      "before": "美拉佐玛之杖",
+      "after": "{{term:internal:メラゾーマ}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "メラの杖",
+      "before": "美拉之杖",
+      "after": "{{term:internal:メラ}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "メラミの杖",
+      "before": "美拉米之杖",
+      "after": "{{term:internal:メラミ}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "ルカニの杖",
+      "before": "鲁卡尼之杖",
+      "after": "{{term:internal:ルカニ}}之杖",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    },
+    {
+      "source": "マヒャドぎり",
+      "before": "玛夏德斩",
+      "after": "{{term:internal:マヒャド}}斩",
+      "reason": "完整能力名称与道具或对应斩击存在明确组合关系。"
+    }
+  ]
+}

@@ -82,6 +82,17 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),original)
   registry['internal']['マンドラゴラ']=['另一名称']
   self.assertEqual(term_tokens.expand(marker,registry),'另一名称')
+ def test_spell_tiers_and_distinct_monsters_are_independent(self):
+  registry=term_tokens.load_registry()
+  spell='{{term:internal:ベホイミ}}';monster='{{term:atlas:ベホイミスライム}}'
+  original_spell=term_tokens.expand(spell,registry);original_monster=term_tokens.expand(monster,registry)
+  registry['internal']['ホイミ']=['新治疗术']
+  registry['atlas']['ホイミスライム']=['新怪物名']
+  self.assertEqual(term_tokens.expand(spell,registry),original_spell)
+  self.assertEqual(term_tokens.expand(monster,registry),original_monster)
+  registry['internal']['メラ']=['新火球']
+  self.assertEqual(term_tokens.expand('{{term:internal:メラの杖}}',registry),'新火球之杖')
+  self.assertEqual(term_tokens.expand('{{term:internal:メラミ}}',registry),'美拉米')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

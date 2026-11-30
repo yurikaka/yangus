@@ -1,0 +1,1276 @@
+{
+  "scope": "ee 能力名称表中未入库且当前译名唯一的条目，排除占位项。",
+  "limitations": "继承现有译文，不代表译名和外部来源已审定；其他资源及异体仍需核查。",
+  "entries": [
+    {
+      "source": "あくまぎり",
+      "translation": "斩魔",
+      "stored_translation": "斩魔",
+      "ids": [
+        "ee:0001"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "いなずまぎり",
+      "translation": "闪电斩",
+      "stored_translation": "闪电斩",
+      "ids": [
+        "ee:0002"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "えだはらい",
+      "translation": "扫枝",
+      "stored_translation": "扫枝",
+      "ids": [
+        "ee:0003"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "けものぎり",
+      "translation": "斩兽",
+      "stored_translation": "斩兽",
+      "ids": [
+        "ee:0004"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "スライムたたき",
+      "translation": "痛打史莱姆",
+      "stored_translation": "痛打{{term:atlas:スライム}}",
+      "ids": [
+        "ee:0006"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ゾンビぎり",
+      "translation": "斩僵尸",
+      "stored_translation": "斩僵尸",
+      "ids": [
+        "ee:0007"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "だいせつだん",
+      "translation": "大切断",
+      "stored_translation": "大切断",
+      "ids": [
+        "ee:0008"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "つばめがえし",
+      "translation": "燕返",
+      "stored_translation": "燕返",
+      "ids": [
+        "ee:0009"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ドラゴンぎり",
+      "translation": "斩龙",
+      "stored_translation": "斩{{term:atlas:ドラゴン}}",
+      "ids": [
+        "ee:0010"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "かえんぎり",
+      "translation": "火炎斩",
+      "stored_translation": "火炎斩",
+      "ids": [
+        "ee:0011"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "マヒャドぎり",
+      "translation": "玛夏德斩",
+      "stored_translation": "玛夏德斩",
+      "ids": [
+        "ee:0012"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "しんくうぎり",
+      "translation": "真空斩",
+      "stored_translation": "真空斩",
+      "ids": [
+        "ee:0013"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "メタルぎり",
+      "translation": "斩金属",
+      "stored_translation": "斩金属",
+      "ids": [
+        "ee:0014"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ねむりこうげき",
+      "translation": "催眠攻击",
+      "stored_translation": "催眠攻击",
+      "ids": [
+        "ee:0016"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "つきとばし",
+      "translation": "撞飞",
+      "stored_translation": "撞飞",
+      "ids": [
+        "ee:0017"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ぶちかまし",
+      "translation": "猛撞",
+      "stored_translation": "猛撞",
+      "ids": [
+        "ee:0018"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ぶっとばし",
+      "translation": "击飞",
+      "stored_translation": "击飞",
+      "ids": [
+        "ee:0019"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "しんくうは",
+      "translation": "真空波",
+      "stored_translation": "真空波",
+      "ids": [
+        "ee:0020"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "死のムチ",
+      "translation": "死亡之鞭",
+      "stored_translation": "死亡之鞭",
+      "ids": [
+        "ee:0021"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ジャンプ",
+      "translation": "跳跃",
+      "stored_translation": "跳跃",
+      "ids": [
+        "ee:0022"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "スクリュー",
+      "translation": "螺旋突击",
+      "stored_translation": "螺旋突击",
+      "ids": [
+        "ee:0023"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "レーザー",
+      "translation": "激光",
+      "stored_translation": "激光",
+      "ids": [
+        "ee:0024"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ちからをためる",
+      "translation": "蓄力",
+      "stored_translation": "蓄力",
+      "ids": [
+        "ee:0025"
+      ],
+      "independent_from_shorter_name": true
+    },
+    {
+      "source": "れんぞくため",
+      "translation": "连续蓄力",
+      "stored_translation": "连续蓄力",
+      "ids": [
+        "ee:0026"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "あつあつキッス",
+      "translation": "火热之吻",
+      "stored_translation": "火热之吻",
+      "ids": [
+        "ee:0027"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "じょうねつキッス",
+      "translation": "热情之吻",
+      "stored_translation": "热情之吻",
+      "ids": [
+        "ee:0028"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "しゃくねつキッス",
+      "translation": "灼热之吻",
+      "stored_translation": "灼热之吻",
+      "ids": [
+        "ee:0029"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ひのいき",
+      "translation": "火之气息",
+      "stored_translation": "火之气息",
+      "ids": [
+        "ee:0030"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "かえんのいき",
+      "translation": "火焰气息",
+      "stored_translation": "火焰气息",
+      "ids": [
+        "ee:0031"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "はげしいほのお",
+      "translation": "猛烈火焰",
+      "stored_translation": "猛烈火焰",
+      "ids": [
+        "ee:0032"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "しゃくねつ",
+      "translation": "灼热之焰",
+      "stored_translation": "灼热之焰",
+      "ids": [
+        "ee:0033"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "つめたいいき",
+      "translation": "冰冷气息",
+      "stored_translation": "冰冷气息",
+      "ids": [
+        "ee:0034"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "こおりのいき",
+      "translation": "冰之气息",
+      "stored_translation": "冰之气息",
+      "ids": [
+        "ee:0035"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "こごえるふぶき",
+      "translation": "刺骨暴风雪",
+      "stored_translation": "刺骨暴风雪",
+      "ids": [
+        "ee:0036"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "かがやくいき",
+      "translation": "闪耀气息",
+      "stored_translation": "闪耀气息",
+      "ids": [
+        "ee:0037"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "つえをふる",
+      "translation": "挥杖",
+      "stored_translation": "挥杖",
+      "ids": [
+        "ee:0038"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ヒャド",
+      "translation": "夏德",
+      "stored_translation": "夏德",
+      "ids": [
+        "ee:0039"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ヒャダルコ",
+      "translation": "夏达尔克",
+      "stored_translation": "夏达尔克",
+      "ids": [
+        "ee:0040"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "マヒャド",
+      "translation": "玛夏德",
+      "stored_translation": "玛夏德",
+      "ids": [
+        "ee:0041"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "メラ",
+      "translation": "美拉",
+      "stored_translation": "美拉",
+      "ids": [
+        "ee:0042"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "メラミ",
+      "translation": "美拉米",
+      "stored_translation": "美拉米",
+      "ids": [
+        "ee:0043"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "メラゾーマ",
+      "translation": "美拉佐玛",
+      "stored_translation": "美拉佐玛",
+      "ids": [
+        "ee:0044"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "イオ",
+      "translation": "伊欧",
+      "stored_translation": "伊欧",
+      "ids": [
+        "ee:0045"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "イオラ",
+      "translation": "伊欧拉",
+      "stored_translation": "伊欧拉",
+      "ids": [
+        "ee:0046"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "イオナズン",
+      "translation": "伊欧纳珍",
+      "stored_translation": "伊欧纳珍",
+      "ids": [
+        "ee:0047"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ジゴスパーク",
+      "translation": "吉果斯帕克",
+      "stored_translation": "吉果斯帕克",
+      "ids": [
+        "ee:0048"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ミナデイン",
+      "translation": "米纳迪恩",
+      "stored_translation": "米纳迪恩",
+      "ids": [
+        "ee:0049"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "木の矢うち",
+      "translation": "射木箭",
+      "stored_translation": "射{{term:internal:木の矢}}",
+      "ids": [
+        "ee:0050"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "鉄の矢うち",
+      "translation": "射铁箭",
+      "stored_translation": "射{{term:internal:鉄の矢}}",
+      "ids": [
+        "ee:0051"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "銀の矢うち",
+      "translation": "射银箭",
+      "stored_translation": "射{{term:internal:銀の矢}}",
+      "ids": [
+        "ee:0052"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "毒の矢うち",
+      "translation": "射毒箭",
+      "stored_translation": "射{{term:internal:毒の矢}}",
+      "ids": [
+        "ee:0053"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "くびわなげ",
+      "translation": "掷项圈",
+      "stored_translation": "掷项圈",
+      "ids": [
+        "ee:0054"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "銀のくびわなげ",
+      "translation": "掷银项圈",
+      "stored_translation": "掷银项圈",
+      "ids": [
+        "ee:0055"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "スカラ",
+      "translation": "斯卡拉",
+      "stored_translation": "斯卡拉",
+      "ids": [
+        "ee:0057"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "スクルト",
+      "translation": "斯库尔特",
+      "stored_translation": "斯库尔特",
+      "ids": [
+        "ee:0058"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ルカニ",
+      "translation": "鲁卡尼",
+      "stored_translation": "鲁卡尼",
+      "ids": [
+        "ee:0059"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ルカナン",
+      "translation": "鲁卡南",
+      "stored_translation": "鲁卡南",
+      "ids": [
+        "ee:0060"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "きょうふう",
+      "translation": "狂风",
+      "stored_translation": "狂风",
+      "ids": [
+        "ee:0061"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "だいぼうぎょ",
+      "translation": "大防御",
+      "stored_translation": "大防御",
+      "ids": [
+        "ee:0062"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ベホイミ",
+      "translation": "贝霍伊米",
+      "stored_translation": "贝霍伊米",
+      "ids": [
+        "ee:0065"
+      ],
+      "independent_from_shorter_name": true
+    },
+    {
+      "source": "ベホマ",
+      "translation": "贝霍玛",
+      "stored_translation": "贝霍玛",
+      "ids": [
+        "ee:0066"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ベホマラー",
+      "translation": "贝霍玛拉",
+      "stored_translation": "贝霍玛拉",
+      "ids": [
+        "ee:0067"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ベホマズン",
+      "translation": "贝霍玛曾",
+      "stored_translation": "贝霍玛曾",
+      "ids": [
+        "ee:0068"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "キアリー",
+      "translation": "奇亚里",
+      "stored_translation": "奇亚里",
+      "ids": [
+        "ee:0069"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "キアリク",
+      "translation": "奇亚利克",
+      "stored_translation": "奇亚利克",
+      "ids": [
+        "ee:0070"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "バイキルト",
+      "translation": "拜基鲁特",
+      "stored_translation": "拜基鲁特",
+      "ids": [
+        "ee:0071"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "シャナク",
+      "translation": "夏纳克",
+      "stored_translation": "夏纳克",
+      "ids": [
+        "ee:0073"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "とうぞくのはな",
+      "translation": "盗贼之鼻",
+      "stored_translation": "盗贼之鼻",
+      "ids": [
+        "ee:0074"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "みみうち",
+      "translation": "通风报信",
+      "stored_translation": "通风报信",
+      "ids": [
+        "ee:0075"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ワナこわし",
+      "translation": "破坏陷阱",
+      "stored_translation": "破坏陷阱",
+      "ids": [
+        "ee:0076"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "こだいのぎしき",
+      "translation": "古代仪式",
+      "stored_translation": "古代仪式",
+      "ids": [
+        "ee:0077"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "いてつくはどう",
+      "translation": "冻结波动",
+      "stored_translation": "冻结波动",
+      "ids": [
+        "ee:0078"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ひかりのはどう",
+      "translation": "光之波动",
+      "stored_translation": "光之波动",
+      "ids": [
+        "ee:0079"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "燃えるストーリー",
+      "translation": "燃烧的故事",
+      "stored_translation": "燃烧的故事",
+      "ids": [
+        "ee:0080"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "冷めるストーリー",
+      "translation": "冷场的故事",
+      "stored_translation": "冷场的故事",
+      "ids": [
+        "ee:0081"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "アイテムぬすみ",
+      "translation": "偷道具",
+      "stored_translation": "偷道具",
+      "ids": [
+        "ee:0082"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "アイテムはじき",
+      "translation": "弹飞道具",
+      "stored_translation": "弹飞道具",
+      "ids": [
+        "ee:0083"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ゴールドぬすみ",
+      "translation": "偷金币",
+      "stored_translation": "偷金币",
+      "ids": [
+        "ee:0084"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "あやしいおどり",
+      "translation": "诡异之舞",
+      "stored_translation": "诡异之舞",
+      "ids": [
+        "ee:0085"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "さそうおどり",
+      "translation": "诱惑之舞",
+      "stored_translation": "诱惑之舞",
+      "ids": [
+        "ee:0086"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ふしぎなおどり",
+      "translation": "不可思议之舞",
+      "stored_translation": "不可思议之舞",
+      "ids": [
+        "ee:0087"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ハッスルダンス",
+      "translation": "活力之舞",
+      "stored_translation": "活力之舞",
+      "ids": [
+        "ee:0088"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "あやしいひかり",
+      "translation": "诡异之光",
+      "stored_translation": "诡异之光",
+      "ids": [
+        "ee:0089"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "まぶしいひかり",
+      "translation": "耀眼之光",
+      "stored_translation": "耀眼之光",
+      "ids": [
+        "ee:0090"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "にらみつけ",
+      "translation": "瞪视",
+      "stored_translation": "瞪视",
+      "ids": [
+        "ee:0091"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "しびれムチ",
+      "translation": "麻痹之鞭",
+      "stored_translation": "麻痹之鞭",
+      "ids": [
+        "ee:0092"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "マヌーサ",
+      "translation": "玛努萨",
+      "stored_translation": "玛努萨",
+      "ids": [
+        "ee:0093"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "くさったえき",
+      "translation": "腐臭之液",
+      "stored_translation": "腐臭之液",
+      "ids": [
+        "ee:0096"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "イカスミ",
+      "translation": "墨汁",
+      "stored_translation": "墨汁",
+      "ids": [
+        "ee:0098"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "てっぽうみず",
+      "translation": "喷射水柱",
+      "stored_translation": "喷射水柱",
+      "ids": [
+        "ee:0099"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "なかまをよぶ",
+      "translation": "召唤伙伴",
+      "stored_translation": "召唤伙伴",
+      "ids": [
+        "ee:0100"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "なかまたちをよぶ",
+      "translation": "召唤伙伴们",
+      "stored_translation": "召唤伙伴们",
+      "ids": [
+        "ee:0101"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "のろいのささやき",
+      "translation": "诅咒的低语",
+      "stored_translation": "诅咒的低语",
+      "ids": [
+        "ee:0102"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "のろいのつぶやき",
+      "translation": "诅咒的碎念",
+      "stored_translation": "诅咒的碎念",
+      "ids": [
+        "ee:0103"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "のろいのことだま",
+      "translation": "诅咒的言灵",
+      "stored_translation": "诅咒的言灵",
+      "ids": [
+        "ee:0104"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "おえかき",
+      "translation": "画画",
+      "stored_translation": "画画",
+      "ids": [
+        "ee:0105"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "かおをあらう",
+      "translation": "洗脸",
+      "stored_translation": "洗脸",
+      "ids": [
+        "ee:0106"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ピオリム",
+      "translation": "皮欧利姆",
+      "stored_translation": "皮欧利姆",
+      "ids": [
+        "ee:0107"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ボミオス",
+      "translation": "波米欧斯",
+      "stored_translation": "波米欧斯",
+      "ids": [
+        "ee:0108"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "バシルーラ",
+      "translation": "巴希鲁拉",
+      "stored_translation": "巴希鲁拉",
+      "ids": [
+        "ee:0110"
+      ],
+      "independent_from_shorter_name": true
+    },
+    {
+      "source": "かどぬけ",
+      "translation": "钻墙角",
+      "stored_translation": "钻墙角",
+      "ids": [
+        "ee:0112"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "れんぞくこうげき",
+      "translation": "连续攻击",
+      "stored_translation": "连续攻击",
+      "ids": [
+        "ee:0113"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "トリプルアタック",
+      "translation": "三连击",
+      "stored_translation": "三连击",
+      "ids": [
+        "ee:0114"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "こおりむこう",
+      "translation": "冰系无效",
+      "stored_translation": "冰系无效",
+      "ids": [
+        "ee:0115"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ほのおむこう",
+      "translation": "火系无效",
+      "stored_translation": "火系无效",
+      "ids": [
+        "ee:0116"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "おどりむこう",
+      "translation": "跳舞无效",
+      "stored_translation": "跳舞无效",
+      "ids": [
+        "ee:0117"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ふういんむこう",
+      "translation": "封印无效",
+      "stored_translation": "封印无效",
+      "ids": [
+        "ee:0118"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "どくむこう",
+      "translation": "毒无效",
+      "stored_translation": "毒无效",
+      "ids": [
+        "ee:0119"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "そくしむこう",
+      "translation": "即死无效",
+      "stored_translation": "即死无效",
+      "ids": [
+        "ee:0120"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "マヒむこう",
+      "translation": "麻痹无效",
+      "stored_translation": "{{term:internal:マヒ}}无效",
+      "ids": [
+        "ee:0121"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "すいみんむこう",
+      "translation": "睡眠无效",
+      "stored_translation": "睡眠无效",
+      "ids": [
+        "ee:0122"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ぬすみむこう",
+      "translation": "偷窃无效",
+      "stored_translation": "偷窃无效",
+      "ids": [
+        "ee:0123"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "まだんはんしゃ",
+      "translation": "魔弹反射",
+      "stored_translation": "魔弹反射",
+      "ids": [
+        "ee:0124"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ふんばる",
+      "translation": "稳住脚步",
+      "stored_translation": "稳住脚步",
+      "ids": [
+        "ee:0125"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "そよかぜのかご",
+      "translation": "微风加护",
+      "stored_translation": "微风加护",
+      "ids": [
+        "ee:0126"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "つむじかぜのかご",
+      "translation": "旋风加护",
+      "stored_translation": "旋风加护",
+      "ids": [
+        "ee:0127"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "おいかぜのかご",
+      "translation": "顺风加护",
+      "stored_translation": "顺风加护",
+      "ids": [
+        "ee:0128"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "かみかぜのかご",
+      "translation": "神风加护",
+      "stored_translation": "神风加护",
+      "ids": [
+        "ee:0129"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ぶんれつ",
+      "translation": "分裂",
+      "stored_translation": "分裂",
+      "ids": [
+        "ee:0130"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "こおりでぶんれつ",
+      "translation": "受冰分裂",
+      "stored_translation": "受冰分裂",
+      "ids": [
+        "ee:0131"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ほのおでぶんれつ",
+      "translation": "受火分裂",
+      "stored_translation": "受火分裂",
+      "ids": [
+        "ee:0132"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "どくでぶんれつ",
+      "translation": "受毒分裂",
+      "stored_translation": "受毒分裂",
+      "ids": [
+        "ee:0133"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "はかおとし",
+      "translation": "留下坟墓",
+      "stored_translation": "留下坟墓",
+      "ids": [
+        "ee:0134"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ザオラル",
+      "translation": "扎奥拉尔",
+      "stored_translation": "扎奥拉尔",
+      "ids": [
+        "ee:0135"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ザオリク",
+      "translation": "扎奥利克",
+      "stored_translation": "扎奥利克",
+      "ids": [
+        "ee:0136"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "じばくのかまえ",
+      "translation": "自爆架势",
+      "stored_translation": "自爆架势",
+      "ids": [
+        "ee:0138"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ゆうばく",
+      "translation": "诱爆",
+      "stored_translation": "诱爆",
+      "ids": [
+        "ee:0139"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "つえひろい",
+      "translation": "拾杖",
+      "stored_translation": "拾杖",
+      "ids": [
+        "ee:0140"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "とうめい",
+      "translation": "透明",
+      "stored_translation": "透明",
+      "ids": [
+        "ee:0141"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "こうげきしっぱい",
+      "translation": "攻击失败",
+      "stored_translation": "攻击失败",
+      "ids": [
+        "ee:0142"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "まほうしっぱい",
+      "translation": "魔法失败",
+      "stored_translation": "魔法失败",
+      "ids": [
+        "ee:0143"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "どんそく",
+      "translation": "钝足",
+      "stored_translation": "钝足",
+      "ids": [
+        "ee:0144"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "しゅんそく",
+      "translation": "迅足",
+      "stored_translation": "迅足",
+      "ids": [
+        "ee:0145"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "しんそく",
+      "translation": "神速",
+      "stored_translation": "神速",
+      "ids": [
+        "ee:0146"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "すいちゅういどう",
+      "translation": "水中移动",
+      "stored_translation": "水中移动",
+      "ids": [
+        "ee:0147"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "かべぬけ",
+      "translation": "穿墙",
+      "stored_translation": "穿墙",
+      "ids": [
+        "ee:0148"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ふゆう",
+      "translation": "浮游",
+      "stored_translation": "浮游",
+      "ids": [
+        "ee:0149"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "きまぐれ",
+      "translation": "任性",
+      "stored_translation": "任性",
+      "ids": [
+        "ee:0150"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ひっしでにげる",
+      "translation": "拼命逃跑",
+      "stored_translation": "拼命逃跑",
+      "ids": [
+        "ee:0151"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "ようすをみる",
+      "translation": "观察情况",
+      "stored_translation": "观察情况",
+      "ids": [
+        "ee:0152"
+      ],
+      "independent_from_shorter_name": false
+    },
+    {
+      "source": "まおうのたて",
+      "translation": "魔王之盾",
+      "stored_translation": "魔王之盾",
+      "ids": [
+        "ee:0153"
+      ],
+      "independent_from_shorter_name": false
+    }
+  ],
+  "skipped": []
+}
