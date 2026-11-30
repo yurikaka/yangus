@@ -1,13 +1,13 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "bfa16d31b34f01cfbd69659df1227ce7793d519c7abb63202251ca20492d793e",
+  "internal_sha256": "ba478b82de4ea03d6b00e64dadff27b5836a6e18c96688e4afd1269624237509",
   "method": "从Git读取转换前每一份结构化消息及登记字幕；将当前输入按术语库展开后比较完整JSON数据。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
     "files": 69,
     "rows": 87883,
-    "tagged_rows": 32812,
+    "tagged_rows": 32818,
     "mismatched_files": 0
   },
   "files": [
@@ -30,10 +30,10 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "fe86f1a3561c65ee04897f34d4b91209736e60d83ac7dad8c5e8213129efd1eb",
+      "tagged_sha256": "593b87f1f505ecdd7e7c491dc4e3e4728a605a6164a4fcc420f53b17a809fed2",
       "rows": 4885,
       "expanded_equals_baseline": true,
-      "tagged_rows": 2095
+      "tagged_rows": 2101
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -46,7 +46,7 @@
     {
       "path": "translation/shared_scenes/slot-4742.json",
       "baseline_sha256": "5e3c3b1c98e57c7c5035a000064b2f2a247febc263baeafb987b29f4ddde60c0",
-      "tagged_sha256": "ca195bed77ab28c21fa10e62712aca4161dc66c2e254fbf31222b4c101013692",
+      "tagged_sha256": "9499bdb111aeadf4822bc2a1eeb1334b033556d929a4eb358e6ce62085f65f71",
       "rows": 5126,
       "expanded_equals_baseline": true,
       "tagged_rows": 1960
@@ -102,7 +102,7 @@
     {
       "path": "translation/shared_scenes/slot-4751.json",
       "baseline_sha256": "212d63dcaf1de4c9e134cedce625ca0428fd71171fa91b9de29b09647d956cf6",
-      "tagged_sha256": "16ee87c83f3c480899ec7b952fcb02f48d600461174189e6ccb2675df1589e27",
+      "tagged_sha256": "a30148d69248c9a30fba9dd1e78045592d124741a62829ae8835a4d1a6f05bca",
       "rows": 1148,
       "expanded_equals_baseline": true,
       "tagged_rows": 408

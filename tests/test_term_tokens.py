@@ -216,6 +216,14 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand('{{term:internal:不思議なパンツ|1}}',registry),'不可思议的裤子')
   registry['internal']['不思議なパンツ']=['新译一','新译二']
   self.assertEqual(term_tokens.expand('{{term:internal:不思議なパンツ|1}}',registry),'新译二')
+ def test_family_title_preserves_variants_and_nested_names(self):
+  registry=term_tokens.load_registry();first='{{term:internal:魔法屋の息子|0}}';second='{{term:internal:魔法屋の息子|1}}'
+  self.assertEqual(term_tokens.expand(first,registry),'魔法店老板的儿子')
+  self.assertEqual(term_tokens.expand(second,registry),'魔法店的儿子')
+  registry['internal']['魔法屋'][0]='新商店'
+  self.assertEqual(term_tokens.expand(first,registry),'新商店老板的儿子')
+  registry['internal']['魔法屋の息子'][0]='角色新称谓'
+  self.assertEqual(term_tokens.expand(first,registry),'角色新称谓')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'
