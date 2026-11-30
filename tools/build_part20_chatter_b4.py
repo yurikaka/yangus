@@ -385,7 +385,7 @@ t('8c:1818', '死了的话，', '　　首级一定要给我哦！', '　　说�
 t('8c:1819', '「升级！', '　', '也升级啦！！')
 t('8c:1820', '「居然请我这个死神', '\u3000\u3000当伙伴，你这人', '\u3000\u3000还挺有品味嘛。')
 t('8c:1821', '「人家的首级收藏，', '\u3000\u3000还得再多攒一点，', '\u3000\u3000一点也不嫌多，啦啦～。')
-t('8c:1822', '挥动波米欧斯之杖，', '\u3000\u3000上去打一下就退开，', '　　反复这样就能无伤获胜哦！')
+t('8c:1822', '波米欧斯之杖，', '\u3000\u3000上去打一下就退开，', '　　反复这样就能无伤获胜哦！')
 t('8c:1823', '「升级！', '\u3000\u3000死神升级！！')
 t('8c:1824', '「咱是', '　　洋葱怪物哦～。', '　　但是不可怕的啦～。')
 t('8c:1825', '「小孩子', '　　都讨厌洋葱吧～。但其实', '　　很好吃的哦～。')
@@ -558,6 +558,11 @@ def main():
         for (offset, particle), replacement in zip(found, replacements):
             assert_no_japanese(replacement, mid)
             out.append({'id': mid, 'offset': offset, 'source_hex': particle.encode('utf-8').hex(), 'translation': replacement})
+            raw_edits += 1
+        if mid == '8c:1822':
+            if bytes.fromhex(record['raw_hex'])[9:11] != bytes.fromhex('ce9c'):
+                raise SystemExit('unexpected staff icon at 8c:1822 offset 9')
+            out.append({'id': mid, 'offset': 9, 'source_hex': 'ce9c', 'translation': '挥动', 'suffix_hex': 'ce9c'})
             raw_edits += 1
     a.output.write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('base %d + new %d (incl %d raw gap edits) = %d entries' % (len(base), len(out) - len(base), raw_edits, len(out)))
