@@ -323,6 +323,35 @@ class TermTokenTests(unittest.TestCase):
   for change in changes:
    row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
    self.assertIn('独立新名称',term_tokens.expand(row['translation'],registry))
+ def test_tension_state_variants_follow_base_and_can_be_overridden(self):
+  registry=term_tokens.load_registry()
+  registry['internal']['テンション']=['新斗志']
+  self.assertEqual(term_tokens.expand('{{term:internal:ハイテンション|0}}',registry),'高新斗志')
+  self.assertEqual(term_tokens.expand('{{term:internal:スーパーハイテンション|1}}',registry),'超级新斗志高昂')
+  registry['internal']['ハイテンション']=['状态甲','状态乙']
+  registry['internal']['スーパーハイテンション']=['状态丙','状态丁']
+  changes=json.loads((ROOT/'reports/斗志状态完整术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),4)
+  for change in changes:
+   row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
+   marker=next(m for m in term_tokens.MARKER.finditer(row['translation']) if m.group(2) in ('ハイテンション','スーパーハイテンション'))
+   self.assertIn(registry['internal'][marker.group(2)][int(marker.group(3))],term_tokens.expand(row['translation'],registry))
+ def test_game_state_names_propagate_and_preserve_compounds(self):
+  registry=term_tokens.load_registry()
+  registry['internal']['混乱状態']=['新混乱']
+  self.assertEqual(term_tokens.expand('{{term:internal:大混乱状態}}',registry),'大新混乱')
+  registry['internal']['レミーラ']=['新咒文']
+  self.assertEqual(term_tokens.expand('{{term:internal:レミーラの巻物}}',registry),'新咒文卷轴')
+  self.assertEqual(term_tokens.expand('{{term:internal:レミーラ状態}}',registry),'新咒文状态')
+  changes=json.loads((ROOT/'reports/游戏状态完整名称术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),58)
+  files={}
+  for change in changes:
+   path=change['path']
+   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
+   key=change['source_term'];previous=registry['internal'][key];registry['internal'][key]=['新状态名称']
+   self.assertIn('新状态名称',term_tokens.expand(files[path][change['entry']]['translation'],registry))
+   registry['internal'][key]=previous
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

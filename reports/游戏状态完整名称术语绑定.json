@@ -1,0 +1,762 @@
+{
+  "scope": "逐项接入明确原文状态名称及完整中文名称，状态词的动词化及其他写法单列候选；涉及重复资源逐份记录。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 38,
+      "id": "6d:0013",
+      "span": 3,
+      "source_term": "倍速状態",
+      "before": "进入「倍速状态」。",
+      "after": "进入「{{term:internal:倍速状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 79,
+      "id": "6d:0004",
+      "span": 1,
+      "source_term": "踊り状態",
+      "before": "可使其陷入「跳舞状态」，",
+      "after": "可使其陷入「{{term:internal:踊り状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 89,
+      "id": "6d:0010",
+      "span": 0,
+      "source_term": "しびれず状態",
+      "before": "服用后会暂时进入「防麻状态」，",
+      "after": "服用后会暂时进入「{{term:internal:しびれず状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 96,
+      "id": "6d:0016",
+      "span": 0,
+      "source_term": "封印状態",
+      "before": "服用后会暂时陷入「封印状态」，",
+      "after": "服用后会暂时陷入「{{term:internal:封印状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 129,
+      "id": "6d:0026",
+      "span": 2,
+      "source_term": "よくみえ状態",
+      "before": "进入「看清状态」，",
+      "after": "进入「{{term:internal:よくみえ状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 145,
+      "id": "68:0003",
+      "span": 1,
+      "source_term": "はりつけ状態",
+      "before": "命中后使{{term:internal:モンスター}}陷入「定身状态」。",
+      "after": "命中后使{{term:internal:モンスター}}陷入「{{term:internal:はりつけ状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 235,
+      "id": "6d:0000",
+      "span": 2,
+      "source_term": "鉄化状態",
+      "before": "陷入「铁化状态」。",
+      "after": "陷入「{{term:internal:鉄化状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 238,
+      "id": "6d:0006",
+      "span": 1,
+      "source_term": "ゲキド状態",
+      "before": "会暂时陷入「激怒状态」，",
+      "after": "会暂时陷入「{{term:internal:ゲキド状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 242,
+      "id": "6d:0008",
+      "span": 1,
+      "source_term": "目覚まし状態",
+      "before": "会进入「清醒状态」，",
+      "after": "会进入「{{term:internal:目覚まし状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 248,
+      "id": "6d:0027",
+      "span": 2,
+      "source_term": "混乱状態",
+      "before": "陷入「混乱状态」。",
+      "after": "陷入「{{term:internal:混乱状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 252,
+      "id": "6d:0031",
+      "span": 2,
+      "source_term": "睡眠状態",
+      "before": "陷入「睡眠状态」。",
+      "after": "陷入「{{term:internal:睡眠状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 283,
+      "id": "6b:0004",
+      "span": 1,
+      "source_term": "混乱状態",
+      "before": "击中{{term:internal:モンスター}}会使其陷入「混乱状态」。",
+      "after": "击中{{term:internal:モンスター}}会使其陷入「{{term:internal:混乱状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 338,
+      "id": "65:0003",
+      "span": 2,
+      "source_term": "おびえ状態",
+      "before": "有时使攻击者陷入「恐惧状态」。",
+      "after": "有时使攻击者陷入「{{term:internal:おびえ状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 843,
+      "id": "64:0008",
+      "span": 3,
+      "source_term": "防御力ダウン状態",
+      "before": "陷入「防御力下降状态」。",
+      "after": "陷入「{{term:internal:防御力ダウン状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 849,
+      "id": "64:0010",
+      "span": 3,
+      "source_term": "混乱状態",
+      "before": "陷入「混乱状态」。",
+      "after": "陷入「{{term:internal:混乱状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 917,
+      "id": "64:0035",
+      "span": 1,
+      "source_term": "封印状態",
+      "before": "有时会让{{term:internal:モンスター}}陷入「封印状态」，",
+      "after": "有时会让{{term:internal:モンスター}}陷入「{{term:internal:封印状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 941,
+      "id": "64:0042",
+      "span": 3,
+      "source_term": "睡眠状態",
+      "before": "陷入「睡眠状态」。",
+      "after": "陷入「{{term:internal:睡眠状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1241,
+      "id": "6e:0001",
+      "span": 2,
+      "source_term": "うしろむき状態",
+      "before": "会陷入「背向状态」，总在意身后",
+      "after": "会陷入「{{term:internal:うしろむき状態}}」，总在意身后",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1318,
+      "id": "6e:0021",
+      "span": 1,
+      "source_term": "はりつけ状態",
+      "before": "让房间内的{{term:internal:モンスター}}陷入「定身状态」，",
+      "after": "让房间内的{{term:internal:モンスター}}陷入「{{term:internal:はりつけ状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1334,
+      "id": "6e:0025",
+      "span": 1,
+      "source_term": "混乱状態",
+      "before": "让房间内的{{term:internal:モンスター}}陷入「混乱状态」，",
+      "after": "让房间内的{{term:internal:モンスター}}陷入「{{term:internal:混乱状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1342,
+      "id": "6e:0027",
+      "span": 3,
+      "source_term": "レミーラ状態",
+      "before": "进入「雷米拉状态」。",
+      "after": "进入「{{term:internal:レミーラ状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1368,
+      "id": "6f:0002",
+      "span": 0,
+      "source_term": "おびえ状態",
+      "before": "让{{term:internal:モンスター}}陷入「恐惧状态」",
+      "after": "让{{term:internal:モンスター}}陷入「{{term:internal:おびえ状態}}」",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1378,
+      "id": "6f:0010",
+      "span": 0,
+      "source_term": "ゲキド状態",
+      "before": "对{{term:internal:モンスター}}挥杖后，{{term:internal:モンスター}}会陷入「激怒状态」，",
+      "after": "对{{term:internal:モンスター}}挥杖后，{{term:internal:モンスター}}会陷入「{{term:internal:ゲキド状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1393,
+      "id": "6f:0019",
+      "span": 0,
+      "source_term": "じばく状態",
+      "before": "对目标挥杖后，目标进入「自爆状态」，",
+      "after": "对目标挥杖后，目标进入「{{term:internal:じばく状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1400,
+      "id": "6f:0023",
+      "span": 0,
+      "source_term": "睡眠状態",
+      "before": "让{{term:internal:モンスター}}陷入「睡眠状态」，",
+      "after": "让{{term:internal:モンスター}}陷入「{{term:internal:睡眠状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1410,
+      "id": "6f:0030",
+      "span": 0,
+      "source_term": "倍速状態",
+      "before": "对目标挥杖后，目标进入「倍速状态」，",
+      "after": "对目标挥杖后，目标进入「{{term:internal:倍速状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1412,
+      "id": "6f:0031",
+      "span": 0,
+      "source_term": "封印状態",
+      "before": "对目标挥杖后，目标进入「封印状态」，",
+      "after": "对目标挥杖后，目标进入「{{term:internal:封印状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1421,
+      "id": "6f:0036",
+      "span": 0,
+      "source_term": "鈍足状態",
+      "before": "对目标挥杖后，目标进入「减速状态」，",
+      "after": "对目标挥杖后，目标进入「{{term:internal:鈍足状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1429,
+      "id": "6f:0039",
+      "span": 1,
+      "source_term": "混乱状態",
+      "before": "目标暂时陷入「混乱状态」。",
+      "after": "目标暂时陷入「{{term:internal:混乱状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1437,
+      "id": "6f:0045",
+      "span": 1,
+      "source_term": "睡眠状態",
+      "before": "陷入「睡眠状态」。",
+      "after": "陷入「{{term:internal:睡眠状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1439,
+      "id": "6f:0046",
+      "span": 1,
+      "source_term": "防御力ダウン状態",
+      "before": "目标进入「防御力下降状态」，",
+      "after": "目标进入「{{term:internal:防御力ダウン状態}}」，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2010,
+      "id": "8d:0001",
+      "span": 3,
+      "source_term": "防御力ダウン状態",
+      "before": "陷入「防御力下降状态」。",
+      "after": "陷入「{{term:internal:防御力ダウン状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2014,
+      "id": "8d:0002",
+      "span": 3,
+      "source_term": "封印状態",
+      "before": "陷入「封印状态」。",
+      "after": "陷入「{{term:internal:封印状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2021,
+      "id": "8d:0004",
+      "span": 3,
+      "source_term": "睡眠状態",
+      "before": "陷入「睡眠状态」。",
+      "after": "陷入「{{term:internal:睡眠状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2029,
+      "id": "8d:0006",
+      "span": 3,
+      "source_term": "混乱状態",
+      "before": "陷入「混乱状态」。",
+      "after": "陷入「{{term:internal:混乱状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2033,
+      "id": "8d:0007",
+      "span": 3,
+      "source_term": "おびえ状態",
+      "before": "陷入「恐惧状态」。",
+      "after": "陷入「{{term:internal:おびえ状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2140,
+      "id": "8d:0040",
+      "span": 2,
+      "source_term": "睡眠状態",
+      "before": "陷入「睡眠状态」。",
+      "after": "陷入「{{term:internal:睡眠状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2146,
+      "id": "8d:0042",
+      "span": 2,
+      "source_term": "混乱状態",
+      "before": "陷入「混乱状态」。",
+      "after": "陷入「{{term:internal:混乱状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2149,
+      "id": "8d:0043",
+      "span": 2,
+      "source_term": "おびえ状態",
+      "before": "陷入「恐惧状态」。",
+      "after": "陷入「{{term:internal:おびえ状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2152,
+      "id": "8d:0044",
+      "span": 2,
+      "source_term": "鉄化状態",
+      "before": "自己有时会进入「铁化状态」。",
+      "after": "自己有时会进入「{{term:internal:鉄化状態}}」。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4210,
+      "id": "ef:0034",
+      "span": 3,
+      "source_term": "氷結状態",
+      "before": "回合内，目标处于冰冻状态。",
+      "after": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4214,
+      "id": "ef:0035",
+      "span": 3,
+      "source_term": "氷結状態",
+      "before": "回合内，目标处于冰冻状态。",
+      "after": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4218,
+      "id": "ef:0036",
+      "span": 3,
+      "source_term": "氷結状態",
+      "before": "回合内，目标处于冰冻状态。",
+      "after": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4222,
+      "id": "ef:0037",
+      "span": 3,
+      "source_term": "氷結状態",
+      "before": "回合内，目标处于冰冻状态。",
+      "after": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4229,
+      "id": "ef:0039",
+      "span": 3,
+      "source_term": "氷結状態",
+      "before": "回合内，目标处于冰冻状态。",
+      "after": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4233,
+      "id": "ef:0040",
+      "span": 3,
+      "source_term": "氷結状態",
+      "before": "回合内，目标处于冰冻状态。",
+      "after": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4237,
+      "id": "ef:0041",
+      "span": 3,
+      "source_term": "氷結状態",
+      "before": "回合内，目标处于冰冻状态。",
+      "after": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4287,
+      "id": "ef:0056",
+      "span": 0,
+      "source_term": "鉄化状態",
+      "before": "变成铁化状态，",
+      "after": "变成{{term:internal:鉄化状態}}，",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4411,
+      "id": "ef:0102",
+      "span": 4,
+      "source_term": "鈍足状態",
+      "before": "使其陷入减速状态。",
+      "after": "使其陷入{{term:internal:鈍足状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4416,
+      "id": "ef:0103",
+      "span": 4,
+      "source_term": "鈍足状態",
+      "before": "使其陷入减速状态。",
+      "after": "使其陷入{{term:internal:鈍足状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4421,
+      "id": "ef:0104",
+      "span": 4,
+      "source_term": "鈍足状態",
+      "before": "使其陷入减速状态。",
+      "after": "使其陷入{{term:internal:鈍足状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4430,
+      "id": "ef:0107",
+      "span": 1,
+      "source_term": "倍速状態",
+      "before": "让目标暂时进入倍速状态。",
+      "after": "让目标暂时进入{{term:internal:倍速状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4432,
+      "id": "ef:0108",
+      "span": 1,
+      "source_term": "鈍足状態",
+      "before": "让目标暂时进入减速状态。",
+      "after": "让目标暂时进入{{term:internal:鈍足状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4463,
+      "id": "ef:0117",
+      "span": 0,
+      "source_term": "踊り状態",
+      "before": "不会陷入跳舞状态。",
+      "after": "不会陷入{{term:internal:踊り状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4466,
+      "id": "ef:0118",
+      "span": 0,
+      "source_term": "封印状態",
+      "before": "不会陷入封印状态。",
+      "after": "不会陷入{{term:internal:封印状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4478,
+      "id": "ef:0122",
+      "span": 0,
+      "source_term": "睡眠状態",
+      "before": "不会陷入睡眠状态。",
+      "after": "不会陷入{{term:internal:睡眠状態}}。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4571,
+      "id": "ef:0138",
+      "span": 1,
+      "source_term": "じばく状態",
+      "before": "会进入自爆状态并大爆炸。",
+      "after": "会进入{{term:internal:じばく状態}}并大爆炸。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13875,
+      "id": "8c:3706",
+      "span": 2,
+      "source_term": "はりつけ状態",
+      "before": "　　得想办法让它陷入『定身状态』……。",
+      "after": "　　得想办法让它陷入『{{term:internal:はりつけ状態}}』……。",
+      "reason": "同记录原文为该游戏状态完整名称，现译完整名称精确对应，保留原有文字与控制边界。"
+    }
+  ],
+  "unmatched": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6e:0022",
+      "source_term": "封印状態",
+      "entries": [
+        1321,
+        1322,
+        1323,
+        1324
+      ],
+      "source": "読むと部屋中が　しばらくの間「封印状態」になり能力やクチを使った行動をできなくするぞ。暗い場所では周囲の敵モンスターに効果があるぞ。",
+      "literal_translation": "阅读后，整个房间会暂时受到封印效果。受影响者无法使用能力或用嘴行动。在黑暗处，对周围的敌方有效。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0016",
+      "source_term": "睡眠状態",
+      "entries": [
+        4148,
+        4149,
+        4150
+      ],
+      "source": "眠りをさそう攻撃でダメージを与えた上で睡眠状態にする。",
+      "literal_translation": "用催眠的攻击造成伤害后使其入睡。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0027",
+      "source_term": "防御力ダウン状態",
+      "entries": [
+        4183,
+        4184,
+        4185,
+        4186
+      ],
+      "source": "あつあつのキスで少しの間防御力ダウン状態にする。",
+      "literal_translation": "用热辣辣的吻，在短时间内使对方防御力降低。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0028",
+      "source_term": "防御力ダウン状態",
+      "entries": [
+        4187,
+        4188,
+        4189,
+        4190
+      ],
+      "source": "じょうねつのこもったキスでしばらくの間防御力ダウン状態にする。",
+      "literal_translation": "用充满热情的吻，在一段时间内使对方防御力降低。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0029",
+      "source_term": "防御力ダウン状態",
+      "entries": [
+        4191,
+        4192,
+        4193,
+        4194
+      ],
+      "source": "しゃくねつのようなキスでかなりの間防御力ダウン状態にする。",
+      "literal_translation": "用灼热般的吻，在很长时间内使对方防御力降低。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0049",
+      "source_term": "封印状態",
+      "entries": [
+        4264,
+        4265,
+        4266,
+        4267
+      ],
+      "source": "プチコロのチカラを集めて雷を部屋内の敵に落とす。使用者は力を使い切るため封印状態になる。",
+      "literal_translation": "汇集伙伴的力量，向房间内的敌人降下雷电。使用者会因耗尽力量而被封印。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0059",
+      "source_term": "防御力ダウン状態",
+      "entries": [
+        4294,
+        4295
+      ],
+      "source": "敵を少しの間　防御力ダウン状態にする。",
+      "literal_translation": "使敌人在短时间内防御力降低。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0060",
+      "source_term": "防御力ダウン状態",
+      "entries": [
+        4296,
+        4297,
+        4298
+      ],
+      "source": "自分の周囲の敵を少しの間　防御力ダウン状態にする。",
+      "literal_translation": "使自己周围的敌人在短时间内防御力降低。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0086",
+      "source_term": "踊り状態",
+      "entries": [
+        4360,
+        4361
+      ],
+      "source": "さそうようなおどりで相手を踊り状態にする。",
+      "literal_translation": "用诱惑的舞蹈，使对方起舞。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0091",
+      "source_term": "混乱状態",
+      "entries": [
+        4375,
+        4376,
+        4377,
+        4378,
+        4379
+      ],
+      "source": "部屋内の敵を魔力のこもった瞳でにらみつけて　一時的に混乱状態にする。",
+      "literal_translation": "用充满魔力的眼瞳瞪视房间内的敌人，使其暂时陷入混乱。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0094",
+      "source_term": "混乱状態",
+      "entries": [
+        4385,
+        4386
+      ],
+      "source": "魔法で相手の思考をくるわせ一時的に混乱状態にする。",
+      "literal_translation": "用魔法扰乱对方的思考，使其暂时陷入混乱。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0096",
+      "source_term": "防御力ダウン状態",
+      "entries": [
+        4389,
+        4390,
+        4391,
+        4392,
+        4393,
+        4394
+      ],
+      "source": "くさったえきを相手にあびせて装備している武器や盾をサビさせる。モンスターにあびせると防御力ダウン状態にする。",
+      "literal_translation": "将腐液泼向对方，使其装备的武器和盾生锈。泼向时，使其防御力降低。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0097",
+      "source_term": "封印状態",
+      "entries": [
+        4395,
+        4396
+      ],
+      "source": "相手のクチをふさいで封印状態にする。",
+      "literal_translation": "堵住对方的嘴，使其被封印。",
+      "reason": "现译未出现完整状态名；可能为动词化、省略、跨片段或不同含义，待进一步判断。"
+    }
+  ]
+}

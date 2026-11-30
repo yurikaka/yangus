@@ -1,0 +1,45 @@
+{
+  "scope": "本次状态名称拓展后发现的其他原文状态；为下一批候选，不代表全量清单。",
+  "input_sha256": {
+    "translation/part21_full_draft.json": "40b9d1de643ebe74ce113ef9a11d1417d9694fdc4fe0085dddcc04d3acb130a1",
+    "translation/glossary_internal.json": "180362e8553f9974139c66c0382f52a3bc2d9f08cd6aa588921f8cc44f058102"
+  },
+  "candidates": [
+    {
+      "source": "毒状態",
+      "current": "中毒状态",
+      "reason": "名称表与能力说明均有；还有中毒等动词化用例需按语境处理。",
+      "decision": "待逐项处理"
+    },
+    {
+      "source": "みかわし状態",
+      "current": "闪避状态",
+      "reason": "能力说明中有明确状态名，需与一般闪避动作区分。",
+      "decision": "待逐项处理"
+    },
+    {
+      "source": "目つぶし状態",
+      "current": "目盲状态",
+      "reason": "是已入库めつぶし状態的汉字异体候选，应核对并共享词条。",
+      "decision": "待逐项处理"
+    },
+    {
+      "source": "防御力アップ状態",
+      "current": "防御力提升",
+      "reason": "当前常用动词化和跨片段表达，需确定语法变体。",
+      "decision": "待逐项处理"
+    },
+    {
+      "source": "攻撃力アップ状態",
+      "current": "攻击力提升",
+      "reason": "当前动词化表达，需确定语法变体。",
+      "decision": "待逐项处理"
+    },
+    {
+      "source": "攻撃力ダウン状態",
+      "current": "攻击力降低",
+      "reason": "当前动词化表达，需确定语法变体。",
+      "decision": "待逐项处理"
+    }
+  ]
+}

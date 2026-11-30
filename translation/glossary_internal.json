@@ -3045,7 +3045,7 @@
     {
       "source": "大混乱状態",
       "translations": [
-        "大混乱状态"
+        "大{{term:internal:混乱状態}}"
       ],
       "category": "伙伴状态",
       "status": "项目暂定",
@@ -5225,7 +5225,7 @@
     {
       "source": "レミーラの巻物",
       "translations": [
-        "雷米拉卷轴"
+        "{{term:internal:レミーラ}}卷轴"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -13876,6 +13876,218 @@
       "status": "游戏现用译名，待来源和语义审查",
       "basis": "战斗对白 8c:1654，保留已有怪物用词依赖。",
       "notes": "完整称谓可单独调整，默认沿用其组成术语。"
+    },
+    {
+      "source": "ハイテンション",
+      "translations": [
+        "高{{term:internal:テンション}}",
+        "{{term:internal:テンション}}高昂"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "战斗反馈 81:0362/0363、82:0029 与能力说明 ef:0026",
+      "notes": "保留当前不同句式，递归引用テンション；修改完整状态词条时按语法变体分别调整。"
+    },
+    {
+      "source": "スーパーハイテンション",
+      "translations": [
+        "超高{{term:internal:テンション}}",
+        "超级{{term:internal:テンション}}高昂"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "战斗反馈 81:0362/0363、82:0029 与能力说明 ef:0026",
+      "notes": "保留当前不同句式，递归引用テンション；修改完整状态词条时按语法变体分别调整。"
+    },
+    {
+      "source": "レミーラ",
+      "translations": [
+        "雷米拉"
+      ],
+      "category": "咒文",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "レミーラの巻物与レミーラ状態的现用译文",
+      "notes": "不宣称官方译名；用于卷轴与同名状态的递归组合。"
+    },
+    {
+      "source": "封印状態",
+      "translations": [
+        "封印状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "混乱状態",
+      "translations": [
+        "混乱状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "睡眠状態",
+      "translations": [
+        "睡眠状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "おびえ状態",
+      "translations": [
+        "恐惧状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "鈍足状態",
+      "translations": [
+        "减速状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "はりつけ状態",
+      "translations": [
+        "定身状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "氷結状態",
+      "translations": [
+        "冰冻状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "鉄化状態",
+      "translations": [
+        "铁化状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "倍速状態",
+      "translations": [
+        "倍速状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "踊り状態",
+      "translations": [
+        "跳舞状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "ゲキド状態",
+      "translations": [
+        "激怒状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "じばく状態",
+      "translations": [
+        "自爆状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "防御力ダウン状態",
+      "translations": [
+        "防御力下降状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "しびれず状態",
+      "translations": [
+        "防麻状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "よくみえ状態",
+      "translations": [
+        "看清状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "目覚まし状態",
+      "translations": [
+        "清醒状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "うしろむき状態",
+      "translations": [
+        "背向状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "レミーラ状態",
+      "translations": [
+        "{{term:internal:レミーラ}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
     }
   ],
   "reference_policy": {

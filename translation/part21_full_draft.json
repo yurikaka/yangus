@@ -231,7 +231,7 @@
     "id": "6d:0013",
     "span": 3,
     "source": "「倍速状態」になるぞ。",
-    "translation": "进入「倍速状态」。"
+    "translation": "进入「{{term:internal:倍速状態}}」。"
   },
   {
     "id": "6d:0014",
@@ -477,7 +477,7 @@
     "id": "6d:0004",
     "span": 1,
     "source": "「踊り状態」にして　少しの間",
-    "translation": "可使其陷入「跳舞状态」，"
+    "translation": "可使其陷入「{{term:internal:踊り状態}}」，"
   },
   {
     "id": "6d:0004",
@@ -537,7 +537,7 @@
     "id": "6d:0010",
     "span": 0,
     "source": "飲むとしばらくの間「しびれず状態」になって",
-    "translation": "服用后会暂时进入「防麻状态」，"
+    "translation": "服用后会暂时进入「{{term:internal:しびれず状態}}」，"
   },
   {
     "id": "6d:0010",
@@ -579,7 +579,7 @@
     "id": "6d:0016",
     "span": 0,
     "source": "飲むとしばらくの間「封印状態」になって",
-    "translation": "服用后会暂时陷入「封印状态」，"
+    "translation": "服用后会暂时陷入「{{term:internal:封印状態}}」，"
   },
   {
     "id": "6d:0016",
@@ -777,7 +777,7 @@
     "id": "6d:0026",
     "span": 2,
     "source": "「よくみえ状態」になって",
-    "translation": "进入「看清状态」，"
+    "translation": "进入「{{term:internal:よくみえ状態}}」，"
   },
   {
     "id": "6d:0026",
@@ -873,7 +873,7 @@
     "id": "68:0003",
     "span": 1,
     "source": "当たるとモンスターが「はりつけ状態」になるぞ。",
-    "translation": "命中后使{{term:internal:モンスター}}陷入「定身状态」。"
+    "translation": "命中后使{{term:internal:モンスター}}陷入「{{term:internal:はりつけ状態}}」。"
   },
   {
     "id": "68:0003",
@@ -1413,7 +1413,7 @@
     "id": "6d:0000",
     "span": 2,
     "source": "「鉄化状態」にすることができるぞ。",
-    "translation": "陷入「铁化状态」。"
+    "translation": "陷入「{{term:internal:鉄化状態}}」。"
   },
   {
     "id": "09:0006",
@@ -1431,7 +1431,7 @@
     "id": "6d:0006",
     "span": 1,
     "source": "「ゲキド状態」になって少しの間",
-    "translation": "会暂时陷入「激怒状态」，"
+    "translation": "会暂时陷入「{{term:internal:ゲキド状態}}」，"
   },
   {
     "id": "6d:0006",
@@ -1455,7 +1455,7 @@
     "id": "6d:0008",
     "span": 1,
     "source": "「目覚まし状態」になって",
-    "translation": "会进入「清醒状态」，"
+    "translation": "会进入「{{term:internal:目覚まし状態}}」，"
   },
   {
     "id": "6d:0008",
@@ -1491,7 +1491,7 @@
     "id": "6d:0027",
     "span": 2,
     "source": "「混乱状態」にするぞ。",
-    "translation": "陷入「混乱状态」。"
+    "translation": "陷入「{{term:internal:混乱状態}}」。"
   },
   {
     "id": "09:0031",
@@ -1515,7 +1515,7 @@
     "id": "6d:0031",
     "span": 2,
     "source": "「睡眠状態」にするぞ。",
-    "translation": "陷入「睡眠状态」。"
+    "translation": "陷入「{{term:internal:睡眠状態}}」。"
   },
   {
     "id": "09:0032",
@@ -1701,7 +1701,7 @@
     "id": "6b:0004",
     "span": 1,
     "source": "モンスターに当たると「混乱状態」にするぞ。",
-    "translation": "击中{{term:internal:モンスター}}会使其陷入「混乱状态」。"
+    "translation": "击中{{term:internal:モンスター}}会使其陷入「{{term:internal:混乱状態}}」。"
   },
   {
     "id": "6b:0004",
@@ -2031,7 +2031,7 @@
     "id": "65:0003",
     "span": 2,
     "source": "きた相手を「おびえ状態」にすることがあるぞ。",
-    "translation": "有时使攻击者陷入「恐惧状态」。"
+    "translation": "有时使攻击者陷入「{{term:internal:おびえ状態}}」。"
   },
   {
     "id": "01:0004",
@@ -5061,7 +5061,7 @@
     "id": "64:0008",
     "span": 3,
     "source": "「防御力ダウン状態」になるぞ。",
-    "translation": "陷入「防御力下降状态」。"
+    "translation": "陷入「{{term:internal:防御力ダウン状態}}」。"
   },
   {
     "id": "64:0009",
@@ -5097,7 +5097,7 @@
     "id": "64:0010",
     "span": 3,
     "source": "「混乱状態」にすることがあるぞ。",
-    "translation": "陷入「混乱状态」。"
+    "translation": "陷入「{{term:internal:混乱状態}}」。"
   },
   {
     "id": "64:0011",
@@ -5505,7 +5505,7 @@
     "id": "64:0035",
     "span": 1,
     "source": "モンスターを「封印状態」にして　能力や",
-    "translation": "有时会让{{term:internal:モンスター}}陷入「封印状态」，"
+    "translation": "有时会让{{term:internal:モンスター}}陷入「{{term:internal:封印状態}}」，"
   },
   {
     "id": "64:0035",
@@ -5649,7 +5649,7 @@
     "id": "64:0042",
     "span": 3,
     "source": "「睡眠状態」にすることがあるぞ。",
-    "translation": "陷入「睡眠状态」。"
+    "translation": "陷入「{{term:internal:睡眠状態}}」。"
   },
   {
     "id": "64:0043",
@@ -7449,7 +7449,7 @@
     "id": "6e:0001",
     "span": 2,
     "source": "「うしろむき状態」になり　うしろが気になって",
-    "translation": "会陷入「背向状态」，总在意身后"
+    "translation": "会陷入「{{term:internal:うしろむき状態}}」，总在意身后"
   },
   {
     "id": "6e:0001",
@@ -7911,7 +7911,7 @@
     "id": "6e:0021",
     "span": 1,
     "source": "部屋中のモンスターを「はりつけ状態」",
-    "translation": "让房间内的{{term:internal:モンスター}}陷入「定身状态」，"
+    "translation": "让房间内的{{term:internal:モンスター}}陷入「{{term:internal:はりつけ状態}}」，"
   },
   {
     "id": "6e:0021",
@@ -8007,7 +8007,7 @@
     "id": "6e:0025",
     "span": 1,
     "source": "部屋中のモンスターを「混乱状態」に",
-    "translation": "让房间内的{{term:internal:モンスター}}陷入「混乱状态」，"
+    "translation": "让房间内的{{term:internal:モンスター}}陷入「{{term:internal:混乱状態}}」，"
   },
   {
     "id": "6e:0025",
@@ -8055,7 +8055,7 @@
     "id": "6e:0027",
     "span": 3,
     "source": "見える「レミーラ状態」になるぞ。",
-    "translation": "进入「雷米拉状态」。"
+    "translation": "进入「{{term:internal:レミーラ状態}}」。"
   },
   {
     "id": "6e:0028",
@@ -8211,7 +8211,7 @@
     "id": "6f:0002",
     "span": 0,
     "source": "モンスターが「おびえ状態」になって",
-    "translation": "让{{term:internal:モンスター}}陷入「恐惧状态」"
+    "translation": "让{{term:internal:モンスター}}陷入「{{term:internal:おびえ状態}}」"
   },
   {
     "id": "6f:0002",
@@ -8271,7 +8271,7 @@
     "id": "6f:0010",
     "span": 0,
     "source": "モンスターにこの杖をふると「ゲキド状態」",
-    "translation": "对{{term:internal:モンスター}}挥杖后，{{term:internal:モンスター}}会陷入「激怒状态」，"
+    "translation": "对{{term:internal:モンスター}}挥杖后，{{term:internal:モンスター}}会陷入「{{term:internal:ゲキド状態}}」，"
   },
   {
     "id": "6f:0010",
@@ -8361,7 +8361,7 @@
     "id": "6f:0019",
     "span": 0,
     "source": "ふった相手を「じばく状態」にして",
-    "translation": "对目标挥杖后，目标进入「自爆状态」，"
+    "translation": "对目标挥杖后，目标进入「{{term:internal:じばく状態}}」，"
   },
   {
     "id": "6f:0019",
@@ -8403,7 +8403,7 @@
     "id": "6f:0023",
     "span": 0,
     "source": "モンスターを「睡眠状態」にして",
-    "translation": "让{{term:internal:モンスター}}陷入「睡眠状态」，"
+    "translation": "让{{term:internal:モンスター}}陷入「{{term:internal:睡眠状態}}」，"
   },
   {
     "id": "6f:0023",
@@ -8463,7 +8463,7 @@
     "id": "6f:0030",
     "span": 0,
     "source": "ふった相手が「倍速状態」になり",
-    "translation": "对目标挥杖后，目标进入「倍速状态」，"
+    "translation": "对目标挥杖后，目标进入「{{term:internal:倍速状態}}」，"
   },
   {
     "id": "6f:0030",
@@ -8475,7 +8475,7 @@
     "id": "6f:0031",
     "span": 0,
     "source": "ふった相手を「封印状態」にして",
-    "translation": "对目标挥杖后，目标进入「封印状态」，"
+    "translation": "对目标挥杖后，目标进入「{{term:internal:封印状態}}」，"
   },
   {
     "id": "6f:0031",
@@ -8529,7 +8529,7 @@
     "id": "6f:0036",
     "span": 0,
     "source": "ふった相手を「鈍足状態」にして",
-    "translation": "对目标挥杖后，目标进入「减速状态」，"
+    "translation": "对目标挥杖后，目标进入「{{term:internal:鈍足状態}}」，"
   },
   {
     "id": "6f:0036",
@@ -8577,7 +8577,7 @@
     "id": "6f:0039",
     "span": 1,
     "source": "「混乱状態」にすることができるぞ。",
-    "translation": "目标暂时陷入「混乱状态」。"
+    "translation": "目标暂时陷入「{{term:internal:混乱状態}}」。"
   },
   {
     "id": "6f:0040",
@@ -8625,7 +8625,7 @@
     "id": "6f:0045",
     "span": 1,
     "source": "「睡眠状態」にすることができるぞ。",
-    "translation": "陷入「睡眠状态」。"
+    "translation": "陷入「{{term:internal:睡眠状態}}」。"
   },
   {
     "id": "6f:0046",
@@ -8637,7 +8637,7 @@
     "id": "6f:0046",
     "span": 1,
     "source": "しばらく　相手の防御力をさげる",
-    "translation": "目标进入「防御力下降状态」，"
+    "translation": "目标进入「{{term:internal:防御力ダウン状態}}」，"
   },
   {
     "id": "6f:0046",
@@ -12063,7 +12063,7 @@
     "id": "8d:0001",
     "span": 3,
     "source": "「防御力ダウン状態」にすることがある。",
-    "translation": "陷入「防御力下降状态」。"
+    "translation": "陷入「{{term:internal:防御力ダウン状態}}」。"
   },
   {
     "id": "8d:0002",
@@ -12087,7 +12087,7 @@
     "id": "8d:0002",
     "span": 3,
     "source": "「封印状態」にすることがある。",
-    "translation": "陷入「封印状态」。"
+    "translation": "陷入「{{term:internal:封印状態}}」。"
   },
   {
     "id": "8d:0003",
@@ -12129,7 +12129,7 @@
     "id": "8d:0004",
     "span": 3,
     "source": "「睡眠状態」にすることがある。",
-    "translation": "陷入「睡眠状态」。"
+    "translation": "陷入「{{term:internal:睡眠状態}}」。"
   },
   {
     "id": "8d:0005",
@@ -12177,7 +12177,7 @@
     "id": "8d:0006",
     "span": 3,
     "source": "「混乱状態」にすることがある。",
-    "translation": "陷入「混乱状态」。"
+    "translation": "陷入「{{term:internal:混乱状態}}」。"
   },
   {
     "id": "8d:0007",
@@ -12201,7 +12201,7 @@
     "id": "8d:0007",
     "span": 3,
     "source": "「おびえ状態」にすることがある。",
-    "translation": "陷入「恐惧状态」。"
+    "translation": "陷入「{{term:internal:おびえ状態}}」。"
   },
   {
     "id": "8d:0008",
@@ -12843,7 +12843,7 @@
     "id": "8d:0040",
     "span": 2,
     "source": "「睡眠状態」にすることがある。",
-    "translation": "陷入「睡眠状态」。"
+    "translation": "陷入「{{term:internal:睡眠状態}}」。"
   },
   {
     "id": "8d:0041",
@@ -12879,7 +12879,7 @@
     "id": "8d:0042",
     "span": 2,
     "source": "「混乱状態」にすることがある。",
-    "translation": "陷入「混乱状态」。"
+    "translation": "陷入「{{term:internal:混乱状態}}」。"
   },
   {
     "id": "8d:0043",
@@ -12897,7 +12897,7 @@
     "id": "8d:0043",
     "span": 2,
     "source": "「おびえ状態」にすることがある。",
-    "translation": "陷入「恐惧状态」。"
+    "translation": "陷入「{{term:internal:おびえ状態}}」。"
   },
   {
     "id": "8d:0044",
@@ -12915,7 +12915,7 @@
     "id": "8d:0044",
     "span": 2,
     "source": "自分が「鉄化状態」になることがある。",
-    "translation": "自己有时会进入「铁化状态」。"
+    "translation": "自己有时会进入「{{term:internal:鉄化状態}}」。"
   },
   {
     "id": "8d:0045",
@@ -25089,7 +25089,7 @@
     "id": "ef:0026",
     "span": 3,
     "source": "スーパーハイテンション状態",
-    "translation": "进入超级{{term:internal:テンション}}高昂状态"
+    "translation": "进入{{term:internal:スーパーハイテンション|1}}状态"
   },
   {
     "id": "ef:0026",
@@ -25263,7 +25263,7 @@
     "id": "ef:0034",
     "span": 3,
     "source": "ターン氷結状態にする。",
-    "translation": "回合内，目标处于冰冻状态。"
+    "translation": "回合内，目标处于{{term:internal:氷結状態}}。"
   },
   {
     "id": "ef:0035",
@@ -25287,7 +25287,7 @@
     "id": "ef:0035",
     "span": 3,
     "source": "ターン氷結状態にする。",
-    "translation": "回合内，目标处于冰冻状态。"
+    "translation": "回合内，目标处于{{term:internal:氷結状態}}。"
   },
   {
     "id": "ef:0036",
@@ -25311,7 +25311,7 @@
     "id": "ef:0036",
     "span": 3,
     "source": "ターン氷結状態にする。",
-    "translation": "回合内，目标处于冰冻状态。"
+    "translation": "回合内，目标处于{{term:internal:氷結状態}}。"
   },
   {
     "id": "ef:0037",
@@ -25335,7 +25335,7 @@
     "id": "ef:0037",
     "span": 3,
     "source": "ターン氷結状態にする。",
-    "translation": "回合内，目标处于冰冻状态。"
+    "translation": "回合内，目标处于{{term:internal:氷結状態}}。"
   },
   {
     "id": "ef:0038",
@@ -25377,7 +25377,7 @@
     "id": "ef:0039",
     "span": 3,
     "source": "ターン氷結状態にする。",
-    "translation": "回合内，目标处于冰冻状态。"
+    "translation": "回合内，目标处于{{term:internal:氷結状態}}。"
   },
   {
     "id": "ef:0040",
@@ -25401,7 +25401,7 @@
     "id": "ef:0040",
     "span": 3,
     "source": "ターン氷結状態にする。",
-    "translation": "回合内，目标处于冰冻状态。"
+    "translation": "回合内，目标处于{{term:internal:氷結状態}}。"
   },
   {
     "id": "ef:0041",
@@ -25425,7 +25425,7 @@
     "id": "ef:0041",
     "span": 3,
     "source": "ターン氷結状態にする。",
-    "translation": "回合内，目标处于冰冻状态。"
+    "translation": "回合内，目标处于{{term:internal:氷結状態}}。"
   },
   {
     "id": "ef:0042",
@@ -25725,7 +25725,7 @@
     "id": "ef:0056",
     "span": 0,
     "source": "鉄化状態になって",
-    "translation": "变成铁化状态，"
+    "translation": "变成{{term:internal:鉄化状態}}，"
   },
   {
     "id": "ef:0056",
@@ -26469,7 +26469,7 @@
     "id": "ef:0102",
     "span": 4,
     "source": "鈍足状態になる。",
-    "translation": "使其陷入减速状态。"
+    "translation": "使其陷入{{term:internal:鈍足状態}}。"
   },
   {
     "id": "ef:0103",
@@ -26499,7 +26499,7 @@
     "id": "ef:0103",
     "span": 4,
     "source": "鈍足状態になる。",
-    "translation": "使其陷入减速状态。"
+    "translation": "使其陷入{{term:internal:鈍足状態}}。"
   },
   {
     "id": "ef:0104",
@@ -26529,7 +26529,7 @@
     "id": "ef:0104",
     "span": 4,
     "source": "鈍足状態になる。",
-    "translation": "使其陷入减速状态。"
+    "translation": "使其陷入{{term:internal:鈍足状態}}。"
   },
   {
     "id": "ef:0105",
@@ -26583,7 +26583,7 @@
     "id": "ef:0107",
     "span": 1,
     "source": "一時的に倍速状態にする。",
-    "translation": "让目标暂时进入倍速状态。"
+    "translation": "让目标暂时进入{{term:internal:倍速状態}}。"
   },
   {
     "id": "ef:0108",
@@ -26595,7 +26595,7 @@
     "id": "ef:0108",
     "span": 1,
     "source": "一時的に鈍足状態にする。",
-    "translation": "让目标暂时进入减速状态。"
+    "translation": "让目标暂时进入{{term:internal:鈍足状態}}。"
   },
   {
     "id": "ef:0109",
@@ -26781,7 +26781,7 @@
     "id": "ef:0117",
     "span": 0,
     "source": "踊り状態にならなくなる。",
-    "translation": "不会陷入跳舞状态。"
+    "translation": "不会陷入{{term:internal:踊り状態}}。"
   },
   {
     "id": "ef:0117",
@@ -26799,7 +26799,7 @@
     "id": "ef:0118",
     "span": 0,
     "source": "封印状態にならなくなる。",
-    "translation": "不会陷入封印状态。"
+    "translation": "不会陷入{{term:internal:封印状態}}。"
   },
   {
     "id": "ef:0118",
@@ -26871,7 +26871,7 @@
     "id": "ef:0122",
     "span": 0,
     "source": "睡眠状態にならなくなる。",
-    "translation": "不会陷入睡眠状态。"
+    "translation": "不会陷入{{term:internal:睡眠状態}}。"
   },
   {
     "id": "ef:0122",
@@ -27429,7 +27429,7 @@
     "id": "ef:0138",
     "span": 1,
     "source": "じばく状態になり大爆発する。",
-    "translation": "会进入自爆状态并大爆炸。"
+    "translation": "会进入{{term:internal:じばく状態}}并大爆炸。"
   },
   {
     "id": "ef:0138",

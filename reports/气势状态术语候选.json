@@ -1,6 +1,6 @@
 {
-  "scope": "按原文游戏状态名称逐项核查；此报告不改写文本。",
-  "status": "待处理",
+  "scope": "按原文游戏状态名称逐项核查；原报告“气势”为误写，当前基础术语テンション为斗志。",
+  "status": "已处理",
   "candidates": [
     {
       "source": "ハイテンション",
@@ -8,7 +8,7 @@
         "battle_messages_draft.json 81:0362",
         "battle_messages_draft.json 82:0029"
       ],
-      "current": "高气势 / 气势高昂",
+      "current": "高斗志 / 斗志高昂",
       "reason": "同一命名状态有两种现用表达，需保留语法变体并递归引用テンション。"
     },
     {
@@ -17,7 +17,7 @@
         "part21_full_draft.json ef:0026",
         "battle_messages_draft.json 81:0363"
       ],
-      "current": "超级气势高昂 / 超高气势",
+      "current": "超级斗志高昂 / 超高斗志",
       "reason": "同一命名状态的说明与战斗消息使用不同语序，需保留语法变体并递归引用テンション。"
     }
   ],
@@ -25,5 +25,6 @@
     "translation/part21_full_draft.json": "8e03ffe5fc6086e35cc52f5dab50a1cd892774acb894b4e5ad6b1e6e51346272",
     "translation/battle_messages_draft.json": "d21a75fb313b0bff07d78a0ae6bcd092580a285c8f49b769be3c1bb31d181b7a",
     "translation/glossary_internal.json": "56fe48fdb8c23aafe22aea3d6c784f42b1b6e1229d2c0f6251cdbd949e9bde6e"
-  }
+  },
+  "resolution_report": "reports/斗志状态完整术语绑定.json"
 }

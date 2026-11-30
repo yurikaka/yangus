@@ -1,0 +1,41 @@
+{
+  "scope": "高斗志与超级高斗志完整状态名称；只更换标记，不改变语序或文本。",
+  "changes": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 725,
+      "id": "81:0362",
+      "span": 2,
+      "before": "进入高{{term:internal:テンション}}状态了！",
+      "after": "进入{{term:internal:ハイテンション|0}}状态了！",
+      "reason": "原文固定战斗状态，使用对应语法变体并递归引用基础斗志术语。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1650,
+      "id": "82:0029",
+      "span": 1,
+      "before": "进入了{{term:internal:テンション}}高昂状态！",
+      "after": "进入了{{term:internal:ハイテンション|1}}状态！",
+      "reason": "原文固定战斗状态，使用对应语法变体并递归引用基础斗志术语。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 729,
+      "id": "81:0363",
+      "span": 2,
+      "before": "进入超高{{term:internal:テンション}}状态了！",
+      "after": "进入{{term:internal:スーパーハイテンション|0}}状态了！",
+      "reason": "原文固定战斗状态，使用对应语法变体并递归引用基础斗志术语。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4181,
+      "id": "ef:0026",
+      "span": 3,
+      "before": "进入超级{{term:internal:テンション}}高昂状态",
+      "after": "进入{{term:internal:スーパーハイテンション|1}}状态",
+      "reason": "原文固定战斗状态，使用对应语法变体并递归引用基础斗志术语。"
+    }
+  ]
+}
