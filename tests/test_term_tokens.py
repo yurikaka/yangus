@@ -224,6 +224,15 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(first,registry),'新商店老板的儿子')
   registry['internal']['魔法屋の息子'][0]='角色新称谓'
   self.assertEqual(term_tokens.expand(first,registry),'角色新称谓')
+ def test_prison_guard_variants_follow_glossary(self):
+  registry=term_tokens.load_registry()
+  changes=json.loads((ROOT/'reports/牢番对白术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),7)
+  registry['internal']['牢番']=['新狱卒','新看守','新牢头']
+  for change in changes:
+   row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
+   marker=next(m for m in term_tokens.MARKER.finditer(row['translation']) if m.group(2)=='牢番')
+   self.assertIn(registry['internal']['牢番'][int(marker.group(3))],term_tokens.expand(row['translation'],registry))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'
