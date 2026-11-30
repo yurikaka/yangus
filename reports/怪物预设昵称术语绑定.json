@@ -1,0 +1,4806 @@
+{
+  "scope": "7d与7e中编号69及之后已登记的预设昵称，资源编号作为上下文键，不处理玩家输入；前69项为角色或其他数据。",
+  "limitations": "继承现用译文，不证明昵称的语义与显示已经审查；未登记记录不在范围内。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2478,
+      "id": "7d:0069",
+      "source": "シャアマ",
+      "before": "小萨",
+      "after": "{{term:internal:怪物预设昵称:7d:0069}}",
+      "expanded_before": "小萨",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2479,
+      "id": "7d:0070",
+      "source": "ゴレムス",
+      "before": "小巨",
+      "after": "{{term:internal:怪物预设昵称:7d:0070}}",
+      "expanded_before": "小巨",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2480,
+      "id": "7d:0071",
+      "source": "スラリン",
+      "before": "小史",
+      "after": "{{term:internal:怪物预设昵称:7d:0071}}",
+      "expanded_before": "小史",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2481,
+      "id": "7d:0072",
+      "source": "ファイヤ",
+      "before": "小烈",
+      "after": "{{term:internal:怪物预设昵称:7d:0072}}",
+      "expanded_before": "小烈",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2482,
+      "id": "7d:0073",
+      "source": "ギズモン",
+      "before": "小云",
+      "after": "{{term:internal:怪物预设昵称:7d:0073}}",
+      "expanded_before": "小云",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2483,
+      "id": "7d:0074",
+      "source": "バブルス",
+      "before": "泡泡",
+      "after": "{{term:internal:怪物预设昵称:7d:0074}}",
+      "expanded_before": "泡泡",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2484,
+      "id": "7d:0075",
+      "source": "サマロー",
+      "before": "小徨",
+      "after": "{{term:internal:怪物预设昵称:7d:0075}}",
+      "expanded_before": "小徨",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2485,
+      "id": "7d:0076",
+      "source": "ダッシュ",
+      "before": "冲冲",
+      "after": "{{term:internal:怪物预设昵称:7d:0076}}",
+      "expanded_before": "冲冲",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2486,
+      "id": "7d:0077",
+      "source": "ひくっぴ",
+      "before": "火火",
+      "after": "{{term:internal:怪物预设昵称:7d:0077}}",
+      "expanded_before": "火火",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2487,
+      "id": "7d:0078",
+      "source": "キングス",
+      "before": "小王",
+      "after": "{{term:internal:怪物预设昵称:7d:0078}}",
+      "expanded_before": "小王",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2488,
+      "id": "7d:0079",
+      "source": "アデュー",
+      "before": "上上",
+      "after": "{{term:internal:怪物预设昵称:7d:0079}}",
+      "expanded_before": "上上",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2489,
+      "id": "7d:0080",
+      "source": "ゲレゲレ",
+      "before": "豹豹",
+      "after": "{{term:internal:怪物预设昵称:7d:0080}}",
+      "expanded_before": "豹豹",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2490,
+      "id": "7d:0081",
+      "source": "シードン",
+      "before": "小西",
+      "after": "{{term:internal:怪物预设昵称:7d:0081}}",
+      "expanded_before": "小西",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2491,
+      "id": "7d:0082",
+      "source": "ナメック",
+      "before": "大蛞",
+      "after": "{{term:internal:怪物预设昵称:7d:0082}}",
+      "expanded_before": "大蛞",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2492,
+      "id": "7d:0083",
+      "source": "フロッガ",
+      "before": "天蛙",
+      "after": "{{term:internal:怪物预设昵称:7d:0083}}",
+      "expanded_before": "天蛙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2493,
+      "id": "7d:0084",
+      "source": "かまきち",
+      "before": "蝎蝎",
+      "after": "{{term:internal:怪物预设昵称:7d:0084}}",
+      "expanded_before": "蝎蝎",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2494,
+      "id": "7d:0085",
+      "source": "ボーンズ",
+      "before": "骨骨",
+      "after": "{{term:internal:怪物预设昵称:7d:0085}}",
+      "expanded_before": "骨骨",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2495,
+      "id": "7d:0086",
+      "source": "ジョージ",
+      "before": "乔治",
+      "after": "{{term:internal:怪物预设昵称:7d:0086}}",
+      "expanded_before": "乔治",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2496,
+      "id": "7d:0087",
+      "source": "キラーマ",
+      "before": "杀杀",
+      "after": "{{term:internal:怪物预设昵称:7d:0087}}",
+      "expanded_before": "杀杀",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2497,
+      "id": "7d:0088",
+      "source": "マドーン",
+      "before": "泥泥",
+      "after": "{{term:internal:怪物预设昵称:7d:0088}}",
+      "expanded_before": "泥泥",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2498,
+      "id": "7d:0089",
+      "source": "エンペル",
+      "before": "帝帝",
+      "after": "{{term:internal:怪物预设昵称:7d:0089}}",
+      "expanded_before": "帝帝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2499,
+      "id": "7d:0090",
+      "source": "レックス",
+      "before": "雷克斯",
+      "after": "{{term:internal:怪物预设昵称:7d:0090}}",
+      "expanded_before": "雷克斯",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2500,
+      "id": "7d:0091",
+      "source": "バクガン",
+      "before": "爆爆",
+      "after": "{{term:internal:怪物预设昵称:7d:0091}}",
+      "expanded_before": "爆爆",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2501,
+      "id": "7d:0092",
+      "source": "ぐんたー",
+      "before": "军军",
+      "after": "{{term:internal:怪物预设昵称:7d:0092}}",
+      "expanded_before": "军军",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2502,
+      "id": "7d:0093",
+      "source": "ルドラス",
+      "before": "小米",
+      "after": "{{term:internal:怪物预设昵称:7d:0093}}",
+      "expanded_before": "小米",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2503,
+      "id": "7d:0094",
+      "source": "モンじい",
+      "before": "迷爷爷",
+      "after": "{{term:internal:怪物预设昵称:7d:0094}}",
+      "expanded_before": "迷爷爷",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2504,
+      "id": "7d:0095",
+      "source": "ガゴイル",
+      "before": "石石",
+      "after": "{{term:internal:怪物预设昵称:7d:0095}}",
+      "expanded_before": "石石",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2505,
+      "id": "7d:0096",
+      "source": "ラキーメ",
+      "before": "奇奇",
+      "after": "{{term:internal:怪物预设昵称:7d:0096}}",
+      "expanded_before": "奇奇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2506,
+      "id": "7d:0097",
+      "source": "ミックン",
+      "before": "小宝",
+      "after": "{{term:internal:怪物预设昵称:7d:0097}}",
+      "expanded_before": "小宝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2507,
+      "id": "7d:0098",
+      "source": "ジャック",
+      "before": "杰克",
+      "after": "{{term:internal:怪物预设昵称:7d:0098}}",
+      "expanded_before": "杰克",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2508,
+      "id": "7d:0099",
+      "source": "ミニモン",
+      "before": "恶恶",
+      "after": "{{term:internal:怪物预设昵称:7d:0099}}",
+      "expanded_before": "恶恶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2509,
+      "id": "7d:0100",
+      "source": "キンドー",
+      "before": "鬼鬼",
+      "after": "{{term:internal:怪物预设昵称:7d:0100}}",
+      "expanded_before": "鬼鬼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2510,
+      "id": "7d:0101",
+      "source": "パットン",
+      "before": "莉莉",
+      "after": "{{term:internal:怪物预设昵称:7d:0101}}",
+      "expanded_before": "莉莉",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2511,
+      "id": "7d:0102",
+      "source": "スノーマ",
+      "before": "雪雪",
+      "after": "{{term:internal:怪物预设昵称:7d:0102}}",
+      "expanded_before": "雪雪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2512,
+      "id": "7d:0103",
+      "source": "テンテン",
+      "before": "打打",
+      "after": "{{term:internal:怪物预设昵称:7d:0103}}",
+      "expanded_before": "打打",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2513,
+      "id": "7d:0104",
+      "source": "バーカス",
+      "before": "狂狂",
+      "after": "{{term:internal:怪物预设昵称:7d:0104}}",
+      "expanded_before": "狂狂",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2514,
+      "id": "7d:0105",
+      "source": "ボンバス",
+      "before": "暴暴",
+      "after": "{{term:internal:怪物预设昵称:7d:0105}}",
+      "expanded_before": "暴暴",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2515,
+      "id": "7d:0106",
+      "source": "ボスロー",
+      "before": "头头",
+      "after": "{{term:internal:怪物预设昵称:7d:0106}}",
+      "expanded_before": "头头",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2516,
+      "id": "7d:0107",
+      "source": "トルキン",
+      "before": "大王",
+      "after": "{{term:internal:怪物预设昵称:7d:0107}}",
+      "expanded_before": "大王",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2517,
+      "id": "7d:0108",
+      "source": "トテツク",
+      "before": "终终",
+      "after": "{{term:internal:怪物预设昵称:7d:0108}}",
+      "expanded_before": "终终",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2518,
+      "id": "7d:0109",
+      "source": "ボクセル",
+      "before": "箱箱",
+      "after": "{{term:internal:怪物预设昵称:7d:0109}}",
+      "expanded_before": "箱箱",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2519,
+      "id": "7d:0110",
+      "source": "ドラパン",
+      "before": "潘潘",
+      "after": "{{term:internal:怪物预设昵称:7d:0110}}",
+      "expanded_before": "潘潘",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2520,
+      "id": "7d:0111",
+      "source": "アローン",
+      "before": "箭箭",
+      "after": "{{term:internal:怪物预设昵称:7d:0111}}",
+      "expanded_before": "箭箭",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2521,
+      "id": "7d:0112",
+      "source": "どっくん",
+      "before": "毒毒",
+      "after": "{{term:internal:怪物预设昵称:7d:0112}}",
+      "expanded_before": "毒毒",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2522,
+      "id": "7d:0113",
+      "source": "くびぞう",
+      "before": "猎猎",
+      "after": "{{term:internal:怪物预设昵称:7d:0113}}",
+      "expanded_before": "猎猎",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2523,
+      "id": "7d:0114",
+      "source": "デザーゴ",
+      "before": "沙沙",
+      "after": "{{term:internal:怪物预设昵称:7d:0114}}",
+      "expanded_before": "沙沙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2524,
+      "id": "7d:0115",
+      "source": "ビッグス",
+      "before": "诞诞",
+      "after": "{{term:internal:怪物预设昵称:7d:0115}}",
+      "expanded_before": "诞诞",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2525,
+      "id": "7d:0116",
+      "source": "ドルルン",
+      "before": "德德",
+      "after": "{{term:internal:怪物预设昵称:7d:0116}}",
+      "expanded_before": "德德",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2526,
+      "id": "7d:0117",
+      "source": "ゲンツィ",
+      "before": "幻幻",
+      "after": "{{term:internal:怪物预设昵称:7d:0117}}",
+      "expanded_before": "幻幻",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2527,
+      "id": "7d:0118",
+      "source": "フラット",
+      "before": "野野",
+      "after": "{{term:internal:怪物预设昵称:7d:0118}}",
+      "expanded_before": "野野",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2528,
+      "id": "7d:0119",
+      "source": "オニオン",
+      "before": "葱葱",
+      "after": "{{term:internal:怪物预设昵称:7d:0119}}",
+      "expanded_before": "葱葱",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2529,
+      "id": "7d:0120",
+      "source": "どろすけ",
+      "before": "泥偶",
+      "after": "{{term:internal:怪物预设昵称:7d:0120}}",
+      "expanded_before": "泥偶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2530,
+      "id": "7d:0121",
+      "source": "ジュエル",
+      "before": "舞舞",
+      "after": "{{term:internal:怪物预设昵称:7d:0121}}",
+      "expanded_before": "舞舞",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2531,
+      "id": "7d:0122",
+      "source": "ゾンダス",
+      "before": "僵僵",
+      "after": "{{term:internal:怪物预设昵称:7d:0122}}",
+      "expanded_before": "僵僵",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2532,
+      "id": "7d:0123",
+      "source": "マクべえ",
+      "before": "马克",
+      "after": "{{term:internal:怪物预设昵称:7d:0123}}",
+      "expanded_before": "马克",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2533,
+      "id": "7d:0124",
+      "source": "ゴルドン",
+      "before": "金金",
+      "after": "{{term:internal:怪物预设昵称:7d:0124}}",
+      "expanded_before": "金金",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2534,
+      "id": "7d:0125",
+      "source": "ストーン",
+      "before": "石头",
+      "after": "{{term:internal:怪物预设昵称:7d:0125}}",
+      "expanded_before": "石头",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2535,
+      "id": "7d:0126",
+      "source": "ゴーガー",
+      "before": "超巨",
+      "after": "{{term:internal:怪物预设昵称:7d:0126}}",
+      "expanded_before": "超巨",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2536,
+      "id": "7d:0127",
+      "source": "ベスター",
+      "before": "贝贝",
+      "after": "{{term:internal:怪物预设昵称:7d:0127}}",
+      "expanded_before": "贝贝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2537,
+      "id": "7d:0128",
+      "source": "スラトン",
+      "before": "史史",
+      "after": "{{term:internal:怪物预设昵称:7d:0128}}",
+      "expanded_before": "史史",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2538,
+      "id": "7d:0129",
+      "source": "メタラン",
+      "before": "金史",
+      "after": "{{term:internal:怪物预设昵称:7d:0129}}",
+      "expanded_before": "金史",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2539,
+      "id": "7d:0130",
+      "source": "ブリザド",
+      "before": "小雪",
+      "after": "{{term:internal:怪物预设昵称:7d:0130}}",
+      "expanded_before": "小雪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2540,
+      "id": "7d:0131",
+      "source": "ヘルマー",
+      "before": "狱狱",
+      "after": "{{term:internal:怪物预设昵称:7d:0131}}",
+      "expanded_before": "狱狱",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2541,
+      "id": "7d:0132",
+      "source": "アーマン",
+      "before": "杀铠",
+      "after": "{{term:internal:怪物预设昵称:7d:0132}}",
+      "expanded_before": "杀铠",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2542,
+      "id": "7d:0133",
+      "source": "ティラン",
+      "before": "霸霸",
+      "after": "{{term:internal:怪物预设昵称:7d:0133}}",
+      "expanded_before": "霸霸",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2543,
+      "id": "7d:0134",
+      "source": "ヘルック",
+      "before": "猛猛",
+      "after": "{{term:internal:怪物预设昵称:7d:0134}}",
+      "expanded_before": "猛猛",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2544,
+      "id": "7d:0135",
+      "source": "ブリード",
+      "before": "雪鹰",
+      "after": "{{term:internal:怪物预设昵称:7d:0135}}",
+      "expanded_before": "雪鹰",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2545,
+      "id": "7d:0136",
+      "source": "ゴクチョ",
+      "before": "炼炼",
+      "after": "{{term:internal:怪物预设昵称:7d:0136}}",
+      "expanded_before": "炼炼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2546,
+      "id": "7d:0137",
+      "source": "アベリル",
+      "before": "贝利",
+      "after": "{{term:internal:怪物预设昵称:7d:0137}}",
+      "expanded_before": "贝利",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2547,
+      "id": "7d:0138",
+      "source": "ウミウミ",
+      "before": "海蛞",
+      "after": "{{term:internal:怪物预设昵称:7d:0138}}",
+      "expanded_before": "海蛞",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2548,
+      "id": "7d:0139",
+      "source": "ファロケ",
+      "before": "烈烈",
+      "after": "{{term:internal:怪物预设昵称:7d:0139}}",
+      "expanded_before": "烈烈",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2549,
+      "id": "7d:0140",
+      "source": "ディード",
+      "before": "蟾蟾",
+      "after": "{{term:internal:怪物预设昵称:7d:0140}}",
+      "expanded_before": "蟾蟾",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2550,
+      "id": "7d:0141",
+      "source": "ティース",
+      "before": "螳螳",
+      "after": "{{term:internal:怪物预设昵称:7d:0141}}",
+      "expanded_before": "螳螳",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2551,
+      "id": "7d:0142",
+      "source": "パニック",
+      "before": "镰镰",
+      "after": "{{term:internal:怪物预设昵称:7d:0142}}",
+      "expanded_before": "镰镰",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2552,
+      "id": "7d:0143",
+      "source": "かげまさ",
+      "before": "影影",
+      "after": "{{term:internal:怪物预设昵称:7d:0143}}",
+      "expanded_before": "影影",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2553,
+      "id": "7d:0144",
+      "source": "リョウキ",
+      "before": "灵灵",
+      "after": "{{term:internal:怪物预设昵称:7d:0144}}",
+      "expanded_before": "灵灵",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2554,
+      "id": "7d:0145",
+      "source": "キートン",
+      "before": "基顿",
+      "after": "{{term:internal:怪物预设昵称:7d:0145}}",
+      "expanded_before": "基顿",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2555,
+      "id": "7d:0146",
+      "source": "ダグラス",
+      "before": "道格拉斯",
+      "after": "{{term:internal:怪物预设昵称:7d:0146}}",
+      "expanded_before": "道格拉斯",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2556,
+      "id": "7d:0147",
+      "source": "ヘンリー",
+      "before": "亨利",
+      "after": "{{term:internal:怪物预设昵称:7d:0147}}",
+      "expanded_before": "亨利",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2557,
+      "id": "7d:0148",
+      "source": "メルター",
+      "before": "金猎",
+      "after": "{{term:internal:怪物预设昵称:7d:0148}}",
+      "expanded_before": "金猎",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2558,
+      "id": "7d:0149",
+      "source": "ブラッド",
+      "before": "血血",
+      "after": "{{term:internal:怪物预设昵称:7d:0149}}",
+      "expanded_before": "血血",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2559,
+      "id": "7d:0150",
+      "source": "キランゴ",
+      "before": "蓝蓝",
+      "after": "{{term:internal:怪物预设昵称:7d:0150}}",
+      "expanded_before": "蓝蓝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2560,
+      "id": "7d:0151",
+      "source": "ダランゴ",
+      "before": "红红",
+      "after": "{{term:internal:怪物预设昵称:7d:0151}}",
+      "expanded_before": "红红",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2561,
+      "id": "7d:0152",
+      "source": "モンスターじいさん",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:怪物预设昵称:7d:0152}}",
+      "expanded_before": "怪物老人",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2562,
+      "id": "7d:0153",
+      "source": "モンスターじいさん",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:怪物预设昵称:7d:0153}}",
+      "expanded_before": "怪物老人",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2563,
+      "id": "7d:0154",
+      "source": "モンスターじいさん",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:怪物预设昵称:7d:0154}}",
+      "expanded_before": "怪物老人",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2564,
+      "id": "7d:0155",
+      "source": "もこたん",
+      "before": "蓬蓬",
+      "after": "{{term:internal:怪物预设昵称:7d:0155}}",
+      "expanded_before": "蓬蓬",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2565,
+      "id": "7d:0156",
+      "source": "モコモン",
+      "before": "兽兽",
+      "after": "{{term:internal:怪物预设昵称:7d:0156}}",
+      "expanded_before": "兽兽",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2566,
+      "id": "7d:0157",
+      "source": "マイケル",
+      "before": "迈克尔",
+      "after": "{{term:internal:怪物预设昵称:7d:0157}}",
+      "expanded_before": "迈克尔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2567,
+      "id": "7d:0158",
+      "source": "ジェイド",
+      "before": "杰德",
+      "after": "{{term:internal:怪物预设昵称:7d:0158}}",
+      "expanded_before": "杰德",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2568,
+      "id": "7d:0159",
+      "source": "かげすけ",
+      "before": "疑疑",
+      "after": "{{term:internal:怪物预设昵称:7d:0159}}",
+      "expanded_before": "疑疑",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2569,
+      "id": "7d:0160",
+      "source": "ロゴスホ",
+      "before": "虚虚",
+      "after": "{{term:internal:怪物预设昵称:7d:0160}}",
+      "expanded_before": "虚虚",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2570,
+      "id": "7d:0161",
+      "source": "かげおう",
+      "before": "魔影",
+      "after": "{{term:internal:怪物预设昵称:7d:0161}}",
+      "expanded_before": "魔影",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2571,
+      "id": "7d:0162",
+      "source": "モーグル",
+      "before": "小尸",
+      "after": "{{term:internal:怪物预设昵称:7d:0162}}",
+      "expanded_before": "小尸",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2572,
+      "id": "7d:0163",
+      "source": "グルンガ",
+      "before": "蟹蟹",
+      "after": "{{term:internal:怪物预设昵称:7d:0163}}",
+      "expanded_before": "蟹蟹",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2573,
+      "id": "7d:0164",
+      "source": "ハグレー",
+      "before": "浪浪",
+      "after": "{{term:internal:怪物预设昵称:7d:0164}}",
+      "expanded_before": "浪浪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2574,
+      "id": "7d:0165",
+      "source": "シタッパ",
+      "before": "手下",
+      "after": "{{term:internal:怪物预设昵称:7d:0165}}",
+      "expanded_before": "手下",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2575,
+      "id": "7d:0166",
+      "source": "ベホズン",
+      "before": "贝曾",
+      "after": "{{term:internal:怪物预设昵称:7d:0166}}",
+      "expanded_before": "贝曾",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2576,
+      "id": "7d:0167",
+      "source": "メタキン",
+      "before": "金王",
+      "after": "{{term:internal:怪物预设昵称:7d:0167}}",
+      "expanded_before": "金王",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2577,
+      "id": "7d:0168",
+      "source": "ゴルドン",
+      "before": "黄金",
+      "after": "{{term:internal:怪物预设昵称:7d:0168}}",
+      "expanded_before": "黄金",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2578,
+      "id": "7d:0169",
+      "source": "プラチン",
+      "before": "白金",
+      "after": "{{term:internal:怪物预设昵称:7d:0169}}",
+      "expanded_before": "白金",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2579,
+      "id": "7d:0170",
+      "source": "スマイル",
+      "before": "笑笑",
+      "after": "{{term:internal:怪物预设昵称:7d:0170}}",
+      "expanded_before": "笑笑",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2580,
+      "id": "7d:0171",
+      "source": "ガルロン",
+      "before": "美加",
+      "after": "{{term:internal:怪物预设昵称:7d:0171}}",
+      "expanded_before": "美加",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2581,
+      "id": "7d:0172",
+      "source": "アントン",
+      "before": "钢钢",
+      "after": "{{term:internal:怪物预设昵称:7d:0172}}",
+      "expanded_before": "钢钢",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2582,
+      "id": "7d:0173",
+      "source": "ラリアン",
+      "before": "拉里",
+      "after": "{{term:internal:怪物预设昵称:7d:0173}}",
+      "expanded_before": "拉里",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2583,
+      "id": "7d:0174",
+      "source": "マイマイ",
+      "before": "使使",
+      "after": "{{term:internal:怪物预设昵称:7d:0174}}",
+      "expanded_before": "使使",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2584,
+      "id": "7d:0175",
+      "source": "ビータン",
+      "before": "宝宝",
+      "after": "{{term:internal:怪物预设昵称:7d:0175}}",
+      "expanded_before": "宝宝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2585,
+      "id": "7d:0176",
+      "source": "スッテン",
+      "before": "超打",
+      "after": "{{term:internal:怪物预设昵称:7d:0176}}",
+      "expanded_before": "超打",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2586,
+      "id": "7d:0177",
+      "source": "ホークン",
+      "before": "鹰鹰",
+      "after": "{{term:internal:怪物预设昵称:7d:0177}}",
+      "expanded_before": "鹰鹰",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2587,
+      "id": "7d:0178",
+      "source": "メイキー",
+      "before": "法奇",
+      "after": "{{term:internal:怪物预设昵称:7d:0178}}",
+      "expanded_before": "法奇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2588,
+      "id": "7d:0179",
+      "source": "スタッキ",
+      "before": "星星",
+      "after": "{{term:internal:怪物预设昵称:7d:0179}}",
+      "expanded_before": "星星",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2589,
+      "id": "7d:0180",
+      "source": "ゲラゲラ",
+      "before": "哈哈",
+      "after": "{{term:internal:怪物预设昵称:7d:0180}}",
+      "expanded_before": "哈哈",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2590,
+      "id": "7d:0181",
+      "source": "ペットン",
+      "before": "木木",
+      "after": "{{term:internal:怪物预设昵称:7d:0181}}",
+      "expanded_before": "木木",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2591,
+      "id": "7d:0182",
+      "source": "シナスー",
+      "before": "死死",
+      "after": "{{term:internal:怪物预设昵称:7d:0182}}",
+      "expanded_before": "死死",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2592,
+      "id": "7d:0183",
+      "source": "たまきち",
+      "before": "洋仔",
+      "after": "{{term:internal:怪物预设昵称:7d:0183}}",
+      "expanded_before": "洋仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2593,
+      "id": "7d:0184",
+      "source": "ヘルたま",
+      "before": "狱葱",
+      "after": "{{term:internal:怪物预设昵称:7d:0184}}",
+      "expanded_before": "狱葱",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2594,
+      "id": "7d:0185",
+      "source": "ベロベエ",
+      "before": "舌舌",
+      "after": "{{term:internal:怪物预设昵称:7d:0185}}",
+      "expanded_before": "舌舌",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2595,
+      "id": "7d:0186",
+      "source": "ハッサム",
+      "before": "剪剪",
+      "after": "{{term:internal:怪物预设昵称:7d:0186}}",
+      "expanded_before": "剪剪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2596,
+      "id": "7d:0187",
+      "source": "ガーラス",
+      "before": "拉蟹",
+      "after": "{{term:internal:怪物预设昵称:7d:0187}}",
+      "expanded_before": "拉蟹",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2597,
+      "id": "7d:0188",
+      "source": "ストリコ",
+      "before": "祭祭",
+      "after": "{{term:internal:怪物预设昵称:7d:0188}}",
+      "expanded_before": "祭祭",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2598,
+      "id": "7d:0189",
+      "source": "プチすけ",
+      "before": "迷祭",
+      "after": "{{term:internal:怪物预设昵称:7d:0189}}",
+      "expanded_before": "迷祭",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2599,
+      "id": "7d:0190",
+      "source": "バーデル",
+      "before": "银银",
+      "after": "{{term:internal:怪物预设昵称:7d:0190}}",
+      "expanded_before": "银银",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2600,
+      "id": "7d:0191",
+      "source": "デビッド",
+      "before": "领领",
+      "after": "{{term:internal:怪物预设昵称:7d:0191}}",
+      "expanded_before": "领领",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2601,
+      "id": "7d:0192",
+      "source": "バズーン",
+      "before": "帕帕",
+      "after": "{{term:internal:怪物预设昵称:7d:0192}}",
+      "expanded_before": "帕帕",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2602,
+      "id": "7d:0193",
+      "source": "きづちん",
+      "before": "木锤",
+      "after": "{{term:internal:怪物预设昵称:7d:0193}}",
+      "expanded_before": "木锤",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2603,
+      "id": "7d:0194",
+      "source": "ブラウン",
+      "before": "锤锤",
+      "after": "{{term:internal:怪物预设昵称:7d:0194}}",
+      "expanded_before": "锤锤",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2604,
+      "id": "7d:0195",
+      "source": "でんすけ",
+      "before": "点点",
+      "after": "{{term:internal:怪物预设昵称:7d:0195}}",
+      "expanded_before": "点点",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2605,
+      "id": "7d:0196",
+      "source": "バーゲン",
+      "before": "包包",
+      "after": "{{term:internal:怪物预设昵称:7d:0196}}",
+      "expanded_before": "包包",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2606,
+      "id": "7d:0197",
+      "source": "ボボンゴ",
+      "before": "罐罐",
+      "after": "{{term:internal:怪物预设昵称:7d:0197}}",
+      "expanded_before": "罐罐",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2607,
+      "id": "7d:0198",
+      "source": "ヒコロー",
+      "before": "英英",
+      "after": "{{term:internal:怪物预设昵称:7d:0198}}",
+      "expanded_before": "英英",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2608,
+      "id": "7d:0199",
+      "source": "ファイト",
+      "before": "战战",
+      "after": "{{term:internal:怪物预设昵称:7d:0199}}",
+      "expanded_before": "战战",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2609,
+      "id": "7d:0200",
+      "source": "マルコス",
+      "before": "法法",
+      "after": "{{term:internal:怪物预设昵称:7d:0200}}",
+      "expanded_before": "法法",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2610,
+      "id": "7d:0201",
+      "source": "ホイミン",
+      "before": "霍霍",
+      "after": "{{term:internal:怪物预设昵称:7d:0201}}",
+      "expanded_before": "霍霍",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2611,
+      "id": "7d:0202",
+      "source": "ベホミン",
+      "before": "贝伊",
+      "after": "{{term:internal:怪物预设昵称:7d:0202}}",
+      "expanded_before": "贝伊",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2612,
+      "id": "7d:0203",
+      "source": "シビルン",
+      "before": "麻麻",
+      "after": "{{term:internal:怪物预设昵称:7d:0203}}",
+      "expanded_before": "麻麻",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2613,
+      "id": "7d:0204",
+      "source": "ベホマン",
+      "before": "贝玛",
+      "after": "{{term:internal:怪物预设昵称:7d:0204}}",
+      "expanded_before": "贝玛",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2614,
+      "id": "7d:0205",
+      "source": "おおきめ",
+      "before": "大鬼",
+      "after": "{{term:internal:怪物预设昵称:7d:0205}}",
+      "expanded_before": "大鬼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2615,
+      "id": "7d:0206",
+      "source": "アントル",
+      "before": "钢龟",
+      "after": "{{term:internal:怪物预设昵称:7d:0206}}",
+      "expanded_before": "钢龟",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2616,
+      "id": "7d:0207",
+      "source": "スラむり",
+      "before": "贝壳",
+      "after": "{{term:internal:怪物预设昵称:7d:0207}}",
+      "expanded_before": "贝壳",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2617,
+      "id": "7d:0208",
+      "source": "オーメン",
+      "before": "眼眼",
+      "after": "{{term:internal:怪物预设昵称:7d:0208}}",
+      "expanded_before": "眼眼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2618,
+      "id": "7d:0209",
+      "source": "サンドラ",
+      "before": "电鼠",
+      "after": "{{term:internal:怪物预设昵称:7d:0209}}",
+      "expanded_before": "电鼠",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2619,
+      "id": "7d:0210",
+      "source": "マッシュ",
+      "before": "妖妖",
+      "after": "{{term:internal:怪物预设昵称:7d:0210}}",
+      "expanded_before": "妖妖",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2620,
+      "id": "7d:0211",
+      "source": "マタゴン",
+      "before": "幻菇",
+      "after": "{{term:internal:怪物预设昵称:7d:0211}}",
+      "expanded_before": "幻菇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2621,
+      "id": "7d:0212",
+      "source": "マジゴン",
+      "before": "菇术",
+      "after": "{{term:internal:怪物预设昵称:7d:0212}}",
+      "expanded_before": "菇术",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2622,
+      "id": "7d:0213",
+      "source": "アローン",
+      "before": "弓弓",
+      "after": "{{term:internal:怪物预设昵称:7d:0213}}",
+      "expanded_before": "弓弓",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2623,
+      "id": "7d:0214",
+      "source": "ナイパー",
+      "before": "狙狙",
+      "after": "{{term:internal:怪物预设昵称:7d:0214}}",
+      "expanded_before": "狙狙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2624,
+      "id": "7d:0215",
+      "source": "モンジャ",
+      "before": "绒绒",
+      "after": "{{term:internal:怪物预设昵称:7d:0215}}",
+      "expanded_before": "绒绒",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2625,
+      "id": "7d:0216",
+      "source": "ダックル",
+      "before": "鸭鸭",
+      "after": "{{term:internal:怪物预设昵称:7d:0216}}",
+      "expanded_before": "鸭鸭",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2626,
+      "id": "7d:0217",
+      "source": "メジもん",
+      "before": "法绒",
+      "after": "{{term:internal:怪物预设昵称:7d:0217}}",
+      "expanded_before": "法绒",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2627,
+      "id": "7d:0218",
+      "source": "トーマス",
+      "before": "托马斯",
+      "after": "{{term:internal:怪物预设昵称:7d:0218}}",
+      "expanded_before": "托马斯",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2628,
+      "id": "7d:0219",
+      "source": "ネーター",
+      "before": "内特",
+      "after": "{{term:internal:怪物预设昵称:7d:0219}}",
+      "expanded_before": "内特",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2629,
+      "id": "7d:0220",
+      "source": "デスタン",
+      "before": "德斯",
+      "after": "{{term:internal:怪物预设昵称:7d:0220}}",
+      "expanded_before": "德斯",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2630,
+      "id": "7d:0221",
+      "source": "カンカン",
+      "before": "犍犍",
+      "after": "{{term:internal:怪物预设昵称:7d:0221}}",
+      "expanded_before": "犍犍",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2631,
+      "id": "7d:0222",
+      "source": "おるおる",
+      "before": "欧欧",
+      "after": "{{term:internal:怪物预设昵称:7d:0222}}",
+      "expanded_before": "欧欧",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2632,
+      "id": "7d:0223",
+      "source": "ナゾカン",
+      "before": "神神",
+      "after": "{{term:internal:怪物预设昵称:7d:0223}}",
+      "expanded_before": "神神",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2633,
+      "id": "7d:0224",
+      "source": "ヤーサン",
+      "before": "暗暗",
+      "after": "{{term:internal:怪物预设昵称:7d:0224}}",
+      "expanded_before": "暗暗",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2634,
+      "id": "7d:0225",
+      "source": "ブラック",
+      "before": "黑黑",
+      "after": "{{term:internal:怪物预设昵称:7d:0225}}",
+      "expanded_before": "黑黑",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2635,
+      "id": "7d:0226",
+      "source": "エスター",
+      "before": "艾艾",
+      "after": "{{term:internal:怪物预设昵称:7d:0226}}",
+      "expanded_before": "艾艾",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2636,
+      "id": "7d:0227",
+      "source": "フロズモ",
+      "before": "霜霜",
+      "after": "{{term:internal:怪物预设昵称:7d:0227}}",
+      "expanded_before": "霜霜",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2637,
+      "id": "7d:0228",
+      "source": "ヒートン",
+      "before": "热热",
+      "after": "{{term:internal:怪物预设昵称:7d:0228}}",
+      "expanded_before": "热热",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2638,
+      "id": "7d:0231",
+      "source": "マリンム",
+      "before": "海生",
+      "after": "{{term:internal:怪物预设昵称:7d:0231}}",
+      "expanded_before": "海生",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2639,
+      "id": "7d:0232",
+      "source": "プチよし",
+      "before": "迷英",
+      "after": "{{term:internal:怪物预设昵称:7d:0232}}",
+      "expanded_before": "迷英",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2640,
+      "id": "7d:0233",
+      "source": "プチろう",
+      "before": "迷法",
+      "after": "{{term:internal:怪物预设昵称:7d:0233}}",
+      "expanded_before": "迷法",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2641,
+      "id": "7d:0234",
+      "source": "ディーパ",
+      "before": "深深",
+      "after": "{{term:internal:怪物预设昵称:7d:0234}}",
+      "expanded_before": "深深",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2642,
+      "id": "7d:0235",
+      "source": "ランドル",
+      "before": "陆陆",
+      "after": "{{term:internal:怪物预设昵称:7d:0235}}",
+      "expanded_before": "陆陆",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2643,
+      "id": "7d:0236",
+      "source": "スペック",
+      "before": "幽幽",
+      "after": "{{term:internal:怪物预设昵称:7d:0236}}",
+      "expanded_before": "幽幽",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2644,
+      "id": "7d:0237",
+      "source": "ハリモグ",
+      "before": "针针",
+      "after": "{{term:internal:怪物预设昵称:7d:0237}}",
+      "expanded_before": "针针",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2645,
+      "id": "7d:0238",
+      "source": "プラーマ",
+      "before": "等等",
+      "after": "{{term:internal:怪物预设昵称:7d:0238}}",
+      "expanded_before": "等等",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2646,
+      "id": "7d:0240",
+      "source": "ノートン",
+      "before": "诺顿",
+      "after": "{{term:internal:怪物预设昵称:7d:0240}}",
+      "expanded_before": "诺顿",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2647,
+      "id": "7d:0241",
+      "source": "メゴスト",
+      "before": "恶作",
+      "after": "{{term:internal:怪物预设昵称:7d:0241}}",
+      "expanded_before": "恶作",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2648,
+      "id": "7d:0242",
+      "source": "ヘルトス",
+      "before": "狱鬼",
+      "after": "{{term:internal:怪物预设昵称:7d:0242}}",
+      "expanded_before": "狱鬼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2649,
+      "id": "7d:0243",
+      "source": "イズモン",
+      "before": "淘淘",
+      "after": "{{term:internal:怪物预设昵称:7d:0243}}",
+      "expanded_before": "淘淘",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2650,
+      "id": "7d:0244",
+      "source": "スコール",
+      "before": "锹锹",
+      "after": "{{term:internal:怪物预设昵称:7d:0244}}",
+      "expanded_before": "锹锹",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2651,
+      "id": "7d:0245",
+      "source": "メタゴン",
+      "before": "金龙",
+      "after": "{{term:internal:怪物预设昵称:7d:0245}}",
+      "expanded_before": "金龙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2652,
+      "id": "7d:0246",
+      "source": "メカバン",
+      "before": "机机",
+      "after": "{{term:internal:怪物预设昵称:7d:0246}}",
+      "expanded_before": "机机",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2653,
+      "id": "7d:0247",
+      "source": "ビートン",
+      "before": "幼幼",
+      "after": "{{term:internal:怪物预设昵称:7d:0247}}",
+      "expanded_before": "幼幼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2654,
+      "id": "7d:0248",
+      "source": "メラード",
+      "before": "美蜥",
+      "after": "{{term:internal:怪物预设昵称:7d:0248}}",
+      "expanded_before": "美蜥",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2655,
+      "id": "7d:0249",
+      "source": "ラキッズ",
+      "before": "迷龙",
+      "after": "{{term:internal:怪物预设昵称:7d:0249}}",
+      "expanded_before": "迷龙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2656,
+      "id": "7d:0250",
+      "source": "マドラス",
+      "before": "曼曼",
+      "after": "{{term:internal:怪物预设昵称:7d:0250}}",
+      "expanded_before": "曼曼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2657,
+      "id": "7d:0251",
+      "source": "キャロス",
+      "before": "舞萝",
+      "after": "{{term:internal:怪物预设昵称:7d:0251}}",
+      "expanded_before": "舞萝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2658,
+      "id": "7d:0252",
+      "source": "キャロポ",
+      "before": "毒萝",
+      "after": "{{term:internal:怪物预设昵称:7d:0252}}",
+      "expanded_before": "毒萝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2659,
+      "id": "7d:0253",
+      "source": "リップン",
+      "before": "厚厚",
+      "after": "{{term:internal:怪物预设昵称:7d:0253}}",
+      "expanded_before": "厚厚",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2660,
+      "id": "7d:0254",
+      "source": "ブッチュ",
+      "before": "波波",
+      "after": "{{term:internal:怪物预设昵称:7d:0254}}",
+      "expanded_before": "波波",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2661,
+      "id": "7d:0255",
+      "source": "マジップ",
+      "before": "魔唇",
+      "after": "{{term:internal:怪物预设昵称:7d:0255}}",
+      "expanded_before": "魔唇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2662,
+      "id": "7d:0256",
+      "source": "マッチョ",
+      "before": "半半",
+      "after": "{{term:internal:怪物预设昵称:7d:0256}}",
+      "expanded_before": "半半",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2663,
+      "id": "7d:0257",
+      "source": "マダイン",
+      "before": "达因",
+      "after": "{{term:internal:怪物预设昵称:7d:0257}}",
+      "expanded_before": "达因",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2664,
+      "id": "7d:0258",
+      "source": "マーキン",
+      "before": "鱼王",
+      "after": "{{term:internal:怪物预设昵称:7d:0258}}",
+      "expanded_before": "鱼王",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2665,
+      "id": "7d:0259",
+      "source": "レイマン",
+      "before": "大鱼",
+      "after": "{{term:internal:怪物预设昵称:7d:0259}}",
+      "expanded_before": "大鱼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2666,
+      "id": "7d:0260",
+      "source": "サイプス",
+      "before": "独眼",
+      "after": "{{term:internal:怪物预设昵称:7d:0260}}",
+      "expanded_before": "独眼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2667,
+      "id": "7d:0261",
+      "source": "ギガトン",
+      "before": "癸癸",
+      "after": "{{term:internal:怪物预设昵称:7d:0261}}",
+      "expanded_before": "癸癸",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2668,
+      "id": "7d:0262",
+      "source": "アトムン",
+      "before": "阿特",
+      "after": "{{term:internal:怪物预设昵称:7d:0262}}",
+      "expanded_before": "阿特",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2669,
+      "id": "7d:0263",
+      "source": "ドラきち",
+      "before": "小多",
+      "after": "{{term:internal:怪物预设昵称:7d:0263}}",
+      "expanded_before": "小多",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2670,
+      "id": "7d:0264",
+      "source": "メラキー",
+      "before": "法多",
+      "after": "{{term:internal:怪物预设昵称:7d:0264}}",
+      "expanded_before": "法多",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2671,
+      "id": "7d:0265",
+      "source": "ラキマド",
+      "before": "奇玛",
+      "after": "{{term:internal:怪物预设昵称:7d:0265}}",
+      "expanded_before": "奇玛",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2672,
+      "id": "7d:0266",
+      "source": "タッポル",
+      "before": "塔霍",
+      "after": "{{term:internal:怪物预设昵称:7d:0266}}",
+      "expanded_before": "塔霍",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2673,
+      "id": "7d:0267",
+      "source": "いんへら",
+      "before": "因因",
+      "after": "{{term:internal:怪物预设昵称:7d:0267}}",
+      "expanded_before": "因因",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2674,
+      "id": "7d:0268",
+      "source": "スズリン",
+      "before": "铃铃",
+      "after": "{{term:internal:怪物预设昵称:7d:0268}}",
+      "expanded_before": "铃铃",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2675,
+      "id": "7d:0269",
+      "source": "ジリリン",
+      "before": "法铃",
+      "after": "{{term:internal:怪物预设昵称:7d:0269}}",
+      "expanded_before": "法铃",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2676,
+      "id": "7d:0270",
+      "source": "チャララ",
+      "before": "冰儿",
+      "after": "{{term:internal:怪物预设昵称:7d:0270}}",
+      "expanded_before": "冰儿",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2677,
+      "id": "7d:0271",
+      "source": "イバラン",
+      "before": "荆荆",
+      "after": "{{term:internal:怪物预设昵称:7d:0271}}",
+      "expanded_before": "荆荆",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2678,
+      "id": "7d:0272",
+      "source": "リュウジ",
+      "before": "树冰",
+      "after": "{{term:internal:怪物预设昵称:7d:0272}}",
+      "expanded_before": "树冰",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2679,
+      "id": "7d:0273",
+      "source": "ドラブン",
+      "before": "草草",
+      "after": "{{term:internal:怪物预设昵称:7d:0273}}",
+      "expanded_before": "草草",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2680,
+      "id": "7d:0274",
+      "source": "ワンダル",
+      "before": "神犬",
+      "after": "{{term:internal:怪物预设昵称:7d:0274}}",
+      "expanded_before": "神犬",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2681,
+      "id": "7d:0275",
+      "source": "マッドス",
+      "before": "疯疯",
+      "after": "{{term:internal:怪物预设昵称:7d:0275}}",
+      "expanded_before": "疯疯",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2682,
+      "id": "7d:0276",
+      "source": "デイブス",
+      "before": "黑犬",
+      "after": "{{term:internal:怪物预设昵称:7d:0276}}",
+      "expanded_before": "黑犬",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2683,
+      "id": "7d:0277",
+      "source": "トラすけ",
+      "before": "条条",
+      "after": "{{term:internal:怪物预设昵称:7d:0277}}",
+      "expanded_before": "条条",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2684,
+      "id": "7d:0278",
+      "source": "ミャーケ",
+      "before": "喵喵",
+      "after": "{{term:internal:怪物预设昵称:7d:0278}}",
+      "expanded_before": "喵喵",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2685,
+      "id": "7d:0279",
+      "source": "タマっち",
+      "before": "甜喵",
+      "after": "{{term:internal:怪物预设昵称:7d:0279}}",
+      "expanded_before": "甜喵",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2686,
+      "id": "7d:0280",
+      "source": "アスビル",
+      "before": "冰爪",
+      "after": "{{term:internal:怪物预设昵称:7d:0280}}",
+      "expanded_before": "冰爪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2687,
+      "id": "7d:0281",
+      "source": "クローズ",
+      "before": "钩钩",
+      "after": "{{term:internal:怪物预设昵称:7d:0281}}",
+      "expanded_before": "钩钩",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2688,
+      "id": "7d:0282",
+      "source": "シャンク",
+      "before": "海爪",
+      "after": "{{term:internal:怪物预设昵称:7d:0282}}",
+      "expanded_before": "海爪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2689,
+      "id": "7d:0283",
+      "source": "ピーチク",
+      "before": "叽叽",
+      "after": "{{term:internal:怪物预设昵称:7d:0283}}",
+      "expanded_before": "叽叽",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2690,
+      "id": "7d:0284",
+      "source": "コッコ",
+      "before": "咯咯",
+      "after": "{{term:internal:怪物预设昵称:7d:0284}}",
+      "expanded_before": "咯咯",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2691,
+      "id": "7d:0285",
+      "source": "クックン",
+      "before": "钢鸟",
+      "after": "{{term:internal:怪物预设昵称:7d:0285}}",
+      "expanded_before": "钢鸟",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2692,
+      "id": "7d:0286",
+      "source": "かぶたん",
+      "before": "角角",
+      "after": "{{term:internal:怪物预设昵称:7d:0286}}",
+      "expanded_before": "角角",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2693,
+      "id": "7d:0287",
+      "source": "ビートン",
+      "before": "铠虫",
+      "after": "{{term:internal:怪物预设昵称:7d:0287}}",
+      "expanded_before": "铠虫",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2694,
+      "id": "7d:0288",
+      "source": "アッシュ",
+      "before": "犀犀",
+      "after": "{{term:internal:怪物预设昵称:7d:0288}}",
+      "expanded_before": "犀犀",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2695,
+      "id": "7d:0290",
+      "source": "クラーク",
+      "before": "克拉克",
+      "after": "{{term:internal:怪物预设昵称:7d:0290}}",
+      "expanded_before": "克拉克",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2696,
+      "id": "7d:0291",
+      "source": "ファーダ",
+      "before": "索法",
+      "after": "{{term:internal:怪物预设昵称:7d:0291}}",
+      "expanded_before": "索法",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2697,
+      "id": "7d:0292",
+      "source": "ナイトン",
+      "before": "黑骑",
+      "after": "{{term:internal:怪物预设昵称:7d:0292}}",
+      "expanded_before": "黑骑",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2698,
+      "id": "7d:0293",
+      "source": "プチノン",
+      "before": "乌乌",
+      "after": "{{term:internal:怪物预设昵称:7d:0293}}",
+      "expanded_before": "乌乌",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2699,
+      "id": "7d:0294",
+      "source": "だいきん",
+      "before": "幼乌",
+      "after": "{{term:internal:怪物预设昵称:7d:0294}}",
+      "expanded_before": "幼乌",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2700,
+      "id": "7d:0295",
+      "source": "クルンボ",
+      "before": "巨角",
+      "after": "{{term:internal:怪物预设昵称:7d:0295}}",
+      "expanded_before": "巨角",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2701,
+      "id": "7d:0296",
+      "source": "バトラー",
+      "before": "斗斗",
+      "after": "{{term:internal:怪物预设昵称:7d:0296}}",
+      "expanded_before": "斗斗",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2702,
+      "id": "7d:0297",
+      "source": "スカイザ",
+      "before": "凯撒",
+      "after": "{{term:internal:怪物预设昵称:7d:0297}}",
+      "expanded_before": "凯撒",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2703,
+      "id": "7d:0298",
+      "source": "ポットス",
+      "before": "壶壶",
+      "after": "{{term:internal:怪物预设昵称:7d:0298}}",
+      "expanded_before": "壶壶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2704,
+      "id": "7d:0299",
+      "source": "キャタン",
+      "before": "毛毛",
+      "after": "{{term:internal:怪物预设昵称:7d:0299}}",
+      "expanded_before": "毛毛",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2705,
+      "id": "7d:0300",
+      "source": "イモゴン",
+      "before": "青青",
+      "after": "{{term:internal:怪物预设昵称:7d:0300}}",
+      "expanded_before": "青青",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2706,
+      "id": "7d:0301",
+      "source": "ムカドン",
+      "before": "蜈蜈",
+      "after": "{{term:internal:怪物预设昵称:7d:0301}}",
+      "expanded_before": "蜈蜈",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2707,
+      "id": "7d:0302",
+      "source": "プチった",
+      "before": "迷战",
+      "after": "{{term:internal:怪物预设昵称:7d:0302}}",
+      "expanded_before": "迷战",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2708,
+      "id": "7d:0304",
+      "source": "ルドラス",
+      "before": "小米",
+      "after": "{{term:internal:怪物预设昵称:7d:0304}}",
+      "expanded_before": "小米",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2709,
+      "id": "7d:0310",
+      "source": "エスター",
+      "before": "艾艾",
+      "after": "{{term:internal:怪物预设昵称:7d:0310}}",
+      "expanded_before": "艾艾",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2710,
+      "id": "7d:0313",
+      "source": "ポットス",
+      "before": "壶壶",
+      "after": "{{term:internal:怪物预设昵称:7d:0313}}",
+      "expanded_before": "壶壶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2711,
+      "id": "7d:0315",
+      "source": "ビックル",
+      "before": "吓吓",
+      "after": "{{term:internal:怪物预设昵称:7d:0315}}",
+      "expanded_before": "吓吓",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2712,
+      "id": "7d:0316",
+      "source": "タッドル",
+      "before": "跳跳",
+      "after": "{{term:internal:怪物预设昵称:7d:0316}}",
+      "expanded_before": "跳跳",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2713,
+      "id": "7d:0317",
+      "source": "グリゴス",
+      "before": "格格",
+      "after": "{{term:internal:怪物预设昵称:7d:0317}}",
+      "expanded_before": "格格",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2714,
+      "id": "7d:0318",
+      "source": "パペッた",
+      "before": "木仔",
+      "after": "{{term:internal:怪物预设昵称:7d:0318}}",
+      "expanded_before": "木仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2715,
+      "id": "7d:0319",
+      "source": "マペッた",
+      "before": "提提",
+      "after": "{{term:internal:怪物预设昵称:7d:0319}}",
+      "expanded_before": "提提",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2716,
+      "id": "7d:0320",
+      "source": "マスター",
+      "before": "玩玩",
+      "after": "{{term:internal:怪物预设昵称:7d:0320}}",
+      "expanded_before": "玩玩",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2717,
+      "id": "7d:0321",
+      "source": "ディーズ",
+      "before": "迪兹",
+      "after": "{{term:internal:怪物预设昵称:7d:0321}}",
+      "expanded_before": "迪兹",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2786,
+      "id": "7e:0069",
+      "source": "シャナン",
+      "before": "萨南",
+      "after": "{{term:internal:怪物预设昵称:7e:0069}}",
+      "expanded_before": "萨南",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2787,
+      "id": "7e:0070",
+      "source": "ゴレみん",
+      "before": "巨仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0070}}",
+      "expanded_before": "巨仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2788,
+      "id": "7e:0071",
+      "source": "スラミー",
+      "before": "姆姆",
+      "after": "{{term:internal:怪物预设昵称:7e:0071}}",
+      "expanded_before": "姆姆",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2789,
+      "id": "7e:0072",
+      "source": "フレイン",
+      "before": "焰焰",
+      "after": "{{term:internal:怪物预设昵称:7e:0072}}",
+      "expanded_before": "焰焰",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2790,
+      "id": "7e:0073",
+      "source": "ギズミン",
+      "before": "雾雾",
+      "after": "{{term:internal:怪物预设昵称:7e:0073}}",
+      "expanded_before": "雾雾",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2791,
+      "id": "7e:0074",
+      "source": "バブリィ",
+      "before": "泡仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0074}}",
+      "expanded_before": "泡仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2792,
+      "id": "7e:0075",
+      "source": "さまーよ",
+      "before": "冑冑",
+      "after": "{{term:internal:怪物预设昵称:7e:0075}}",
+      "expanded_before": "冑冑",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2793,
+      "id": "7e:0076",
+      "source": "ランラン",
+      "before": "锋仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0076}}",
+      "expanded_before": "锋仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2794,
+      "id": "7e:0077",
+      "source": "どりーん",
+      "before": "鸟仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0077}}",
+      "expanded_before": "鸟仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2795,
+      "id": "7e:0078",
+      "source": "クイーン",
+      "before": "皇皇",
+      "after": "{{term:internal:怪物预设昵称:7e:0078}}",
+      "expanded_before": "皇皇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2796,
+      "id": "7e:0079",
+      "source": "アーデー",
+      "before": "小恶",
+      "after": "{{term:internal:怪物预设昵称:7e:0079}}",
+      "expanded_before": "小恶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2797,
+      "id": "7e:0080",
+      "source": "チロルン",
+      "before": "小杀",
+      "after": "{{term:internal:怪物预设昵称:7e:0080}}",
+      "expanded_before": "小杀",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2798,
+      "id": "7e:0081",
+      "source": "ドーシー",
+      "before": "多多",
+      "after": "{{term:internal:怪物预设昵称:7e:0081}}",
+      "expanded_before": "多多",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2799,
+      "id": "7e:0082",
+      "source": "ナメール",
+      "before": "蛞仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0082}}",
+      "expanded_before": "蛞仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2800,
+      "id": "7e:0083",
+      "source": "フローレ",
+      "before": "蛙蛙",
+      "after": "{{term:internal:怪物预设昵称:7e:0083}}",
+      "expanded_before": "蛙蛙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2801,
+      "id": "7e:0084",
+      "source": "かまりん",
+      "before": "小螳",
+      "after": "{{term:internal:怪物预设昵称:7e:0084}}",
+      "expanded_before": "小螳",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2802,
+      "id": "7e:0085",
+      "source": "ボーネリ",
+      "before": "小骷",
+      "after": "{{term:internal:怪物预设昵称:7e:0085}}",
+      "expanded_before": "小骷",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2803,
+      "id": "7e:0086",
+      "source": "スーザン",
+      "before": "苏珊",
+      "after": "{{term:internal:怪物预设昵称:7e:0086}}",
+      "expanded_before": "苏珊",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2804,
+      "id": "7e:0087",
+      "source": "ロビンヌ",
+      "before": "小机",
+      "after": "{{term:internal:怪物预设昵称:7e:0087}}",
+      "expanded_before": "小机",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2805,
+      "id": "7e:0088",
+      "source": "マドンナ",
+      "before": "手仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0088}}",
+      "expanded_before": "手仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2806,
+      "id": "7e:0089",
+      "source": "エンペラ",
+      "before": "小帝",
+      "after": "{{term:internal:怪物预设昵称:7e:0089}}",
+      "expanded_before": "小帝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2807,
+      "id": "7e:0090",
+      "source": "ドラーテ",
+      "before": "小龙",
+      "after": "{{term:internal:怪物预设昵称:7e:0090}}",
+      "expanded_before": "小龙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2808,
+      "id": "7e:0091",
+      "source": "バンバン",
+      "before": "小岩",
+      "after": "{{term:internal:怪物预设昵称:7e:0091}}",
+      "expanded_before": "小岩",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2809,
+      "id": "7e:0092",
+      "source": "ありっさ",
+      "before": "蚁仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0092}}",
+      "expanded_before": "蚁仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2810,
+      "id": "7e:0093",
+      "source": "ミラーラ",
+      "before": "拉拉",
+      "after": "{{term:internal:怪物预设昵称:7e:0093}}",
+      "expanded_before": "拉拉",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2811,
+      "id": "7e:0094",
+      "source": "モンばあ",
+      "before": "迷奶奶",
+      "after": "{{term:internal:怪物预设昵称:7e:0094}}",
+      "expanded_before": "迷奶奶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2812,
+      "id": "7e:0095",
+      "source": "ガイーラ",
+      "before": "小像",
+      "after": "{{term:internal:怪物预设昵称:7e:0095}}",
+      "expanded_before": "小像",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2813,
+      "id": "7e:0096",
+      "source": "キーメス",
+      "before": "美拉",
+      "after": "{{term:internal:怪物预设昵称:7e:0096}}",
+      "expanded_before": "美拉",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2814,
+      "id": "7e:0097",
+      "source": "クミミー",
+      "before": "箱仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0097}}",
+      "expanded_before": "箱仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2815,
+      "id": "7e:0098",
+      "source": "ジェシー",
+      "before": "杰西",
+      "after": "{{term:internal:怪物预设昵称:7e:0098}}",
+      "expanded_before": "杰西",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2816,
+      "id": "7e:0099",
+      "source": "ミニミニ",
+      "before": "迷你",
+      "after": "{{term:internal:怪物预设昵称:7e:0099}}",
+      "expanded_before": "迷你",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2817,
+      "id": "7e:0100",
+      "source": "メンドー",
+      "before": "面面",
+      "after": "{{term:internal:怪物预设昵称:7e:0100}}",
+      "expanded_before": "面面",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2818,
+      "id": "7e:0101",
+      "source": "リプリー",
+      "before": "帕特",
+      "after": "{{term:internal:怪物预设昵称:7e:0101}}",
+      "expanded_before": "帕特",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2819,
+      "id": "7e:0102",
+      "source": "イエッタ",
+      "before": "怪怪",
+      "after": "{{term:internal:怪物预设昵称:7e:0102}}",
+      "expanded_before": "怪怪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2820,
+      "id": "7e:0103",
+      "source": "ツクテン",
+      "before": "击击",
+      "after": "{{term:internal:怪物预设昵称:7e:0103}}",
+      "expanded_before": "击击",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2821,
+      "id": "7e:0104",
+      "source": "バーシャ",
+      "before": "小战",
+      "after": "{{term:internal:怪物预设昵称:7e:0104}}",
+      "expanded_before": "小战",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2822,
+      "id": "7e:0105",
+      "source": "ボンバー",
+      "before": "风风",
+      "after": "{{term:internal:怪物预设昵称:7e:0105}}",
+      "expanded_before": "风风",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2823,
+      "id": "7e:0106",
+      "source": "ボスール",
+      "before": "目目",
+      "after": "{{term:internal:怪物预设昵称:7e:0106}}",
+      "expanded_before": "目目",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2824,
+      "id": "7e:0107",
+      "source": "ロルキン",
+      "before": "小霸",
+      "after": "{{term:internal:怪物预设昵称:7e:0107}}",
+      "expanded_before": "小霸",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2825,
+      "id": "7e:0108",
+      "source": "ラステン",
+      "before": "极极",
+      "after": "{{term:internal:怪物预设昵称:7e:0108}}",
+      "expanded_before": "极极",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2826,
+      "id": "7e:0109",
+      "source": "バックル",
+      "before": "小食",
+      "after": "{{term:internal:怪物预设昵称:7e:0109}}",
+      "expanded_before": "小食",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2827,
+      "id": "7e:0110",
+      "source": "ボクシー",
+      "before": "多拉",
+      "after": "{{term:internal:怪物预设昵称:7e:0110}}",
+      "expanded_before": "多拉",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2828,
+      "id": "7e:0111",
+      "source": "アローネ",
+      "before": "小射",
+      "after": "{{term:internal:怪物预设昵称:7e:0111}}",
+      "expanded_before": "小射",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2829,
+      "id": "7e:0112",
+      "source": "どっきん",
+      "before": "鼠仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0112}}",
+      "expanded_before": "鼠仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2830,
+      "id": "7e:0113",
+      "source": "くびくび",
+      "before": "头仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0113}}",
+      "expanded_before": "头仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2831,
+      "id": "7e:0114",
+      "source": "デイジー",
+      "before": "小漠",
+      "after": "{{term:internal:怪物预设昵称:7e:0114}}",
+      "expanded_before": "小漠",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2832,
+      "id": "7e:0115",
+      "source": "ビロース",
+      "before": "大脚",
+      "after": "{{term:internal:怪物预设昵称:7e:0115}}",
+      "expanded_before": "大脚",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2833,
+      "id": "7e:0116",
+      "source": "ドルリン",
+      "before": "鲁伊",
+      "after": "{{term:internal:怪物预设昵称:7e:0116}}",
+      "expanded_before": "鲁伊",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2834,
+      "id": "7e:0117",
+      "source": "ゲージュ",
+      "before": "术术",
+      "after": "{{term:internal:怪物预设昵称:7e:0117}}",
+      "expanded_before": "术术",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2835,
+      "id": "7e:0118",
+      "source": "ファラン",
+      "before": "鼠鼠",
+      "after": "{{term:internal:怪物预设昵称:7e:0118}}",
+      "expanded_before": "鼠鼠",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2836,
+      "id": "7e:0119",
+      "source": "オニーニ",
+      "before": "小洋",
+      "after": "{{term:internal:怪物预设昵称:7e:0119}}",
+      "expanded_before": "小洋",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2837,
+      "id": "7e:0120",
+      "source": "どろんこ",
+      "before": "小偶",
+      "after": "{{term:internal:怪物预设昵称:7e:0120}}",
+      "expanded_before": "小偶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2838,
+      "id": "7e:0121",
+      "source": "ジュリー",
+      "before": "宝石仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0121}}",
+      "expanded_before": "宝石仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2839,
+      "id": "7e:0122",
+      "source": "ビスータ",
+      "before": "操仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0122}}",
+      "expanded_before": "操仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2840,
+      "id": "7e:0123",
+      "source": "マクロン",
+      "before": "洛贝",
+      "after": "{{term:internal:怪物预设昵称:7e:0123}}",
+      "expanded_before": "洛贝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2841,
+      "id": "7e:0124",
+      "source": "ゴレディ",
+      "before": "人人",
+      "after": "{{term:internal:怪物预设昵称:7e:0124}}",
+      "expanded_before": "人人",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2842,
+      "id": "7e:0125",
+      "source": "ストーマ",
+      "before": "小石",
+      "after": "{{term:internal:怪物预设昵称:7e:0125}}",
+      "expanded_before": "小石",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2843,
+      "id": "7e:0126",
+      "source": "ムーガ",
+      "before": "巨巨",
+      "after": "{{term:internal:怪物预设昵称:7e:0126}}",
+      "expanded_before": "巨巨",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2844,
+      "id": "7e:0127",
+      "source": "ベッシー",
+      "before": "斯斯",
+      "after": "{{term:internal:怪物预设昵称:7e:0127}}",
+      "expanded_before": "斯斯",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2845,
+      "id": "7e:0128",
+      "source": "スラタン",
+      "before": "莱莱",
+      "after": "{{term:internal:怪物预设昵称:7e:0128}}",
+      "expanded_before": "莱莱",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2846,
+      "id": "7e:0129",
+      "source": "メタリン",
+      "before": "属属",
+      "after": "{{term:internal:怪物预设昵称:7e:0129}}",
+      "expanded_before": "属属",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2847,
+      "id": "7e:0130",
+      "source": "フリーズ",
+      "before": "暴仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0130}}",
+      "expanded_before": "暴仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2848,
+      "id": "7e:0131",
+      "source": "ヘルミル",
+      "before": "小铠",
+      "after": "{{term:internal:怪物预设昵称:7e:0131}}",
+      "expanded_before": "小铠",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2849,
+      "id": "7e:0132",
+      "source": "ラーラー",
+      "before": "甲甲",
+      "after": "{{term:internal:怪物预设昵称:7e:0132}}",
+      "expanded_before": "甲甲",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2850,
+      "id": "7e:0133",
+      "source": "ティーナ",
+      "before": "王龙",
+      "after": "{{term:internal:怪物预设昵称:7e:0133}}",
+      "expanded_before": "王龙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2851,
+      "id": "7e:0134",
+      "source": "ジュラン",
+      "before": "狱龙",
+      "after": "{{term:internal:怪物预设昵称:7e:0134}}",
+      "expanded_before": "狱龙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2852,
+      "id": "7e:0135",
+      "source": "ホブリー",
+      "before": "小鹰",
+      "after": "{{term:internal:怪物预设昵称:7e:0135}}",
+      "expanded_before": "小鹰",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2853,
+      "id": "7e:0136",
+      "source": "ちょうこ",
+      "before": "狱鸟",
+      "after": "{{term:internal:怪物预设昵称:7e:0136}}",
+      "expanded_before": "狱鸟",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2854,
+      "id": "7e:0137",
+      "source": "ベリーア",
+      "before": "亚尔",
+      "after": "{{term:internal:怪物预设昵称:7e:0137}}",
+      "expanded_before": "亚尔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2855,
+      "id": "7e:0138",
+      "source": "ウーミー",
+      "before": "小蛞",
+      "after": "{{term:internal:怪物预设昵称:7e:0138}}",
+      "expanded_before": "小蛞",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2856,
+      "id": "7e:0139",
+      "source": "フレアー",
+      "before": "火蛙",
+      "after": "{{term:internal:怪物预设昵称:7e:0139}}",
+      "expanded_before": "火蛙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2857,
+      "id": "7e:0140",
+      "source": "ティモン",
+      "before": "小蜍",
+      "after": "{{term:internal:怪物预设昵称:7e:0140}}",
+      "expanded_before": "小蜍",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2858,
+      "id": "7e:0141",
+      "source": "ラティス",
+      "before": "小螂",
+      "after": "{{term:internal:怪物预设昵称:7e:0141}}",
+      "expanded_before": "小螂",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2859,
+      "id": "7e:0142",
+      "source": "パニクル",
+      "before": "小帕",
+      "after": "{{term:internal:怪物预设昵称:7e:0142}}",
+      "expanded_before": "小帕",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2860,
+      "id": "7e:0143",
+      "source": "かげんこ",
+      "before": "小骑",
+      "after": "{{term:internal:怪物预设昵称:7e:0143}}",
+      "expanded_before": "小骑",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2861,
+      "id": "7e:0144",
+      "source": "リョウコ",
+      "before": "小死",
+      "after": "{{term:internal:怪物预设昵称:7e:0144}}",
+      "expanded_before": "小死",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2862,
+      "id": "7e:0145",
+      "source": "メアリー",
+      "before": "{{term:internal:メアリー}}",
+      "after": "{{term:internal:怪物预设昵称:7e:0145}}",
+      "expanded_before": "梅娅丽",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2863,
+      "id": "7e:0146",
+      "source": "ヨハンナ",
+      "before": "约翰娜",
+      "after": "{{term:internal:怪物预设昵称:7e:0146}}",
+      "expanded_before": "约翰娜",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2864,
+      "id": "7e:0147",
+      "source": "ルーシー",
+      "before": "露西",
+      "after": "{{term:internal:怪物预设昵称:7e:0147}}",
+      "expanded_before": "露西",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2865,
+      "id": "7e:0148",
+      "source": "メルタン",
+      "before": "猎仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0148}}",
+      "expanded_before": "猎仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2866,
+      "id": "7e:0149",
+      "source": "ブレンダ",
+      "before": "小手",
+      "after": "{{term:internal:怪物预设昵称:7e:0149}}",
+      "expanded_before": "小手",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2867,
+      "id": "7e:0150",
+      "source": "キーラン",
+      "before": "小蓝",
+      "after": "{{term:internal:怪物预设昵称:7e:0150}}",
+      "expanded_before": "小蓝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2868,
+      "id": "7e:0151",
+      "source": "ダーラン",
+      "before": "小红",
+      "after": "{{term:internal:怪物预设昵称:7e:0151}}",
+      "expanded_before": "小红",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2869,
+      "id": "7e:0152",
+      "source": "モンスターじいさん",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:怪物预设昵称:7e:0152}}",
+      "expanded_before": "怪物老人",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2870,
+      "id": "7e:0153",
+      "source": "モンスターじいさん",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:怪物预设昵称:7e:0153}}",
+      "expanded_before": "怪物老人",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2871,
+      "id": "7e:0154",
+      "source": "モンスターじいさん",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:怪物预设昵称:7e:0154}}",
+      "expanded_before": "怪物老人",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2872,
+      "id": "7e:0155",
+      "source": "もこりん",
+      "before": "松松",
+      "after": "{{term:internal:怪物预设昵称:7e:0155}}",
+      "expanded_before": "松松",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2873,
+      "id": "7e:0156",
+      "source": "モコミン",
+      "before": "小猛",
+      "after": "{{term:internal:怪物预设昵称:7e:0156}}",
+      "expanded_before": "小猛",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2874,
+      "id": "7e:0157",
+      "source": "レイミー",
+      "before": "雷米",
+      "after": "{{term:internal:怪物预设昵称:7e:0157}}",
+      "expanded_before": "雷米",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2875,
+      "id": "7e:0158",
+      "source": "シャディ",
+      "before": "沙迪",
+      "after": "{{term:internal:怪物预设昵称:7e:0158}}",
+      "expanded_before": "沙迪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2876,
+      "id": "7e:0159",
+      "source": "あやかん",
+      "before": "小影",
+      "after": "{{term:internal:怪物预设昵称:7e:0159}}",
+      "expanded_before": "小影",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2877,
+      "id": "7e:0160",
+      "source": "ホロロー",
+      "before": "幻仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0160}}",
+      "expanded_before": "幻仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2878,
+      "id": "7e:0161",
+      "source": "まどかん",
+      "before": "小魔王",
+      "after": "{{term:internal:怪物预设昵称:7e:0161}}",
+      "expanded_before": "小魔王",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2879,
+      "id": "7e:0162",
+      "source": "ルールー",
+      "before": "尸仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0162}}",
+      "expanded_before": "尸仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2880,
+      "id": "7e:0163",
+      "source": "ガーニン",
+      "before": "小军",
+      "after": "{{term:internal:怪物预设昵称:7e:0163}}",
+      "expanded_before": "小军",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2881,
+      "id": "7e:0164",
+      "source": "ハグリン",
+      "before": "小金",
+      "after": "{{term:internal:怪物预设昵称:7e:0164}}",
+      "expanded_before": "小金",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2882,
+      "id": "7e:0165",
+      "source": "ハイカー",
+      "before": "小跟",
+      "after": "{{term:internal:怪物预设昵称:7e:0165}}",
+      "expanded_before": "小跟",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2883,
+      "id": "7e:0166",
+      "source": "ベホマン",
+      "before": "小曾",
+      "after": "{{term:internal:怪物预设昵称:7e:0166}}",
+      "expanded_before": "小曾",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2884,
+      "id": "7e:0167",
+      "source": "キラリン",
+      "before": "铁仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0167}}",
+      "expanded_before": "铁仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2885,
+      "id": "7e:0168",
+      "source": "ゴールド",
+      "before": "金仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0168}}",
+      "expanded_before": "金仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2886,
+      "id": "7e:0169",
+      "source": "プラチナ",
+      "before": "小铂",
+      "after": "{{term:internal:怪物预设昵称:7e:0169}}",
+      "expanded_before": "小铂",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2887,
+      "id": "7e:0170",
+      "source": "スマイリ",
+      "before": "岩仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0170}}",
+      "expanded_before": "岩仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2888,
+      "id": "7e:0171",
+      "source": "メガーザ",
+      "before": "扎尔",
+      "after": "{{term:internal:怪物预设昵称:7e:0171}}",
+      "expanded_before": "扎尔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2889,
+      "id": "7e:0172",
+      "source": "アンアン",
+      "before": "{{term:internal:アンアン}}",
+      "after": "{{term:internal:怪物预设昵称:7e:0172}}",
+      "expanded_before": "铁蚁",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2890,
+      "id": "7e:0173",
+      "source": "ラリーア",
+      "before": "霍蚁",
+      "after": "{{term:internal:怪物预设昵称:7e:0173}}",
+      "expanded_before": "霍蚁",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2891,
+      "id": "7e:0174",
+      "source": "ミリアン",
+      "before": "小魔",
+      "after": "{{term:internal:怪物预设昵称:7e:0174}}",
+      "expanded_before": "小魔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2892,
+      "id": "7e:0175",
+      "source": "ベビッサ",
+      "before": "小魔宝",
+      "after": "{{term:internal:怪物预设昵称:7e:0175}}",
+      "expanded_before": "小魔宝",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2893,
+      "id": "7e:0176",
+      "source": "パーテン",
+      "before": "超级",
+      "after": "{{term:internal:怪物预设昵称:7e:0176}}",
+      "expanded_before": "超级",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2894,
+      "id": "7e:0177",
+      "source": "ホーたん",
+      "before": "小人",
+      "after": "{{term:internal:怪物预设昵称:7e:0177}}",
+      "expanded_before": "小人",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2895,
+      "id": "7e:0178",
+      "source": "メキラン",
+      "before": "美美",
+      "after": "{{term:internal:怪物预设昵称:7e:0178}}",
+      "expanded_before": "美美",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2896,
+      "id": "7e:0179",
+      "source": "スターラ",
+      "before": "小奇",
+      "after": "{{term:internal:怪物预设昵称:7e:0179}}",
+      "expanded_before": "小奇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2897,
+      "id": "7e:0180",
+      "source": "クスクス",
+      "before": "袋袋",
+      "after": "{{term:internal:怪物预设昵称:7e:0180}}",
+      "expanded_before": "袋袋",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2898,
+      "id": "7e:0181",
+      "source": "ぺティマ",
+      "before": "偶仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0181}}",
+      "expanded_before": "偶仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2899,
+      "id": "7e:0182",
+      "source": "シンディ",
+      "before": "小神",
+      "after": "{{term:internal:怪物预设昵称:7e:0182}}",
+      "expanded_before": "小神",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2900,
+      "id": "7e:0183",
+      "source": "ねぎっこ",
+      "before": "小侠",
+      "after": "{{term:internal:怪物预设昵称:7e:0183}}",
+      "expanded_before": "小侠",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2901,
+      "id": "7e:0184",
+      "source": "ヘルオン",
+      "before": "地葱",
+      "after": "{{term:internal:怪物预设昵称:7e:0184}}",
+      "expanded_before": "地葱",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2902,
+      "id": "7e:0185",
+      "source": "ベロミン",
+      "before": "舔舔",
+      "after": "{{term:internal:怪物预设昵称:7e:0185}}",
+      "expanded_before": "舔舔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2903,
+      "id": "7e:0186",
+      "source": "ハサミン",
+      "before": "小剪",
+      "after": "{{term:internal:怪物预设昵称:7e:0186}}",
+      "expanded_before": "小剪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2904,
+      "id": "7e:0187",
+      "source": "ガニーラ",
+      "before": "小蟹",
+      "after": "{{term:internal:怪物预设昵称:7e:0187}}",
+      "expanded_before": "小蟹",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2905,
+      "id": "7e:0188",
+      "source": "プリッス",
+      "before": "小司",
+      "after": "{{term:internal:怪物预设昵称:7e:0188}}",
+      "expanded_before": "小司",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2906,
+      "id": "7e:0189",
+      "source": "プリリン",
+      "before": "迷司",
+      "after": "{{term:internal:怪物预设昵称:7e:0189}}",
+      "expanded_before": "迷司",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2907,
+      "id": "7e:0190",
+      "source": "シルビィ",
+      "before": "小银",
+      "after": "{{term:internal:怪物预设昵称:7e:0190}}",
+      "expanded_before": "小银",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2908,
+      "id": "7e:0191",
+      "source": "ビロード",
+      "before": "小主",
+      "after": "{{term:internal:怪物预设昵称:7e:0191}}",
+      "expanded_before": "小主",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2909,
+      "id": "7e:0192",
+      "source": "バーズー",
+      "before": "小祖",
+      "after": "{{term:internal:怪物预设昵称:7e:0192}}",
+      "expanded_before": "小祖",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2910,
+      "id": "7e:0193",
+      "source": "きづっち",
+      "before": "锤仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0193}}",
+      "expanded_before": "锤仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2911,
+      "id": "7e:0194",
+      "source": "ブラーニ",
+      "before": "小锤",
+      "after": "{{term:internal:怪物预设昵称:7e:0194}}",
+      "expanded_before": "小锤",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2912,
+      "id": "7e:0195",
+      "source": "ででんこ",
+      "before": "电仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0195}}",
+      "expanded_before": "电仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2913,
+      "id": "7e:0196",
+      "source": "ゲージィ",
+      "before": "小袋",
+      "after": "{{term:internal:怪物预设昵称:7e:0196}}",
+      "expanded_before": "小袋",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2914,
+      "id": "7e:0197",
+      "source": "ボンガラ",
+      "before": "小罐",
+      "after": "{{term:internal:怪物预设昵称:7e:0197}}",
+      "expanded_before": "小罐",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2915,
+      "id": "7e:0198",
+      "source": "ヒロリン",
+      "before": "小雄",
+      "after": "{{term:internal:怪物预设昵称:7e:0198}}",
+      "expanded_before": "小雄",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2916,
+      "id": "7e:0199",
+      "source": "ファルコ",
+      "before": "小士",
+      "after": "{{term:internal:怪物预设昵称:7e:0199}}",
+      "expanded_before": "小士",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2917,
+      "id": "7e:0200",
+      "source": "マージー",
+      "before": "小师",
+      "after": "{{term:internal:怪物预设昵称:7e:0200}}",
+      "expanded_before": "小师",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2918,
+      "id": "7e:0201",
+      "source": "ホイミィ",
+      "before": "伊米",
+      "after": "{{term:internal:怪物预设昵称:7e:0201}}",
+      "expanded_before": "伊米",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2919,
+      "id": "7e:0202",
+      "source": "ベホミィ",
+      "before": "小霍",
+      "after": "{{term:internal:怪物预设昵称:7e:0202}}",
+      "expanded_before": "小霍",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2920,
+      "id": "7e:0203",
+      "source": "ビリリア",
+      "before": "水母仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0203}}",
+      "expanded_before": "水母仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2921,
+      "id": "7e:0204",
+      "source": "ベホマス",
+      "before": "小玛",
+      "after": "{{term:internal:怪物预设昵称:7e:0204}}",
+      "expanded_before": "小玛",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2922,
+      "id": "7e:0205",
+      "source": "めんどう",
+      "before": "大面",
+      "after": "{{term:internal:怪物预设昵称:7e:0205}}",
+      "expanded_before": "大面",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2923,
+      "id": "7e:0206",
+      "source": "アータル",
+      "before": "小龟",
+      "after": "{{term:internal:怪物预设昵称:7e:0206}}",
+      "expanded_before": "小龟",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2924,
+      "id": "7e:0207",
+      "source": "スラーリ",
+      "before": "小蜗",
+      "after": "{{term:internal:怪物预设昵称:7e:0207}}",
+      "expanded_before": "小蜗",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2925,
+      "id": "7e:0208",
+      "source": "めだっこ",
+      "before": "小珠",
+      "after": "{{term:internal:怪物预设昵称:7e:0208}}",
+      "expanded_before": "小珠",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2926,
+      "id": "7e:0209",
+      "source": "サンディ",
+      "before": "小雷",
+      "after": "{{term:internal:怪物预设昵称:7e:0209}}",
+      "expanded_before": "小雷",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2927,
+      "id": "7e:0210",
+      "source": "ノッコー",
+      "before": "蘑菇仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0210}}",
+      "expanded_before": "蘑菇仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2928,
+      "id": "7e:0211",
+      "source": "マコタン",
+      "before": "小菇",
+      "after": "{{term:internal:怪物预设昵称:7e:0211}}",
+      "expanded_before": "小菇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2929,
+      "id": "7e:0212",
+      "source": "マジタン",
+      "before": "小术士",
+      "after": "{{term:internal:怪物预设昵称:7e:0212}}",
+      "expanded_before": "小术士",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2930,
+      "id": "7e:0213",
+      "source": "ドッギー",
+      "before": "小狗",
+      "after": "{{term:internal:怪物预设昵称:7e:0213}}",
+      "expanded_before": "小狗",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2931,
+      "id": "7e:0214",
+      "source": "パーニー",
+      "before": "小击",
+      "after": "{{term:internal:怪物预设昵称:7e:0214}}",
+      "expanded_before": "小击",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2932,
+      "id": "7e:0215",
+      "source": "モジャナ",
+      "before": "小鸭",
+      "after": "{{term:internal:怪物预设昵称:7e:0215}}",
+      "expanded_before": "小鸭",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2933,
+      "id": "7e:0216",
+      "source": "ダッキー",
+      "before": "小嘴",
+      "after": "{{term:internal:怪物预设昵称:7e:0216}}",
+      "expanded_before": "小嘴",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2934,
+      "id": "7e:0217",
+      "source": "メルもん",
+      "before": "{{term:internal:メルもん}}",
+      "after": "{{term:internal:怪物预设昵称:7e:0217}}",
+      "expanded_before": "梅尔蒙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2935,
+      "id": "7e:0218",
+      "source": "シンディ",
+      "before": "辛迪",
+      "after": "{{term:internal:怪物预设昵称:7e:0218}}",
+      "expanded_before": "辛迪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2936,
+      "id": "7e:0219",
+      "source": "エミリー",
+      "before": "艾米莉",
+      "after": "{{term:internal:怪物预设昵称:7e:0219}}",
+      "expanded_before": "艾米莉",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2937,
+      "id": "7e:0220",
+      "source": "デスティ",
+      "before": "小追",
+      "after": "{{term:internal:怪物预设昵称:7e:0220}}",
+      "expanded_before": "小追",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2938,
+      "id": "7e:0221",
+      "source": "ダンダン",
+      "before": "小犍",
+      "after": "{{term:internal:怪物预设昵称:7e:0221}}",
+      "expanded_before": "小犍",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2939,
+      "id": "7e:0222",
+      "source": "てかてか",
+      "before": "特加",
+      "after": "{{term:internal:怪物预设昵称:7e:0222}}",
+      "expanded_before": "特加",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2940,
+      "id": "7e:0223",
+      "source": "ゾノシー",
+      "before": "小官",
+      "after": "{{term:internal:怪物预设昵称:7e:0223}}",
+      "expanded_before": "小官",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2941,
+      "id": "7e:0224",
+      "source": "ミノーサ",
+      "before": "司仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0224}}",
+      "expanded_before": "司仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2942,
+      "id": "7e:0225",
+      "source": "クルーン",
+      "before": "小符",
+      "after": "{{term:internal:怪物预设昵称:7e:0225}}",
+      "expanded_before": "小符",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2943,
+      "id": "7e:0226",
+      "source": "エスティ",
+      "before": "小艾",
+      "after": "{{term:internal:怪物预设昵称:7e:0226}}",
+      "expanded_before": "小艾",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2944,
+      "id": "7e:0227",
+      "source": "フローズ",
+      "before": "小霜",
+      "after": "{{term:internal:怪物预设昵称:7e:0227}}",
+      "expanded_before": "小霜",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2945,
+      "id": "7e:0228",
+      "source": "ヒーギス",
+      "before": "小热",
+      "after": "{{term:internal:怪物预设昵称:7e:0228}}",
+      "expanded_before": "小热",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2946,
+      "id": "7e:0231",
+      "source": "マリリン",
+      "before": "小海",
+      "after": "{{term:internal:怪物预设昵称:7e:0231}}",
+      "expanded_before": "小海",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2947,
+      "id": "7e:0232",
+      "source": "プチみん",
+      "before": "小勇",
+      "after": "{{term:internal:怪物预设昵称:7e:0232}}",
+      "expanded_before": "小勇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2948,
+      "id": "7e:0233",
+      "source": "プッチン",
+      "before": "小咒",
+      "after": "{{term:internal:怪物预设昵称:7e:0233}}",
+      "expanded_before": "小咒",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2949,
+      "id": "7e:0234",
+      "source": "ディータ",
+      "before": "小咬",
+      "after": "{{term:internal:怪物预设昵称:7e:0234}}",
+      "expanded_before": "小咬",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2950,
+      "id": "7e:0235",
+      "source": "ラーマ",
+      "before": "陆仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0235}}",
+      "expanded_before": "陆仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2951,
+      "id": "7e:0236",
+      "source": "スペッタ",
+      "before": "小灵",
+      "after": "{{term:internal:怪物预设昵称:7e:0236}}",
+      "expanded_before": "小灵",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2952,
+      "id": "7e:0237",
+      "source": "ハリーン",
+      "before": "小鼹",
+      "after": "{{term:internal:怪物预设昵称:7e:0237}}",
+      "expanded_before": "小鼹",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2953,
+      "id": "7e:0238",
+      "source": "プラウス",
+      "before": "离子仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0238}}",
+      "expanded_before": "离子仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2954,
+      "id": "7e:0240",
+      "source": "アレーナ",
+      "before": "艾琳娜",
+      "after": "{{term:internal:怪物预设昵称:7e:0240}}",
+      "expanded_before": "艾琳娜",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2955,
+      "id": "7e:0241",
+      "source": "メーロウ",
+      "before": "小剧",
+      "after": "{{term:internal:怪物预设昵称:7e:0241}}",
+      "expanded_before": "小剧",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2956,
+      "id": "7e:0242",
+      "source": "ヘーラー",
+      "before": "小狱",
+      "after": "{{term:internal:怪物预设昵称:7e:0242}}",
+      "expanded_before": "小狱",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2957,
+      "id": "7e:0243",
+      "source": "モグラン",
+      "before": "鼹仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0243}}",
+      "expanded_before": "鼹仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2958,
+      "id": "7e:0244",
+      "source": "スコッピ",
+      "before": "小铲",
+      "after": "{{term:internal:怪物预设昵称:7e:0244}}",
+      "expanded_before": "小铲",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2959,
+      "id": "7e:0245",
+      "source": "メタール",
+      "before": "小铁",
+      "after": "{{term:internal:怪物预设昵称:7e:0245}}",
+      "expanded_before": "小铁",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2960,
+      "id": "7e:0246",
+      "source": "メカビィ",
+      "before": "小暴龙",
+      "after": "{{term:internal:怪物预设昵称:7e:0246}}",
+      "expanded_before": "小暴龙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2961,
+      "id": "7e:0247",
+      "source": "ビーニャ",
+      "before": "小崽",
+      "after": "{{term:internal:怪物预设昵称:7e:0247}}",
+      "expanded_before": "小崽",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2962,
+      "id": "7e:0248",
+      "source": "メラーザ",
+      "before": "小蜥",
+      "after": "{{term:internal:怪物预设昵称:7e:0248}}",
+      "expanded_before": "小蜥",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2963,
+      "id": "7e:0249",
+      "source": "コドラン",
+      "before": "小小龙",
+      "after": "{{term:internal:怪物预设昵称:7e:0249}}",
+      "expanded_before": "小小龙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2964,
+      "id": "7e:0250",
+      "source": "マドラン",
+      "before": "小草",
+      "after": "{{term:internal:怪物预设昵称:7e:0250}}",
+      "expanded_before": "小草",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2965,
+      "id": "7e:0251",
+      "source": "キャロン",
+      "before": "小卜",
+      "after": "{{term:internal:怪物预设昵称:7e:0251}}",
+      "expanded_before": "小卜",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2966,
+      "id": "7e:0252",
+      "source": "ポイジィ",
+      "before": "小毒",
+      "after": "{{term:internal:怪物预设昵称:7e:0252}}",
+      "expanded_before": "小毒",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2967,
+      "id": "7e:0253",
+      "source": "リッピー",
+      "before": "小唇",
+      "after": "{{term:internal:怪物预设昵称:7e:0253}}",
+      "expanded_before": "小唇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2968,
+      "id": "7e:0254",
+      "source": "チュッパ",
+      "before": "亲仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0254}}",
+      "expanded_before": "亲仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2969,
+      "id": "7e:0255",
+      "source": "マジッピ",
+      "before": "小厚",
+      "after": "{{term:internal:怪物预设昵称:7e:0255}}",
+      "expanded_before": "小厚",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2970,
+      "id": "7e:0256",
+      "source": "ママンマ",
+      "before": "小鱼",
+      "after": "{{term:internal:怪物预设昵称:7e:0256}}",
+      "expanded_before": "小鱼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2971,
+      "id": "7e:0257",
+      "source": "マーダマ",
+      "before": "达仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0257}}",
+      "expanded_before": "达仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2972,
+      "id": "7e:0258",
+      "source": "マミィレ",
+      "before": "人鱼仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0258}}",
+      "expanded_before": "人鱼仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2973,
+      "id": "7e:0259",
+      "source": "グランマ",
+      "before": "鱼大师",
+      "after": "{{term:internal:怪物预设昵称:7e:0259}}",
+      "expanded_before": "鱼大师",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2974,
+      "id": "7e:0260",
+      "source": "サイピー",
+      "before": "眼仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0260}}",
+      "expanded_before": "眼仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2975,
+      "id": "7e:0261",
+      "source": "ギガーテ",
+      "before": "小忒",
+      "after": "{{term:internal:怪物预设昵称:7e:0261}}",
+      "expanded_before": "小忒",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2976,
+      "id": "7e:0262",
+      "source": "アントラ",
+      "before": "特拉",
+      "after": "{{term:internal:怪物预设昵称:7e:0262}}",
+      "expanded_before": "特拉",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2977,
+      "id": "7e:0263",
+      "source": "ラッキー",
+      "before": "拉奇",
+      "after": "{{term:internal:怪物预设昵称:7e:0263}}",
+      "expanded_before": "拉奇",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2978,
+      "id": "7e:0264",
+      "source": "ラキーメ",
+      "before": "小多拉",
+      "after": "{{term:internal:怪物预设昵称:7e:0264}}",
+      "expanded_before": "小多拉",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2979,
+      "id": "7e:0265",
+      "source": "マーキラ",
+      "before": "玛仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0265}}",
+      "expanded_before": "玛仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2980,
+      "id": "7e:0266",
+      "source": "タホラン",
+      "before": "小塔",
+      "after": "{{term:internal:怪物预设昵称:7e:0266}}",
+      "expanded_before": "小塔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2981,
+      "id": "7e:0267",
+      "source": "いんへろ",
+      "before": "小因",
+      "after": "{{term:internal:怪物预设昵称:7e:0267}}",
+      "expanded_before": "小因",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2982,
+      "id": "7e:0268",
+      "source": "リリンダ",
+      "before": "小铃",
+      "after": "{{term:internal:怪物预设昵称:7e:0268}}",
+      "expanded_before": "小铃",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2983,
+      "id": "7e:0269",
+      "source": "ジリーン",
+      "before": "小玲",
+      "after": "{{term:internal:怪物预设昵称:7e:0269}}",
+      "expanded_before": "小玲",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2984,
+      "id": "7e:0270",
+      "source": "チャリン",
+      "before": "小冰",
+      "after": "{{term:internal:怪物预设昵称:7e:0270}}",
+      "expanded_before": "小冰",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2985,
+      "id": "7e:0271",
+      "source": "ローズン",
+      "before": "小棘",
+      "after": "{{term:internal:怪物预设昵称:7e:0271}}",
+      "expanded_before": "小棘",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2986,
+      "id": "7e:0272",
+      "source": "ジュジュ",
+      "before": "冰龙",
+      "after": "{{term:internal:怪物预设昵称:7e:0272}}",
+      "expanded_before": "冰龙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2987,
+      "id": "7e:0273",
+      "source": "ラッシュ",
+      "before": "草仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0273}}",
+      "expanded_before": "草仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2988,
+      "id": "7e:0274",
+      "source": "ワッフー",
+      "before": "小愚",
+      "after": "{{term:internal:怪物预设昵称:7e:0274}}",
+      "expanded_before": "小愚",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2989,
+      "id": "7e:0275",
+      "source": "マンディ",
+      "before": "狗仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0275}}",
+      "expanded_before": "狗仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2990,
+      "id": "7e:0276",
+      "source": "デブリィ",
+      "before": "魔犬仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0276}}",
+      "expanded_before": "魔犬仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2991,
+      "id": "7e:0277",
+      "source": "トラにゃ",
+      "before": "小纹",
+      "after": "{{term:internal:怪物预设昵称:7e:0277}}",
+      "expanded_before": "小纹",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2992,
+      "id": "7e:0278",
+      "source": "ミャンコ",
+      "before": "小喵",
+      "after": "{{term:internal:怪物预设昵称:7e:0278}}",
+      "expanded_before": "小喵",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2993,
+      "id": "7e:0279",
+      "source": "チコっぴ",
+      "before": "小舔",
+      "after": "{{term:internal:怪物预设昵称:7e:0279}}",
+      "expanded_before": "小舔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2994,
+      "id": "7e:0280",
+      "source": "アイシィ",
+      "before": "小雪豹",
+      "after": "{{term:internal:怪物预设昵称:7e:0280}}",
+      "expanded_before": "小雪豹",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2995,
+      "id": "7e:0281",
+      "source": "クロン",
+      "before": "小爪",
+      "after": "{{term:internal:怪物预设昵称:7e:0281}}",
+      "expanded_before": "小爪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2996,
+      "id": "7e:0282",
+      "source": "シャーロ",
+      "before": "洋爪",
+      "after": "{{term:internal:怪物预设昵称:7e:0282}}",
+      "expanded_before": "洋爪",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2997,
+      "id": "7e:0283",
+      "source": "パーチク",
+      "before": "机仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0283}}",
+      "expanded_before": "机仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2998,
+      "id": "7e:0284",
+      "source": "ガチャコ",
+      "before": "鹰仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0284}}",
+      "expanded_before": "鹰仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2999,
+      "id": "7e:0285",
+      "source": "クッキー",
+      "before": "小钢",
+      "after": "{{term:internal:怪物预设昵称:7e:0285}}",
+      "expanded_before": "小钢",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3000,
+      "id": "7e:0286",
+      "source": "かぶかぶ",
+      "before": "小仙",
+      "after": "{{term:internal:怪物预设昵称:7e:0286}}",
+      "expanded_before": "小仙",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3001,
+      "id": "7e:0287",
+      "source": "ビーティ",
+      "before": "小甲",
+      "after": "{{term:internal:怪物预设昵称:7e:0287}}",
+      "expanded_before": "小甲",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3002,
+      "id": "7e:0288",
+      "source": "アイーダ",
+      "before": "小犀",
+      "after": "{{term:internal:怪物预设昵称:7e:0288}}",
+      "expanded_before": "小犀",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3003,
+      "id": "7e:0290",
+      "source": "メリッサ",
+      "before": "梅丽莎",
+      "after": "{{term:internal:怪物预设昵称:7e:0290}}",
+      "expanded_before": "梅丽莎",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3004,
+      "id": "7e:0291",
+      "source": "ソファミ",
+      "before": "小剑",
+      "after": "{{term:internal:怪物预设昵称:7e:0291}}",
+      "expanded_before": "小剑",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3005,
+      "id": "7e:0292",
+      "source": "ダクネス",
+      "before": "小暗",
+      "after": "{{term:internal:怪物预设昵称:7e:0292}}",
+      "expanded_before": "小暗",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3006,
+      "id": "7e:0293",
+      "source": "アノーレ",
+      "before": "小贼",
+      "after": "{{term:internal:怪物预设昵称:7e:0293}}",
+      "expanded_before": "小贼",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3007,
+      "id": "7e:0294",
+      "source": "キッシー",
+      "before": "大王乌",
+      "after": "{{term:internal:怪物预设昵称:7e:0294}}",
+      "expanded_before": "大王乌",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3008,
+      "id": "7e:0295",
+      "source": "クルルン",
+      "before": "小兽",
+      "after": "{{term:internal:怪物预设昵称:7e:0295}}",
+      "expanded_before": "小兽",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3009,
+      "id": "7e:0296",
+      "source": "ヘルバル",
+      "before": "小斗",
+      "after": "{{term:internal:怪物预设昵称:7e:0296}}",
+      "expanded_before": "小斗",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3010,
+      "id": "7e:0297",
+      "source": "イザベル",
+      "before": "小凯",
+      "after": "{{term:internal:怪物预设昵称:7e:0297}}",
+      "expanded_before": "小凯",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3011,
+      "id": "7e:0298",
+      "source": "ポッティ",
+      "before": "小壶",
+      "after": "{{term:internal:怪物预设昵称:7e:0298}}",
+      "expanded_before": "小壶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3012,
+      "id": "7e:0299",
+      "source": "キャピラ",
+      "before": "小虫",
+      "after": "{{term:internal:怪物预设昵称:7e:0299}}",
+      "expanded_before": "小虫",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3013,
+      "id": "7e:0300",
+      "source": "イモリン",
+      "before": "毒仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0300}}",
+      "expanded_before": "毒仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3014,
+      "id": "7e:0301",
+      "source": "ムカディ",
+      "before": "小蚣",
+      "after": "{{term:internal:怪物预设昵称:7e:0301}}",
+      "expanded_before": "小蚣",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3015,
+      "id": "7e:0302",
+      "source": "プチるん",
+      "before": "小迷",
+      "after": "{{term:internal:怪物预设昵称:7e:0302}}",
+      "expanded_before": "小迷",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3016,
+      "id": "7e:0304",
+      "source": "ミラーラ",
+      "before": "拉拉",
+      "after": "{{term:internal:怪物预设昵称:7e:0304}}",
+      "expanded_before": "拉拉",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3017,
+      "id": "7e:0310",
+      "source": "エスティ",
+      "before": "小艾",
+      "after": "{{term:internal:怪物预设昵称:7e:0310}}",
+      "expanded_before": "小艾",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3018,
+      "id": "7e:0313",
+      "source": "ポッティ",
+      "before": "小壶",
+      "after": "{{term:internal:怪物预设昵称:7e:0313}}",
+      "expanded_before": "小壶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3019,
+      "id": "7e:0315",
+      "source": "サティン",
+      "before": "小吓",
+      "after": "{{term:internal:怪物预设昵称:7e:0315}}",
+      "expanded_before": "小吓",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3020,
+      "id": "7e:0316",
+      "source": "タッピー",
+      "before": "小舞",
+      "after": "{{term:internal:怪物预设昵称:7e:0316}}",
+      "expanded_before": "小舞",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3021,
+      "id": "7e:0317",
+      "source": "グリーガ",
+      "before": "舞仔",
+      "after": "{{term:internal:怪物预设昵称:7e:0317}}",
+      "expanded_before": "舞仔",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3022,
+      "id": "7e:0318",
+      "source": "パティこ",
+      "before": "小木偶",
+      "after": "{{term:internal:怪物预设昵称:7e:0318}}",
+      "expanded_before": "小木偶",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3023,
+      "id": "7e:0319",
+      "source": "マッピー",
+      "before": "小线",
+      "after": "{{term:internal:怪物预设昵称:7e:0319}}",
+      "expanded_before": "小线",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3024,
+      "id": "7e:0320",
+      "source": "ドールー",
+      "before": "偶大师",
+      "after": "{{term:internal:怪物预设昵称:7e:0320}}",
+      "expanded_before": "偶大师",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3025,
+      "id": "7e:0321",
+      "source": "ピサーラ",
+      "before": "小皮",
+      "after": "{{term:internal:怪物预设昵称:7e:0321}}",
+      "expanded_before": "小皮",
+      "reason": "怪物预设昵称按资源编号独立管理，保留已有依赖和现用译文。"
+    }
+  ]
+}

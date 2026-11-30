@@ -167,6 +167,14 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'少年新名字与不可思议的迷宫')
   registry['internal']['少年ヤンガスと不思議のダンジョン']=['新作品名']
   self.assertEqual(term_tokens.expand(marker,registry),'新作品名')
+ def test_default_nicknames_are_contextual_not_player_input(self):
+  registry=term_tokens.load_registry()
+  first='{{term:internal:怪物预设昵称:7d:0096}}';second='{{term:internal:怪物预设昵称:7e:0264}}'
+  self.assertEqual(term_tokens.expand(first,registry),'奇奇')
+  self.assertEqual(term_tokens.expand(second,registry),'小多拉')
+  registry['internal']['怪物预设昵称:7d:0096']=['新昵称']
+  self.assertEqual(term_tokens.expand(first,registry),'新昵称')
+  self.assertEqual(term_tokens.expand(second,registry),'小多拉')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'
