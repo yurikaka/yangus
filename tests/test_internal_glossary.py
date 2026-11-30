@@ -10,6 +10,11 @@ import check_internal_glossary as audit
 
 
 class InternalGlossaryTests(unittest.TestCase):
+    def test_disallowed_substring_in_preferred_name_is_not_a_conflict(self):
+        self.assertFalse(audit.has_disallowed_occurrence('莫利力来了', '莫利', '莫利力'))
+        self.assertTrue(audit.has_disallowed_occurrence('莫利力与莫利', '莫利', '莫利力'))
+        self.assertTrue(audit.has_disallowed_occurrence('莫利来了', '莫利', '莫利力'))
+
     def test_atlas_mismatch_blocks_roster_only(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

@@ -42,6 +42,26 @@ def pairs(value, location=''):
             yield from pairs(child, f'{location}/{index}')
 
 
+def has_disallowed_occurrence(text, variant, preferred):
+    """Ignore a forbidden substring inside the full current preferred name."""
+    covered = []
+    start = 0
+    while preferred:
+        start = text.find(preferred, start)
+        if start < 0:
+            break
+        covered.append((start, start + len(preferred)))
+        start += 1
+    start = 0
+    while True:
+        start = text.find(variant, start)
+        if start < 0:
+            return False
+        if not any(a <= start and start + len(variant) <= b for a, b in covered):
+            return True
+        start += 1
+
+
 def check(glossary, inputs, image_inputs=None, image_manifest=None):
     registry = term_tokens.load_registry(MONSTER_ATLAS, GLOSSARY)
     atlas = {}
@@ -61,9 +81,10 @@ def check(glossary, inputs, image_inputs=None, image_manifest=None):
         for rule in rules:
             if rule['source'] in source:
                 for variant, preferred in ({**{v: rule['translations'][0] for v in rule.get('disallowed_variants', [])}, **rule.get('variant_replacements', {})}).items():
-                    if variant in translation:
+                    preferred = term_tokens.expand(preferred, registry)
+                    if has_disallowed_occurrence(translation, variant, preferred):
                         issues.append({'file': str(path), 'id': ident, 'source': rule['source'],
-                                       'found': variant, 'preferred': [term_tokens.expand(preferred, registry)]})
+                                       'found': variant, 'preferred': [preferred]})
     for path in inputs:
         obj = json.loads(path.read_text(encoding='utf-8'))
         if isinstance(obj, list):
