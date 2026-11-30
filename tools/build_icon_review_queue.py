@@ -48,4 +48,5 @@ for z in pending:
  item['位置'].append({'资源':z['资源'],'编号':z['编号']})
 pending_groups=list(pending_groups.values())
 r={'构建':str(args.build),'范围':'4743–4758、4766–4786 共37份独立场景资源；从原版文本片段外筛选9种已关注图标候选，对照指定构建。','参考报告':reports,'匹配规则':'原版记录和构建记录均与参考记录完整字节相同方可复用图标邻接结论；不同资源编号不因相同而合并。','统计':{'候选记录':total,'可复用记录':count,'可复用独立字节对':len(matched),'本次参考未匹配':len(pending),'未匹配独立字节对':len(pending_groups)},'限制':'仅筛选指定9种代码；未匹配不等于尚未被其他报告审查，也不等于存在错误；画面、动态量与自动换行待实机。','已复用组':matched,'待比对':pending_groups}
-args.output.write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n');print(json.dumps(r['统计'],ensure_ascii=False))
+with args.output.open('x',encoding='utf-8') as output:output.write(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
+print(json.dumps(r['统计'],ensure_ascii=False))
