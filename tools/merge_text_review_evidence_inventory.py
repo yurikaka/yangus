@@ -4,7 +4,7 @@ import collections, hashlib, json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 BASE='reports/文本审查总基线r327.json'
-FILES={'additional':'reports/文本语义逐项历史证据扩展映射.json','individual':'reports/文本审查基线逐项证据映射第一批.json','shared':'reports/文本审查基线主线共享证据映射.json','three':'reports/文本基线三项旧报告变化修正证据.json','exceptions':'reports/文本基线主线共享例外46项修正追溯.json','battle':'reports/战斗历史修改片段与r327映射.json','items':'reports/道具技能历史修改片段与r327映射.json','item_scope':'reports/道具技能名册历史范围索引r327核对.json'}
+FILES={'seven':'reports/文本历史差异七项补充线索.json','additional':'reports/文本语义逐项历史证据扩展映射.json','individual':'reports/文本审查基线逐项证据映射第一批.json','shared':'reports/文本审查基线主线共享证据映射.json','three':'reports/文本基线三项旧报告变化修正证据.json','exceptions':'reports/文本基线主线共享例外46项修正追溯.json','battle':'reports/战斗历史修改片段与r327映射.json','items':'reports/道具技能历史修改片段与r327映射.json','item_scope':'reports/道具技能名册历史范围索引r327核对.json'}
 def raw(path):return (ROOT/path).read_bytes()
 def sha(b):return hashlib.sha256(b).hexdigest()
 def main():
@@ -34,13 +34,17 @@ def main():
             if row['状态']!='原文及译文片段与r327一致':continue
             key=(slot,row['历史事件']['id']);g=loc[key]
             assert row['原版记录SHA256']==g['原版记录SHA256'] and row['构建记录SHA256']==g['构建记录SHA256'];add(key,name,i)
+    for i,row in enumerate(data['seven']['项目']):
+        if not any(e['线索类型']=='完整原版和当前构建字节匹配' for e in row['线索']):continue
+        key=(row['资源'],row['编号']);g=loc[key]
+        assert sha(bytes.fromhex(row['r327原版字节']))==g['原版记录SHA256'] and sha(bytes.fromhex(row['r327构建字节']))==g['构建记录SHA256'];add(key,'seven',i)
     for i,row in enumerate(data['item_scope']['项目']):
         key=(4787,row['编号']);g=loc[key]
         assert row['原版记录SHA256']==g['原版记录SHA256'] and row['构建记录SHA256']==g['构建记录SHA256'];add(key,'item_scope',i)
     counts=collections.defaultdict(collections.Counter)
     for key in sorted(order):
         row=loc[key];e=row['证据'];c=counts[row['类别']];c['记录']+=1
-        full=any(k in e for k in ('additional','individual','shared','three','exceptions'));fragment=any(k in e for k in ('battle','items'));scope='item_scope' in e
+        full=any(k in e for k in ('additional','individual','shared','three','exceptions','seven'));fragment=any(k in e for k in ('battle','items'));scope='item_scope' in e
         if full:c['有当前完整字节定位的判断或修正证据']+=1
         if fragment:c['有当前一致的历史修改片段']+=1
         if scope:c['有历史范围索引']+=1
