@@ -7,9 +7,23 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import check_internal_glossary as audit
+import build_confirmed
 
 
 class InternalGlossaryTests(unittest.TestCase):
+    def test_build_rejects_glossary_change_after_verification(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            internal = Path(tmp) / 'internal.json'
+            atlas = Path(tmp) / 'atlas.json'
+            internal.write_text('internal v1', encoding='utf-8')
+            atlas.write_text('atlas v1', encoding='utf-8')
+            with patch.object(audit, 'GLOSSARY', internal), patch.object(audit, 'MONSTER_ATLAS', atlas):
+                expected = build_confirmed.glossary_hashes()
+                build_confirmed.require_glossaries_unchanged(expected)
+                atlas.write_text('atlas v2', encoding='utf-8')
+                with self.assertRaisesRegex(ValueError, '术语库在验证或构建期间发生变化'):
+                    build_confirmed.require_glossaries_unchanged(expected)
+
     def test_disallowed_substring_in_preferred_name_is_not_a_conflict(self):
         self.assertFalse(audit.has_disallowed_occurrence('莫利力来了', '莫利', '莫利力'))
         self.assertTrue(audit.has_disallowed_occurrence('莫利力与莫利', '莫利', '莫利力'))

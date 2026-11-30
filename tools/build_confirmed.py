@@ -12,6 +12,21 @@ import prepare_confirmed_images
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def glossary_hashes():
+    result = {}
+    for label, path in (('internal', check_internal_glossary.GLOSSARY),
+                        ('atlas', check_internal_glossary.MONSTER_ATLAS)):
+        with path.open('rb') as f:
+            result[label] = hashlib.file_digest(f, 'sha256').hexdigest()
+    return result
+
+
+def require_glossaries_unchanged(expected):
+    actual = glossary_hashes()
+    if actual != expected:
+        raise ValueError('术语库在验证或构建期间发生变化，请重新构建')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('iso', type=Path, help='original Japanese ISO')
@@ -26,6 +41,7 @@ def main():
 
 
 def build(args):
+    verified_glossaries = glossary_hashes()
     inputs = {
         '--opening': 'translation/opening_events_draft.json',
         '--menu': 'translation/menu_settings_draft.json',
@@ -52,6 +68,7 @@ def build(args):
     if issues:
         print(json.dumps({'terminology_conflicts': issues}, ensure_ascii=False, indent=2), file=sys.stderr)
         raise SystemExit('Internal terminology conflicts must be resolved before the confirmed build.')
+    require_glossaries_unchanged(verified_glossaries)
     pending_path = ROOT / 'assets/confirmed_textures/revision_catalog.json'
     pending = []
     if pending_path.exists():
@@ -62,17 +79,16 @@ def build(args):
     if pending:
         print('图片译文已调整，以下旧图片仍待用户编辑并导入：' + ', '.join(e['id'] for e in pending), file=sys.stderr, flush=True)
     subprocess.run(cmd, cwd=ROOT, check=True)
+    require_glossaries_unchanged(verified_glossaries)
     log_path = args.outdir.resolve() / 'build-log.json'
     log = json.loads(log_path.read_text(encoding='utf-8'))
-    with check_internal_glossary.GLOSSARY.open('rb') as f:
-        digest = hashlib.file_digest(f, 'sha256').hexdigest()
+    digest = verified_glossaries['internal']
     log['pending_image_translations'] = [{'id': e['id'], 'desired': e['translation'], 'current': e['previous_translation']} for e in pending]
     log['internal_glossary'] = {'sha256': digest, 'known_conflicts': 0,
                                 'checked_rules': sum(bool(e.get('disallowed_variants') or e.get('variant_replacements')) for e in glossary['entries']),
                                 'scope': 'known variants in source/translation pairs; image filenames/manifest, not PNG pixels'}
     atlas_path = check_internal_glossary.MONSTER_ATLAS
-    with atlas_path.open('rb') as f:
-        atlas_digest = hashlib.file_digest(f, 'sha256').hexdigest()
+    atlas_digest = verified_glossaries['atlas']
     atlas = json.loads(atlas_path.read_text(encoding='utf-8'))
     log['monster_atlas_glossary'] = {
         'sha256': atlas_digest,
