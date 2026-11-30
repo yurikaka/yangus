@@ -1,0 +1,932 @@
+{
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 744,
+      "id": "14:0000",
+      "before": "熏肉",
+      "after": "{{term:internal:くんせいにく}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 745,
+      "id": "14:0001",
+      "before": "带骨肉",
+      "after": "{{term:internal:ほねつきにく}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 746,
+      "id": "14:0002",
+      "before": "霜降肉",
+      "after": "{{term:internal:しもふりにく}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 749,
+      "id": "15:0002",
+      "before": "{{term:atlas:スライム}}之心",
+      "after": "{{term:internal:スライムのこころ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 757,
+      "id": "15:0010",
+      "before": "物质之心",
+      "after": "{{term:internal:物質のこころ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 758,
+      "id": "15:0011",
+      "before": "恶魔之心",
+      "after": "{{term:internal:悪魔のこころ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 766,
+      "id": "15:0019",
+      "before": "{{term:atlas:カンダタ}}的面具",
+      "after": "{{term:internal:カンダタのマスク}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 767,
+      "id": "15:0020",
+      "before": "{{term:atlas:カンダタ}}的披风",
+      "after": "{{term:internal:カンダタのマント}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 768,
+      "id": "15:0021",
+      "before": "{{term:atlas:カンダタ}}的内裤",
+      "after": "{{term:internal:カンダタのパンツ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 770,
+      "id": "15:0023",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 771,
+      "id": "15:0024",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 772,
+      "id": "15:0025",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 773,
+      "id": "15:0026",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2225,
+      "id": "8e:0001",
+      "before": "弱化之印",
+      "after": "{{term:internal:弱化の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2226,
+      "id": "8e:0002",
+      "before": "封印之印",
+      "after": "{{term:internal:封印の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2227,
+      "id": "8e:0003",
+      "before": "一击之印",
+      "after": "{{term:internal:一撃の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2228,
+      "id": "8e:0004",
+      "before": "睡眠之印",
+      "after": "{{term:internal:眠りの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2229,
+      "id": "8e:0005",
+      "before": "{{term:internal:マヒ}}之印",
+      "after": "{{term:internal:マヒの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2230,
+      "id": "8e:0006",
+      "before": "混乱之印",
+      "after": "{{term:internal:こんらんの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2231,
+      "id": "8e:0007",
+      "before": "恐惧之印",
+      "after": "{{term:internal:おびえの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2232,
+      "id": "8e:0008",
+      "before": "传送之印",
+      "after": "{{term:internal:ワープの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2233,
+      "id": "8e:0009",
+      "before": "道具掉落之印",
+      "after": "{{term:internal:アイテム落しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2234,
+      "id": "8e:0010",
+      "before": "金币之印",
+      "after": "{{term:internal:ゴールドの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2235,
+      "id": "8e:0011",
+      "before": "盗贼之印",
+      "after": "{{term:internal:とうぞくの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2236,
+      "id": "8e:0012",
+      "before": "{{term:internal:パン}}之印",
+      "after": "{{term:internal:パンの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2237,
+      "id": "8e:0013",
+      "before": "打空之印",
+      "after": "{{term:internal:からぶりの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2238,
+      "id": "8e:0014",
+      "before": "屠龙之印",
+      "after": "{{term:internal:竜殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2239,
+      "id": "8e:0015",
+      "before": "僵尸杀手之印",
+      "after": "{{term:internal:ゾンビ殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2240,
+      "id": "8e:0016",
+      "before": "恶魔杀手之印",
+      "after": "{{term:internal:悪魔殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2241,
+      "id": "8e:0017",
+      "before": "冰之印",
+      "after": "{{term:internal:氷の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2242,
+      "id": "8e:0018",
+      "before": "猎兽之印",
+      "after": "{{term:internal:獣殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2243,
+      "id": "8e:0019",
+      "before": "杀虫之印",
+      "after": "{{term:internal:虫殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2244,
+      "id": "8e:0020",
+      "before": "炎之印",
+      "after": "{{term:internal:炎の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2245,
+      "id": "8e:0021",
+      "before": "猎鸟之印",
+      "after": "{{term:internal:鳥殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2246,
+      "id": "8e:0022",
+      "before": "金属杀手之印",
+      "after": "{{term:internal:メタル殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2247,
+      "id": "8e:0023",
+      "before": "雷电之印",
+      "after": "{{term:internal:いかずちの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2248,
+      "id": "8e:0024",
+      "before": "{{term:atlas:スライム}}杀手之印",
+      "after": "{{term:internal:スライム殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2249,
+      "id": "8e:0025",
+      "before": "物质杀手之印",
+      "after": "{{term:internal:物質殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2250,
+      "id": "8e:0026",
+      "before": "半杀之印",
+      "after": "{{term:internal:半殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2251,
+      "id": "8e:0027",
+      "before": "强化之印",
+      "after": "{{term:internal:強化の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2252,
+      "id": "8e:0028",
+      "before": "必中之印",
+      "after": "{{term:internal:必中の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2253,
+      "id": "8e:0029",
+      "before": "会心之印",
+      "after": "{{term:internal:会心の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2254,
+      "id": "8e:0030",
+      "before": "听天由命之印",
+      "after": "{{term:internal:いちかばちかの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2255,
+      "id": "8e:0031",
+      "before": "防御之印",
+      "after": "{{term:internal:防御の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2256,
+      "id": "8e:0032",
+      "before": "挖墙之印",
+      "after": "{{term:internal:かべほりの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2257,
+      "id": "8e:0033",
+      "before": "破坏之印",
+      "after": "{{term:internal:はかいの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2258,
+      "id": "8e:0034",
+      "before": "陷阱之印",
+      "after": "{{term:internal:ワナの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2259,
+      "id": "8e:0035",
+      "before": "防锈之印",
+      "after": "{{term:internal:サビずの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2260,
+      "id": "8e:0036",
+      "before": "净化之印",
+      "after": "{{term:internal:浄化の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2261,
+      "id": "8e:0037",
+      "before": "金属杀手之金印",
+      "after": "{{term:internal:メタル殺しの金印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2262,
+      "id": "8e:0038",
+      "before": "挖墙之金印",
+      "after": "{{term:internal:かべほりの金印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2263,
+      "id": "8e:0039",
+      "before": "反击之印",
+      "after": "{{term:internal:カウンターの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2264,
+      "id": "8e:0040",
+      "before": "睡眠之印",
+      "after": "{{term:internal:眠りの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2265,
+      "id": "8e:0041",
+      "before": "{{term:internal:マヒ}}之印",
+      "after": "{{term:internal:マヒの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2266,
+      "id": "8e:0042",
+      "before": "混乱之印",
+      "after": "{{term:internal:こんらんの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2267,
+      "id": "8e:0043",
+      "before": "恐惧之印",
+      "after": "{{term:internal:おびえの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2268,
+      "id": "8e:0044",
+      "before": "铁化之印",
+      "after": "{{term:internal:鉄化の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2269,
+      "id": "8e:0045",
+      "before": "传送之印",
+      "after": "{{term:internal:ワープの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2270,
+      "id": "8e:0046",
+      "before": "恢复之印",
+      "after": "{{term:internal:回復の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2271,
+      "id": "8e:0047",
+      "before": "饱腹之印",
+      "after": "{{term:internal:腹だまりの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2272,
+      "id": "8e:0048",
+      "before": "幸福之印",
+      "after": "{{term:internal:幸せの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2273,
+      "id": "8e:0049",
+      "before": "炎之印",
+      "after": "{{term:internal:炎の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2274,
+      "id": "8e:0050",
+      "before": "结界之印",
+      "after": "{{term:internal:結界の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2275,
+      "id": "8e:0051",
+      "before": "盗贼之印",
+      "after": "{{term:internal:とうぞくの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2276,
+      "id": "8e:0052",
+      "before": "防毒之印",
+      "after": "{{term:internal:毒よけの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2277,
+      "id": "8e:0053",
+      "before": "福巴哈之印",
+      "after": "{{term:internal:フバーハの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2278,
+      "id": "8e:0054",
+      "before": "美味之印",
+      "after": "{{term:internal:旨い印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2279,
+      "id": "8e:0055",
+      "before": "结界之金印",
+      "after": "{{term:internal:結界の金印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2280,
+      "id": "8e:0056",
+      "before": "植物杀手之印",
+      "after": "{{term:internal:植物殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2281,
+      "id": "8e:0057",
+      "before": "八方向之印",
+      "after": "{{term:internal:８方向の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2282,
+      "id": "8e:0058",
+      "before": "三方向之印",
+      "after": "{{term:internal:３方向の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2283,
+      "id": "8e:0059",
+      "before": "贯通之印",
+      "after": "{{term:internal:貫通の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2284,
+      "id": "8e:0060",
+      "before": "隼之印",
+      "after": "{{term:internal:はやぶさの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2285,
+      "id": "8e:0061",
+      "before": "贯通之金印",
+      "after": "{{term:internal:貫通の金印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2286,
+      "id": "8e:0062",
+      "before": "炎之金印",
+      "after": "{{term:internal:炎の金印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2287,
+      "id": "8e:0063",
+      "before": "全灭之印",
+      "after": "{{term:internal:全部殺しの印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2288,
+      "id": "8e:0064",
+      "before": "冰之印",
+      "after": "{{term:internal:氷の印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2289,
+      "id": "8e:0065",
+      "before": "冰之金印",
+      "after": "{{term:internal:氷の金印}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2294,
+      "id": "8f:0004",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡・昼の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2296,
+      "id": "8f:0006",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "after": "{{term:internal:カンダタ遺跡・夜の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2320,
+      "id": "8f:0030",
+      "before": "恐怖大水道",
+      "after": "{{term:internal:おそろしの大水道}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2330,
+      "id": "8f:0040",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡・昼の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2341,
+      "id": "8f:0051",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "after": "{{term:internal:カンダタ遺跡・夜の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2346,
+      "id": "8f:0056",
+      "before": "恐怖大水道",
+      "after": "{{term:internal:おそろしの大水道}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2349,
+      "id": "8f:0059",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡・昼の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2360,
+      "id": "8f:0070",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "after": "{{term:internal:カンダタ遺跡・夜の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2365,
+      "id": "8f:0075",
+      "before": "恐怖大水道",
+      "after": "{{term:internal:おそろしの大水道}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2368,
+      "id": "8f:0078",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡・昼の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2379,
+      "id": "8f:0089",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "after": "{{term:internal:カンダタ遺跡・夜の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2384,
+      "id": "8f:0094",
+      "before": "恐怖大水道",
+      "after": "{{term:internal:おそろしの大水道}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2387,
+      "id": "8f:0097",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡・昼の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2398,
+      "id": "8f:0108",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "after": "{{term:internal:カンダタ遺跡・夜の間}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2403,
+      "id": "8f:0113",
+      "before": "恐怖大水道",
+      "after": "{{term:internal:おそろしの大水道}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4672,
+      "id": "f5:0000",
+      "before": "旋转盘",
+      "after": "{{term:internal:回転盤}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4673,
+      "id": "f5:0001",
+      "before": "{{term:internal:木の矢}}陷阱",
+      "after": "{{term:internal:木の矢のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4674,
+      "id": "f5:0002",
+      "before": "{{term:internal:鉄の矢}}陷阱",
+      "after": "{{term:internal:鉄の矢のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4675,
+      "id": "f5:0003",
+      "before": "{{term:internal:毒の矢}}陷阱",
+      "after": "{{term:internal:毒の矢のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4676,
+      "id": "f5:0004",
+      "before": "封印陷阱",
+      "after": "{{term:internal:封印のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4678,
+      "id": "f5:0006",
+      "before": "落穴陷阱",
+      "after": "{{term:internal:落とし穴のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4679,
+      "id": "f5:0007",
+      "before": "惊吓陷阱",
+      "after": "{{term:internal:ビックリのワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4680,
+      "id": "f5:0008",
+      "before": "生锈陷阱",
+      "after": "{{term:internal:サビのワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4681,
+      "id": "f5:0009",
+      "before": "泥沼陷阱",
+      "after": "{{term:internal:泥のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4682,
+      "id": "f5:0010",
+      "before": "传送陷阱",
+      "after": "{{term:internal:ワープのワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4683,
+      "id": "f5:0011",
+      "before": "铁球陷阱",
+      "after": "{{term:internal:鉄球のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4684,
+      "id": "f5:0012",
+      "before": "落石陷阱",
+      "after": "{{term:internal:落石のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4685,
+      "id": "f5:0013",
+      "before": "召唤陷阱",
+      "after": "{{term:internal:召喚のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4686,
+      "id": "f5:0014",
+      "before": "归零陷阱",
+      "after": "{{term:internal:ゼロ化のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4687,
+      "id": "f5:0015",
+      "before": "睡眠陷阱",
+      "after": "{{term:internal:睡眠のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4688,
+      "id": "f5:0016",
+      "before": "熟睡陷阱",
+      "after": "{{term:internal:バクスイのワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4689,
+      "id": "f5:0017",
+      "before": "地雷",
+      "after": "{{term:internal:地雷}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4690,
+      "id": "f5:0018",
+      "before": "暴雨陷阱",
+      "after": "{{term:internal:どしゃぶりのワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4691,
+      "id": "f5:0019",
+      "before": "{{term:internal:モンスター}}化陷阱",
+      "after": "{{term:internal:モンスター化のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4692,
+      "id": "f5:0020",
+      "before": "诅咒陷阱",
+      "after": "{{term:internal:呪いのワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4693,
+      "id": "f5:0021",
+      "before": "减速陷阱",
+      "after": "{{term:internal:鈍足のワナ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4694,
+      "id": "f5:0022",
+      "before": "大型地雷",
+      "after": "{{term:internal:大型地雷}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4695,
+      "id": "f5:0023",
+      "before": "捕兽夹",
+      "after": "{{term:internal:トラバサミ}}",
+      "reason": "游戏名称表明确对应完整名称，保留现用译文及组合依赖。"
+    }
+  ]
+}

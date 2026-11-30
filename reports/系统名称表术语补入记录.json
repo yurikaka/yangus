@@ -1,0 +1,891 @@
+{
+  "scope": "14、15、8e、8f、f5名称表的食物、重要道具、印记、迷宫和陷阱，排除占位与通用槽位。",
+  "limitations": "仅继承现有译名，不证明语义和来源已审定。",
+  "entries": [
+    {
+      "source": "くんせいにく",
+      "translation": "熏肉",
+      "stored_translation": "熏肉",
+      "category": "食物",
+      "ids": [
+        "14:0000"
+      ]
+    },
+    {
+      "source": "ほねつきにく",
+      "translation": "带骨肉",
+      "stored_translation": "带骨肉",
+      "category": "食物",
+      "ids": [
+        "14:0001"
+      ]
+    },
+    {
+      "source": "しもふりにく",
+      "translation": "霜降肉",
+      "stored_translation": "霜降肉",
+      "category": "食物",
+      "ids": [
+        "14:0002"
+      ]
+    },
+    {
+      "source": "スライムのこころ",
+      "translation": "史莱姆之心",
+      "stored_translation": "{{term:atlas:スライム}}之心",
+      "category": "重要道具",
+      "ids": [
+        "15:0002"
+      ]
+    },
+    {
+      "source": "物質のこころ",
+      "translation": "物质之心",
+      "stored_translation": "物质之心",
+      "category": "重要道具",
+      "ids": [
+        "15:0010"
+      ]
+    },
+    {
+      "source": "悪魔のこころ",
+      "translation": "恶魔之心",
+      "stored_translation": "恶魔之心",
+      "category": "重要道具",
+      "ids": [
+        "15:0011"
+      ]
+    },
+    {
+      "source": "カンダタのマスク",
+      "translation": "犍陀多的面具",
+      "stored_translation": "{{term:atlas:カンダタ}}的面具",
+      "category": "重要道具",
+      "ids": [
+        "15:0019"
+      ]
+    },
+    {
+      "source": "カンダタのマント",
+      "translation": "犍陀多的披风",
+      "stored_translation": "{{term:atlas:カンダタ}}的披风",
+      "category": "重要道具",
+      "ids": [
+        "15:0020"
+      ]
+    },
+    {
+      "source": "カンダタのパンツ",
+      "translation": "犍陀多的内裤",
+      "stored_translation": "{{term:atlas:カンダタ}}的内裤",
+      "category": "重要道具",
+      "ids": [
+        "15:0021"
+      ]
+    },
+    {
+      "source": "ネコのこころ",
+      "translation": "猫之心",
+      "stored_translation": "猫之心",
+      "category": "重要道具",
+      "ids": [
+        "15:0023"
+      ]
+    },
+    {
+      "source": "赤い日記のカギ",
+      "translation": "红日记钥匙",
+      "stored_translation": "红日记钥匙",
+      "category": "重要道具",
+      "ids": [
+        "15:0024"
+      ]
+    },
+    {
+      "source": "青い日記のカギ",
+      "translation": "蓝日记钥匙",
+      "stored_translation": "蓝日记钥匙",
+      "category": "重要道具",
+      "ids": [
+        "15:0025"
+      ]
+    },
+    {
+      "source": "黄色い日記のカギ",
+      "translation": "黄日记钥匙",
+      "stored_translation": "黄日记钥匙",
+      "category": "重要道具",
+      "ids": [
+        "15:0026"
+      ]
+    },
+    {
+      "source": "弱化の印",
+      "translation": "弱化之印",
+      "stored_translation": "弱化之印",
+      "category": "印记",
+      "ids": [
+        "8e:0001"
+      ]
+    },
+    {
+      "source": "封印の印",
+      "translation": "封印之印",
+      "stored_translation": "封印之印",
+      "category": "印记",
+      "ids": [
+        "8e:0002"
+      ]
+    },
+    {
+      "source": "一撃の印",
+      "translation": "一击之印",
+      "stored_translation": "一击之印",
+      "category": "印记",
+      "ids": [
+        "8e:0003"
+      ]
+    },
+    {
+      "source": "眠りの印",
+      "translation": "睡眠之印",
+      "stored_translation": "睡眠之印",
+      "category": "印记",
+      "ids": [
+        "8e:0004",
+        "8e:0040"
+      ]
+    },
+    {
+      "source": "マヒの印",
+      "translation": "麻痹之印",
+      "stored_translation": "{{term:internal:マヒ}}之印",
+      "category": "印记",
+      "ids": [
+        "8e:0005",
+        "8e:0041"
+      ]
+    },
+    {
+      "source": "こんらんの印",
+      "translation": "混乱之印",
+      "stored_translation": "混乱之印",
+      "category": "印记",
+      "ids": [
+        "8e:0006",
+        "8e:0042"
+      ]
+    },
+    {
+      "source": "おびえの印",
+      "translation": "恐惧之印",
+      "stored_translation": "恐惧之印",
+      "category": "印记",
+      "ids": [
+        "8e:0007",
+        "8e:0043"
+      ]
+    },
+    {
+      "source": "ワープの印",
+      "translation": "传送之印",
+      "stored_translation": "传送之印",
+      "category": "印记",
+      "ids": [
+        "8e:0008",
+        "8e:0045"
+      ]
+    },
+    {
+      "source": "アイテム落しの印",
+      "translation": "道具掉落之印",
+      "stored_translation": "道具掉落之印",
+      "category": "印记",
+      "ids": [
+        "8e:0009"
+      ]
+    },
+    {
+      "source": "ゴールドの印",
+      "translation": "金币之印",
+      "stored_translation": "金币之印",
+      "category": "印记",
+      "ids": [
+        "8e:0010"
+      ]
+    },
+    {
+      "source": "とうぞくの印",
+      "translation": "盗贼之印",
+      "stored_translation": "盗贼之印",
+      "category": "印记",
+      "ids": [
+        "8e:0011",
+        "8e:0051"
+      ]
+    },
+    {
+      "source": "パンの印",
+      "translation": "面包之印",
+      "stored_translation": "{{term:internal:パン}}之印",
+      "category": "印记",
+      "ids": [
+        "8e:0012"
+      ]
+    },
+    {
+      "source": "からぶりの印",
+      "translation": "打空之印",
+      "stored_translation": "打空之印",
+      "category": "印记",
+      "ids": [
+        "8e:0013"
+      ]
+    },
+    {
+      "source": "竜殺しの印",
+      "translation": "屠龙之印",
+      "stored_translation": "屠龙之印",
+      "category": "印记",
+      "ids": [
+        "8e:0014"
+      ]
+    },
+    {
+      "source": "ゾンビ殺しの印",
+      "translation": "僵尸杀手之印",
+      "stored_translation": "僵尸杀手之印",
+      "category": "印记",
+      "ids": [
+        "8e:0015"
+      ]
+    },
+    {
+      "source": "悪魔殺しの印",
+      "translation": "恶魔杀手之印",
+      "stored_translation": "恶魔杀手之印",
+      "category": "印记",
+      "ids": [
+        "8e:0016"
+      ]
+    },
+    {
+      "source": "氷の印",
+      "translation": "冰之印",
+      "stored_translation": "冰之印",
+      "category": "印记",
+      "ids": [
+        "8e:0017",
+        "8e:0064"
+      ]
+    },
+    {
+      "source": "獣殺しの印",
+      "translation": "猎兽之印",
+      "stored_translation": "猎兽之印",
+      "category": "印记",
+      "ids": [
+        "8e:0018"
+      ]
+    },
+    {
+      "source": "虫殺しの印",
+      "translation": "杀虫之印",
+      "stored_translation": "杀虫之印",
+      "category": "印记",
+      "ids": [
+        "8e:0019"
+      ]
+    },
+    {
+      "source": "炎の印",
+      "translation": "炎之印",
+      "stored_translation": "炎之印",
+      "category": "印记",
+      "ids": [
+        "8e:0020",
+        "8e:0049"
+      ]
+    },
+    {
+      "source": "鳥殺しの印",
+      "translation": "猎鸟之印",
+      "stored_translation": "猎鸟之印",
+      "category": "印记",
+      "ids": [
+        "8e:0021"
+      ]
+    },
+    {
+      "source": "メタル殺しの印",
+      "translation": "金属杀手之印",
+      "stored_translation": "金属杀手之印",
+      "category": "印记",
+      "ids": [
+        "8e:0022"
+      ]
+    },
+    {
+      "source": "いかずちの印",
+      "translation": "雷电之印",
+      "stored_translation": "雷电之印",
+      "category": "印记",
+      "ids": [
+        "8e:0023"
+      ]
+    },
+    {
+      "source": "スライム殺しの印",
+      "translation": "史莱姆杀手之印",
+      "stored_translation": "{{term:atlas:スライム}}杀手之印",
+      "category": "印记",
+      "ids": [
+        "8e:0024"
+      ]
+    },
+    {
+      "source": "物質殺しの印",
+      "translation": "物质杀手之印",
+      "stored_translation": "物质杀手之印",
+      "category": "印记",
+      "ids": [
+        "8e:0025"
+      ]
+    },
+    {
+      "source": "半殺しの印",
+      "translation": "半杀之印",
+      "stored_translation": "半杀之印",
+      "category": "印记",
+      "ids": [
+        "8e:0026"
+      ]
+    },
+    {
+      "source": "強化の印",
+      "translation": "强化之印",
+      "stored_translation": "强化之印",
+      "category": "印记",
+      "ids": [
+        "8e:0027"
+      ]
+    },
+    {
+      "source": "必中の印",
+      "translation": "必中之印",
+      "stored_translation": "必中之印",
+      "category": "印记",
+      "ids": [
+        "8e:0028"
+      ]
+    },
+    {
+      "source": "会心の印",
+      "translation": "会心之印",
+      "stored_translation": "会心之印",
+      "category": "印记",
+      "ids": [
+        "8e:0029"
+      ]
+    },
+    {
+      "source": "いちかばちかの印",
+      "translation": "听天由命之印",
+      "stored_translation": "听天由命之印",
+      "category": "印记",
+      "ids": [
+        "8e:0030"
+      ]
+    },
+    {
+      "source": "防御の印",
+      "translation": "防御之印",
+      "stored_translation": "防御之印",
+      "category": "印记",
+      "ids": [
+        "8e:0031"
+      ]
+    },
+    {
+      "source": "かべほりの印",
+      "translation": "挖墙之印",
+      "stored_translation": "挖墙之印",
+      "category": "印记",
+      "ids": [
+        "8e:0032"
+      ]
+    },
+    {
+      "source": "はかいの印",
+      "translation": "破坏之印",
+      "stored_translation": "破坏之印",
+      "category": "印记",
+      "ids": [
+        "8e:0033"
+      ]
+    },
+    {
+      "source": "ワナの印",
+      "translation": "陷阱之印",
+      "stored_translation": "陷阱之印",
+      "category": "印记",
+      "ids": [
+        "8e:0034"
+      ]
+    },
+    {
+      "source": "サビずの印",
+      "translation": "防锈之印",
+      "stored_translation": "防锈之印",
+      "category": "印记",
+      "ids": [
+        "8e:0035"
+      ]
+    },
+    {
+      "source": "浄化の印",
+      "translation": "净化之印",
+      "stored_translation": "净化之印",
+      "category": "印记",
+      "ids": [
+        "8e:0036"
+      ]
+    },
+    {
+      "source": "メタル殺しの金印",
+      "translation": "金属杀手之金印",
+      "stored_translation": "金属杀手之金印",
+      "category": "印记",
+      "ids": [
+        "8e:0037"
+      ]
+    },
+    {
+      "source": "かべほりの金印",
+      "translation": "挖墙之金印",
+      "stored_translation": "挖墙之金印",
+      "category": "印记",
+      "ids": [
+        "8e:0038"
+      ]
+    },
+    {
+      "source": "カウンターの印",
+      "translation": "反击之印",
+      "stored_translation": "反击之印",
+      "category": "印记",
+      "ids": [
+        "8e:0039"
+      ]
+    },
+    {
+      "source": "鉄化の印",
+      "translation": "铁化之印",
+      "stored_translation": "铁化之印",
+      "category": "印记",
+      "ids": [
+        "8e:0044"
+      ]
+    },
+    {
+      "source": "回復の印",
+      "translation": "恢复之印",
+      "stored_translation": "恢复之印",
+      "category": "印记",
+      "ids": [
+        "8e:0046"
+      ]
+    },
+    {
+      "source": "腹だまりの印",
+      "translation": "饱腹之印",
+      "stored_translation": "饱腹之印",
+      "category": "印记",
+      "ids": [
+        "8e:0047"
+      ]
+    },
+    {
+      "source": "幸せの印",
+      "translation": "幸福之印",
+      "stored_translation": "幸福之印",
+      "category": "印记",
+      "ids": [
+        "8e:0048"
+      ]
+    },
+    {
+      "source": "結界の印",
+      "translation": "结界之印",
+      "stored_translation": "结界之印",
+      "category": "印记",
+      "ids": [
+        "8e:0050"
+      ]
+    },
+    {
+      "source": "毒よけの印",
+      "translation": "防毒之印",
+      "stored_translation": "防毒之印",
+      "category": "印记",
+      "ids": [
+        "8e:0052"
+      ]
+    },
+    {
+      "source": "フバーハの印",
+      "translation": "福巴哈之印",
+      "stored_translation": "福巴哈之印",
+      "category": "印记",
+      "ids": [
+        "8e:0053"
+      ]
+    },
+    {
+      "source": "旨い印",
+      "translation": "美味之印",
+      "stored_translation": "美味之印",
+      "category": "印记",
+      "ids": [
+        "8e:0054"
+      ]
+    },
+    {
+      "source": "結界の金印",
+      "translation": "结界之金印",
+      "stored_translation": "结界之金印",
+      "category": "印记",
+      "ids": [
+        "8e:0055"
+      ]
+    },
+    {
+      "source": "植物殺しの印",
+      "translation": "植物杀手之印",
+      "stored_translation": "植物杀手之印",
+      "category": "印记",
+      "ids": [
+        "8e:0056"
+      ]
+    },
+    {
+      "source": "８方向の印",
+      "translation": "八方向之印",
+      "stored_translation": "八方向之印",
+      "category": "印记",
+      "ids": [
+        "8e:0057"
+      ]
+    },
+    {
+      "source": "３方向の印",
+      "translation": "三方向之印",
+      "stored_translation": "三方向之印",
+      "category": "印记",
+      "ids": [
+        "8e:0058"
+      ]
+    },
+    {
+      "source": "貫通の印",
+      "translation": "贯通之印",
+      "stored_translation": "贯通之印",
+      "category": "印记",
+      "ids": [
+        "8e:0059"
+      ]
+    },
+    {
+      "source": "はやぶさの印",
+      "translation": "隼之印",
+      "stored_translation": "隼之印",
+      "category": "印记",
+      "ids": [
+        "8e:0060"
+      ]
+    },
+    {
+      "source": "貫通の金印",
+      "translation": "贯通之金印",
+      "stored_translation": "贯通之金印",
+      "category": "印记",
+      "ids": [
+        "8e:0061"
+      ]
+    },
+    {
+      "source": "炎の金印",
+      "translation": "炎之金印",
+      "stored_translation": "炎之金印",
+      "category": "印记",
+      "ids": [
+        "8e:0062"
+      ]
+    },
+    {
+      "source": "全部殺しの印",
+      "translation": "全灭之印",
+      "stored_translation": "全灭之印",
+      "category": "印记",
+      "ids": [
+        "8e:0063"
+      ]
+    },
+    {
+      "source": "氷の金印",
+      "translation": "冰之金印",
+      "stored_translation": "冰之金印",
+      "category": "印记",
+      "ids": [
+        "8e:0065"
+      ]
+    },
+    {
+      "source": "カンダタ遺跡・昼の間",
+      "translation": "犍陀多遗迹·白昼",
+      "stored_translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "category": "迷宫",
+      "ids": [
+        "8f:0004",
+        "8f:0040",
+        "8f:0059",
+        "8f:0078",
+        "8f:0097"
+      ]
+    },
+    {
+      "source": "カンダタ遺跡・夜の間",
+      "translation": "犍陀多遗迹·黑夜",
+      "stored_translation": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "category": "迷宫",
+      "ids": [
+        "8f:0006",
+        "8f:0051",
+        "8f:0070",
+        "8f:0089",
+        "8f:0108"
+      ]
+    },
+    {
+      "source": "おそろしの大水道",
+      "translation": "恐怖大水道",
+      "stored_translation": "恐怖大水道",
+      "category": "迷宫",
+      "ids": [
+        "8f:0030",
+        "8f:0056",
+        "8f:0075",
+        "8f:0094",
+        "8f:0113"
+      ]
+    },
+    {
+      "source": "回転盤",
+      "translation": "旋转盘",
+      "stored_translation": "旋转盘",
+      "category": "陷阱",
+      "ids": [
+        "f5:0000"
+      ]
+    },
+    {
+      "source": "木の矢のワナ",
+      "translation": "木箭陷阱",
+      "stored_translation": "{{term:internal:木の矢}}陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0001"
+      ]
+    },
+    {
+      "source": "鉄の矢のワナ",
+      "translation": "铁箭陷阱",
+      "stored_translation": "{{term:internal:鉄の矢}}陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0002"
+      ]
+    },
+    {
+      "source": "毒の矢のワナ",
+      "translation": "毒箭陷阱",
+      "stored_translation": "{{term:internal:毒の矢}}陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0003"
+      ]
+    },
+    {
+      "source": "封印のワナ",
+      "translation": "封印陷阱",
+      "stored_translation": "封印陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0004"
+      ]
+    },
+    {
+      "source": "落とし穴のワナ",
+      "translation": "落穴陷阱",
+      "stored_translation": "落穴陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0006"
+      ]
+    },
+    {
+      "source": "ビックリのワナ",
+      "translation": "惊吓陷阱",
+      "stored_translation": "惊吓陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0007"
+      ]
+    },
+    {
+      "source": "サビのワナ",
+      "translation": "生锈陷阱",
+      "stored_translation": "生锈陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0008"
+      ]
+    },
+    {
+      "source": "泥のワナ",
+      "translation": "泥沼陷阱",
+      "stored_translation": "泥沼陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0009"
+      ]
+    },
+    {
+      "source": "ワープのワナ",
+      "translation": "传送陷阱",
+      "stored_translation": "传送陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0010"
+      ]
+    },
+    {
+      "source": "鉄球のワナ",
+      "translation": "铁球陷阱",
+      "stored_translation": "铁球陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0011"
+      ]
+    },
+    {
+      "source": "落石のワナ",
+      "translation": "落石陷阱",
+      "stored_translation": "落石陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0012"
+      ]
+    },
+    {
+      "source": "召喚のワナ",
+      "translation": "召唤陷阱",
+      "stored_translation": "召唤陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0013"
+      ]
+    },
+    {
+      "source": "ゼロ化のワナ",
+      "translation": "归零陷阱",
+      "stored_translation": "归零陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0014"
+      ]
+    },
+    {
+      "source": "睡眠のワナ",
+      "translation": "睡眠陷阱",
+      "stored_translation": "睡眠陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0015"
+      ]
+    },
+    {
+      "source": "バクスイのワナ",
+      "translation": "熟睡陷阱",
+      "stored_translation": "熟睡陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0016"
+      ]
+    },
+    {
+      "source": "地雷",
+      "translation": "地雷",
+      "stored_translation": "地雷",
+      "category": "陷阱",
+      "ids": [
+        "f5:0017"
+      ]
+    },
+    {
+      "source": "どしゃぶりのワナ",
+      "translation": "暴雨陷阱",
+      "stored_translation": "暴雨陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0018"
+      ]
+    },
+    {
+      "source": "モンスター化のワナ",
+      "translation": "怪物化陷阱",
+      "stored_translation": "{{term:internal:モンスター}}化陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0019"
+      ]
+    },
+    {
+      "source": "呪いのワナ",
+      "translation": "诅咒陷阱",
+      "stored_translation": "诅咒陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0020"
+      ]
+    },
+    {
+      "source": "鈍足のワナ",
+      "translation": "减速陷阱",
+      "stored_translation": "减速陷阱",
+      "category": "陷阱",
+      "ids": [
+        "f5:0021"
+      ]
+    },
+    {
+      "source": "大型地雷",
+      "translation": "大型地雷",
+      "stored_translation": "大型地雷",
+      "category": "陷阱",
+      "ids": [
+        "f5:0022"
+      ]
+    },
+    {
+      "source": "トラバサミ",
+      "translation": "捕兽夹",
+      "stored_translation": "捕兽夹",
+      "category": "陷阱",
+      "ids": [
+        "f5:0023"
+      ]
+    }
+  ],
+  "skipped": []
+}

@@ -1,0 +1,5185 @@
+{
+  "method": "仅绑定本批游戏名称表中同记录日文和中文可确定的匹配，展开前后相等。",
+  "entries": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5,
+      "id": "81:0061",
+      "before": "被捕兽夹夹住，无法移动！",
+      "after": "被{{term:internal:トラバサミ}}夹住，无法移动！",
+      "bindings": [
+        {
+          "source": "トラバサミ",
+          "translation": "捕兽夹",
+          "marker": "{{term:internal:トラバサミ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 22,
+      "id": "81:0239",
+      "before": "捕兽夹松开了。",
+      "after": "{{term:internal:トラバサミ}}松开了。",
+      "bindings": [
+        {
+          "source": "トラバサミ",
+          "translation": "捕兽夹",
+          "marker": "{{term:internal:トラバサミ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 28,
+      "id": "81:0275",
+      "before": "踩到了旋转盘！",
+      "after": "踩到了{{term:internal:回転盤}}！",
+      "bindings": [
+        {
+          "source": "回転盤",
+          "translation": "旋转盘",
+          "marker": "{{term:internal:回転盤}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 30,
+      "id": "81:0277",
+      "before": "踩到了传送陷阱！",
+      "after": "踩到了{{term:internal:ワープのワナ}}！",
+      "bindings": [
+        {
+          "source": "ワープのワナ",
+          "translation": "传送陷阱",
+          "marker": "{{term:internal:ワープのワナ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 32,
+      "id": "81:0279",
+      "before": "地雷爆炸了！",
+      "after": "{{term:internal:地雷}}爆炸了！",
+      "bindings": [
+        {
+          "source": "地雷",
+          "translation": "地雷",
+          "marker": "{{term:internal:地雷}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 36,
+      "id": "81:0284",
+      "before": "被捕兽夹夹住了！",
+      "after": "被{{term:internal:トラバサミ}}夹住了！",
+      "bindings": [
+        {
+          "source": "トラバサミ",
+          "translation": "捕兽夹",
+          "marker": "{{term:internal:トラバサミ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1238,
+      "id": "81:0555",
+      "before": "捕兽夹松开了。",
+      "after": "{{term:internal:トラバサミ}}松开了。",
+      "bindings": [
+        {
+          "source": "トラバサミ",
+          "translation": "捕兽夹",
+          "marker": "{{term:internal:トラバサミ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5280,
+      "id": "8c:0477",
+      "before": "　　好想吃霜降肉啊……。",
+      "after": "　　好想吃{{term:internal:しもふりにく}}啊……。",
+      "bindings": [
+        {
+          "source": "しもふりにく",
+          "translation": "霜降肉",
+          "marker": "{{term:internal:しもふりにく}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13316,
+      "id": "8c:3474",
+      "before": "「要是被捕兽夹夹住，",
+      "after": "「要是被{{term:internal:トラバサミ}}夹住，",
+      "bindings": [
+        {
+          "source": "トラバサミ",
+          "translation": "捕兽夹",
+          "marker": "{{term:internal:トラバサミ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13350,
+      "id": "8c:3486",
+      "before": "「要是中了捕兽夹陷阱，",
+      "after": "「要是中了{{term:internal:トラバサミ}}陷阱，",
+      "bindings": [
+        {
+          "source": "トラバサミ",
+          "translation": "捕兽夹",
+          "marker": "{{term:internal:トラバサミ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 187,
+      "id": "f1:0060",
+      "before": "被捕兽夹陷阱夹住",
+      "after": "被{{term:internal:トラバサミ}}陷阱夹住",
+      "bindings": [
+        {
+          "source": "トラバサミ",
+          "translation": "捕兽夹",
+          "marker": "{{term:internal:トラバサミ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 259,
+      "id": "f0:0012",
+      "before": "熏肉",
+      "after": "{{term:internal:くんせいにく}}",
+      "bindings": [
+        {
+          "source": "くんせいにく",
+          "translation": "熏肉",
+          "marker": "{{term:internal:くんせいにく}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 260,
+      "id": "f0:0012",
+      "before": "带骨肉",
+      "after": "{{term:internal:ほねつきにく}}",
+      "bindings": [
+        {
+          "source": "ほねつきにく",
+          "translation": "带骨肉",
+          "marker": "{{term:internal:ほねつきにく}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 261,
+      "id": "f0:0012",
+      "before": "霜降肉",
+      "after": "{{term:internal:しもふりにく}}",
+      "bindings": [
+        {
+          "source": "しもふりにく",
+          "translation": "霜降肉",
+          "marker": "{{term:internal:しもふりにく}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 496,
+      "id": "83:0198",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 499,
+      "id": "83:0199",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 518,
+      "id": "83:0226",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 521,
+      "id": "83:0227",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 528,
+      "id": "83:0234",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 531,
+      "id": "83:0235",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 538,
+      "id": "83:0242",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 541,
+      "id": "83:0243",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2007,
+      "id": "8d:0001",
+      "before": "＜弱化之印＞",
+      "after": "＜{{term:internal:弱化の印}}＞",
+      "bindings": [
+        {
+          "source": "弱化の印",
+          "translation": "弱化之印",
+          "marker": "{{term:internal:弱化の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2011,
+      "id": "8d:0002",
+      "before": "＜封印之印＞",
+      "after": "＜{{term:internal:封印の印}}＞",
+      "bindings": [
+        {
+          "source": "封印の印",
+          "translation": "封印之印",
+          "marker": "{{term:internal:封印の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2015,
+      "id": "8d:0003",
+      "before": "＜一击之印＞",
+      "after": "＜{{term:internal:一撃の印}}＞",
+      "bindings": [
+        {
+          "source": "一撃の印",
+          "translation": "一击之印",
+          "marker": "{{term:internal:一撃の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2018,
+      "id": "8d:0004",
+      "before": "＜睡眠之印＞",
+      "after": "＜{{term:internal:眠りの印}}＞",
+      "bindings": [
+        {
+          "source": "眠りの印",
+          "translation": "睡眠之印",
+          "marker": "{{term:internal:眠りの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2026,
+      "id": "8d:0006",
+      "before": "＜混乱之印＞",
+      "after": "＜{{term:internal:こんらんの印}}＞",
+      "bindings": [
+        {
+          "source": "こんらんの印",
+          "translation": "混乱之印",
+          "marker": "{{term:internal:こんらんの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2030,
+      "id": "8d:0007",
+      "before": "＜恐惧之印＞",
+      "after": "＜{{term:internal:おびえの印}}＞",
+      "bindings": [
+        {
+          "source": "おびえの印",
+          "translation": "恐惧之印",
+          "marker": "{{term:internal:おびえの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2034,
+      "id": "8d:0008",
+      "before": "＜传送之印＞",
+      "after": "＜{{term:internal:ワープの印}}＞",
+      "bindings": [
+        {
+          "source": "ワープの印",
+          "translation": "传送之印",
+          "marker": "{{term:internal:ワープの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2038,
+      "id": "8d:0009",
+      "before": "＜道具掉落之印＞",
+      "after": "＜{{term:internal:アイテム落しの印}}＞",
+      "bindings": [
+        {
+          "source": "アイテム落しの印",
+          "translation": "道具掉落之印",
+          "marker": "{{term:internal:アイテム落しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2042,
+      "id": "8d:0010",
+      "before": "＜金币之印＞",
+      "after": "＜{{term:internal:ゴールドの印}}＞",
+      "bindings": [
+        {
+          "source": "ゴールドの印",
+          "translation": "金币之印",
+          "marker": "{{term:internal:ゴールドの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2046,
+      "id": "8d:0011",
+      "before": "＜盗贼之印＞",
+      "after": "＜{{term:internal:とうぞくの印}}＞",
+      "bindings": [
+        {
+          "source": "とうぞくの印",
+          "translation": "盗贼之印",
+          "marker": "{{term:internal:とうぞくの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2053,
+      "id": "8d:0013",
+      "before": "＜打空之印＞",
+      "after": "＜{{term:internal:からぶりの印}}＞",
+      "bindings": [
+        {
+          "source": "からぶりの印",
+          "translation": "打空之印",
+          "marker": "{{term:internal:からぶりの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2057,
+      "id": "8d:0014",
+      "before": "＜屠龙之印＞",
+      "after": "＜{{term:internal:竜殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "竜殺しの印",
+          "translation": "屠龙之印",
+          "marker": "{{term:internal:竜殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2060,
+      "id": "8d:0015",
+      "before": "＜僵尸杀手之印＞",
+      "after": "＜{{term:internal:ゾンビ殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "ゾンビ殺しの印",
+          "translation": "僵尸杀手之印",
+          "marker": "{{term:internal:ゾンビ殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2063,
+      "id": "8d:0016",
+      "before": "＜恶魔杀手之印＞",
+      "after": "＜{{term:internal:悪魔殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "悪魔殺しの印",
+          "translation": "恶魔杀手之印",
+          "marker": "{{term:internal:悪魔殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2066,
+      "id": "8d:0017",
+      "before": "＜冰之印＞",
+      "after": "＜{{term:internal:氷の印}}＞",
+      "bindings": [
+        {
+          "source": "氷の印",
+          "translation": "冰之印",
+          "marker": "{{term:internal:氷の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2070,
+      "id": "8d:0018",
+      "before": "＜猎兽之印＞",
+      "after": "＜{{term:internal:獣殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "獣殺しの印",
+          "translation": "猎兽之印",
+          "marker": "{{term:internal:獣殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2073,
+      "id": "8d:0019",
+      "before": "＜杀虫之印＞",
+      "after": "＜{{term:internal:虫殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "虫殺しの印",
+          "translation": "杀虫之印",
+          "marker": "{{term:internal:虫殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2076,
+      "id": "8d:0020",
+      "before": "＜炎之印＞",
+      "after": "＜{{term:internal:炎の印}}＞",
+      "bindings": [
+        {
+          "source": "炎の印",
+          "translation": "炎之印",
+          "marker": "{{term:internal:炎の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2080,
+      "id": "8d:0021",
+      "before": "＜猎鸟之印＞",
+      "after": "＜{{term:internal:鳥殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "鳥殺しの印",
+          "translation": "猎鸟之印",
+          "marker": "{{term:internal:鳥殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2083,
+      "id": "8d:0022",
+      "before": "＜金属杀手之印＞",
+      "after": "＜{{term:internal:メタル殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "メタル殺しの印",
+          "translation": "金属杀手之印",
+          "marker": "{{term:internal:メタル殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2086,
+      "id": "8d:0023",
+      "before": "＜雷电之印＞",
+      "after": "＜{{term:internal:いかずちの印}}＞",
+      "bindings": [
+        {
+          "source": "いかずちの印",
+          "translation": "雷电之印",
+          "marker": "{{term:internal:いかずちの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2092,
+      "id": "8d:0025",
+      "before": "＜物质杀手之印＞",
+      "after": "＜{{term:internal:物質殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "物質殺しの印",
+          "translation": "物质杀手之印",
+          "marker": "{{term:internal:物質殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2095,
+      "id": "8d:0026",
+      "before": "＜半杀之印＞",
+      "after": "＜{{term:internal:半殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "半殺しの印",
+          "translation": "半杀之印",
+          "marker": "{{term:internal:半殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2099,
+      "id": "8d:0027",
+      "before": "＜强化之印＞",
+      "after": "＜{{term:internal:強化の印}}＞",
+      "bindings": [
+        {
+          "source": "強化の印",
+          "translation": "强化之印",
+          "marker": "{{term:internal:強化の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2102,
+      "id": "8d:0028",
+      "before": "＜必中之印＞",
+      "after": "＜{{term:internal:必中の印}}＞",
+      "bindings": [
+        {
+          "source": "必中の印",
+          "translation": "必中之印",
+          "marker": "{{term:internal:必中の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2104,
+      "id": "8d:0029",
+      "before": "＜会心之印＞",
+      "after": "＜{{term:internal:会心の印}}＞",
+      "bindings": [
+        {
+          "source": "会心の印",
+          "translation": "会心之印",
+          "marker": "{{term:internal:会心の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2106,
+      "id": "8d:0030",
+      "before": "＜听天由命之印＞",
+      "after": "＜{{term:internal:いちかばちかの印}}＞",
+      "bindings": [
+        {
+          "source": "いちかばちかの印",
+          "translation": "听天由命之印",
+          "marker": "{{term:internal:いちかばちかの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2109,
+      "id": "8d:0031",
+      "before": "＜防御之印＞",
+      "after": "＜{{term:internal:防御の印}}＞",
+      "bindings": [
+        {
+          "source": "防御の印",
+          "translation": "防御之印",
+          "marker": "{{term:internal:防御の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2111,
+      "id": "8d:0032",
+      "before": "＜挖墙之印＞",
+      "after": "＜{{term:internal:かべほりの印}}＞",
+      "bindings": [
+        {
+          "source": "かべほりの印",
+          "translation": "挖墙之印",
+          "marker": "{{term:internal:かべほりの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2114,
+      "id": "8d:0033",
+      "before": "＜破坏之印＞",
+      "after": "＜{{term:internal:はかいの印}}＞",
+      "bindings": [
+        {
+          "source": "はかいの印",
+          "translation": "破坏之印",
+          "marker": "{{term:internal:はかいの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2117,
+      "id": "8d:0034",
+      "before": "＜陷阱之印＞",
+      "after": "＜{{term:internal:ワナの印}}＞",
+      "bindings": [
+        {
+          "source": "ワナの印",
+          "translation": "陷阱之印",
+          "marker": "{{term:internal:ワナの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2121,
+      "id": "8d:0035",
+      "before": "＜防锈之印＞",
+      "after": "＜{{term:internal:サビずの印}}＞",
+      "bindings": [
+        {
+          "source": "サビずの印",
+          "translation": "防锈之印",
+          "marker": "{{term:internal:サビずの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2124,
+      "id": "8d:0036",
+      "before": "＜净化之印＞",
+      "after": "＜{{term:internal:浄化の印}}＞",
+      "bindings": [
+        {
+          "source": "浄化の印",
+          "translation": "净化之印",
+          "marker": "{{term:internal:浄化の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2127,
+      "id": "8d:0037",
+      "before": "＜金属杀手之金印＞",
+      "after": "＜{{term:internal:メタル殺しの金印}}＞",
+      "bindings": [
+        {
+          "source": "メタル殺しの金印",
+          "translation": "金属杀手之金印",
+          "marker": "{{term:internal:メタル殺しの金印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2130,
+      "id": "8d:0038",
+      "before": "＜挖墙之金印＞",
+      "after": "＜{{term:internal:かべほりの金印}}＞",
+      "bindings": [
+        {
+          "source": "かべほりの金印",
+          "translation": "挖墙之金印",
+          "marker": "{{term:internal:かべほりの金印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2134,
+      "id": "8d:0039",
+      "before": "＜反击之印＞",
+      "after": "＜{{term:internal:カウンターの印}}＞",
+      "bindings": [
+        {
+          "source": "カウンターの印",
+          "translation": "反击之印",
+          "marker": "{{term:internal:カウンターの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2138,
+      "id": "8d:0040",
+      "before": "＜睡眠之印＞",
+      "after": "＜{{term:internal:眠りの印}}＞",
+      "bindings": [
+        {
+          "source": "眠りの印",
+          "translation": "睡眠之印",
+          "marker": "{{term:internal:眠りの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2144,
+      "id": "8d:0042",
+      "before": "＜混乱之印＞",
+      "after": "＜{{term:internal:こんらんの印}}＞",
+      "bindings": [
+        {
+          "source": "こんらんの印",
+          "translation": "混乱之印",
+          "marker": "{{term:internal:こんらんの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2147,
+      "id": "8d:0043",
+      "before": "＜恐惧之印＞",
+      "after": "＜{{term:internal:おびえの印}}＞",
+      "bindings": [
+        {
+          "source": "おびえの印",
+          "translation": "恐惧之印",
+          "marker": "{{term:internal:おびえの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2150,
+      "id": "8d:0044",
+      "before": "＜铁化之印＞",
+      "after": "＜{{term:internal:鉄化の印}}＞",
+      "bindings": [
+        {
+          "source": "鉄化の印",
+          "translation": "铁化之印",
+          "marker": "{{term:internal:鉄化の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2153,
+      "id": "8d:0045",
+      "before": "＜传送之印＞",
+      "after": "＜{{term:internal:ワープの印}}＞",
+      "bindings": [
+        {
+          "source": "ワープの印",
+          "translation": "传送之印",
+          "marker": "{{term:internal:ワープの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2156,
+      "id": "8d:0046",
+      "before": "＜恢复之印＞",
+      "after": "＜{{term:internal:回復の印}}＞",
+      "bindings": [
+        {
+          "source": "回復の印",
+          "translation": "恢复之印",
+          "marker": "{{term:internal:回復の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2159,
+      "id": "8d:0047",
+      "before": "＜饱腹之印＞",
+      "after": "＜{{term:internal:腹だまりの印}}＞",
+      "bindings": [
+        {
+          "source": "腹だまりの印",
+          "translation": "饱腹之印",
+          "marker": "{{term:internal:腹だまりの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2162,
+      "id": "8d:0048",
+      "before": "＜幸福之印＞",
+      "after": "＜{{term:internal:幸せの印}}＞",
+      "bindings": [
+        {
+          "source": "幸せの印",
+          "translation": "幸福之印",
+          "marker": "{{term:internal:幸せの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2165,
+      "id": "8d:0049",
+      "before": "＜炎之印＞",
+      "after": "＜{{term:internal:炎の印}}＞",
+      "bindings": [
+        {
+          "source": "炎の印",
+          "translation": "炎之印",
+          "marker": "{{term:internal:炎の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2168,
+      "id": "8d:0050",
+      "before": "＜结界之印＞",
+      "after": "＜{{term:internal:結界の印}}＞",
+      "bindings": [
+        {
+          "source": "結界の印",
+          "translation": "结界之印",
+          "marker": "{{term:internal:結界の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2171,
+      "id": "8d:0051",
+      "before": "＜盗贼之印＞",
+      "after": "＜{{term:internal:とうぞくの印}}＞",
+      "bindings": [
+        {
+          "source": "とうぞくの印",
+          "translation": "盗贼之印",
+          "marker": "{{term:internal:とうぞくの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2175,
+      "id": "8d:0052",
+      "before": "＜防毒之印＞",
+      "after": "＜{{term:internal:毒よけの印}}＞",
+      "bindings": [
+        {
+          "source": "毒よけの印",
+          "translation": "防毒之印",
+          "marker": "{{term:internal:毒よけの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2177,
+      "id": "8d:0053",
+      "before": "＜福巴哈之印＞",
+      "after": "＜{{term:internal:フバーハの印}}＞",
+      "bindings": [
+        {
+          "source": "フバーハの印",
+          "translation": "福巴哈之印",
+          "marker": "{{term:internal:フバーハの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2180,
+      "id": "8d:0054",
+      "before": "＜美味之印＞",
+      "after": "＜{{term:internal:旨い印}}＞",
+      "bindings": [
+        {
+          "source": "旨い印",
+          "translation": "美味之印",
+          "marker": "{{term:internal:旨い印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2185,
+      "id": "8d:0055",
+      "before": "＜结界之金印＞",
+      "after": "＜{{term:internal:結界の金印}}＞",
+      "bindings": [
+        {
+          "source": "結界の金印",
+          "translation": "结界之金印",
+          "marker": "{{term:internal:結界の金印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2187,
+      "id": "8d:0056",
+      "before": "＜植物杀手之印＞",
+      "after": "＜{{term:internal:植物殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "植物殺しの印",
+          "translation": "植物杀手之印",
+          "marker": "{{term:internal:植物殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2190,
+      "id": "8d:0057",
+      "before": "＜八方向之印＞",
+      "after": "＜{{term:internal:８方向の印}}＞",
+      "bindings": [
+        {
+          "source": "８方向の印",
+          "translation": "八方向之印",
+          "marker": "{{term:internal:８方向の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2194,
+      "id": "8d:0058",
+      "before": "＜三方向之印＞",
+      "after": "＜{{term:internal:３方向の印}}＞",
+      "bindings": [
+        {
+          "source": "３方向の印",
+          "translation": "三方向之印",
+          "marker": "{{term:internal:３方向の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2198,
+      "id": "8d:0059",
+      "before": "＜贯通之印＞",
+      "after": "＜{{term:internal:貫通の印}}＞",
+      "bindings": [
+        {
+          "source": "貫通の印",
+          "translation": "贯通之印",
+          "marker": "{{term:internal:貫通の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2202,
+      "id": "8d:0060",
+      "before": "＜隼之印＞",
+      "after": "＜{{term:internal:はやぶさの印}}＞",
+      "bindings": [
+        {
+          "source": "はやぶさの印",
+          "translation": "隼之印",
+          "marker": "{{term:internal:はやぶさの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2207,
+      "id": "8d:0061",
+      "before": "＜贯通之金印＞",
+      "after": "＜{{term:internal:貫通の金印}}＞",
+      "bindings": [
+        {
+          "source": "貫通の金印",
+          "translation": "贯通之金印",
+          "marker": "{{term:internal:貫通の金印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2211,
+      "id": "8d:0062",
+      "before": "＜炎之金印＞",
+      "after": "＜{{term:internal:炎の金印}}＞",
+      "bindings": [
+        {
+          "source": "炎の金印",
+          "translation": "炎之金印",
+          "marker": "{{term:internal:炎の金印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2214,
+      "id": "8d:0063",
+      "before": "＜全灭之印＞",
+      "after": "＜{{term:internal:全部殺しの印}}＞",
+      "bindings": [
+        {
+          "source": "全部殺しの印",
+          "translation": "全灭之印",
+          "marker": "{{term:internal:全部殺しの印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2218,
+      "id": "8d:0064",
+      "before": "＜冰之印＞",
+      "after": "＜{{term:internal:氷の印}}＞",
+      "bindings": [
+        {
+          "source": "氷の印",
+          "translation": "冰之印",
+          "marker": "{{term:internal:氷の印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2221,
+      "id": "8d:0065",
+      "before": "＜冰之金印＞",
+      "after": "＜{{term:internal:氷の金印}}＞",
+      "bindings": [
+        {
+          "source": "氷の金印",
+          "translation": "冰之金印",
+          "marker": "{{term:internal:氷の金印}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3446,
+      "id": "e9:0014",
+      "before": "捕兽夹",
+      "after": "{{term:internal:トラバサミ}}",
+      "bindings": [
+        {
+          "source": "トラバサミ",
+          "translation": "捕兽夹",
+          "marker": "{{term:internal:トラバサミ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 512,
+      "id": "83:0206",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 515,
+      "id": "83:0207",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 534,
+      "id": "83:0234",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 537,
+      "id": "83:0235",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 544,
+      "id": "83:0242",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 547,
+      "id": "83:0243",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 554,
+      "id": "83:0250",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 557,
+      "id": "83:0251",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 511,
+      "id": "83:1849",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 514,
+      "id": "83:1850",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 533,
+      "id": "83:1877",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 536,
+      "id": "83:1878",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 543,
+      "id": "83:1885",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 546,
+      "id": "83:1886",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 553,
+      "id": "83:1893",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 557,
+      "id": "83:1894",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 346,
+      "id": "83:0131",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 349,
+      "id": "83:0132",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 368,
+      "id": "83:0159",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 371,
+      "id": "83:0160",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 378,
+      "id": "83:0167",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 381,
+      "id": "83:0168",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 388,
+      "id": "83:0175",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 391,
+      "id": "83:0176",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 346,
+      "id": "83:0432",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 349,
+      "id": "83:0433",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 368,
+      "id": "83:0460",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 371,
+      "id": "83:0461",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 378,
+      "id": "83:0468",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 381,
+      "id": "83:0469",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 388,
+      "id": "83:0476",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 391,
+      "id": "83:0477",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 353,
+      "id": "83:0353",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 356,
+      "id": "83:0354",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 375,
+      "id": "83:0381",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 378,
+      "id": "83:0382",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 385,
+      "id": "83:0389",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 388,
+      "id": "83:0390",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 395,
+      "id": "83:0397",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 398,
+      "id": "83:0398",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 724,
+      "id": "83:0580",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 727,
+      "id": "83:0581",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 746,
+      "id": "83:0608",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 749,
+      "id": "83:0609",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 756,
+      "id": "83:0616",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 759,
+      "id": "83:0617",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 766,
+      "id": "83:0624",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 769,
+      "id": "83:0625",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 346,
+      "id": "83:0332",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 349,
+      "id": "83:0333",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 368,
+      "id": "83:0360",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 371,
+      "id": "83:0361",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 378,
+      "id": "83:0368",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 381,
+      "id": "83:0369",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 388,
+      "id": "83:0376",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 391,
+      "id": "83:0377",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 375,
+      "id": "83:0441",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 378,
+      "id": "83:0442",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 397,
+      "id": "83:0469",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 400,
+      "id": "83:0470",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 407,
+      "id": "83:0477",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 410,
+      "id": "83:0478",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 417,
+      "id": "83:0485",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 420,
+      "id": "83:0486",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 1148,
+      "id": "83:0308",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 347,
+      "id": "83:0402",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 350,
+      "id": "83:0403",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 369,
+      "id": "83:0430",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 372,
+      "id": "83:0431",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 379,
+      "id": "83:0438",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 382,
+      "id": "83:0439",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 389,
+      "id": "83:0446",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 392,
+      "id": "83:0447",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 518,
+      "id": "83:0257",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 664,
+      "id": "83:0120",
+      "before": "物质之心",
+      "after": "{{term:internal:物質のこころ}}",
+      "bindings": [
+        {
+          "source": "物質のこころ",
+          "translation": "物质之心",
+          "marker": "{{term:internal:物質のこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 396,
+      "id": "83:0246",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 399,
+      "id": "83:0247",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 418,
+      "id": "83:0274",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 421,
+      "id": "83:0275",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 428,
+      "id": "83:0282",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 431,
+      "id": "83:0283",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 438,
+      "id": "83:0290",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 441,
+      "id": "83:0291",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 744,
+      "id": "83:0626",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 747,
+      "id": "83:0627",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 766,
+      "id": "83:0654",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 769,
+      "id": "83:0655",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 776,
+      "id": "83:0662",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 779,
+      "id": "83:0663",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 786,
+      "id": "83:0670",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 789,
+      "id": "83:0671",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 991,
+      "id": "83:0486",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 346,
+      "id": "83:0252",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 349,
+      "id": "83:0253",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 368,
+      "id": "83:0280",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 371,
+      "id": "83:0281",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 378,
+      "id": "83:0288",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 381,
+      "id": "83:0289",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 388,
+      "id": "83:0296",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 391,
+      "id": "83:0297",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 346,
+      "id": "83:0130",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 349,
+      "id": "83:0131",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 368,
+      "id": "83:0158",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 371,
+      "id": "83:0159",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 378,
+      "id": "83:0166",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 381,
+      "id": "83:0167",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 388,
+      "id": "83:0174",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 391,
+      "id": "83:0175",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 396,
+      "id": "83:0231",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 399,
+      "id": "83:0232",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 418,
+      "id": "83:0259",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 421,
+      "id": "83:0260",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 428,
+      "id": "83:0267",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 431,
+      "id": "83:0268",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 438,
+      "id": "83:0275",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 441,
+      "id": "83:0276",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 346,
+      "id": "83:0434",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 349,
+      "id": "83:0435",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 368,
+      "id": "83:0462",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 371,
+      "id": "83:0463",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 378,
+      "id": "83:0470",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 381,
+      "id": "83:0471",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 388,
+      "id": "83:0478",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 391,
+      "id": "83:0479",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 629,
+      "id": "83:0116",
+      "before": "恶魔之心",
+      "after": "{{term:internal:悪魔のこころ}}",
+      "bindings": [
+        {
+          "source": "悪魔のこころ",
+          "translation": "恶魔之心",
+          "marker": "{{term:internal:悪魔のこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 635,
+      "id": "83:0118",
+      "before": "恶魔之心",
+      "after": "{{term:internal:悪魔のこころ}}",
+      "bindings": [
+        {
+          "source": "悪魔のこころ",
+          "translation": "恶魔之心",
+          "marker": "{{term:internal:悪魔のこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 346,
+      "id": "83:0134",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 349,
+      "id": "83:0135",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 368,
+      "id": "83:0162",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 371,
+      "id": "83:0163",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 378,
+      "id": "83:0170",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 381,
+      "id": "83:0171",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 388,
+      "id": "83:0178",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 391,
+      "id": "83:0179",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 474,
+      "id": "83:1034",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 477,
+      "id": "83:1035",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 496,
+      "id": "83:1062",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 499,
+      "id": "83:1063",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 506,
+      "id": "83:1070",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 509,
+      "id": "83:1071",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 516,
+      "id": "83:1078",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 519,
+      "id": "83:1079",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 474,
+      "id": "83:0809",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 477,
+      "id": "83:0810",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 496,
+      "id": "83:0837",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 499,
+      "id": "83:0838",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 506,
+      "id": "83:0845",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 509,
+      "id": "83:0846",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 516,
+      "id": "83:0853",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 519,
+      "id": "83:0854",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 474,
+      "id": "83:0813",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 477,
+      "id": "83:0814",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 496,
+      "id": "83:0841",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 499,
+      "id": "83:0842",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 506,
+      "id": "83:0849",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 509,
+      "id": "83:0850",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 516,
+      "id": "83:0857",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 519,
+      "id": "83:0858",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 474,
+      "id": "83:0814",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 477,
+      "id": "83:0815",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 496,
+      "id": "83:0842",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 499,
+      "id": "83:0843",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 506,
+      "id": "83:0850",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 509,
+      "id": "83:0851",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 516,
+      "id": "83:0858",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 519,
+      "id": "83:0859",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 475,
+      "id": "83:0825",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 478,
+      "id": "83:0826",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 497,
+      "id": "83:0853",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 500,
+      "id": "83:0854",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 507,
+      "id": "83:0861",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 510,
+      "id": "83:0862",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 517,
+      "id": "83:0869",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 520,
+      "id": "83:0870",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 474,
+      "id": "83:0809",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 477,
+      "id": "83:0810",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 496,
+      "id": "83:0837",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 499,
+      "id": "83:0838",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 506,
+      "id": "83:0845",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 509,
+      "id": "83:0846",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 516,
+      "id": "83:0853",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 519,
+      "id": "83:0854",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 474,
+      "id": "83:0803",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 477,
+      "id": "83:0804",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 496,
+      "id": "83:0831",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 499,
+      "id": "83:0832",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 506,
+      "id": "83:0839",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 509,
+      "id": "83:0840",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 516,
+      "id": "83:0847",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 519,
+      "id": "83:0848",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 474,
+      "id": "83:0811",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 477,
+      "id": "83:0812",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 496,
+      "id": "83:0839",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 499,
+      "id": "83:0840",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 506,
+      "id": "83:0847",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 509,
+      "id": "83:0848",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 516,
+      "id": "83:0855",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 519,
+      "id": "83:0856",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 474,
+      "id": "83:0812",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 477,
+      "id": "83:0813",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 496,
+      "id": "83:0840",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 499,
+      "id": "83:0841",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 506,
+      "id": "83:0848",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 509,
+      "id": "83:0849",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 516,
+      "id": "83:0856",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 519,
+      "id": "83:0857",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 474,
+      "id": "83:0820",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 477,
+      "id": "83:0821",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 496,
+      "id": "83:0848",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 499,
+      "id": "83:0849",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 506,
+      "id": "83:0856",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 509,
+      "id": "83:0857",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 516,
+      "id": "83:0864",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 519,
+      "id": "83:0865",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 474,
+      "id": "83:0812",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 477,
+      "id": "83:0813",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 496,
+      "id": "83:0840",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 499,
+      "id": "83:0841",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 506,
+      "id": "83:0848",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 509,
+      "id": "83:0849",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 516,
+      "id": "83:0856",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 519,
+      "id": "83:0857",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 475,
+      "id": "83:0828",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 478,
+      "id": "83:0829",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 497,
+      "id": "83:0856",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 500,
+      "id": "83:0857",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 507,
+      "id": "83:0864",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 510,
+      "id": "83:0865",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 517,
+      "id": "83:0872",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 520,
+      "id": "83:0873",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 474,
+      "id": "83:0923",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 477,
+      "id": "83:0924",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 496,
+      "id": "83:0951",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 499,
+      "id": "83:0952",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 506,
+      "id": "83:0959",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 509,
+      "id": "83:0960",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 516,
+      "id": "83:0967",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 519,
+      "id": "83:0968",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 474,
+      "id": "83:0814",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 477,
+      "id": "83:0815",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 496,
+      "id": "83:0842",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 499,
+      "id": "83:0843",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 506,
+      "id": "83:0850",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 509,
+      "id": "83:0851",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 516,
+      "id": "83:0858",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 519,
+      "id": "83:0859",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 474,
+      "id": "83:0810",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 477,
+      "id": "83:0811",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 496,
+      "id": "83:0838",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 499,
+      "id": "83:0839",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 506,
+      "id": "83:0846",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 509,
+      "id": "83:0847",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 516,
+      "id": "83:0854",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 519,
+      "id": "83:0855",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 474,
+      "id": "83:0816",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 477,
+      "id": "83:0817",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 496,
+      "id": "83:0844",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 499,
+      "id": "83:0845",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 506,
+      "id": "83:0852",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 509,
+      "id": "83:0853",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 516,
+      "id": "83:0860",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 519,
+      "id": "83:0861",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 474,
+      "id": "83:0802",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 477,
+      "id": "83:0803",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 496,
+      "id": "83:0830",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 499,
+      "id": "83:0831",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 506,
+      "id": "83:0838",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 509,
+      "id": "83:0839",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 516,
+      "id": "83:0846",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 519,
+      "id": "83:0847",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 474,
+      "id": "83:0801",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 477,
+      "id": "83:0802",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 496,
+      "id": "83:0829",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 499,
+      "id": "83:0830",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 506,
+      "id": "83:0837",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 509,
+      "id": "83:0838",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 516,
+      "id": "83:0845",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 519,
+      "id": "83:0846",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 474,
+      "id": "83:0794",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 477,
+      "id": "83:0795",
+      "before": "蓝日记钥匙",
+      "after": "{{term:internal:青い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "青い日記のカギ",
+          "translation": "蓝日记钥匙",
+          "marker": "{{term:internal:青い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 496,
+      "id": "83:0822",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 499,
+      "id": "83:0823",
+      "before": "黄日记钥匙",
+      "after": "{{term:internal:黄色い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "黄色い日記のカギ",
+          "translation": "黄日记钥匙",
+          "marker": "{{term:internal:黄色い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 506,
+      "id": "83:0830",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 509,
+      "id": "83:0831",
+      "before": "红日记钥匙",
+      "after": "{{term:internal:赤い日記のカギ}}",
+      "bindings": [
+        {
+          "source": "赤い日記のカギ",
+          "translation": "红日记钥匙",
+          "marker": "{{term:internal:赤い日記のカギ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 516,
+      "id": "83:0838",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 519,
+      "id": "83:0839",
+      "before": "猫之心",
+      "after": "{{term:internal:ネコのこころ}}",
+      "bindings": [
+        {
+          "source": "ネコのこころ",
+          "translation": "猫之心",
+          "marker": "{{term:internal:ネコのこころ}}"
+        }
+      ]
+    }
+  ]
+}

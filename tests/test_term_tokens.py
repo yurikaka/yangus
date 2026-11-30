@@ -93,6 +93,13 @@ class TermTokenTests(unittest.TestCase):
   registry['internal']['メラ']=['新火球']
   self.assertEqual(term_tokens.expand('{{term:internal:メラの杖}}',registry),'新火球之杖')
   self.assertEqual(term_tokens.expand('{{term:internal:メラミ}}',registry),'美拉米')
+ def test_system_name_can_follow_or_override_its_component(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:カンダタのマスク}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'犍陀多的面具')
+  registry['atlas']['カンダタ']=['新名字']
+  self.assertEqual(term_tokens.expand(marker,registry),'新名字的面具')
+  registry['internal']['カンダタのマスク']=['特殊面具']
+  self.assertEqual(term_tokens.expand(marker,registry),'特殊面具')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'
