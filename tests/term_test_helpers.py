@@ -97,11 +97,21 @@ TENSION_STATES=json.loads((ROOT/'reports/斗志状态完整术语绑定.json').r
 TENSION_STATES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in TENSION_STATES}
 GAME_STATES=json.loads((ROOT/'reports/游戏状态完整名称术语绑定.json').read_text(encoding='utf-8'))['changes']
 GAME_STATES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in GAME_STATES}
+STATUS_FORMS=json.loads((ROOT/'reports/状态译法及异体术语绑定.json').read_text(encoding='utf-8'))['changes']
+STATUS_FORMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in STATUS_FORMS}
+GREAT_CONFUSION=json.loads((ROOT/'reports/大混乱状态简称术语绑定.json').read_text(encoding='utf-8'))['changes']
+GREAT_CONFUSION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in GREAT_CONFUSION}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in GREAT_CONFUSION_BEFORE:
+  before,after=GREAT_CONFUSION_BEFORE[key]
+  if value==after:value=before
+ if key in STATUS_FORMS_BEFORE:
+  before,after=STATUS_FORMS_BEFORE[key]
+  if value==after:value=before
  if key in GAME_STATES_BEFORE:
   before,after=GAME_STATES_BEFORE[key]
   if value==after:value=before

@@ -4,8 +4,8 @@
   "input_sha256": {
     "translation/opening_events_draft.json": "f0b8f4d3cbe52d646711a5f3eeee36e802c4793bbb977b34590272387dc02129",
     "translation/menu_settings_draft.json": "c0de547f7d43e34364a9600d2c03aba28aee2915d494703560a13b4897cd126e",
-    "translation/part21_full_draft.json": "40b9d1de643ebe74ce113ef9a11d1417d9694fdc4fe0085dddcc04d3acb130a1",
-    "translation/battle_messages_draft.json": "0268240da7affb2928fab37252478e6486f9bb620ca941db947a5c1c59f4f167",
+    "translation/part21_full_draft.json": "66db6f6be22e7db2f4cb04a43cf71f6bf963199c8116ab592aaee4824f8a16b4",
+    "translation/battle_messages_draft.json": "1bbc3a51da127049215ae1facd7b9f02710f04f97c75c33d3a38375b57fb9c70",
     "translation/shared_scenes/slot-4742.json": "f246d62feed3612ed8eb751d9281ac9112529da184a9f7874946c179c4f31c61",
     "translation/shared_scenes/slot-4743.json": "08d7c6206dd5e7a1af228adc7dbeff37d835ace0ead171501fd74790276762e6",
     "translation/shared_scenes/slot-4744.json": "20cb3a522aab9fea9d9085b17b06b8b9e1582da5975f8fcafa6e7229afd6c08d",
@@ -74,7 +74,7 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "180362e8553f9974139c66c0382f52a3bc2d9f08cd6aa588921f8cc44f058102"
+    "translation/glossary_internal.json": "22b59a8a32acb069a9e69a9b651e3a31f1f8b8f2581ba6333bd3d7109de5c11e"
   },
   "count": 9,
   "candidates": [
@@ -86,7 +86,7 @@
       "domain": "internal",
       "variant": 0,
       "source": "くさりきって　べちょべちょにぬれたパン。食べるとちょっとだけおなかがふくれるがかなりの間「毒状態」になってしまうぞ。",
-      "literal": "彻底腐烂、湿得黏糊糊的面包。吃了以后只能稍微填饱肚子，还会长时间陷入「中毒状态」。",
+      "literal": "彻底腐烂、湿得黏糊糊的面包。吃了以后只能稍微填饱肚子，还会长时间陷入「」。",
       "entries": [
         183,
         184,
@@ -116,7 +116,7 @@
       "domain": "internal",
       "variant": 0,
       "source": "部屋内の敵を魔力のこもった瞳でにらみつけて一時的に混乱状態にする。",
-      "literal": "用充满魔力的眼瞳瞪视房间内的敌人，使其暂时陷入混乱。",
+      "literal": "用充满魔力的眼瞳瞪视房间内的敌人，使其暂时陷入。",
       "entries": [
         4375,
         4376,

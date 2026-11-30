@@ -339,7 +339,7 @@ class TermTokenTests(unittest.TestCase):
  def test_game_state_names_propagate_and_preserve_compounds(self):
   registry=term_tokens.load_registry()
   registry['internal']['混乱状態']=['新混乱']
-  self.assertEqual(term_tokens.expand('{{term:internal:大混乱状態}}',registry),'大新混乱')
+  self.assertEqual(term_tokens.expand('{{term:internal:大混乱状態|0}}',registry),'大新混乱')
   registry['internal']['レミーラ']=['新咒文']
   self.assertEqual(term_tokens.expand('{{term:internal:レミーラの巻物}}',registry),'新咒文卷轴')
   self.assertEqual(term_tokens.expand('{{term:internal:レミーラ状態}}',registry),'新咒文状态')
@@ -352,6 +352,25 @@ class TermTokenTests(unittest.TestCase):
    key=change['source_term'];previous=registry['internal'][key];registry['internal'][key]=['新状态名称']
    self.assertIn('新状态名称',term_tokens.expand(files[path][change['entry']]['translation'],registry))
    registry['internal'][key]=previous
+ def test_state_variants_and_split_fragments_follow_updated_glossary(self):
+  registry=term_tokens.load_registry()
+  self.assertEqual(term_tokens.expand('{{term:internal:目つぶし状態}}',registry),'目盲状态')
+  registry['internal']['めつぶし状態']=['新的目盲']
+  self.assertEqual(term_tokens.expand('{{term:internal:目つぶし状態}}',registry),'新的目盲')
+  changes=json.loads((ROOT/'reports/状态译法及异体术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),56)
+  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
+  registry['internal']['防御力ダウン状態'][1]='新防御下降'
+  for first,second in ((4189,4190),(4297,4298)):
+   merged=term_tokens.expand(rows[first]['translation'],registry)+term_tokens.expand(rows[second]['translation'],registry)
+   self.assertIn('新防御下降',merged)
+  registry['internal']['防御力アップ状態'][1]='防升'
+  merged=term_tokens.expand(rows[4292]['translation'],registry)+term_tokens.expand(rows[4293]['translation'],registry)
+  self.assertIn('防升',merged)
+ def test_great_confusion_contextual_short_name_follows_variant(self):
+  registry=term_tokens.load_registry();registry['internal']['大混乱状態'][1]='新简称'
+  row=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))[3727]
+  self.assertIn('新简称的伙伴',term_tokens.expand(row['translation'],registry))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

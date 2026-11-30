@@ -1,13 +1,13 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "180362e8553f9974139c66c0382f52a3bc2d9f08cd6aa588921f8cc44f058102",
+  "internal_sha256": "22b59a8a32acb069a9e69a9b651e3a31f1f8b8f2581ba6333bd3d7109de5c11e",
   "method": "从Git读取转换前每一份结构化消息及登记字幕；将当前输入按术语库展开后比较完整JSON数据。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
     "files": 69,
     "rows": 87883,
-    "tagged_rows": 33421,
+    "tagged_rows": 33453,
     "mismatched_files": 0
   },
   "files": [
@@ -30,15 +30,15 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "40b9d1de643ebe74ce113ef9a11d1417d9694fdc4fe0085dddcc04d3acb130a1",
+      "tagged_sha256": "66db6f6be22e7db2f4cb04a43cf71f6bf963199c8116ab592aaee4824f8a16b4",
       "rows": 4885,
       "expanded_equals_baseline": true,
-      "tagged_rows": 2193
+      "tagged_rows": 2225
     },
     {
       "path": "translation/battle_messages_draft.json",
       "baseline_sha256": "ae71e05da288e5237695e3f980681a9ac9dece5cffd70a9a189d60902c9b5dc1",
-      "tagged_sha256": "0268240da7affb2928fab37252478e6486f9bb620ca941db947a5c1c59f4f167",
+      "tagged_sha256": "1bbc3a51da127049215ae1facd7b9f02710f04f97c75c33d3a38375b57fb9c70",
       "rows": 14889,
       "expanded_equals_baseline": true,
       "tagged_rows": 2384

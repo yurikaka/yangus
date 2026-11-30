@@ -3045,12 +3045,13 @@
     {
       "source": "大混乱状態",
       "translations": [
-        "大{{term:internal:混乱状態}}"
+        "大{{term:internal:混乱状態|0}}",
+        "混乱"
       ],
       "category": "伙伴状态",
       "status": "项目暂定",
       "basis": "4787:eb:0020、0022；壶外伙伴及疲劳说明。",
-      "notes": "项目当前结构化译文采用此称呼，不宣称官方；文本与控制符可能跨片段，不能仅凭单片段是否含术语判定。"
+      "notes": "项目当前结构化译文采用此称呼，不宣称官方；文本与控制符可能跨片段，不能仅凭单片段是否含术语判定。 第二变体仅用于原文大混乱而中文在伙伴描述中省略“大”和“状态”的现有语境。"
     },
     {
       "source": "リセット",
@@ -13912,32 +13913,35 @@
     {
       "source": "封印状態",
       "translations": [
-        "封印状态"
+        "封印状态",
+        "封印"
       ],
       "category": "战斗状态",
       "status": "游戏现用译名，待语义审查",
       "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
     },
     {
       "source": "混乱状態",
       "translations": [
-        "混乱状态"
+        "混乱状态",
+        "混乱"
       ],
       "category": "战斗状态",
       "status": "游戏现用译名，待语义审查",
       "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
     },
     {
       "source": "睡眠状態",
       "translations": [
-        "睡眠状态"
+        "睡眠状态",
+        "入睡"
       ],
       "category": "战斗状态",
       "status": "游戏现用译名，待语义审查",
       "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
     },
     {
       "source": "おびえ状態",
@@ -14002,12 +14006,13 @@
     {
       "source": "踊り状態",
       "translations": [
-        "跳舞状态"
+        "跳舞状态",
+        "起舞"
       ],
       "category": "战斗状态",
       "status": "游戏现用译名，待语义审查",
       "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
     },
     {
       "source": "ゲキド状態",
@@ -14032,12 +14037,13 @@
     {
       "source": "防御力ダウン状態",
       "translations": [
-        "防御力下降状态"
+        "防御力下降状态",
+        "防御力降低"
       ],
       "category": "战斗状态",
       "status": "游戏现用译名，待语义审查",
       "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
     },
     {
       "source": "しびれず状態",
@@ -14088,6 +14094,68 @@
       "status": "游戏现用译名，待语义审查",
       "basis": "translation/part21_full_draft.json 道具和能力说明",
       "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "毒状態",
+      "translations": [
+        "中毒状态",
+        "中毒"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "状态名和动词化表达；保留既有文字与片段边界。"
+    },
+    {
+      "source": "みかわし状態",
+      "translations": [
+        "闪避状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "能力说明 ef:0063；保留既有文字与片段边界。"
+    },
+    {
+      "source": "目つぶし状態",
+      "translations": [
+        "{{term:internal:めつぶし状態}}"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "目盲状态的日文汉字写法；保留既有文字与片段边界。"
+    },
+    {
+      "source": "防御力アップ状態",
+      "translations": [
+        "防御力上升状态",
+        "防御力提升"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "道具说明与能力说明的不同句式；保留既有文字与片段边界。"
+    },
+    {
+      "source": "攻撃力アップ状態",
+      "translations": [
+        "攻击力提升"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "能力说明 ef:0071；保留既有文字与片段边界。"
+    },
+    {
+      "source": "攻撃力ダウン状態",
+      "translations": [
+        "攻击力降低"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "能力说明 ef:0099；保留既有文字与片段边界。"
     }
   ],
   "reference_policy": {

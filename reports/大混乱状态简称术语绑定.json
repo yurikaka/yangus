@@ -1,0 +1,59 @@
+{
+  "scope": "大混乱状态的完整名称和语境简称，保留现有显示。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3721,
+      "id": "eb:0020",
+      "span": 2,
+      "before": "『{{term:internal:大混乱状態}}』。",
+      "after": "『{{term:internal:大混乱状態|0}}』。",
+      "reason": "增加语境变体后显式选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3722,
+      "id": "eb:0020",
+      "span": 3,
+      "before": "陷入{{term:internal:大混乱状態}}后，",
+      "after": "陷入{{term:internal:大混乱状態|0}}后，",
+      "reason": "增加语境变体后显式选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3725,
+      "id": "eb:0020",
+      "span": 6,
+      "before": "如果在{{term:internal:大混乱状態}}下",
+      "after": "如果在{{term:internal:大混乱状態|0}}下",
+      "reason": "增加语境变体后显式选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3727,
+      "id": "eb:0020",
+      "span": 8,
+      "before": "就会与混乱的伙伴走散。",
+      "after": "就会与{{term:internal:大混乱状態|1}}的伙伴走散。",
+      "reason": "同记录原文大混乱している仲間，现译省略大和状态；与普通混乱状态独立管理。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3745,
+      "id": "eb:0022",
+      "span": 7,
+      "before": "伙伴就会陷入{{term:internal:大混乱状態}}。",
+      "after": "伙伴就会陷入{{term:internal:大混乱状態|0}}。",
+      "reason": "增加语境变体后显式选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 759,
+      "id": "81:0378",
+      "span": 0,
+      "before": "陷入了{{term:internal:大混乱状態}}！",
+      "after": "陷入了{{term:internal:大混乱状態|0}}！",
+      "reason": "增加语境变体后显式选择原有完整状态名称。"
+    }
+  ]
+}

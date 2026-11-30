@@ -1,0 +1,509 @@
+{
+  "scope": "完成前批13条状态动词化候选，并接入中毒、闪避、目盲异体与能力升降状态；保留文本片段控制边界。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 79,
+      "id": "6d:0004",
+      "span": 1,
+      "before": "可使其陷入「{{term:internal:踊り状態}}」，",
+      "after": "可使其陷入「{{term:internal:踊り状態|0}}」，",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 96,
+      "id": "6d:0016",
+      "span": 0,
+      "before": "服用后会暂时陷入「{{term:internal:封印状態}}」，",
+      "after": "服用后会暂时陷入「{{term:internal:封印状態|0}}」，",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 248,
+      "id": "6d:0027",
+      "span": 2,
+      "before": "陷入「{{term:internal:混乱状態}}」。",
+      "after": "陷入「{{term:internal:混乱状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 252,
+      "id": "6d:0031",
+      "span": 2,
+      "before": "陷入「{{term:internal:睡眠状態}}」。",
+      "after": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 283,
+      "id": "6b:0004",
+      "span": 1,
+      "before": "击中{{term:internal:モンスター}}会使其陷入「{{term:internal:混乱状態}}」。",
+      "after": "击中{{term:internal:モンスター}}会使其陷入「{{term:internal:混乱状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 843,
+      "id": "64:0008",
+      "span": 3,
+      "before": "陷入「{{term:internal:防御力ダウン状態}}」。",
+      "after": "陷入「{{term:internal:防御力ダウン状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 849,
+      "id": "64:0010",
+      "span": 3,
+      "before": "陷入「{{term:internal:混乱状態}}」。",
+      "after": "陷入「{{term:internal:混乱状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 917,
+      "id": "64:0035",
+      "span": 1,
+      "before": "有时会让{{term:internal:モンスター}}陷入「{{term:internal:封印状態}}」，",
+      "after": "有时会让{{term:internal:モンスター}}陷入「{{term:internal:封印状態|0}}」，",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 941,
+      "id": "64:0042",
+      "span": 3,
+      "before": "陷入「{{term:internal:睡眠状態}}」。",
+      "after": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1334,
+      "id": "6e:0025",
+      "span": 1,
+      "before": "让房间内的{{term:internal:モンスター}}陷入「{{term:internal:混乱状態}}」，",
+      "after": "让房间内的{{term:internal:モンスター}}陷入「{{term:internal:混乱状態|0}}」，",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1400,
+      "id": "6f:0023",
+      "span": 0,
+      "before": "让{{term:internal:モンスター}}陷入「{{term:internal:睡眠状態}}」，",
+      "after": "让{{term:internal:モンスター}}陷入「{{term:internal:睡眠状態|0}}」，",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1412,
+      "id": "6f:0031",
+      "span": 0,
+      "before": "对目标挥杖后，目标进入「{{term:internal:封印状態}}」，",
+      "after": "对目标挥杖后，目标进入「{{term:internal:封印状態|0}}」，",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1429,
+      "id": "6f:0039",
+      "span": 1,
+      "before": "目标暂时陷入「{{term:internal:混乱状態}}」。",
+      "after": "目标暂时陷入「{{term:internal:混乱状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1437,
+      "id": "6f:0045",
+      "span": 1,
+      "before": "陷入「{{term:internal:睡眠状態}}」。",
+      "after": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1439,
+      "id": "6f:0046",
+      "span": 1,
+      "before": "目标进入「{{term:internal:防御力ダウン状態}}」，",
+      "after": "目标进入「{{term:internal:防御力ダウン状態|0}}」，",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2010,
+      "id": "8d:0001",
+      "span": 3,
+      "before": "陷入「{{term:internal:防御力ダウン状態}}」。",
+      "after": "陷入「{{term:internal:防御力ダウン状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2014,
+      "id": "8d:0002",
+      "span": 3,
+      "before": "陷入「{{term:internal:封印状態}}」。",
+      "after": "陷入「{{term:internal:封印状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2021,
+      "id": "8d:0004",
+      "span": 3,
+      "before": "陷入「{{term:internal:睡眠状態}}」。",
+      "after": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2029,
+      "id": "8d:0006",
+      "span": 3,
+      "before": "陷入「{{term:internal:混乱状態}}」。",
+      "after": "陷入「{{term:internal:混乱状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2140,
+      "id": "8d:0040",
+      "span": 2,
+      "before": "陷入「{{term:internal:睡眠状態}}」。",
+      "after": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2146,
+      "id": "8d:0042",
+      "span": 2,
+      "before": "陷入「{{term:internal:混乱状態}}」。",
+      "after": "陷入「{{term:internal:混乱状態|0}}」。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4463,
+      "id": "ef:0117",
+      "span": 0,
+      "before": "不会陷入{{term:internal:踊り状態}}。",
+      "after": "不会陷入{{term:internal:踊り状態|0}}。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4466,
+      "id": "ef:0118",
+      "span": 0,
+      "before": "不会陷入{{term:internal:封印状態}}。",
+      "after": "不会陷入{{term:internal:封印状態|0}}。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4478,
+      "id": "ef:0122",
+      "span": 0,
+      "before": "不会陷入{{term:internal:睡眠状態}}。",
+      "after": "不会陷入{{term:internal:睡眠状態|0}}。",
+      "reason": "增加语法变体后明确选择原有完整状态名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1322,
+      "id": "6e:0022",
+      "span": 1,
+      "before": "整个房间会暂时受到封印效果。",
+      "after": "整个房间会暂时受到{{term:internal:封印状態|1}}效果。",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4267,
+      "id": "ef:0049",
+      "span": 3,
+      "before": "而被封印。",
+      "after": "而被{{term:internal:封印状態|1}}。",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4396,
+      "id": "ef:0097",
+      "span": 1,
+      "before": "使其被封印。",
+      "after": "使其被{{term:internal:封印状態|1}}。",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4150,
+      "id": "ef:0016",
+      "span": 2,
+      "before": "使其入睡。",
+      "after": "使其{{term:internal:睡眠状態|1}}。",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4361,
+      "id": "ef:0086",
+      "span": 1,
+      "before": "使对方起舞。",
+      "after": "使对方{{term:internal:踊り状態|1}}。",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4379,
+      "id": "ef:0091",
+      "span": 4,
+      "before": "陷入混乱。",
+      "after": "陷入{{term:internal:混乱状態|1}}。",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4386,
+      "id": "ef:0094",
+      "span": 1,
+      "before": "使其暂时陷入混乱。",
+      "after": "使其暂时陷入{{term:internal:混乱状態|1}}。",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4185,
+      "id": "ef:0027",
+      "span": 2,
+      "before": "使对方防御力降低",
+      "after": "使对方{{term:internal:防御力ダウン状態|1}}",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4193,
+      "id": "ef:0029",
+      "span": 2,
+      "before": "使对方防御力降低",
+      "after": "使对方{{term:internal:防御力ダウン状態|1}}",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4295,
+      "id": "ef:0059",
+      "span": 1,
+      "before": "防御力降低。",
+      "after": "{{term:internal:防御力ダウン状態|1}}。",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4393,
+      "id": "ef:0096",
+      "span": 4,
+      "before": "使其防御力降低",
+      "after": "使其{{term:internal:防御力ダウン状態|1}}",
+      "reason": "同记录状态名在中文中以动词或短语表达，保留现用变体。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4189,
+      "id": "ef:0028",
+      "span": 2,
+      "before": "使对方防御力",
+      "after": "使对方{{term:internal:防御力ダウン状態|1#0:3}}",
+      "reason": "完整状态短语跨文本控制边界，保留首段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4190,
+      "id": "ef:0028",
+      "span": 3,
+      "before": "降低。",
+      "after": "{{term:internal:防御力ダウン状態|1#3:}}。",
+      "reason": "完整状态短语跨文本控制边界，保留尾段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4297,
+      "id": "ef:0060",
+      "span": 1,
+      "before": "在短时间内防御力",
+      "after": "在短时间内{{term:internal:防御力ダウン状態|1#0:3}}",
+      "reason": "完整状态短语跨文本控制边界，保留首段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4298,
+      "id": "ef:0060",
+      "span": 2,
+      "before": "降低。",
+      "after": "{{term:internal:防御力ダウン状態|1#3:}}。",
+      "reason": "完整状态短语跨文本控制边界，保留尾段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 107,
+      "id": "6d:0019",
+      "span": 1,
+      "before": "可使其陷入「中毒状态」。",
+      "after": "可使其陷入「{{term:internal:毒状態|0}}」。",
+      "reason": "原文毒状態，保留完整状态译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 156,
+      "id": "68:0007",
+      "span": 1,
+      "before": "命中后使{{term:internal:モンスター}}陷入「中毒状态」。",
+      "after": "命中后使{{term:internal:モンスター}}陷入「{{term:internal:毒状態|0}}」。",
+      "reason": "原文毒状態，保留完整状态译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 181,
+      "id": "6c:0003",
+      "span": 2,
+      "before": "还会短暂陷入「中毒状态」。",
+      "after": "还会短暂陷入「{{term:internal:毒状態|0}}」。",
+      "reason": "原文毒状態，保留完整状态译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 186,
+      "id": "6c:0004",
+      "span": 3,
+      "before": "还会长时间陷入「中毒状态」。",
+      "after": "还会长时间陷入「{{term:internal:毒状態|0}}」。",
+      "reason": "原文毒状態，保留完整状态译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4321,
+      "id": "ef:0069",
+      "span": 0,
+      "before": "治疗伙伴的中毒状态。",
+      "after": "治疗伙伴的{{term:internal:毒状態|0}}。",
+      "reason": "原文毒状態，保留完整状态译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4469,
+      "id": "ef:0119",
+      "span": 0,
+      "before": "不会陷入中毒状态。",
+      "after": "不会陷入{{term:internal:毒状態|0}}。",
+      "reason": "原文毒状態，保留完整状态译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4147,
+      "id": "ef:0015",
+      "span": 2,
+      "before": "使其中毒。",
+      "after": "使其{{term:internal:毒状態|1}}。",
+      "reason": "原文毒状態，保留动词化译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4279,
+      "id": "ef:0053",
+      "span": 2,
+      "before": "使命中的敌人中毒。",
+      "after": "使命中的敌人{{term:internal:毒状態|1}}。",
+      "reason": "原文毒状態，保留动词化译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4369,
+      "id": "ef:0089",
+      "span": 1,
+      "before": "使对方中毒，",
+      "after": "使对方{{term:internal:毒状態|1}}，",
+      "reason": "原文毒状態，保留动词化译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4306,
+      "id": "ef:0063",
+      "span": 0,
+      "before": "进入闪避状态，",
+      "after": "进入{{term:internal:みかわし状態}}，",
+      "reason": "原文みかわし状態明确表示状态名。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4374,
+      "id": "ef:0090",
+      "span": 2,
+      "before": "陷入目盲状态。",
+      "after": "陷入{{term:internal:目つぶし状態}}。",
+      "reason": "目つぶし状態是已登记めつぶし状態的同义汉字写法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1396,
+      "id": "6f:0020",
+      "span": 1,
+      "before": "目标进入「防御力上升状态」，",
+      "after": "目标进入「{{term:internal:防御力アップ状態|0}}」，",
+      "reason": "同记录原文防御力アップ状態，中文跨片段移动，保留状态形式。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4290,
+      "id": "ef:0057",
+      "span": 1,
+      "before": "防御力提升。",
+      "after": "{{term:internal:防御力アップ状態|1}}。",
+      "reason": "原文防御力アップ状態的现有动词化译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4292,
+      "id": "ef:0058",
+      "span": 1,
+      "before": "在短时间内防御力",
+      "after": "在短时间内{{term:internal:防御力アップ状態|1#0:3}}",
+      "reason": "防御力提升跨文本控制边界，保留首段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4293,
+      "id": "ef:0058",
+      "span": 2,
+      "before": "提升。",
+      "after": "{{term:internal:防御力アップ状態|1#3:}}。",
+      "reason": "防御力提升跨文本控制边界，保留尾段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4324,
+      "id": "ef:0071",
+      "span": 1,
+      "before": "攻击力提升。",
+      "after": "{{term:internal:攻撃力アップ状態}}。",
+      "reason": "原文攻撃力アップ状態的现有动词化译法。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4404,
+      "id": "ef:0099",
+      "span": 3,
+      "before": "攻击力降低。",
+      "after": "{{term:internal:攻撃力ダウン状態}}。",
+      "reason": "原文攻撃力ダウン状態的现有动词化译法。"
+    }
+  ]
+}
