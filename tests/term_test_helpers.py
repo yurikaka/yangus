@@ -85,11 +85,16 @@ GIFT_BREEDING=json.loads((ROOT/'reports/完整赠礼配合与重复类别术语�
 GIFT_BREEDING_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in GIFT_BREEDING}
 LOCATION_TERMS=json.loads((ROOT/'reports/遗迹与试炼之门等完整地名绑定.json').read_text(encoding='utf-8'))['changes']
 LOCATION_TERMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in LOCATION_TERMS}
+REGISTRATION_BADGE=json.loads((ROOT/'reports/登记徽章系统术语绑定.json').read_text(encoding='utf-8'))['changes']
+REGISTRATION_BADGE_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in REGISTRATION_BADGE}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in REGISTRATION_BADGE_BEFORE:
+  before,after=REGISTRATION_BADGE_BEFORE[key]
+  if value==after:value=before
  if key in LOCATION_TERMS_BEFORE:
   before,after=LOCATION_TERMS_BEFORE[key]
   if value==after:value=before

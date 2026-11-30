@@ -274,6 +274,16 @@ class TermTokenTests(unittest.TestCase):
   registry=term_tokens.load_registry();registry['internal']['パルミド']=['新地名']
   self.assertEqual(term_tokens.expand('{{term:internal:パルミド地方|0}}',registry),'新地名地区')
   self.assertEqual(term_tokens.expand('{{term:internal:パルミド地方|1}}',registry),'新地名的地区')
+ def test_registration_badge_updates_all_bound_occurrences(self):
+  registry=term_tokens.load_registry();registry['internal']['とうろくバッジ']=['新徽章']
+  changes=json.loads((ROOT/'reports/登记徽章系统术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),187)
+  files={}
+  for change in changes:
+   path=change['path']
+   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
+   row=files[path][change['entry']]
+   self.assertIn('新徽章',term_tokens.expand(row['translation'],registry))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

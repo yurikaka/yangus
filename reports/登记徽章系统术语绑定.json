@@ -1,0 +1,1688 @@
+{
+  "scope": "已登记构建输入中原文出现とうろくバッジ且现译包含登记徽章的完整记录；包括重复场景。",
+  "changes": [
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 444,
+      "id": "7c:0001",
+      "span": 1,
+      "before": "会获得登记徽章，『伙伴名单』里",
+      "after": "会获得{{term:internal:とうろくバッジ}}，『伙伴名单』里",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 589,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 629,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 630,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 633,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 739,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 860,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 861,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 867,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 869,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 873,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 683,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 797,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 798,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 804,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 806,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 810,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2269,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2310,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2313,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 683,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 797,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 798,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 804,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 806,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 810,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2269,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2310,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2313,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 682,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 796,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 797,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 803,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 805,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 809,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "span": 0,
+      "before": "登记徽章的继承",
+      "after": "{{term:internal:とうろくバッジ}}的继承",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "span": 1,
+      "before": "「登记徽章」。",
+      "after": "「{{term:internal:とうろくバッジ}}」。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "span": 2,
+      "before": "{{term:internal:配合}}所选的父母任一方持有登记徽章时　",
+      "after": "{{term:internal:配合}}所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "span": 5,
+      "before": "继承了登记徽章的孩子{{term:internal:モンスター}}",
+      "after": "继承了{{term:internal:とうろくバッジ}}的孩子{{term:internal:モンスター}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 653,
+      "id": "83:0099",
+      "span": 1,
+      "before": "　　你不继承登记徽章吗！",
+      "after": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 767,
+      "id": "83:0141",
+      "span": 2,
+      "before": "　　好像没有登记徽章呢。",
+      "after": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 768,
+      "id": "83:0142",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「因为无法继承登记徽章",
+      "after": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 774,
+      "id": "83:0143",
+      "span": 2,
+      "before": "　　好像持有登记徽章呢。",
+      "after": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 776,
+      "id": "83:0144",
+      "span": 1,
+      "before": "继承登记徽章",
+      "after": "继承{{term:internal:とうろくバッジ}}",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 780,
+      "id": "83:0145",
+      "span": 1,
+      "before": "没有登记徽章，",
+      "after": "没有{{term:internal:とうろくバッジ}}，",
+      "reason": "同记录原文とうろくバッジ为怪物登记与继承系统名称；原有译文和控制边界不变。"
+    }
+  ]
+}
