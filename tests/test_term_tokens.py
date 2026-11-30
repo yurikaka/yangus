@@ -129,6 +129,15 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'黄油炒新菜名')
   registry['internal']['ポッタ菜のソテー']=['特别料理']
   self.assertEqual(term_tokens.expand(marker,registry),'特别料理')
+ def test_morrie_move_has_independent_recursive_terms(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:モリー・フラッシュ・スペシャル}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'莫力·闪光·特别版')
+  registry['atlas']['モリー']=['新名']
+  self.assertEqual(term_tokens.expand(marker,registry),'新名·闪光·特别版')
+  registry['internal']['モリー・フラッシュ']=['基础招式']
+  self.assertEqual(term_tokens.expand(marker,registry),'基础招式·特别版')
+  registry['internal']['モリー・フラッシュ・スペシャル']=['特别招式']
+  self.assertEqual(term_tokens.expand(marker,registry),'特别招式')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'
