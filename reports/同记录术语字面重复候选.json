@@ -3,25 +3,25 @@
   "limitations": "仅列候选，可能是普通词、完整名称子串、指代或误匹配；源词同一起点只匹配最长项，不覆盖日文异体、未入库词、动态数据或被标记拆开的字面词。不能据此宣称零遗漏。",
   "input_sha256": {
     "translation/opening_events_draft.json": "f0b8f4d3cbe52d646711a5f3eeee36e802c4793bbb977b34590272387dc02129",
-    "translation/menu_settings_draft.json": "7041397973b115a60b80be0a1a2c3c780512c167b5888bbc8b76c52acf0d5876",
-    "translation/part21_full_draft.json": "3e4acc5065009c3dd6e6e75e015f8590ef90da23f5beef078b0e1482277a413b",
-    "translation/battle_messages_draft.json": "1a0f202826fcd7803e0753c1920ec6f5a350caafe4e303b759ab1887f543f193",
-    "translation/shared_scenes/slot-4742.json": "9499bdb111aeadf4822bc2a1eeb1334b033556d929a4eb358e6ce62085f65f71",
+    "translation/menu_settings_draft.json": "575d9ca297358b9b7b00230a5c13f3626337c31890f9202c66c0b8cadccd78de",
+    "translation/part21_full_draft.json": "871335eacbf1a348ad4312c746a9f998a41d838cd4b351f3aa4bf773b8156eed",
+    "translation/battle_messages_draft.json": "e89c209dfdd76059072e5ed77f9fefef999061103573b710834bc14f5a646658",
+    "translation/shared_scenes/slot-4742.json": "df96e944854356aaaa1df0171fd68d4e80cb1412795d4444505e36584248d112",
     "translation/shared_scenes/slot-4743.json": "08d7c6206dd5e7a1af228adc7dbeff37d835ace0ead171501fd74790276762e6",
     "translation/shared_scenes/slot-4744.json": "b288a9bd81b54afe26ca767cbe62603b326a6e6849b7d9ec4ad56416bd9af7e9",
     "translation/shared_scenes/slot-4745.json": "ac6f70a3134a24525f25c3e264046851b8d3e5cc2a21e208c05ef7b125d0f124",
-    "translation/shared_scenes/slot-4746.json": "ed5fafef1804dbbca07162513f2d6d0f1f6d5d4d13991e788655280866723213",
-    "translation/shared_scenes/slot-4747.json": "807188a9931bb52d22517590c00e5f09dd267b0828a55e7d3f5a831f85d470a9",
+    "translation/shared_scenes/slot-4746.json": "a7b3fc89f2cb58f27bb6fb74188a8fb0d0f96e92bae83541a1f984da15dbae55",
+    "translation/shared_scenes/slot-4747.json": "2d43d56a97f1c39e84885c69ef69a67e8360e2adc090816a1bf4fd8eb6bd512c",
     "translation/shared_scenes/slot-4750.json": "a986a03d280541dc738e5f854657bffa93d71343ddcad51a43ad98fa259c5540",
     "translation/shared_scenes/slot-4751.json": "bbceb27f8b1c9f98f95e2a51c04f4d11e7dfe0cf7a47180a07f58aa95ed7f059",
-    "translation/shared_scenes/slot-4752.json": "a0548e66f0fbb8192749ddda158670183eefe174403093690329b4577e79454d",
-    "translation/shared_scenes/slot-4753.json": "4e19aaa32ab1c50fb3a2c83cb36d1dd4efcb6ab047d577b8d5ff831b2118f446",
+    "translation/shared_scenes/slot-4752.json": "a82b2efa17353c6a08538884b93a29149834ed9de17114688eac04f72893603a",
+    "translation/shared_scenes/slot-4753.json": "6be92e9ef463545234b41d22f669532ca464d14337ee16a4c0faeecf31e72e25",
     "translation/shared_scenes/slot-4754.json": "02395e7c7e4c1b5b5ca93dc13cc50e105c05f0d72a40e46eb12cf2bf01751009",
     "translation/shared_scenes/slot-4755.json": "d11c92557afa08a78755fa9011fc1be35a4ca901a89b4255ca34cada6db01469",
-    "translation/shared_scenes/slot-4757.json": "7cd66110515611207506f9cb6899866cc4f2711ef506003acf30d555a987c4c3",
-    "translation/shared_scenes/slot-4758.json": "195401c5c3777631e66e1c13710222e08d63f5c93c2c1ed54f0a1de22cb82717",
+    "translation/shared_scenes/slot-4757.json": "32bbd40648c8249528ba1e0c2acca5747b846dbdf689d2a8a8266732d9d4ef2d",
+    "translation/shared_scenes/slot-4758.json": "e6b17d8331445450a348020b47ef417ecf15b29cd2ac2435f41fe1d94a700057",
     "translation/shared_scenes/slot-4766.json": "c71eb73fa7f1261969e806d4d712d44993e085e37225cc8b5424bc819d6e74ee",
-    "translation/shared_scenes/slot-4768.json": "ca511891091b6d36ac3acd995d5f58fc9e0bf5b06ddbd526bca3e95a55246a73",
+    "translation/shared_scenes/slot-4768.json": "bb3ea7cf42ab09661735cdb5b3e5c85b46d99a64d96e318e916759f5e09c4bda",
     "translation/shared_scenes/slot-4769.json": "91dd0272705ac378b729925c49965d0d0abb74c2a40bf808f369473cdebce04a",
     "translation/shared_scenes/slot-4770.json": "b57b2ebc36daded4eb17e75a1a25a54c71e4f1ec2ef4d063ab27219b9fc6da8c",
     "translation/shared_scenes/slot-4771.json": "0590a36c08658513bdeef4858349aadc6ad0e3aac92ba1344484ac9366cf947a",
@@ -32,8 +32,8 @@
     "translation/shared_scenes/slot-4776.json": "27505a26a19b437c91f7ebef6dd3c3a3f13df8d7f76f7fa0f30d5ed5d69cf030",
     "translation/shared_scenes/slot-4777.json": "0eaca35183ed18ccb4e927c51ff7592c7efab4acad8f00f892c2353edb687f19",
     "translation/shared_scenes/slot-4778.json": "ed3b4c79916e1574eb0ffbc88a5841d60346530391197c3a9aaece6d4ac10c5a",
-    "translation/shared_scenes/slot-4779.json": "c7f8abf63022226e0457f5fc866b3f1afe4695285d5e907793ed624e7b10f9b6",
-    "translation/shared_scenes/slot-4780.json": "c0240199fe7a9e14c47ec575e3bbf15a1292493440650db41ab7131479bdfefd",
+    "translation/shared_scenes/slot-4779.json": "3b59fc760582e8c5ddd16291a6055516751d8762c6f2e93af997c5b2af22b756",
+    "translation/shared_scenes/slot-4780.json": "c1659ad30ee31dc4c6390177f516fe32601c3ddf69da680b94940666313e60f3",
     "translation/shared_scenes/slot-4781.json": "01b7c7913f35cf96a035bd21c82b2ef5ec5b1c20806e28d4db96bf454db6b249",
     "translation/shared_scenes/slot-4782.json": "7c851e80ef7dee0dea18dda9f7492462ceba51d63c3cfc384d8ca9db30f6d5c1",
     "translation/shared_scenes/slot-4783.json": "065c92d1fc9851f18267fe07223cee8ab4131ba2819179eb12fc9754db740734",
@@ -41,7 +41,7 @@
     "translation/shared_scenes/slot-4785.json": "b8f9ec86023d351ab2d0c0932ae0fbce8e5ddded5b81e726f0787b6e99cd1375",
     "translation/shared_scenes/slot-4786.json": "403b75db8095c3eb1bc2f9a4e17ad36c382ad30a06217715f5f3616e3b6c9f15",
     "translation/prison_dialogue_draft.json": "b3c14a75b690bb54368dcab97842f1536e103769bd51d40920b6c4bc4601749c",
-    "translation/mov00_prologue_draft.json": "3c8c67bcbc077c2928ef6d1ae84ead2e56e86d824498f18c044f3b7f548b1db2",
+    "translation/mov00_prologue_draft.json": "7cd7d3c533dd20c2c26b506fef71336abe4756f0bfa3cb621a977f20a3da5a1d",
     "translation/mov_scripts/mov00_01.json": "189c91fbf917aac8303aded5f191d743b5ecd6a913e36d9f42f9e8a721addf03",
     "translation/mov_scripts/mov00_02.json": "3bbf5cc97fd39452db19c2057373b3096b60f57bc1fd43552b1db9c6d28e254a",
     "translation/mov_scripts/mov00_03.json": "57a58db622dc19f48776ed490f36b7b22e5df6a09c8fff50f979565043e101f0",
@@ -74,9 +74,9 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "4a477bc3dd63235142a1fee2d2afcd71c3e92e63dafa0736d47d190e26375bbf"
+    "translation/glossary_internal.json": "c23203a2e1ec7cb1d4dba6b03adc159885241b07ffeb60f4aa77e6964a1ae454"
   },
-  "count": 10,
+  "count": 9,
   "candidates": [
     {
       "path": "translation/part21_full_draft.json",
@@ -217,21 +217,6 @@
         8666,
         8667,
         8668
-      ]
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:2370",
-      "source_term": "配合",
-      "translation": "配合",
-      "domain": "internal",
-      "variant": 0,
-      "source": "魔法の石を　おくって配合すると　血統種の属性ちがいが突然変異で　できるというモジャ。",
-      "literal": "作为配合礼物时，听说时就可能发生突变，生出和同种、属性不同的魔物毛嘎。",
-      "entries": [
-        10502,
-        10503,
-        10504
       ]
     }
   ]

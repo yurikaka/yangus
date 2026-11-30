@@ -257,6 +257,23 @@ class TermTokenTests(unittest.TestCase):
   for c in bound:
    row=json.loads((ROOT/c['path']).read_text(encoding='utf-8'))[c['entry']]
    self.assertIn('功能新名称',term_tokens.expand(row['translation'],registry))
+ def test_ruins_name_updates_all_bound_text_and_compounds(self):
+  registry=term_tokens.load_registry()
+  marker='{{term:internal:カンダタ遺跡}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'犍陀多遗迹')
+  registry['internal']['カンダタ遺跡']=['新遗迹']
+  for key in ('カンダタ遺跡 昼の間','カンダタ遺跡 夜の間','カンダタ遺跡・昼の間','カンダタ遺跡・夜の間'):
+   self.assertIn('新遗迹',term_tokens.expand('{{term:internal:'+key+'}}',registry))
+  changes=json.loads((ROOT/'reports/遗迹与试炼之门等完整地名绑定.json').read_text(encoding='utf-8'))['changes']
+  ruins=[c for c in changes if marker in c['after']]
+  self.assertGreater(len(ruins),50)
+  for c in ruins:
+   row=json.loads((ROOT/c['path']).read_text(encoding='utf-8'))[c['entry']]
+   self.assertIn('新遗迹',term_tokens.expand(row['translation'],registry))
+ def test_palmido_variants_follow_base_name(self):
+  registry=term_tokens.load_registry();registry['internal']['パルミド']=['新地名']
+  self.assertEqual(term_tokens.expand('{{term:internal:パルミド地方|0}}',registry),'新地名地区')
+  self.assertEqual(term_tokens.expand('{{term:internal:パルミド地方|1}}',registry),'新地名的地区')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

@@ -83,11 +83,16 @@ ROLE_FOLLOWUP=json.loads((ROOT/'reports/角色称谓漏绑补充.json').read_tex
 ROLE_FOLLOWUP_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ROLE_FOLLOWUP}
 GIFT_BREEDING=json.loads((ROOT/'reports/完整赠礼配合与重复类别术语绑定.json').read_text(encoding='utf-8'))['changes']
 GIFT_BREEDING_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in GIFT_BREEDING}
+LOCATION_TERMS=json.loads((ROOT/'reports/遗迹与试炼之门等完整地名绑定.json').read_text(encoding='utf-8'))['changes']
+LOCATION_TERMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in LOCATION_TERMS}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in LOCATION_TERMS_BEFORE:
+  before,after=LOCATION_TERMS_BEFORE[key]
+  if value==after:value=before
  if key in GIFT_BREEDING_BEFORE:
   before,after=GIFT_BREEDING_BEFORE[key]
   if value==after:value=before

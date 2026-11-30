@@ -135,12 +135,13 @@
     {
       "source": "パルミド地方",
       "translations": [
-        "帕尔米德地区"
+        "{{term:internal:パルミド}}地区",
+        "{{term:internal:パルミド}}的地区"
       ],
       "category": "地名",
       "status": "项目暂定",
       "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "全部术语及来源状态.tsv 有 location パルミド（英文条目 Pickham），状态 dqwiki-no-zh-cn，无中文；其余 3 份无此条。字幕在库内词形 パルミド 后加地方后缀，译为“帕尔米德地区”。中文为项目内部现用译法，不宣称官方。需裁定登记词形用 パルミド地方 还是只登记本体 パルミド。"
+      "notes": "全部术语及来源状态.tsv 有 location パルミド（英文条目 Pickham），状态 dqwiki-no-zh-cn，无中文；其余 3 份无此条。字幕在库内词形 パルミド 后加地方后缀，译为“帕尔米德地区”。中文为项目内部现用译法，不宣称官方。需裁定登记词形用 パルミド地方 还是只登记本体 パルミド。 两种语法变体递归引用パルミド地名本体，保留字幕原有文字。"
     },
     {
       "source": "ポタの大樹",
@@ -738,7 +739,7 @@
     {
       "source": "カンダタ遺跡 昼の間",
       "translations": [
-        "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}"
+        "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}"
       ],
       "category": "地名",
       "status": "项目审查定稿",
@@ -748,7 +749,7 @@
     {
       "source": "カンダタ遺跡 夜の間",
       "translations": [
-        "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}"
+        "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}"
       ],
       "category": "地名",
       "status": "项目审查定稿",
@@ -8274,7 +8275,7 @@
     {
       "source": "カンダタ遺跡・昼の間",
       "translations": [
-        "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}"
+        "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}"
       ],
       "category": "迷宫",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8284,7 +8285,7 @@
     {
       "source": "カンダタ遺跡・夜の間",
       "translations": [
-        "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}"
+        "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}"
       ],
       "category": "迷宫",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -13774,6 +13775,36 @@
       "status": "游戏现用译名，待语义审查",
       "basis": "slot-4745 83:0140 莫力明确将该功能命名",
       "notes": "完整功能名称；默认递归使用赠礼和配合词条，也可单独覆盖完整译名。"
+    },
+    {
+      "source": "カンダタ遺跡",
+      "translations": [
+        "{{term:atlas:カンダタ}}遗迹"
+      ],
+      "category": "迷宫",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "游戏菜单、剧情和名称表",
+      "notes": "完整地名，可单独覆盖；默认递归关联犍陀多。"
+    },
+    {
+      "source": "試練のトビラ",
+      "translations": [
+        "试炼之门"
+      ],
+      "category": "地点",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "slot-4758 83:0209及0222",
+      "notes": "原文明确称作試練のトビラ的地点，保留当前译法。"
+    },
+    {
+      "source": "パルミド",
+      "translations": [
+        "帕尔米德"
+      ],
+      "category": "地名",
+      "status": "项目暂定",
+      "basis": "字幕 パルミド地方 的现用译名",
+      "notes": "地名本体，复合名称保留原有地区两种语法形式；未认定为官方译名。"
     }
   ],
   "reference_policy": {

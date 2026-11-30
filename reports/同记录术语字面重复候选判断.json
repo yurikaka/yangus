@@ -1,5 +1,5 @@
 {
-  "source_sha256": "b7446d133bebe36eef723fa97f4ba45307f0696595475dc51f5bbace3d2aa66c",
+  "source_sha256": "2f3c8419e2e166743ef977c5dbf86f5bf90e1454c0fe90e8058646328b7d9e42",
   "limitations": "仅针对本次扫描所得记录判断，不代表其他扫描盲区已覆盖。",
   "entries": [
     {
@@ -73,14 +73,6 @@
       "translation": "跳跃",
       "decision": "不绑定",
       "reason": "舞蹈动作，不是招式名称。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:2370",
-      "source_term": "配合",
-      "translation": "配合",
-      "decision": "待处理",
-      "reason": "配合礼物中的配合属于同一怪物配合系统；考虑按语境绑定词条并保持译文。"
     }
   ]
 }

@@ -1,0 +1,645 @@
+{
+  "scope": "完整地名及其组合依赖，帕尔米德字幕变体，以及一处配合系统用词；保留既有译文。",
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 414,
+      "id": "f3:0005",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3904,
+      "id": "ec:0008",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10502,
+      "id": "8c:2370",
+      "before": "{{term:internal:魔法の石}}作为配合礼物时，",
+      "after": "{{term:internal:魔法の石}}作为{{term:internal:配合}}礼物时，",
+      "reason": "怪物配合系统的礼物用途，保持原文和译文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1722,
+      "id": "83:0497",
+      "before": "＊「前面是叫{{term:atlas:カンダタ}}遗迹的",
+      "after": "＊「前面是叫{{term:internal:カンダタ遺跡}}的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1728,
+      "id": "83:0499",
+      "before": "　　它叫{{term:atlas:カンダタ}}遗迹呢。",
+      "after": "　　它叫{{term:internal:カンダタ遺跡}}呢。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1868,
+      "id": "83:0561",
+      "before": "＊「前面是叫{{term:atlas:カンダタ}}遗迹的",
+      "after": "＊「前面是叫{{term:internal:カンダタ遺跡}}的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1872,
+      "id": "83:0562",
+      "before": "　　这座{{term:atlas:カンダタ}}遗迹波！",
+      "after": "　　这座{{term:internal:カンダタ遺跡}}波！",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2020,
+      "id": "83:0609",
+      "before": "　　{{term:atlas:カンダタ}}遗迹里波。",
+      "after": "　　{{term:internal:カンダタ遺跡}}里波。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2040,
+      "id": "83:0615",
+      "before": "　　{{term:atlas:カンダタ}}遗迹的许可！",
+      "after": "　　{{term:internal:カンダタ遺跡}}的许可！",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2069,
+      "id": "83:0627",
+      "before": "　　{{term:atlas:カンダタ}}遗迹了波。",
+      "after": "　　{{term:internal:カンダタ遺跡}}了波。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2095,
+      "id": "83:0639",
+      "before": "　　{{term:atlas:カンダタ}}遗迹了波。",
+      "after": "　　{{term:internal:カンダタ遺跡}}了波。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2122,
+      "id": "83:0651",
+      "before": "＊「要去{{term:atlas:カンダタ}}遗迹了波？",
+      "after": "＊「要去{{term:internal:カンダタ遺跡}}了波？",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2123,
+      "id": "83:0652",
+      "before": "＊「{{term:atlas:カンダタ}}遗迹可比这",
+      "after": "＊「{{term:internal:カンダタ遺跡}}可比这",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2127,
+      "id": "83:0653",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2132,
+      "id": "83:0654",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2271,
+      "id": "83:0712",
+      "before": "＊「可能有危险，{{term:atlas:カンダタ}}遗迹",
+      "after": "＊「可能有危险，{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2529,
+      "id": "83:0811",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2534,
+      "id": "83:0812",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2548,
+      "id": "83:0816",
+      "before": "　　{{term:atlas:カンダタ}}遗迹了波。",
+      "after": "　　{{term:internal:カンダタ遺跡}}了波。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2565,
+      "id": "83:0822",
+      "before": "＊「对了，{{term:atlas:カンダタ}}遗迹深处据说",
+      "after": "＊「对了，{{term:internal:カンダタ遺跡}}深处据说",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2594,
+      "id": "83:0831",
+      "before": "＊「{{term:atlas:カンダタ}}遗迹深处据说有",
+      "after": "＊「{{term:internal:カンダタ遺跡}}深处据说有",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2738,
+      "id": "83:0879",
+      "before": "＊「再去{{term:atlas:カンダタ}}遗迹找{{term:internal:六職人}}",
+      "after": "＊「再去{{term:internal:カンダタ遺跡}}找{{term:internal:六職人}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2748,
+      "id": "83:0882",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}的３层",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}的３层",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2799,
+      "id": "83:0902",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3125,
+      "id": "83:1020",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}的３层",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}的３层",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3145,
+      "id": "83:1026",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}的３层",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}的３层",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3170,
+      "id": "83:1033",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3181,
+      "id": "83:1036",
+      "before": "　　得从{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "after": "　　得从{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4092,
+      "id": "83:1349",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}的",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4147,
+      "id": "83:1370",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}的",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4328,
+      "id": "83:1438",
+      "before": "　　{{term:atlas:カンダタ}}遗迹吗波？",
+      "after": "　　{{term:internal:カンダタ遺跡}}吗波？",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4335,
+      "id": "83:1441",
+      "before": "　　{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}波。",
+      "after": "　　{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}波。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 670,
+      "id": "83:0200",
+      "before": "　　{{term:atlas:カンダタ}}遗迹的许可！",
+      "after": "　　{{term:internal:カンダタ遺跡}}的许可！",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 682,
+      "id": "83:0212",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 686,
+      "id": "83:0213",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1098,
+      "id": "83:0207",
+      "before": "{{term:internal:トルネコ}}「要去{{term:atlas:カンダタ}}遗迹了吧。",
+      "after": "{{term:internal:トルネコ}}「要去{{term:internal:カンダタ遺跡}}了吧。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1112,
+      "id": "83:0214",
+      "before": "　　{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}的",
+      "after": "　　{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1153,
+      "id": "83:0230",
+      "before": "　　那就赶紧去把{{term:atlas:カンダタ}}遗迹的",
+      "after": "　　那就赶紧去把{{term:internal:カンダタ遺跡}}的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1609,
+      "id": "83:0444",
+      "before": "　{{term:atlas:カンダタ}}遗迹的哨兵吧。』",
+      "after": "　{{term:internal:カンダタ遺跡}}的哨兵吧。』",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 628,
+      "id": "83:0119",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 638,
+      "id": "83:0121",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}的3层",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}的3层",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 357,
+      "id": "83:0016",
+      "before": "　　{{term:atlas:カンダタ}}遗迹的许可！",
+      "after": "　　{{term:internal:カンダタ遺跡}}的许可！",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 369,
+      "id": "83:0020",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 373,
+      "id": "83:0021",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 676,
+      "id": "83:0206",
+      "before": "　　{{term:atlas:カンダタ}}遗迹的许可！",
+      "after": "　　{{term:internal:カンダタ遺跡}}的许可！",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 690,
+      "id": "83:0246",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 694,
+      "id": "83:0247",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1178,
+      "id": "83:0245",
+      "before": "{{term:internal:シュロ}}「{{term:atlas:カンダタ}}遗迹的入口",
+      "after": "{{term:internal:シュロ}}「{{term:internal:カンダタ遺跡}}的入口",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1190,
+      "id": "83:0251",
+      "before": "　　是为了{{term:atlas:カンダタ}}遗迹",
+      "after": "　　是为了{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1244,
+      "id": "83:0280",
+      "before": "　　{{term:atlas:カンダタ}}遗迹那道封住的阶梯来的吧？",
+      "after": "　　{{term:internal:カンダタ遺跡}}那道封住的阶梯来的吧？",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1291,
+      "id": "83:0307",
+      "before": "　　{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}了波。",
+      "after": "　　{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}了波。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1578,
+      "id": "83:0415",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1595,
+      "id": "83:0420",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1693,
+      "id": "83:0459",
+      "before": "{{term:internal:シュロ}}「我听说{{term:atlas:カンダタ}}遗迹里",
+      "after": "{{term:internal:シュロ}}「我听说{{term:internal:カンダタ遺跡}}里",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1699,
+      "id": "83:0461",
+      "before": "{{term:internal:シュロ}}「我听说{{term:atlas:カンダタ}}遗迹里",
+      "after": "{{term:internal:シュロ}}「我听说{{term:internal:カンダタ遺跡}}里",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 357,
+      "id": "83:0026",
+      "before": "　　{{term:atlas:カンダタ}}遗迹的许可！",
+      "after": "　　{{term:internal:カンダタ遺跡}}的许可！",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 369,
+      "id": "83:0032",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 373,
+      "id": "83:0033",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 528,
+      "id": "83:0030",
+      "before": "＊「你要去{{term:atlas:カンダタ}}遗迹波……。",
+      "after": "＊「你要去{{term:internal:カンダタ遺跡}}波……。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 534,
+      "id": "83:0034",
+      "before": "＊「关于{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "＊「关于{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 540,
+      "id": "83:0037",
+      "before": "＊「{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}里",
+      "after": "＊「{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}里",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 553,
+      "id": "83:0045",
+      "before": "＊「你要去{{term:atlas:カンダタ}}遗迹波……。",
+      "after": "＊「你要去{{term:internal:カンダタ遺跡}}波……。",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 563,
+      "id": "83:0048",
+      "before": "　　{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}的……",
+      "after": "　　{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}的……",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 502,
+      "id": "83:0209",
+      "before": "{{term:internal:シュロ}}「据说就在叫做试炼之门的",
+      "after": "{{term:internal:シュロ}}「据说就在叫做{{term:internal:試練のトビラ}}的",
+      "reason": "原文明确称作试炼之门的地点。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 504,
+      "id": "83:0222",
+      "before": "{{term:internal:シュロ}}「据说就在叫做试炼之门的",
+      "after": "{{term:internal:シュロ}}「据说就在叫做{{term:internal:試練のトビラ}}的",
+      "reason": "原文明确称作试炼之门的地点。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 895,
+      "id": "83:0208",
+      "before": "　　在{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}里",
+      "after": "　　在{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}里",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 909,
+      "id": "83:0213",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}的最下层",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}的最下层",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 932,
+      "id": "83:0221",
+      "before": "　　在{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}里",
+      "after": "　　在{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}里",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 943,
+      "id": "83:0225",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}的最下层",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}的最下层",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2361,
+      "id": "83:0179",
+      "before": "{{term:atlas:カンダタ}}遗迹",
+      "after": "{{term:internal:カンダタ遺跡}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2404,
+      "id": "83:0220",
+      "before": "要前往迷宫Ｃ（{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}）的",
+      "after": "要前往迷宫Ｃ（{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}）的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2406,
+      "id": "83:0221",
+      "before": "要前往迷宫Ｄ（{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}）的",
+      "after": "要前往迷宫Ｄ（{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}）的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2440,
+      "id": "83:0238",
+      "before": "设置为迷宫Ｃ（{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}）的",
+      "after": "设置为迷宫Ｃ（{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}）的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2442,
+      "id": "83:0239",
+      "before": "设置为迷宫Ｄ（{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}）的",
+      "after": "设置为迷宫Ｄ（{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}）的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2341,
+      "id": "83:0163",
+      "before": "　　{{term:atlas:カンダタ}}遗迹入口处的「{{term:internal:旅のトビラ}}」",
+      "after": "　　{{term:internal:カンダタ遺跡}}入口处的「{{term:internal:旅のトビラ}}」",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2381,
+      "id": "83:0182",
+      "before": "＊「就在这{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}的",
+      "after": "＊「就在这{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}的",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2674,
+      "id": "83:0272",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:昼の間}}",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2675,
+      "id": "83:0273",
+      "before": "{{term:atlas:カンダタ}}遗迹·{{term:internal:夜の間}}",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}",
+      "reason": "完整地名统一引用，保留人物词条依赖；同记录可跨文本片段。"
+    },
+    {
+      "path": "translation/mov00_prologue_draft.json",
+      "entry": 1,
+      "id": null,
+      "before": "在名为帕尔米德的地区里\t某个地方",
+      "after": "在名为{{term:internal:パルミド地方|1}}里\t某个地方",
+      "reason": "字幕原有语法形式作为地区词条变体。"
+    },
+    {
+      "path": "translation/mov00_prologue_draft.json",
+      "entry": 2,
+      "id": null,
+      "before": "就在这{{term:internal:パルミド地方}}一带",
+      "after": "就在这{{term:internal:パルミド地方|0}}一带",
+      "reason": "存在两个语法变体，显式保留原来的地区译法。"
+    }
+  ]
+}
