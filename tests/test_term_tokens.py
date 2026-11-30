@@ -67,6 +67,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(item,registry),'新名字的现烤面包')
   registry['internal']['ゲルダの焼き立てパン']=['特制面包']
   self.assertEqual(term_tokens.expand(item,registry),'特制面包')
+ def test_character_name_update_propagates_without_text_edit(self):
+  registry=term_tokens.load_registry()
+  text='{{term:internal:トルネコ}}来了。'
+  self.assertEqual(term_tokens.expand(text,registry),'特鲁尼克来了。')
+  registry['internal']['トルネコ']=['新名字']
+  self.assertEqual(term_tokens.expand(text,registry),'新名字来了。')
+  self.assertEqual(text,'{{term:internal:トルネコ}}来了。')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

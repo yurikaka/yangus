@@ -35,9 +35,24 @@ ITEM_CROSS=json.loads((ROOT/'reports/道具术语跨文本绑定记录.json').re
 ITEM_CROSS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CROSS}
 ITEM_REMAIN=json.loads((ROOT/'reports/道具复合名称剩余绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_REMAIN_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_REMAIN}
+CHAR_NAMES=json.loads((ROOT/'reports/角色怪物名称表完整术语绑定.json').read_text(encoding='utf-8'))['changes']
+CHAR_NAMES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in CHAR_NAMES}
+CHAR_CROSS=json.loads((ROOT/'reports/角色怪物术语跨文本绑定记录.json').read_text(encoding='utf-8'))['entries']
+CHAR_CROSS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in CHAR_CROSS}
+CHAR_REMAIN=json.loads((ROOT/'reports/角色怪物剩余候选绑定.json').read_text(encoding='utf-8'))['changes']
+CHAR_REMAIN_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in CHAR_REMAIN}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in CHAR_REMAIN_BEFORE:
+  before,after=CHAR_REMAIN_BEFORE[key]
+  if value==after:value=before
+ if key in CHAR_CROSS_BEFORE:
+  before,after=CHAR_CROSS_BEFORE[key]
+  if value==after:value=before
+ if key in CHAR_NAMES_BEFORE:
+  before,after=CHAR_NAMES_BEFORE[key]
+  if value==after:value=before
  if key in ITEM_REMAIN_BEFORE:
   before,after=ITEM_REMAIN_BEFORE[key]
   if value==after:value=before
