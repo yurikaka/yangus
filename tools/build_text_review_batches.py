@@ -36,8 +36,8 @@ def main():
             subset=keys[start:start+50];pr,queue,area=domain(slot,group);counts=collections.Counter();rows=[]
             for key in subset:
                 assert key not in seen;seen.add(key);r=lookup[key];e=r['证据'];f=pending.get(key,{})
-                full=any(k in e for k in ('additional','individual','shared','three','exceptions','seven'));fragment=any(k in e for k in ('battle','items'));scope='item_scope' in e
-                for name,val in [('完整字节定位证据',full),('修改片段证据',fragment),('范围索引证据',scope),('未映射上述证据',not(full or fragment or scope)),('无日文候选片段',r['无日文候选片段']),('明确暂缓字样',f.get('明确暂缓',False)),('明确待实机字样',f.get('明确待实机字样',False))]:
+                full=any(k in e for k in ('additional','individual','shared','three','exceptions','seven','shared_review_full'));fragment=any(k in e for k in ('battle','items','shared_review_spans'));scope='item_scope' in e
+                for name,val in [('完整字节定位证据',full),('历史片段证据',fragment),('范围索引证据',scope),('未映射上述证据',not(full or fragment or scope)),('无日文候选片段',r['无日文候选片段']),('明确暂缓字样',f.get('明确暂缓',False)),('明确待实机字样',f.get('明确待实机字样',False))]:
                     if val:counts[name]+=1
                 ordinal,size=group_of[key];rows.append({'编号':key[1],'同字节候选组序号':ordinal,'同组资源位置数':size})
             batches.append({'批次':f'{slot}-{group}-{start//50+1:03d}','资源':slot,'编号组':group,'首条':subset[0][1],'末条':subset[-1][1],'数量':len(subset),'暂定优先级':pr,'工作队列':queue,'范围':area,'状态':'待分拣证据与上下文','证据统计':dict(counts),'完成条件':'逐项确认适用性、既有证据和语境；对适用项形成原文、现译、术语依据及判断，待证或实机项另登记；若修正则接入构建、验证并提交。','位置':rows})
