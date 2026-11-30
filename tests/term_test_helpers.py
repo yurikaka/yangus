@@ -71,11 +71,16 @@ ROLE_NAMES=json.loads((ROOT/'reports/角色完整称谓术语绑定.json').read_
 ROLE_NAMES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ROLE_NAMES}
 ROLE_DIALOGUE=json.loads((ROOT/'reports/角色完整称谓对白字幕补充绑定.json').read_text(encoding='utf-8'))['changes']
 ROLE_DIALOGUE_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ROLE_DIALOGUE}
+MYSTERY_OBJECTS=json.loads((ROOT/'reports/不可思议物件名称术语绑定.json').read_text(encoding='utf-8'))['changes']
+MYSTERY_OBJECTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MYSTERY_OBJECTS}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in MYSTERY_OBJECTS_BEFORE:
+  before,after=MYSTERY_OBJECTS_BEFORE[key]
+  if value==after:value=before
  if key in ITEM_CONTEXT_BEFORE:
   before,after=ITEM_CONTEXT_BEFORE[key]
   if value==after:value=before

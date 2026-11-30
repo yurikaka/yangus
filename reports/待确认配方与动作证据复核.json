@@ -1,0 +1,30 @@
+{
+  "method": "复核现有游戏日文、结构化译文、本地配方审查和怪物资料；没有把外作或外观相似作为本作机制定论。",
+  "source_sha256": {
+    "translation/battle_messages_draft.json": "bd6b89e463e5f86ebc8e3d76dd162de6a88d38e6cd932e05fc9a55a38d295012",
+    "translation/part21_full_draft.json": "fe86f1a3561c65ee04897f34d4b91209736e60d83ac7dad8c5e8213129efd1eb",
+    "references/dqwiki_cache/Imp.json": "7f6075bf802c27fafd33706a3131a8f820ba0685e293783a783ce1401b464fa5",
+    "reports/迷你龙配合与伙伴称呼复核.json": "482cb50d9a96ac43b0cc2f0276fd129d648d5d39ff3f0f99b91d4eb386cfecab",
+    "reports/当前术语候选汇总与待证据.json": "01011d1466d863d7e7ccbb5d9cff5694026ee151f2fa3627edee0fd8f10ddc77"
+  },
+  "items": [
+    {
+      "id": "8c:3270 / 8c:3278",
+      "source": "テラノライナー＋フォークを持った小悪魔／かわいい小悪魔→ドラゴンキッズ",
+      "finding": "本地 Imp 条目将ベビーサタン描述为手持叉子的小恶魔；当前 DQM4 词库将ベビーサタン译为撒旦宝宝，而インプ译为小恶魔。外形有线索，但尚无本作配方中唯一亲本的直接证据。",
+      "decision": "两处暂保留描述性字面，不绑定任一怪物；继续查本作配方表或实机。"
+    },
+    {
+      "id": "81:0312",
+      "source": "なんと…ぶんれつした！",
+      "finding": "附近是战斗动作通用消息；另有分裂技能及分裂杖。仅凭文本无法确认该条是否只由单一技能触发。",
+      "decision": "暂不绑定技能名；需追踪调用或实机触发。"
+    },
+    {
+      "id": "8c:0692 / 83:0186 / 83:0219",
+      "source": "毒矢／ラストキラーマシンの毒矢",
+      "finding": "射手对白和回忆标题均为毒箭描述；尚未确认是否指向玩家道具「毒の矢」。",
+      "decision": "暂不绑定玩家道具词条。"
+    }
+  ]
+}
