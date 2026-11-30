@@ -1,0 +1,22 @@
+{
+  "method": "只在临时图鉴中将杨格斯改为测试名字，不改正式词库和图片；重新比较纹理清单与词库。",
+  "test_term": "ヤンガス",
+  "test_translation": "测试名字",
+  "counts": {
+    "matched": 162,
+    "different": 1,
+    "unmatched": 73
+  },
+  "different": [
+    {
+      "id": "地名14",
+      "source": "ヤンガスたちのいえ",
+      "translation": "杨格斯一行人的家",
+      "domain": "internal",
+      "glossary_translations": [
+        "测试名字一行人的家"
+      ]
+    }
+  ],
+  "limitations": "仅验证清单文字与精确日文词条的比较，不验证图片像素；未匹配项也可能受影响。"
+}

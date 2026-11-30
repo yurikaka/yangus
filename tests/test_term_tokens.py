@@ -3,13 +3,21 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import audit_kana_variants,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso
+import audit_kana_variants,audit_texture_glossary,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
  def test_kana_variant_normalization_preserves_identity(self):
   self.assertEqual(audit_kana_variants.normalize('ｶｵをアラウ'),audit_kana_variants.normalize('かおをあらう'))
   self.assertNotEqual(audit_kana_variants.normalize('ホイミ'),audit_kana_variants.normalize('ベホイミ'))
+ def test_texture_metadata_audit_detects_glossary_only_update(self):
+  registry={'atlas':{'人物':['旧名']},'internal':{'人物の家':['{{term:atlas:人物}}的家']}}
+  entries=[{'id':'1','source':'人物の家','translation':'旧名的家'}, {'id':'2','source':'未知','translation':'未知'}]
+  self.assertEqual(len(audit_texture_glossary.audit(entries,registry)['matched']),1)
+  registry['atlas']['人物']=['新名']
+  result=audit_texture_glossary.audit(entries,registry)
+  self.assertEqual(result['different'][0]['glossary_translations'],['新名的家'])
+  self.assertEqual(len(result['unmatched']),1)
  def test_longer_name_record_replacement_updates_utf16_length(self):
   text='莫力与莫力';encoded=text.encode('utf-16-be')
   original='莫力'.encode('utf-8')+b'\x01\xff\xff'+bytes([len(encoded)//2])+encoded+b'\x0a'

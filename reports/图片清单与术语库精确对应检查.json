@@ -1,0 +1,1928 @@
+{
+  "method": "对已确认纹理清单的原文与术语库日文键做完全匹配，递归展开所有译法后比较清单文字。",
+  "limitations": "只比较清单文字，不读取图片像素；不同原文、组合文字、部分名称和未匹配项不在检查范围内。图片使用独立的原调色板索引输入，更新词库不会自动重绘图片。",
+  "manifest_sha256": "d4b05b364261111a69f1e9d23831c98cfaf81ab78b664ebd99d423620bd93eaa",
+  "glossary_sha256": {
+    "/home/yurikaka/dev/yangus/translation/glossary_monster_atlas.json": "bd83a72e491ca2bc5c5bed17255f617aae329f8129b605a396c62f3bf09687f6",
+    "/home/yurikaka/dev/yangus/translation/glossary_internal.json": "3d147e4c0db2509eec2b7a8588b8e251c14471dcc75620e1493fc4c500ce23fc"
+  },
+  "counts": {
+    "matched": 163,
+    "different": 0,
+    "unmatched": 73
+  },
+  "matched": [
+    {
+      "id": "地名83",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名22",
+      "source": "牧舎の安眠所の2階",
+      "translation": "牧舍安眠所·2层",
+      "domain": "internal",
+      "glossary_translations": [
+        "牧舍安眠所·2层"
+      ]
+    },
+    {
+      "id": "地名135",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名23",
+      "source": "牧舎の安眠所の1階",
+      "translation": "牧舍安眠所·1层",
+      "domain": "internal",
+      "glossary_translations": [
+        "牧舍安眠所·1层"
+      ]
+    },
+    {
+      "id": "图鉴5-2-4",
+      "source": "のろわれた地下庭園",
+      "translation": "被诅咒的地下庭园",
+      "domain": "internal",
+      "glossary_translations": [
+        "被诅咒的地下庭园"
+      ]
+    },
+    {
+      "id": "地名74",
+      "source": "もっとまどわしの森",
+      "translation": "更深迷幻之森",
+      "domain": "internal",
+      "glossary_translations": [
+        "更深迷幻之森"
+      ]
+    },
+    {
+      "id": "地名27",
+      "source": "ポッタルランドの屋外",
+      "translation": "波塔鲁之地·屋外",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地·屋外"
+      ]
+    },
+    {
+      "id": "图鉴5-1-6",
+      "source": "しゃくねつのほら穴",
+      "translation": "灼热洞穴",
+      "domain": "internal",
+      "glossary_translations": [
+        "灼热洞穴"
+      ]
+    },
+    {
+      "id": "图鉴5-3-4",
+      "source": "夢幻の宝物庫",
+      "translation": "梦幻宝物库",
+      "domain": "internal",
+      "glossary_translations": [
+        "梦幻宝物库"
+      ]
+    },
+    {
+      "id": "地名46",
+      "source": "ならくの洞くつ",
+      "translation": "奈落洞窟",
+      "domain": "internal",
+      "glossary_translations": [
+        "奈落洞窟"
+      ]
+    },
+    {
+      "id": "地名147",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名77",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名49",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "图鉴5-1-2",
+      "source": "カンダタ遺跡 昼の間",
+      "translation": "犍陀多遗迹·白昼",
+      "domain": "internal",
+      "glossary_translations": [
+        "犍陀多遗迹·白昼"
+      ]
+    },
+    {
+      "id": "地名134",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名59",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名92",
+      "source": "しゃくねつのほら穴",
+      "translation": "灼热洞穴",
+      "domain": "internal",
+      "glossary_translations": [
+        "灼热洞穴"
+      ]
+    },
+    {
+      "id": "地名106",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名64",
+      "source": "夢幻の宝物庫",
+      "translation": "梦幻宝物库",
+      "domain": "internal",
+      "glossary_translations": [
+        "梦幻宝物库"
+      ]
+    },
+    {
+      "id": "图鉴5-2-5",
+      "source": "しゃくねつの大洞くつ",
+      "translation": "灼热大洞窟",
+      "domain": "internal",
+      "glossary_translations": [
+        "灼热大洞窟"
+      ]
+    },
+    {
+      "id": "地名40",
+      "source": "カンダタ遺跡 昼の間",
+      "translation": "犍陀多遗迹·白昼",
+      "domain": "internal",
+      "glossary_translations": [
+        "犍陀多遗迹·白昼"
+      ]
+    },
+    {
+      "id": "地名129",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名86",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名28",
+      "source": "ポッタルランドの屋外",
+      "translation": "波塔鲁之地·屋外",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地·屋外"
+      ]
+    },
+    {
+      "id": "帮助2-2-10",
+      "source": "血統",
+      "translation": "血统",
+      "domain": "internal",
+      "glossary_translations": [
+        "血统"
+      ]
+    },
+    {
+      "id": "地名67",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "图鉴5-1-1",
+      "source": "まどわしの森",
+      "translation": "迷幻之森",
+      "domain": "internal",
+      "glossary_translations": [
+        "迷幻之森"
+      ]
+    },
+    {
+      "id": "地名136",
+      "source": "魔導の宝物庫",
+      "translation": "魔导宝物库",
+      "domain": "internal",
+      "glossary_translations": [
+        "魔导宝物库"
+      ]
+    },
+    {
+      "id": "地名41",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "图鉴5-4-标签6",
+      "source": "ポッタルランド",
+      "translation": "波塔鲁之地",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地"
+      ]
+    },
+    {
+      "id": "地名90",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "图鉴5-2-3",
+      "source": "おそろしの大水道",
+      "translation": "恐怖大水道",
+      "domain": "internal",
+      "glossary_translations": [
+        "恐怖大水道"
+      ]
+    },
+    {
+      "id": "地名44",
+      "source": "あやしの地下水道",
+      "translation": "诡异地下水道",
+      "domain": "internal",
+      "glossary_translations": [
+        "诡异地下水道"
+      ]
+    },
+    {
+      "id": "地名33",
+      "source": "ポッタルランドの屋外",
+      "translation": "波塔鲁之地·屋外",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地·屋外"
+      ]
+    },
+    {
+      "id": "地名37",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名146",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名55",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名34",
+      "source": "ポッタルランドの屋外",
+      "translation": "波塔鲁之地·屋外",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地·屋外"
+      ]
+    },
+    {
+      "id": "地名38",
+      "source": "まどわしの森",
+      "translation": "迷幻之森",
+      "domain": "internal",
+      "glossary_translations": [
+        "迷幻之森"
+      ]
+    },
+    {
+      "id": "地名35",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "图鉴5-2-2",
+      "source": "盗賊王の迷宮",
+      "translation": "盗贼王的迷宫",
+      "domain": "internal",
+      "glossary_translations": [
+        "盗贼王的迷宫"
+      ]
+    },
+    {
+      "id": "图鉴5-3-2",
+      "source": "魔導の宝物庫",
+      "translation": "魔导宝物库",
+      "domain": "internal",
+      "glossary_translations": [
+        "魔导宝物库"
+      ]
+    },
+    {
+      "id": "地名65",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名62",
+      "source": "竜骨の宝物庫",
+      "translation": "龙骨宝物库",
+      "domain": "internal",
+      "glossary_translations": [
+        "龙骨宝物库"
+      ]
+    },
+    {
+      "id": "地名107",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名120",
+      "source": "夢幻の宝物庫",
+      "translation": "梦幻宝物库",
+      "domain": "internal",
+      "glossary_translations": [
+        "梦幻宝物库"
+      ]
+    },
+    {
+      "id": "地名42",
+      "source": "カンダタ遺跡 夜の間",
+      "translation": "犍陀多遗迹·黑夜",
+      "domain": "internal",
+      "glossary_translations": [
+        "犍陀多遗迹·黑夜"
+      ]
+    },
+    {
+      "id": "地名117",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名118",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名113",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名122",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名24",
+      "source": "牧舎の居間",
+      "translation": "牧舍·客厅",
+      "domain": "internal",
+      "glossary_translations": [
+        "牧舍·客厅"
+      ]
+    },
+    {
+      "id": "图鉴5-3-5",
+      "source": "盗賊王の大宮殿",
+      "translation": "盗贼王的大宫殿",
+      "domain": "internal",
+      "glossary_translations": [
+        "盗贼王的大宫殿"
+      ]
+    },
+    {
+      "id": "地名124",
+      "source": "カンダタ遺跡 夜の間",
+      "translation": "犍陀多遗迹·黑夜",
+      "domain": "internal",
+      "glossary_translations": [
+        "犍陀多遗迹·黑夜"
+      ]
+    },
+    {
+      "id": "地名100",
+      "source": "盗賊王の迷宮",
+      "translation": "盗贼王的迷宫",
+      "domain": "internal",
+      "glossary_translations": [
+        "盗贼王的迷宫"
+      ]
+    },
+    {
+      "id": "地名30",
+      "source": "ポッタルランドの屋外",
+      "translation": "波塔鲁之地·屋外",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地·屋外"
+      ]
+    },
+    {
+      "id": "地名131",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名54",
+      "source": "盗賊王の迷宮",
+      "translation": "盗贼王的迷宫",
+      "domain": "internal",
+      "glossary_translations": [
+        "盗贼王的迷宫"
+      ]
+    },
+    {
+      "id": "图鉴5-3-1",
+      "source": "まぼろしの大雪道",
+      "translation": "幻之大雪道",
+      "domain": "internal",
+      "glossary_translations": [
+        "幻之大雪道"
+      ]
+    },
+    {
+      "id": "地名80",
+      "source": "カンダタ遺跡 昼の間",
+      "translation": "犍陀多遗迹·白昼",
+      "domain": "internal",
+      "glossary_translations": [
+        "犍陀多遗迹·白昼"
+      ]
+    },
+    {
+      "id": "地名126",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "图鉴5-1-4",
+      "source": "あやしの地下水道",
+      "translation": "诡异地下水道",
+      "domain": "internal",
+      "glossary_translations": [
+        "诡异地下水道"
+      ]
+    },
+    {
+      "id": "地名53",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名76",
+      "source": "まどわしの森",
+      "translation": "迷幻之森",
+      "domain": "internal",
+      "glossary_translations": [
+        "迷幻之森"
+      ]
+    },
+    {
+      "id": "图鉴5-3-6",
+      "source": "もっとまどわしの森",
+      "translation": "更深迷幻之森",
+      "domain": "internal",
+      "glossary_translations": [
+        "更深迷幻之森"
+      ]
+    },
+    {
+      "id": "标题153-2-1",
+      "source": "不思議のダンジョン",
+      "translation": "不可思议的迷宫",
+      "domain": "internal",
+      "glossary_translations": [
+        "不可思议的迷宫"
+      ]
+    },
+    {
+      "id": "图鉴5-1-5",
+      "source": "ならくの洞くつ",
+      "translation": "奈落洞窟",
+      "domain": "internal",
+      "glossary_translations": [
+        "奈落洞窟"
+      ]
+    },
+    {
+      "id": "地名91",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名19",
+      "source": "鍛冶屋",
+      "translation": "铁匠铺",
+      "domain": "internal",
+      "glossary_translations": [
+        "铁匠",
+        "铁匠铺"
+      ]
+    },
+    {
+      "id": "地名63",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名15",
+      "source": "武器屋",
+      "translation": "武器店",
+      "domain": "internal",
+      "glossary_translations": [
+        "武器店",
+        "武器商"
+      ]
+    },
+    {
+      "id": "地名39",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名56",
+      "source": "盗賊王の大宮殿",
+      "translation": "盗贼王的大宫殿",
+      "domain": "internal",
+      "glossary_translations": [
+        "盗贼王的大宫殿"
+      ]
+    },
+    {
+      "id": "地名152",
+      "source": "まどわしの森",
+      "translation": "迷幻之森",
+      "domain": "internal",
+      "glossary_translations": [
+        "迷幻之森"
+      ]
+    },
+    {
+      "id": "地名127",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名71",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名12",
+      "source": "牧舎の居間",
+      "translation": "牧舍·客厅",
+      "domain": "internal",
+      "glossary_translations": [
+        "牧舍·客厅"
+      ]
+    },
+    {
+      "id": "地名88",
+      "source": "あやしの地下水道",
+      "translation": "诡异地下水道",
+      "domain": "internal",
+      "glossary_translations": [
+        "诡异地下水道"
+      ]
+    },
+    {
+      "id": "地名70",
+      "source": "魔導の宝物庫",
+      "translation": "魔导宝物库",
+      "domain": "internal",
+      "glossary_translations": [
+        "魔导宝物库"
+      ]
+    },
+    {
+      "id": "地名52",
+      "source": "ちょっと不思議の森",
+      "translation": "有点小不可思议的森林",
+      "domain": "internal",
+      "glossary_translations": [
+        "有点小不可思议的森林"
+      ]
+    },
+    {
+      "id": "地名21",
+      "source": "ポタの大樹の村長の家",
+      "translation": "波塔大树·村长的家",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔大树·村长的家"
+      ]
+    },
+    {
+      "id": "地名115",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名20",
+      "source": "ポタの大樹の地下牢",
+      "translation": "波塔大树·地下牢",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔大树·地下牢"
+      ]
+    },
+    {
+      "id": "地名112",
+      "source": "竜骨の宝物庫",
+      "translation": "龙骨宝物库",
+      "domain": "internal",
+      "glossary_translations": [
+        "龙骨宝物库"
+      ]
+    },
+    {
+      "id": "地名130",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名97",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名119",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名141",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名84",
+      "source": "ならくの洞くつ",
+      "translation": "奈落洞窟",
+      "domain": "internal",
+      "glossary_translations": [
+        "奈落洞窟"
+      ]
+    },
+    {
+      "id": "地名114",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "图鉴5-2-1",
+      "source": "まぼろし雪の迷宮",
+      "translation": "幻雪迷宫",
+      "domain": "internal",
+      "glossary_translations": [
+        "幻雪迷宫"
+      ]
+    },
+    {
+      "id": "地名123",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名17",
+      "source": "ポタの大樹の地下牢",
+      "translation": "波塔大树·地下牢",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔大树·地下牢"
+      ]
+    },
+    {
+      "id": "地名66",
+      "source": "しゃくねつの大洞くつ",
+      "translation": "灼热大洞窟",
+      "domain": "internal",
+      "glossary_translations": [
+        "灼热大洞窟"
+      ]
+    },
+    {
+      "id": "地名93",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名72",
+      "source": "まぼろしの大雪道",
+      "translation": "幻之大雪道",
+      "domain": "internal",
+      "glossary_translations": [
+        "幻之大雪道"
+      ]
+    },
+    {
+      "id": "地名50",
+      "source": "まぼろし雪の迷宮",
+      "translation": "幻雪迷宫",
+      "domain": "internal",
+      "glossary_translations": [
+        "幻雪迷宫"
+      ]
+    },
+    {
+      "id": "地名61",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名85",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名110",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名125",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名132",
+      "source": "盗賊王の大宮殿",
+      "translation": "盗贼王的大宫殿",
+      "domain": "internal",
+      "glossary_translations": [
+        "盗贼王的大宫殿"
+      ]
+    },
+    {
+      "id": "地名45",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名108",
+      "source": "のろわれた地下庭園",
+      "translation": "被诅咒的地下庭园",
+      "domain": "internal",
+      "glossary_translations": [
+        "被诅咒的地下庭园"
+      ]
+    },
+    {
+      "id": "地名142",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名95",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名13",
+      "source": "牧舎の配合所",
+      "translation": "牧舍·配合所",
+      "domain": "internal",
+      "glossary_translations": [
+        "牧舍·配合所"
+      ]
+    },
+    {
+      "id": "地名151",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名81",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "图鉴5-1-3",
+      "source": "カンダタ遺跡 夜の間",
+      "translation": "犍陀多遗迹·黑夜",
+      "domain": "internal",
+      "glossary_translations": [
+        "犍陀多遗迹·黑夜"
+      ]
+    },
+    {
+      "id": "地名36",
+      "source": "まどわしの森",
+      "translation": "迷幻之森",
+      "domain": "internal",
+      "glossary_translations": [
+        "迷幻之森"
+      ]
+    },
+    {
+      "id": "地名116",
+      "source": "しゃくねつの大洞くつ",
+      "translation": "灼热大洞窟",
+      "domain": "internal",
+      "glossary_translations": [
+        "灼热大洞窟"
+      ]
+    },
+    {
+      "id": "地名121",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名60",
+      "source": "のろわれた地下庭園",
+      "translation": "被诅咒的地下庭园",
+      "domain": "internal",
+      "glossary_translations": [
+        "被诅咒的地下庭园"
+      ]
+    },
+    {
+      "id": "地名144",
+      "source": "おそろしの大下水道",
+      "translation": "恐怖大下水道",
+      "domain": "internal",
+      "glossary_translations": [
+        "恐怖大下水道"
+      ]
+    },
+    {
+      "id": "地名105",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名137",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名138",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名96",
+      "source": "まぼろし雪の迷宮",
+      "translation": "幻雪迷宫",
+      "domain": "internal",
+      "glossary_translations": [
+        "幻雪迷宫"
+      ]
+    },
+    {
+      "id": "地名73",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名133",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名69",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名26",
+      "source": "魔法屋",
+      "translation": "魔法店",
+      "domain": "internal",
+      "glossary_translations": [
+        "魔法店",
+        "魔法商"
+      ]
+    },
+    {
+      "id": "地名10",
+      "source": "ポッタルランドの屋外",
+      "translation": "波塔鲁之地·屋外",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地·屋外"
+      ]
+    },
+    {
+      "id": "地名139",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名145",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名29",
+      "source": "ポッタルランドの屋外",
+      "translation": "波塔鲁之地·屋外",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地·屋外"
+      ]
+    },
+    {
+      "id": "地名87",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名75",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名79",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名99",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名150",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名143",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名31",
+      "source": "ポッタルランドの屋外",
+      "translation": "波塔鲁之地·屋外",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地·屋外"
+      ]
+    },
+    {
+      "id": "地名78",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名102",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名32",
+      "source": "ポッタルランドの屋外",
+      "translation": "波塔鲁之地·屋外",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔鲁之地·屋外"
+      ]
+    },
+    {
+      "id": "地名58",
+      "source": "いにしえの闘技場",
+      "translation": "古代斗技场",
+      "domain": "internal",
+      "glossary_translations": [
+        "古代斗技场"
+      ]
+    },
+    {
+      "id": "地名11",
+      "source": "牧舎",
+      "translation": "牧舍",
+      "domain": "internal",
+      "glossary_translations": [
+        "牧舍"
+      ]
+    },
+    {
+      "id": "地名140",
+      "source": "まぼろしの大雪道",
+      "translation": "幻之大雪道",
+      "domain": "internal",
+      "glossary_translations": [
+        "幻之大雪道"
+      ]
+    },
+    {
+      "id": "地名89",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名149",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名94",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名57",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名109",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名48",
+      "source": "しゃくねつのほら穴",
+      "translation": "灼热洞穴",
+      "domain": "internal",
+      "glossary_translations": [
+        "灼热洞穴"
+      ]
+    },
+    {
+      "id": "图鉴5-3-3",
+      "source": "いにしえの闘技場",
+      "translation": "古代斗技场",
+      "domain": "internal",
+      "glossary_translations": [
+        "古代斗技场"
+      ]
+    },
+    {
+      "id": "地名101",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "图鉴5-2-6",
+      "source": "竜骨の宝物庫",
+      "translation": "龙骨宝物库",
+      "domain": "internal",
+      "glossary_translations": [
+        "龙骨宝物库"
+      ]
+    },
+    {
+      "id": "地名47",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名111",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名68",
+      "source": "おそろしの大下水道",
+      "translation": "恐怖大下水道",
+      "domain": "internal",
+      "glossary_translations": [
+        "恐怖大下水道"
+      ]
+    },
+    {
+      "id": "地名98",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名25",
+      "source": "ポタの大樹の兵士宿舎",
+      "translation": "波塔大树·士兵宿舍",
+      "domain": "internal",
+      "glossary_translations": [
+        "波塔大树·士兵宿舍"
+      ]
+    },
+    {
+      "id": "地名104",
+      "source": "いにしえの闘技場",
+      "translation": "古代斗技场",
+      "domain": "internal",
+      "glossary_translations": [
+        "古代斗技场"
+      ]
+    },
+    {
+      "id": "地名18",
+      "source": "道具屋",
+      "translation": "道具店",
+      "domain": "internal",
+      "glossary_translations": [
+        "道具店",
+        "道具商"
+      ]
+    },
+    {
+      "id": "地名128",
+      "source": "まどわしの森",
+      "translation": "迷幻之森",
+      "domain": "internal",
+      "glossary_translations": [
+        "迷幻之森"
+      ]
+    },
+    {
+      "id": "地名51",
+      "source": "ちょっと不思議の森",
+      "translation": "有点小不可思议的森林",
+      "domain": "internal",
+      "glossary_translations": [
+        "有点小不可思议的森林"
+      ]
+    },
+    {
+      "id": "地名148",
+      "source": "もっとまどわしの森",
+      "translation": "更深迷幻之森",
+      "domain": "internal",
+      "glossary_translations": [
+        "更深迷幻之森"
+      ]
+    },
+    {
+      "id": "地名103",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名82",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名43",
+      "source": "秘密の通路",
+      "translation": "秘密通道",
+      "domain": "internal",
+      "glossary_translations": [
+        "秘密通道"
+      ]
+    },
+    {
+      "id": "地名14",
+      "source": "ヤンガスたちのいえ",
+      "translation": "杨格斯一行人的家",
+      "domain": "internal",
+      "glossary_translations": [
+        "杨格斯一行人的家"
+      ]
+    }
+  ],
+  "different": [],
+  "unmatched": [
+    {
+      "id": "图鉴5-4-标签2",
+      "source": "けってい",
+      "translation": "确定",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-11",
+      "source": "相手",
+      "translation": "对方",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "标题153-4-1",
+      "source": "少年ヤンガス",
+      "translation": "少年杨格斯",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-3",
+      "source": "血統図を見る",
+      "translation": "查看血统图",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-1",
+      "source": "カーソルいどう",
+      "translation": "移动光标",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-2",
+      "source": "能力の説明を見る",
+      "translation": "查看能力说明",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "界面4-1",
+      "source": "おなか",
+      "translation": "饱腹",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "界面4-2",
+      "source": "つかれ",
+      "translation": "疲劳",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-6",
+      "source": "印を決定",
+      "translation": "确定印记",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "图鉴5-4-标签7",
+      "source": "謎の階段",
+      "translation": "谜之阶梯",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "图鉴5-4-标签4",
+      "source": "スピードいどう",
+      "translation": "快速移动",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "标题153-4-2",
+      "source": "ドラゴンクエスト",
+      "translation": "勇者斗恶龙",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "标题9-0-1",
+      "source": "ドラゴンクエスト 少年ヤンガスと不思議のダンジョン",
+      "translation": "勇者斗恶龙・少年杨格斯・与不可思议的迷宫",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "标题153-2-2",
+      "source": "不思議の盗賊王",
+      "translation": "不可思议的盗贼王",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "图鉴5-4-标签8",
+      "source": "への階段",
+      "translation": "的阶梯",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "图鉴5-4-标签5",
+      "source": "で発見",
+      "translation": "发现",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-5",
+      "source": "おくる",
+      "translation": "赠送",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "图鉴5-4-标签3",
+      "source": "カーソルいどう",
+      "translation": "移动光标",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "标题153-2-3",
+      "source": "もっと不思議の冒険記",
+      "translation": "更不可思议的冒险记",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-8",
+      "source": "もどる",
+      "translation": "返回",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-9",
+      "source": "説明を見る",
+      "translation": "查看说明",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "图鉴5-9-标签9",
+      "source": "スピードいどう",
+      "translation": "快速移动",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "图鉴5-4-标签1",
+      "source": "とじる",
+      "translation": "关闭",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-4",
+      "source": "能力の説明をとじる",
+      "translation": "关闭能力说明",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-2-7",
+      "source": "とじる",
+      "translation": "关闭",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-3-12",
+      "source": "カメラ操作",
+      "translation": "镜头操作",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "帮助2-3-13",
+      "source": "カメラリセット",
+      "translation": "重置镜头",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "标题153-0-1",
+      "source": "ドラゴンクエスト 少年ヤンガス",
+      "translation": "勇者斗恶龙・少年杨格斯",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4732-2-0",
+      "source": "つかれ",
+      "translation": "疲劳",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4732-6-0",
+      "source": "とくせい",
+      "translation": "特性",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4732-7-0",
+      "source": "とくぎ",
+      "translation": "特技",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-1-0",
+      "source": "弱",
+      "translation": "弱",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-2-0",
+      "source": "封",
+      "translation": "封",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-4-0",
+      "source": "眠",
+      "translation": "眠",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-5-0",
+      "source": "痺",
+      "translation": "痹",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-6-0",
+      "source": "混",
+      "translation": "混",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-7-0",
+      "source": "怯",
+      "translation": "怯",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-9-0",
+      "source": "落",
+      "translation": "落",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-11-0",
+      "source": "盗",
+      "translation": "盗",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-13-0",
+      "source": "空",
+      "translation": "空",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-14-0",
+      "source": "竜",
+      "translation": "龙",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-16-0",
+      "source": "悪",
+      "translation": "恶",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-17-0",
+      "source": "氷",
+      "translation": "冰",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-18-0",
+      "source": "獣",
+      "translation": "兽",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-19-0",
+      "source": "虫",
+      "translation": "虫",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-20-0",
+      "source": "炎",
+      "translation": "炎",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-21-0",
+      "source": "鳥",
+      "translation": "鸟",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-23-0",
+      "source": "雷",
+      "translation": "雷",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-25-0",
+      "source": "物",
+      "translation": "物",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-27-0",
+      "source": "強",
+      "translation": "强",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-29-0",
+      "source": "会",
+      "translation": "会",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-30-0",
+      "source": "い",
+      "translation": "待确认",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-31-0",
+      "source": "防",
+      "translation": "防",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-32-0",
+      "source": "掘",
+      "translation": "掘",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-36-0",
+      "source": "浄",
+      "translation": "净",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-40-0",
+      "source": "眠",
+      "translation": "眠",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-41-0",
+      "source": "痺",
+      "translation": "痹",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-42-0",
+      "source": "混",
+      "translation": "混",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-43-0",
+      "source": "怯",
+      "translation": "怯",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-44-0",
+      "source": "鉄",
+      "translation": "铁",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-46-0",
+      "source": "回",
+      "translation": "回",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-47-0",
+      "source": "腹",
+      "translation": "腹",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-48-0",
+      "source": "幸",
+      "translation": "幸",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-49-0",
+      "source": "炎",
+      "translation": "炎",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-50-0",
+      "source": "結",
+      "translation": "结",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-51-0",
+      "source": "盗",
+      "translation": "盗",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-52-0",
+      "source": "毒",
+      "translation": "毒",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-54-0",
+      "source": "旨",
+      "translation": "旨",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-56-0",
+      "source": "植",
+      "translation": "植",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-61-0",
+      "source": "買",
+      "translation": "买",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-63-0",
+      "source": "全",
+      "translation": "全",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-64-0",
+      "source": "氷",
+      "translation": "冰",
+      "reason": "原文没有完全相同的词库键"
+    },
+    {
+      "id": "4737-65-0",
+      "source": "氷",
+      "translation": "冰",
+      "reason": "原文没有完全相同的词库键"
+    }
+  ]
+}
