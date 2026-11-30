@@ -3,10 +3,16 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import term_tokens,patch_mov_subtitles,rebuild_message_table,message_table
+import term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
+ def test_longer_name_record_replacement_updates_utf16_length(self):
+  text='莫力与莫力';encoded=text.encode('utf-16-be')
+  original='莫力'.encode('utf-8')+b'\x01\xff\xff'+bytes([len(encoded)//2])+encoded+b'\x0a'
+  actual=verify_longer_glossary_only_iso.replace_name_in_record(original,'莫力','莫利力')
+  changed='莫利力与莫利力'.encode('utf-16-be')
+  self.assertEqual(actual,'莫利力'.encode('utf-8')+b'\x01\xff\xff'+bytes([len(changed)//2])+changed+b'\x0a')
  def setUp(self):self.registry={'atlas':{'スライム':['史莱姆']},'internal':{'鍛冶屋':['铁匠','铁匠铺']}}
  def test_glossary_update_changes_all_uses(self):
   text='{{term:atlas:スライム}}和{{term:atlas:スライム}}'
