@@ -132,6 +132,11 @@ class TermTokenTests(unittest.TestCase):
   registry['internal']['メラ']=['新火球']
   self.assertEqual(term_tokens.expand('{{term:internal:メラの杖}}',registry),'新火球之杖')
   self.assertEqual(term_tokens.expand('{{term:internal:メラミ}}',registry),'美拉米')
+ def test_character_name_does_not_follow_spell_name(self):
+  registry=term_tokens.load_registry();marker='{{term:atlas:ホイミン}}'
+  before=term_tokens.expand(marker,registry)
+  registry['internal']['ホイミ']=['新咒文']
+  self.assertEqual(term_tokens.expand(marker,registry),before)
  def test_system_name_can_follow_or_override_its_component(self):
   registry=term_tokens.load_registry();marker='{{term:internal:カンダタのマスク}}'
   self.assertEqual(term_tokens.expand(marker,registry),'犍陀多的面具')
