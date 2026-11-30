@@ -1,0 +1,21 @@
+{
+  "method": "按原文和完整记录上下文核对，普通动作不强制绑定技能词条。",
+  "entries": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3337",
+      "source": "「あたしがカオをあらうとそのうち大雨が　ふるみゃーっ。……ウソみゃ。",
+      "normalized_match": "かおをあらう",
+      "term": "かおをあらう",
+      "domain": "internal",
+      "variant": 0,
+      "literal": "洗脸",
+      "positions": [
+        12916,
+        12917,
+        12918
+      ],
+      "judgment": "普通动作描述：猫说自己洗脸后会下雨，不足以确认是在称呼技能名；不绑定。"
+    }
+  ]
+}
