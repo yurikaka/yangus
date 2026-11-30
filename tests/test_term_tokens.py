@@ -175,6 +175,12 @@ class TermTokenTests(unittest.TestCase):
   registry['internal']['怪物预设昵称:7d:0096']=['新昵称']
   self.assertEqual(term_tokens.expand(first,registry),'新昵称')
   self.assertEqual(term_tokens.expand(second,registry),'小多拉')
+ def test_character_role_title_and_default_entries_share_identity(self):
+  registry=term_tokens.load_registry();full='{{term:internal:モンスターじいさん}}';preset='{{term:internal:怪物预设昵称:7d:0152}}'
+  self.assertEqual(term_tokens.expand(full,registry),term_tokens.expand(preset,registry))
+  registry['internal']['モンスターじいさん']=['怪物爷爷']
+  self.assertEqual(term_tokens.expand(preset,registry),'怪物爷爷')
+  self.assertEqual(term_tokens.expand('{{term:internal:怪物预设昵称:7e:0154}}',registry),'怪物爷爷')
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

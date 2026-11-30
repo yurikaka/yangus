@@ -1,0 +1,74 @@
+{
+  "terms": [
+    {
+      "source": "大工のカーペー",
+      "translation": "{{term:internal:大工}}{{term:internal:カーペー}}"
+    },
+    {
+      "source": "道具屋キュリオ",
+      "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
+    },
+    {
+      "source": "武器屋アムズ",
+      "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+    },
+    {
+      "source": "鍛冶屋ブラミ",
+      "translation": "{{term:internal:鍛冶屋|0}}{{term:internal:ブラミ}}"
+    },
+    {
+      "source": "村長シュロ",
+      "translation": "村长{{term:internal:シュロ}}"
+    },
+    {
+      "source": "保険屋ランス",
+      "translation": "保险店{{term:internal:ランス}}"
+    },
+    {
+      "source": "魔法屋マギー",
+      "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
+    },
+    {
+      "source": "モンスターじいさん",
+      "translation": "{{term:internal:モンスター}}老人"
+    }
+  ],
+  "contextual_updates": [
+    {
+      "key": "怪物预设昵称:7d:0152",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:モンスターじいさん}}",
+      "reason": "该角色表中的三个怪物老人条目引用相同固定称谓，保留上下文键。"
+    },
+    {
+      "key": "怪物预设昵称:7d:0153",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:モンスターじいさん}}",
+      "reason": "该角色表中的三个怪物老人条目引用相同固定称谓，保留上下文键。"
+    },
+    {
+      "key": "怪物预设昵称:7d:0154",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:モンスターじいさん}}",
+      "reason": "该角色表中的三个怪物老人条目引用相同固定称谓，保留上下文键。"
+    },
+    {
+      "key": "怪物预设昵称:7e:0152",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:モンスターじいさん}}",
+      "reason": "该角色表中的三个怪物老人条目引用相同固定称谓，保留上下文键。"
+    },
+    {
+      "key": "怪物预设昵称:7e:0153",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:モンスターじいさん}}",
+      "reason": "该角色表中的三个怪物老人条目引用相同固定称谓，保留上下文键。"
+    },
+    {
+      "key": "怪物预设昵称:7e:0154",
+      "before": "{{term:internal:モンスター}}老人",
+      "after": "{{term:internal:モンスターじいさん}}",
+      "reason": "该角色表中的三个怪物老人条目引用相同固定称谓，保留上下文键。"
+    }
+  ]
+}

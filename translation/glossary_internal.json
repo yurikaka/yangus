@@ -9454,7 +9454,7 @@
     {
       "source": "怪物预设昵称:7d:0152",
       "translations": [
-        "{{term:internal:モンスター}}老人"
+        "{{term:internal:モンスターじいさん}}"
       ],
       "category": "怪物预设昵称",
       "status": "游戏预设现用译名，待审查",
@@ -9464,7 +9464,7 @@
     {
       "source": "怪物预设昵称:7d:0153",
       "translations": [
-        "{{term:internal:モンスター}}老人"
+        "{{term:internal:モンスターじいさん}}"
       ],
       "category": "怪物预设昵称",
       "status": "游戏预设现用译名，待审查",
@@ -9474,7 +9474,7 @@
     {
       "source": "怪物预设昵称:7d:0154",
       "translations": [
-        "{{term:internal:モンスター}}老人"
+        "{{term:internal:モンスターじいさん}}"
       ],
       "category": "怪物预设昵称",
       "status": "游戏预设现用译名，待审查",
@@ -11854,7 +11854,7 @@
     {
       "source": "怪物预设昵称:7e:0152",
       "translations": [
-        "{{term:internal:モンスター}}老人"
+        "{{term:internal:モンスターじいさん}}"
       ],
       "category": "怪物预设昵称",
       "status": "游戏预设现用译名，待审查",
@@ -11864,7 +11864,7 @@
     {
       "source": "怪物预设昵称:7e:0153",
       "translations": [
-        "{{term:internal:モンスター}}老人"
+        "{{term:internal:モンスターじいさん}}"
       ],
       "category": "怪物预设昵称",
       "status": "游戏预设现用译名，待审查",
@@ -11874,7 +11874,7 @@
     {
       "source": "怪物预设昵称:7e:0154",
       "translations": [
-        "{{term:internal:モンスター}}老人"
+        "{{term:internal:モンスターじいさん}}"
       ],
       "category": "怪物预设昵称",
       "status": "游戏预设现用译名，待审查",
@@ -13420,6 +13420,86 @@
       "status": "游戏预设现用译名，待审查",
       "basis": "part21_full_draft.json 7e:0321；原文 ピサーラ",
       "notes": "这是游戏预设昵称而非玩家输入；按表和编号独立管理，不按同名自动合并。"
+    },
+    {
+      "source": "大工のカーペー",
+      "translations": [
+        "{{term:internal:大工}}{{term:internal:カーペー}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "道具屋キュリオ",
+      "translations": [
+        "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "武器屋アムズ",
+      "translations": [
+        "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "鍛冶屋ブラミ",
+      "translations": [
+        "{{term:internal:鍛冶屋|0}}{{term:internal:ブラミ}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "村長シュロ",
+      "translations": [
+        "村长{{term:internal:シュロ}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "保険屋ランス",
+      "translations": [
+        "保险店{{term:internal:ランス}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "魔法屋マギー",
+      "translations": [
+        "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "モンスターじいさん",
+      "translations": [
+        "{{term:internal:モンスター}}老人"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
     }
   ],
   "reference_policy": {
