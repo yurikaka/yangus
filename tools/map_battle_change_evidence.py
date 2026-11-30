@@ -40,7 +40,7 @@ def main():
             elif e['source'] != c.get('source'): state='历史与当前输入原文片段不同'
             elif e['source'] not in g['日文候选片段']: state='输入原文与基线候选片段不一致'
             elif c.get('translation') not in g['中文候选片段']: state='当前输入译文与基线候选片段不一致'
-            elif e['after'] != c['translation']: state='后续译文不同，待追溯'
+            elif e['after'] != c['translation']: state='历史译文与当前不同，待追溯'
             else: state='原文及译文片段与r327一致'
             row['状态']=state;counts[state]+=1;events.append(row)
     matches=[e for e in events if e['状态']=='原文及译文片段与r327一致']
