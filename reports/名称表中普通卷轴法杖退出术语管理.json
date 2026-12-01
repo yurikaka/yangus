@@ -1,0 +1,165 @@
+{
+  "reason": "名称表中的普通卷轴与法杖效果描述退出术语管理，系列咒文及技能名称继续保留。",
+  "reasons": {
+    "マヒの杖": "按普通效果或用途描述的卷轴与法杖；现有资料未显示其包含DQ专名。",
+    "クオーターの杖": "按普通效果或用途描述的卷轴与法杖；现有资料未显示其包含DQ专名。",
+    "ゲキドの杖": "按普通效果或用途描述的卷轴与法杖；现有资料未显示其包含DQ专名。",
+    "しあわせの杖": "按普通效果或用途描述的卷轴与法杖；现有资料未显示其包含DQ专名。",
+    "はりつけの巻物": "按普通效果或用途描述的卷轴与法杖；现有资料未显示其包含DQ专名。",
+    "大部屋の巻物": "按普通效果或用途描述的卷轴与法杖；现有资料未显示其包含DQ专名。",
+    "ぎゃくてんの杖": "按普通效果或用途描述的卷轴与法杖；现有资料未显示其包含DQ专名。"
+  },
+  "removed_entries": [
+    {
+      "source": "マヒの杖",
+      "translations": [
+        "麻痹之杖"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "クオーターの杖",
+      "translations": [
+        "四分之杖"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ゲキドの杖",
+      "translations": [
+        "激怒之杖"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "しあわせの杖",
+      "translations": [
+        "幸福之杖"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "はりつけの巻物",
+      "translations": [
+        "定身卷轴"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "大部屋の巻物",
+      "translations": [
+        "大房间卷轴"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ぎゃくてんの杖",
+      "translations": [
+        "逆转之杖"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    }
+  ],
+  "glossary_changes": [],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 606,
+      "id": "0a:0002",
+      "before": "{{term:internal:大部屋の巻物}}",
+      "after": "大房间卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 625,
+      "id": "0a:0021",
+      "before": "{{term:internal:はりつけの巻物}}",
+      "after": "定身卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 649,
+      "id": "0b:0007",
+      "before": "{{term:internal:ぎゃくてんの杖}}",
+      "after": "逆转之杖"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 650,
+      "id": "0b:0008",
+      "before": "{{term:internal:クオーターの杖}}",
+      "after": "四分之杖"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 651,
+      "id": "0b:0010",
+      "before": "{{term:internal:ゲキドの杖}}",
+      "after": "激怒之杖"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 657,
+      "id": "0b:0016",
+      "before": "{{term:internal:しあわせの杖}}",
+      "after": "幸福之杖"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 678,
+      "id": "0b:0038",
+      "before": "{{term:internal:マヒの杖}}",
+      "after": "麻痹之杖"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5842,
+      "id": "8c:0674",
+      "before": "{{term:internal:大部屋の巻物}}！呵呵呵。",
+      "after": "大房间卷轴！呵呵呵。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5866,
+      "id": "8c:0682",
+      "before": "{{term:internal:大部屋の巻物}}。然后",
+      "after": "大房间卷轴。然后"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8839,
+      "id": "8c:1778",
+      "before": "{{term:internal:大部屋の巻物}}……",
+      "after": "大房间卷轴……"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8865,
+      "id": "8c:1786",
+      "before": "{{term:internal:大部屋の巻物}}",
+      "after": "大房间卷轴"
+    }
+  ],
+  "atlas_changes": []
+}

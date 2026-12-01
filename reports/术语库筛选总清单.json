@@ -2,9 +2,9 @@
   "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
-    "translation/part21_full_draft.json": "8d166eeebe6075fbbe5c114440b480c3253a88d7fdac720638c1e39127bb8ff8",
+    "translation/part21_full_draft.json": "9e639903a9854540e5c2f716ae53e27c8c7848f2a96472bdb3fa8556a0d3e2f0",
     "reports/术语库范围人工逐项判断.json": "f4c47f7d247c1268849a783ed6dbf10dd7761aad51b430a1a86aaf49dce578a7",
-    "translation/battle_messages_draft.json": "37b76b4db852ee42766a36290309cdb1abd961834bbdffd9c416e1c62ff6f640",
+    "translation/battle_messages_draft.json": "d7dc44749174ea07bb8ce63b333ecfae06d52328260c95175ac85a7f73a7b05f",
     "translation/opening_events_draft.json": "4d72a7f50ee0c636de8955dbf8caf6c053370d4d9ad028741f1226a45981fb7f",
     "translation/shared_scenes/slot-4742.json": "12c40a5a1986302cb128ad2c40662d713f1768d0b20c77e461cd4f77d5295d7b",
     "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
@@ -20,12 +20,12 @@
     "translation/shared_scenes/slot-4746.json": "447bd152e84fea74f91037d2ea0865f7170988edd56b8c9fa9b6ba70c45ba84d",
     "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
-    "translation/glossary_internal.json": "e8e27068ae26db2c44a90a7f6b718775a2c1e98bae08322d835a22548d5e7d28"
+    "translation/glossary_internal.json": "d36888344fdaac17ce9c875e2aa1f8b93bbaf0fbb70f06a1ecab9b12a4352e44"
   },
   "counts": {
     "图鉴或用户依据": 1103,
     "人工核对保留": 120,
-    "名册依据": 899
+    "名册依据": 892
   },
   "entries": [
     {
@@ -16237,19 +16237,6 @@
     },
     {
       "domain": "internal",
-      "source": "大部屋の巻物",
-      "category": "道具",
-      "translations": [
-        "大房间卷轴"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0a:0002"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "銀のたてごとの巻物",
       "category": "道具",
       "translations": [
@@ -16271,19 +16258,6 @@
       "status": "名册依据",
       "evidence": [
         "0a:0004"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "はりつけの巻物",
-      "category": "道具",
-      "translations": [
-        "定身卷轴"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0a:0021"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -16367,45 +16341,6 @@
     },
     {
       "domain": "internal",
-      "source": "ぎゃくてんの杖",
-      "category": "道具",
-      "translations": [
-        "逆转之杖"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0b:0007"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "クオーターの杖",
-      "category": "道具",
-      "translations": [
-        "四分之杖"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0b:0008"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "ゲキドの杖",
-      "category": "道具",
-      "translations": [
-        "激怒之杖"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0b:0010"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "こおりのいきの杖",
       "category": "道具",
       "translations": [
@@ -16440,19 +16375,6 @@
       "status": "名册依据",
       "evidence": [
         "0b:0015"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "しあわせの杖",
-      "category": "道具",
-      "translations": [
-        "幸福之杖"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0b:0016"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -16596,19 +16518,6 @@
       "status": "名册依据",
       "evidence": [
         "0b:0036"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "マヒの杖",
-      "category": "道具",
-      "translations": [
-        "麻痹之杖"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0b:0038"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
