@@ -1,0 +1,280 @@
+{
+  "method": "对已登记退出记录的原文与既有系列资料、现存怪物图鉴做完全匹配；记录来源，不自动决定恢复。",
+  "limitations": "仅覆盖文件名匹配且含removed_entries的报告；不能由系列资料自动证明普通词是专名，未命中不代表不属于系列专名。",
+  "input_sha256": {
+    "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
+    "translation/glossary_internal.json": "e00d7b5711d30aa4517066b07baee3907b9082933d969e2fc1be39a06f7e4f0a",
+    "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
+    "reports/名称表中普通剧情物品与类别退出术语管理.json": "c981cfa5b30d48890a98937d25ee8c1f31d9c7418fd088ea5d68aa8213ff9d14",
+    "reports/名称表中普通印记描述退出术语管理.json": "638f3c6fa370a3ac35a7113154fc28edd60f4d15329ccf1caca7c97e33c44188",
+    "reports/名称表中普通卷轴法杖退出术语管理.json": "f242efda9512b36e8824b7278ba1d13fa53bf927054153f6046c2515466de5ab",
+    "reports/名称表中普通材料及陷阱退出术语管理.json": "86b8278e2dc7d335392c3a715f42a7c8bdb4a924c2201e4cddb9f570585e2c35",
+    "reports/名称表中普通武器与器具退出术语管理.json": "30747c95a6e62e556e772750457d0b1ce9026993b49aae6162e0fd85e446b4b8",
+    "reports/名称表中普通药草及容器退出术语管理.json": "06bd49ffe0a4e59c19e630b6e7928694eafc9a1e0e3c179c05db3350939a1d26",
+    "reports/名称表中普通装备及器具退出术语管理.json": "72e21237f3770cc1950cb20fdda0c962c19d3f7f09df9542d4a277b5409ffa78",
+    "reports/名称表中普通道具效果退出术语管理.json": "acf52fe9d2e8512f844919c325d7064c6f497b820b7f698257568647218e2d85",
+    "reports/名称表中普通道具状态描述退出术语管理.json": "38a194c3fa06cf55d12b5ad18f63f01e901d67f84299a9f86a984f7adff47166",
+    "reports/名称表中普通食品及器具退出术语管理.json": "7b7421e2bee1f3d459a1b16304e3706f4e3119b0dde3f561397f9de6c54e329b",
+    "reports/名称表中普通饰品效果退出术语管理.json": "4e11c8e2be96c701c1bc659a517a4a55f0a02da355403bd23fc304c0afeb094e",
+    "reports/咒文技能与普通道具组合退出术语管理.json": "f98c979308cbbbb295a398bc55222669708d8f12165ed5edfd607726b1574934",
+    "reports/怪物系别普通词根退出术语管理.json": "fb8e80ed840b6cae6f055db1d33bea5620d47ec7bf1e1d05d040c19ddf96936a",
+    "reports/普通功能类别与操作退出术语管理.json": "08b1fef81321088d84c0564c90951ddea14912631d51ca1d5bcb14dfa779043a",
+    "reports/普通动作力尽退出术语管理.json": "e4b9ed064bf46eb48ffff0d4d372abc6e53a74dc364d6fba5a54e322edc4a2d5",
+    "reports/普通战斗状态退出术语管理.json": "467b3b0ec2dd70a79bb3614274ddaf785c08da578a4f9a2e1e1ffaa155cf4e56",
+    "reports/普通敬称群体称呼与复活描述退出术语管理.json": "4cdbaba86f38c214593e04b044fdd12b3ef85c96ccdd6eb60a7ba9bcd2b7295b",
+    "reports/普通斗志状态及描述称号退出术语管理.json": "762b4a1dbf6aa0c99d634922c8574c8a76a43ded0738b7efd978f0535fe2bb64",
+    "reports/普通机制状态及身份退出术语管理.json": "e9cb8fcf49b7c64796ecf33738ccbb97f96cba1af219caaa3af1eaabc3898e09",
+    "reports/普通材料与部件名称退出术语管理.json": "a8a60def488e7f00f436109107bddd768a06d81c525817a25c4fb5ca3cb6b0d3",
+    "reports/普通毒字退出术语管理.json": "60d2f01561027e6da72e8148256f042e8c4ac19adb5d470aff7d630749bebf35",
+    "reports/普通称呼描述操作退出术语管理.json": "3efa5dc529d6aff64fbbc7bfc63a7a3f5416a8d308e6f9f5592c772da4010500",
+    "reports/普通称谓职业及参数退出术语管理.json": "ea748dd16c35f999646400889a021aeaa30fd2603368789744775dbdc1842fd8",
+    "reports/普通系统机制与物体退出术语管理.json": "88c69219b01b58a0c610f9b12420b60345ce869f83dbdb593d755172c465be20",
+    "reports/普通群体与剧情描述退出术语管理.json": "e0231585f9165b3bcd184a4852895a213fe3c6fdf85e1b7e2397ec308b209733",
+    "reports/普通菜单动作退出术语管理.json": "cc321c9bc035c1a8d0ce11f361bc921c1e914cdd7cbeeb64ccb6105f37cf3755",
+    "reports/普通说明标题与人名称谓退出术语管理.json": "25144566ec008e80370c4579c2f5ac27b315f42aba99724b3a2c0d603ef030b9",
+    "reports/未鉴定随机外观普通名称退出术语管理.json": "bfe13eb11cad22e986763e98cd91d6aa1e05705d7d4568e4ccf0024e3b041103",
+    "reports/犍陀多普通手下称呼退出术语管理.json": "adec81cdf6e3a4d4d3c84663d3fe78faa05b3eed822f5e044b86fa22196cdacc",
+    "reports/通用类别菜单及匿名标签退出术语管理.json": "ea4c10994f2f25d3557e8905fb53faeca905b098cbd0341a9778d083a7f8faa8"
+  },
+  "counts": {
+    "reports": 30,
+    "removed_records_scanned": 905,
+    "source_candidates": 13
+  },
+  "entries": [
+    {
+      "source": "毒消し草",
+      "former_category": "道具",
+      "former_translations": [
+        "解毒草"
+      ],
+      "removal_report": "reports/名称表中普通药草及容器退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Antidotal_herb"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "特やくそう",
+      "former_category": "道具",
+      "former_translations": [
+        "特级{{term:internal:やくそう}}"
+      ],
+      "removal_report": "reports/名称表中普通药草及容器退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Special_medicine"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "やくそう",
+      "former_category": "道具",
+      "former_translations": [
+        "药草"
+      ],
+      "removal_report": "reports/名称表中普通药草及容器退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Medicinal_herb"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "上やくそう",
+      "former_category": "道具",
+      "former_translations": [
+        "上等{{term:internal:やくそう}}"
+      ],
+      "removal_report": "reports/名称表中普通药草及容器退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Strong_medicine"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "兵士の剣",
+      "former_category": "道具",
+      "former_translations": [
+        "士兵的剑"
+      ],
+      "removal_report": "reports/名称表中普通装备及器具退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Soldier%27s_sword"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "おおかなづち",
+      "former_category": "道具",
+      "former_translations": [
+        "大铁锤"
+      ],
+      "removal_report": "reports/名称表中普通装备及器具退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Sledgehammer"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "こうらの盾",
+      "former_category": "道具",
+      "former_translations": [
+        "甲壳盾"
+      ],
+      "removal_report": "reports/名称表中普通装备及器具退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Shell_shield"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "ウォーハンマー",
+      "former_category": "道具",
+      "former_translations": [
+        "战锤"
+      ],
+      "removal_report": "reports/名称表中普通装备及器具退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/War_hammer"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "賢者の杖",
+      "former_category": "道具",
+      "former_translations": [
+        "贤者法杖"
+      ],
+      "removal_report": "reports/名称表中普通道具效果退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Sage%27s_staff"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "こんぼう",
+      "former_category": "道具",
+      "former_translations": [
+        "棍棒"
+      ],
+      "removal_report": "reports/名称表中普通食品及器具退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Oaken_club"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "どうのつるぎ",
+      "former_category": "道具",
+      "former_translations": [
+        "铜剑"
+      ],
+      "removal_report": "reports/名称表中普通食品及器具退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Copper_sword"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "ほねつきにく",
+      "former_category": "食物",
+      "former_translations": [
+        "带骨肉"
+      ],
+      "removal_report": "reports/名称表中普通食品及器具退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "no-zh-anywhere",
+          "url": "https://dragonquest.fandom.com/wiki/Meaty_treat"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    },
+    {
+      "source": "しもふりにく",
+      "former_category": "食物",
+      "former_translations": [
+        "霜降肉"
+      ],
+      "removal_report": "reports/名称表中普通食品及器具退出术语管理.json",
+      "references": [
+        {
+          "category": "item",
+          "status": "no-zh-anywhere",
+          "url": "https://dragonquest.fandom.com/wiki/Beastie_bites"
+        }
+      ],
+      "exact_atlas_match": false,
+      "currently_restored": false,
+      "review_status": "待人工复核"
+    }
+  ]
+}
