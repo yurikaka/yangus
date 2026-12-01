@@ -1,24 +1,24 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "754d86bdfea0d4ebb7edc8525e9423ab868a64e74f1019bf40eb3ae913250c8b",
+  "internal_sha256": "59f7ce9ba04452493fb18be9722ce4700552adebd1d71e82fffaa125f9297b5e",
   "method": "从Git读取转换前结构化消息及登记字幕，展开术语后比较完整JSON；仅对明确列出的原始字节恒等编辑进行归一化，构建时核对源字节。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
     "files": 69,
     "rows": 87886,
-    "tagged_rows": 30574,
+    "tagged_rows": 30533,
     "mismatched_files": 0
   },
   "files": [
     {
       "path": "translation/opening_events_draft.json",
       "baseline_sha256": "ae23712514647fa3404abda43478f6887f00d306742b63ba0415b138c980db2b",
-      "tagged_sha256": "2b61ab98fa5ff58c053b35241eccc8c53d4b9737c097e711346a1e35070469d2",
+      "tagged_sha256": "bf5edf29b60b7d58082a4cc5307cb16ce24fc90aac10e8daef666bbc44b9b6ca",
       "rows": 616,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 218
+      "tagged_rows": 217
     },
     {
       "path": "translation/menu_settings_draft.json",
@@ -32,7 +32,7 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "388e99b27703d82d8b910a4bf5be7f29f0549b0251fe880b455cad7000c51a0e",
+      "tagged_sha256": "35699279da8cdf922b42519d2e29059df74b07b699eb035161f3bb16d1f79e5a",
       "rows": 4888,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [
@@ -55,7 +55,7 @@
           "translation": "水"
         }
       ],
-      "tagged_rows": 1885
+      "tagged_rows": 1883
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -69,317 +69,317 @@
     {
       "path": "translation/shared_scenes/slot-4742.json",
       "baseline_sha256": "5e3c3b1c98e57c7c5035a000064b2f2a247febc263baeafb987b29f4ddde60c0",
-      "tagged_sha256": "850467d391e41d529cf4a9478f6dddd86487cc4114815fcf3c913813997bd377",
+      "tagged_sha256": "969ee7bd05b490c8e8bdc6e366c009af2c2da18488bae49b06f7fcccd7872328",
       "rows": 5126,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 1883
+      "tagged_rows": 1882
     },
     {
       "path": "translation/shared_scenes/slot-4743.json",
       "baseline_sha256": "d78474ce272d9be661222168deae686710407505e48843e1e5e84cda6cdd3c1a",
-      "tagged_sha256": "32b3c9a79691dac45b0f5dc51017ecd1caa0fe347ebcf16fc80f1563f12b8cfa",
+      "tagged_sha256": "9be9390226780e9485dbb47f7516fc303e0b73e69c572a3ce502deac6cb8a123",
       "rows": 468,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 159
+      "tagged_rows": 158
     },
     {
       "path": "translation/shared_scenes/slot-4744.json",
       "baseline_sha256": "2eb5befeeb29e88a74fdc9780d956428ff97ba370ad8ae85fe47e993ca6d3804",
-      "tagged_sha256": "5c19a970d589c5054a098fd9948489dcf1b149ca8c409db866455a91386a4abf",
+      "tagged_sha256": "120bf4a3a6f1776de083f135db1e31261ef61145eec39cd5f03a4c22c17ba208",
       "rows": 1338,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 568
+      "tagged_rows": 567
     },
     {
       "path": "translation/shared_scenes/slot-4745.json",
       "baseline_sha256": "ff609312b0278d3ccc4561fc15114caedcba342b481387706d0de8eb64db8d63",
-      "tagged_sha256": "4a9346064de17c0d1dd0c084cece047522801f73ac99e23fa0c13adf13f55e7f",
+      "tagged_sha256": "e7ff92b9da6fc93b38f419c3da67b11c5f0f443b66ec54aa5b5649c99332c8af",
       "rows": 1124,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 400
+      "tagged_rows": 399
     },
     {
       "path": "translation/shared_scenes/slot-4746.json",
       "baseline_sha256": "b85fb26ad12c8ab20970842e8ee6b5b916f7ebf8807fcaa04943a2670301ec17",
-      "tagged_sha256": "49d9ad0fb1eabdaff95236ee1ba2fc8bb0d9fb6fe6c0d86c4d35bdac9c1f1309",
+      "tagged_sha256": "a4cc11c63da85648ab0a7870a6d9a6afb7b0eed7857dffe3a39fabb20c67dd9c",
       "rows": 1691,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 698
+      "tagged_rows": 697
     },
     {
       "path": "translation/shared_scenes/slot-4747.json",
       "baseline_sha256": "c037dcdc466cdd3a8dd22ee75ad39ee7f01d9116d9a6f3a4b9642dc7aff640bf",
-      "tagged_sha256": "ea51fc0c76300af0523cd9c5b5c21089dc7e64a1fbd8e154de6c51940d221362",
+      "tagged_sha256": "c1085e7d2967908d448ec5fc75a2bbefea799044e7ad17b1152ed1b848a843e5",
       "rows": 878,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 299
+      "tagged_rows": 298
     },
     {
       "path": "translation/shared_scenes/slot-4750.json",
       "baseline_sha256": "78ead27d460746b4a7d800521aa9308731fe86f91cdc5726fb133b02b596ed72",
-      "tagged_sha256": "6c102d3e7fdb9b56c088d81bb3e03abb1a7eec4c06f2e6d8af2fc838e25f9515",
+      "tagged_sha256": "0c3c5b1ee9f17bc871a5e2165ce8bb23e7929fcfc87e96e42deb1f9ecaf7a118",
       "rows": 1242,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 391
+      "tagged_rows": 390
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",
       "baseline_sha256": "212d63dcaf1de4c9e134cedce625ca0428fd71171fa91b9de29b09647d956cf6",
-      "tagged_sha256": "c30702b992d974ab60ae203ec6af4065d26cc8651ca661088fe685f9693057b4",
+      "tagged_sha256": "12b7f1bb780400276fe60f9c5cc9cf866d63d5bf4622a7b62cf229eb33b2fa7c",
       "rows": 1148,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 387
+      "tagged_rows": 386
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
       "baseline_sha256": "81b93b1a2d2947b584765a3b571bcfe17a1e3a66638f639a5f5792146d932a66",
-      "tagged_sha256": "9cf13acb0f1fe049c5d02b6b37fec2abbb428547e9d847821a44d0c8af497a95",
+      "tagged_sha256": "acab233178c2e2ffb66ec312e39f5ea220361e718e6bb60ef1bc1e56ac045832",
       "rows": 732,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 264
+      "tagged_rows": 263
     },
     {
       "path": "translation/shared_scenes/slot-4753.json",
       "baseline_sha256": "16bf0ee8f2a1681d6d70f5871dfd15d98797687f81d442766c29009d7670cd7c",
-      "tagged_sha256": "83ab118e02f3c58459b41a50c11d4dc2ed732e0885eba23603c9d58c16116192",
+      "tagged_sha256": "b5fe92dd7fde166a977b10eb522bd20c4953818dc3f01e5d72d1bd01a7586f81",
       "rows": 1841,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 785
+      "tagged_rows": 784
     },
     {
       "path": "translation/shared_scenes/slot-4754.json",
       "baseline_sha256": "a032ad05e8db02cbebcdf315a12f2809356e0b179101b0c6100bcfb1cee3bdb5",
-      "tagged_sha256": "db71411b3c11a8d9235c02bfa364a40bdb221a758940a2bd5ae82dd3190d600a",
+      "tagged_sha256": "d169291b21fbef82ef69cd4025c79c0f98d3ed686a8e13a7ae19f2d97e8e7805",
       "rows": 667,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 179
+      "tagged_rows": 178
     },
     {
       "path": "translation/shared_scenes/slot-4755.json",
       "baseline_sha256": "b2289ccaef55e08c18efcdf9130b6fa77d375f6bc59173de18623906a88c8ab6",
-      "tagged_sha256": "c25de1cb011908300aa92d806ea8080bbed493cd9fa51a430bfa26c6b52fa875",
+      "tagged_sha256": "91bfc294b88515192c807c5e98bb36465c7f14e4ec315ac65da81cf5a3a42625",
       "rows": 467,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 159
+      "tagged_rows": 158
     },
     {
       "path": "translation/shared_scenes/slot-4757.json",
       "baseline_sha256": "3effb2fbe16ecc06e020be4cc9615c59b49f9ff8ae3597f1df8f90997b1db590",
-      "tagged_sha256": "59a503a5991f11b8347ed25e2449bc56532f580142c3ba650f919bfa8284518f",
+      "tagged_sha256": "ad80fb03702fe85781c2a8e69ba11d621dfcdc841cd4f485c69691ed9f16b205",
       "rows": 744,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 236
+      "tagged_rows": 235
     },
     {
       "path": "translation/shared_scenes/slot-4758.json",
       "baseline_sha256": "16167c95d97d66e7c59ff50d1732d077e18a7d57bc672b9b39c294a7f0e597c9",
-      "tagged_sha256": "ce1c5a2b89c4d4ad154130a05cad287219d2f8eadf188a3c7950eb79677016dd",
+      "tagged_sha256": "5f8c6011712ef2b1b94982161683735608db4f8af04516b3c6df935847278132",
       "rows": 1208,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 430
+      "tagged_rows": 429
     },
     {
       "path": "translation/shared_scenes/slot-4766.json",
       "baseline_sha256": "a54e89aebf0da059a91afe1aa0155f8e6d2c77c0f22ca7e338e1b26ad74a4303",
-      "tagged_sha256": "9f4a1b2216394ef663a05f168060c6c2aafe076ae90af6f6a030965f8ae0cc64",
+      "tagged_sha256": "ff6d36ba3ff1d68e07206bef0eafa367f37dbc90e4805f479c91f00f74b03191",
       "rows": 479,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 162
+      "tagged_rows": 161
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
       "baseline_sha256": "e23256960d324086b30c26eaed8ba91fbbc559389487625ecf7feb610e0fba8f",
-      "tagged_sha256": "c123922c1f9977596f4c315a264485dbd42cfb9518d8ca6ee80e52b0ab1fa6c5",
+      "tagged_sha256": "b66a4952365fd33c70efbecef12b35175df5bff54fd7f4e77fd497bbe21a9e61",
       "rows": 2661,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 1036
+      "tagged_rows": 1035
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
       "baseline_sha256": "c7ddeb3de1ed702cd3bb44108cd3846910af02b58d633cb490afbe68db67c3d4",
-      "tagged_sha256": "720ecbc274389678b570392cabc2a2b8e5f60893d137d0dc02ce930a38104c68",
+      "tagged_sha256": "722062fad7e5289385be8a1944ff7fe131eade94a57c8e64ccd9284b87bb9b20",
       "rows": 2420,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 988
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "baseline_sha256": "50e40e8eb9483fb101eb00f0bbb85de8a3f193a791117fa567a2a33925d35ae3",
-      "tagged_sha256": "49c73f52e08696b3d786527098925220651824467e921d046974c2cb87ba615e",
-      "rows": 2439,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 983
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "baseline_sha256": "db29f8eb0a34477ae44f16aa5f7e602a7a2e239f2f68717e57cbe4608ddba9cd",
-      "tagged_sha256": "2c3aa320f94513443de9ba39b3a91096730cf7a2d52d19630dd726b5cd4308cb",
-      "rows": 2440,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 989
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "baseline_sha256": "8d71cef967fc961e97c55f9ed99d7c3e5eff32e04c563ca8e1f603bb8a804de5",
-      "tagged_sha256": "c772846cc4662b9fda2b828abaaee76d73fce6bca7455e0ea9ddeeeaf2e7e465",
-      "rows": 2477,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 989
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "baseline_sha256": "e4644c56e6295ebeb5aed3f0ce8a5c9cbd7aa4d02ddce890c656e844662a93fb",
-      "tagged_sha256": "6ac687faac972ffa0bbf606d0f76e15a4f08c1830a7ab64d1491c95c8589bd90",
-      "rows": 2428,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 990
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "baseline_sha256": "8ac178d594b29b2cbeff175efeb12ea2630377902a2d828c5ea5e1c9c21fcbc8",
-      "tagged_sha256": "d9d41c92aacfb10de438685924fc5f54698b64b4c2825d359f52cbd77cefcd85",
-      "rows": 2396,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 981
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "baseline_sha256": "b74aa8e5a8e85b2e7db46412866b7404aa7fe605146f434fd863ddb2a03c95d5",
-      "tagged_sha256": "44e79acd990a2fba1d4f2b013ae93eaafc91778e6491bae6927e4426344de812",
-      "rows": 2425,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 988
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "baseline_sha256": "60ffee45ed44dac333957cf261e5dee6068b928159b4ae419c4b591c5dc7a8e2",
-      "tagged_sha256": "388d31e93637355a7b874980696cf7513e2fff907b8ce532a92920f25ca48006",
-      "rows": 2427,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
       "tagged_rows": 987
     },
     {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "baseline_sha256": "1330688df26dbc94b6f5a15d21c945c4b5906a813b86e35bda8b773a5753f6ae",
-      "tagged_sha256": "0d130df1b1a2f449a5d76078679c3268af811d7c52e6a705af390fd6e1368e5a",
-      "rows": 2451,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 989
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "baseline_sha256": "20f4d7e755b696b08da56eeba2c896a60e60494c38c15f72aedb37fe004fdbf7",
-      "tagged_sha256": "10948d2aa190ff857356e0851221c8af2a16bd99dd4dda94783fc8b06b11af22",
-      "rows": 2428,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 986
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "baseline_sha256": "ac2fd0d376155bcc2dea71d75efcecddc0ff4baa1e19b273587c9e630047865f",
-      "tagged_sha256": "8fa23686ac22b4d405bd75987b3968a82cb8bc9fd0ec2593058df02231a68825",
-      "rows": 2464,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 997
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "baseline_sha256": "7cf6d51cb826ba03c3ce565fc4bdff2dd85c998b81ea0108382f31862b570d6b",
-      "tagged_sha256": "556c170307bc83c8bb51420cd7e2f685898ca0294c7bc877e91a010fede12c00",
-      "rows": 2759,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 1068
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "baseline_sha256": "459b2563b4910267eb792b47fce1485c2e5aeb15027d38b3d214411acb9542ef",
-      "tagged_sha256": "f424115e97f29c1c25fbf9089e9bdb3d9f01153ce94a9634e899fbcf7f874c94",
-      "rows": 2433,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 989
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "baseline_sha256": "4a48ecda683a88d77144bb21f81cbd36d9c8e975c731025d6eecb723a40f43bf",
-      "tagged_sha256": "15a0e537a33c713c012807c1cf9237ddc746f8e975516f921765d60695558478",
-      "rows": 2426,
-      "expanded_equals_baseline": true,
-      "identity_raw_additions": [],
-      "tagged_rows": 986
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "baseline_sha256": "656f65bc41488dabbe4501ccce98ab0b9dba718a951c2eaab78fcd4f6d679b0e",
-      "tagged_sha256": "eb19ffe30af567595e1ad94366dab850e4b20d21554c3de51b998e510cce5826",
-      "rows": 2434,
+      "path": "translation/shared_scenes/slot-4770.json",
+      "baseline_sha256": "50e40e8eb9483fb101eb00f0bbb85de8a3f193a791117fa567a2a33925d35ae3",
+      "tagged_sha256": "9f416e01ac1dfaa435df6a6d2a3ff95c3687313cf0a7258a200a8bb12e89e3e8",
+      "rows": 2439,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
       "tagged_rows": 982
     },
     {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "baseline_sha256": "db29f8eb0a34477ae44f16aa5f7e602a7a2e239f2f68717e57cbe4608ddba9cd",
+      "tagged_sha256": "e71903d8de83ba9b23db258aa370a2765e206f90da528db339a8c1fe35165959",
+      "rows": 2440,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 988
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "baseline_sha256": "8d71cef967fc961e97c55f9ed99d7c3e5eff32e04c563ca8e1f603bb8a804de5",
+      "tagged_sha256": "60af777405bf687edd34e2f5131bbc1d4cbbf55f25074c911b5d197efb5e62fb",
+      "rows": 2477,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 988
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "baseline_sha256": "e4644c56e6295ebeb5aed3f0ce8a5c9cbd7aa4d02ddce890c656e844662a93fb",
+      "tagged_sha256": "582a04cb659bcc627142cc7ea9486c134d4f8e2b8d8bf5e441f060a158acb81c",
+      "rows": 2428,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 989
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "baseline_sha256": "8ac178d594b29b2cbeff175efeb12ea2630377902a2d828c5ea5e1c9c21fcbc8",
+      "tagged_sha256": "4e4bfa2b8d5164a8d17a7f87c9ec636fba3b87d28f041b010533027a5e2d0e5b",
+      "rows": 2396,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 980
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "baseline_sha256": "b74aa8e5a8e85b2e7db46412866b7404aa7fe605146f434fd863ddb2a03c95d5",
+      "tagged_sha256": "668b693cf624991719f3b95a6f309a9c2ddbb93528bcb8c80b340e8113e10900",
+      "rows": 2425,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 987
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "baseline_sha256": "60ffee45ed44dac333957cf261e5dee6068b928159b4ae419c4b591c5dc7a8e2",
+      "tagged_sha256": "cb2c880929df6063390f3ec3f36cccd512a296635a33b384587fd9ca3d714bb1",
+      "rows": 2427,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 986
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "baseline_sha256": "1330688df26dbc94b6f5a15d21c945c4b5906a813b86e35bda8b773a5753f6ae",
+      "tagged_sha256": "8e99c8fba69aeee325116bebb2c769e922b4bea1bbeb8068178282dd56ef502d",
+      "rows": 2451,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 988
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "baseline_sha256": "20f4d7e755b696b08da56eeba2c896a60e60494c38c15f72aedb37fe004fdbf7",
+      "tagged_sha256": "acb79a534123800f494669fbdca3c0b1d343aba6a1352a3008f908e23cbb47a4",
+      "rows": 2428,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 985
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "baseline_sha256": "ac2fd0d376155bcc2dea71d75efcecddc0ff4baa1e19b273587c9e630047865f",
+      "tagged_sha256": "815e3305048bcfaa0466c4bbaf8ef9e0d7d9e2d5ccf0fe50f28d4119547dfb35",
+      "rows": 2464,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 996
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "baseline_sha256": "7cf6d51cb826ba03c3ce565fc4bdff2dd85c998b81ea0108382f31862b570d6b",
+      "tagged_sha256": "3c28d14bf6852d16843bb9a3a71587674b3a6a047e877334471c2f23c072d25c",
+      "rows": 2759,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 1066
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "baseline_sha256": "459b2563b4910267eb792b47fce1485c2e5aeb15027d38b3d214411acb9542ef",
+      "tagged_sha256": "a23b9ffb03b74f7dae49b7498db4eff10764a8ce85c5ad63b1827aab99c6b3fc",
+      "rows": 2433,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 988
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "baseline_sha256": "4a48ecda683a88d77144bb21f81cbd36d9c8e975c731025d6eecb723a40f43bf",
+      "tagged_sha256": "8001592bcc20bc653137fe2f8c2eed37311459c5aecda945b6432e45e3bbe9b7",
+      "rows": 2426,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 985
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "baseline_sha256": "656f65bc41488dabbe4501ccce98ab0b9dba718a951c2eaab78fcd4f6d679b0e",
+      "tagged_sha256": "3f276c0416815c634ff693f0ee72e6cc2a422b7a7171d162dd5c00723300e94b",
+      "rows": 2434,
+      "expanded_equals_baseline": true,
+      "identity_raw_additions": [],
+      "tagged_rows": 981
+    },
+    {
       "path": "translation/shared_scenes/slot-4784.json",
       "baseline_sha256": "c3dceffb499c2dd2e2a001c30314ef523f99491b072c580718ecc31d5eb834af",
-      "tagged_sha256": "134c9c6702e0eadb400b814ef5c77af63098f78b900aefd62e3f9909b5ec03b8",
+      "tagged_sha256": "2fc0f8c3ce417b23840a68fc567b84d8e22c1fb678a205d8faef94ce7dd51aaf",
       "rows": 2397,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 978
+      "tagged_rows": 977
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
       "baseline_sha256": "adc1f28614eb1323e14fa757f62f1ca1fd1fa008ea57be295d9636c0cfe8f728",
-      "tagged_sha256": "f598f2d51585aae7b5c3ec483fc872e6d42250e0178ff8f787852f73328103a2",
+      "tagged_sha256": "c8dea4b019b1bb93f4e1f08bbe9c027225406da3eb1f39d7a12d91c62aa10c61",
       "rows": 2393,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 978
+      "tagged_rows": 977
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
       "baseline_sha256": "f875d9db98fc46233c33a4a0c9930d9f52cfa13d0db68fac50e860435dac8c93",
-      "tagged_sha256": "557fcc216029e0de465d6bbff3c12283c59790a7701a3164bba53052fc67e125",
+      "tagged_sha256": "406be07579f9e2301858698c890afd1790109f84ed68fd9c9ccccbe1ffb6f49e",
       "rows": 2292,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 965
+      "tagged_rows": 964
     },
     {
       "path": "translation/prison_dialogue_draft.json",
       "baseline_sha256": "274440c9efc116b8736a7b64a0764048c4051901e49c4139fc7171013ad08cd5",
-      "tagged_sha256": "81eeb3500ff75eaa8ad0a0350587b1f24aa94523740520b47f79dfb41d367ee0",
+      "tagged_sha256": "14ee48657253a4211a2c97ec98ea27bf7a83b95755d352969fe8f519ba2126c3",
       "rows": 632,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 218
+      "tagged_rows": 217
     },
     {
       "path": "translation/mov00_prologue_draft.json",
@@ -474,16 +474,16 @@
     {
       "path": "translation/mov_scripts/mov00_10.json",
       "baseline_sha256": "7ff6ef395663408b71fc9c89c17384d538a5421a7c6eddda2bc2a2522ee543e7",
-      "tagged_sha256": "f0fd4aec568d47bf83016c8f47681d19d4221ea5130019aaa39e721aec5ff2ce",
+      "tagged_sha256": "832d3e466955dd2c42fc68b373d21c6fff3ac16929fa3a256d9703bd26ed2a5a",
       "rows": 14,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 8
+      "tagged_rows": 7
     },
     {
       "path": "translation/mov_scripts/mov00_11.json",
       "baseline_sha256": "72a715433c041a71fbbc6843663e216e1762191f9fd3635856daa0ffa6458b2d",
-      "tagged_sha256": "8946cf7e20f0e1b8d4cbf73fea3053c74b6765ed20f313c5741c62c3065403e4",
+      "tagged_sha256": "52443551469ff4e1dba059d64821ada750c399cb96bb0a44e3910de32343245c",
       "rows": 13,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
@@ -555,11 +555,11 @@
     {
       "path": "translation/mov_scripts/mov01_06.json",
       "baseline_sha256": "5ecfc49c77da284218f0b7f5ce2194947504bac0fd47fc83ccdaeceaa1540098",
-      "tagged_sha256": "092e41a38b31da56b40bd6b01e8ce10d72445598167c3942fd8da6d73627c1ad",
+      "tagged_sha256": "acf9eca3ecbeca74393779ef189939cd5f99b61e23dbf014ac7dd33efdc69318",
       "rows": 32,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 23
+      "tagged_rows": 22
     },
     {
       "path": "translation/mov_scripts/mov01_07.json",
@@ -582,7 +582,7 @@
     {
       "path": "translation/mov_scripts/mov01_09.json",
       "baseline_sha256": "9d1a26db0e5e7161d7c260c5f31c7d5f90bfb0730ae6633f47a0e09737bd182b",
-      "tagged_sha256": "8b11985e56e8574f7dd733fdba4a1ad0000bfe8fca5ab2528756d98d731214d1",
+      "tagged_sha256": "1f5535faf7993578a2093cbc6e6c0ee27cbf9283d5c4ccdaa31ef813bbc1b986",
       "rows": 23,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],

@@ -1,0 +1,396 @@
+{
+  "reason": "干草、锤头、锤柄、耳环是普通物体及部件称呼；精美的锤柄和歌尔达的耳环等本作具名任务道具词条仍保留，其中歌尔达人名仍引用专名库。",
+  "removed_entries": [
+    {
+      "source": "ハンマーヘッド",
+      "translations": [
+        "锤头"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。造锤部件名。mov00_11:5 一处为总协调员跨批复核补入（S03 批未单列）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "ピアス",
+      "translations": [
+        "耳环"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
+      "disallowed_variants": [
+        "耳饰"
+      ]
+    },
+    {
+      "source": "持ち柄",
+      "translations": [
+        "锤柄"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
+      "disallowed_variants": [
+        "握柄",
+        "壶柄"
+      ]
+    },
+    {
+      "source": "ほし草",
+      "translations": [
+        "干草"
+      ],
+      "category": "道具",
+      "status": "项目统一",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "场景调查中的干草，按普通名词处理；よくかわいた保留干透的意思。"
+    }
+  ],
+  "glossary_changes": [
+    {
+      "source": "みごとな持ち柄",
+      "variant": 0,
+      "before": "精美的{{term:internal:持ち柄}}",
+      "after": "精美的锤柄"
+    },
+    {
+      "source": "ゲルダのピアス",
+      "variant": 0,
+      "before": "{{term:atlas:ゲルダ}}的{{term:internal:ピアス}}",
+      "after": "{{term:atlas:ゲルダ}}的耳环"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 318,
+      "id": "83:0162",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1648,
+      "id": "79:0028",
+      "before": "{{term:internal:持ち柄}}，上面的工艺",
+      "after": "锤柄，上面的工艺"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1651,
+      "id": "79:0029",
+      "before": "装上{{term:internal:ハンマーヘッド}}制成的",
+      "after": "装上锤头制成的"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1664,
+      "id": "79:0033",
+      "before": "{{term:atlas:ゲルダ}}送的{{term:internal:ピアス}}。",
+      "after": "{{term:atlas:ゲルダ}}送的耳环。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 168,
+      "id": "83:1813",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 168,
+      "id": "83:0095",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 168,
+      "id": "83:0396",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 168,
+      "id": "83:0317",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 168,
+      "id": "83:0544",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 168,
+      "id": "83:0296",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 168,
+      "id": "83:0405",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 168,
+      "id": "83:0366",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 168,
+      "id": "83:0210",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 168,
+      "id": "83:0590",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1227,
+      "id": "83:0272",
+      "before": "{{term:atlas:ゲルダ}}「哈！？{{term:internal:持ち柄}}？",
+      "after": "{{term:atlas:ゲルダ}}「哈！？锤柄？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 168,
+      "id": "83:0216",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 168,
+      "id": "83:0094",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 168,
+      "id": "83:0195",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 168,
+      "id": "83:0398",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 168,
+      "id": "83:0098",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 168,
+      "id": "83:0998",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 168,
+      "id": "83:0773",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 168,
+      "id": "83:0777",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 168,
+      "id": "83:0778",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 168,
+      "id": "83:0789",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 168,
+      "id": "83:0773",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 168,
+      "id": "83:0767",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 168,
+      "id": "83:0775",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 168,
+      "id": "83:0776",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 168,
+      "id": "83:0784",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 168,
+      "id": "83:0776",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 168,
+      "id": "83:0792",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 168,
+      "id": "83:0887",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2584,
+      "id": "83:0246",
+      "before": "{{term:internal:ピアス}}",
+      "after": "耳环"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 168,
+      "id": "83:0778",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 168,
+      "id": "83:0774",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 168,
+      "id": "83:0780",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 168,
+      "id": "83:0766",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 168,
+      "id": "83:0765",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 168,
+      "id": "83:0758",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 243,
+      "id": "83:0170",
+      "before": "这里放着一捆{{term:internal:ほし草}}。",
+      "after": "这里放着一捆干草。"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_10.json",
+      "entry": 10,
+      "id": null,
+      "before": "「可是光有{{term:internal:持ち柄}}　不行～不行」",
+      "after": "「可是光有锤柄　不行～不行」"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_11.json",
+      "entry": 5,
+      "id": null,
+      "before": "「{{term:internal:武器屋|1}}打造的　{{term:internal:ハンマーヘッド}}\t和{{term:internal:みごとな持ち柄}}　装一起」",
+      "after": "「{{term:internal:武器屋|1}}打造的　锤头\t和{{term:internal:みごとな持ち柄}}　装一起」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 11,
+      "id": null,
+      "before": "「可是光有{{term:internal:持ち柄}}　不行～不行」",
+      "after": "「可是光有锤柄　不行～不行」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 12,
+      "id": null,
+      "before": "「{{term:internal:武器屋|1}}打造的　{{term:internal:ハンマーヘッド}}」",
+      "after": "「{{term:internal:武器屋|1}}打造的　锤头」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_09.json",
+      "entry": 13,
+      "id": null,
+      "before": "那正是　{{term:atlas:ゲルダ}}送给他的\t{{term:internal:ピアス}}",
+      "after": "那正是　{{term:atlas:ゲルダ}}送给他的\t耳环"
+    }
+  ],
+  "reference_counts": {
+    "持ち柄": 5,
+    "ピアス": 4,
+    "ほし草": 36,
+    "ハンマーヘッド": 3
+  }
+}

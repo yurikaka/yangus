@@ -2,13 +2,13 @@
   "method": "按文件、编号、原文词条或中文候选与既有逐项判断对照，并单列四个新增同形候选；所有当前扫描候选均保留决定和原因。",
   "limitations": "只汇总这三类扫描的当前结果；不能覆盖未入库专名、未匹配简称、扫描误差或其他历史报告中的候选。暂不绑定表示当前缺证据，不是已证实对象无关。",
   "source_sha256": {
-    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形文本候选.json": "9a0a9b19b282aa9005d038c3bf84563f460ad302ccb9193d19691c0ae8681066",
+    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形文本候选.json": "ed0837389f0a4fd392f67870d74adf20accb5feb18662feb98a3bc267f4014ac",
     "/home/yurikaka/dev/yangus/reports/术语标记剩余同形候选判断.json": "c4cbfb1e7f86817ec8fcaf296479768ef65112ed9fd0e513ef48215be7597160",
     "/home/yurikaka/dev/yangus/reports/能力术语剩余候选语境判断.json": "f1c7d064e43453ba5173c0197b86409d67859e8acb30b501d6361722911bff1a",
-    "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "2a7f3f942721df55ccb31b341e8dab4b44f46f71e3817918d9b78aba9413909a",
+    "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "f5983875393b1f4d7859837fd92426691d6810657f1d6bc010e12ce155c73417",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选判断.json": "30831e8374f6c771e8adc5f6db4177e573b05df01e629c0d4b6008725f676de9",
     "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "f2c227054814bb8eb780158af9cab05bfbbcca3b37cf0254a357d34180661c02",
-    "reports/当前术语原文匹配候选.json": "54e6a102cb401f814c039a0cfdbd738f4223c85f0646a0c22aad6bd4fb8ed962"
+    "reports/当前术语原文匹配候选.json": "0b34724bdc2a31f918ca757c4780e469193dbb570ca1478b2de497ec18d60839"
   },
   "counts": {
     "不绑定": 95,

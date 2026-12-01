@@ -2,13 +2,13 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "fad68cf8332d33d9ca1fe11cf91c313fb81fd6f78243a93c7ec3934581a276c9",
+    "reports/原文含名称但译文异写候选.json": "e63a746c91ba130a0cf53591a4aa5862beff832f21ec7bfaf20b55e09a78d573",
     "reports/原文异写候选重复语境逐项判断.json": "13256a7240ce82d359e4d67be682c66beff216387804c5920b0b73fb5c2a9f4b",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
     "reports/原文异写候选称谓子串逐项判断.json": "2b269437b335077b1cdb7db4947bf31f3583a782ce00009979ebb1d623260fd1"
   },
   "count": {
-    "不绑定到所匹配词条": 158,
+    "不绑定到所匹配词条": 122,
     "不绑定": 62,
     "已独立绑定": 7,
     "待语境证据": 1
@@ -26,19 +26,6 @@
       "source_term": "ヤンパー",
       "decision": "不绑定到所匹配词条",
       "reason": "人名在译文改作敬称代词“您”，没有保留姓名。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/opening_events_draft.json",
-      "id": "83:0093",
-      "entries": [
-        185,
-        186
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -1715,19 +1702,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1744",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:0250",
       "entries": [
         1114,
@@ -1943,45 +1917,6 @@
       "basis": "图鉴异写逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4743.json",
-      "id": "83:0026",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0327",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4745.json",
-      "id": "83:0248",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4745.json",
       "id": "83:0189",
       "entries": [
@@ -2015,19 +1950,6 @@
       "source_term": "しゃくねつ",
       "decision": "不绑定到所匹配词条",
       "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0475",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -2087,32 +2009,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4747.json",
-      "id": "83:0227",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4750.json",
-      "id": "83:0336",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4750.json",
       "id": "83:0188",
       "entries": [
@@ -2125,19 +2021,6 @@
       "decision": "不绑定",
       "reason": "中文将原文姓名按语境译为第二人称代词，没有保留姓名文本。",
       "basis": "图鉴异写逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0297",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",
@@ -2186,32 +2069,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0141",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0521",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4753.json",
       "id": "83:0317",
       "entries": [
@@ -2222,45 +2079,6 @@
       "source_term": "不思議の壷",
       "decision": "不绑定到所匹配词条",
       "reason": "中文将名称改指“那只壶”，没有保留完整名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4754.json",
-      "id": "83:0147",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4755.json",
-      "id": "83:0025",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4757.json",
-      "id": "83:0126",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -2290,19 +2108,6 @@
       "source_term": "しゃくねつ",
       "decision": "不绑定到所匹配词条",
       "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4758.json",
-      "id": "83:0329",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -2365,32 +2170,6 @@
       "source_term": "しゃくねつ",
       "decision": "不绑定到所匹配词条",
       "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4766.json",
-      "id": "83:0029",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0929",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -2461,19 +2240,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0704",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0485",
       "entries": [
         1784,
@@ -2515,19 +2281,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0708",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0489",
       "entries": [
         1784,
@@ -2538,19 +2291,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0709",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -2629,19 +2369,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0720",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
       "id": "83:0501",
       "entries": [
         1785,
@@ -2652,19 +2379,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0704",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -2683,19 +2397,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0698",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
       "id": "83:0479",
       "entries": [
         1784,
@@ -2706,19 +2407,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0706",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -2737,19 +2425,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0707",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
       "id": "83:0488",
       "entries": [
         1784,
@@ -2764,19 +2439,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0715",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
       "id": "83:0496",
       "entries": [
         1784,
@@ -2787,19 +2449,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0707",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -2846,19 +2495,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0723",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0504",
       "entries": [
         1785,
@@ -2883,19 +2519,6 @@
       "source_term": "ジャンプ",
       "decision": "不绑定到所匹配词条",
       "reason": "原文指通过旅之门跳转到迷宫，是地图传送行为，并非确认的跳跃技能。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0818",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -2956,19 +2579,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0709",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0490",
       "entries": [
         1784,
@@ -2979,19 +2589,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0705",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -3010,19 +2607,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0711",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
       "id": "83:0492",
       "entries": [
         1784,
@@ -3033,19 +2617,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0697",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     },
     {
@@ -3064,19 +2635,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0696",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
       "id": "83:0477",
       "entries": [
         1784,
@@ -3091,19 +2649,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0689",
-      "entries": [
-        35,
-        36
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
       "id": "83:0470",
       "entries": [
         1755,
@@ -3114,19 +2659,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/prison_dialogue_draft.json",
-      "id": "83:0101",
-      "entries": [
-        110,
-        111
-      ],
-      "domain": "internal",
-      "source_term": "ほし草",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
       "basis": "语境逐项判断"
     }
   ]

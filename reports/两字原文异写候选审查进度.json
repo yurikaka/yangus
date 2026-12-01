@@ -2,8 +2,8 @@
   "method": "逐项按文件、编号、位置、源词、原文、译文和标记匹配审查记录，变化即视为未判断。",
   "limitations": "仅覆盖二字词条的异写候选；不覆盖单字、未入库名称及现译相同但未绑定的情况。",
   "input_sha256": {
-    "reports/两字原文名称异写候选.json": "520cef73045884699116c9ef4dd473074086ba69fb2fad822af9045ef11055e3",
-    "reports/两字候选子串与骑乘判断.json": "3bc41bbe916c11a0c1ca07d3a2b5ae94288ccd75c7e49e32890ed6dc8eeaf2cf"
+    "reports/两字原文名称异写候选.json": "29d6ee2fe524353251691102b8d6cd784a9fad9dcbc57469b3d7f4a6830d3786",
+    "reports/两字候选子串与骑乘判断.json": "e5e26718a1003bbe0b451ae2242423d6d63d4ba35ba5188cceb6f91f41725810"
   },
   "counts": {
     "不绑定": 292

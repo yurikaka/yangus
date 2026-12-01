@@ -193,7 +193,7 @@
     {
       "source": "みごとな持ち柄",
       "translations": [
-        "精美的{{term:internal:持ち柄}}"
+        "精美的锤柄"
       ],
       "category": "道具",
       "status": "项目暂定",
@@ -208,7 +208,7 @@
     {
       "source": "ゲルダのピアス",
       "translations": [
-        "{{term:atlas:ゲルダ}}的{{term:internal:ピアス}}"
+        "{{term:atlas:ゲルダ}}的耳环"
       ],
       "category": "道具",
       "status": "项目暂定",
@@ -220,16 +220,6 @@
       ]
     },
     {
-      "source": "ハンマーヘッド",
-      "translations": [
-        "锤头"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "4 份术语文件均无此日文。造锤部件名。mov00_11:5 一处为总协调员跨批复核补入（S03 批未单列）。中文为项目内部现用译法，不宣称官方。"
-    },
-    {
       "source": "パデキアの根っこ",
       "translations": [
         "帕德奇亚之根"
@@ -238,19 +228,6 @@
       "status": "项目暂定",
       "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
       "notes": "全部术语及来源状态.tsv 有此日文（item，状态 no-fandom-kanji-match），无中文；其余 3 份无此条。重要道具名。中文为项目内部现用译法，不宣称官方。"
-    },
-    {
-      "source": "ピアス",
-      "translations": [
-        "耳环"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
-      "disallowed_variants": [
-        "耳饰"
-      ]
     },
     {
       "source": "リレミトの巻物",
@@ -298,20 +275,6 @@
       "notes": "全部术语及来源状态.tsv 有此日文（item，状态 not-found），无中文；其余 3 份无此条。本片核心道具。中文为项目内部现用译法，不宣称官方；术语来源说明已写明其在术语表中状态为 not-found，项目现用“大树的水壶”不宣称官方。 项目统一译名；仅在同一来源文本明确出现该日文时检查已知旧译法。",
       "disallowed_variants": [
         "大树水壶"
-      ]
-    },
-    {
-      "source": "持ち柄",
-      "translations": [
-        "锤柄"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
-      "disallowed_variants": [
-        "握柄",
-        "壶柄"
       ]
     },
     {
@@ -974,16 +937,6 @@
       "status": "项目暂定",
       "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
       "notes": "与普通莫利之壶区分；外部术语表未收录该全称。"
-    },
-    {
-      "source": "ほし草",
-      "translations": [
-        "干草"
-      ],
-      "category": "道具",
-      "status": "项目统一",
-      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
-      "notes": "场景调查中的干草，按普通名词处理；よくかわいた保留干透的意思。"
     },
     {
       "source": "モンスターブック",
