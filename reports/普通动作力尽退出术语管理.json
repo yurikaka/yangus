@@ -1,0 +1,215 @@
+{
+  "reason": "用户明确指出力尽倒下是普通状态描述，不属于本目标管理的游戏或DQ系列专有名词；把原词库引用展开回原有中文后删除该词条。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3536,
+      "id": "ea:0006",
+      "before": "{{term:internal:ちからつきる|0}}",
+      "after": "力尽"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1534,
+      "id": "84:0066",
+      "before": "在迷宫中{{term:internal:ちからつきる|2}}后",
+      "after": "在迷宫中倒下后"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2665,
+      "id": "82:0452",
+      "before": "{{term:internal:ちからつきる|1}}的话，等级就会",
+      "after": "力竭的话，等级就会"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 392,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 405,
+      "id": "7c:0014",
+      "before": "途中{{term:internal:ちからつきる|3}}，",
+      "after": "途中力尽倒下，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4895,
+      "id": "83:1683",
+      "before": "　　在迷宫里{{term:internal:ちからつきる|3}}会走失",
+      "after": "　　在迷宫里力尽倒下会走失"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4912,
+      "id": "83:1690",
+      "before": "　　在迷宫里{{term:internal:ちからつきる|3}}会走失",
+      "after": "　　在迷宫里力尽倒下会走失"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 583,
+      "id": "83:0036",
+      "before": "　　在迷宫里{{term:internal:ちからつきる|1}}后会走失",
+      "after": "　　在迷宫里力竭后会走失"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 861,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 874,
+      "id": "7c:0014",
+      "before": "途中{{term:internal:ちからつきる|3}}，",
+      "after": "途中力尽倒下，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 881,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 894,
+      "id": "7c:0014",
+      "before": "途中{{term:internal:ちからつきる|3}}，",
+      "after": "途中力尽倒下，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 572,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 572,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "before": "{{term:internal:ちからつきる|3}}，存着的",
+      "after": "力尽倒下，存着的"
+    }
+  ]
+}
