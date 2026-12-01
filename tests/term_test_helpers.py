@@ -159,9 +159,14 @@ MERGE_DESCRIPTION=json.loads((ROOT/'reports/合体方式说明名称绑定.json'
 MERGE_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MERGE_DESCRIPTION}
 RIDE_DESCRIPTION=json.loads((ROOT/'reports/骑乘说明动词语境绑定.json').read_text(encoding='utf-8'))['changes']
 RIDE_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in RIDE_DESCRIPTION}
+ABILITY_RECOVERY=json.loads((ROOT/'reports/技能说明与疲劳恢复术语补绑.json').read_text(encoding='utf-8'))['changes']
+ABILITY_RECOVERY_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_RECOVERY}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in ABILITY_RECOVERY_BEFORE:
+  before,after=ABILITY_RECOVERY_BEFORE[key]
+  if value==after:value=before
  if key in RIDE_DESCRIPTION_BEFORE:
   before,after=RIDE_DESCRIPTION_BEFORE[key]
   if value==after:value=before

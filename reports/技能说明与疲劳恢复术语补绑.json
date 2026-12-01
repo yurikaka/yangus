@@ -1,0 +1,40 @@
+{
+  "reason": "ef技能说明与对应ee技能名称编号一致，原文直接使用技能名；81:0450和0451为伙伴疲劳消除的系统反馈，明确对应疲劳状态。瞪视在中文调整到前一个片段，保留原控制结构。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4165,
+      "id": "ef:0022",
+      "before": "跳跃攻击，",
+      "after": "{{term:internal:ジャンプ}}攻击，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4376,
+      "id": "ef:0091",
+      "before": "眼瞳瞪视",
+      "after": "眼瞳{{term:internal:にらみつけ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4519,
+      "id": "ef:0130",
+      "before": "分裂，数量增加到",
+      "after": "{{term:internal:ぶんれつ}}，数量增加到"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 953,
+      "id": "81:0450",
+      "before": "疲劳稍微消除了。",
+      "after": "{{term:internal:つかれ|0}}稍微消除了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 955,
+      "id": "81:0451",
+      "before": "疲劳完全消除了！",
+      "after": "{{term:internal:つかれ|0}}完全消除了！"
+    }
+  ]
+}

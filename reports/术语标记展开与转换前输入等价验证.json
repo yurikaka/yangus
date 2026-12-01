@@ -7,7 +7,7 @@
   "count": {
     "files": 69,
     "rows": 87886,
-    "tagged_rows": 34600,
+    "tagged_rows": 34605,
     "mismatched_files": 0
   },
   "files": [
@@ -32,7 +32,7 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "e42202be3ccba8ae505569e989174adc604c6c2598a37da28e11206aa7c52597",
+      "tagged_sha256": "79116786a4fdf02e33fc91c524c5a66e561da7adb13b7fc8bd7b6905259c7ff9",
       "rows": 4888,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [
@@ -55,16 +55,16 @@
           "translation": "水"
         }
       ],
-      "tagged_rows": 2798
+      "tagged_rows": 2801
     },
     {
       "path": "translation/battle_messages_draft.json",
       "baseline_sha256": "ae71e05da288e5237695e3f980681a9ac9dece5cffd70a9a189d60902c9b5dc1",
-      "tagged_sha256": "818b82a1948e35c51d420a2a0bc4679bfed6c9dabc10e75b90c6228206b33529",
+      "tagged_sha256": "2ba950067fe038a9797f0b034eade4dca7f822e5a8aa24228049b7ef468da88e",
       "rows": 14889,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 2482
+      "tagged_rows": 2484
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",

@@ -4,8 +4,8 @@
   "input_sha256": {
     "translation/opening_events_draft.json": "ba210d77c17057c2de0eae7e69575f3ce329e274f1094c2265029ff94608653b",
     "translation/menu_settings_draft.json": "5df82fc65eeded84e95149df6ba44f2a6bdea86628789aaa71a2bac349301822",
-    "translation/part21_full_draft.json": "e42202be3ccba8ae505569e989174adc604c6c2598a37da28e11206aa7c52597",
-    "translation/battle_messages_draft.json": "818b82a1948e35c51d420a2a0bc4679bfed6c9dabc10e75b90c6228206b33529",
+    "translation/part21_full_draft.json": "79116786a4fdf02e33fc91c524c5a66e561da7adb13b7fc8bd7b6905259c7ff9",
+    "translation/battle_messages_draft.json": "2ba950067fe038a9797f0b034eade4dca7f822e5a8aa24228049b7ef468da88e",
     "translation/shared_scenes/slot-4742.json": "8002953c39549bcde3f7fe6a543a5e1c9ef3844f19daca8a176ba8672d0325f2",
     "translation/shared_scenes/slot-4743.json": "f1fa8f821e9b85ca738879cc150e59853937b7eed8a99c2b445a337af81ca956",
     "translation/shared_scenes/slot-4744.json": "e162b870b7878cc01d3cd748cee23bc259d43873bd99752330d90a0c999f7c92",
@@ -76,7 +76,7 @@
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
     "translation/glossary_internal.json": "fbc6bf5dc763d2276cb5769559f811eb2c425dfb8298db0933cb5352cc3a62e9"
   },
-  "count": 26,
+  "count": 21,
   "candidates": [
     {
       "path": "translation/part21_full_draft.json",
@@ -111,37 +111,6 @@
     },
     {
       "path": "translation/part21_full_draft.json",
-      "id": "ef:0022",
-      "source_term": "ジャンプ",
-      "translation": "跳跃",
-      "domain": "internal",
-      "variant": 0,
-      "source": "ジャンプをして攻撃しその反動で遠くへ着地する。",
-      "literal": "跳跃攻击，借助反作用力落到远处。",
-      "entries": [
-        4165,
-        4166
-      ]
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "ef:0091",
-      "source_term": "にらみつけ",
-      "translation": "瞪视",
-      "domain": "internal",
-      "variant": 0,
-      "source": "部屋内の敵を魔力のこもった瞳でにらみつけて一時的に混乱状態にする。",
-      "literal": "用充满魔力的眼瞳瞪视房间内的敌人，使其暂时陷入。",
-      "entries": [
-        4375,
-        4376,
-        4377,
-        4378,
-        4379
-      ]
-    },
-    {
-      "path": "translation/part21_full_draft.json",
       "id": "ef:0092",
       "source_term": "マヒ",
       "translation": "麻痹",
@@ -152,25 +121,6 @@
       "entries": [
         4380,
         4381
-      ]
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "ef:0130",
-      "source_term": "ぶんれつ",
-      "translation": "分裂",
-      "domain": "internal",
-      "variant": 0,
-      "source": "ダメージを受けるとぶんれつをして匹に増える。◆この能力は持っているだけで効果がある。◆この能力は合体中は効果がない。",
-      "literal": "受到伤害时分裂，数量增加到只。◆此能力只要持有就有效。◆此能力在状态下无效。",
-      "entries": [
-        4518,
-        4519,
-        4520,
-        4521,
-        4522,
-        4523,
-        4524
       ]
     },
     {
@@ -198,32 +148,6 @@
       "entries": [
         620,
         621
-      ]
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0450",
-      "source_term": "つかれ",
-      "translation": "疲劳",
-      "domain": "internal",
-      "variant": 0,
-      "source": "すこしつかれがとれた。",
-      "literal": "疲劳稍微消除了。",
-      "entries": [
-        953
-      ]
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0451",
-      "source_term": "つかれ",
-      "translation": "疲劳",
-      "domain": "internal",
-      "variant": 0,
-      "source": "完全につかれがとれた！",
-      "literal": "疲劳完全消除了！",
-      "entries": [
-        955
       ]
     },
     {
