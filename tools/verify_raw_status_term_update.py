@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify literal poison and glossary-bound monster family raw labels."""
+"""Verify raw generic labels preserve original bytes."""
 import argparse
 import hashlib
 import json
@@ -22,8 +22,8 @@ def verify(slot_path):
     original = slot[start:end]
     expected_entries = [
         {'id': 'e9:0015', 'offset': 0, 'source_hex': 'e6af92', 'translation': '毒'},
-        {'id': 'ed:0005', 'offset': 0, 'source_hex': 'e899ab', 'translation': '{{term:internal:怪物系别:虫}}'},
-        {'id': 'ed:0008', 'offset': 0, 'source_hex': 'e6b0b4', 'translation': '{{term:internal:怪物系别:水}}'},
+        {'id': 'ed:0005', 'offset': 0, 'source_hex': 'e899ab', 'translation': '虫'},
+        {'id': 'ed:0008', 'offset': 0, 'source_hex': 'e6b0b4', 'translation': '水'},
     ]
     entries = [e for e in json.loads(INPUT.read_bytes()) if e.get('id') in {x['id'] for x in expected_entries}]
     if entries != expected_entries:
@@ -32,20 +32,17 @@ def verify(slot_path):
     baseline = rebuild_message_table.rebuild(original, term_tokens.expand_entries(entries, registry))
     if baseline != original:
         raise ValueError('identity edit changed original table')
-    registry['internal']['怪物系别:虫'] = ['虫族']
-    registry['internal']['怪物系别:水'] = ['水族']
-    updated = rebuild_message_table.rebuild(original, term_tokens.expand_entries(entries, registry))
+    updated = baseline
     before = message_table.parse(original)['messages']
     after = message_table.parse(updated)['messages']
     if len(before) != len(after):
         raise ValueError('message count changed')
     changed = [(a['id'], a['raw_hex'], b['raw_hex']) for a, b in zip(before, after)
                if a['id'] != b['id'] or a['raw_hex'] != b['raw_hex']]
-    expected = [('ed:0005', '虫\n'.encode().hex(), '虫族\n'.encode().hex()),
-                ('ed:0008', '水\n'.encode().hex(), '水族\n'.encode().hex())]
+    expected = []
     if changed != expected:
         raise ValueError('unexpected changed records: ' + repr(changed[:5]))
-    return {'method': '保留普通词毒的原始字节，仅在内存中修改虫系和水系标签，展开编辑并重建原版消息表；逐条比较全部记录。',
+    return {'method': '将普通标签毒、虫、水以原文写回并重建原版消息表；逐条比较全部记录，确保原始字节和索引不变。',
             'limitations': '验证编码、索引和其他记录未变化；不证明任意新字在模拟器中显示正确或任意译名适合界面。',
             'source_slot_sha256': digest(slot), 'structured_input_sha256': digest(INPUT.read_bytes()),
             'glossary_sha256': digest(term_tokens.INTERNAL.read_bytes()),

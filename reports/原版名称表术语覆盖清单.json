@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "4c1abbae92521a25fb6decede2e5d5a93953fcd160121eac0647bc23ce75d456",
+  "structured_input_sha256": "388e99b27703d82d8b910a4bf5be7f29f0549b0251fe880b455cad7000c51a0e",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "dfc3022679d8dccdff2a8b4a0a2ec45ba82e52e12d6dd636f0544433f1a2d3c1"
+    "translation/glossary_internal.json": "754d86bdfea0d4ebb7edc8525e9423ab868a64e74f1019bf40eb3ae913250c8b"
   },
   "summary": {
     "00": {
@@ -158,9 +158,8 @@
     },
     "ed": {
       "占位或非名称": 1,
-      "原始编码完整术语引用": 4,
-      "字面待审": 1,
-      "完整术语引用": 6
+      "字面待审": 7,
+      "特殊结构待审": 4
     },
     "ee": {
       "占位或非名称": 10,
@@ -20385,86 +20384,82 @@
       "source_spans": [
         "スライム"
       ],
-      "translation": "{{term:internal:怪物系别:スライム}}",
+      "translation": "史莱姆",
       "expanded_translation": "史莱姆",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ed:0001",
       "source_spans": [
         "ドラゴン"
       ],
-      "translation": "{{term:internal:怪物系别:ドラゴン}}",
+      "translation": "龙",
       "expanded_translation": "龙",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ed:0002",
       "source_spans": [],
+      "edit_count": 1,
       "raw_hex": "e78da30a",
-      "translation": "{{term:internal:怪物系别:獣}}",
-      "expanded_translation": "兽",
-      "status": "原始编码完整术语引用"
+      "status": "特殊结构待审"
     },
     {
       "id": "ed:0003",
       "source_spans": [],
+      "edit_count": 1,
       "raw_hex": "e9b3a50a",
-      "translation": "{{term:internal:怪物系别:鳥}}",
-      "expanded_translation": "鸟",
-      "status": "原始编码完整术语引用"
+      "status": "特殊结构待审"
     },
     {
       "id": "ed:0004",
       "source_spans": [
         "植物"
       ],
-      "translation": "{{term:internal:怪物系别:植物}}",
+      "translation": "植物",
       "expanded_translation": "植物",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ed:0005",
       "source_spans": [],
+      "edit_count": 1,
       "raw_hex": "e899ab0a",
-      "translation": "{{term:internal:怪物系别:虫}}",
-      "expanded_translation": "虫",
-      "status": "原始编码完整术语引用"
+      "status": "特殊结构待审"
     },
     {
       "id": "ed:0006",
       "source_spans": [
         "悪魔"
       ],
-      "translation": "{{term:internal:怪物系别:悪魔}}",
+      "translation": "恶魔",
       "expanded_translation": "恶魔",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ed:0007",
       "source_spans": [
         "ゾンビ"
       ],
-      "translation": "{{term:internal:怪物系别:ゾンビ}}",
+      "translation": "僵尸",
       "expanded_translation": "僵尸",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ed:0008",
       "source_spans": [],
+      "edit_count": 1,
       "raw_hex": "e6b0b40a",
-      "translation": "{{term:internal:怪物系别:水}}",
-      "expanded_translation": "水",
-      "status": "原始编码完整术语引用"
+      "status": "特殊结构待审"
     },
     {
       "id": "ed:0009",
       "source_spans": [
         "物質"
       ],
-      "translation": "{{term:internal:怪物系别:物質}}",
+      "translation": "物质",
       "expanded_translation": "物质",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ed:0010",

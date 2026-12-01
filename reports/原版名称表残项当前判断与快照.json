@@ -2,14 +2,14 @@
   "scope": "原版154槽21段指定名称组中，当前分类为字面、部分引用或特殊结构的全部记录。完整标记不证明身份或语义正确；不覆盖其他资源。",
   "method": "逐项核对现有审查记录的原文、可用译文及当前扫描，保留当前完整扫描快照；四条泛称补充逐项判断。三处场景标签身份未明，不作为排除。",
   "inputs_sha256": {
-    "reports/原版名称表术语覆盖清单.json": "9a9543f6922007fef15e6d76a8aed4d96b24c7f5c22fe8c71e46e6f9b53ef24a",
+    "reports/原版名称表术语覆盖清单.json": "03f9c6a17cb839885df0263d7c21a5d82f2e7051232ba359fd6e00a34a2538f8",
     "reports/名称表剩余条目审查.json": "c9a716dfa0143a637d132cfa8ec2b37758365bf35e0971d7db2d7504b366c47f",
     "reports/心得及场景名称表待审清单.json": "fd91903f9b832ac4e2b10eae2e4c341e671648d1759408540913c4e4f6b2740d"
   },
   "counts": {
     "普通名词，暂不作为专名": 1,
     "暂不绑定完整条目": 21,
-    "普通类别标签，暂不作为专名": 6,
+    "普通类别标签，暂不作为专名": 16,
     "名称片段已绑定，其他数据保留": 45,
     "非专名": 530,
     "保留描述": 18,
@@ -9411,6 +9411,148 @@
       "decision": "名称片段已绑定，其他数据保留",
       "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
       "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ed:0000",
+      "snapshot": {
+        "id": "ed:0000",
+        "source_spans": [
+          "スライム"
+        ],
+        "translation": "史莱姆",
+        "expanded_translation": "史莱姆",
+        "status": "字面待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
+    },
+    {
+      "id": "ed:0001",
+      "snapshot": {
+        "id": "ed:0001",
+        "source_spans": [
+          "ドラゴン"
+        ],
+        "translation": "龙",
+        "expanded_translation": "龙",
+        "status": "字面待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
+    },
+    {
+      "id": "ed:0002",
+      "snapshot": {
+        "id": "ed:0002",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e78da30a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
+    },
+    {
+      "id": "ed:0003",
+      "snapshot": {
+        "id": "ed:0003",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e9b3a50a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
+    },
+    {
+      "id": "ed:0004",
+      "snapshot": {
+        "id": "ed:0004",
+        "source_spans": [
+          "植物"
+        ],
+        "translation": "植物",
+        "expanded_translation": "植物",
+        "status": "字面待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
+    },
+    {
+      "id": "ed:0005",
+      "snapshot": {
+        "id": "ed:0005",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e899ab0a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
+    },
+    {
+      "id": "ed:0006",
+      "snapshot": {
+        "id": "ed:0006",
+        "source_spans": [
+          "悪魔"
+        ],
+        "translation": "恶魔",
+        "expanded_translation": "恶魔",
+        "status": "字面待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
+    },
+    {
+      "id": "ed:0007",
+      "snapshot": {
+        "id": "ed:0007",
+        "source_spans": [
+          "ゾンビ"
+        ],
+        "translation": "僵尸",
+        "expanded_translation": "僵尸",
+        "status": "字面待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
+    },
+    {
+      "id": "ed:0008",
+      "snapshot": {
+        "id": "ed:0008",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e6b0b40a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
+    },
+    {
+      "id": "ed:0009",
+      "snapshot": {
+        "id": "ed:0009",
+        "source_spans": [
+          "物質"
+        ],
+        "translation": "物质",
+        "expanded_translation": "物质",
+        "status": "字面待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "分类表中的单字或词根是类别标签，不是同名具体怪物；完整DQ怪物系别名称仍保留。原始字节保持不变。",
+      "basis": "reports/怪物系别普通词根退出术语管理.json"
     }
   ]
 }

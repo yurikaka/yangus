@@ -1,21 +1,10 @@
 {
-  "method": "保留普通词毒的原始字节，仅在内存中修改虫系和水系标签，展开编辑并重建原版消息表；逐条比较全部记录。",
+  "method": "将普通标签毒、虫、水以原文写回并重建原版消息表；逐条比较全部记录，确保原始字节和索引不变。",
   "limitations": "验证编码、索引和其他记录未变化；不证明任意新字在模拟器中显示正确或任意译名适合界面。",
   "source_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "4c1abbae92521a25fb6decede2e5d5a93953fcd160121eac0647bc23ce75d456",
-  "glossary_sha256": "dfc3022679d8dccdff2a8b4a0a2ec45ba82e52e12d6dd636f0544433f1a2d3c1",
+  "structured_input_sha256": "388e99b27703d82d8b910a4bf5be7f29f0549b0251fe880b455cad7000c51a0e",
+  "glossary_sha256": "754d86bdfea0d4ebb7edc8525e9423ab868a64e74f1019bf40eb3ae913250c8b",
   "records_compared": 3461,
   "identity_table_byte_equal": true,
-  "changed_records": [
-    {
-      "id": "ed:0005",
-      "before_hex": "e899ab0a",
-      "after_hex": "e899abe6978f0a"
-    },
-    {
-      "id": "ed:0008",
-      "before_hex": "e6b0b40a",
-      "after_hex": "e6b0b4e6978f0a"
-    }
-  ]
+  "changed_records": []
 }

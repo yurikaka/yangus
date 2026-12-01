@@ -1,0 +1,275 @@
+{
+  "reason": "虫、水、鸟等是通用词汇，词库中这些内部词根不作为独立术语；DQ怪物系别的完整名称与怪物图鉴名称均保留，原字节与原中文不变。",
+  "removed_entries": [
+    {
+      "source": "系統（モンスター）",
+      "translations": [
+        "系别"
+      ],
+      "category": "怪物配合术语",
+      "status": "项目统一",
+      "basis": "配合说明中同じ系統／別系統对应同一系别／其他系别",
+      "notes": "此为语境限定条目；日文原词系統在其他上下文可译系统，不作全局替换。"
+    },
+    {
+      "source": "怪物系别:スライム",
+      "translations": [
+        "史莱姆"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    },
+    {
+      "source": "怪物系别:ドラゴン",
+      "translations": [
+        "龙"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    },
+    {
+      "source": "怪物系别:獣",
+      "translations": [
+        "兽"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    },
+    {
+      "source": "怪物系别:鳥",
+      "translations": [
+        "鸟"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    },
+    {
+      "source": "怪物系别:植物",
+      "translations": [
+        "植物"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    },
+    {
+      "source": "怪物系别:虫",
+      "translations": [
+        "虫"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    },
+    {
+      "source": "怪物系别:悪魔",
+      "translations": [
+        "恶魔"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    },
+    {
+      "source": "怪物系别:ゾンビ",
+      "translations": [
+        "僵尸"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    },
+    {
+      "source": "怪物系别:水",
+      "translations": [
+        "水"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    },
+    {
+      "source": "怪物系别:物質",
+      "translations": [
+        "物质"
+      ],
+      "category": "怪物系别标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 ed 系别名称表",
+      "notes": "系别标签，独立于同形怪物、普通生物或材料名称；玩家输入不涉及。"
+    }
+  ],
+  "glossary_changes": [
+    {
+      "source": "物質系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:物質}}系",
+      "after": "物质系"
+    },
+    {
+      "source": "スライム系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:スライム}}系",
+      "after": "史莱姆系"
+    },
+    {
+      "source": "ドラゴン系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:ドラゴン}}系",
+      "after": "龙系"
+    },
+    {
+      "source": "獣系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:獣}}系",
+      "after": "兽系"
+    },
+    {
+      "source": "鳥系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:鳥}}系",
+      "after": "鸟系"
+    },
+    {
+      "source": "植物系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:植物}}系",
+      "after": "植物系"
+    },
+    {
+      "source": "虫系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:虫}}系",
+      "after": "虫系"
+    },
+    {
+      "source": "悪魔系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:悪魔}}系",
+      "after": "恶魔系"
+    },
+    {
+      "source": "ゾンビ系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:ゾンビ}}系",
+      "after": "僵尸系"
+    },
+    {
+      "source": "水系",
+      "variant": 0,
+      "before": "{{term:internal:怪物系别:水}}系",
+      "after": "水系"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3942,
+      "id": "ed:0000",
+      "before": "{{term:internal:怪物系别:スライム}}",
+      "after": "史莱姆"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3943,
+      "id": "ed:0001",
+      "before": "{{term:internal:怪物系别:ドラゴン}}",
+      "after": "龙"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3944,
+      "id": "ed:0004",
+      "before": "{{term:internal:怪物系别:植物}}",
+      "after": "植物"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3945,
+      "id": "ed:0006",
+      "before": "{{term:internal:怪物系别:悪魔}}",
+      "after": "恶魔"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3946,
+      "id": "ed:0007",
+      "before": "{{term:internal:怪物系别:ゾンビ}}",
+      "after": "僵尸"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3947,
+      "id": "ed:0009",
+      "before": "{{term:internal:怪物系别:物質}}",
+      "after": "物质"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4874,
+      "id": "ed:0002",
+      "before": "{{term:internal:怪物系别:獣}}",
+      "after": "兽"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4875,
+      "id": "ed:0003",
+      "before": "{{term:internal:怪物系别:鳥}}",
+      "after": "鸟"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4886,
+      "id": "ed:0005",
+      "before": "{{term:internal:怪物系别:虫}}",
+      "after": "虫"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4887,
+      "id": "ed:0008",
+      "before": "{{term:internal:怪物系别:水}}",
+      "after": "水"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7633,
+      "id": "8c:1314",
+      "before": "「我可是{{term:internal:怪物系别:ドラゴン}}中之{{term:internal:怪物系别:ドラゴン}}。",
+      "after": "「我可是龙中之龙。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11699,
+      "id": "8c:2884",
+      "before": "　　{{term:internal:怪物系别:ドラゴン}}族的一员呢！",
+      "after": "　　龙族的一员呢！"
+    }
+  ],
+  "reference_counts": {
+    "怪物系别:物質": 2,
+    "怪物系别:スライム": 2,
+    "怪物系别:ドラゴン": 5,
+    "怪物系别:獣": 2,
+    "怪物系别:鳥": 2,
+    "怪物系别:植物": 2,
+    "怪物系别:虫": 2,
+    "怪物系别:悪魔": 2,
+    "怪物系别:ゾンビ": 2,
+    "怪物系别:水": 2
+  }
+}

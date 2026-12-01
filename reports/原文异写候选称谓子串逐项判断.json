@@ -2769,9 +2769,9 @@
       "source_term": "ドラゴン",
       "source": "ドラゴン",
       "translation": "龙",
-      "tagged": "{{term:internal:怪物系别:ドラゴン}}",
+      "tagged": "龙",
       "decision": "不绑定到所匹配词条",
-      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+      "reason": "此处为类别标签或泛指龙族，不是图鉴中单只怪物的名称；普通类别词根已展开回文本。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -3033,9 +3033,9 @@
       "source_term": "ドラゴン",
       "source": "「ドラゴンの中のドラゴンたるこの私にすべてまかせておきたまえ。",
       "translation": "「我可是龙中之龙。　　所有的事，　　都放心交给我吧。",
-      "tagged": "「我可是{{term:internal:怪物系别:ドラゴン}}中之{{term:internal:怪物系别:ドラゴン}}。　　所有的事，　　都放心交给我吧。",
+      "tagged": "「我可是龙中之龙。　　所有的事，　　都放心交给我吧。",
       "decision": "不绑定到所匹配词条",
-      "reason": "此处指龙类或龙族，已使用龙系类别基础词；不将其视为特定图鉴怪物名称。"
+      "reason": "此处为类别标签或泛指龙族，不是图鉴中单只怪物的名称；普通类别词根已展开回文本。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -3115,9 +3115,9 @@
       "source_term": "ドラゴン",
       "source": "「フンだ。オイラだってドラゴン族のはしくれなんだい！",
       "translation": "「哼。　　俺也算是　　龙族的一员呢！",
-      "tagged": "「哼。　　俺也算是　　{{term:internal:怪物系别:ドラゴン}}族的一员呢！",
+      "tagged": "「哼。　　俺也算是　　龙族的一员呢！",
       "decision": "不绑定到所匹配词条",
-      "reason": "此处指龙类或龙族，已使用龙系类别基础词；不将其视为特定图鉴怪物名称。"
+      "reason": "此处为类别标签或泛指龙族，不是图鉴中单只怪物的名称；普通类别词根已展开回文本。"
     },
     {
       "path": "translation/battle_messages_draft.json",

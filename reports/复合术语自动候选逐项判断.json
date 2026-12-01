@@ -1,6 +1,6 @@
 {
   "method": "对自动生成的复合词候选，逐条对照原日文及词条身份；仅文字包含不能证明术语依赖。",
-  "glossary_sha256": "dfc3022679d8dccdff2a8b4a0a2ec45ba82e52e12d6dd636f0544433f1a2d3c1",
+  "glossary_sha256": "754d86bdfea0d4ebb7edc8525e9423ab868a64e74f1019bf40eb3ae913250c8b",
   "scope": "当前未绑定组合候选逐条记录；已移出术语库的历史候选另行保留。",
   "entries": [
     {
@@ -116,20 +116,20 @@
       "reason": "不同触发条件的分裂能力各有完整名称；当前缺少应随另一技能名联动的证据。"
     },
     {
-      "source": "怪物系别:スライム",
+      "source": "スライム系",
       "variant": 0,
-      "current": "史莱姆",
-      "proposed": "{{term:atlas:スライム}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "类别称谓与同名具体怪物处于不同语义层级，可以分别有官方译名；不能仅凭当前中文同形建立必然依赖。"
+      "current": "史莱姆系",
+      "proposed": "{{term:atlas:スライム}}系",
+      "decision": "不建立递归依赖",
+      "reason": "此处是DQ怪物系别名称，图鉴条目是具体怪物名称；二者身份和译名可独立，不因同形强制联动。"
     },
     {
-      "source": "怪物系别:ドラゴン",
+      "source": "ドラゴン系",
       "variant": 0,
-      "current": "龙",
-      "proposed": "{{term:atlas:ドラゴン}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "类别称谓与同名具体怪物处于不同语义层级，可以分别有官方译名；不能仅凭当前中文同形建立必然依赖。"
+      "current": "龙系",
+      "proposed": "{{term:atlas:ドラゴン}}系",
+      "decision": "不建立递归依赖",
+      "reason": "此处是DQ怪物系别名称，图鉴条目是具体怪物名称；二者身份和译名可独立，不因同形强制联动。"
     }
   ],
   "removed_candidates": [
@@ -227,6 +227,30 @@
         "proposed": "白{{term:internal:オークの杖}}",
         "decision": "暂不建立递归依赖",
         "reason": "白桦及白橡是木材名称，不是通过给另一法杖加颜色修饰构成的同一道具。"
+      }
+    },
+    {
+      "source": "怪物系别:スライム",
+      "reason": "分类普通词根已退出词库。",
+      "prior_decision": {
+        "source": "怪物系别:スライム",
+        "variant": 0,
+        "current": "史莱姆",
+        "proposed": "{{term:atlas:スライム}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "类别称谓与同名具体怪物处于不同语义层级，可以分别有官方译名；不能仅凭当前中文同形建立必然依赖。"
+      }
+    },
+    {
+      "source": "怪物系别:ドラゴン",
+      "reason": "分类普通词根已退出词库。",
+      "prior_decision": {
+        "source": "怪物系别:ドラゴン",
+        "variant": 0,
+        "current": "龙",
+        "proposed": "{{term:atlas:ドラゴン}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "类别称谓与同名具体怪物处于不同语义层级，可以分别有官方译名；不能仅凭当前中文同形建立必然依赖。"
       }
     }
   ]

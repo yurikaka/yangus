@@ -6,8 +6,15 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_stair_cleanup(registry):
+def registry_before_family_root_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/怪物系别普通词根退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ return old
+
+def registry_before_stair_cleanup(registry):
+ old=registry_before_family_root_cleanup(registry)
  report=json.loads((ROOT/'reports/普通楼梯说明移出与怪物异体合并.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -92,11 +99,10 @@ class TermTokenTests(unittest.TestCase):
     changed=copy.deepcopy(registry); n=int(index) if index is not None else 0
     changed[domain][key][n]=replacement
     self.assertEqual(''.join(term_tokens.expand(p[2],changed) for p in parts),replacement)
- def test_dragon_category_repetition_follows_glossary(self):
-  registry=term_tokens.load_registry(); registry['internal']['怪物系别:ドラゴン']=['飞龙']
+ def test_dragon_literal_and_named_dragon_are_distinct(self):
+  registry=term_tokens.load_registry()
   rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
-  self.assertIn('飞龙中之飞龙',term_tokens.expand(rows[7633]['translation'],registry))
-  self.assertIn('飞龙族',term_tokens.expand(rows[11699]['translation'],registry))
+  self.assertIn('龙中之龙',term_tokens.expand(rows[7633]['translation'],registry))
   registry['atlas']['ドラゴン']=['飞龙']
   self.assertIn('一条飞龙',term_tokens.expand(rows[11592]['translation'],registry))
  def test_location_variant_references_follow_glossary(self):
@@ -586,19 +592,30 @@ class TermTokenTests(unittest.TestCase):
   self.assertTrue(names);registry['internal']['カーペー']=['新卡培']
   self.assertTrue(all('新卡培' in term_tokens.expand(t,registry) for t in names))
  def test_generic_stairs_removed_and_monster_alias_tracks_base(self):
-  registry=term_tokens.load_registry();old=registry_before_stair_cleanup(registry)
+  registry=term_tokens.load_registry();prior=registry_before_family_root_cleanup(registry);old=registry_before_stair_cleanup(registry)
   report=json.loads((ROOT/'reports/普通楼梯说明移出与怪物异体合并.json').read_text(encoding='utf-8'))
+  removed={e['source'] for e in report['removed_entries']}
+  self.assertTrue(removed.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],prior))
+  for e in report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],prior))
+  registry['internal']['マージリンリン']=['新怪物名']
+  self.assertEqual(term_tokens.expand('{{term:internal:まーじりんりん}}',registry),'新怪物名')
+  names=[e['after'] for e in report['changes'] if '{{term:atlas:ゲルダ}}' in e['after']]
+  self.assertTrue(names);registry['atlas']['ゲルダ']=['新歌尔达']
+  self.assertTrue(all('新歌尔达' in term_tokens.expand(t,registry) for t in names))
+ def test_generic_family_roots_removed_and_full_names_retained(self):
+  registry=term_tokens.load_registry();old=registry_before_family_root_cleanup(registry)
+  report=json.loads((ROOT/'reports/怪物系别普通词根退出术语管理.json').read_text(encoding='utf-8'))
   removed={e['source'] for e in report['removed_entries']}
   self.assertTrue(removed.isdisjoint(registry['internal']))
   for e in report['glossary_changes']:
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   for e in report['changes']:
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
-  registry['internal']['マージリンリン']=['新怪物名']
-  self.assertEqual(term_tokens.expand('{{term:internal:まーじりんりん}}',registry),'新怪物名')
-  names=[e['after'] for e in report['changes'] if '{{term:atlas:ゲルダ}}' in e['after']]
-  self.assertTrue(names);registry['atlas']['ゲルダ']=['新歌尔达']
-  self.assertTrue(all('新歌尔达' in term_tokens.expand(t,registry) for t in names))
+  registry['internal']['ドラゴン系']=['新龙系']
+  self.assertEqual(term_tokens.expand('{{term:internal:ドラゴン系}}',registry),'新龙系')
  def test_specific_compounds_follow_component_and_allow_override(self):
   registry=term_tokens.load_registry()
   changes=json.loads((ROOT/'reports/高级草魔石大型地雷术语依赖.json').read_text(encoding='utf-8'))['changes']
@@ -625,16 +642,15 @@ class TermTokenTests(unittest.TestCase):
    existing=registry['internal'][name];registry['internal'][name]=['独立完整名']
    self.assertEqual(term_tokens.expand('{{term:internal:'+name+'}}',registry),'独立完整名')
    registry['internal'][name]=existing
- def test_monster_family_labels_are_independent_of_monster_names(self):
+ def test_named_monster_families_remain_independent(self):
   registry=term_tokens.load_registry();registry['atlas']['スライム']=['新怪物名']
   self.assertEqual(term_tokens.expand('{{term:internal:スライム系}}',registry),'史莱姆系')
-  registry['internal']['怪物系别:スライム']=['新系别']
-  self.assertEqual(term_tokens.expand('{{term:internal:スライム系}}',registry),'新系别系')
-  report=json.loads((ROOT/'reports/怪物系别名称术语绑定.json').read_text(encoding='utf-8'))
-  self.assertEqual(len(report['identity_raw_additions']),2)
-  registry['internal']['怪物系别:虫']=['虫族']
-  item=next(e for e in report['identity_raw_additions'] if e['id']=='ed:0005')
-  self.assertEqual(term_tokens.expand(item['translation'],registry),'虫族')
+  registry['internal']['スライム系']=['新系别']
+  self.assertEqual(term_tokens.expand('{{term:internal:スライム系}}',registry),'新系别')
+  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
+  for ident,value in [('ed:0005','虫'),('ed:0008','水')]:
+   row=next(e for e in rows if e.get('id')==ident)
+   self.assertEqual(row['translation'],value)
  def test_random_unidentified_appearance_labels_are_literal(self):
   registry=term_tokens.load_registry()
   report=json.loads((ROOT/'reports/未鉴定随机外观普通名称退出术语管理.json').read_text(encoding='utf-8'))

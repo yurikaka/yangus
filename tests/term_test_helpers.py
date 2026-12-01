@@ -205,9 +205,14 @@ PLAIN_SYSTEMS=json.loads((ROOT/'reports/普通系统机制与物体退出术语�
 PLAIN_SYSTEMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_SYSTEMS}
 PLAIN_HEADINGS=json.loads((ROOT/'reports/普通说明标题与人名称谓退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_HEADINGS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_HEADINGS}
+PLAIN_FAMILY_ROOTS=json.loads((ROOT/'reports/怪物系别普通词根退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_FAMILY_ROOTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_FAMILY_ROOTS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_FAMILY_ROOTS_BEFORE:
+  before,after=PLAIN_FAMILY_ROOTS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_HEADINGS_BEFORE:
   before,after=PLAIN_HEADINGS_BEFORE[key]
   if value==after:value=before

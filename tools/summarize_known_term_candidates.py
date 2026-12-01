@@ -12,6 +12,7 @@ KANA_REVIEW=ROOT/'reports/术语假名异体候选判断.json'
 CONDITION_REVIEW=ROOT/'reports/条件短名称候选判断.json'
 
 NEW_DECISIONS={
+ ('translation/part21_full_draft.json','ed:0000','史莱姆'):('不绑定','此处是怪物系别标签，不是图鉴中单只怪物的名称；完整系别名称另行保留。'),
  ('translation/part21_full_draft.json','3c:0036','海狮'):('不绑定','未鉴定卷轴使用普通海狮作为外观名称，日文アシカ不是怪物シーライオン。'),
  ('translation/part21_full_draft.json','79:0032','魔法水'):('不绑定','魔法水壶对应魔法の水差し，魔法修饰水壶；中文前缀不是独立道具魔法の水。前一片段的魔法之水已绑定。'),
  ('translation/part21_full_draft.json','6c:0004','面包'):('不绑定','此处是「くさりきったパン」道具说明中对该道具的描述，不是普通「パン」的完整名称。'),
