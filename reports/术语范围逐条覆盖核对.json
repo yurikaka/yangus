@@ -1,0 +1,24 @@
+{
+  "entries": 2072,
+  "covered": 2072,
+  "coverage": {
+    "图鉴日文来源": 1103,
+    "预设昵称": 480,
+    "正式技能": 145,
+    "角色怪物": 121,
+    "道具逐项": 68,
+    "地点与咒文": 39,
+    "人工证据复核": 116
+  },
+  "failures": [],
+  "input_sha256": {
+    "reports/怪物图鉴范围来源身份复核.json": "234f640e7c0670d21dac7936ebca21e1a810174b155d283a6490c31f04890de5",
+    "reports/怪物预设昵称范围逐项复核.json": "0c94f8f6a1d1fb000e2534619f06a58e254026060e0dd9596ca3cd628b5a1bf8",
+    "reports/能力名称表术语范围逐项复核.json": "b510b41a620ebb747d0205a800cd538d27c8c5ac1f2b8f7203102ead3f0fa802",
+    "reports/角色怪物名称表范围身份复核.json": "8700f4a83fbeb4dd523449d020d9131ed801909632c9fe7133d06996512ac939",
+    "reports/道具术语范围来源复核清单.json": "5e7aaba2dbfcf141d222b0ab5939dbc5e9b41c3a70668cf2d8bf0c980f40ef64",
+    "reports/地点咒文及咒文印记名称表复核.json": "2e7ce56a1610760e709f71b4dd0096b5faf5d172a2c8254c01e02b68b0be7d18",
+    "reports/已移出术语系列来源回查.json": "6ab3b2a7cad49cf91a368ef0f5ad4f91356acb11600b9cd91ec6116dffa34c26"
+  },
+  "limitations": "核对本次已记录的范围判断及来源覆盖，不是翻译准确性审查；外部图鉴与民间资料并非自动等同官方译名。"
+}
