@@ -47,7 +47,10 @@ def manual_is_current(entry, review, root=ROOT):
             or review.get('translations') != entry.get('translations')):
         return False
     evidence = review.get('evidence', {})
-    path = (root / evidence.get('path', '')).resolve()
+    evidence_path = evidence.get('path', '')
+    if not isinstance(evidence_path, str) or not evidence_path or Path(evidence_path).is_absolute():
+        return False
+    path = (root / evidence_path).resolve()
     if not path.is_relative_to(root.resolve()) or not path.is_file():
         return False
     if evidence.get('kind') == 'atlas_alias':

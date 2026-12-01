@@ -212,6 +212,9 @@ class TermTokenTests(unittest.TestCase):
    evidence={'path':'rows.json','id':'1','entries':[0],'source':row['source'],'tagged':row['translation']}
    review={'source':'人名','category':'人名','translations':['名字'],'decision':'保留','reason':'人物名','evidence':evidence}
    self.assertTrue(audit_glossary_scope.manual_is_current(entry,review,root))
+   review['evidence']['path']=str(path)
+   self.assertFalse(audit_glossary_scope.manual_is_current(entry,review,root))
+   review['evidence']['path']='rows.json'
    row['translation']='别人来了';path.write_text(json.dumps([row],ensure_ascii=False),encoding='utf-8')
    self.assertFalse(audit_glossary_scope.manual_is_current(entry,review,root))
  def test_glossary_location_review_requires_current_banner_record(self):
