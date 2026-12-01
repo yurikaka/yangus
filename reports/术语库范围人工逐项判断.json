@@ -1665,82 +1665,10 @@
     },
     {
       "domain": "internal",
-      "source": "しもふりにく",
-      "category": "食物",
-      "translations": [
-        "霜降肉"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
-        "id": "f0:0012",
-        "entries": [
-          256,
-          257,
-          258,
-          259,
-          260,
-          261
-        ],
-        "source": "ぼくしゃあんみんじょおにく　くんせいにく　ほねつきにく　しもふりにく",
-        "tagged": "{{term:internal:ぼくしゃ}}{{term:internal:あんみんじょ}}肉{{term:internal:くんせいにく}}{{term:internal:ほねつきにく}}{{term:internal:しもふりにく}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "くんせいにく",
-      "category": "食物",
-      "translations": [
-        "熏肉"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
-        "id": "f0:0012",
-        "entries": [
-          256,
-          257,
-          258,
-          259,
-          260,
-          261
-        ],
-        "source": "ぼくしゃあんみんじょおにく　くんせいにく　ほねつきにく　しもふりにく",
-        "tagged": "{{term:internal:ぼくしゃ}}{{term:internal:あんみんじょ}}肉{{term:internal:くんせいにく}}{{term:internal:ほねつきにく}}{{term:internal:しもふりにく}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "ほねつきにく",
-      "category": "食物",
-      "translations": [
-        "带骨肉"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
-        "id": "f0:0012",
-        "entries": [
-          256,
-          257,
-          258,
-          259,
-          260,
-          261
-        ],
-        "source": "ぼくしゃあんみんじょおにく　くんせいにく　ほねつきにく　しもふりにく",
-        "tagged": "{{term:internal:ぼくしゃ}}{{term:internal:あんみんじょ}}肉{{term:internal:くんせいにく}}{{term:internal:ほねつきにく}}{{term:internal:しもふりにく}}"
-      }
-    },
-    {
-      "domain": "internal",
       "source": "こげパン",
       "category": "道具名",
       "translations": [
-        "焦香{{term:internal:パン}}"
+        "焦香面包"
       ],
       "decision": "保留",
       "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
@@ -1778,7 +1706,7 @@
       "source": "不思議のパンの実",
       "category": "重要物品",
       "translations": [
-        "不可思议的{{term:internal:パン}}果实"
+        "不可思议的面包果实"
       ],
       "decision": "保留",
       "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",

@@ -957,7 +957,7 @@
     {
       "source": "不思議のパンの実",
       "translations": [
-        "不可思议的{{term:internal:パン}}果实"
+        "不可思议的面包果实"
       ],
       "category": "重要物品",
       "status": "项目暂定",
@@ -1322,18 +1322,6 @@
       "basis": "道具栏、剧情和战斗提示对照",
       "disallowed_variants": [
         "大宫殿的钥匙"
-      ]
-    },
-    {
-      "source": "つるはし",
-      "category": "道具",
-      "translations": [
-        "铁镐"
-      ],
-      "status": "项目统一",
-      "basis": "道具栏、剧情和战斗提示对照",
-      "disallowed_variants": [
-        "锄头"
       ]
     },
     {
@@ -1921,7 +1909,7 @@
     {
       "source": "こげパン",
       "translations": [
-        "焦香{{term:internal:パン}}"
+        "焦香面包"
       ],
       "category": "道具名",
       "status": "项目暂定",
@@ -2794,16 +2782,6 @@
       "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
     },
     {
-      "source": "こんぼう",
-      "translations": [
-        "棍棒"
-      ],
-      "category": "道具",
-      "status": "既有外部来源，待语境核查",
-      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Oaken_club",
-      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
-    },
-    {
       "source": "ゾンビキラー",
       "translations": [
         "斩尸剑"
@@ -2821,16 +2799,6 @@
       "category": "道具",
       "status": "既有外部来源，待语境核查",
       "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Demon_spear",
-      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
-    },
-    {
-      "source": "どうのつるぎ",
-      "translations": [
-        "铜剑"
-      ],
-      "category": "道具",
-      "status": "既有外部来源，待语境核查",
-      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Copper_sword",
       "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
     },
     {
@@ -2894,16 +2862,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "木の矢",
-      "translations": [
-        "木箭"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "いやし草",
       "translations": [
         "治愈草"
@@ -2937,16 +2895,6 @@
       "source": "火炎草",
       "translations": [
         "火焰草"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "雑草",
-      "translations": [
-        "杂草"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3074,26 +3022,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "銀の矢",
-      "translations": [
-        "银箭"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "鉄の矢",
-      "translations": [
-        "铁箭"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "毒の矢",
       "translations": [
         "毒箭"
@@ -3126,57 +3054,7 @@
     {
       "source": "黄金のパン",
       "translations": [
-        "黄金{{term:internal:パン}}"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "大きなパン",
-      "translations": [
-        "大{{term:internal:パン}}"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "きょだいなパン",
-      "translations": [
-        "巨大{{term:internal:パン}}"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "くさったパン",
-      "translations": [
-        "腐烂的{{term:internal:パン}}"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "くさりきったパン",
-      "translations": [
-        "完全腐烂的{{term:internal:パン}}"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "黒こげパン",
-      "translations": [
-        "焦黑{{term:internal:パン}}"
+        "黄金面包"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3187,26 +3065,6 @@
       "source": "ゲルダの焼き立てパン",
       "translations": [
         "{{term:atlas:ゲルダ}}的现烤面包"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "パン",
-      "translations": [
-        "面包"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "ぬれたパン",
-      "translations": [
-        "湿{{term:internal:パン}}"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3277,16 +3135,6 @@
       "source": "黄金のブーメラン",
       "translations": [
         "黄金回旋镖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "木のブーメラン",
-      "translations": [
-        "木回旋镖"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3464,16 +3312,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "木の盾",
-      "translations": [
-        "木盾"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "シェフのおなべ",
       "translations": [
         "厨师的锅"
@@ -3494,29 +3332,9 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "青銅の盾",
-      "translations": [
-        "青铜盾"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "チーズシールド",
       "translations": [
         "奶酪盾"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "鉄の盾",
-      "translations": [
-        "铁盾"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3674,26 +3492,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "鉄のオノ",
-      "translations": [
-        "铁斧"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "鉄の槍",
-      "translations": [
-        "铁枪"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "突風の剣",
       "translations": [
         "疾风剑"
@@ -3717,16 +3515,6 @@
       "source": "はかいの鉄球",
       "translations": [
         "破坏铁球"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "はがねの剣",
-      "translations": [
-        "钢剑"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -5740,7 +5528,7 @@
     {
       "source": "木の矢うち",
       "translations": [
-        "射{{term:internal:木の矢}}"
+        "射木箭"
       ],
       "category": "能力或咒文",
       "status": "游戏能力名称表现用译名，待语义和来源审查",
@@ -5750,7 +5538,7 @@
     {
       "source": "鉄の矢うち",
       "translations": [
-        "射{{term:internal:鉄の矢}}"
+        "射铁箭"
       ],
       "category": "能力或咒文",
       "status": "游戏能力名称表现用译名，待语义和来源审查",
@@ -5760,7 +5548,7 @@
     {
       "source": "銀の矢うち",
       "translations": [
-        "射{{term:internal:銀の矢}}"
+        "射银箭"
       ],
       "category": "能力或咒文",
       "status": "游戏能力名称表现用译名，待语义和来源审查",
@@ -6684,36 +6472,6 @@
       "notes": "保留现用译文，不据此认定为官方译名。不同能力名称各自独立。"
     },
     {
-      "source": "くんせいにく",
-      "translations": [
-        "熏肉"
-      ],
-      "category": "食物",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "ほねつきにく",
-      "translations": [
-        "带骨肉"
-      ],
-      "category": "食物",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "しもふりにく",
-      "translations": [
-        "霜降肉"
-      ],
-      "category": "食物",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
       "source": "スライムのこころ",
       "translations": [
         "{{term:atlas:スライム}}之心"
@@ -6926,7 +6684,7 @@
     {
       "source": "パンの印",
       "translations": [
-        "{{term:internal:パン}}之印"
+        "面包之印"
       ],
       "category": "印记",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7427,7 +7185,7 @@
     {
       "source": "木の矢のワナ",
       "translations": [
-        "{{term:internal:木の矢}}陷阱"
+        "木箭陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7437,7 +7195,7 @@
     {
       "source": "鉄の矢のワナ",
       "translations": [
-        "{{term:internal:鉄の矢}}陷阱"
+        "铁箭陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
