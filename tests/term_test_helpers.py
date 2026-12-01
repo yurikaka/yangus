@@ -119,11 +119,16 @@ ITEM_STATES=json.loads((ROOT/'reports/道具状态与力尽术语绑定.json').r
 ITEM_STATES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_STATES}
 TOPIC_TITLES=json.loads((ROOT/'reports/心得曲目完整标题术语绑定.json').read_text(encoding='utf-8'))['changes']
 TOPIC_TITLES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in TOPIC_TITLES}
+UNIDENTIFIED_NAMES=json.loads((ROOT/'reports/未鉴定名称表完整术语绑定.json').read_text(encoding='utf-8'))['changes']
+UNIDENTIFIED_NAMES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in UNIDENTIFIED_NAMES}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in UNIDENTIFIED_NAMES_BEFORE:
+  before,after=UNIDENTIFIED_NAMES_BEFORE[key]
+  if value==after:value=before
  if key in TOPIC_TITLES_BEFORE:
   before,after=TOPIC_TITLES_BEFORE[key]
   if value==after:value=before

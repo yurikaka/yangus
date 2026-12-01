@@ -6,7 +6,7 @@ import message_table,term_tokens
 
 ROOT=Path(__file__).resolve().parent.parent
 INPUT=ROOT/'translation/part21_full_draft.json'
-GROUPS={f'{n:02x}' for n in range(16)}|{'14','15','7d','7e','80','8e','8f','e9','ea','ec','ee','f5'}
+GROUPS={f'{n:02x}' for n in range(16)}|{'14','15','32','33','34','35','3b','3c','3d','3e','7d','7e','80','8e','8f','e9','ea','ec','ee','f5'}
 def main():
  p=argparse.ArgumentParser();p.add_argument('--slot154',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
  raw=a.slot154.read_bytes();digest=hashlib.sha256(raw).hexdigest()

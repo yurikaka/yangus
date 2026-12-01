@@ -4,7 +4,7 @@
   "input_sha256": {
     "translation/opening_events_draft.json": "ca0ddbf914d649d48eec3632cf0bf015b84b1c21e0b24bd9720cd897365f89ee",
     "translation/menu_settings_draft.json": "f3cc98f9e60d83806939916b1beeaba614f40abf1b7efebba743453d72a0e29a",
-    "translation/part21_full_draft.json": "5e9e3adcf186e8fcdd47e396550623258f8b6772b8f8e2d0012b50c11707358b",
+    "translation/part21_full_draft.json": "a821166d0d1bdf46bf5ff8724c34f69789befa85a750d95016cced73291f0290",
     "translation/battle_messages_draft.json": "14334cee97233ed0397abe758927decce21707e006dea3a2a56994b04f42b678",
     "translation/shared_scenes/slot-4742.json": "5df8f628c1397fe9c4d98ee94ab0a1e6a8506a355c92e825be39023e74a94c8d",
     "translation/shared_scenes/slot-4743.json": "6e171a4f87dc179b1d7b0a50ee0371db65c7acfa3783d983ecab5ae1bdb7d3f9",
@@ -74,9 +74,9 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "855d9ec7d4fa36746b8dc81082a0a32a606f8018b93314b7e2ae40adc9696400"
+    "translation/glossary_internal.json": "becc39ec228010e4aac8ea32fbd1302ee03cc314f8d037923c1377b947021070"
   },
-  "count": 20,
+  "count": 21,
   "candidates": [
     {
       "path": "translation/part21_full_draft.json",
@@ -359,6 +359,19 @@
         8666,
         8667,
         8668
+      ]
+    },
+    {
+      "path": "translation/mov00_prologue_draft.json",
+      "id": "#13",
+      "source_term": "あやしい壷",
+      "translation": "可疑的壶",
+      "domain": "internal",
+      "variant": 0,
+      "source": "ヤンパーの手には　あやしい壷が",
+      "literal": "的手中　捧着一只可疑的壶",
+      "entries": [
+        13
       ]
     },
     {

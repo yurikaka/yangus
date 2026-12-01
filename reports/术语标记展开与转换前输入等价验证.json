@@ -1,13 +1,13 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "855d9ec7d4fa36746b8dc81082a0a32a606f8018b93314b7e2ae40adc9696400",
+  "internal_sha256": "becc39ec228010e4aac8ea32fbd1302ee03cc314f8d037923c1377b947021070",
   "method": "从Git读取转换前结构化消息及登记字幕，展开术语后比较完整JSON；仅对明确列出的原始字节恒等编辑进行归一化，构建时核对源字节。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
     "files": 69,
     "rows": 87884,
-    "tagged_rows": 34126,
+    "tagged_rows": 34521,
     "mismatched_files": 0
   },
   "files": [
@@ -32,7 +32,7 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "5e9e3adcf186e8fcdd47e396550623258f8b6772b8f8e2d0012b50c11707358b",
+      "tagged_sha256": "a821166d0d1bdf46bf5ff8724c34f69789befa85a750d95016cced73291f0290",
       "rows": 4886,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [
@@ -43,7 +43,7 @@
           "translation": "毒"
         }
       ],
-      "tagged_rows": 2377
+      "tagged_rows": 2772
     },
     {
       "path": "translation/battle_messages_draft.json",

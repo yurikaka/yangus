@@ -1,5 +1,5 @@
 {
-  "source_sha256": "aa56bc53b3a5c3cb1b893dc06315dd3c00bda0981f75af99994539980a88042c",
+  "source_sha256": "7b90b1b0444aef875aa5a43b1d7274c247d884cb407dcb0dd882b186d38888e7",
   "scope": "同记录字面扫描当前候选；未收录名称、动态数据和异体仍可能漏检。",
   "entries": [
     {
@@ -153,6 +153,14 @@
       "translation": "跳跃",
       "decision": "不绑定",
       "reason": "舞蹈动作，不是招式名称。"
+    },
+    {
+      "path": "translation/mov00_prologue_draft.json",
+      "id": "#13",
+      "source_term": "あやしい壷",
+      "translation": "可疑的壶",
+      "decision": "不绑定",
+      "reason": "序章描述壶看起来可疑；原文虽同形，未鉴定壶名称表与剧情中的壶没有身份对应证据。"
     },
     {
       "path": "translation/mov_scripts/mov01_11.json",

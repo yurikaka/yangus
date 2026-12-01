@@ -400,6 +400,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_unidentified_names_are_independent_and_update_from_glossary(self):
+  registry=term_tokens.load_registry();report=json.loads((ROOT/'reports/未鉴定名称表完整术语绑定.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(report['changes']),400);self.assertEqual(len(report['skipped']),1)
+  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
+  for change in report['changes']:
+   key=change['source'];previous=registry['internal'][key];registry['internal'][key]=['新未鉴定名称']
+   self.assertEqual(term_tokens.expand(rows[change['entry']]['translation'],registry),'新未鉴定名称');registry['internal'][key]=previous
  def test_topic_titles_update_full_names_and_components(self):
   registry=term_tokens.load_registry();registry['internal']['戦闘']=['新战斗']
   self.assertEqual(term_tokens.expand('{{term:internal:戦闘勝利}}',registry),'新战斗胜利')

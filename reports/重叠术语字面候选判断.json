@@ -1,5 +1,5 @@
 {
-  "source_sha256": "ea10fbb849410881a1ad4a95ea4fea85eb3c2248b5566c3a4eaeddd88d61c0bc",
+  "source_sha256": "d182e5a9fe69d0ab3a45fb2aa25bb70ff8f321889d07e09ea806982a793eeef1",
   "scope": "重叠词条扫描当前候选；未收录名称、动态数据和异体仍可能漏检。",
   "entries": [
     {
@@ -177,6 +177,14 @@
       "translation": "跳舞",
       "decision": "不绑定",
       "reason": "原文描述会跳舞或擅长舞蹈的魔物；踊り仅出现在道具踊り草中，不能等同战斗异常状态。"
+    },
+    {
+      "path": "translation/mov00_prologue_draft.json",
+      "id": "#13",
+      "source_term": "あやしい壷",
+      "translation": "可疑的壶",
+      "decision": "不绑定",
+      "reason": "序章描述壶看起来可疑；原文虽同形，未鉴定壶名称表与剧情中的壶没有身份对应证据。"
     },
     {
       "path": "translation/mov_scripts/mov01_11.json",
