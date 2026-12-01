@@ -147,6 +147,208 @@
       ],
       "decision": "保留",
       "reason": "本作以DQ系列角色艾斯塔克命名的魔石，现有条目引用该角色。"
+    },
+    {
+      "source": "ゲルダのピアス",
+      "translations": [
+        "{{term:atlas:ゲルダ}}的耳环"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ゲルダ",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "本作角色歌尔达的特定耳环，名称引用歌尔达。"
+    },
+    {
+      "source": "モリーの壷",
+      "translations": [
+        "{{term:atlas:モリー}}之壶"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "モリー",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "本作莫力之壶，完整名称引用角色莫力。"
+    },
+    {
+      "source": "上モリーの壷",
+      "translations": [
+        "高级{{term:internal:モリーの壷}}"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "モリーの壷",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "本作莫力之壶的高级版本，引用已有完整名称。"
+    },
+    {
+      "source": "カンダタのオーブ",
+      "translations": [
+        "{{term:atlas:カンダタ}}的宝珠"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "カンダタ",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "本作犍陀多的特定宝珠，名称引用犍陀多。"
+    },
+    {
+      "source": "シドーの魔石",
+      "translations": [
+        "{{term:atlas:シドー}}魔石"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "シドー",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "以DQ系列角色席多命名的特定魔石，名称引用该角色。"
+    },
+    {
+      "source": "インヘーラーの魔石",
+      "translations": [
+        "{{term:internal:インヘーラー}}魔石"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "インヘーラー",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "以本作角色因海拉命名的特定魔石，名称引用该角色。"
+    },
+    {
+      "source": "オルテカの魔石",
+      "translations": [
+        "{{term:internal:オルテカ}}魔石"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "オルテカ",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "以本作角色奥尔特卡命名的特定魔石，名称引用该角色。"
+    },
+    {
+      "source": "デスピサロの魔石",
+      "translations": [
+        "{{term:atlas:デスピサロ}}魔石"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "デスピサロ",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "以DQ系列角色死亡皮萨罗命名的特定魔石，名称引用该角色。"
+    },
+    {
+      "source": "ミルドラースの魔石",
+      "translations": [
+        "{{term:atlas:ミルドラース}}魔石"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ミルドラース",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "以DQ系列角色米尔德拉斯命名的特定魔石，名称引用该角色。"
     }
   ]
 }

@@ -4,13 +4,13 @@
   "input_sha256": {
     "translation/glossary_internal.json": "d36888344fdaac17ce9c875e2aa1f8b93bbaf0fbb70f06a1ecab9b12a4352e44",
     "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
-    "reports/道具术语范围逐项决定.json": "455f7b0985339b316135e8dd584ed6220dc18838af70924044882d7d021afb80",
+    "reports/道具术语范围逐项决定.json": "4a57ceba193782236660b01384bdf426db844ac098f6cf9529a4aa5584a501c9",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8"
   },
   "count": 110,
   "decisions": {
-    "待逐项判断": 103,
-    "人工确认保留": 7
+    "人工确认保留": 16,
+    "待逐项判断": 94
   },
   "entries": [
     {
@@ -34,8 +34,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作角色歌尔达的特定耳环，名称引用歌尔达。",
       "decision_stale": false
     },
     {
@@ -160,8 +160,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作莫力之壶，完整名称引用角色莫力。",
       "decision_stale": false
     },
     {
@@ -178,8 +178,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作莫力之壶的高级版本，引用已有完整名称。",
       "decision_stale": false
     },
     {
@@ -304,8 +304,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作犍陀多的特定宝珠，名称引用犍陀多。",
       "decision_stale": false
     },
     {
@@ -347,8 +347,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "以DQ系列角色席多命名的特定魔石，名称引用该角色。",
       "decision_stale": false
     },
     {
@@ -1461,8 +1461,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "以本作角色因海拉命名的特定魔石，名称引用该角色。",
       "decision_stale": false
     },
     {
@@ -1511,8 +1511,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "以本作角色奥尔特卡命名的特定魔石，名称引用该角色。",
       "decision_stale": false
     },
     {
@@ -1536,8 +1536,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "以DQ系列角色死亡皮萨罗命名的特定魔石，名称引用该角色。",
       "decision_stale": false
     },
     {
@@ -1561,8 +1561,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "以DQ系列角色米尔德拉斯命名的特定魔石，名称引用该角色。",
       "decision_stale": false
     },
     {
