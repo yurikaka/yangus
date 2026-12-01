@@ -203,6 +203,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(targets),3)
   registry['internal']['カギ日記']=['新日记']
   self.assertTrue(all('新日记' in term_tokens.expand(e['translation'],registry) for e in targets))
+ def test_basic_breeding_is_independently_editable_and_recursive(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:基本配合}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'基本配合')
+  registry['internal']['配合'][0]='结合'
+  self.assertEqual(term_tokens.expand(marker,registry),'基本结合')
+  registry['internal']['基本配合']=['新栏目']
+  self.assertEqual(term_tokens.expand(marker,registry),'新栏目')
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')
