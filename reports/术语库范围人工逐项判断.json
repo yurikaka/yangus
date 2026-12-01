@@ -1537,94 +1537,6 @@
     },
     {
       "domain": "internal",
-      "source": "青い日記のカギ",
-      "category": "重要道具",
-      "translations": [
-        "蓝日记钥匙"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
-        "id": "83:0198",
-        "entries": [
-          494,
-          495,
-          496,
-          497
-        ],
-        "source": "なんと！戸だなの　おくに　青い日記のカギがあった！",
-        "tagged": "竟然！橱柜深处有一把{{term:internal:青い日記のカギ}}！"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "黄色い日記のカギ",
-      "category": "重要道具",
-      "translations": [
-        "黄日记钥匙"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
-        "id": "83:0226",
-        "entries": [
-          516,
-          517,
-          518,
-          519
-        ],
-        "source": "なんと！植木ばちの　スミっこに黄色い日記のカギが　おちていた！",
-        "tagged": "竟然！花盆角落里有一把{{term:internal:黄色い日記のカギ}}！"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "赤い日記のカギ",
-      "category": "重要道具",
-      "translations": [
-        "红日记钥匙"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
-        "id": "83:0234",
-        "entries": [
-          526,
-          527,
-          528,
-          529
-        ],
-        "source": "なんと！よろいの　すきまに赤い日記のカギが　はさまっていた！",
-        "tagged": "竟然！铠甲的缝隙里卡着一把{{term:internal:赤い日記のカギ}}！"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "ネコのこころ",
-      "category": "重要道具",
-      "translations": [
-        "猫之心"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
-        "id": "83:0242",
-        "entries": [
-          536,
-          537,
-          538,
-          539
-        ],
-        "source": "なんと！畑の中に　ネコのこころうまっていた！",
-        "tagged": "竟然！在田地里埋着{{term:internal:ネコのこころ}}！"
-      }
-    },
-    {
-      "domain": "internal",
       "source": "たびのせきばん",
       "category": "道具",
       "translations": [
@@ -1640,25 +1552,6 @@
         ],
         "source": "たびのせきばん",
         "tagged": "{{term:internal:たびのせきばん}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "こげパン",
-      "category": "道具名",
-      "translations": [
-        "焦香面包"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "08:0007",
-        "entries": [
-          194
-        ],
-        "source": "こげパン",
-        "tagged": "{{term:internal:こげパン}}"
       }
     },
     {
@@ -1716,63 +1609,6 @@
         ],
         "source": "倉庫のカギ",
         "tagged": "{{term:internal:倉庫のカギ}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "スライムのこころ",
-      "category": "重要道具",
-      "translations": [
-        "{{term:atlas:スライム}}之心"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "15:0002",
-        "entries": [
-          749
-        ],
-        "source": "スライムのこころ",
-        "tagged": "{{term:internal:スライムのこころ}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "物質のこころ",
-      "category": "重要道具",
-      "translations": [
-        "物质之心"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "15:0010",
-        "entries": [
-          757
-        ],
-        "source": "物質のこころ",
-        "tagged": "{{term:internal:物質のこころ}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "悪魔のこころ",
-      "category": "重要道具",
-      "translations": [
-        "恶魔之心"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "15:0011",
-        "entries": [
-          758
-        ],
-        "source": "悪魔のこころ",
-        "tagged": "{{term:internal:悪魔のこころ}}"
       }
     },
     {
@@ -1853,27 +1689,6 @@
     },
     {
       "domain": "internal",
-      "source": "聖なる宝",
-      "category": "剧情道具",
-      "translations": [
-        "圣宝"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "79:0018",
-        "entries": [
-          1625,
-          1626,
-          1627
-        ],
-        "source": "カンダタの３つの聖なる宝から生まれた魔法のカギ。「盗賊王の大宮殿」や　そのほかの閉ざされたダンジョンへのトビラを開くことができる。",
-        "tagged": "由{{term:atlas:カンダタ}}的３件{{term:internal:聖なる宝}}诞生的魔法钥匙。可以打开「{{term:internal:盗賊王の大宮殿}}」以及其他被封闭的迷宫之门。"
-      }
-    },
-    {
-      "domain": "internal",
       "source": "カギ日記",
       "category": "道具",
       "translations": [
@@ -1909,83 +1724,6 @@
         ],
         "source": "不思議の壷",
         "tagged": "{{term:internal:不思議の壷}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "不思議なマスク",
-      "category": "剧情名称",
-      "translations": [
-        "不可思议的面具"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "80:0049",
-        "entries": [
-          1755
-        ],
-        "source": "不思議なマスク",
-        "tagged": "{{term:internal:不思議なマスク}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "不思議なマント",
-      "category": "剧情名称",
-      "translations": [
-        "不可思议的披风"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "80:0050",
-        "entries": [
-          1756
-        ],
-        "source": "不思議なマント",
-        "tagged": "{{term:internal:不思議なマント}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "不思議なパンツ",
-      "category": "剧情名称",
-      "translations": [
-        "不可思议的内裤",
-        "不可思议的裤子"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "80:0051",
-        "entries": [
-          1757
-        ],
-        "source": "不思議なパンツ",
-        "tagged": "{{term:internal:不思議なパンツ|0}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "不思議な鍵",
-      "category": "剧情名称",
-      "translations": [
-        "不可思议的钥匙"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "80:0052",
-        "entries": [
-          1758
-        ],
-        "source": "不思議な鍵",
-        "tagged": "{{term:internal:不思議な鍵}}"
       }
     },
     {
@@ -2112,7 +1850,7 @@
           2584
         ],
         "source": "不思議なマント不思議なパンツ不思議の水差しピアス",
-        "tagged": "{{term:internal:不思議なマント}}{{term:internal:不思議なパンツ|1}}{{term:internal:不思議の水差し}}耳环"
+        "tagged": "不可思议的披风不可思议的裤子{{term:internal:不思議の水差し}}耳环"
       }
     },
     {

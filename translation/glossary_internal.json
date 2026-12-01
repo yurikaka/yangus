@@ -965,26 +965,6 @@
       "notes": "旧表中文来自 Dragon Quest Wiki 社区条目；不据此宣称官方简体。"
     },
     {
-      "source": "水のこころ",
-      "translations": [
-        "水之心"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "共享文本 83:0989；全部术语及来源状态.tsv",
-      "notes": "旧表有日文无中文，状态 not-found；与合体命令关联，项目现译，非官方依据。"
-    },
-    {
-      "source": "植物のこころ",
-      "translations": [
-        "植物之心"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "共享文本 83:0989；全部术语及来源状态.tsv",
-      "notes": "旧表有日文无中文，状态 no-fandom-kanji-match；项目现译，非官方依据。"
-    },
-    {
       "source": "スカイフロッグ",
       "translations": [
         "天空蛙"
@@ -1005,26 +985,6 @@
       "notes": "旧表为军队蟹，来源 Dragon Quest Wiki 社区条目；不据此认定官方简体。"
     },
     {
-      "source": "ゾンビのこころ",
-      "translations": [
-        "僵尸之心"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "共享文本 83:1133；全部术语及来源状态.tsv",
-      "notes": "旧表有日文无中文（not-found），项目当前译名；需检查道具图标与名称。"
-    },
-    {
-      "source": "鳥のこころ",
-      "translations": [
-        "鸟之心"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "共享文本 83:1136；全部术语及来源状态.tsv",
-      "notes": "旧表有日文无中文（not-found），项目当前译名；需检查道具图标与名称。"
-    },
-    {
       "source": "マヒのたね",
       "translations": [
         "麻痹种子"
@@ -1033,16 +993,6 @@
       "status": "项目暂定",
       "basis": "共享文本 83:1082、1141；现有道具译文",
       "notes": "现有剧情译名；应与道具表和商店界面核对，非官方译名证据。"
-    },
-    {
-      "source": "ドラゴンのこころ",
-      "translations": [
-        "{{term:atlas:ドラゴン}}之心"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "共享文本 83:1365、1366；全部术语及来源状态.tsv",
-      "notes": "旧表仅日文无中文（no-fandom-kanji-match）；同水之心、鸟之心的命名模式，需核对道具界面。"
     },
     {
       "source": "配合所",
@@ -1151,19 +1101,6 @@
       "disallowed_variants": [
         "旅途石板"
       ]
-    },
-    {
-      "source": "聖なる宝",
-      "translations": [
-        "圣宝"
-      ],
-      "category": "剧情道具",
-      "status": "项目统一",
-      "basis": "4788 菜单与 4787 重要道具说明及剧情对白对照",
-      "disallowed_variants": [
-        "神圣宝物"
-      ],
-      "notes": "82:0117、0125 与道具说明均采用“圣宝”；剧情指集齐三件后开启通路。"
     },
     {
       "source": "マヌーサの杖",
@@ -1717,19 +1654,6 @@
       ]
     },
     {
-      "source": "こげパン",
-      "translations": [
-        "焦香面包"
-      ],
-      "category": "道具名",
-      "status": "项目暂定",
-      "basis": "日文こげ及6c:0007的美味烤制说明；韩文道具名 탄 빵（烤焦的面包），说明同样说烤得美味。",
-      "disallowed_variants": [
-        "烤面包",
-        "焦面包"
-      ]
-    },
-    {
       "source": "アストロンのたね",
       "translations": [
         "{{term:internal:アストロン}}种子"
@@ -1790,26 +1714,6 @@
       "status": "项目暂定",
       "basis": "现行结构化游戏文本及道具名册；详见本批图标审查记录。",
       "notes": "glossary_official.tsv 对此条为 not-found；4746与当前道具表一致。 非官方名称确认；后续按已约定来源优先级核对。"
-    },
-    {
-      "source": "虫のこころ",
-      "translations": [
-        "虫之心"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "现行结构化游戏文本及道具名册；详见本批图标审查记录。",
-      "notes": "glossary_official.tsv 对此条为 not-found；4747与当前道具表一致。 非官方名称确认；后续按已约定来源优先级核对。"
-    },
-    {
-      "source": "獣のこころ",
-      "translations": [
-        "兽之心"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "现行结构化游戏文本及道具名册；详见本批图标审查记录。",
-      "notes": "glossary_official.tsv 对此条为 no-fandom-kanji-match；4747与当前道具表一致。 非官方名称确认；后续按已约定来源优先级核对。"
     },
     {
       "source": "ホイミの杖",
@@ -5302,36 +5206,6 @@
       "notes": "保留现用译文，不据此认定为官方译名。不同能力名称各自独立。"
     },
     {
-      "source": "スライムのこころ",
-      "translations": [
-        "{{term:atlas:スライム}}之心"
-      ],
-      "category": "重要道具",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "物質のこころ",
-      "translations": [
-        "物质之心"
-      ],
-      "category": "重要道具",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "悪魔のこころ",
-      "translations": [
-        "恶魔之心"
-      ],
-      "category": "重要道具",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
       "source": "カンダタのマスク",
       "translations": [
         "{{term:atlas:カンダタ}}的面具"
@@ -5355,46 +5229,6 @@
       "source": "カンダタのパンツ",
       "translations": [
         "{{term:atlas:カンダタ}}的内裤"
-      ],
-      "category": "重要道具",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "ネコのこころ",
-      "translations": [
-        "猫之心"
-      ],
-      "category": "重要道具",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "赤い日記のカギ",
-      "translations": [
-        "红日记钥匙"
-      ],
-      "category": "重要道具",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "青い日記のカギ",
-      "translations": [
-        "蓝日记钥匙"
-      ],
-      "category": "重要道具",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "黄色い日記のカギ",
-      "translations": [
-        "黄日记钥匙"
       ],
       "category": "重要道具",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -10331,47 +10165,6 @@
       "status": "游戏角色表现用译名，待语义审查",
       "basis": "part21_full_draft.json 角色名称表",
       "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
-    },
-    {
-      "source": "不思議なマスク",
-      "translations": [
-        "不可思议的面具"
-      ],
-      "category": "剧情名称",
-      "status": "游戏现用译名，语境与译名待审",
-      "basis": "原版154槽21段角色名称表及回忆选项",
-      "notes": "保留现有译文；多译法按语境变体索引，后续须核查是否统一。"
-    },
-    {
-      "source": "不思議なマント",
-      "translations": [
-        "不可思议的披风"
-      ],
-      "category": "剧情名称",
-      "status": "游戏现用译名，语境与译名待审",
-      "basis": "原版154槽21段角色名称表及回忆选项",
-      "notes": "保留现有译文；多译法按语境变体索引，后续须核查是否统一。"
-    },
-    {
-      "source": "不思議なパンツ",
-      "translations": [
-        "不可思议的内裤",
-        "不可思议的裤子"
-      ],
-      "category": "剧情名称",
-      "status": "游戏现用译名，语境与译名待审",
-      "basis": "原版154槽21段角色名称表及回忆选项",
-      "notes": "保留现有译文；多译法按语境变体索引，后续须核查是否统一。"
-    },
-    {
-      "source": "不思議な鍵",
-      "translations": [
-        "不可思议的钥匙"
-      ],
-      "category": "剧情名称",
-      "status": "游戏现用译名，语境与译名待审",
-      "basis": "原版154槽21段角色名称表及回忆选项",
-      "notes": "保留现有译文；多译法按语境变体索引，后续须核查是否统一。"
     },
     {
       "source": "カンダタ遺跡",

@@ -2,30 +2,30 @@
   "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
-    "translation/part21_full_draft.json": "b7d757829baee7b96056fc562dc416c36f7890b7300139a547ab517857c0b40d",
-    "reports/术语库范围人工逐项判断.json": "91fbddd610566b972c0281bfe89fc21485d1a359e4370cabe91b955d96ca9ede",
-    "translation/battle_messages_draft.json": "2ecb872be16ed91131b68ad206427e5b0f5dfbe32715bd2de20a4a6900169924",
-    "translation/opening_events_draft.json": "a984fd0f28c9cf462112838417f99bc550d8f6c67c3ffddbd96044f84de22de4",
-    "translation/shared_scenes/slot-4742.json": "db706f270f66c1dd52ed86661cb7fd6888f0568a311bcf0c4e972fc522c09332",
+    "translation/part21_full_draft.json": "46aee1a900f2c568e0af4f09aa900afb9e8f79e7d014d420bb858ca497f4433e",
+    "reports/术语库范围人工逐项判断.json": "adb7b004352ad6fca33a9c3c11ea28a4614c0e3b43defc11136e7e085580918e",
+    "translation/battle_messages_draft.json": "37b76b4db852ee42766a36290309cdb1abd961834bbdffd9c416e1c62ff6f640",
+    "translation/opening_events_draft.json": "4d72a7f50ee0c636de8955dbf8caf6c053370d4d9ad028741f1226a45981fb7f",
+    "translation/shared_scenes/slot-4742.json": "0f51ec42001bd0f61d2d06dac2a6022d96bec01defc52ce4e4f37ee12e4d029b",
     "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
     "translation/menu_settings_draft.json": "94564a6880b4c45ef9cbfd08a9193eb5bbbfe316fa630b72621a7597e25113e2",
-    "translation/shared_scenes/slot-4744.json": "94d4de1a0d9fa02f81bc577dba2fb948a6a5064ba7d45459b365bccea96dd4b9",
-    "translation/shared_scenes/slot-4758.json": "fc907dc5770655f996c57bc8d42309b9eb555ff8c5796d183d9eeebcf3d86ae0",
-    "translation/shared_scenes/slot-4768.json": "c242ff0b063cb5e8824e2b5abae6e892c88bf9a50c2128fed9d32a350530d1d2",
+    "translation/shared_scenes/slot-4744.json": "5b25ffc29d0ed8315d96c62c9b9bd7c111334aa8b9ef0172bf3a02ffc975e2c4",
+    "translation/shared_scenes/slot-4758.json": "a0596a0e2bafdfb3308c311dc41df23d5db564d7a45388c26e8b19801485610f",
+    "translation/shared_scenes/slot-4768.json": "d11a5db79bd89c6799a8f77f5e7b921564e6dc936f7daa95e9ea8ec70099c689",
     "translation/mov00_prologue_draft.json": "0cfdf78f33e34ffbd3f724531abc61eeb2ece8544269d7a32303226c4d4e6d5b",
-    "translation/shared_scenes/slot-4745.json": "580e94ca4e1e042070f0f7c533fbbc5d7362731ecc22349812aba121bf29dad5",
-    "translation/shared_scenes/slot-4752.json": "dad6c246e19001d349cfb0b7380ed84fde84a8571590dec68db63a7b0eb518f6",
-    "translation/shared_scenes/slot-4753.json": "9945816046842707e5adb1a8628dba7bc109449737577c4d73f273caae410f09",
-    "translation/shared_scenes/slot-4780.json": "66bfc4616448d9ccfcd6f10db9789a37a0470d4a62fe956466d21abcedaa1a23",
-    "translation/shared_scenes/slot-4746.json": "454dfa0ffdcd1cce836a5a2a72cb9b7ad9d10190394bef88e7a0a64756a94ef2",
+    "translation/shared_scenes/slot-4745.json": "f0aa5b842f0f738e91fe5f790fe2d48f975355631d47c96c5684091440747a99",
+    "translation/shared_scenes/slot-4752.json": "1f02a95442df016de127deb3bb0ab8e738be30f7a102b264be034d9cd6ec8dea",
+    "translation/shared_scenes/slot-4753.json": "b4ccdd87dd43050738f5ee14cd0661b898f255714efedeed17aa983338941cfe",
+    "translation/shared_scenes/slot-4780.json": "bc316f9e933adf9d824c7bd2096b141917b5ec0f5bf57060f083b4afd5ca04bc",
+    "translation/shared_scenes/slot-4746.json": "447bd152e84fea74f91037d2ea0865f7170988edd56b8c9fa9b6ba70c45ba84d",
     "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
-    "translation/glossary_internal.json": "146bc6dc8785ffff3fa820bb0f6ef2cfcf13252ffa8d7139c3e2b2ade4e15e1b"
+    "translation/glossary_internal.json": "658f89bed0a83387dddc08169293c88430c09e8ebb57eaecc4392f5dda30714f"
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 134,
-    "名册依据": 914
+    "人工核对保留": 121,
+    "名册依据": 907
   },
   "entries": [
     {
@@ -13702,32 +13702,6 @@
     },
     {
       "domain": "internal",
-      "source": "水のこころ",
-      "category": "道具",
-      "translations": [
-        "水之心"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0008"
-      ],
-      "documented_basis": "共享文本 83:0989；全部术语及来源状态.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "植物のこころ",
-      "category": "道具",
-      "translations": [
-        "植物之心"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0007"
-      ],
-      "documented_basis": "共享文本 83:0989；全部术语及来源状态.tsv"
-    },
-    {
-      "domain": "internal",
       "source": "スカイフロッグ",
       "category": "怪物",
       "translations": [
@@ -13754,32 +13728,6 @@
     },
     {
       "domain": "internal",
-      "source": "ゾンビのこころ",
-      "category": "道具",
-      "translations": [
-        "僵尸之心"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0012"
-      ],
-      "documented_basis": "共享文本 83:1133；全部术语及来源状态.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "鳥のこころ",
-      "category": "道具",
-      "translations": [
-        "鸟之心"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0009"
-      ],
-      "documented_basis": "共享文本 83:1136；全部术语及来源状态.tsv"
-    },
-    {
-      "domain": "internal",
       "source": "マヒのたね",
       "category": "道具",
       "translations": [
@@ -13790,19 +13738,6 @@
         "09:0023"
       ],
       "documented_basis": "共享文本 83:1082、1141；现有道具译文"
-    },
-    {
-      "domain": "internal",
-      "source": "ドラゴンのこころ",
-      "category": "道具",
-      "translations": [
-        "{{term:atlas:ドラゴン}}之心"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0015"
-      ],
-      "documented_basis": "共享文本 83:1365、1366；全部术语及来源状态.tsv"
     },
     {
       "domain": "internal",
@@ -13963,27 +13898,6 @@
         "tagged": "{{term:internal:たびのせきばん}}"
       },
       "documented_basis": "4788 菜单标签与 4787 游戏帮助对照"
-    },
-    {
-      "domain": "internal",
-      "source": "聖なる宝",
-      "category": "剧情道具",
-      "translations": [
-        "圣宝"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "79:0018",
-        "entries": [
-          1625,
-          1626,
-          1627
-        ],
-        "source": "カンダタの３つの聖なる宝から生まれた魔法のカギ。「盗賊王の大宮殿」や　そのほかの閉ざされたダンジョンへのトビラを開くことができる。",
-        "tagged": "由{{term:atlas:カンダタ}}的３件{{term:internal:聖なる宝}}诞生的魔法钥匙。可以打开「{{term:internal:盗賊王の大宮殿}}」以及其他被封闭的迷宫之门。"
-      },
-      "documented_basis": "4788 菜单与 4787 重要道具说明及剧情对白对照"
     },
     {
       "domain": "internal",
@@ -14676,25 +14590,6 @@
     },
     {
       "domain": "internal",
-      "source": "こげパン",
-      "category": "道具名",
-      "translations": [
-        "焦香面包"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "08:0007",
-        "entries": [
-          194
-        ],
-        "source": "こげパン",
-        "tagged": "{{term:internal:こげパン}}"
-      },
-      "documented_basis": "日文こげ及6c:0007的美味烤制说明；韩文道具名 탄 빵（烤焦的面包），说明同样说烤得美味。"
-    },
-    {
-      "domain": "internal",
       "source": "アストロンのたね",
       "category": "道具名",
       "translations": [
@@ -14803,32 +14698,6 @@
         "source": "盗賊王のあかし",
         "tagged": "{{term:internal:盗賊王のあかし}}"
       },
-      "documented_basis": "现行结构化游戏文本及道具名册；详见本批图标审查记录。"
-    },
-    {
-      "domain": "internal",
-      "source": "虫のこころ",
-      "category": "道具",
-      "translations": [
-        "虫之心"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0006"
-      ],
-      "documented_basis": "现行结构化游戏文本及道具名册；详见本批图标审查记录。"
-    },
-    {
-      "domain": "internal",
-      "source": "獣のこころ",
-      "category": "道具",
-      "translations": [
-        "兽之心"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0004"
-      ],
       "documented_basis": "现行结构化游戏文本及道具名册；详见本批图标审查记录。"
     },
     {
@@ -19486,63 +19355,6 @@
     },
     {
       "domain": "internal",
-      "source": "スライムのこころ",
-      "category": "重要道具",
-      "translations": [
-        "{{term:atlas:スライム}}之心"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "15:0002",
-        "entries": [
-          749
-        ],
-        "source": "スライムのこころ",
-        "tagged": "{{term:internal:スライムのこころ}}"
-      },
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "物質のこころ",
-      "category": "重要道具",
-      "translations": [
-        "物质之心"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "15:0010",
-        "entries": [
-          757
-        ],
-        "source": "物質のこころ",
-        "tagged": "{{term:internal:物質のこころ}}"
-      },
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "悪魔のこころ",
-      "category": "重要道具",
-      "translations": [
-        "恶魔之心"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "15:0011",
-        "entries": [
-          758
-        ],
-        "source": "悪魔のこころ",
-        "tagged": "{{term:internal:悪魔のこころ}}"
-      },
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
       "source": "カンダタのマスク",
       "category": "重要道具",
       "translations": [
@@ -19595,94 +19407,6 @@
         ],
         "source": "カンダタのパンツ",
         "tagged": "{{term:internal:カンダタのパンツ}}"
-      },
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "ネコのこころ",
-      "category": "重要道具",
-      "translations": [
-        "猫之心"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
-        "id": "83:0242",
-        "entries": [
-          536,
-          537,
-          538,
-          539
-        ],
-        "source": "なんと！畑の中に　ネコのこころうまっていた！",
-        "tagged": "竟然！在田地里埋着{{term:internal:ネコのこころ}}！"
-      },
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "赤い日記のカギ",
-      "category": "重要道具",
-      "translations": [
-        "红日记钥匙"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
-        "id": "83:0234",
-        "entries": [
-          526,
-          527,
-          528,
-          529
-        ],
-        "source": "なんと！よろいの　すきまに赤い日記のカギが　はさまっていた！",
-        "tagged": "竟然！铠甲的缝隙里卡着一把{{term:internal:赤い日記のカギ}}！"
-      },
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "青い日記のカギ",
-      "category": "重要道具",
-      "translations": [
-        "蓝日记钥匙"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
-        "id": "83:0198",
-        "entries": [
-          494,
-          495,
-          496,
-          497
-        ],
-        "source": "なんと！戸だなの　おくに　青い日記のカギがあった！",
-        "tagged": "竟然！橱柜深处有一把{{term:internal:青い日記のカギ}}！"
-      },
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "黄色い日記のカギ",
-      "category": "重要道具",
-      "translations": [
-        "黄日记钥匙"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
-        "id": "83:0226",
-        "entries": [
-          516,
-          517,
-          518,
-          519
-        ],
-        "source": "なんと！植木ばちの　スミっこに黄色い日記のカギが　おちていた！",
-        "tagged": "竟然！花盆角落里有一把{{term:internal:黄色い日記のカギ}}！"
       },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
@@ -26186,83 +25910,6 @@
     },
     {
       "domain": "internal",
-      "source": "不思議なマスク",
-      "category": "剧情名称",
-      "translations": [
-        "不可思议的面具"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "80:0049",
-        "entries": [
-          1755
-        ],
-        "source": "不思議なマスク",
-        "tagged": "{{term:internal:不思議なマスク}}"
-      },
-      "documented_basis": "原版154槽21段角色名称表及回忆选项"
-    },
-    {
-      "domain": "internal",
-      "source": "不思議なマント",
-      "category": "剧情名称",
-      "translations": [
-        "不可思议的披风"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "80:0050",
-        "entries": [
-          1756
-        ],
-        "source": "不思議なマント",
-        "tagged": "{{term:internal:不思議なマント}}"
-      },
-      "documented_basis": "原版154槽21段角色名称表及回忆选项"
-    },
-    {
-      "domain": "internal",
-      "source": "不思議なパンツ",
-      "category": "剧情名称",
-      "translations": [
-        "不可思议的内裤",
-        "不可思议的裤子"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "80:0051",
-        "entries": [
-          1757
-        ],
-        "source": "不思議なパンツ",
-        "tagged": "{{term:internal:不思議なパンツ|0}}"
-      },
-      "documented_basis": "原版154槽21段角色名称表及回忆选项"
-    },
-    {
-      "domain": "internal",
-      "source": "不思議な鍵",
-      "category": "剧情名称",
-      "translations": [
-        "不可思议的钥匙"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "80:0052",
-        "entries": [
-          1758
-        ],
-        "source": "不思議な鍵",
-        "tagged": "{{term:internal:不思議な鍵}}"
-      },
-      "documented_basis": "原版154槽21段角色名称表及回忆选项"
-    },
-    {
-      "domain": "internal",
       "source": "カンダタ遺跡",
       "category": "迷宫",
       "translations": [
@@ -26747,7 +26394,7 @@
           2584
         ],
         "source": "不思議なマント不思議なパンツ不思議の水差しピアス",
-        "tagged": "{{term:internal:不思議なマント}}{{term:internal:不思議なパンツ|1}}{{term:internal:不思議の水差し}}耳环"
+        "tagged": "不可思议的披风不可思议的裤子{{term:internal:不思議の水差し}}耳环"
       },
       "documented_basis": "原版槽4780的83:0246名称列表"
     },

@@ -233,9 +233,14 @@ PLAIN_ACCESSORIES=json.loads((ROOT/'reports/名称表中普通饰品效果退出
 PLAIN_ACCESSORIES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_ACCESSORIES}
 PLAIN_EFFECTS=json.loads((ROOT/'reports/名称表中普通道具效果退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_EFFECTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_EFFECTS}
+PLAIN_STORY_ITEMS=json.loads((ROOT/'reports/名称表中普通剧情物品与类别退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_STORY_ITEMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_STORY_ITEMS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_STORY_ITEMS_BEFORE:
+  before,after=PLAIN_STORY_ITEMS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_EFFECTS_BEFORE:
   before,after=PLAIN_EFFECTS_BEFORE[key]
   if value==after:value=before
