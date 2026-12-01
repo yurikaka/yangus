@@ -1,0 +1,913 @@
+{
+  "scope": "原版154槽21段指定名称组中，当前分类为字面、部分引用或特殊结构的全部记录。完整标记不证明身份或语义正确；不覆盖其他资源。",
+  "method": "逐项核对现有审查记录的原文、可用译文及当前扫描，保留当前完整扫描快照；四条泛称补充逐项判断。三处场景标签身份未明，不作为排除。",
+  "inputs_sha256": {
+    "reports/原版名称表术语覆盖清单.json": "845badcabe2e89390ec5ce5b5a137acc213ca30b413863565293a6d0669d9b43",
+    "reports/名称表剩余条目审查.json": "c9a716dfa0143a637d132cfa8ec2b37758365bf35e0971d7db2d7504b366c47f",
+    "reports/心得及场景名称表待审清单.json": "fd91903f9b832ac4e2b10eae2e4c341e671648d1759408540913c4e4f6b2740d"
+  },
+  "counts": {
+    "普通名词，暂不作为专名": 1,
+    "暂不绑定完整条目": 21,
+    "普通类别标签，暂不作为专名": 6,
+    "名称片段已绑定，其他数据保留": 3,
+    "非专名": 4,
+    "保留描述": 19,
+    "已绑定名称，保留结构": 3,
+    "身份待证据": 3
+  },
+  "entries": [
+    {
+      "id": "05:0000",
+      "snapshot": {
+        "id": "05:0000",
+        "source_spans": [],
+        "edit_count": 0,
+        "raw_hex": "e79fb30a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通名词，暂不作为专名",
+      "reason": "原版记录完整字节 e79fb30a，UTF-8 解码为「石」及终止符；原文没有人物、道具专名的额外证据。无原始修改，仍需覆盖其他用法。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0028",
+      "snapshot": {
+        "id": "7d:0028",
+        "source_spans": [
+          "ゆれるカンダタ"
+        ],
+        "translation": "摇晃的{{term:atlas:カンダタ}}",
+        "expanded_translation": "摇晃的犍陀多",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "动作修饰加已绑定人名；暂不把整个动作描述作为专名。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0040",
+      "snapshot": {
+        "id": "7d:0040",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e9b3a50a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "原版记录分别为 UTF-8「鳥」「魚」加终止符，现有 raw offset 输入改为「鸟」「鱼」；仅凭单字不能证明是特定专名，保留现有替换。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0041",
+      "snapshot": {
+        "id": "7d:0041",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e9ad9a0a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "原版记录分别为 UTF-8「鳥」「魚」加终止符，现有 raw offset 输入改为「鸟」「鱼」；仅凭单字不能证明是特定专名，保留现有替换。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0043",
+      "snapshot": {
+        "id": "7d:0043",
+        "source_spans": [
+          "非表示"
+        ],
+        "translation": "不显示",
+        "expanded_translation": "不显示",
+        "status": "字面待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "状态描述，不作为专有名称绑定。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0045",
+      "snapshot": {
+        "id": "7d:0045",
+        "source_spans": [
+          "モリー（ドラゴン用）"
+        ],
+        "translation": "{{term:atlas:モリー}}（{{term:atlas:ドラゴン}}用）",
+        "expanded_translation": "莫力（龙用）",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "用途说明中两个人物或怪物名称已绑定，括号为用途说明。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0047",
+      "snapshot": {
+        "id": "7d:0047",
+        "source_spans": [
+          "手紙"
+        ],
+        "translation": "信",
+        "expanded_translation": "信",
+        "status": "字面待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "普通物品泛称，当前无证据表明是专名。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0053",
+      "snapshot": {
+        "id": "7d:0053",
+        "source_spans": [
+          "トルネコ集合"
+        ],
+        "translation": "{{term:internal:トルネコ}}集合",
+        "expanded_translation": "特鲁尼克集合",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "人名已绑定，集合为动作描述。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0066",
+      "snapshot": {
+        "id": "7d:0066",
+        "source_spans": [
+          "猫Ｂ",
+          "ほえ？"
+        ],
+        "edit_count": 2,
+        "raw_hex": "ffff02732bff227479706542ffff03307b3048ff1f0a",
+        "status": "特殊结构待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "原版依次包含 UTF-16 文本「猫Ｂ」、原始 typeB 控制字节和文本「ほえ？」；只将猫Ｂ转换为术语标记，不触碰其余片段。记录仍属特殊结构，ISO 全字节比对覆盖转换不变性。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0067",
+      "snapshot": {
+        "id": "7d:0067",
+        "source_spans": [
+          "モーションＣ・トルネコ（キノコ戦用）"
+        ],
+        "translation": "动作Ｃ·{{term:internal:トルネコ}}（蘑菇战用）",
+        "expanded_translation": "动作Ｃ·特鲁尼克（蘑菇战用）",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "人名已绑定，其余为动作及用途说明。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7d:0068",
+      "snapshot": {
+        "id": "7d:0068",
+        "source_spans": [
+          "ＮＰＣ・キノコ戦用の草"
+        ],
+        "translation": "ＮＰＣ·蘑菇战用的草",
+        "expanded_translation": "ＮＰＣ·蘑菇战用的草",
+        "status": "字面待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "描述 NPC 蘑菇战用途的标签，缺少证据认定为专名。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0028",
+      "snapshot": {
+        "id": "7e:0028",
+        "source_spans": [
+          "ゆれるカンダタ"
+        ],
+        "translation": "摇晃的{{term:atlas:カンダタ}}",
+        "expanded_translation": "摇晃的犍陀多",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "动作修饰加已绑定人名；暂不把整个动作描述作为专名。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0040",
+      "snapshot": {
+        "id": "7e:0040",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e9b3a50a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "原版记录分别为 UTF-8「鳥」「魚」加终止符，现有 raw offset 输入改为「鸟」「鱼」；仅凭单字不能证明是特定专名，保留现有替换。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0041",
+      "snapshot": {
+        "id": "7e:0041",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e9ad9a0a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "原版记录分别为 UTF-8「鳥」「魚」加终止符，现有 raw offset 输入改为「鸟」「鱼」；仅凭单字不能证明是特定专名，保留现有替换。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0043",
+      "snapshot": {
+        "id": "7e:0043",
+        "source_spans": [
+          "非表示"
+        ],
+        "translation": "不显示",
+        "expanded_translation": "不显示",
+        "status": "字面待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "状态描述，不作为专有名称绑定。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0045",
+      "snapshot": {
+        "id": "7e:0045",
+        "source_spans": [
+          "モリー（ドラゴン用）"
+        ],
+        "translation": "{{term:atlas:モリー}}（{{term:atlas:ドラゴン}}用）",
+        "expanded_translation": "莫力（龙用）",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "用途说明中两个人物或怪物名称已绑定，括号为用途说明。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0047",
+      "snapshot": {
+        "id": "7e:0047",
+        "source_spans": [
+          "手紙"
+        ],
+        "translation": "信",
+        "expanded_translation": "信",
+        "status": "字面待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "普通物品泛称，当前无证据表明是专名。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0053",
+      "snapshot": {
+        "id": "7e:0053",
+        "source_spans": [
+          "トルネコ集合"
+        ],
+        "translation": "{{term:internal:トルネコ}}集合",
+        "expanded_translation": "特鲁尼克集合",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "人名已绑定，集合为动作描述。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0066",
+      "snapshot": {
+        "id": "7e:0066",
+        "source_spans": [
+          "猫Ｂ",
+          "ほえ？"
+        ],
+        "edit_count": 2,
+        "raw_hex": "ffff02732bff227479706542ffff03307b3048ff1f0a",
+        "status": "特殊结构待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "原版依次包含 UTF-16 文本「猫Ｂ」、原始 typeB 控制字节和文本「ほえ？」；只将猫Ｂ转换为术语标记，不触碰其余片段。记录仍属特殊结构，ISO 全字节比对覆盖转换不变性。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0067",
+      "snapshot": {
+        "id": "7e:0067",
+        "source_spans": [
+          "モーションＣ・トルネコ（キノコ戦用）"
+        ],
+        "translation": "动作Ｃ·{{term:internal:トルネコ}}（蘑菇战用）",
+        "expanded_translation": "动作Ｃ·特鲁尼克（蘑菇战用）",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "人名已绑定，其余为动作及用途说明。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7e:0068",
+      "snapshot": {
+        "id": "7e:0068",
+        "source_spans": [
+          "ＮＰＣ・キノコ戦用の草"
+        ],
+        "translation": "ＮＰＣ·蘑菇战用的草",
+        "expanded_translation": "ＮＰＣ·蘑菇战用的草",
+        "status": "字面待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "描述 NPC 蘑菇战用途的标签，缺少证据认定为专名。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "7f:0000",
+      "snapshot": {
+        "id": "7f:0000",
+        "source_spans": [
+          "なし"
+        ],
+        "translation": "无",
+        "expanded_translation": "无",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "“なし”表示无，是通用占位描述。",
+      "basis": "本次核查"
+    },
+    {
+      "id": "7f:0001",
+      "snapshot": {
+        "id": "7f:0001",
+        "source_spans": [
+          "何者か"
+        ],
+        "translation": "某人",
+        "expanded_translation": "某人",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "“何者か”表示某人，是不确定人物的泛称。",
+      "basis": "本次核查"
+    },
+    {
+      "id": "7f:0004",
+      "snapshot": {
+        "id": "7f:0004",
+        "source_spans": [
+          "アレ"
+        ],
+        "translation": "那个",
+        "expanded_translation": "那个",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "“アレ”表示那个，是指示代词。",
+      "basis": "本次核查"
+    },
+    {
+      "id": "80:0028",
+      "snapshot": {
+        "id": "80:0028",
+        "source_spans": [
+          "ゆれるカンダタ"
+        ],
+        "translation": "摇晃的{{term:atlas:カンダタ}}",
+        "expanded_translation": "摇晃的犍陀多",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "动作修饰加已绑定人名；暂不把整个动作描述作为专名。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "80:0040",
+      "snapshot": {
+        "id": "80:0040",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e9b3a50a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "原版记录分别为 UTF-8「鳥」「魚」加终止符，现有 raw offset 输入改为「鸟」「鱼」；仅凭单字不能证明是特定专名，保留现有替换。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "80:0041",
+      "snapshot": {
+        "id": "80:0041",
+        "source_spans": [],
+        "edit_count": 1,
+        "raw_hex": "e9ad9a0a",
+        "status": "特殊结构待审"
+      },
+      "decision": "普通类别标签，暂不作为专名",
+      "reason": "原版记录分别为 UTF-8「鳥」「魚」加终止符，现有 raw offset 输入改为「鸟」「鱼」；仅凭单字不能证明是特定专名，保留现有替换。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "80:0043",
+      "snapshot": {
+        "id": "80:0043",
+        "source_spans": [
+          "非表示"
+        ],
+        "translation": "不显示",
+        "expanded_translation": "不显示",
+        "status": "字面待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "状态描述，不作为专有名称绑定。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "80:0045",
+      "snapshot": {
+        "id": "80:0045",
+        "source_spans": [
+          "モリー（ドラゴン用）"
+        ],
+        "translation": "{{term:atlas:モリー}}（{{term:atlas:ドラゴン}}用）",
+        "expanded_translation": "莫力（龙用）",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "用途说明中两个人物或怪物名称已绑定，括号为用途说明。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "80:0047",
+      "snapshot": {
+        "id": "80:0047",
+        "source_spans": [
+          "手紙"
+        ],
+        "translation": "信",
+        "expanded_translation": "信",
+        "status": "字面待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "普通物品泛称，当前无证据表明是专名。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "80:0053",
+      "snapshot": {
+        "id": "80:0053",
+        "source_spans": [
+          "トルネコ集合"
+        ],
+        "translation": "{{term:internal:トルネコ}}集合",
+        "expanded_translation": "特鲁尼克集合",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "人名已绑定，集合为动作描述。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "80:0066",
+      "snapshot": {
+        "id": "80:0066",
+        "source_spans": [
+          "猫Ｂ",
+          "ほえ？"
+        ],
+        "edit_count": 2,
+        "raw_hex": "ffff02732bff227479706542ffff03307b3048ff1f0a",
+        "status": "特殊结构待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "原版依次包含 UTF-16 文本「猫Ｂ」、原始 typeB 控制字节和文本「ほえ？」；只将猫Ｂ转换为术语标记，不触碰其余片段。记录仍属特殊结构，ISO 全字节比对覆盖转换不变性。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "80:0067",
+      "snapshot": {
+        "id": "80:0067",
+        "source_spans": [
+          "モーションＣ・トルネコ（キノコ戦用）"
+        ],
+        "translation": "动作Ｃ·{{term:internal:トルネコ}}（蘑菇战用）",
+        "expanded_translation": "动作Ｃ·特鲁尼克（蘑菇战用）",
+        "status": "部分术语引用待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "人名已绑定，其余为动作及用途说明。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "80:0068",
+      "snapshot": {
+        "id": "80:0068",
+        "source_spans": [
+          "ＮＰＣ・キノコ戦用の草"
+        ],
+        "translation": "ＮＰＣ·蘑菇战用的草",
+        "expanded_translation": "ＮＰＣ·蘑菇战用的草",
+        "status": "字面待审"
+      },
+      "decision": "暂不绑定完整条目",
+      "reason": "描述 NPC 蘑菇战用途的标签，缺少证据认定为专名。",
+      "basis": "reports/名称表剩余条目审查.json"
+    },
+    {
+      "id": "ea:0013",
+      "snapshot": {
+        "id": "ea:0013",
+        "source_spans": [
+          "リストの複数選択"
+        ],
+        "translation": "列表的多选",
+        "expanded_translation": "列表的多选",
+        "status": "字面待审"
+      },
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ea:0014",
+      "snapshot": {
+        "id": "ea:0014",
+        "source_spans": [
+          "リストの入れ替え"
+        ],
+        "translation": "列表的调换",
+        "expanded_translation": "列表的调换",
+        "status": "字面待审"
+      },
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ea:0015",
+      "snapshot": {
+        "id": "ea:0015",
+        "source_spans": [
+          "モンスターを仲間にする"
+        ],
+        "translation": "让{{term:internal:モンスター}}成为伙伴",
+        "expanded_translation": "让怪物成为伙伴",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ea:0016",
+      "snapshot": {
+        "id": "ea:0016",
+        "source_spans": [
+          "仲間にはたらきかける"
+        ],
+        "translation": "与伙伴互动",
+        "expanded_translation": "与伙伴互动",
+        "status": "字面待审"
+      },
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ea:0020",
+      "snapshot": {
+        "id": "ea:0020",
+        "source_spans": [
+          "仲間を４匹以上だすと"
+        ],
+        "translation": "放出４只以上伙伴时",
+        "expanded_translation": "放出４只以上伙伴时",
+        "status": "字面待审"
+      },
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0008",
+      "snapshot": {
+        "id": "ec:0008",
+        "source_spans": [
+          "カンダタ遺跡",
+          "入口"
+        ],
+        "edit_count": 2,
+        "raw_hex": "ffff0630ab30f330c030bf907a8de120ffff02516553e30a",
+        "status": "特殊结构待审"
+      },
+      "decision": "已绑定名称，保留结构",
+      "reason": "原始记录含地点与入口两个文本片段，地点已有独立术语引用；入口为普通位置描述，ec:0039 另含 WARP 原始前缀，均保留控制结构。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0009",
+      "snapshot": {
+        "id": "ec:0009",
+        "source_spans": [
+          "まどわしの森",
+          "入口"
+        ],
+        "edit_count": 2,
+        "raw_hex": "ffff06307e3069308f3057306e68ee20ffff02516553e30a",
+        "status": "特殊结构待审"
+      },
+      "decision": "已绑定名称，保留结构",
+      "reason": "原始记录含地点与入口两个文本片段，地点已有独立术语引用；入口为普通位置描述，ec:0039 另含 WARP 原始前缀，均保留控制结构。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0011",
+      "snapshot": {
+        "id": "ec:0011",
+        "source_spans": [
+          "デバッグルーム"
+        ],
+        "translation": "调试房间",
+        "expanded_translation": "调试房间",
+        "status": "字面待审"
+      },
+      "decision": "保留描述",
+      "reason": "调试房间或影片房间的内部用途描述，缺少作为游戏专名管理的依据。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0014",
+      "snapshot": {
+        "id": "ec:0014",
+        "source_spans": [
+          "屋外・大樹復活"
+        ],
+        "translation": "屋外·大树复活",
+        "expanded_translation": "屋外·大树复活",
+        "status": "字面待审"
+      },
+      "decision": "保留描述",
+      "reason": "屋外场景按剧情阶段或初始状态区分的内部标签，属于场景描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0016",
+      "snapshot": {
+        "id": "ec:0016",
+        "source_spans": [
+          "牧舎　安眠室あり"
+        ],
+        "translation": "{{term:internal:牧舎}}　带安眠室",
+        "expanded_translation": "牧舍　带安眠室",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "牧舍名已绑定；带或无安眠室为场景条件描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0021",
+      "snapshot": {
+        "id": "ec:0021",
+        "source_spans": [
+          "地下牢・脱出前"
+        ],
+        "translation": "{{term:internal:地下牢|1}}·逃脱前",
+        "expanded_translation": "地牢·逃脱前",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "地下牢名已绑定；逃脱前后为场景阶段描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0024",
+      "snapshot": {
+        "id": "ec:0024",
+        "source_spans": [
+          "地下牢・脱出後"
+        ],
+        "translation": "{{term:internal:地下牢|1}}·逃脱后",
+        "expanded_translation": "地牢·逃脱后",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "地下牢名已绑定；逃脱前后为场景阶段描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0026",
+      "snapshot": {
+        "id": "ec:0026",
+        "source_spans": [
+          "安眠所２Ｆ"
+        ],
+        "translation": "{{term:internal:安眠所}}２Ｆ",
+        "expanded_translation": "安眠所２Ｆ",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "安眠所名已绑定；楼层数字为位置描述，保留原有字符。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0027",
+      "snapshot": {
+        "id": "ec:0027",
+        "source_spans": [
+          "安眠所１Ｆ"
+        ],
+        "translation": "{{term:internal:安眠所}}１Ｆ",
+        "expanded_translation": "安眠所１Ｆ",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "安眠所名已绑定；楼层数字为位置描述，保留原有字符。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0028",
+      "snapshot": {
+        "id": "ec:0028",
+        "source_spans": [
+          "牧舎　安眠室なし"
+        ],
+        "translation": "{{term:internal:牧舎}}　无安眠室",
+        "expanded_translation": "牧舍　无安眠室",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "牧舍名已绑定；带或无安眠室为场景条件描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0031",
+      "snapshot": {
+        "id": "ec:0031",
+        "source_spans": [
+          "屋外・初期"
+        ],
+        "translation": "屋外·初期",
+        "expanded_translation": "屋外·初期",
+        "status": "字面待审"
+      },
+      "decision": "保留描述",
+      "reason": "屋外场景按剧情阶段或初始状态区分的内部标签，属于场景描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0032",
+      "snapshot": {
+        "id": "ec:0032",
+        "source_spans": [
+          "屋外・倉庫"
+        ],
+        "translation": "屋外·{{term:internal:倉庫}}",
+        "expanded_translation": "屋外·仓库",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "仓库、特鲁尼克店或保险店已绑定；屋外为场景方位描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0033",
+      "snapshot": {
+        "id": "ec:0033",
+        "source_spans": [
+          "屋外・トルネコ店"
+        ],
+        "translation": "屋外·{{term:internal:トルネコ店}}",
+        "expanded_translation": "屋外·特鲁尼克店",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "仓库、特鲁尼克店或保险店已绑定；屋外为场景方位描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0034",
+      "snapshot": {
+        "id": "ec:0034",
+        "source_spans": [
+          "屋外・保険屋"
+        ],
+        "translation": "屋外·{{term:internal:保険屋}}",
+        "expanded_translation": "屋外·保险店",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "仓库、特鲁尼克店或保险店已绑定；屋外为场景方位描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0035",
+      "snapshot": {
+        "id": "ec:0035",
+        "source_spans": [
+          "屋外・パラパラ"
+        ],
+        "translation": "屋外·帕拉帕拉",
+        "expanded_translation": "屋外·帕拉帕拉",
+        "status": "字面待审"
+      },
+      "decision": "身份待证据",
+      "reason": "场景标签包含パラパラ或メチャ；现有记录不足以确认这些片段是角色、事件还是内部标识，避免建立错误专名依赖。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0036",
+      "snapshot": {
+        "id": "ec:0036",
+        "source_spans": [
+          "屋外・紫空メチャ"
+        ],
+        "translation": "屋外·紫空梅查",
+        "expanded_translation": "屋外·紫空梅查",
+        "status": "字面待审"
+      },
+      "decision": "身份待证据",
+      "reason": "场景标签包含パラパラ或メチャ；现有记录不足以确认这些片段是角色、事件还是内部标识，避免建立错误专名依赖。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0037",
+      "snapshot": {
+        "id": "ec:0037",
+        "source_spans": [
+          "屋外・青空メチャ"
+        ],
+        "translation": "屋外·青空梅查",
+        "expanded_translation": "屋外·青空梅查",
+        "status": "字面待审"
+      },
+      "decision": "身份待证据",
+      "reason": "场景标签包含パラパラ或メチャ；现有记录不足以确认这些片段是角色、事件还是内部标识，避免建立错误专名依赖。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0038",
+      "snapshot": {
+        "id": "ec:0038",
+        "source_spans": [
+          "ヤンガスの夢"
+        ],
+        "translation": "{{term:atlas:ヤンガス}}的梦",
+        "expanded_translation": "杨格斯的梦",
+        "status": "部分术语引用待审"
+      },
+      "decision": "保留描述",
+      "reason": "杨格斯名字已绑定；梦为普通剧情场景描述。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0039",
+      "snapshot": {
+        "id": "ec:0039",
+        "source_spans": [
+          "まどわしの森",
+          "入口"
+        ],
+        "edit_count": 2,
+        "raw_hex": "5741525020ffff06307e3069308f3057306e68ee20ffff02516553e30a",
+        "status": "特殊结构待审"
+      },
+      "decision": "已绑定名称，保留结构",
+      "reason": "原始记录含地点与入口两个文本片段，地点已有独立术语引用；入口为普通位置描述，ec:0039 另含 WARP 原始前缀，均保留控制结构。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ec:0040",
+      "snapshot": {
+        "id": "ec:0040",
+        "source_spans": [
+          "ムービー部屋"
+        ],
+        "translation": "影片房间",
+        "expanded_translation": "影片房间",
+        "status": "字面待审"
+      },
+      "decision": "保留描述",
+      "reason": "调试房间或影片房间的内部用途描述，缺少作为游戏专名管理的依据。",
+      "basis": "reports/心得及场景名称表待审清单.json"
+    },
+    {
+      "id": "ed:0011",
+      "snapshot": {
+        "id": "ed:0011",
+        "source_spans": [
+          "例外"
+        ],
+        "translation": "例外",
+        "expanded_translation": "例外",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "“例外”是分类条件描述，没有明确指向专名。",
+      "basis": "本次核查"
+    }
+  ]
+}

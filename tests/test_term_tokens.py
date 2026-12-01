@@ -3,10 +3,17 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
+import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
+ def test_name_table_review_detects_changed_or_unreviewed_record(self):
+  record={'id':'ec:0001','status':'字面待审','translation':'旧'}
+  review={'entries':[{'id':'ec:0001','snapshot':dict(record)}]}
+  self.assertFalse(any(verify_name_table_review_snapshot.verify({'entries':[record]},review).values()))
+  record['translation']='新'
+  self.assertEqual(verify_name_table_review_snapshot.verify({'entries':[record]},review)['stale'],['ec:0001'])
+  self.assertEqual(verify_name_table_review_snapshot.verify({'entries':[record]},{'entries':[]})['unreviewed'],['ec:0001'])
  def test_source_candidate_review_expires_when_translation_changes(self):
   row={'path':'x','id':'1','source_term':'名前','entries':[0],'domain':'internal','source':'名前','translation':'你','tagged':'你'}
   review={**row,'decision':'不绑定','reason':'代词'}
