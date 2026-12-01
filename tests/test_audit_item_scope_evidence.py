@@ -24,6 +24,11 @@ class ItemScopeEvidenceTests(unittest.TestCase):
         decision.update(decision='保留', reason='具名道具')
         reviewed = audit_item_scope_evidence.audit(glossary, rows, registry, [decision])[0]
         self.assertEqual(reviewed['scope_decision'], '人工确认保留')
+        pending = dict(decision, decision='待核实', reason='缺少系列出处')
+        pending_result = audit_item_scope_evidence.audit(glossary, rows, registry, [pending])[0]
+        self.assertEqual(pending_result['scope_decision'], '待逐项判断')
+        self.assertEqual(pending_result['reason'], '缺少系列出处')
+        self.assertFalse(pending_result['decision_stale'])
         changed = [list(row) for row in rows]
         changed[0][5] = 'changed'
         stale = audit_item_scope_evidence.audit(glossary, changed, registry, [decision])[0]

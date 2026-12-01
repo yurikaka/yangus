@@ -35,10 +35,11 @@ def audit(glossary, rows, registry, decisions=()):
         snapshot = {'source': entry['source'], 'translations': entry.get('translations', []),
                     'references': references[entry['source']], 'nested_terms': markers}
         decision = by_source.get(entry['source'])
-        current = bool(decision and decision.get('decision') == '保留' and decision.get('reason')
+        current = bool(decision and decision.get('decision') in {'保留', '待核实'} and decision.get('reason')
                        and all(decision.get(k) == v for k, v in snapshot.items())
                        and all(marker['valid'] for marker in markers))
-        result.append({**snapshot, 'scope_decision': '人工确认保留' if current else '待逐项判断',
+        accepted = current and decision['decision'] == '保留'
+        result.append({**snapshot, 'scope_decision': '人工确认保留' if accepted else '待逐项判断',
                        'reason': decision['reason'] if current else '',
                        'decision_stale': bool(decision and not current)})
     return result
