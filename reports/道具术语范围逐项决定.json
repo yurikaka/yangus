@@ -1,0 +1,152 @@
+{
+  "method": "人工判断名称身份及范围，不据来源状态单独断言中文翻译官方或正确；词条、来源及嵌套引用变动须重新核对。",
+  "entries": [
+    {
+      "source": "ちいさなメダル",
+      "translations": [
+        "小徽章"
+      ],
+      "references": [
+        {
+          "status": "dqwiki-no-zh-cn",
+          "url": "https://dragon-quest.org/wiki/Mini_medal",
+          "english": "Mini medal",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列反复出现的小徽章收藏品，已有系列道具资料。"
+    },
+    {
+      "source": "世界樹の葉",
+      "translations": [
+        "世界树之叶"
+      ],
+      "references": [
+        {
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Yggdrasil_leaf",
+          "english": "Yggdrasil leaf",
+          "chinese": "世界树之叶"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列世界树之叶，已有对应的系列道具资料。"
+    },
+    {
+      "source": "はぐれメタルの盾",
+      "translations": [
+        "{{term:atlas:はぐれメタル}}盾"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Liquid_metal_shield",
+          "english": "Liquid metal shield",
+          "chinese": "流浪金属史莱姆盾"
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "はぐれメタル",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "DQ系列具名装备，名称引用流浪金属史莱姆。"
+    },
+    {
+      "source": "メタルキングの盾",
+      "translations": [
+        "{{term:atlas:メタルキング}}盾"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Metal_king_shield",
+          "english": "Metal king shield",
+          "chinese": "金属史莱姆王盾"
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "メタルキング",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "DQ系列具名装备，名称引用金属史莱姆王。"
+    },
+    {
+      "source": "グリンガムのムチ",
+      "translations": [
+        "古林盖姆之鞭"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Gringham_whip",
+          "english": "Gringham whip",
+          "chinese": "古林盖姆之鞭"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列具名武器古林盖姆之鞭，已有对应资料。"
+    },
+    {
+      "source": "ドラゴンキラー",
+      "translations": [
+        "斩{{term:atlas:ドラゴン}}剑"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Dragonsbane_%28Weapon%29",
+          "english": "Dragonsbane (Weapon)",
+          "chinese": "斩龙剑"
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ドラゴン",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "DQ系列具名武器，现有词条引用怪物图鉴中的龙。"
+    },
+    {
+      "source": "エスタークの魔石",
+      "translations": [
+        "{{term:atlas:エスターク}}魔石"
+      ],
+      "references": [
+        {
+          "status": "no-zh-anywhere",
+          "url": "https://dragonquest.fandom.com/wiki/Estark%27s_magistone",
+          "english": "Estark's magistone",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "エスターク",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "本作以DQ系列角色艾斯塔克命名的魔石，现有条目引用该角色。"
+    }
+  ]
+}

@@ -20,6 +20,17 @@ class ItemScopeEvidenceTests(unittest.TestCase):
         self.assertEqual([r['status'] for r in result[0]['references']], ['not-found', 'verified'])
         self.assertEqual(result[0]['scope_decision'], '待逐项判断')
         self.assertTrue(result[0]['nested_terms'][0]['valid'])
+        decision = {k: result[0][k] for k in ('source', 'translations', 'references', 'nested_terms')}
+        decision.update(decision='保留', reason='具名道具')
+        reviewed = audit_item_scope_evidence.audit(glossary, rows, registry, [decision])[0]
+        self.assertEqual(reviewed['scope_decision'], '人工确认保留')
+        changed = [list(row) for row in rows]
+        changed[0][5] = 'changed'
+        stale = audit_item_scope_evidence.audit(glossary, changed, registry, [decision])[0]
+        self.assertTrue(stale['decision_stale'])
+        self.assertEqual(stale['scope_decision'], '待逐项判断')
+        with self.assertRaises(ValueError):
+            audit_item_scope_evidence.audit(glossary, rows, registry, [decision, decision])
         registry['internal'].clear()
         self.assertFalse(audit_item_scope_evidence.audit(glossary, rows, registry)[0]['nested_terms'][0]['valid'])
 
