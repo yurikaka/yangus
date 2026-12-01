@@ -16,7 +16,7 @@ class RemovedScopeEvidenceTests(unittest.TestCase):
                       ['item', '甲乙', '', '', '', 'not-found', '']]
         registry = {'internal': {'甲': ['一']}, 'atlas': {'乙': ['二']}}
         entries, scanned = audit.audit(reports, references, registry)
-        self.assertEqual(scanned, 3)
+        self.assertEqual(len(scanned), 3)
         self.assertEqual([e['source'] for e in entries], ['甲', '乙'])
         self.assertTrue(entries[0]['currently_restored'])
         self.assertTrue(entries[1]['exact_atlas_match'])
@@ -33,6 +33,11 @@ class RemovedScopeEvidenceTests(unittest.TestCase):
             audit.audit(reports, references, registry, [decision, decision])
         with self.assertRaises(ValueError):
             audit.audit(reports + reports, references, registry)
+        special = [('a', {'removed': ['甲']}), ('b', {'removed_entry': {'source': '乙'}}),
+                   ('reports/普通动作力尽退出术语管理.json', {'changes': []})]
+        special_entries, seen = audit.audit(special, references, registry)
+        self.assertEqual(set(seen), {'甲', '乙', 'ちからつきる'})
+        self.assertEqual({e['source'] for e in special_entries}, {'甲', '乙'})
 
 
 if __name__ == '__main__':

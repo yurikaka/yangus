@@ -1,9 +1,10 @@
 {
   "method": "对已登记退出记录的原文与既有系列资料、现存怪物图鉴做完全匹配；记录来源，不自动决定恢复。",
-  "limitations": "仅覆盖文件名匹配且含removed_entries的报告；不能由系列资料自动证明普通词是专名，未命中不代表不属于系列专名。",
+  "limitations": "包含普通退出报告、单项及名称列表，以及已知特殊报告；不能由系列资料自动证明普通词是专名，未命中不代表不属于系列专名。",
   "input_sha256": {
     "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
     "reports/已移出同名系列资料逐项判断.json": "61e798bf40444f6222dda4bb81367316b4468af90b521ac4cf8246fa0439b0ad",
+    "tests/fixtures/glossary_scope_baseline.json": "580446a2c44430a1fbf7cc099c9a3a786c1a6e1a8af6041bc4519ba288c95b40",
     "translation/glossary_internal.json": "e00d7b5711d30aa4517066b07baee3907b9082933d969e2fc1be39a06f7e4f0a",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
     "reports/名称表中普通剧情物品与类别退出术语管理.json": "c981cfa5b30d48890a98937d25ee8c1f31d9c7418fd088ea5d68aa8213ff9d14",
@@ -26,6 +27,7 @@
     "reports/普通斗志状态及描述称号退出术语管理.json": "762b4a1dbf6aa0c99d634922c8574c8a76a43ded0738b7efd978f0535fe2bb64",
     "reports/普通机制状态及身份退出术语管理.json": "e9cb8fcf49b7c64796ecf33738ccbb97f96cba1af219caaa3af1eaabc3898e09",
     "reports/普通材料与部件名称退出术语管理.json": "a8a60def488e7f00f436109107bddd768a06d81c525817a25c4fb5ca3cb6b0d3",
+    "reports/普通楼梯说明移出与怪物异体合并.json": "e856dc396b241eb8a0cb6d0af9eadab0da5df8677725fef03234ecffd5734494",
     "reports/普通毒字退出术语管理.json": "60d2f01561027e6da72e8148256f042e8c4ac19adb5d470aff7d630749bebf35",
     "reports/普通称呼描述操作退出术语管理.json": "3efa5dc529d6aff64fbbc7bfc63a7a3f5416a8d308e6f9f5592c772da4010500",
     "reports/普通称谓职业及参数退出术语管理.json": "ea748dd16c35f999646400889a021aeaa30fd2603368789744775dbdc1842fd8",
@@ -38,13 +40,16 @@
     "reports/通用类别菜单及匿名标签退出术语管理.json": "ea4c10994f2f25d3557e8905fb53faeca905b098cbd0341a9778d083a7f8faa8"
   },
   "counts": {
-    "reports": 30,
-    "removed_records_scanned": 905,
+    "reports": 31,
+    "removed_records_scanned": 930,
+    "baseline_removed": 929,
+    "baseline_uncovered": 0,
     "source_candidates": 13,
     "decisions": {
       "人工确认维持移出": 13
     }
   },
+  "baseline_uncovered": [],
   "entries": [
     {
       "source": "毒消し草",
