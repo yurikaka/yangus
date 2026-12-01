@@ -615,4 +615,10 @@ def historic(path,index,row):
  if key in BEFORE:
   before,after=BEFORE[key]
   if value==after:value=before
+ # The reviewed 0871 sentence changed after its original term-token
+ # conversion, so its historic literal is no longer an exact whole-row match.
+ if (key[0]=='translation/shared_scenes/slot-4742.json'
+     and row.get('id')=='83:0871' and row.get('span')==0
+     and value=='{{term:internal:ポッピ}}「之后我会去叫你'):
+  value='波比「之后我会去叫你'
  return value
