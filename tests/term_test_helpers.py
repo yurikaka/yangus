@@ -197,9 +197,14 @@ PLAIN_STATES=json.loads((ROOT/'reports/普通战斗状态退出术语管理.json
 PLAIN_STATES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_STATES}
 PLAIN_POISON=json.loads((ROOT/'reports/普通毒字退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_POISON_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_POISON}
+PLAIN_CATEGORIES=json.loads((ROOT/'reports/通用类别菜单及匿名标签退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_CATEGORIES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_CATEGORIES}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_CATEGORIES_BEFORE:
+  before,after=PLAIN_CATEGORIES_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_POISON_BEFORE:
   before,after=PLAIN_POISON_BEFORE[key]
   if value==after:value=before

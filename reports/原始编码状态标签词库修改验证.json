@@ -2,8 +2,8 @@
   "method": "保留普通词毒的原始字节，仅在内存中修改虫系和水系标签，展开编辑并重建原版消息表；逐条比较全部记录。",
   "limitations": "验证编码、索引和其他记录未变化；不证明任意新字在模拟器中显示正确或任意译名适合界面。",
   "source_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "108386b9ac8f1256e08a9786294fa7655fb6ff60a75d4092eda6d59cea464821",
-  "glossary_sha256": "ab198b3eba77dc467c2ce0fb843ff2e415d633a812476a25fb4b78015ef4237d",
+  "structured_input_sha256": "6fbf1868d3ac5838c30ae6c4352b315e6572eff57aef0a666f6f853ab565344f",
+  "glossary_sha256": "f8a20b314f3c848bea9316376ade5e861b0f0e04ab3b94da175af385e23a3287",
   "records_compared": 3461,
   "identity_table_byte_equal": true,
   "changed_records": [

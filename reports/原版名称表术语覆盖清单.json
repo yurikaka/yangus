@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "108386b9ac8f1256e08a9786294fa7655fb6ff60a75d4092eda6d59cea464821",
+  "structured_input_sha256": "6fbf1868d3ac5838c30ae6c4352b315e6572eff57aef0a666f6f853ab565344f",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "ab198b3eba77dc467c2ce0fb843ff2e415d633a812476a25fb4b78015ef4237d"
+    "translation/glossary_internal.json": "f8a20b314f3c848bea9316376ade5e861b0f0e04ab3b94da175af385e23a3287"
   },
   "summary": {
     "00": {
@@ -105,15 +105,15 @@
     },
     "7d": {
       "原版空记录": 13,
-      "字面待审": 3,
-      "完整术语引用": 299,
+      "字面待审": 16,
+      "完整术语引用": 286,
       "特殊结构待审": 3,
       "部分术语引用待审": 4
     },
     "7e": {
       "原版空记录": 13,
-      "字面待审": 3,
-      "完整术语引用": 299,
+      "字面待审": 16,
+      "完整术语引用": 286,
       "特殊结构待审": 3,
       "部分术语引用待审": 4
     },
@@ -122,8 +122,8 @@
       "字面待审": 3
     },
     "80": {
-      "字面待审": 3,
-      "完整术语引用": 312,
+      "字面待审": 16,
+      "完整术语引用": 299,
       "特殊结构待审": 3,
       "部分术语引用待审": 4
     },
@@ -146,8 +146,8 @@
     },
     "ea": {
       "占位或非名称": 14,
-      "字面待审": 8,
-      "完整术语引用": 31,
+      "字面待审": 15,
+      "完整术语引用": 24,
       "部分术语引用待审": 1
     },
     "ec": {
@@ -8401,54 +8401,54 @@
       "source_spans": [
         "盗賊子分Ａ"
       ],
-      "translation": "{{term:internal:盗賊子分Ａ}}",
+      "translation": "盗贼手下Ａ",
       "expanded_translation": "盗贼手下Ａ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0010",
       "source_spans": [
         "盗賊子分Ｂ"
       ],
-      "translation": "{{term:internal:盗賊子分Ｂ}}",
+      "translation": "盗贼手下Ｂ",
       "expanded_translation": "盗贼手下Ｂ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0011",
       "source_spans": [
         "兵士長"
       ],
-      "translation": "{{term:internal:兵士長}}",
+      "translation": "士兵长",
       "expanded_translation": "士兵长",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0012",
       "source_spans": [
         "牢番"
       ],
-      "translation": "{{term:internal:牢番|0}}",
+      "translation": "狱卒",
       "expanded_translation": "狱卒",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0013",
       "source_spans": [
         "兵士兄"
       ],
-      "translation": "{{term:internal:兵士兄}}",
+      "translation": "士兵哥哥",
       "expanded_translation": "士兵哥哥",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0014",
       "source_spans": [
         "兵士弟"
       ],
-      "translation": "{{term:internal:兵士弟}}",
+      "translation": "士兵弟弟",
       "expanded_translation": "士兵弟弟",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0015",
@@ -8644,36 +8644,36 @@
       "source_spans": [
         "ネコＡ"
       ],
-      "translation": "{{term:internal:ネコＡ}}",
+      "translation": "猫Ａ",
       "expanded_translation": "猫Ａ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0037",
       "source_spans": [
         "ネコＢ"
       ],
-      "translation": "{{term:internal:ネコＢ}}",
+      "translation": "猫Ｂ",
       "expanded_translation": "猫Ｂ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0038",
       "source_spans": [
         "ネコＣ"
       ],
-      "translation": "{{term:internal:ネコＣ}}",
+      "translation": "猫Ｃ",
       "expanded_translation": "猫Ｃ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0039",
       "source_spans": [
         "ネコＤ"
       ],
-      "translation": "{{term:internal:ネコＤ}}",
+      "translation": "猫Ｄ",
       "expanded_translation": "猫Ｄ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0040",
@@ -8829,27 +8829,27 @@
       "source_spans": [
         "兵士兄"
       ],
-      "translation": "{{term:internal:兵士兄}}",
+      "translation": "士兵哥哥",
       "expanded_translation": "士兵哥哥",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0058",
       "source_spans": [
         "兵士弟"
       ],
-      "translation": "{{term:internal:兵士弟}}",
+      "translation": "士兵弟弟",
       "expanded_translation": "士兵弟弟",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0059",
       "source_spans": [
         "兵士長"
       ],
-      "translation": "{{term:internal:兵士長}}",
+      "translation": "士兵长",
       "expanded_translation": "士兵长",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0060",
@@ -11244,54 +11244,54 @@
       "source_spans": [
         "盗賊子分Ａ"
       ],
-      "translation": "{{term:internal:盗賊子分Ａ}}",
+      "translation": "盗贼手下Ａ",
       "expanded_translation": "盗贼手下Ａ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0010",
       "source_spans": [
         "盗賊子分Ｂ"
       ],
-      "translation": "{{term:internal:盗賊子分Ｂ}}",
+      "translation": "盗贼手下Ｂ",
       "expanded_translation": "盗贼手下Ｂ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0011",
       "source_spans": [
         "兵士長"
       ],
-      "translation": "{{term:internal:兵士長}}",
+      "translation": "士兵长",
       "expanded_translation": "士兵长",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0012",
       "source_spans": [
         "牢番"
       ],
-      "translation": "{{term:internal:牢番|0}}",
+      "translation": "狱卒",
       "expanded_translation": "狱卒",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0013",
       "source_spans": [
         "兵士兄"
       ],
-      "translation": "{{term:internal:兵士兄}}",
+      "translation": "士兵哥哥",
       "expanded_translation": "士兵哥哥",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0014",
       "source_spans": [
         "兵士弟"
       ],
-      "translation": "{{term:internal:兵士弟}}",
+      "translation": "士兵弟弟",
       "expanded_translation": "士兵弟弟",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0015",
@@ -11487,36 +11487,36 @@
       "source_spans": [
         "ネコＡ"
       ],
-      "translation": "{{term:internal:ネコＡ}}",
+      "translation": "猫Ａ",
       "expanded_translation": "猫Ａ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0037",
       "source_spans": [
         "ネコＢ"
       ],
-      "translation": "{{term:internal:ネコＢ}}",
+      "translation": "猫Ｂ",
       "expanded_translation": "猫Ｂ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0038",
       "source_spans": [
         "ネコＣ"
       ],
-      "translation": "{{term:internal:ネコＣ}}",
+      "translation": "猫Ｃ",
       "expanded_translation": "猫Ｃ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0039",
       "source_spans": [
         "ネコＤ"
       ],
-      "translation": "{{term:internal:ネコＤ}}",
+      "translation": "猫Ｄ",
       "expanded_translation": "猫Ｄ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0040",
@@ -11672,27 +11672,27 @@
       "source_spans": [
         "兵士兄"
       ],
-      "translation": "{{term:internal:兵士兄}}",
+      "translation": "士兵哥哥",
       "expanded_translation": "士兵哥哥",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0058",
       "source_spans": [
         "兵士弟"
       ],
-      "translation": "{{term:internal:兵士弟}}",
+      "translation": "士兵弟弟",
       "expanded_translation": "士兵弟弟",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0059",
       "source_spans": [
         "兵士長"
       ],
-      "translation": "{{term:internal:兵士長}}",
+      "translation": "士兵长",
       "expanded_translation": "士兵长",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0060",
@@ -14132,54 +14132,54 @@
       "source_spans": [
         "盗賊子分Ａ"
       ],
-      "translation": "{{term:internal:盗賊子分Ａ}}",
+      "translation": "盗贼手下Ａ",
       "expanded_translation": "盗贼手下Ａ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0010",
       "source_spans": [
         "盗賊子分Ｂ"
       ],
-      "translation": "{{term:internal:盗賊子分Ｂ}}",
+      "translation": "盗贼手下Ｂ",
       "expanded_translation": "盗贼手下Ｂ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0011",
       "source_spans": [
         "兵士長"
       ],
-      "translation": "{{term:internal:兵士長}}",
+      "translation": "士兵长",
       "expanded_translation": "士兵长",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0012",
       "source_spans": [
         "牢番"
       ],
-      "translation": "{{term:internal:牢番|0}}",
+      "translation": "狱卒",
       "expanded_translation": "狱卒",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0013",
       "source_spans": [
         "兵士兄"
       ],
-      "translation": "{{term:internal:兵士兄}}",
+      "translation": "士兵哥哥",
       "expanded_translation": "士兵哥哥",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0014",
       "source_spans": [
         "兵士弟"
       ],
-      "translation": "{{term:internal:兵士弟}}",
+      "translation": "士兵弟弟",
       "expanded_translation": "士兵弟弟",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0015",
@@ -14375,36 +14375,36 @@
       "source_spans": [
         "ネコＡ"
       ],
-      "translation": "{{term:internal:ネコＡ}}",
+      "translation": "猫Ａ",
       "expanded_translation": "猫Ａ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0037",
       "source_spans": [
         "ネコＢ"
       ],
-      "translation": "{{term:internal:ネコＢ}}",
+      "translation": "猫Ｂ",
       "expanded_translation": "猫Ｂ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0038",
       "source_spans": [
         "ネコＣ"
       ],
-      "translation": "{{term:internal:ネコＣ}}",
+      "translation": "猫Ｃ",
       "expanded_translation": "猫Ｃ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0039",
       "source_spans": [
         "ネコＤ"
       ],
-      "translation": "{{term:internal:ネコＤ}}",
+      "translation": "猫Ｄ",
       "expanded_translation": "猫Ｄ",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0040",
@@ -14560,27 +14560,27 @@
       "source_spans": [
         "兵士兄"
       ],
-      "translation": "{{term:internal:兵士兄}}",
+      "translation": "士兵哥哥",
       "expanded_translation": "士兵哥哥",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0058",
       "source_spans": [
         "兵士弟"
       ],
-      "translation": "{{term:internal:兵士弟}}",
+      "translation": "士兵弟弟",
       "expanded_translation": "士兵弟弟",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0059",
       "source_spans": [
         "兵士長"
       ],
-      "translation": "{{term:internal:兵士長}}",
+      "translation": "士兵长",
       "expanded_translation": "士兵长",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0060",
@@ -19518,18 +19518,18 @@
       "source_spans": [
         "全体マップ"
       ],
-      "translation": "{{term:internal:全体マップ|0}}",
+      "translation": "全体地图",
       "expanded_translation": "全体地图",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ea:0002",
       "source_spans": [
         "メッセージりれき"
       ],
-      "translation": "{{term:internal:メッセージりれき}}",
+      "translation": "消息记录",
       "expanded_translation": "消息记录",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ea:0003",
@@ -19599,9 +19599,9 @@
       "source_spans": [
         "中断セーブ"
       ],
-      "translation": "{{term:internal:中断セーブ}}",
+      "translation": "中断存档",
       "expanded_translation": "中断存档",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ea:0011",
@@ -19617,9 +19617,9 @@
       "source_spans": [
         "だいじなもの"
       ],
-      "translation": "{{term:internal:だいじなもの}}",
+      "translation": "重要物品",
       "expanded_translation": "重要物品",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ea:0013",
@@ -19644,9 +19644,9 @@
       "source_spans": [
         "モンスターを仲間にする"
       ],
-      "translation": "让{{term:internal:モンスター}}成为伙伴",
+      "translation": "让怪物成为伙伴",
       "expanded_translation": "让怪物成为伙伴",
-      "status": "部分术语引用待审"
+      "status": "字面待审"
     },
     {
       "id": "ea:0016",
@@ -19842,27 +19842,27 @@
       "source_spans": [
         "未識別アイテム"
       ],
-      "translation": "{{term:internal:未識別アイテム}}",
+      "translation": "{{term:internal:未識別}}道具",
       "expanded_translation": "未鉴定道具",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "ea:0038",
       "source_spans": [
         "祝福されたアイテム"
       ],
-      "translation": "{{term:internal:祝福されたアイテム}}",
+      "translation": "受祝福的道具",
       "expanded_translation": "受祝福的道具",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ea:0039",
       "source_spans": [
         "呪われたアイテム"
       ],
-      "translation": "{{term:internal:呪われたアイテム|0}}",
+      "translation": "被诅咒的道具",
       "expanded_translation": "被诅咒的道具",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ea:0040",

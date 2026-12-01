@@ -381,7 +381,7 @@
     "id": "83:0490",
     "span": 1,
     "source": "魔物の世話に　使うようだ。",
-    "translation": "好像是用来照顾{{term:internal:魔物}}的。"
+    "translation": "好像是用来照顾魔物的。"
   },
   {
     "id": "83:0491",
@@ -819,7 +819,7 @@
     "id": "83:0527",
     "span": 1,
     "source": "　こころから　せっしましょうポ！",
-    "translation": "　真心对待{{term:internal:魔物}}波！"
+    "translation": "　真心对待魔物波！"
   },
   {
     "id": "83:0527",
@@ -2673,7 +2673,7 @@
     "id": "83:0051",
     "span": 0,
     "source": "トルネコ「今の売れすじ商品かい？",
-    "translation": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    "translation": "{{term:internal:トルネコ}}「现在的畅销商品？"
   },
   {
     "id": "83:0051",
@@ -4821,7 +4821,7 @@
     "id": "7b:0001",
     "span": 0,
     "source": "売れすじ商品",
-    "translation": "{{term:internal:売れすじ商品}}"
+    "translation": "畅销商品"
   },
   {
     "id": "7b:0002",
@@ -4911,19 +4911,19 @@
     "id": "7b:0016",
     "span": 0,
     "source": "「そうこにあずける」",
-    "translation": "「{{term:internal:そうこにあずける}}」"
+    "translation": "「存入{{term:internal:倉庫}}」"
   },
   {
     "id": "7b:0017",
     "span": 0,
     "source": "「そうこからだす」",
-    "translation": "「{{term:internal:そうこからだす}}」"
+    "translation": "「从{{term:internal:倉庫}}取出」"
   },
   {
     "id": "7b:0018",
     "span": 0,
     "source": "「そうこからうる」",
-    "translation": "「{{term:internal:そうこからうる|1}}」"
+    "translation": "「从{{term:internal:倉庫}}出售」"
   },
   {
     "id": "7b:0019",
@@ -4989,7 +4989,7 @@
     "id": "7b:0029",
     "span": 0,
     "source": "「そうこかくちょう」",
-    "translation": "「{{term:internal:そうこかくちょう}}」"
+    "translation": "「扩建{{term:internal:倉庫}}」"
   },
   {
     "id": "7b:0030",
@@ -5127,7 +5127,7 @@
     "id": "7c:0001",
     "span": 0,
     "source": "アイテムには　「売れすじ商品」というものがあり",
-    "translation": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    "translation": "道具有「畅销商品」一说，"
   },
   {
     "id": "7c:0001",
@@ -5223,7 +5223,7 @@
     "id": "7c:0006",
     "span": 1,
     "source": "なにかを聞くことができます。",
-    "translation": "现在的{{term:internal:売れすじ商品}}是什么。"
+    "translation": "现在的畅销商品是什么。"
   },
   {
     "id": "7c:0014",
@@ -6237,7 +6237,7 @@
     "id": "83:0184",
     "span": 1,
     "source": "　　取るために　ふたりを　キノコの魔物に",
-    "translation": "　　还唆使蘑菇{{term:internal:魔物}}"
+    "translation": "　　还唆使蘑菇魔物"
   },
   {
     "id": "83:0184",
@@ -6621,7 +6621,7 @@
     "id": "83:0209",
     "span": 0,
     "source": "トルネコ「私が　キノコの魔物と",
-    "translation": "{{term:internal:トルネコ}}「就是我和蘑菇{{term:internal:魔物}}"
+    "translation": "{{term:internal:トルネコ}}「就是我和蘑菇魔物"
   },
   {
     "id": "83:0209",
@@ -6801,7 +6801,7 @@
     "id": "83:0222",
     "span": 1,
     "source": "　　もしかして　魔物使いか何か……？",
-    "translation": "　　难道是{{term:internal:魔物}}使之类的……？"
+    "translation": "　　难道是魔物使之类的……？"
   },
   {
     "id": "83:0222",
@@ -6837,7 +6837,7 @@
     "id": "83:0224",
     "span": 1,
     "source": "　　魔物は仲間に　できたの？",
-    "translation": "　　{{term:internal:魔物}}收服到了吗？"
+    "translation": "　　魔物收服到了吗？"
   },
   {
     "id": "83:0224",
@@ -6873,7 +6873,7 @@
     "id": "83:0226",
     "span": 1,
     "source": "　　魔物を仲間にして不思議のダンジョンを",
-    "translation": "　　也曾收服{{term:internal:魔物}}"
+    "translation": "　　也曾收服魔物"
   },
   {
     "id": "83:0226",
@@ -6885,7 +6885,7 @@
     "id": "83:0227",
     "span": 0,
     "source": "トルネコ「しかし　壷で魔物をつかまえて",
-    "translation": "{{term:internal:トルネコ}}「可是用壶抓住{{term:internal:魔物}}"
+    "translation": "{{term:internal:トルネコ}}「可是用壶抓住魔物"
   },
   {
     "id": "83:0227",
@@ -6903,7 +6903,7 @@
     "id": "83:0228",
     "span": 0,
     "source": "ゲルダ「ほんとに　魔物つかまえてきたの！？",
-    "translation": "{{term:atlas:ゲルダ}}「你真的抓到{{term:internal:魔物}}了！？"
+    "translation": "{{term:atlas:ゲルダ}}「你真的抓到魔物了！？"
   },
   {
     "id": "83:0229",
@@ -6963,7 +6963,7 @@
     "id": "83:0232",
     "span": 2,
     "source": "　　できたようだな！",
-    "translation": "　　抓到{{term:internal:魔物}}了啊！"
+    "translation": "　　抓到魔物了啊！"
   },
   {
     "id": "83:0233",
@@ -9273,7 +9273,7 @@
     "id": "83:0410",
     "span": 2,
     "source": "　　魔物に　とられちゃうのよ。",
-    "translation": "　　被{{term:internal:魔物}}拿走哦。"
+    "translation": "　　被魔物拿走哦。"
   },
   {
     "id": "83:0411",

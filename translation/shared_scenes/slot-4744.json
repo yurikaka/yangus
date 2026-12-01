@@ -381,7 +381,7 @@
     "id": "83:0342",
     "span": 1,
     "source": "魔物の世話に　使うようだ。",
-    "translation": "好像是用来照顾{{term:internal:魔物}}的。"
+    "translation": "好像是用来照顾魔物的。"
   },
   {
     "id": "83:0343",
@@ -819,7 +819,7 @@
     "id": "83:0379",
     "span": 1,
     "source": "　こころから　せっしましょうポ！",
-    "translation": "　真心对待{{term:internal:魔物}}波！"
+    "translation": "　真心对待魔物波！"
   },
   {
     "id": "83:0379",
@@ -2853,7 +2853,7 @@
     "id": "7c:0009",
     "span": 4,
     "source": "信頼度が　上がりやすくなりますが　ダンジョンに",
-    "translation": "越容易提升{{term:internal:信頼度}}，但每次进入迷宫"
+    "translation": "越容易提升信赖度，但每次进入迷宫"
   },
   {
     "id": "7c:0009",
@@ -2943,7 +2943,7 @@
     "id": "7c:0013",
     "span": 0,
     "source": "仲間モンスターの信頼度が",
-    "translation": "{{term:internal:仲間モンスター}}的{{term:internal:信頼度}}达到"
+    "translation": "{{term:internal:仲間モンスター}}的信赖度达到"
   },
   {
     "id": "7c:0013",
@@ -2955,25 +2955,25 @@
     "id": "7c:0013",
     "span": 2,
     "source": "モンスター配合ができるようになります。",
-    "translation": "就可以进行{{term:internal:モンスター}}{{term:internal:配合|0}}了。"
+    "translation": "就可以进行怪物{{term:internal:配合|0}}了。"
   },
   {
     "id": "7c:0013",
     "span": 3,
     "source": "モンスターのオスとメスをかけ合わせて",
-    "translation": "让{{term:internal:モンスター}}的雄性和雌性结合"
+    "translation": "让怪物的雄性和雌性结合"
   },
   {
     "id": "7c:0013",
     "span": 4,
     "source": "新しいモンスターを誕生させることができます。",
-    "translation": "就能诞生新的{{term:internal:モンスター}}。"
+    "translation": "就能诞生新的怪物。"
   },
   {
     "id": "7c:0013",
     "span": 5,
     "source": "配合の元となった親のモンスター",
-    "translation": "作为{{term:internal:配合|0}}亲本的{{term:internal:モンスター}}"
+    "translation": "作为{{term:internal:配合|0}}亲本的怪物"
   },
   {
     "id": "7c:0013",
@@ -2991,7 +2991,7 @@
     "id": "7c:0013",
     "span": 8,
     "source": "配合で　まだ見ぬモンスターを探してみましょう！",
-    "translation": "用{{term:internal:配合|0}}去寻找尚未见过的{{term:internal:モンスター}}吧！"
+    "translation": "用{{term:internal:配合|0}}去寻找尚未见过的怪物吧！"
   },
   {
     "id": "83:0000",
@@ -3105,7 +3105,7 @@
     "id": "83:0010",
     "span": 2,
     "source": "　　消すか　わかれるかしてほしいポ。",
-    "translation": "　　从名册删掉，或者与伙伴{{term:internal:わかれる}}波。"
+    "translation": "　　从名册删掉，或者与伙伴分别波。"
   },
   {
     "id": "83:0011",
@@ -3147,7 +3147,7 @@
     "id": "83:0012",
     "span": 2,
     "source": "　　してからじゃないと　ダメだポね。",
-    "translation": "　　或者与伙伴{{term:internal:わかれる}}才行波。"
+    "translation": "　　或者与伙伴分别才行波。"
   },
   {
     "id": "83:0013",
@@ -4221,7 +4221,7 @@
     "id": "83:0101",
     "span": 1,
     "source": "　　みごと　モンスターを仲間に",
-    "translation": "　　你成功把{{term:internal:モンスター}}"
+    "translation": "　　你成功把怪物"
   },
   {
     "id": "83:0101",
@@ -4239,7 +4239,7 @@
     "id": "83:0102",
     "span": 1,
     "source": "　　キッドにはモンスターと　心を",
-    "translation": "　　{{term:internal:キッド|0}}，你看来有和{{term:internal:モンスター}}"
+    "translation": "　　{{term:internal:キッド|0}}，你看来有和怪物"
   },
   {
     "id": "83:0102",
@@ -4341,7 +4341,7 @@
     "id": "83:0107",
     "span": 2,
     "source": "　　まずは　モンスターたちとの信頼関係だ！",
-    "translation": "　　首先要建立和{{term:internal:モンスター}}们的信赖关系！"
+    "translation": "　　首先要建立和怪物们的信赖关系！"
   },
   {
     "id": "83:0108",
@@ -4359,13 +4359,13 @@
     "id": "83:0108",
     "span": 2,
     "source": "　　ユメでは　ないはず！",
-    "translation": "　　和更多{{term:internal:モンスター}}{{term:internal:がったい}}了！"
+    "translation": "　　和更多怪物{{term:internal:がったい}}了！"
   },
   {
     "id": "83:0109",
     "span": 0,
     "source": "モリー「合体とは　モンスターの『のうりょく』を",
-    "translation": "{{term:atlas:モリー}}「所谓{{term:internal:合体}}，就是把{{term:internal:モンスター}}的『能力』"
+    "translation": "{{term:atlas:モリー}}「所谓{{term:internal:合体}}，就是把怪物的『能力』"
   },
   {
     "id": "83:0109",
@@ -4743,7 +4743,7 @@
     "id": "83:0127",
     "span": 0,
     "source": "ポッピ「ダンジョンで　つかまえた魔物は",
-    "translation": "{{term:internal:ポッピ}}「在迷宫里抓到的{{term:internal:魔物}}"
+    "translation": "{{term:internal:ポッピ}}「在迷宫里抓到的魔物"
   },
   {
     "id": "83:0127",
@@ -4959,7 +4959,7 @@
     "id": "83:0138",
     "span": 2,
     "source": "　　ニオイが　プンプンするポっ。",
-    "translation": "　　{{term:internal:魔物}}迷的气味波。"
+    "translation": "　　魔物迷的气味波。"
   },
   {
     "id": "83:0139",
@@ -4995,7 +4995,7 @@
     "id": "83:0140",
     "span": 2,
     "source": "　　ニオイが　プンプンするポっ。",
-    "translation": "　　{{term:internal:魔物}}迷的气味波。"
+    "translation": "　　魔物迷的气味波。"
   },
   {
     "id": "83:0141",
@@ -5025,7 +5025,7 @@
     "id": "83:0143",
     "span": 0,
     "source": "＊「勇気はあるし　魔物は仲間にできるし",
-    "translation": "＊「又有勇气，又能收服{{term:internal:魔物}}"
+    "translation": "＊「又有勇气，又能收服魔物"
   },
   {
     "id": "83:0143",
@@ -5055,7 +5055,7 @@
     "id": "83:0145",
     "span": 0,
     "source": "ポッピ「ボクも　魔物の世話で",
-    "translation": "{{term:internal:ポッピ}}「我也会好好照顾{{term:internal:魔物}}"
+    "translation": "{{term:internal:ポッピ}}「我也会好好照顾魔物"
   },
   {
     "id": "83:0145",
@@ -5073,7 +5073,7 @@
     "id": "83:0146",
     "span": 1,
     "source": "　　信頼を　はぐくんでいるかな？",
-    "translation": "　　和{{term:internal:モンスター}}培养信赖啊？"
+    "translation": "　　和怪物培养信赖啊？"
   },
   {
     "id": "83:0147",
@@ -5085,7 +5085,7 @@
     "id": "83:0147",
     "span": 1,
     "source": "　　モンスターの　あらたなる育て方を",
-    "translation": "　　收服的{{term:internal:モンスター}}的"
+    "translation": "　　收服的怪物的"
   },
   {
     "id": "83:0147",
@@ -5187,7 +5187,7 @@
     "id": "83:0154",
     "span": 1,
     "source": "　　元気に　魔物との信頼を　高めているポか？",
-    "translation": "　　在好好提升和{{term:internal:魔物}}的信赖吗波？"
+    "translation": "　　在好好提升和魔物的信赖吗波？"
   },
   {
     "id": "83:0155",
@@ -5217,7 +5217,7 @@
     "id": "83:0157",
     "span": 0,
     "source": "＊「それを見れば　仲間にした魔物の",
-    "translation": "＊「看了它，收服的{{term:internal:魔物}}的"
+    "translation": "＊「看了它，收服的魔物的"
   },
   {
     "id": "83:0157",
@@ -5259,13 +5259,13 @@
     "id": "83:0159",
     "span": 0,
     "source": "＊「その　杖を　魔物に向けて　ふれば",
-    "translation": "＊「把那根杖对着{{term:internal:魔物}}一挥"
+    "translation": "＊「把那根杖对着魔物一挥"
   },
   {
     "id": "83:0159",
     "span": 1,
     "source": "　　魔物の体力や　オスかメスかなどを",
-    "translation": "　　就能知道{{term:internal:魔物}}的体力和"
+    "translation": "　　就能知道魔物的体力和"
   },
   {
     "id": "83:0159",
@@ -5283,7 +5283,7 @@
     "id": "83:0160",
     "span": 1,
     "source": "　　魔物でも　モンスターブックに",
-    "translation": "　　{{term:internal:魔物}}好像也会被记录到"
+    "translation": "　　魔物好像也会被记录到"
   },
   {
     "id": "83:0160",
@@ -5811,7 +5811,7 @@
     "id": "83:0192",
     "span": 1,
     "source": "　　あやつの　魔物への思いを見ていると",
-    "translation": "　　看着那家伙对{{term:internal:魔物}}的心意"
+    "translation": "　　看着那家伙对魔物的心意"
   },
   {
     "id": "83:0192",
@@ -5829,7 +5829,7 @@
     "id": "83:0193",
     "span": 1,
     "source": "　　魔物をたくさん　とっておきたかったら",
-    "translation": "　　多留些{{term:internal:魔物}}在手边"
+    "translation": "　　多留些魔物在手边"
   },
   {
     "id": "83:0193",
@@ -7161,7 +7161,7 @@
     "id": "83:0267",
     "span": 1,
     "source": "　　ボクは　この魔物たちを　ヤンガスと思って",
-    "translation": "　　我也会把这些{{term:internal:魔物}}当作{{term:atlas:ヤンガス}}"
+    "translation": "　　我也会把这些魔物当作{{term:atlas:ヤンガス}}"
   },
   {
     "id": "83:0267",
@@ -7209,7 +7209,7 @@
     "id": "83:0271",
     "span": 0,
     "source": "ポッピ「牧舎の魔物たちも　みんな",
-    "translation": "{{term:internal:ポッピ}}「{{term:internal:牧舎}}的{{term:internal:魔物}}们也都"
+    "translation": "{{term:internal:ポッピ}}「{{term:internal:牧舎}}的魔物们也都"
   },
   {
     "id": "83:0271",
@@ -7305,7 +7305,7 @@
     "id": "83:0276",
     "span": 1,
     "source": "　　たくさん　必要になりそうだポね！",
-    "translation": "　　{{term:internal:魔物}}们的许多力量波！"
+    "translation": "　　魔物们的许多力量波！"
   },
   {
     "id": "83:0277",
@@ -7449,7 +7449,7 @@
     "id": "83:0286",
     "span": 0,
     "source": "ポッピ「ボクも　魔物たちも　村のみんなも",
-    "translation": "{{term:internal:ポッピ}}「我、{{term:internal:魔物}}们和村里的大家"
+    "translation": "{{term:internal:ポッピ}}「我、魔物们和村里的大家"
   },
   {
     "id": "83:0286",
@@ -7557,7 +7557,7 @@
     "id": "83:0293",
     "span": 0,
     "source": "ポッピ「ボクも　魔物たちも　村のみんなも",
-    "translation": "{{term:internal:ポッピ}}「我、{{term:internal:魔物}}们和村里的大家"
+    "translation": "{{term:internal:ポッピ}}「我、魔物们和村里的大家"
   },
   {
     "id": "83:0293",
@@ -7665,7 +7665,7 @@
     "id": "83:0300",
     "span": 0,
     "source": "「魔物の飼育」　という本がある。",
-    "translation": "有一本叫「{{term:internal:魔物}}饲养」的书。"
+    "translation": "有一本叫「魔物饲养」的书。"
   },
   {
     "id": "83:0301",

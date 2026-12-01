@@ -2,7 +2,7 @@
   "scope": "原版154槽21段指定名称组中，当前分类为字面、部分引用或特殊结构的全部记录。完整标记不证明身份或语义正确；不覆盖其他资源。",
   "method": "逐项核对现有审查记录的原文、可用译文及当前扫描，保留当前完整扫描快照；四条泛称补充逐项判断。三处场景标签身份未明，不作为排除。",
   "inputs_sha256": {
-    "reports/原版名称表术语覆盖清单.json": "c3a15e7c438326836089e4847a967dd513dbda153e060c7640f37344be317725",
+    "reports/原版名称表术语覆盖清单.json": "dc0fd11a6f1bec8b1da3395bd118bd0d2dd51b124329e5efb3a77ba1e9a2a1c0",
     "reports/名称表剩余条目审查.json": "c9a716dfa0143a637d132cfa8ec2b37758365bf35e0971d7db2d7504b366c47f",
     "reports/心得及场景名称表待审清单.json": "fd91903f9b832ac4e2b10eae2e4c341e671648d1759408540913c4e4f6b2740d"
   },
@@ -11,8 +11,8 @@
     "暂不绑定完整条目": 21,
     "普通类别标签，暂不作为专名": 6,
     "名称片段已绑定，其他数据保留": 3,
-    "非专名": 430,
-    "保留描述": 19,
+    "非专名": 477,
+    "保留描述": 18,
     "已绑定名称，保留结构": 3,
     "身份待证据": 3
   },
@@ -553,13 +553,13 @@
         "source_spans": [
           "モンスターを仲間にする"
         ],
-        "translation": "让{{term:internal:モンスター}}成为伙伴",
+        "translation": "让怪物成为伙伴",
         "expanded_translation": "让怪物成为伙伴",
-        "status": "部分术语引用待审"
+        "status": "字面待审"
       },
-      "decision": "保留描述",
-      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。",
-      "basis": "reports/心得及场景名称表待审清单.json"
+      "decision": "非专名",
+      "reason": "普通“怪物”及成为伙伴的操作描述；中文保持不变。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
     },
     {
       "id": "ea:0016",
@@ -7296,6 +7296,696 @@
       "decision": "非专名",
       "reason": "原始字节为普通词“毒”，结构化编辑写回相同字节，不作为专名。",
       "basis": "reports/普通毒字退出术语管理.json"
+    },
+    {
+      "id": "7d:0009",
+      "snapshot": {
+        "id": "7d:0009",
+        "source_spans": [
+          "盗賊子分Ａ"
+        ],
+        "translation": "盗贼手下Ａ",
+        "expanded_translation": "盗贼手下Ａ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0010",
+      "snapshot": {
+        "id": "7d:0010",
+        "source_spans": [
+          "盗賊子分Ｂ"
+        ],
+        "translation": "盗贼手下Ｂ",
+        "expanded_translation": "盗贼手下Ｂ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0011",
+      "snapshot": {
+        "id": "7d:0011",
+        "source_spans": [
+          "兵士長"
+        ],
+        "translation": "士兵长",
+        "expanded_translation": "士兵长",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0012",
+      "snapshot": {
+        "id": "7d:0012",
+        "source_spans": [
+          "牢番"
+        ],
+        "translation": "狱卒",
+        "expanded_translation": "狱卒",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0013",
+      "snapshot": {
+        "id": "7d:0013",
+        "source_spans": [
+          "兵士兄"
+        ],
+        "translation": "士兵哥哥",
+        "expanded_translation": "士兵哥哥",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0014",
+      "snapshot": {
+        "id": "7d:0014",
+        "source_spans": [
+          "兵士弟"
+        ],
+        "translation": "士兵弟弟",
+        "expanded_translation": "士兵弟弟",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0036",
+      "snapshot": {
+        "id": "7d:0036",
+        "source_spans": [
+          "ネコＡ"
+        ],
+        "translation": "猫Ａ",
+        "expanded_translation": "猫Ａ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0037",
+      "snapshot": {
+        "id": "7d:0037",
+        "source_spans": [
+          "ネコＢ"
+        ],
+        "translation": "猫Ｂ",
+        "expanded_translation": "猫Ｂ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0038",
+      "snapshot": {
+        "id": "7d:0038",
+        "source_spans": [
+          "ネコＣ"
+        ],
+        "translation": "猫Ｃ",
+        "expanded_translation": "猫Ｃ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0039",
+      "snapshot": {
+        "id": "7d:0039",
+        "source_spans": [
+          "ネコＤ"
+        ],
+        "translation": "猫Ｄ",
+        "expanded_translation": "猫Ｄ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0057",
+      "snapshot": {
+        "id": "7d:0057",
+        "source_spans": [
+          "兵士兄"
+        ],
+        "translation": "士兵哥哥",
+        "expanded_translation": "士兵哥哥",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0058",
+      "snapshot": {
+        "id": "7d:0058",
+        "source_spans": [
+          "兵士弟"
+        ],
+        "translation": "士兵弟弟",
+        "expanded_translation": "士兵弟弟",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0059",
+      "snapshot": {
+        "id": "7d:0059",
+        "source_spans": [
+          "兵士長"
+        ],
+        "translation": "士兵长",
+        "expanded_translation": "士兵长",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0009",
+      "snapshot": {
+        "id": "7e:0009",
+        "source_spans": [
+          "盗賊子分Ａ"
+        ],
+        "translation": "盗贼手下Ａ",
+        "expanded_translation": "盗贼手下Ａ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0010",
+      "snapshot": {
+        "id": "7e:0010",
+        "source_spans": [
+          "盗賊子分Ｂ"
+        ],
+        "translation": "盗贼手下Ｂ",
+        "expanded_translation": "盗贼手下Ｂ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0011",
+      "snapshot": {
+        "id": "7e:0011",
+        "source_spans": [
+          "兵士長"
+        ],
+        "translation": "士兵长",
+        "expanded_translation": "士兵长",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0012",
+      "snapshot": {
+        "id": "7e:0012",
+        "source_spans": [
+          "牢番"
+        ],
+        "translation": "狱卒",
+        "expanded_translation": "狱卒",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0013",
+      "snapshot": {
+        "id": "7e:0013",
+        "source_spans": [
+          "兵士兄"
+        ],
+        "translation": "士兵哥哥",
+        "expanded_translation": "士兵哥哥",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0014",
+      "snapshot": {
+        "id": "7e:0014",
+        "source_spans": [
+          "兵士弟"
+        ],
+        "translation": "士兵弟弟",
+        "expanded_translation": "士兵弟弟",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0036",
+      "snapshot": {
+        "id": "7e:0036",
+        "source_spans": [
+          "ネコＡ"
+        ],
+        "translation": "猫Ａ",
+        "expanded_translation": "猫Ａ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0037",
+      "snapshot": {
+        "id": "7e:0037",
+        "source_spans": [
+          "ネコＢ"
+        ],
+        "translation": "猫Ｂ",
+        "expanded_translation": "猫Ｂ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0038",
+      "snapshot": {
+        "id": "7e:0038",
+        "source_spans": [
+          "ネコＣ"
+        ],
+        "translation": "猫Ｃ",
+        "expanded_translation": "猫Ｃ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0039",
+      "snapshot": {
+        "id": "7e:0039",
+        "source_spans": [
+          "ネコＤ"
+        ],
+        "translation": "猫Ｄ",
+        "expanded_translation": "猫Ｄ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0057",
+      "snapshot": {
+        "id": "7e:0057",
+        "source_spans": [
+          "兵士兄"
+        ],
+        "translation": "士兵哥哥",
+        "expanded_translation": "士兵哥哥",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0058",
+      "snapshot": {
+        "id": "7e:0058",
+        "source_spans": [
+          "兵士弟"
+        ],
+        "translation": "士兵弟弟",
+        "expanded_translation": "士兵弟弟",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7e:0059",
+      "snapshot": {
+        "id": "7e:0059",
+        "source_spans": [
+          "兵士長"
+        ],
+        "translation": "士兵长",
+        "expanded_translation": "士兵长",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0009",
+      "snapshot": {
+        "id": "80:0009",
+        "source_spans": [
+          "盗賊子分Ａ"
+        ],
+        "translation": "盗贼手下Ａ",
+        "expanded_translation": "盗贼手下Ａ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0010",
+      "snapshot": {
+        "id": "80:0010",
+        "source_spans": [
+          "盗賊子分Ｂ"
+        ],
+        "translation": "盗贼手下Ｂ",
+        "expanded_translation": "盗贼手下Ｂ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0011",
+      "snapshot": {
+        "id": "80:0011",
+        "source_spans": [
+          "兵士長"
+        ],
+        "translation": "士兵长",
+        "expanded_translation": "士兵长",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0012",
+      "snapshot": {
+        "id": "80:0012",
+        "source_spans": [
+          "牢番"
+        ],
+        "translation": "狱卒",
+        "expanded_translation": "狱卒",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0013",
+      "snapshot": {
+        "id": "80:0013",
+        "source_spans": [
+          "兵士兄"
+        ],
+        "translation": "士兵哥哥",
+        "expanded_translation": "士兵哥哥",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0014",
+      "snapshot": {
+        "id": "80:0014",
+        "source_spans": [
+          "兵士弟"
+        ],
+        "translation": "士兵弟弟",
+        "expanded_translation": "士兵弟弟",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0036",
+      "snapshot": {
+        "id": "80:0036",
+        "source_spans": [
+          "ネコＡ"
+        ],
+        "translation": "猫Ａ",
+        "expanded_translation": "猫Ａ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0037",
+      "snapshot": {
+        "id": "80:0037",
+        "source_spans": [
+          "ネコＢ"
+        ],
+        "translation": "猫Ｂ",
+        "expanded_translation": "猫Ｂ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0038",
+      "snapshot": {
+        "id": "80:0038",
+        "source_spans": [
+          "ネコＣ"
+        ],
+        "translation": "猫Ｃ",
+        "expanded_translation": "猫Ｃ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0039",
+      "snapshot": {
+        "id": "80:0039",
+        "source_spans": [
+          "ネコＤ"
+        ],
+        "translation": "猫Ｄ",
+        "expanded_translation": "猫Ｄ",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0057",
+      "snapshot": {
+        "id": "80:0057",
+        "source_spans": [
+          "兵士兄"
+        ],
+        "translation": "士兵哥哥",
+        "expanded_translation": "士兵哥哥",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0058",
+      "snapshot": {
+        "id": "80:0058",
+        "source_spans": [
+          "兵士弟"
+        ],
+        "translation": "士兵弟弟",
+        "expanded_translation": "士兵弟弟",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "80:0059",
+      "snapshot": {
+        "id": "80:0059",
+        "source_spans": [
+          "兵士長"
+        ],
+        "translation": "士兵长",
+        "expanded_translation": "士兵长",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "ea:0001",
+      "snapshot": {
+        "id": "ea:0001",
+        "source_spans": [
+          "全体マップ"
+        ],
+        "translation": "全体地图",
+        "expanded_translation": "全体地图",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "ea:0002",
+      "snapshot": {
+        "id": "ea:0002",
+        "source_spans": [
+          "メッセージりれき"
+        ],
+        "translation": "消息记录",
+        "expanded_translation": "消息记录",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "ea:0010",
+      "snapshot": {
+        "id": "ea:0010",
+        "source_spans": [
+          "中断セーブ"
+        ],
+        "translation": "中断存档",
+        "expanded_translation": "中断存档",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "ea:0012",
+      "snapshot": {
+        "id": "ea:0012",
+        "source_spans": [
+          "だいじなもの"
+        ],
+        "translation": "重要物品",
+        "expanded_translation": "重要物品",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "ea:0037",
+      "snapshot": {
+        "id": "ea:0037",
+        "source_spans": [
+          "未識別アイテム"
+        ],
+        "translation": "{{term:internal:未識別}}道具",
+        "expanded_translation": "未鉴定道具",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "ea:0038",
+      "snapshot": {
+        "id": "ea:0038",
+        "source_spans": [
+          "祝福されたアイテム"
+        ],
+        "translation": "受祝福的道具",
+        "expanded_translation": "受祝福的道具",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "ea:0039",
+      "snapshot": {
+        "id": "ea:0039",
+        "source_spans": [
+          "呪われたアイテム"
+        ],
+        "translation": "被诅咒的道具",
+        "expanded_translation": "被诅咒的道具",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
+      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
     }
   ]
 }

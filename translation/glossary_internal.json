@@ -1059,7 +1059,7 @@
     {
       "source": "仲間モンスター",
       "translations": [
-        "伙伴{{term:internal:モンスター}}"
+        "伙伴怪物"
       ],
       "category": "系统",
       "status": "项目审查定稿",
@@ -1085,7 +1085,7 @@
     {
       "source": "モンスターブック",
       "translations": [
-        "{{term:internal:モンスター}}图鉴"
+        "怪物图鉴"
       ],
       "category": "系统",
       "status": "项目审查定稿",
@@ -1146,29 +1146,6 @@
       "status": "按语境",
       "basis": "主文本4745审查；对照外部词表",
       "notes": "配合菜单的栏目采用“礼物”；喜事相关剧情可说“贺礼”，也可按口吻使用“赠礼”。"
-    },
-    {
-      "source": "好物",
-      "translations": [
-        "喜欢",
-        "好物",
-        "爱吃"
-      ],
-      "category": "配合送礼",
-      "status": "按语境",
-      "basis": "战斗对白4767，8c:0934、8c:1494、8c:1498、8c:1542",
-      "notes": "送礼玩法对白中，用于表示怪物喜欢的礼物或礼物类别，例如「僵尸系魔物喜欢盾」。 对应名词性用法保留好物作为语境变体。 植物系喜欢草类道具的口语句使用“爱吃”变体。"
-    },
-    {
-      "source": "大好物",
-      "translations": [
-        "最爱",
-        "最{{term:internal:好物|0}}"
-      ],
-      "category": "配合送礼",
-      "status": "按语境",
-      "basis": "战斗对白4767，8c:0938",
-      "notes": "送礼玩法对白中，用于表示个体特别喜欢的那一件礼物。 叙述变体保留最喜欢的说法，并递归引用好物。"
     },
     {
       "source": "パラメーター",
@@ -1504,7 +1481,7 @@
     {
       "source": "モンスターハウス",
       "translations": [
-        "{{term:internal:モンスター}}屋"
+        "怪物屋"
       ],
       "category": "迷宫机制",
       "status": "项目审查定稿",
@@ -1534,7 +1511,7 @@
     {
       "source": "仲間の魔物",
       "translations": [
-        "伙伴{{term:internal:魔物}}"
+        "伙伴魔物"
       ],
       "category": "系统",
       "status": "项目审查定稿",
@@ -1599,29 +1576,9 @@
       "notes": "装备刻字、出售提示和雕刻服务说明统一用“铭文”。完整机制专名“復活の銘”固定为“复活之铭”。根据共享文本 7b:0039、7b:0040、7c:0040 和 4746 雕刻对话作项目编辑判断。"
     },
     {
-      "source": "魔物",
-      "translations": [
-        "魔物"
-      ],
-      "category": "生物类别",
-      "status": "项目审查定稿",
-      "basis": "slot-4772.json 83:0516；part21_full_draft.json 79:0002、eb:0017；slot-4772.json 7c:0010",
-      "notes": "保留原文用词。与「モンスター」在本作的指称范围重叠，原文并未建立两种生物分类。完整名称按对应条目处理。"
-    },
-    {
-      "source": "モンスター",
-      "translations": [
-        "怪物"
-      ],
-      "category": "生物类别",
-      "status": "项目审查定稿",
-      "basis": "slot-4772.json 83:0516；part21_full_draft.json 79:0002、eb:0017；slot-4772.json 7c:0010",
-      "notes": "保留原文用词。与「魔物」在本作的指称范围重叠，原文并未建立两种生物分类。完整名称按对应条目处理。"
-    },
-    {
       "source": "仲間のモンスター",
       "translations": [
-        "伙伴{{term:internal:モンスター}}"
+        "伙伴怪物"
       ],
       "category": "系统",
       "status": "项目审查定稿",
@@ -1728,7 +1685,7 @@
     {
       "source": "モンスター・バトルロード",
       "translations": [
-        "{{term:internal:モンスター}}斗技大会"
+        "怪物斗技大会"
       ],
       "category": "活动名称",
       "status": "项目审查定稿",
@@ -1741,7 +1698,7 @@
     {
       "source": "モンスターのこころ",
       "translations": [
-        "{{term:internal:モンスター}}之心"
+        "怪物之心"
       ],
       "category": "道具类别",
       "status": "项目审查定稿",
@@ -1786,41 +1743,6 @@
       "basis": "4788 菜单标签与 4787 游戏帮助对照",
       "disallowed_variants": [
         "旅途石板"
-      ]
-    },
-    {
-      "source": "さくせん",
-      "translations": [
-        "战术",
-        "作战"
-      ],
-      "category": "菜单",
-      "status": "项目统一",
-      "basis": "4788 菜单与 4787 重要道具说明及剧情对白对照",
-      "notes": "菜单标签用战术；剧情中按语境用作战、计划等。带引号的菜单名称另有检查规则。"
-    },
-    {
-      "source": "『さくせん』",
-      "translations": [
-        "{{term:internal:さくせん|0}}"
-      ],
-      "category": "菜单",
-      "status": "项目统一",
-      "basis": "4788 战术菜单标签",
-      "disallowed_variants": [
-        "作战"
-      ]
-    },
-    {
-      "source": "「さくせん」",
-      "translations": [
-        "{{term:internal:さくせん|0}}"
-      ],
-      "category": "菜单",
-      "status": "项目统一",
-      "basis": "4788 战术菜单标签",
-      "disallowed_variants": [
-        "作战"
       ]
     },
     {
@@ -2664,16 +2586,6 @@
       "notes": "当前项目现用译法，尚未独立核实官方或图鉴简中；发现更高优先级、日文对应的可靠来源时复核。"
     },
     {
-      "source": "わかれる",
-      "translations": [
-        "分别"
-      ],
-      "category": "伙伴操作",
-      "status": "项目暂定",
-      "basis": "实际菜单 f2:0033、4744/4756 牧舍和安眠所操作、安眠所伙伴教学语义修正.json",
-      "notes": "指与伙伴分别的操作；不额外推断具体处理方式。日常离别语境可按上下文表达。"
-    },
-    {
       "source": "盗賊王のあかし",
       "translations": [
         "盗贼王的证明"
@@ -2872,26 +2784,6 @@
       "status": "项目暂定",
       "basis": "4787:80:0121 名称表及 4767 对应配合提示，见 reports/舞蹈草与黄金草配合条件复核.json。",
       "notes": "当前项目用名；现有外部词表未给出此日文的中文。未宣称官方，后续按来源优先级及日文对应核对。"
-    },
-    {
-      "source": "中断セーブ",
-      "translations": [
-        "中断存档"
-      ],
-      "category": "存档机制",
-      "status": "项目暂定",
-      "basis": "4787:eb:0010；迷宫楼梯中断存档说明。",
-      "notes": "项目当前结构化译文采用此称呼，不宣称官方；文本与控制符可能跨片段，不能仅凭单片段是否含术语判定。"
-    },
-    {
-      "source": "信頼度",
-      "translations": [
-        "信赖度"
-      ],
-      "category": "伙伴机制",
-      "status": "项目暂定",
-      "basis": "4787:eb:0017–0019；伙伴信赖度说明。",
-      "notes": "项目当前结构化译文采用此称呼，不宣称官方；文本与控制符可能跨片段，不能仅凭单片段是否含术语判定。"
     },
     {
       "source": "やんがす",
@@ -8307,7 +8199,7 @@
     {
       "source": "モンスター化のワナ",
       "translations": [
-        "{{term:internal:モンスター}}化{{term:internal:ワナ}}"
+        "怪物化{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -13322,7 +13214,7 @@
     {
       "source": "モンスターじいさん",
       "translations": [
-        "{{term:internal:モンスター}}老人"
+        "怪物老人"
       ],
       "category": "角色称谓",
       "status": "游戏角色表现用译名，待语义审查",
@@ -13484,118 +13376,6 @@
       "notes": "按现用语境保留译法，保留既有称谓内部递归引用；不同人物角色不可仅凭相似中文合并。"
     },
     {
-      "source": "盗賊子分Ａ",
-      "translations": [
-        "盗贼手下Ａ"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
-      "source": "盗賊子分Ｂ",
-      "translations": [
-        "盗贼手下Ｂ"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
-      "source": "兵士長",
-      "translations": [
-        "士兵长"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
-      "source": "牢番",
-      "translations": [
-        "狱卒",
-        "看守",
-        "牢头"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。 看守、牢头为牢房对白现用译法，保留变体以保证构建不变。"
-    },
-    {
-      "source": "兵士兄",
-      "translations": [
-        "士兵哥哥"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
-      "source": "兵士弟",
-      "translations": [
-        "士兵弟弟"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
-      "source": "ネコＡ",
-      "translations": [
-        "猫Ａ"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
-      "source": "ネコＢ",
-      "translations": [
-        "猫Ｂ"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
-      "source": "ネコＣ",
-      "translations": [
-        "猫Ｃ"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
-      "source": "ネコＤ",
-      "translations": [
-        "猫Ｄ"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
-      "source": "猫Ｂ",
-      "translations": [
-        "猫Ｂ"
-      ],
-      "category": "角色标签",
-      "status": "名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 原版名称表",
-      "notes": "保留现有译文；不同日文名称独立管理，不推断角色身份。"
-    },
-    {
       "source": "おくりもの配合",
       "translations": [
         "{{term:internal:おくりもの|1}}{{term:internal:配合|0}}"
@@ -13699,7 +13479,7 @@
     {
       "source": "モンスターマスター",
       "translations": [
-        "{{term:internal:モンスター}}大师"
+        "怪物大师"
       ],
       "category": "角色称号",
       "status": "游戏现用译名，待来源和语义审查",
@@ -13802,7 +13582,7 @@
     {
       "source": "モンスター配合所",
       "translations": [
-        "{{term:internal:モンスター}}{{term:internal:配合所}}"
+        "怪物{{term:internal:配合所}}"
       ],
       "category": "设施",
       "status": "游戏现用译名，待来源及语义审查",
@@ -13828,16 +13608,6 @@
       "status": "游戏现用译名，待来源及语义审查",
       "basis": "原版名称表及相应场景、菜单",
       "notes": "原版场景标签中明确的活动名称。"
-    },
-    {
-      "source": "だいじなもの",
-      "translations": [
-        "重要物品"
-      ],
-      "category": "菜单",
-      "status": "游戏现用译名，待来源及语义审查",
-      "basis": "原版名称表及相应场景、菜单",
-      "notes": "菜单和心得中的物品分类；不把家人等一般的“重要之物”强行绑定。"
     },
     {
       "source": "合体",
@@ -13879,17 +13649,6 @@
       "status": "游戏现用译名，待语义与来源审查",
       "basis": "原版心得或场景名称表及对应正文",
       "notes": "两种现用地点译法按原文语境保留。"
-    },
-    {
-      "source": "全体マップ",
-      "translations": [
-        "全体地图",
-        "全地图"
-      ],
-      "category": "菜单",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得或场景名称表及对应正文",
-      "notes": "地图名称的两种现用说法，需分别管理。"
     },
     {
       "source": "保険屋",
@@ -13983,16 +13742,6 @@
       "notes": "迷宫中限制视野的黑暗；普通隐喻另行判断。"
     },
     {
-      "source": "メッセージりれき",
-      "translations": [
-        "消息记录"
-      ],
-      "category": "菜单",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得标题与对应说明",
-      "notes": "消息记录的完整菜单名称。"
-    },
-    {
       "source": "ドクのワナ",
       "translations": [
         "中毒{{term:internal:ワナ}}"
@@ -14001,37 +13750,6 @@
       "status": "游戏现用译名，具体陷阱身份待机制证据",
       "basis": "歌尔达回忆对白 83:0703 及重复场景",
       "notes": "原文明确指毒陷阱；独立管理完整描述，并递归引用陷阱通称。尚不能等同名称表中的毒箭陷阱。"
-    },
-    {
-      "source": "未識別アイテム",
-      "translations": [
-        "{{term:internal:未識別}}道具"
-      ],
-      "category": "道具分类",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得标题和对应正文",
-      "notes": "菜单心得中未鉴定道具的完整名称。"
-    },
-    {
-      "source": "祝福されたアイテム",
-      "translations": [
-        "受祝福的道具"
-      ],
-      "category": "道具分类",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得标题和对应正文",
-      "notes": "游戏心得中的受祝福道具分类。"
-    },
-    {
-      "source": "呪われたアイテム",
-      "translations": [
-        "被诅咒的道具",
-        "被诅咒的物品"
-      ],
-      "category": "道具分类",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得标题和对应正文",
-      "notes": "保留道具和物品两种现用译法；与单独的诅咒效果区分。"
     },
     {
       "source": "戦闘",
@@ -14076,7 +13794,7 @@
     {
       "source": "仲間の信頼度",
       "translations": [
-        "伙伴的{{term:internal:信頼度}}"
+        "伙伴的信赖度"
       ],
       "category": "心得或曲目标题",
       "status": "游戏现用译名，待语义及来源审查",
@@ -14418,46 +14136,6 @@
       "notes": "怪物图鉴中的固定栏目；独立词条递归引用配合，允许以后单独修改完整名称。"
     },
     {
-      "source": "とくぎ",
-      "translations": [
-        "特技"
-      ],
-      "category": "能力分类",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "槽4745及4768–4785怪物配合说明、槽4780能力类别列表",
-      "notes": "伙伴能力分类名称；普通同音词不合并。"
-    },
-    {
-      "source": "特技",
-      "translations": [
-        "{{term:internal:とくぎ}}"
-      ],
-      "category": "能力分类",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "槽4780能力类别列表",
-      "notes": "同一能力分类的汉字写法，引用假名词条。"
-    },
-    {
-      "source": "とくせい",
-      "translations": [
-        "特性"
-      ],
-      "category": "能力分类",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "槽4745及4768–4785怪物配合说明、槽4780能力类别列表",
-      "notes": "伙伴能力分类名称；普通同音词不合并。"
-    },
-    {
-      "source": "特性",
-      "translations": [
-        "{{term:internal:とくせい}}"
-      ],
-      "category": "能力分类",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "槽4780能力类别列表",
-      "notes": "同一能力分类的汉字写法，引用假名词条。"
-    },
-    {
       "source": "ぼうけんのこころえ",
       "translations": [
         "冒险心得"
@@ -14466,57 +14144,6 @@
       "status": "游戏现用译名，待来源审查",
       "basis": "菜单及伙伴教学",
       "notes": "按整条记录核对对应原文，保留现有译名及片段边界。"
-    },
-    {
-      "source": "売れすじ商品",
-      "translations": [
-        "畅销商品"
-      ],
-      "category": "商店系统",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "店铺栏目、说明与对白",
-      "notes": "按整条记录核对对应原文，保留现有译名及片段边界。"
-    },
-    {
-      "source": "そうこにあずける",
-      "translations": [
-        "存入{{term:internal:倉庫}}"
-      ],
-      "category": "仓库指令",
-      "status": "游戏现用译名，待语境审查",
-      "basis": "菜单 f2:0102–0105 和店铺帮助 7b 指令",
-      "notes": "仓库操作的完整指令，保留现有不同中文用法，并递归引用仓库。"
-    },
-    {
-      "source": "そうこからだす",
-      "translations": [
-        "从{{term:internal:倉庫}}取出"
-      ],
-      "category": "仓库指令",
-      "status": "游戏现用译名，待语境审查",
-      "basis": "菜单 f2:0102–0105 和店铺帮助 7b 指令",
-      "notes": "仓库操作的完整指令，保留现有不同中文用法，并递归引用仓库。"
-    },
-    {
-      "source": "そうこからうる",
-      "translations": [
-        "出售{{term:internal:倉庫}}物品",
-        "从{{term:internal:倉庫}}出售"
-      ],
-      "category": "仓库指令",
-      "status": "游戏现用译名，待语境审查",
-      "basis": "菜单 f2:0102–0105 和店铺帮助 7b 指令",
-      "notes": "仓库操作的完整指令，保留现有不同中文用法，并递归引用仓库。"
-    },
-    {
-      "source": "そうこかくちょう",
-      "translations": [
-        "扩建{{term:internal:倉庫}}"
-      ],
-      "category": "仓库指令",
-      "status": "游戏现用译名，待语境审查",
-      "basis": "菜单 f2:0102–0105 和店铺帮助 7b 指令",
-      "notes": "仓库操作的完整指令，保留现有不同中文用法，并递归引用仓库。"
     },
     {
       "source": "ガンガンいこうぜ",

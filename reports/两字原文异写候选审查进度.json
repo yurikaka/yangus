@@ -2,11 +2,11 @@
   "method": "逐项按文件、编号、位置、源词、原文、译文和标记匹配审查记录，变化即视为未判断。",
   "limitations": "仅覆盖二字词条的异写候选；不覆盖单字、未入库名称及现译相同但未绑定的情况。",
   "input_sha256": {
-    "reports/两字原文名称异写候选.json": "ca7eb591d95b749b7e01c8a7e3f182825b46194e3f80d3d25469d06a29d5bdbd",
-    "reports/两字候选子串与骑乘判断.json": "3cd28e2de13ff77a7d6e05c762816ed8159984938d417809d22ec90405fa3013"
+    "reports/两字原文名称异写候选.json": "2f68341dcfe314e281340759c3630cf2bf0f6489575bb45272a9e6d649e20f4d",
+    "reports/两字候选子串与骑乘判断.json": "da2ff771b9111ce273fb4dd1cc1574e8d3f76e02695884012c65c6479f4bdaf1"
   },
   "counts": {
-    "不绑定": 331
+    "不绑定": 322
   },
   "entries": [
     {
@@ -719,32 +719,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:0266",
-      "entries": [
-        4792,
-        4793,
-        4794
-      ],
-      "domain": "internal",
-      "source_term": "魔物",
-      "decision": "不绑定",
-      "reason": "中文把敌方魔物简化为“敌人”，没有保留魔物一词。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:0556",
-      "entries": [
-        5503,
-        5504,
-        5505
-      ],
-      "domain": "internal",
-      "source_term": "好物",
-      "decision": "不绑定",
-      "reason": "此处为完整术语大好物，已有对应标记；不能把子串当独立的好物。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:0562",
       "entries": [
         5520,
@@ -941,19 +915,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:3130",
-      "entries": [
-        12381,
-        12382,
-        12383
-      ],
-      "domain": "internal",
-      "source_term": "魔物",
-      "decision": "不绑定",
-      "reason": "中文已用怪物名或代词承接，省略了“魔物”类别词。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:3144",
       "entries": [
         12418,
@@ -990,19 +951,6 @@
       "source_term": "パン",
       "decision": "不绑定",
       "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:3338",
-      "entries": [
-        12919,
-        12920,
-        12921
-      ],
-      "domain": "internal",
-      "source_term": "好物",
-      "decision": "不绑定",
-      "reason": "中文用“馋”等动词改写，没有保留好物这一名称。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1111,19 +1059,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:3582",
-      "entries": [
-        13569,
-        13570,
-        13571
-      ],
-      "domain": "internal",
-      "source_term": "魔物",
-      "decision": "不绑定",
-      "reason": "中文已用怪物名或代词承接，省略了“魔物”类别词。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:3629",
       "entries": [
         13707,
@@ -1134,19 +1069,6 @@
       "source_term": "イオ",
       "decision": "不绑定",
       "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:3716",
-      "entries": [
-        13899,
-        13900,
-        13901
-      ],
-      "domain": "internal",
-      "source_term": "魔物",
-      "decision": "不绑定",
-      "reason": "原文魔物在中文根据上下文译为“同类”，没有保留魔物名称。"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -1162,18 +1084,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:0994",
-      "entries": [
-        3056,
-        3057
-      ],
-      "domain": "internal",
-      "source_term": "魔物",
-      "decision": "不绑定",
-      "reason": "中文把敌方魔物简化为“敌人”，没有保留魔物一词。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:1022",
       "entries": [
         3131,
@@ -1185,19 +1095,6 @@
       "source_term": "水路",
       "decision": "不绑定",
       "reason": "此处中文“下水”是进入水中的动作，并非对水路地形名称的简称。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1209",
-      "entries": [
-        3677,
-        3678,
-        3679
-      ],
-      "domain": "internal",
-      "source_term": "魔物",
-      "decision": "不绑定",
-      "reason": "中文已用怪物名或代词承接，省略了“魔物”类别词。"
     },
     {
       "path": "translation/shared_scenes/slot-4743.json",
@@ -1283,17 +1180,6 @@
       "source_term": "ダイ",
       "decision": "不绑定",
       "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4750.json",
-      "id": "83:0206",
-      "entries": [
-        894
-      ],
-      "domain": "internal",
-      "source_term": "好物",
-      "decision": "不绑定",
-      "reason": "此处为完整术语大好物，已有对应标记；不能把子串当独立的好物。"
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",

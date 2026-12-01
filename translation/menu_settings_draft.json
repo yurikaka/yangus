@@ -201,7 +201,7 @@
     "id": "f2:0033",
     "span": 0,
     "source": "わかれる",
-    "translation": "{{term:internal:わかれる}}"
+    "translation": "分别"
   },
   {
     "id": "f2:0034",
@@ -465,7 +465,7 @@
     "id": "f2:0078",
     "span": 0,
     "source": "さくせん",
-    "translation": "{{term:internal:さくせん|0}}"
+    "translation": "战术"
   },
   {
     "id": "f2:0079",
@@ -603,25 +603,25 @@
     "id": "f2:0102",
     "span": 0,
     "source": "そうこにあずける",
-    "translation": "{{term:internal:そうこにあずける}}"
+    "translation": "存入{{term:internal:倉庫}}"
   },
   {
     "id": "f2:0103",
     "span": 0,
     "source": "そうこからだす",
-    "translation": "{{term:internal:そうこからだす}}"
+    "translation": "从{{term:internal:倉庫}}取出"
   },
   {
     "id": "f2:0104",
     "span": 0,
     "source": "そうこからうる",
-    "translation": "{{term:internal:そうこからうる|0}}"
+    "translation": "出售{{term:internal:倉庫}}物品"
   },
   {
     "id": "f2:0105",
     "span": 0,
     "source": "そうこかくちょう",
-    "translation": "{{term:internal:そうこかくちょう}}"
+    "translation": "扩建{{term:internal:倉庫}}"
   },
   {
     "id": "f2:0106",
@@ -651,7 +651,7 @@
     "id": "f2:0110",
     "span": 0,
     "source": "だいじなもの",
-    "translation": "{{term:internal:だいじなもの}}"
+    "translation": "重要物品"
   },
   {
     "id": "f2:0111",
@@ -663,7 +663,7 @@
     "id": "f2:0112",
     "span": 0,
     "source": "メッセージりれき",
-    "translation": "{{term:internal:メッセージりれき}}"
+    "translation": "消息记录"
   },
   {
     "id": "f2:0113",
@@ -771,7 +771,7 @@
     "id": "f2:0139",
     "span": 0,
     "source": "このモンスターが成長した！",
-    "translation": "这只{{term:internal:モンスター}}成长了！"
+    "translation": "这只怪物成长了！"
   },
   {
     "id": "f2:0140",
@@ -807,7 +807,7 @@
     "id": "f1:0004",
     "span": 0,
     "source": "モンスターを起こさず歩ける",
-    "translation": "走动时不会惊醒{{term:internal:モンスター}}"
+    "translation": "走动时不会惊醒怪物"
   },
   {
     "id": "f1:0005",
@@ -1029,25 +1029,25 @@
     "id": "f1:0042",
     "span": 0,
     "source": "全体マップでアイテムが見える",
-    "translation": "能在{{term:internal:全体マップ|1}}上看见道具"
+    "translation": "能在全地图上看见道具"
   },
   {
     "id": "f1:0043",
     "span": 0,
     "source": "全体マップでモンスターが見える",
-    "translation": "能在{{term:internal:全体マップ|1}}上看见{{term:internal:モンスター}}"
+    "translation": "能在全地图上看见怪物"
   },
   {
     "id": "f1:0044",
     "span": 0,
     "source": "全体マップで全てが見える",
-    "translation": "能在{{term:internal:全体マップ|1}}上看见一切"
+    "translation": "能在全地图上看见一切"
   },
   {
     "id": "f1:0046",
     "span": 0,
     "source": "毒でＨＰがだんだん減っていく",
-    "translation": "中{{term:internal:毒}}使ＨＰ逐渐减少"
+    "translation": "中毒使ＨＰ逐渐减少"
   },
   {
     "id": "f1:0047",
@@ -1815,7 +1815,7 @@
     "id": "f0:0026",
     "span": 7,
     "source": "信頼度",
-    "translation": "{{term:internal:信頼度}}"
+    "translation": "信赖度"
   },
   {
     "id": "f0:0026",
@@ -2049,7 +2049,7 @@
     "id": "f0:0042",
     "span": 7,
     "source": "信頼度",
-    "translation": "{{term:internal:信頼度}}"
+    "translation": "信赖度"
   },
   {
     "id": "f0:0042",
@@ -2721,7 +2721,7 @@
     "id": "f3:0044",
     "span": 0,
     "source": "魔物出現",
-    "translation": "{{term:internal:魔物}}出现"
+    "translation": "魔物出现"
   },
   {
     "id": "f3:0045",
