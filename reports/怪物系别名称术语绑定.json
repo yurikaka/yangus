@@ -1,0 +1,1325 @@
+{
+  "scope": "原版 ed 系别表、明确日文系别正文；系别标签独立于同名怪物，原始编码记录保留字节。",
+  "source_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
+  "counts": {
+    "スライム系": 28,
+    "獣系": 16,
+    "鳥系": 16,
+    "悪魔系": 13,
+    "ドラゴン系": 9,
+    "植物系": 19,
+    "虫系": 13,
+    "ゾンビ系": 9,
+    "水系": 23
+  },
+  "identity_raw_additions": [
+    {
+      "id": "ed:0005",
+      "offset": 0,
+      "source_hex": "e899ab",
+      "translation": "{{term:internal:怪物系别:虫}}"
+    },
+    {
+      "id": "ed:0008",
+      "offset": 0,
+      "source_hex": "e6b0b4",
+      "translation": "{{term:internal:怪物系别:水}}"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 190,
+      "id": "e6:0007",
+      "span": 0,
+      "before": "{{term:atlas:スライム}}系",
+      "after": "{{term:internal:スライム系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 191,
+      "id": "e6:0008",
+      "span": 0,
+      "before": "兽系",
+      "after": "{{term:internal:獣系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 192,
+      "id": "e6:0009",
+      "span": 0,
+      "before": "鸟系",
+      "after": "{{term:internal:鳥系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 193,
+      "id": "e6:0010",
+      "span": 0,
+      "before": "恶魔系",
+      "after": "{{term:internal:悪魔系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 194,
+      "id": "e6:0011",
+      "span": 0,
+      "before": "{{term:atlas:ドラゴン}}系",
+      "after": "{{term:internal:ドラゴン系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 195,
+      "id": "e6:0012",
+      "span": 0,
+      "before": "植物系",
+      "after": "{{term:internal:植物系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 196,
+      "id": "e6:0013",
+      "span": 0,
+      "before": "虫系",
+      "after": "{{term:internal:虫系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 197,
+      "id": "e6:0014",
+      "span": 0,
+      "before": "僵尸系",
+      "after": "{{term:internal:ゾンビ系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 198,
+      "id": "e6:0015",
+      "span": 0,
+      "before": "水系",
+      "after": "{{term:internal:水系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 821,
+      "id": "64:0001",
+      "span": 1,
+      "before": "对水系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:水系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 824,
+      "id": "64:0002",
+      "span": 1,
+      "before": "对虫系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:虫系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 827,
+      "id": "64:0003",
+      "span": 1,
+      "before": "对鸟系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:鳥系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 851,
+      "id": "64:0011",
+      "span": 1,
+      "before": "对水系{{term:internal:モンスター}}和",
+      "after": "对{{term:internal:水系}}{{term:internal:モンスター}}和",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 865,
+      "id": "64:0015",
+      "span": 1,
+      "before": "对{{term:atlas:スライム}}系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:スライム系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 872,
+      "id": "64:0017",
+      "span": 1,
+      "before": "对僵尸系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:ゾンビ系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 881,
+      "id": "64:0021",
+      "span": 1,
+      "before": "对恶魔系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:悪魔系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 891,
+      "id": "64:0025",
+      "span": 1,
+      "before": "对{{term:atlas:ドラゴン}}系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:ドラゴン系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 894,
+      "id": "64:0026",
+      "span": 1,
+      "before": "对植物系造成{{term:internal:大ダメージ}}。",
+      "after": "对{{term:internal:植物系}}造成{{term:internal:大ダメージ}}。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 914,
+      "id": "64:0034",
+      "span": 1,
+      "before": "对兽系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:獣系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 931,
+      "id": "64:0039",
+      "span": 1,
+      "before": "以火焰之力对植物系{{term:internal:モンスター}}",
+      "after": "以火焰之力对{{term:internal:植物系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1586,
+      "id": "79:0002",
+      "span": 0,
+      "before": "可以对{{term:atlas:スライム}}系{{term:internal:モンスター}}",
+      "after": "可以对{{term:internal:スライム系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1591,
+      "id": "79:0004",
+      "span": 0,
+      "before": "可以对兽系{{term:internal:モンスター}}",
+      "after": "可以对{{term:internal:獣系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1601,
+      "id": "79:0006",
+      "span": 0,
+      "before": "可以对虫系{{term:internal:モンスター}}",
+      "after": "可以对{{term:internal:虫系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1603,
+      "id": "79:0007",
+      "span": 0,
+      "before": "可以对植物系{{term:internal:モンスター}}",
+      "after": "可以对{{term:internal:植物系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1605,
+      "id": "79:0008",
+      "span": 0,
+      "before": "可以对水系{{term:internal:モンスター}}",
+      "after": "可以对{{term:internal:水系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1607,
+      "id": "79:0009",
+      "span": 0,
+      "before": "可以对鸟系{{term:internal:モンスター}}",
+      "after": "可以对{{term:internal:鳥系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1611,
+      "id": "79:0011",
+      "span": 0,
+      "before": "可以对恶魔系{{term:internal:モンスター}}",
+      "after": "可以对{{term:internal:悪魔系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1613,
+      "id": "79:0012",
+      "span": 0,
+      "before": "可以对僵尸系{{term:internal:モンスター}}",
+      "after": "可以对{{term:internal:ゾンビ系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1619,
+      "id": "79:0015",
+      "span": 0,
+      "before": "可以对{{term:atlas:ドラゴン}}系{{term:internal:モンスター}}",
+      "after": "可以对{{term:internal:ドラゴン系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2058,
+      "id": "8d:0014",
+      "span": 1,
+      "before": "对{{term:atlas:ドラゴン}}系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:ドラゴン系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2061,
+      "id": "8d:0015",
+      "span": 1,
+      "before": "对僵尸系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:ゾンビ系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2064,
+      "id": "8d:0016",
+      "span": 1,
+      "before": "对恶魔系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:悪魔系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2067,
+      "id": "8d:0017",
+      "span": 1,
+      "before": "对水系{{term:internal:モンスター}}和",
+      "after": "对{{term:internal:水系}}{{term:internal:モンスター}}和",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2071,
+      "id": "8d:0018",
+      "span": 1,
+      "before": "对兽系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:獣系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2074,
+      "id": "8d:0019",
+      "span": 1,
+      "before": "对虫系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:虫系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2077,
+      "id": "8d:0020",
+      "span": 1,
+      "before": "对植物系和",
+      "after": "对{{term:internal:植物系}}和",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2081,
+      "id": "8d:0021",
+      "span": 1,
+      "before": "对鸟系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:鳥系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2087,
+      "id": "8d:0023",
+      "span": 1,
+      "before": "对水系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:水系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2090,
+      "id": "8d:0024",
+      "span": 1,
+      "before": "对{{term:atlas:スライム}}系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:スライム系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2188,
+      "id": "8d:0056",
+      "span": 1,
+      "before": "对植物系{{term:internal:モンスター}}",
+      "after": "对{{term:internal:植物系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3942,
+      "id": "ed:0000",
+      "span": 0,
+      "before": "{{term:atlas:スライム}}",
+      "after": "{{term:internal:怪物系别:スライム}}",
+      "reason": "原版怪物系别短标签，独立于同形怪物名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3943,
+      "id": "ed:0001",
+      "span": 0,
+      "before": "{{term:atlas:ドラゴン}}",
+      "after": "{{term:internal:怪物系别:ドラゴン}}",
+      "reason": "原版怪物系别短标签，独立于同形怪物名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3944,
+      "id": "ed:0004",
+      "span": 0,
+      "before": "植物",
+      "after": "{{term:internal:怪物系别:植物}}",
+      "reason": "原版怪物系别短标签，独立于同形怪物名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3945,
+      "id": "ed:0006",
+      "span": 0,
+      "before": "恶魔",
+      "after": "{{term:internal:怪物系别:悪魔}}",
+      "reason": "原版怪物系别短标签，独立于同形怪物名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3946,
+      "id": "ed:0007",
+      "span": 0,
+      "before": "僵尸",
+      "after": "{{term:internal:怪物系别:ゾンビ}}",
+      "reason": "原版怪物系别短标签，独立于同形怪物名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3947,
+      "id": "ed:0009",
+      "span": 0,
+      "before": "物质",
+      "after": "{{term:internal:怪物系别:物質}}",
+      "reason": "原版怪物系别短标签，独立于同形怪物名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4115,
+      "id": "ef:0001",
+      "span": 0,
+      "before": "对恶魔系",
+      "after": "对{{term:internal:悪魔系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4117,
+      "id": "ef:0002",
+      "span": 0,
+      "before": "对水系",
+      "after": "对{{term:internal:水系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4119,
+      "id": "ef:0003",
+      "span": 0,
+      "before": "对植物系",
+      "after": "对{{term:internal:植物系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4121,
+      "id": "ef:0004",
+      "span": 0,
+      "before": "对兽系",
+      "after": "对{{term:internal:獣系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4123,
+      "id": "ef:0005",
+      "span": 0,
+      "before": "对虫系",
+      "after": "对{{term:internal:虫系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4125,
+      "id": "ef:0006",
+      "span": 0,
+      "before": "对{{term:atlas:スライム}}系",
+      "after": "对{{term:internal:スライム系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4128,
+      "id": "ef:0007",
+      "span": 0,
+      "before": "对僵尸系",
+      "after": "对{{term:internal:ゾンビ系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4132,
+      "id": "ef:0009",
+      "span": 0,
+      "before": "对鸟系",
+      "after": "对{{term:internal:鳥系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4134,
+      "id": "ef:0010",
+      "span": 0,
+      "before": "对{{term:atlas:ドラゴン}}系",
+      "after": "对{{term:internal:ドラゴン系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4874,
+      "id": "ed:0002",
+      "before": "兽",
+      "after": "{{term:internal:怪物系别:獣}}",
+      "reason": "原始 UTF-8 系别标签，保留已确认的简体转换。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4875,
+      "id": "ed:0003",
+      "before": "鸟",
+      "after": "{{term:internal:怪物系别:鳥}}",
+      "reason": "原始 UTF-8 系别标签，保留已确认的简体转换。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4392,
+      "id": "8c:0126",
+      "span": 1,
+      "before": "恶魔系{{term:internal:配合}}的话，",
+      "after": "{{term:internal:悪魔系}}{{term:internal:配合}}的话，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4507,
+      "id": "8c:0166",
+      "span": 1,
+      "before": "配上{{term:atlas:スライム}}系、{{term:atlas:ドラゴン}}系、植物系或兽系，",
+      "after": "配上{{term:atlas:スライム}}系、{{term:atlas:ドラゴン}}系、植物系或{{term:internal:獣系}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4653,
+      "id": "8c:0218",
+      "span": 0,
+      "before": "「虫系{{term:internal:魔物}}的好物，",
+      "after": "「{{term:internal:虫系}}{{term:internal:魔物}}的好物，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4683,
+      "id": "8c:0230",
+      "span": 0,
+      "before": "「水系的伙伴们",
+      "after": "「{{term:internal:水系}}的伙伴们",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4707,
+      "id": "8c:0238",
+      "span": 1,
+      "before": "水系{{term:internal:魔物}}，不知为什么",
+      "after": "{{term:internal:水系}}{{term:internal:魔物}}，不知为什么",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5169,
+      "id": "8c:0438",
+      "span": 1,
+      "before": "　　配上恶魔系、僵尸系或水系，",
+      "after": "　　配上{{term:internal:悪魔系}}、{{term:internal:ゾンビ系}}或{{term:internal:水系}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5181,
+      "id": "8c:0442",
+      "span": 2,
+      "before": "　　配上恶魔系、僵尸系或水系嘎！",
+      "after": "　　配上恶魔系、僵尸系或{{term:internal:水系}}嘎！",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6993,
+      "id": "8c:1078",
+      "span": 1,
+      "before": "　　配上鸟系的{{term:internal:魔物}}就好。",
+      "after": "　　配上{{term:internal:鳥系}}的{{term:internal:魔物}}就好。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7083,
+      "id": "8c:1110",
+      "span": 0,
+      "before": "「我们虫系的{{term:internal:魔物}}，",
+      "after": "「我们{{term:internal:虫系}}的{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7095,
+      "id": "8c:1114",
+      "span": 1,
+      "before": "　　就带上我们虫系的{{term:internal:魔物}}",
+      "after": "　　就带上我们{{term:internal:虫系}}的{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7840,
+      "id": "8c:1430",
+      "span": 1,
+      "before": "　　配上鸟系的{{term:internal:魔物}}，听说就会生出",
+      "after": "　　配上{{term:internal:鳥系}}的{{term:internal:魔物}}，听说就会生出",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7861,
+      "id": "8c:1438",
+      "span": 1,
+      "before": "　　任选一种{{term:atlas:スライム}}系{{term:internal:魔物}}作{{term:internal:血統}}，",
+      "after": "　　任选一种{{term:internal:スライム系}}{{term:internal:魔物}}作{{term:internal:血統}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7862,
+      "id": "8c:1438",
+      "span": 2,
+      "before": "　　配上鸟系{{term:internal:魔物}}就能培育出来。",
+      "after": "　　配上{{term:internal:鳥系}}{{term:internal:魔物}}就能培育出来。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8393,
+      "id": "8c:1622",
+      "span": 1,
+      "before": "　　给{{term:atlas:びっくりサタン}}配上水系或植物系的",
+      "after": "　　给{{term:atlas:びっくりサタン}}配上{{term:internal:水系}}或{{term:internal:植物系}}的",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8413,
+      "id": "8c:1630",
+      "span": 1,
+      "before": "　　配上水系或植物系的{{term:internal:魔物}}，",
+      "after": "　　配上{{term:internal:水系}}或{{term:internal:植物系}}的{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9227,
+      "id": "8c:1910",
+      "span": 0,
+      "before": "「听说植物系的{{term:internal:魔物}}",
+      "after": "「听说{{term:internal:植物系}}的{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9240,
+      "id": "8c:1914",
+      "span": 2,
+      "before": "　　就该带上植物系{{term:internal:魔物}}呢。",
+      "after": "　　就该带上{{term:internal:植物系}}{{term:internal:魔物}}呢。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9540,
+      "id": "8c:2018",
+      "span": 1,
+      "before": "　　再配上{{term:atlas:ドラゴン}}系魔物咧。",
+      "after": "　　再配上{{term:internal:ドラゴン系}}魔物咧。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9564,
+      "id": "8c:2026",
+      "span": 2,
+      "before": "　　配上{{term:atlas:ドラゴン}}系魔物吧。",
+      "after": "　　配上{{term:internal:ドラゴン系}}魔物吧。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9714,
+      "id": "8c:2078",
+      "span": 2,
+      "before": "　　配上{{term:atlas:スライム}}系{{term:internal:魔物}}生出来的哦。",
+      "after": "　　配上{{term:internal:スライム系}}{{term:internal:魔物}}生出来的哦。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10014,
+      "id": "8c:2198",
+      "span": 1,
+      "before": "　　以水系{{term:internal:魔物}}为{{term:internal:血統}}，",
+      "after": "　　以{{term:internal:水系}}{{term:internal:魔物}}为{{term:internal:血統}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10015,
+      "id": "8c:2198",
+      "span": 2,
+      "before": "　　配上兽系{{term:internal:魔物}}，就能生出来哦。",
+      "after": "　　配上{{term:internal:獣系}}{{term:internal:魔物}}，就能生出来哦。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10025,
+      "id": "8c:2202",
+      "span": 1,
+      "before": "　　给水系{{term:internal:魔物}}配上兽系{{term:internal:魔物}}",
+      "after": "　　给{{term:internal:水系}}{{term:internal:魔物}}配上{{term:internal:獣系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10106,
+      "id": "8c:2230",
+      "span": 0,
+      "before": "「恶魔系的{{term:internal:魔物}}啊，",
+      "after": "「{{term:internal:悪魔系}}的{{term:internal:魔物}}啊，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10129,
+      "id": "8c:2238",
+      "span": 1,
+      "before": "　　就带上恶魔系的伙伴",
+      "after": "　　就带上{{term:internal:悪魔系}}的伙伴",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10151,
+      "id": "8c:2246",
+      "span": 1,
+      "before": "　　配上螳螂那样的虫系{{term:internal:魔物}}，",
+      "after": "　　配上螳螂那样的{{term:internal:虫系}}{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10185,
+      "id": "8c:2258",
+      "span": 2,
+      "before": "　　听说配上植物系魔物就行。",
+      "after": "　　听说配上{{term:internal:植物系}}魔物就行。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10207,
+      "id": "8c:2266",
+      "span": 1,
+      "before": "　　配上植物系{{term:internal:魔物}}，",
+      "after": "　　配上{{term:internal:植物系}}{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11201,
+      "id": "8c:2690",
+      "span": 1,
+      "before": "　　配上鸟系{{term:internal:魔物}}的话，我觉得",
+      "after": "　　配上{{term:internal:鳥系}}{{term:internal:魔物}}的话，我觉得",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11223,
+      "id": "8c:2698",
+      "span": 1,
+      "before": "　　把我们和鸟系{{term:internal:魔物}}{{term:internal:配合}}，",
+      "after": "　　把我们和{{term:internal:鳥系}}{{term:internal:魔物}}{{term:internal:配合}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11313,
+      "id": "8c:2746",
+      "span": 2,
+      "before": "　　配上恶魔系{{term:internal:魔物}}试试哦。",
+      "after": "　　配上{{term:internal:悪魔系}}{{term:internal:魔物}}试试哦。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11430,
+      "id": "8c:2790",
+      "span": 0,
+      "before": "「兽系{{term:internal:魔物}}啊，",
+      "after": "「{{term:internal:獣系}}{{term:internal:魔物}}啊，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11453,
+      "id": "8c:2798",
+      "span": 1,
+      "before": "　　带上兽系{{term:internal:魔物}}",
+      "after": "　　带上{{term:internal:獣系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11747,
+      "id": "8c:2902",
+      "span": 0,
+      "before": "「植物系的{{term:internal:魔物}}啊。",
+      "after": "「{{term:internal:植物系}}的{{term:internal:魔物}}啊。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11770,
+      "id": "8c:2910",
+      "span": 0,
+      "before": "「我们植物系{{term:internal:魔物}}，",
+      "after": "「我们{{term:internal:植物系}}{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12012,
+      "id": "8c:2998",
+      "span": 0,
+      "before": "「我们水系{{term:internal:魔物}}",
+      "after": "「我们{{term:internal:水系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12037,
+      "id": "8c:3006",
+      "span": 2,
+      "before": "　　带上水系{{term:internal:魔物}}哦。",
+      "after": "　　带上{{term:internal:水系}}{{term:internal:魔物}}哦。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12325,
+      "id": "8c:3110",
+      "span": 0,
+      "before": "「听说咱们鸟系魔物",
+      "after": "「听说咱们{{term:internal:鳥系}}魔物",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12337,
+      "id": "8c:3114",
+      "span": 1,
+      "before": "　　带上我们鸟系魔物，",
+      "after": "　　带上我们{{term:internal:鳥系}}魔物，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12622,
+      "id": "8c:3234",
+      "span": 1,
+      "before": "　　配上兽系、虫系或水系{{term:internal:魔物}}，",
+      "after": "　　配上{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12660,
+      "id": "8c:3246",
+      "span": 1,
+      "before": "　　配上兽系、虫系或水系{{term:internal:魔物}}，",
+      "after": "　　配上{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12682,
+      "id": "8c:3254",
+      "span": 0,
+      "before": "「嘿嘿，我们龙系{{term:internal:魔物}}",
+      "after": "「嘿嘿，我们{{term:internal:ドラゴン系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12773,
+      "id": "8c:3286",
+      "span": 1,
+      "before": "　　再配上水系{{term:internal:魔物}}，",
+      "after": "　　再配上{{term:internal:水系}}{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12784,
+      "id": "8c:3290",
+      "span": 2,
+      "before": "　　再配上水系{{term:internal:魔物}}汪！",
+      "after": "　　再配上{{term:internal:水系}}{{term:internal:魔物}}汪！",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12908,
+      "id": "8c:3334",
+      "span": 0,
+      "before": "「咱们兽系",
+      "after": "「咱们{{term:internal:獣系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12921,
+      "id": "8c:3338",
+      "span": 2,
+      "before": "　　这就是兽系的宿命喵。",
+      "after": "　　这就是{{term:internal:獣系}}的宿命喵。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13181,
+      "id": "8c:3426",
+      "span": 1,
+      "before": "　　鸟系{{term:internal:魔物}}啊，就是",
+      "after": "　　{{term:internal:鳥系}}{{term:internal:魔物}}啊，就是",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13215,
+      "id": "8c:3438",
+      "span": 1,
+      "before": "　　给鸟系{{term:internal:魔物}}送戒指，",
+      "after": "　　给{{term:internal:鳥系}}{{term:internal:魔物}}送戒指，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13293,
+      "id": "8c:3466",
+      "span": 1,
+      "before": "　　配上长尾巴的鸟系{{term:internal:魔物}}，",
+      "after": "　　配上长尾巴的{{term:internal:鳥系}}{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13506,
+      "id": "8c:3558",
+      "span": 0,
+      "before": "「我等僵尸系{{term:internal:魔物}}，",
+      "after": "「我等{{term:internal:ゾンビ系}}{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13529,
+      "id": "8c:3566",
+      "span": 2,
+      "before": "　　带上僵尸系{{term:internal:魔物}}吧。",
+      "after": "　　带上{{term:internal:ゾンビ系}}{{term:internal:魔物}}吧。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13608,
+      "id": "8c:3594",
+      "span": 2,
+      "before": "　　跟水系{{term:internal:魔物}}合力比较好哦。",
+      "after": "　　跟{{term:internal:水系}}{{term:internal:魔物}}合力比较好哦。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13812,
+      "id": "8c:3682",
+      "span": 2,
+      "before": "　　配上植物系{{term:internal:魔物}}就能生出来。",
+      "after": "　　配上{{term:internal:植物系}}{{term:internal:魔物}}就能生出来。",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13842,
+      "id": "8c:3694",
+      "span": 1,
+      "before": "　　再配上植物系{{term:internal:魔物}}，",
+      "after": "　　再配上{{term:internal:植物系}}{{term:internal:魔物}}，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 14120,
+      "id": "8c:3938",
+      "span": 0,
+      "before": "「咱们恶魔系魔物啊，",
+      "after": "「咱们{{term:internal:悪魔系}}魔物啊，",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 14149,
+      "id": "8c:3950",
+      "span": 1,
+      "before": "　　我们恶魔系{{term:internal:魔物}}",
+      "after": "　　我们{{term:internal:悪魔系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2434,
+      "id": "83:0773",
+      "span": 1,
+      "before": "　　给{{term:atlas:スライム}}系的{{term:internal:魔物}}卷轴的话",
+      "after": "　　给{{term:internal:スライム系}}的{{term:internal:魔物}}卷轴的话",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3046,
+      "id": "83:0990",
+      "span": 0,
+      "before": "{{term:internal:ランス}}「这样应该就能对水系{{term:internal:モンスター}}",
+      "after": "{{term:internal:ランス}}「这样应该就能对{{term:internal:水系}}{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3047,
+      "id": "83:0990",
+      "span": 1,
+      "before": "　　和植物系{{term:internal:モンスター}}下达{{term:internal:合体}}命令",
+      "after": "　　和{{term:internal:植物系}}{{term:internal:モンスター}}下达{{term:internal:合体}}命令",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 595,
+      "id": "83:0109",
+      "span": 1,
+      "before": "　　就能和虫系、兽系的{{term:internal:モンスター}}",
+      "after": "　　就能和{{term:internal:虫系}}、{{term:internal:獣系}}的{{term:internal:モンスター}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。 原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1888,
+      "id": "83:0725",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1824,
+      "id": "83:0500",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1824,
+      "id": "83:0504",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1824,
+      "id": "83:0505",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1825,
+      "id": "83:0516",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1824,
+      "id": "83:0500",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1824,
+      "id": "83:0494",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1824,
+      "id": "83:0502",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1824,
+      "id": "83:0503",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1824,
+      "id": "83:0511",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1824,
+      "id": "83:0503",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1825,
+      "id": "83:0519",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1824,
+      "id": "83:0614",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2585,
+      "id": "83:0247",
+      "span": 0,
+      "before": "{{term:internal:モンスター}}：{{term:atlas:スライム}}系",
+      "after": "{{term:internal:モンスター}}：{{term:internal:スライム系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2586,
+      "id": "83:0247",
+      "span": 1,
+      "before": "{{term:internal:モンスター}}：兽系",
+      "after": "{{term:internal:モンスター}}：{{term:internal:獣系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2587,
+      "id": "83:0247",
+      "span": 2,
+      "before": "{{term:internal:モンスター}}：鸟系",
+      "after": "{{term:internal:モンスター}}：{{term:internal:鳥系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2588,
+      "id": "83:0248",
+      "span": 0,
+      "before": "{{term:internal:モンスター}}：恶魔系",
+      "after": "{{term:internal:モンスター}}：{{term:internal:悪魔系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2589,
+      "id": "83:0248",
+      "span": 1,
+      "before": "{{term:internal:モンスター}}：{{term:atlas:ドラゴン}}系",
+      "after": "{{term:internal:モンスター}}：{{term:internal:ドラゴン系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2590,
+      "id": "83:0248",
+      "span": 2,
+      "before": "{{term:internal:モンスター}}：植物系",
+      "after": "{{term:internal:モンスター}}：{{term:internal:植物系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2591,
+      "id": "83:0249",
+      "span": 0,
+      "before": "{{term:internal:モンスター}}：虫系",
+      "after": "{{term:internal:モンスター}}：{{term:internal:虫系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2592,
+      "id": "83:0249",
+      "span": 1,
+      "before": "{{term:internal:モンスター}}：僵尸系",
+      "after": "{{term:internal:モンスター}}：{{term:internal:ゾンビ系}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1824,
+      "id": "83:0505",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1824,
+      "id": "83:0501",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1824,
+      "id": "83:0507",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1824,
+      "id": "83:0493",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1824,
+      "id": "83:0492",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1795,
+      "id": "83:0485",
+      "span": 1,
+      "before": "　　{{term:atlas:スライム}}系{{term:internal:魔物}}",
+      "after": "　　{{term:internal:スライム系}}{{term:internal:魔物}}",
+      "reason": "原文完整怪物系别名称，引用独立系别词条。"
+    }
+  ]
+}

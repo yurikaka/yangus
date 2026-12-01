@@ -1,0 +1,51 @@
+{
+  "scope": "原版 ed 怪物系别表和 7f 指代占位表的非系别项。",
+  "source_sha256": "0ebd7ec335db3f00d921487b0f75ef0c13c566a024b9f6583e3143d23a65f054",
+  "entries": [
+    {
+      "id": "7f:0000",
+      "source_spans": [
+        "なし"
+      ],
+      "translation": "无",
+      "decision": "不入库",
+      "reason": "无、某人、问号或那个均为占位或泛指，不是固定专名。"
+    },
+    {
+      "id": "7f:0001",
+      "source_spans": [
+        "何者か"
+      ],
+      "translation": "某人",
+      "decision": "不入库",
+      "reason": "无、某人、问号或那个均为占位或泛指，不是固定专名。"
+    },
+    {
+      "id": "7f:0004",
+      "source_spans": [
+        "アレ"
+      ],
+      "translation": "那个",
+      "decision": "不入库",
+      "reason": "无、某人、问号或那个均为占位或泛指，不是固定专名。"
+    },
+    {
+      "id": "ed:0010",
+      "source_spans": [
+        "？？？"
+      ],
+      "translation": "？？？",
+      "decision": "不入库",
+      "reason": "无、某人、问号或那个均为占位或泛指，不是固定专名。"
+    },
+    {
+      "id": "ed:0011",
+      "source_spans": [
+        "例外"
+      ],
+      "translation": "例外",
+      "decision": "不入库",
+      "reason": "“例外”是系别表的兜底标签，不是具体怪物系别。"
+    }
+  ]
+}

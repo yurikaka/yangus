@@ -1,9 +1,9 @@
 {
-  "method": "仅在内存中把词库毒改为毒素，展开已登记原始字节编辑并重建原版消息表；逐条比较全部记录。",
+  "method": "仅在内存中修改毒、虫系和水系标签，展开原始字节编辑并重建原版消息表；逐条比较全部记录。",
   "limitations": "验证编码、索引和其他记录未变化；不证明任意新字在模拟器中显示正确或任意译名适合界面。",
   "source_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "a821166d0d1bdf46bf5ff8724c34f69789befa85a750d95016cced73291f0290",
-  "glossary_sha256": "becc39ec228010e4aac8ea32fbd1302ee03cc314f8d037923c1377b947021070",
+  "structured_input_sha256": "a0fd1f853d9d179fbd8ce4c0201634558c70ec66bc4e16d1f2221891c21ee51d",
+  "glossary_sha256": "c41cf3a60b0ad0c908819774ffe8973b4fa4a33da58321bce5d6ff19340f099b",
   "records_compared": 3461,
   "identity_table_byte_equal": true,
   "changed_records": [
@@ -11,6 +11,16 @@
       "id": "e9:0015",
       "before_hex": "e6af920a",
       "after_hex": "e6af92e7b4a00a"
+    },
+    {
+      "id": "ed:0005",
+      "before_hex": "e899ab0a",
+      "after_hex": "e899abe6978f0a"
+    },
+    {
+      "id": "ed:0008",
+      "before_hex": "e6b0b40a",
+      "after_hex": "e6b0b4e6978f0a"
     }
   ]
 }

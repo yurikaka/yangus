@@ -400,6 +400,16 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_monster_family_labels_are_independent_of_monster_names(self):
+  registry=term_tokens.load_registry();registry['atlas']['スライム']=['新怪物名']
+  self.assertEqual(term_tokens.expand('{{term:internal:スライム系}}',registry),'史莱姆系')
+  registry['internal']['怪物系别:スライム']=['新系别']
+  self.assertEqual(term_tokens.expand('{{term:internal:スライム系}}',registry),'新系别系')
+  report=json.loads((ROOT/'reports/怪物系别名称术语绑定.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(report['identity_raw_additions']),2)
+  registry['internal']['怪物系别:虫']=['虫族']
+  item=next(e for e in report['identity_raw_additions'] if e['id']=='ed:0005')
+  self.assertEqual(term_tokens.expand(item['translation'],registry),'虫族')
  def test_unidentified_names_are_independent_and_update_from_glossary(self):
   registry=term_tokens.load_registry();report=json.loads((ROOT/'reports/未鉴定名称表完整术语绑定.json').read_text(encoding='utf-8'))
   self.assertEqual(len(report['changes']),400);self.assertEqual(len(report['skipped']),1)
@@ -485,11 +495,11 @@ class TermTokenTests(unittest.TestCase):
    registry['internal'][key]=previous
  def test_equivalence_only_allows_the_declared_identity_raw_edit(self):
   path='translation/part21_full_draft.json'
-  extra=verify_term_conversion_equivalence.IDENTITY_RAW_ADDITIONS[path][0]
-  self.assertTrue(verify_term_conversion_equivalence.equivalent_entries(path,[],[extra]))
-  self.assertFalse(verify_term_conversion_equivalence.equivalent_entries(path,[],[{**extra,'translation':'新毒'}]))
-  self.assertFalse(verify_term_conversion_equivalence.equivalent_entries(path,[],[extra,extra]))
-  self.assertFalse(verify_term_conversion_equivalence.equivalent_entries(path,[{'id':'e9:0015'}],[{'id':'e9:0015'},extra]))
+  extras=verify_term_conversion_equivalence.IDENTITY_RAW_ADDITIONS[path];extra=extras[0]
+  self.assertTrue(verify_term_conversion_equivalence.equivalent_entries(path,[],extras))
+  self.assertFalse(verify_term_conversion_equivalence.equivalent_entries(path,[],[{**extra,'translation':'新毒'},*extras[1:]]))
+  self.assertFalse(verify_term_conversion_equivalence.equivalent_entries(path,[],[*extras,extra]))
+  self.assertFalse(verify_term_conversion_equivalence.equivalent_entries(path,[{'id':'e9:0015'}],[{'id':'e9:0015'},*extras]))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

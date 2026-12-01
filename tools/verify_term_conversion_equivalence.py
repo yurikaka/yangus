@@ -11,6 +11,8 @@ BASELINE='218ae41140f4c47993712bbe8569814aecc6debd'
 IDENTITY_RAW_ADDITIONS={
  'translation/part21_full_draft.json': [
   {'id':'e9:0015','offset':0,'source_hex':'e6af92','translation':'毒'},
+  {'id':'ed:0005','offset':0,'source_hex':'e899ab','translation':'虫'},
+  {'id':'ed:0008','offset':0,'source_hex':'e6b0b4','translation':'水'},
  ],
 }
 def sha(data):return hashlib.sha256(data).hexdigest()
