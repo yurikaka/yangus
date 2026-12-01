@@ -6,8 +6,15 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_glossary_scope,audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_mechanics_cleanup(registry):
+def registry_before_tension_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/普通斗志状态及描述称号退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ return old
+
+def registry_before_mechanics_cleanup(registry):
+ old=registry_before_tension_cleanup(registry)
  report=json.loads((ROOT/'reports/普通机制状态及身份退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -325,11 +332,9 @@ class TermTokenTests(unittest.TestCase):
    hits=[e['translation'] for e in rows if '{{term:internal:ガンガンいこうぜ}}' in e.get('translation','')]
    self.assertTrue(hits)
    self.assertTrue(all('新战术' in term_tokens.expand(t,registry) for t in hits))
- def test_tension_tutorial_follows_tension_variant(self):
-  registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
-  self.assertEqual(term_tokens.expand(marker,registry),'蓄力')
-  registry['internal']['テンション'][1]='积蓄斗志'
-  self.assertEqual(term_tokens.expand(marker,registry),'积蓄斗志')
+ def test_tension_is_literal(self):
+  registry=term_tokens.load_registry()
+  self.assertNotIn('テンション',registry['internal'])
  def test_mysterious_pitcher_is_independent_from_tree_pitcher(self):
   registry=term_tokens.load_registry();marker='{{term:internal:不思議の水差し}}'
   self.assertEqual(term_tokens.expand(marker,registry),'不可思议的水壶')
@@ -571,19 +576,9 @@ class TermTokenTests(unittest.TestCase):
    row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
    if any('{{term:internal:'+key+'}}' in row['translation'] for key in keys):
     self.assertIn('独立新名称',term_tokens.expand(row['translation'],registry))
- def test_tension_state_variants_follow_base_and_can_be_overridden(self):
+ def test_tension_states_are_literal(self):
   registry=term_tokens.load_registry()
-  registry['internal']['テンション']=['新斗志']
-  self.assertEqual(term_tokens.expand('{{term:internal:ハイテンション|0}}',registry),'高新斗志')
-  self.assertEqual(term_tokens.expand('{{term:internal:スーパーハイテンション|1}}',registry),'超级新斗志高昂')
-  registry['internal']['ハイテンション']=['状态甲','状态乙']
-  registry['internal']['スーパーハイテンション']=['状态丙','状态丁']
-  changes=json.loads((ROOT/'reports/斗志状态完整术语绑定.json').read_text(encoding='utf-8'))['changes']
-  self.assertEqual(len(changes),4)
-  for change in changes:
-   row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
-   marker=next(m for m in term_tokens.MARKER.finditer(row['translation']) if m.group(2) in ('ハイテンション','スーパーハイテンション'))
-   self.assertIn(registry['internal'][marker.group(2)][int(marker.group(3))],term_tokens.expand(row['translation'],registry))
+  self.assertTrue({'ハイテンション','スーパーハイテンション'}.isdisjoint(registry['internal']))
  def test_common_states_removed_without_changing_output_or_names(self):
   registry=term_tokens.load_registry();prior=registry_before_system_cleanup(registry)
   generic=json.loads((ROOT/'reports/通用类别菜单及匿名标签退出术语管理.json').read_text(encoding='utf-8'))
@@ -700,6 +695,15 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['atlas']['ゲルダ']=['新歌尔达']
   self.assertEqual(term_tokens.expand('{{term:internal:ゲルダのピアス}}',registry),'新歌尔达的耳环')
+ def test_tension_descriptions_removed_and_dungeon_name_kept(self):
+  registry=term_tokens.load_registry();old=registry_before_tension_cleanup(registry)
+  report=json.loads((ROOT/'reports/普通斗志状态及描述称号退出术语管理.json').read_text(encoding='utf-8'))
+  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']+report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  entries=[e['after'] for e in report['changes'] if '{{term:internal:不思議のダンジョン}}' in e['after']]
+  self.assertTrue(entries);registry['internal']['不思議のダンジョン']=['新迷宫名']
+  self.assertTrue(all('新迷宫名' in term_tokens.expand(t,registry) for t in entries))
  def test_generic_mechanics_removed_without_changing_output(self):
   registry=term_tokens.load_registry();old=registry_before_mechanics_cleanup(registry)
   report=json.loads((ROOT/'reports/普通机制状态及身份退出术语管理.json').read_text(encoding='utf-8'))

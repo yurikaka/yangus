@@ -1,0 +1,453 @@
+{
+  "reason": "排除普通斗志状态和描述性称号，保留被称号引用的本作迷宫名称，维持已有译文。",
+  "reasons": {
+    "不思議のダンジョンマスター": "对托尔内科的描述性称号；保留其中已有的本作迷宫名称引用。",
+    "テンション": "斗志或蓄力是一般战斗数值和动作描述。",
+    "ハイテンション": "高斗志为普通战斗状态描述。",
+    "スーパーハイテンション": "超高斗志为普通战斗状态描述。"
+  },
+  "removed_entries": [
+    {
+      "source": "不思議のダンジョンマスター",
+      "translations": [
+        "{{term:internal:不思議のダンジョン}}大师"
+      ],
+      "category": "其他",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。托尔内科的称号。中文为项目内部现用译法，不宣称官方。",
+      "disallowed_variants": [
+        "不可思议迷宫大师",
+        "不思议迷宫大师"
+      ]
+    },
+    {
+      "source": "テンション",
+      "translations": [
+        "斗志",
+        "蓄力"
+      ],
+      "category": "战斗系统",
+      "status": "项目暂定",
+      "basis": "4787 的斗志菜单标签及四阶段说明、4767 战斗反馈和教程",
+      "notes": "状态、数值和明确的战斗技巧用斗志；ためる可译积蓄斗志，描述动作时可按语境说蓄力。闲聊中只表示来劲或兴奋时，随角色口吻处理。旧表有日文无中文。 82:0023–0032 明确先提升斗志并在攻击后恢复，攻击台词的“蓄力”作为语境变体。"
+    },
+    {
+      "source": "ハイテンション",
+      "translations": [
+        "高{{term:internal:テンション|0}}",
+        "{{term:internal:テンション|0}}高昂"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "战斗反馈 81:0362/0363、82:0029 与能力说明 ef:0026",
+      "notes": "保留当前不同句式，递归引用テンション；修改完整状态词条时按语法变体分别调整。"
+    },
+    {
+      "source": "スーパーハイテンション",
+      "translations": [
+        "超高{{term:internal:テンション|0}}",
+        "超级{{term:internal:テンション|0}}高昂"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "战斗反馈 81:0362/0363、82:0029 与能力说明 ef:0026",
+      "notes": "保留当前不同句式，递归引用テンション；修改完整状态词条时按语法变体分别调整。"
+    }
+  ],
+  "glossary_changes": [],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1061,
+      "id": "67:0014",
+      "before": "积蓄{{term:internal:テンション|0}}时",
+      "after": "积蓄斗志时"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3439,
+      "id": "e9:0007",
+      "before": "{{term:internal:テンション|0}}",
+      "after": "斗志"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3538,
+      "id": "ea:0008",
+      "before": "{{term:internal:テンション|0}}",
+      "after": "斗志"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3625,
+      "id": "eb:0008",
+      "before": "使{{term:internal:テンション|0}}提升１个阶段。",
+      "after": "使斗志提升１个阶段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3626,
+      "id": "eb:0008",
+      "before": "{{term:internal:テンション|0}}提升后攻击力会上升，",
+      "after": "斗志提升后攻击力会上升，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3628,
+      "id": "eb:0008",
+      "before": "{{term:internal:テンション|0}}共有４个阶段，第４阶段",
+      "after": "斗志共有４个阶段，第４阶段"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3630,
+      "id": "eb:0008",
+      "before": "{{term:internal:テンション|0}}提升时如果移动，",
+      "after": "斗志提升时如果移动，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3631,
+      "id": "eb:0008",
+      "before": "提升的{{term:internal:テンション|0}}就会复原。",
+      "after": "提升的斗志就会复原。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4177,
+      "id": "ef:0025",
+      "before": "提升{{term:internal:テンション|0}}。",
+      "after": "提升斗志。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4181,
+      "id": "ef:0026",
+      "before": "进入{{term:internal:スーパーハイテンション|1}}状态",
+      "after": "进入超级斗志高昂状态"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4347,
+      "id": "ef:0080",
+      "before": "{{term:internal:テンション|0}}提升。",
+      "after": "斗志提升。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4351,
+      "id": "ef:0081",
+      "before": "{{term:internal:テンション|0}}下降。",
+      "after": "斗志下降。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 719,
+      "id": "81:0360",
+      "before": "的{{term:internal:テンション|0}}提升至",
+      "after": "的斗志提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 721,
+      "id": "81:0361",
+      "before": "的{{term:internal:テンション|0}}提升至",
+      "after": "的斗志提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 723,
+      "id": "81:0362",
+      "before": "的{{term:internal:テンション|0}}提升至",
+      "after": "的斗志提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 725,
+      "id": "81:0362",
+      "before": "进入{{term:internal:ハイテンション|0}}状态了！",
+      "after": "进入高斗志状态了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 727,
+      "id": "81:0363",
+      "before": "的{{term:internal:テンション|0}}提升至",
+      "after": "的斗志提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 729,
+      "id": "81:0363",
+      "before": "进入{{term:internal:スーパーハイテンション|0}}状态了！",
+      "after": "进入超高斗志状态了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 732,
+      "id": "81:0364",
+      "before": "{{term:internal:テンション|0}}没能提上去！",
+      "after": "斗志没能提上去！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 733,
+      "id": "81:0365",
+      "before": "的{{term:internal:テンション|0}}",
+      "after": "的斗志"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 770,
+      "id": "81:0381",
+      "before": "的{{term:internal:テンション|0}}",
+      "after": "的斗志"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1044,
+      "id": "81:0487",
+      "before": "　　可以积蓄{{term:internal:テンション|0}}！",
+      "after": "　　可以积蓄斗志！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1079,
+      "id": "81:0498",
+      "before": "{{term:internal:テンション|0}}提得越高，",
+      "after": "斗志提得越高，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1083,
+      "id": "81:0499",
+      "before": "{{term:internal:テンション|0}}降得越低，",
+      "after": "斗志降得越低，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1173,
+      "id": "81:0534",
+      "before": "{{term:internal:テンション|0}}",
+      "after": "斗志"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1635,
+      "id": "82:0022",
+      "before": "{{term:internal:トルネコ}}「接下来就该积蓄{{term:internal:テンション|0}}了！",
+      "after": "{{term:internal:トルネコ}}「接下来就该积蓄斗志了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1639,
+      "id": "82:0024",
+      "before": "{{term:internal:トルネコ}}的{{term:internal:テンション|0}}提升至",
+      "after": "{{term:internal:トルネコ}}的斗志提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1643,
+      "id": "82:0026",
+      "before": "{{term:internal:トルネコ}}的{{term:internal:テンション|0}}提升至",
+      "after": "{{term:internal:トルネコ}}的斗志提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1647,
+      "id": "82:0028",
+      "before": "{{term:internal:トルネコ}}的{{term:internal:テンション|0}}提升至",
+      "after": "{{term:internal:トルネコ}}的斗志提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1650,
+      "id": "82:0029",
+      "before": "进入了{{term:internal:ハイテンション|1}}状态！",
+      "after": "进入了斗志高昂状态！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1651,
+      "id": "82:0030",
+      "before": "{{term:internal:トルネコ}}「尝尝我{{term:internal:テンション|1}}后的一击，",
+      "after": "{{term:internal:トルネコ}}「尝尝我蓄力后的一击，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1656,
+      "id": "82:0032",
+      "before": "{{term:internal:トルネコ}}的{{term:internal:テンション|0}}",
+      "after": "{{term:internal:トルネコ}}的斗志"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1775,
+      "id": "82:0084",
+      "before": "{{term:internal:トルネコ}}「要积蓄{{term:internal:テンション|0}}。",
+      "after": "{{term:internal:トルネコ}}「要积蓄斗志。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1995,
+      "id": "82:0175",
+      "before": "{{term:internal:不思議のダンジョンマスター}}啊。",
+      "after": "{{term:internal:不思議のダンジョン}}大师啊。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2604,
+      "id": "82:0433",
+      "before": "提升{{term:internal:テンション|0}}",
+      "after": "提升斗志"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2609,
+      "id": "82:0434",
+      "before": "{{term:internal:テンション|0}}就能提升",
+      "after": "斗志就能提升"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2611,
+      "id": "82:0435",
+      "before": "{{term:internal:トルネコ}}「提升{{term:internal:テンション|0}}后，",
+      "after": "{{term:internal:トルネコ}}「提升斗志后，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2614,
+      "id": "82:0436",
+      "before": "{{term:internal:トルネコ}}「这里就把{{term:internal:テンション|0}}提升2段",
+      "after": "{{term:internal:トルネコ}}「这里就把斗志提升2段"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2625,
+      "id": "82:0440",
+      "before": "就能让{{term:internal:テンション|0}}",
+      "after": "就能让斗志"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2629,
+      "id": "82:0441",
+      "before": "使用{{term:internal:テンション|0}}会让肚子饿，",
+      "after": "使用斗志会让肚子饿，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4524,
+      "id": "8c:0172",
+      "before": "「等我提起{{term:internal:テンション|0}}，",
+      "after": "「等我提起斗志，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5249,
+      "id": "8c:0466",
+      "before": "　　积蓄{{term:internal:テンション|0}}哦，大哥！",
+      "after": "　　积蓄斗志哦，大哥！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5259,
+      "id": "8c:0470",
+      "before": "「积蓄{{term:internal:テンション|0}}，",
+      "after": "「积蓄斗志，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5283,
+      "id": "8c:0478",
+      "before": "　　拉开距离，积蓄{{term:internal:テンション|0}}，",
+      "after": "　　拉开距离，积蓄斗志，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9517,
+      "id": "8c:2009",
+      "before": "　　就在于{{term:internal:テンション|0}}！",
+      "after": "　　就在于斗志！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9518,
+      "id": "8c:2009",
+      "before": "　　使劲把{{term:internal:テンション|0}}提起来！",
+      "after": "　　使劲把斗志提起来！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1202,
+      "id": "83:0287",
+      "before": "　　{{term:internal:不思議のダンジョンマスター}}呢。",
+      "after": "　　{{term:internal:不思議のダンジョン}}大师呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1295,
+      "id": "83:0327",
+      "before": "　　还有{{term:internal:テンション|0}}。",
+      "after": "　　还有斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1400,
+      "id": "83:0369",
+      "before": "　　还有{{term:internal:テンション|0}}。",
+      "after": "　　还有斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1480,
+      "id": "83:0401",
+      "before": "　　还有{{term:internal:テンション|0}}。",
+      "after": "　　还有斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1517,
+      "id": "83:0414",
+      "before": "　　还有{{term:internal:テンション|0}}。",
+      "after": "　　还有斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1559,
+      "id": "83:0430",
+      "before": "　　还有{{term:internal:テンション|0}}。",
+      "after": "　　还有斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1583,
+      "id": "83:0439",
+      "before": "　　还有{{term:internal:テンション|0}}。",
+      "after": "　　还有斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4610,
+      "id": "83:1554",
+      "before": "　　{{term:internal:不思議のダンジョンマスター}}也不为过。",
+      "after": "　　{{term:internal:不思議のダンジョン}}大师也不为过。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1422,
+      "id": "83:0359",
+      "before": "　　{{term:internal:不思議のダンジョンマスター}}！",
+      "after": "　　{{term:internal:不思議のダンジョン}}大师！"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_06.json",
+      "entry": 5,
+      "id": null,
+      "before": "{{term:internal:不思議のダンジョンマスター}}\t该{{term:internal:トルネコ}}出场了",
+      "after": "{{term:internal:不思議のダンジョン}}大师\t该{{term:internal:トルネコ}}出场了"
+    }
+  ]
+}
