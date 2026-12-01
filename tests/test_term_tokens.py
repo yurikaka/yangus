@@ -3,10 +3,18 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
+import verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
+ def test_compound_review_detects_new_and_changed_candidates(self):
+  internal={'entries':[{'source':'甲乙','translations':['甲乙']}]}; candidate={'source':'甲乙','variant':0,'after':'{{term:internal:甲}}乙'}
+  review={'entries':[{'source':'甲乙','variant':0,'current':'甲乙','proposed':candidate['after'],'decision':'不绑定','reason':'不同名称'}]}
+  with patch.object(verify_compound_name_reviews.bind_compound_glossary_terms,'bind',return_value=(internal,[candidate])):
+   self.assertFalse(any(verify_compound_name_reviews.verify(internal,{},review).values()))
+   self.assertEqual(verify_compound_name_reviews.verify(internal,{}, {'entries':[]})['unreviewed'],[('甲乙',0)])
+   internal['entries'][0]['translations'][0]='新甲乙'
+   self.assertEqual(verify_compound_name_reviews.verify(internal,{},review)['stale'],[('甲乙',0)])
  def test_name_table_review_detects_changed_or_unreviewed_record(self):
   record={'id':'ec:0001','status':'字面待审','translation':'旧'}
   review={'entries':[{'id':'ec:0001','snapshot':dict(record)}]}

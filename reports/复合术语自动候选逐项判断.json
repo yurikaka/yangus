@@ -1,0 +1,199 @@
+{
+  "method": "对自动生成的复合词候选，逐条对照原日文及词条身份；仅文字包含不能证明术语依赖。",
+  "glossary_sha256": "7e313b90be1ddc152afad4718488509bcc3342fbc0f3bfb3d3ba6112971cc2ca",
+  "scope": "排除已有递归引用的候选；本轮24项均暂不建立依赖，后续若有官方命名或语境证据可重新判断。",
+  "entries": [
+    {
+      "source": "メラリザード",
+      "variant": 0,
+      "current": "美拉蜥蜴",
+      "proposed": "{{term:internal:メラ}}蜥蜴",
+      "decision": "暂不建立递归依赖",
+      "reason": "怪物名称包含咒文メラ的字面形式，但尚无证据要求独立怪物名随咒文官方译名变更；保持独立。"
+    },
+    {
+      "source": "マンドラゴラ",
+      "variant": 0,
+      "current": "曼德拉草",
+      "proposed": "{{term:atlas:マンドラ}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "与图鉴マンドラ是不同日文怪物名；中文同形不足以证明它们是同一实体，词库已有独立维护说明。"
+    },
+    {
+      "source": "ちからをためる",
+      "variant": 0,
+      "current": "蓄力",
+      "proposed": "{{term:internal:ためる}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "两者是独立能力名称，当前恰好同译蓄力；不能由同形推断必然联动。"
+    },
+    {
+      "source": "マヒャド",
+      "variant": 0,
+      "current": "玛夏德",
+      "proposed": "玛{{term:internal:ヒャド}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同咒文的独立名称存在日文和中文音节重合，但官方译名可各自确定，不将短咒文作为机械子串。"
+    },
+    {
+      "source": "メラミ",
+      "variant": 0,
+      "current": "美拉米",
+      "proposed": "{{term:internal:メラ}}米",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同咒文的独立名称存在日文和中文音节重合，但官方译名可各自确定，不将短咒文作为机械子串。"
+    },
+    {
+      "source": "メラゾーマ",
+      "variant": 0,
+      "current": "美拉佐玛",
+      "proposed": "{{term:internal:メラ}}佐玛",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同咒文的独立名称存在日文和中文音节重合，但官方译名可各自确定，不将短咒文作为机械子串。"
+    },
+    {
+      "source": "イオラ",
+      "variant": 0,
+      "current": "伊欧拉",
+      "proposed": "{{term:internal:イオ}}拉",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同咒文的独立名称存在日文和中文音节重合，但官方译名可各自确定，不将短咒文作为机械子串。"
+    },
+    {
+      "source": "イオナズン",
+      "variant": 0,
+      "current": "伊欧纳珍",
+      "proposed": "{{term:internal:イオ}}纳珍",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同咒文的独立名称存在日文和中文音节重合，但官方译名可各自确定，不将短咒文作为机械子串。"
+    },
+    {
+      "source": "ベホイミ",
+      "variant": 0,
+      "current": "贝霍伊米",
+      "proposed": "贝{{term:internal:ホイミ}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同咒文的独立名称存在日文和中文音节重合，但官方译名可各自确定，不将短咒文作为机械子串。"
+    },
+    {
+      "source": "ベホマラー",
+      "variant": 0,
+      "current": "贝霍玛拉",
+      "proposed": "{{term:internal:ベホマ}}拉",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同咒文的独立名称存在日文和中文音节重合，但官方译名可各自确定，不将短咒文作为机械子串。"
+    },
+    {
+      "source": "ベホマズン",
+      "variant": 0,
+      "current": "贝霍玛曾",
+      "proposed": "{{term:internal:ベホマ}}曾",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同咒文的独立名称存在日文和中文音节重合，但官方译名可各自确定，不将短咒文作为机械子串。"
+    },
+    {
+      "source": "バシルーラ",
+      "variant": 0,
+      "current": "巴希鲁拉",
+      "proposed": "巴希{{term:internal:ルーラ}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同咒文的独立名称存在日文和中文音节重合，但官方译名可各自确定，不将短咒文作为机械子串。"
+    },
+    {
+      "source": "こおりでぶんれつ",
+      "variant": 0,
+      "current": "受冰分裂",
+      "proposed": "受冰{{term:internal:ぶんれつ}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同触发条件的分裂能力各有完整名称；当前缺少应随另一技能名联动的证据。"
+    },
+    {
+      "source": "ほのおでぶんれつ",
+      "variant": 0,
+      "current": "受火分裂",
+      "proposed": "受火{{term:internal:ぶんれつ}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同触发条件的分裂能力各有完整名称；当前缺少应随另一技能名联动的证据。"
+    },
+    {
+      "source": "どくでぶんれつ",
+      "variant": 0,
+      "current": "受毒分裂",
+      "proposed": "受毒{{term:internal:ぶんれつ}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "不同触发条件的分裂能力各有完整名称；当前缺少应随另一技能名联动的证据。"
+    },
+    {
+      "source": "きみどりの草",
+      "variant": 0,
+      "current": "黄绿色的草",
+      "proposed": "黄{{term:internal:みどりの草}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+    },
+    {
+      "source": "うすむらさきの草",
+      "variant": 0,
+      "current": "淡紫色的草",
+      "proposed": "淡{{term:internal:むらさきの草}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+    },
+    {
+      "source": "こげちゃ色の草",
+      "variant": 0,
+      "current": "焦茶色的草",
+      "proposed": "焦{{term:internal:ちゃ色の草}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+    },
+    {
+      "source": "うすみどりの草",
+      "variant": 0,
+      "current": "淡绿色的草",
+      "proposed": "淡{{term:internal:みどりの草}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+    },
+    {
+      "source": "まっちゃ色の草",
+      "variant": 0,
+      "current": "抹茶色的草",
+      "proposed": "抹{{term:internal:ちゃ色の草}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+    },
+    {
+      "source": "シラカバの杖",
+      "variant": 0,
+      "current": "白桦木之杖",
+      "proposed": "白{{term:internal:カバの杖}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "白桦及白橡是木材名称，不是通过给另一法杖加颜色修饰构成的同一道具。"
+    },
+    {
+      "source": "ホワイトオークの杖",
+      "variant": 0,
+      "current": "白橡木之杖",
+      "proposed": "白{{term:internal:オークの杖}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "白桦及白橡是木材名称，不是通过给另一法杖加颜色修饰构成的同一道具。"
+    },
+    {
+      "source": "怪物系别:スライム",
+      "variant": 0,
+      "current": "史莱姆",
+      "proposed": "{{term:atlas:スライム}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "类别称谓与同名具体怪物处于不同语义层级，可以分别有官方译名；不能仅凭当前中文同形建立必然依赖。"
+    },
+    {
+      "source": "怪物系别:ドラゴン",
+      "variant": 0,
+      "current": "龙",
+      "proposed": "{{term:atlas:ドラゴン}}",
+      "decision": "暂不建立递归依赖",
+      "reason": "类别称谓与同名具体怪物处于不同语义层级，可以分别有官方译名；不能仅凭当前中文同形建立必然依赖。"
+    }
+  ]
+}
