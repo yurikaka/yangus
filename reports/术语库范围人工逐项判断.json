@@ -200,6 +200,770 @@
         "source": "トルネコ「君には　私の息子のポポロと　　同じチカラを　感じるんだ。　　そう　魔物と心を通わせるチカラだ。",
         "tagged": "{{term:internal:トルネコ}}「我在你身上感觉到了　　和我儿子{{term:internal:ポポロ}}一样的力量。　　对，就是与魔物心灵相通的力量。"
       }
+    },
+    {
+      "domain": "internal",
+      "source": "ポッタルランドの屋外",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:ポッタルランド}}·屋外"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "10",
+        "source": "ポッタルランドの屋外",
+        "translation": "波塔鲁之地·屋外"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "牧舎の居間",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:牧舎}}·客厅"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "12",
+        "source": "牧舎の居間",
+        "translation": "牧舍·客厅"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "牧舎の配合所",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:牧舎}}·{{term:internal:配合所}}"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "13",
+        "source": "牧舎の配合所",
+        "translation": "牧舍·配合所"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ヤンガスたちのいえ",
+      "category": "地名",
+      "translations": [
+        "{{term:atlas:ヤンガス}}一行人的家"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "14",
+        "source": "ヤンガスたちのいえ",
+        "translation": "杨格斯一行人的家"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ポタの大樹の地下牢",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:ポタの大樹}}·{{term:internal:地下牢|0}}"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "17",
+        "source": "ポタの大樹の地下牢",
+        "translation": "波塔大树·地下牢"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ポタの大樹の村長の家",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:ポタの大樹}}·村长的家"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "21",
+        "source": "ポタの大樹の村長の家",
+        "translation": "波塔大树·村长的家"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "牧舎の安眠所の2階",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:牧舎}}{{term:internal:安眠所}}·2层"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "22",
+        "source": "牧舎の安眠所の2階",
+        "translation": "牧舍安眠所·2层"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "牧舎の安眠所の1階",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:牧舎}}{{term:internal:安眠所}}·1层"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "23",
+        "source": "牧舎の安眠所の1階",
+        "translation": "牧舍安眠所·1层"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ポタの大樹の兵士宿舎",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:ポタの大樹}}·士兵宿舍"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "25",
+        "source": "ポタの大樹の兵士宿舎",
+        "translation": "波塔大树·士兵宿舍"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "カンダタ遺跡 昼の間",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "40",
+        "source": "カンダタ遺跡 昼の間",
+        "translation": "犍陀多遗迹·白昼"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "カンダタ遺跡 夜の間",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "42",
+        "source": "カンダタ遺跡 夜の間",
+        "translation": "犍陀多遗迹·黑夜"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ちょっと不思議の森",
+      "category": "地名",
+      "translations": [
+        "有点小不可思议的森林"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "51",
+        "source": "ちょっと不思議の森",
+        "translation": "有点小不可思议的森林"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "おそろしの大下水道",
+      "category": "地名",
+      "translations": [
+        "恐怖大下水道"
+      ],
+      "decision": "保留",
+      "reason": "本作地名图标记录中的原文与词条相同；用户明确要求保留本作地名。",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "68",
+        "source": "おそろしの大下水道",
+        "translation": "恐怖大下水道"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "たびの扉",
+      "category": "设施",
+      "translations": [
+        "旅之门"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f2:0030",
+        "entries": [
+          30
+        ],
+        "source": "たびの扉",
+        "tagged": "{{term:internal:たびの扉}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ぼくしゃ",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:牧舎}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f2:0044",
+        "entries": [
+          44
+        ],
+        "source": "ぼくしゃめいぼ",
+        "tagged": "{{term:internal:ぼくしゃ}}名册"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "あんみんじょ",
+      "category": "设施",
+      "translations": [
+        "{{term:internal:安眠所}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f2:0067",
+        "entries": [
+          66
+        ],
+        "source": "あんみんじょ",
+        "tagged": "{{term:internal:あんみんじょ}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "カンダタ遺跡",
+      "category": "迷宫",
+      "translations": [
+        "{{term:atlas:カンダタ}}遗迹"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f3:0005",
+        "entries": [
+          414
+        ],
+        "source": "カンダタ遺跡",
+        "tagged": "{{term:internal:カンダタ遺跡}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "魔道の宝物庫",
+      "category": "迷宫",
+      "translations": [
+        "魔导宝物库"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f3:0010",
+        "entries": [
+          419
+        ],
+        "source": "盗賊王の迷宮（魔道の宝物庫）",
+        "tagged": "{{term:internal:盗賊王の迷宮}}（{{term:internal:魔道の宝物庫}}）"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "もっと不思議のダンジョン",
+      "category": "迷宫名称",
+      "translations": [
+        "更加{{term:internal:不思議のダンジョン}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f3:0011",
+        "entries": [
+          420
+        ],
+        "source": "もっと不思議のダンジョン",
+        "tagged": "{{term:internal:もっと不思議のダンジョン}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ポッタルランド",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:ポッタル}}之地"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "71:0000",
+        "entries": [
+          1481,
+          1482,
+          1483,
+          1484,
+          1485
+        ],
+        "source": "この世界のお金。ポッタルランドでも使えるぞ。投げ当てると金額の分ののダメージを与えることができるぞ。",
+        "tagged": "这个世界的钱。在{{term:internal:ポッタルランド}}也能用。投中后造成金额的分之的伤害。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "旅のトビラ",
+      "category": "设施",
+      "translations": [
+        "旅之门"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "79:0005",
+        "entries": [
+          1593,
+          1594,
+          1595,
+          1596,
+          1597,
+          1598,
+          1599,
+          1600
+        ],
+        "source": "いちど行ったことのあるダンジョンのつながりや現在自分がどのダンジョンにいるかを確認することができる。また　いちど分岐階段のある部屋に入ると分岐階段の位置が記録され　確認することができる。さらに　いちど行ったことのあるダンジョンにジャンプできる「旅のトビラ」を使えるようになる。",
+        "tagged": "可以查看去过的迷宫之间如何相连，也能确认自己目前在哪座迷宫。此外，进入过分支楼梯所在的房间后，分支楼梯的位置会被记录下来，可供查看。还可以使用「{{term:internal:旅のトビラ}}」，直接前往曾经进入过的迷宫。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "保険屋",
+      "category": "设施",
+      "translations": [
+        "保险店"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "ec:0034",
+        "entries": [
+          3932
+        ],
+        "source": "屋外・保険屋",
+        "tagged": "屋外·{{term:internal:保険屋}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "カンダタ遺跡・昼の間",
+      "category": "迷宫",
+      "translations": [
+        "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "8f:0004",
+        "entries": [
+          2294
+        ],
+        "source": "カンダタ遺跡・昼の間",
+        "tagged": "{{term:internal:カンダタ遺跡・昼の間}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "カンダタ遺跡・夜の間",
+      "category": "迷宫",
+      "translations": [
+        "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "8f:0006",
+        "entries": [
+          2296
+        ],
+        "source": "カンダタ遺跡・夜の間",
+        "tagged": "{{term:internal:カンダタ遺跡・夜の間}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "おそろしの大水道",
+      "category": "迷宫",
+      "translations": [
+        "恐怖大水道",
+        "恐怖的大水道"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "8f:0030",
+        "entries": [
+          2320
+        ],
+        "source": "おそろしの大水道",
+        "tagged": "{{term:internal:おそろしの大水道|0}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "地下牢",
+      "category": "地点",
+      "translations": [
+        "地下牢",
+        "地牢"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "ec:0021",
+        "entries": [
+          3919
+        ],
+        "source": "地下牢・脱出前",
+        "tagged": "{{term:internal:地下牢|1}}·逃脱前"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "安眠所",
+      "category": "地点",
+      "translations": [
+        "安眠所"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "ec:0026",
+        "entries": [
+          3924
+        ],
+        "source": "安眠所２Ｆ",
+        "tagged": "{{term:internal:安眠所}}２Ｆ"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "トルネコ店",
+      "category": "设施",
+      "translations": [
+        "{{term:internal:トルネコ}}店"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "ec:0033",
+        "entries": [
+          3931
+        ],
+        "source": "屋外・トルネコ店",
+        "tagged": "屋外·{{term:internal:トルネコ店}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "夜の間",
+      "category": "地点简称",
+      "translations": [
+        "黑夜"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4742.json",
+        "id": "83:0822",
+        "entries": [
+          2565,
+          2566,
+          2567,
+          2568,
+          2569
+        ],
+        "source": "＊「ところで　カンダタ遺跡の　おくにあるという　　鉄格子で閉ざされた　階段ですが　　おそらく　それが『夜の間』への入口ですポ。",
+        "tagged": "＊「对了，{{term:internal:カンダタ遺跡}}深处据说　　有被铁栅栏封住的楼梯，　　那大概就是通往『{{term:internal:夜の間}}』的入口波。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "昼の間",
+      "category": "地点简称",
+      "translations": [
+        "白昼"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4742.json",
+        "id": "83:0882",
+        "entries": [
+          2744,
+          2745,
+          2746,
+          2747,
+          2748,
+          2749,
+          2750
+        ],
+        "source": "＊「あやしの地下水道への入口は　　カンダタ遺跡の昼の間の３階に　ありますポ。　　気をつけて　行くですポ！",
+        "tagged": "＊「通往{{term:internal:あやしの地下水道}}的入口就在　　{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}的３层　　波。　　路上小心波！"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ぼくじょう",
+      "category": "设施",
+      "translations": [
+        "牧舍"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4744.json",
+        "id": "7b:0006",
+        "entries": [
+          435
+        ],
+        "source": "「ぼくじょうのようす」",
+        "tagged": "「查看{{term:internal:ぼくじょう}}」"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "試練のトビラ",
+      "category": "地点",
+      "translations": [
+        "试炼之门"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4758.json",
+        "id": "83:0209",
+        "entries": [
+          502,
+          503
+        ],
+        "source": "シュロ「試練のトビラと呼ばれるものの　　向こうに　あるらしいのですポ。",
+        "tagged": "{{term:internal:シュロ}}「据说就在叫做{{term:internal:試練のトビラ}}的　　那扇大门后面波。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "不思議の壷の世界",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:不思議の壷}}中世界"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4758.json",
+        "id": "83:0177",
+        "entries": [
+          807,
+          808
+        ],
+        "source": "シュロ「インヘーラーとは　カンダタ様が　　この不思議の壷の世界にかけた……",
+        "tagged": "{{term:internal:シュロ}}「所谓{{term:internal:インヘーラー}}，就是{{term:atlas:カンダタ}}大人　　对{{term:internal:不思議の壷の世界}}施下的……"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "呪われたの地下庭園",
+      "category": "迷宫名称",
+      "translations": [
+        "被诅咒的地下庭园"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0181",
+        "entries": [
+          2363
+        ],
+        "source": "ならくの洞くつ（呪われたの地下庭園）",
+        "tagged": "{{term:internal:ならくの洞くつ}}（{{term:internal:呪われたの地下庭園}}）"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ようがんどうくつ",
+      "category": "地名",
+      "translations": [
+        "灼热洞穴"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0182",
+        "entries": [
+          2364
+        ],
+        "source": "ようがんどうくつ（いにしえの闘技場）",
+        "tagged": "{{term:internal:ようがんどうくつ}}（{{term:internal:いにしえの闘技場}}）"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "しゃくねつの洞穴",
+      "category": "迷宫名称",
+      "translations": [
+        "灼热洞穴"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0224",
+        "entries": [
+          2412,
+          2413
+        ],
+        "source": "ダンジョンＧ（しゃくねつの洞穴）のボスフロアに進みますか？",
+        "tagged": "要前往迷宫Ｇ（{{term:internal:しゃくねつの洞穴}}）的头目层吗？"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "まばろし雪の迷宮",
+      "category": "迷宫名称",
+      "translations": [
+        "幻雪迷宫"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0225",
+        "entries": [
+          2414,
+          2415
+        ],
+        "source": "ダンジョンＨ（まばろし雪の迷宮）のボスフロアに進みますか？",
+        "tagged": "要前往迷宫Ｈ（{{term:internal:まばろし雪の迷宮}}）的头目层吗？"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "のろわれた地下闘技場",
+      "category": "迷宫名称",
+      "translations": [
+        "被诅咒的地下庭园"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0229",
+        "entries": [
+          2422,
+          2423
+        ],
+        "source": "ダンジョンＭ（のろわれた地下闘技場）のボスフロアに進みますか？",
+        "tagged": "要前往迷宫Ｍ（{{term:internal:のろわれた地下闘技場}}）的头目层吗？"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "パルミド地方",
+      "category": "地名",
+      "translations": [
+        "{{term:internal:パルミド}}地区",
+        "{{term:internal:パルミド}}的地区"
+      ],
+      "decision": "保留",
+      "reason": "游戏文本或菜单中明确引用该地点、地点别名或本作设施；用户要求保留本作地名。",
+      "evidence": {
+        "path": "translation/mov00_prologue_draft.json",
+        "id": null,
+        "entries": [
+          1
+        ],
+        "source": "パルミド地方と呼ばれるところの\tさらにさらにとある場所",
+        "tagged": "在名为{{term:internal:パルミド地方|1}}里\t某个地方"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "パルミド",
+      "category": "地名",
+      "translations": [
+        "帕尔米德"
+      ],
+      "decision": "保留",
+      "reason": "帕尔米德是DQ系列地点；字幕中的パルミド地方通过现有复合地名引用此基础名称。",
+      "evidence": {
+        "path": "translation/mov00_prologue_draft.json",
+        "id": null,
+        "entries": [
+          1
+        ],
+        "source": "パルミド地方と呼ばれるところの\tさらにさらにとある場所",
+        "tagged": "在名为{{term:internal:パルミド地方|1}}里\t某个地方",
+        "kind": "text_dependency"
+      }
     }
   ]
 }

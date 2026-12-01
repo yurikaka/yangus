@@ -4,6 +4,7 @@ import collections
 import hashlib
 import json
 from pathlib import Path
+import audit_source_names_different_translation
 import term_tokens
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,6 +50,15 @@ def manual_is_current(entry, review, root=ROOT):
     path = (root / evidence.get('path', '')).resolve()
     if not path.is_relative_to(root.resolve()) or not path.is_file():
         return False
+    if evidence.get('kind') == 'banner':
+        if evidence.get('path') != 'translation/banners.json' or entry.get('category') != '地名':
+            return False
+        try:
+            row = json.loads(path.read_text(encoding='utf-8'))[evidence['key']]
+        except (ValueError, KeyError, TypeError):
+            return False
+        return (row.get('source') == evidence.get('source') == entry['source']
+                and row.get('translation') == evidence.get('translation'))
     try:
         rows = json.loads(path.read_text(encoding='utf-8'))
         selected = [rows[i] for i in evidence['entries']]
@@ -56,10 +66,19 @@ def manual_is_current(entry, review, root=ROOT):
         tagged = ''.join(row['translation'] for row in selected)
     except (ValueError, IndexError, KeyError, TypeError):
         return False
-    return (bool(selected) and all(row.get('id') == evidence.get('id') for row in selected)
+    identifiers_match = (len(selected) == 1 and selected[0].get('id') is None if evidence.get('id') is None
+                         else all(row.get('id') == evidence['id'] for row in selected))
+    has_reference = any(m.group(1) == 'internal' and m.group(2) == entry['source']
+                        for m in term_tokens.MARKER.finditer(tagged))
+    if not has_reference and evidence.get('kind') == 'text_dependency':
+        try:
+            has_reference = ('internal', entry['source']) in audit_source_names_different_translation.dependencies(
+                tagged, term_tokens.load_registry())
+        except (KeyError, ValueError):
+            return False
+    return (bool(selected) and identifiers_match
             and source == evidence.get('source') and tagged == evidence.get('tagged')
-            and entry['source'] in source
-            and '{{term:internal:' + entry['source'] + '}}' in tagged)
+            and entry['source'] in source and has_reference)
 
 
 def audit():

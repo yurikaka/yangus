@@ -3,18 +3,24 @@
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
     "translation/part21_full_draft.json": "35699279da8cdf922b42519d2e29059df74b07b699eb035161f3bb16d1f79e5a",
-    "reports/术语库范围人工逐项判断.json": "c44d172b5fc1dc5724cdf2f988c13a0a47ae1363e140bf660e5c45df7dacb170",
+    "reports/术语库范围人工逐项判断.json": "6d10e56e6a4adce2832b7dfee96f6eea3e4418e17eb1728398b2cc281fa72e31",
     "translation/battle_messages_draft.json": "095e337838e14669cb319e5d5230c494591bdebbf59e04654fd7a38ae9b7eab3",
     "translation/opening_events_draft.json": "a33b86e50037d768ad4859a56fe8ddfc8e112392cc822434d2e8c0ccfc130c43",
     "translation/shared_scenes/slot-4742.json": "3cec97873b39db0f2980a67ee588a7f46bbbe958c99d34ec6c1bf5270b37011e",
+    "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
+    "translation/menu_settings_draft.json": "1127485beaf751b3d141277d4d38fd452b294f2b55b703d84bdac5c83c720570",
+    "translation/shared_scenes/slot-4744.json": "56499390d54344a7b18e81c98643433cf9b4f7abe9f3ede5807a58c254b22fb4",
+    "translation/shared_scenes/slot-4758.json": "0d9798f6b600477c1c5be0c5e52d4e826f5747ebeafad999597ee29b51af567e",
+    "translation/shared_scenes/slot-4768.json": "b66a4952365fd33c70efbecef12b35175df5bff54fd7f4e77fd497bbe21a9e61",
+    "translation/mov00_prologue_draft.json": "7cd7d3c533dd20c2c26b506fef71336abe4756f0bfa3cb621a977f20a3da5a1d",
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
     "translation/glossary_internal.json": "8405bdbcde13096141c195406ae03dacaadb1c388ff53dc8b6a2527a9ea8032a"
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 10,
+    "人工核对保留": 50,
     "名册依据": 1125,
-    "待人工核对": 158
+    "待人工核对": 118
   },
   "entries": [
     {
@@ -12357,8 +12363,16 @@
         "{{term:internal:パルミド}}地区",
         "{{term:internal:パルミド}}的地区"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/mov00_prologue_draft.json",
+        "id": null,
+        "entries": [
+          1
+        ],
+        "source": "パルミド地方と呼ばれるところの\tさらにさらにとある場所",
+        "tagged": "在名为{{term:internal:パルミド地方|1}}里\t某个地方"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12381,8 +12395,17 @@
       "translations": [
         "{{term:internal:不思議の壷}}中世界"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4758.json",
+        "id": "83:0177",
+        "entries": [
+          807,
+          808
+        ],
+        "source": "シュロ「インヘーラーとは　カンダタ様が　　この不思議の壷の世界にかけた……",
+        "tagged": "{{term:internal:シュロ}}「所谓{{term:internal:インヘーラー}}，就是{{term:atlas:カンダタ}}大人　　对{{term:internal:不思議の壷の世界}}施下的……"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12703,8 +12726,14 @@
       "translations": [
         "{{term:internal:ポッタルランド}}·屋外"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "10",
+        "source": "ポッタルランドの屋外",
+        "translation": "波塔鲁之地·屋外"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12727,8 +12756,14 @@
       "translations": [
         "{{term:internal:牧舎}}·客厅"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "12",
+        "source": "牧舎の居間",
+        "translation": "牧舍·客厅"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12738,8 +12773,14 @@
       "translations": [
         "{{term:internal:牧舎}}·{{term:internal:配合所}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "13",
+        "source": "牧舎の配合所",
+        "translation": "牧舍·配合所"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12749,8 +12790,14 @@
       "translations": [
         "{{term:atlas:ヤンガス}}一行人的家"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "14",
+        "source": "ヤンガスたちのいえ",
+        "translation": "杨格斯一行人的家"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12775,8 +12822,14 @@
       "translations": [
         "{{term:internal:ポタの大樹}}·{{term:internal:地下牢|0}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "17",
+        "source": "ポタの大樹の地下牢",
+        "translation": "波塔大树·地下牢"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12801,8 +12854,14 @@
       "translations": [
         "{{term:internal:ポタの大樹}}·村长的家"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "21",
+        "source": "ポタの大樹の村長の家",
+        "translation": "波塔大树·村长的家"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12812,8 +12871,14 @@
       "translations": [
         "{{term:internal:牧舎}}{{term:internal:安眠所}}·2层"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "22",
+        "source": "牧舎の安眠所の2階",
+        "translation": "牧舍安眠所·2层"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12823,8 +12888,14 @@
       "translations": [
         "{{term:internal:牧舎}}{{term:internal:安眠所}}·1层"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "23",
+        "source": "牧舎の安眠所の1階",
+        "translation": "牧舍安眠所·1层"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12834,8 +12905,14 @@
       "translations": [
         "{{term:internal:ポタの大樹}}·士兵宿舍"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "25",
+        "source": "ポタの大樹の兵士宿舎",
+        "translation": "波塔大树·士兵宿舍"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12917,8 +12994,14 @@
       "translations": [
         "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "40",
+        "source": "カンダタ遺跡 昼の間",
+        "translation": "犍陀多遗迹·白昼"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12928,8 +13011,14 @@
       "translations": [
         "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "42",
+        "source": "カンダタ遺跡 夜の間",
+        "translation": "犍陀多遗迹·黑夜"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -12990,8 +13079,16 @@
       "translations": [
         "灼热洞穴"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0182",
+        "entries": [
+          2364
+        ],
+        "source": "ようがんどうくつ（いにしえの闘技場）",
+        "tagged": "{{term:internal:ようがんどうくつ}}（{{term:internal:いにしえの闘技場}}）"
+      },
       "documented_basis": "4768 83:0182 与 4788 f3:0008 的入口标签对照"
     },
     {
@@ -13018,8 +13115,14 @@
       "translations": [
         "有点小不可思议的森林"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "51",
+        "source": "ちょっと不思議の森",
+        "translation": "有点小不可思议的森林"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -13148,8 +13251,14 @@
       "translations": [
         "恐怖大下水道"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "banner",
+        "path": "translation/banners.json",
+        "key": "68",
+        "source": "おそろしの大下水道",
+        "translation": "恐怖大下水道"
+      },
       "documented_basis": "项目地名映射_非官方依据.tsv"
     },
     {
@@ -13236,8 +13345,20 @@
       "translations": [
         "黑夜"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4742.json",
+        "id": "83:0822",
+        "entries": [
+          2565,
+          2566,
+          2567,
+          2568,
+          2569
+        ],
+        "source": "＊「ところで　カンダタ遺跡の　おくにあるという　　鉄格子で閉ざされた　階段ですが　　おそらく　それが『夜の間』への入口ですポ。",
+        "tagged": "＊「对了，{{term:internal:カンダタ遺跡}}深处据说　　有被铁栅栏封住的楼梯，　　那大概就是通往『{{term:internal:夜の間}}』的入口波。"
+      },
       "documented_basis": "主文本4742／4743审查；对照既有外部词表"
     },
     {
@@ -13247,8 +13368,22 @@
       "translations": [
         "白昼"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4742.json",
+        "id": "83:0882",
+        "entries": [
+          2744,
+          2745,
+          2746,
+          2747,
+          2748,
+          2749,
+          2750
+        ],
+        "source": "＊「あやしの地下水道への入口は　　カンダタ遺跡の昼の間の３階に　ありますポ。　　気をつけて　行くですポ！",
+        "tagged": "＊「通往{{term:internal:あやしの地下水道}}的入口就在　　{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}的３层　　波。　　路上小心波！"
+      },
       "documented_basis": "主文本4742／4743审查；对照既有外部词表"
     },
     {
@@ -13450,8 +13585,16 @@
       "translations": [
         "安眠所"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "ec:0026",
+        "entries": [
+          3924
+        ],
+        "source": "安眠所２Ｆ",
+        "tagged": "{{term:internal:安眠所}}２Ｆ"
+      },
       "documented_basis": "项目关键术语.tsv；共享文本 7b:0030、7b:0031"
     },
     {
@@ -13461,8 +13604,20 @@
       "translations": [
         "{{term:internal:ポッタル}}之地"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "71:0000",
+        "entries": [
+          1481,
+          1482,
+          1483,
+          1484,
+          1485
+        ],
+        "source": "この世界のお金。ポッタルランドでも使えるぞ。投げ当てると金額の分ののダメージを与えることができるぞ。",
+        "tagged": "这个世界的钱。在{{term:internal:ポッタルランド}}也能用。投中后造成金额的分之的伤害。"
+      },
       "documented_basis": "项目关键术语.tsv；translation/glossary_official.tsv；共享文本 83:0171"
     },
     {
@@ -13604,8 +13759,23 @@
       "translations": [
         "旅之门"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "79:0005",
+        "entries": [
+          1593,
+          1594,
+          1595,
+          1596,
+          1597,
+          1598,
+          1599,
+          1600
+        ],
+        "source": "いちど行ったことのあるダンジョンのつながりや現在自分がどのダンジョンにいるかを確認することができる。また　いちど分岐階段のある部屋に入ると分岐階段の位置が記録され　確認することができる。さらに　いちど行ったことのあるダンジョンにジャンプできる「旅のトビラ」を使えるようになる。",
+        "tagged": "可以查看去过的迷宫之间如何相连，也能确认自己目前在哪座迷宫。此外，进入过分支楼梯所在的房间后，分支楼梯的位置会被记录下来，可供查看。还可以使用「{{term:internal:旅のトビラ}}」，直接前往曾经进入过的迷宫。"
+      },
       "documented_basis": "共享文本 83:0818；旧术语表对照"
     },
     {
@@ -13850,8 +14020,16 @@
       "translations": [
         "更加{{term:internal:不思議のダンジョン}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f3:0011",
+        "entries": [
+          420
+        ],
+        "source": "もっと不思議のダンジョン",
+        "tagged": "{{term:internal:もっと不思議のダンジョン}}"
+      },
       "documented_basis": "菜单 f3:0011；4742 83:1534；4781 83:0153"
     },
     {
@@ -13883,8 +14061,16 @@
       "translations": [
         "旅之门"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f2:0030",
+        "entries": [
+          30
+        ],
+        "source": "たびの扉",
+        "tagged": "{{term:internal:たびの扉}}"
+      },
       "documented_basis": "4788 菜单标签与 4787 游戏帮助对照"
     },
     {
@@ -14222,8 +14408,16 @@
       "translations": [
         "魔导宝物库"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f3:0010",
+        "entries": [
+          419
+        ],
+        "source": "盗賊王の迷宮（魔道の宝物庫）",
+        "tagged": "{{term:internal:盗賊王の迷宮}}（{{term:internal:魔道の宝物庫}}）"
+      },
       "documented_basis": "4788 曲目、4768 调试文本及图鉴地名对照"
     },
     {
@@ -14996,8 +15190,16 @@
       "translations": [
         "{{term:internal:牧舎}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f2:0044",
+        "entries": [
+          44
+        ],
+        "source": "ぼくしゃめいぼ",
+        "tagged": "{{term:internal:ぼくしゃ}}名册"
+      },
       "documented_basis": "当前结构化文本中的日文与既有术语逐项对应"
     },
     {
@@ -15007,8 +15209,16 @@
       "translations": [
         "{{term:internal:安眠所}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f2:0067",
+        "entries": [
+          66
+        ],
+        "source": "あんみんじょ",
+        "tagged": "{{term:internal:あんみんじょ}}"
+      },
       "documented_basis": "当前结构化文本中的日文与既有术语逐项对应"
     },
     {
@@ -15053,8 +15263,16 @@
       "translations": [
         "牧舍"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4744.json",
+        "id": "7b:0006",
+        "entries": [
+          435
+        ],
+        "source": "「ぼくじょうのようす」",
+        "tagged": "「查看{{term:internal:ぼくじょう}}」"
+      },
       "documented_basis": "4744 7b:0006、0012 当前菜单翻译；日文与牧舎分开管理。"
     },
     {
@@ -15064,8 +15282,16 @@
       "translations": [
         "被诅咒的地下庭园"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0181",
+        "entries": [
+          2363
+        ],
+        "source": "ならくの洞くつ（呪われたの地下庭園）",
+        "tagged": "{{term:internal:ならくの洞くつ}}（{{term:internal:呪われたの地下庭園}}）"
+      },
       "documented_basis": "4768 83:0181 当前文本，原文特殊写法，语义待复核。"
     },
     {
@@ -15075,8 +15301,17 @@
       "translations": [
         "被诅咒的地下庭园"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0229",
+        "entries": [
+          2422,
+          2423
+        ],
+        "source": "ダンジョンＭ（のろわれた地下闘技場）のボスフロアに進みますか？",
+        "tagged": "要前往迷宫Ｍ（{{term:internal:のろわれた地下闘技場}}）的头目层吗？"
+      },
       "documented_basis": "4768 83:0229、0247 当前文本；与地下庭园不同日文，语义待复核。"
     },
     {
@@ -15086,8 +15321,17 @@
       "translations": [
         "灼热洞穴"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0224",
+        "entries": [
+          2412,
+          2413
+        ],
+        "source": "ダンジョンＧ（しゃくねつの洞穴）のボスフロアに進みますか？",
+        "tagged": "要前往迷宫Ｇ（{{term:internal:しゃくねつの洞穴}}）的头目层吗？"
+      },
       "documented_basis": "4768 83:0224、0242 当前文本，日文写法独立管理。"
     },
     {
@@ -15097,8 +15341,17 @@
       "translations": [
         "幻雪迷宫"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4768.json",
+        "id": "83:0225",
+        "entries": [
+          2414,
+          2415
+        ],
+        "source": "ダンジョンＨ（まばろし雪の迷宮）のボスフロアに進みますか？",
+        "tagged": "要前往迷宫Ｈ（{{term:internal:まばろし雪の迷宮}}）的头目层吗？"
+      },
       "documented_basis": "4768 83:0225、0243 当前文本，原文写法独立管理。"
     },
     {
@@ -21635,8 +21888,16 @@
       "translations": [
         "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "8f:0004",
+        "entries": [
+          2294
+        ],
+        "source": "カンダタ遺跡・昼の間",
+        "tagged": "{{term:internal:カンダタ遺跡・昼の間}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21646,8 +21907,16 @@
       "translations": [
         "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "8f:0006",
+        "entries": [
+          2296
+        ],
+        "source": "カンダタ遺跡・夜の間",
+        "tagged": "{{term:internal:カンダタ遺跡・夜の間}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21658,8 +21927,16 @@
         "恐怖大水道",
         "恐怖的大水道"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "8f:0030",
+        "entries": [
+          2320
+        ],
+        "source": "おそろしの大水道",
+        "tagged": "{{term:internal:おそろしの大水道|0}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -28374,8 +28651,16 @@
       "translations": [
         "{{term:atlas:カンダタ}}遗迹"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/menu_settings_draft.json",
+        "id": "f3:0005",
+        "entries": [
+          414
+        ],
+        "source": "カンダタ遺跡",
+        "tagged": "{{term:internal:カンダタ遺跡}}"
+      },
       "documented_basis": "游戏菜单、剧情和名称表"
     },
     {
@@ -28385,8 +28670,17 @@
       "translations": [
         "试炼之门"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4758.json",
+        "id": "83:0209",
+        "entries": [
+          502,
+          503
+        ],
+        "source": "シュロ「試練のトビラと呼ばれるものの　　向こうに　あるらしいのですポ。",
+        "tagged": "{{term:internal:シュロ}}「据说就在叫做{{term:internal:試練のトビラ}}的　　那扇大门后面波。"
+      },
       "documented_basis": "slot-4758 83:0209及0222"
     },
     {
@@ -28396,8 +28690,17 @@
       "translations": [
         "帕尔米德"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/mov00_prologue_draft.json",
+        "id": null,
+        "entries": [
+          1
+        ],
+        "source": "パルミド地方と呼ばれるところの\tさらにさらにとある場所",
+        "tagged": "在名为{{term:internal:パルミド地方|1}}里\t某个地方",
+        "kind": "text_dependency"
+      },
       "documented_basis": "字幕 パルミド地方 的现用译名"
     },
     {
@@ -28588,8 +28891,16 @@
         "地下牢",
         "地牢"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "ec:0021",
+        "entries": [
+          3919
+        ],
+        "source": "地下牢・脱出前",
+        "tagged": "{{term:internal:地下牢|1}}·逃脱前"
+      },
       "documented_basis": "原版心得或场景名称表及对应正文"
     },
     {
@@ -28599,8 +28910,16 @@
       "translations": [
         "保险店"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "ec:0034",
+        "entries": [
+          3932
+        ],
+        "source": "屋外・保険屋",
+        "tagged": "屋外·{{term:internal:保険屋}}"
+      },
       "documented_basis": "原版心得或场景名称表及对应正文"
     },
     {
@@ -28649,8 +28968,16 @@
       "translations": [
         "{{term:internal:トルネコ}}店"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "ec:0033",
+        "entries": [
+          3931
+        ],
+        "source": "屋外・トルネコ店",
+        "tagged": "屋外·{{term:internal:トルネコ店}}"
+      },
       "documented_basis": "原版心得或场景名称表及对应正文"
     },
     {

@@ -82,6 +82,28 @@ class TermTokenTests(unittest.TestCase):
    self.assertTrue(audit_glossary_scope.manual_is_current(entry,review,root))
    row['translation']='别人来了';path.write_text(json.dumps([row],ensure_ascii=False),encoding='utf-8')
    self.assertFalse(audit_glossary_scope.manual_is_current(entry,review,root))
+ def test_glossary_location_review_requires_current_banner_record(self):
+  entry={'source':'地点','category':'地名','translations':['地名']}
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d);(root/'translation').mkdir();path=root/'translation/banners.json'
+   row={'source':'地点','translation':'地名'};path.write_text(json.dumps({'1':row},ensure_ascii=False),encoding='utf-8')
+   evidence={'kind':'banner','path':'translation/banners.json','key':'1',**row}
+   review={'source':'地点','category':'地名','translations':['地名'],'decision':'保留','reason':'本作地点','evidence':evidence}
+   self.assertTrue(audit_glossary_scope.manual_is_current(entry,review,root))
+   row['source']='另一地点';path.write_text(json.dumps({'1':row},ensure_ascii=False),encoding='utf-8')
+   self.assertFalse(audit_glossary_scope.manual_is_current(entry,review,root))
+ def test_glossary_scope_review_follows_existing_name_dependency(self):
+  entry={'source':'地点','category':'地名','translations':['地名']}
+  registry={'atlas':{},'internal':{'地点':['地名'],'地点地方':['{{term:internal:地点}}地区']}}
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d);path=root/'rows.json';row={'source':'地点地方','translation':'{{term:internal:地点地方}}'}
+   path.write_text(json.dumps([row],ensure_ascii=False),encoding='utf-8')
+   evidence={'kind':'text_dependency','path':'rows.json','id':None,'entries':[0],'source':row['source'],'tagged':row['translation']}
+   review={'source':'地点','category':'地名','translations':['地名'],'decision':'保留','reason':'地名依赖','evidence':evidence}
+   with patch.object(audit_glossary_scope.term_tokens,'load_registry',return_value=registry):
+    self.assertTrue(audit_glossary_scope.manual_is_current(entry,review,root))
+    registry['internal']['地点地方']=['地区']
+    self.assertFalse(audit_glossary_scope.manual_is_current(entry,review,root))
  def test_name_table_review_detects_changed_or_unreviewed_record(self):
   record={'id':'ec:0001','status':'字面待审','translation':'旧'}
   review={'entries':[{'id':'ec:0001','snapshot':dict(record)}]}
