@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "570c9d238025354b3e396cd023f7da65e5f68895f940c72e8b0b6cef23453be8",
+  "structured_input_sha256": "70bd510acd6a70e25ee9c85bf5bce2e718a3101c3195fd1a719afa3f82e70f8d",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "5cb9349fa7db97f2d4c8073fb25bb11d413f05509d3b434f8fa059454761ee7f"
+    "translation/glossary_internal.json": "5809d5439ee20eaaa0fc3455ff2a61551d81890bb6df50a39fd6be1af4fd4850"
   },
   "summary": {
     "00": {
@@ -114,9 +114,9 @@
     },
     "ea": {
       "占位或非名称": 14,
-      "字面待审": 11,
-      "完整术语引用": 20,
-      "部分术语引用待审": 9
+      "字面待审": 8,
+      "完整术语引用": 24,
+      "部分术语引用待审": 8
     },
     "ec": {
       "字面待审": 7,
@@ -15845,9 +15845,9 @@
       "source_spans": [
         "ちからつきる"
       ],
-      "translation": "力尽",
+      "translation": "{{term:internal:ちからつきる|0}}",
       "expanded_translation": "力尽",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0007",
@@ -16124,27 +16124,27 @@
       "source_spans": [
         "未識別アイテム"
       ],
-      "translation": "{{term:internal:未識別}}道具",
+      "translation": "{{term:internal:未識別アイテム}}",
       "expanded_translation": "未鉴定道具",
-      "status": "部分术语引用待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0038",
       "source_spans": [
         "祝福されたアイテム"
       ],
-      "translation": "受祝福的道具",
+      "translation": "{{term:internal:祝福されたアイテム}}",
       "expanded_translation": "受祝福的道具",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0039",
       "source_spans": [
         "呪われたアイテム"
       ],
-      "translation": "被诅咒的道具",
+      "translation": "{{term:internal:呪われたアイテム|0}}",
       "expanded_translation": "被诅咒的道具",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0040",

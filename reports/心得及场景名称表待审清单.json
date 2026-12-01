@@ -1,7 +1,7 @@
 {
   "scope": "原版名称表 ea 心得标题与 ec 场景标签中尚待人工判断的记录；不暗示每项都必须入库。",
-  "source_sha256": "0d7a4adeef061ccd92ed50db2376d039044e064a4206826b124fcb4c9181619c",
-  "count": 40,
+  "source_sha256": "fcc4a68249e2bfbaec0b65294f70c811c86c532cf002cf545cb53314124f49e5",
+  "count": 36,
   "entries": [
     {
       "id": "ea:0005",
@@ -9,15 +9,6 @@
         "戦闘"
       ],
       "translation": "战斗",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0006",
-      "source_spans": [
-        "ちからつきる"
-      ],
-      "translation": "力尽",
       "status": "字面待审",
       "decision": "待逐项判断"
     },
@@ -154,33 +145,6 @@
       ],
       "translation": "隐藏{{term:internal:秘密の通路}}的寻找方法",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0037",
-      "source_spans": [
-        "未識別アイテム"
-      ],
-      "translation": "{{term:internal:未識別}}道具",
-      "status": "部分术语引用待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0038",
-      "source_spans": [
-        "祝福されたアイテム"
-      ],
-      "translation": "受祝福的道具",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0039",
-      "source_spans": [
-        "呪われたアイテム"
-      ],
-      "translation": "被诅咒的道具",
-      "status": "字面待审",
       "decision": "待逐项判断"
     },
     {

@@ -21219,7 +21219,7 @@
     "id": "ea:0006",
     "span": 0,
     "source": "ちからつきる",
-    "translation": "力尽"
+    "translation": "{{term:internal:ちからつきる|0}}"
   },
   {
     "id": "ea:0007",
@@ -21405,19 +21405,19 @@
     "id": "ea:0037",
     "span": 0,
     "source": "未識別アイテム",
-    "translation": "{{term:internal:未識別}}道具"
+    "translation": "{{term:internal:未識別アイテム}}"
   },
   {
     "id": "ea:0038",
     "span": 0,
     "source": "祝福されたアイテム",
-    "translation": "受祝福的道具"
+    "translation": "{{term:internal:祝福されたアイテム}}"
   },
   {
     "id": "ea:0039",
     "span": 0,
     "source": "呪われたアイテム",
-    "translation": "被诅咒的道具"
+    "translation": "{{term:internal:呪われたアイテム|0}}"
   },
   {
     "id": "ea:0040",
@@ -23115,7 +23115,7 @@
     "id": "eb:0037",
     "span": 3,
     "source": "落ちていることがあります。未識別アイテムは　",
-    "translation": "这就是{{term:internal:未識別}}道具。"
+    "translation": "这就是{{term:internal:未識別アイテム}}。"
   },
   {
     "id": "eb:0037",
@@ -23151,7 +23151,7 @@
     "id": "eb:0037",
     "span": 9,
     "source": "地上に持って帰ると識別されます。",
-    "translation": "{{term:internal:未識別}}道具带回地面后会自动鉴定。"
+    "translation": "{{term:internal:未識別アイテム}}带回地面后会自动鉴定。"
   },
   {
     "id": "eb:0038",
@@ -23163,13 +23163,13 @@
     "id": "eb:0038",
     "span": 1,
     "source": "落ちていることがあります。",
-    "translation": "受祝福的道具。"
+    "translation": "{{term:internal:祝福されたアイテム}}。"
   },
   {
     "id": "eb:0038",
     "span": 2,
     "source": "祝福されたアイテムは　使っても　のこりの",
-    "translation": "受祝福的道具有时"
+    "translation": "{{term:internal:祝福されたアイテム}}有时"
   },
   {
     "id": "eb:0038",
@@ -23205,13 +23205,13 @@
     "id": "eb:0039",
     "span": 1,
     "source": "落ちていることがあります。",
-    "translation": "被诅咒的道具。"
+    "translation": "{{term:internal:呪われたアイテム|0}}。"
   },
   {
     "id": "eb:0039",
     "span": 2,
     "source": "呪われたアイテムを　装備してしまうと",
-    "translation": "装备了被诅咒的道具后，"
+    "translation": "装备了{{term:internal:呪われたアイテム|0}}后，"
   },
   {
     "id": "eb:0039",
@@ -23223,7 +23223,7 @@
     "id": "eb:0039",
     "span": 4,
     "source": "また　呪われたアイテムは　使っても　本来の",
-    "translation": "此外，被诅咒的道具"
+    "translation": "此外，{{term:internal:呪われたアイテム|0}}"
   },
   {
     "id": "eb:0039",

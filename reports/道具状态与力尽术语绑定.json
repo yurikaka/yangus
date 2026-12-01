@@ -1,0 +1,609 @@
+{
+  "scope": "原版心得中未鉴定、祝福、诅咒道具分类及力尽机制；保留语境变体与控制边界。",
+  "counts": {
+    "ちからつきる": 30,
+    "未識別アイテム": 3,
+    "祝福されたアイテム": 3,
+    "呪われたアイテム": 6
+  },
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3536,
+      "id": "ea:0006",
+      "span": 0,
+      "before": "力尽",
+      "after": "{{term:internal:ちからつきる|0}}",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3567,
+      "id": "ea:0037",
+      "span": 0,
+      "before": "{{term:internal:未識別}}道具",
+      "after": "{{term:internal:未識別アイテム}}",
+      "bindings": [
+        {
+          "term": "未識別アイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3568,
+      "id": "ea:0038",
+      "span": 0,
+      "before": "受祝福的道具",
+      "after": "{{term:internal:祝福されたアイテム}}",
+      "bindings": [
+        {
+          "term": "祝福されたアイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3569,
+      "id": "ea:0039",
+      "span": 0,
+      "before": "被诅咒的道具",
+      "after": "{{term:internal:呪われたアイテム|0}}",
+      "bindings": [
+        {
+          "term": "呪われたアイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3852,
+      "id": "eb:0037",
+      "span": 3,
+      "before": "这就是{{term:internal:未識別}}道具。",
+      "after": "这就是{{term:internal:未識別アイテム}}。",
+      "bindings": [
+        {
+          "term": "未識別アイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3858,
+      "id": "eb:0037",
+      "span": 9,
+      "before": "{{term:internal:未識別}}道具带回地面后会自动鉴定。",
+      "after": "{{term:internal:未識別アイテム}}带回地面后会自动鉴定。",
+      "bindings": [
+        {
+          "term": "未識別アイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3860,
+      "id": "eb:0038",
+      "span": 1,
+      "before": "受祝福的道具。",
+      "after": "{{term:internal:祝福されたアイテム}}。",
+      "bindings": [
+        {
+          "term": "祝福されたアイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3861,
+      "id": "eb:0038",
+      "span": 2,
+      "before": "受祝福的道具有时",
+      "after": "{{term:internal:祝福されたアイテム}}有时",
+      "bindings": [
+        {
+          "term": "祝福されたアイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3867,
+      "id": "eb:0039",
+      "span": 1,
+      "before": "被诅咒的道具。",
+      "after": "{{term:internal:呪われたアイテム|0}}。",
+      "bindings": [
+        {
+          "term": "呪われたアイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3868,
+      "id": "eb:0039",
+      "span": 2,
+      "before": "装备了被诅咒的道具后，",
+      "after": "装备了{{term:internal:呪われたアイテム|0}}后，",
+      "bindings": [
+        {
+          "term": "呪われたアイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3870,
+      "id": "eb:0039",
+      "span": 4,
+      "before": "此外，被诅咒的道具",
+      "after": "此外，{{term:internal:呪われたアイテム|0}}",
+      "bindings": [
+        {
+          "term": "呪われたアイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 23,
+      "id": "81:0268",
+      "span": 0,
+      "before": "装备了被诅咒的道具！",
+      "after": "装备了{{term:internal:呪われたアイテム|0}}！",
+      "bindings": [
+        {
+          "term": "呪われたアイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1534,
+      "id": "84:0066",
+      "span": 3,
+      "before": "在迷宫中倒下后",
+      "after": "在迷宫中{{term:internal:ちからつきる|2}}后",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2665,
+      "id": "82:0452",
+      "span": 1,
+      "before": "力竭的话，等级就会",
+      "after": "{{term:internal:ちからつきる|1}}的话，等级就会",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 392,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 405,
+      "id": "7c:0014",
+      "span": 3,
+      "before": "途中力尽倒下，",
+      "after": "途中{{term:internal:ちからつきる|3}}，",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4895,
+      "id": "83:1683",
+      "span": 1,
+      "before": "　　在迷宫里力尽倒下会走失",
+      "after": "　　在迷宫里{{term:internal:ちからつきる|3}}会走失",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4912,
+      "id": "83:1690",
+      "span": 1,
+      "before": "　　在迷宫里力尽倒下会走失",
+      "after": "　　在迷宫里{{term:internal:ちからつきる|3}}会走失",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 583,
+      "id": "83:0036",
+      "span": 1,
+      "before": "　　在迷宫里力竭后会走失",
+      "after": "　　在迷宫里{{term:internal:ちからつきる|1}}后会走失",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 861,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 874,
+      "id": "7c:0014",
+      "span": 3,
+      "before": "途中力尽倒下，",
+      "after": "途中{{term:internal:ちからつきる|3}}，",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 881,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 894,
+      "id": "7c:0014",
+      "span": 3,
+      "before": "途中力尽倒下，",
+      "after": "途中{{term:internal:ちからつきる|3}}，",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 578,
+      "id": "83:0028",
+      "span": 1,
+      "before": "　　没带着被诅咒的物品波？",
+      "after": "　　没带着{{term:internal:呪われたアイテム|1}}波？",
+      "bindings": [
+        {
+          "term": "呪われたアイテム",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 572,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 572,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 571,
+      "id": "7c:0002",
+      "span": 3,
+      "before": "力尽倒下，存着的",
+      "after": "{{term:internal:ちからつきる|3}}，存着的",
+      "bindings": [
+        {
+          "term": "ちからつきる",
+          "reason": "同记录原文为游戏分类或力尽机制，保留现用表达和控制边界。"
+        }
+      ]
+    }
+  ],
+  "pending_context": [
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "7c:0003",
+      "source_term": "呪われたアイテム",
+      "source": "マギーの魔法のチカラで　手持ちのアイテムにかかっている呪いを　といてもらえます。１回Ｇで　すべての呪われたアイテムの呪いを　といてくれます。",
+      "translation": "{{term:internal:マギー}}可以用魔法解除随身道具上的诅咒。每次支付金币，就能一次解除所有随身道具上的诅咒。",
+      "reason": "原文存在但译文没有完整匹配，可能是转述、跨片段或省略，需另行判断。"
+    }
+  ]
+}

@@ -400,6 +400,16 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_item_states_and_exhaustion_variants_propagate(self):
+  registry=term_tokens.load_registry();registry['internal']['未識別']=['新鉴定状态']
+  self.assertEqual(term_tokens.expand('{{term:internal:未識別アイテム}}',registry),'新鉴定状态道具')
+  report=json.loads((ROOT/'reports/道具状态与力尽术语绑定.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(report['changes']),42);self.assertEqual(len(report['pending_context']),1)
+  files={}
+  for c in report['changes']:
+   if c['path'] not in files:files[c['path']]=json.loads((ROOT/c['path']).read_text(encoding='utf-8'))
+   key=c['bindings'][0]['term'];previous=registry['internal'][key];registry['internal'][key]=['更新译名']*len(previous)
+   self.assertIn('更新译名',term_tokens.expand(files[c['path']][c['entry']]['translation'],registry));registry['internal'][key]=previous
  def test_dungeon_terms_preserve_context_and_compound_dependencies(self):
   registry=term_tokens.load_registry();registry['internal']['クリスタル']=['新反射体','新材质']
   self.assertEqual(term_tokens.expand('{{term:internal:クリスタルの階段}}',registry),'新材质楼梯')
