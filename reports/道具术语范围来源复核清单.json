@@ -4,13 +4,13 @@
   "input_sha256": {
     "translation/glossary_internal.json": "af7cdf6d2fbe50b58035682dca1b4b2578bb896e02e0a65a292bef78345a925c",
     "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
-    "reports/道具术语范围逐项决定.json": "ea758a91b1ca71984fb862adde5d5f9f3c46d49096ad5da5ada167d93a132b61",
+    "reports/道具术语范围逐项决定.json": "f5b037b058f9a9914795e2b69b6ce41b571ce2ce6c6d9d0aedd08f9ec66a5da9",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8"
   },
   "count": 68,
   "decisions": {
-    "人工确认保留": 29,
-    "待逐项判断": 39
+    "人工确认保留": 45,
+    "待逐项判断": 23
   },
   "entries": [
     {
@@ -171,8 +171,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作中用于迷宫路线的特定石板名称，保留现有名称表条目。",
       "decision_stale": false
     },
     {
@@ -182,8 +182,8 @@
       ],
       "references": [],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作旅之石板的假名写法，保留现有名称表条目。",
       "decision_stale": false
     },
     {
@@ -193,8 +193,8 @@
       ],
       "references": [],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作盗贼王大宫殿的剧情钥匙，名称指向已有本作地点。",
       "decision_stale": false
     },
     {
@@ -351,8 +351,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列生命果实，已有系列资料明确列出对应道具名称。",
       "decision_stale": false
     },
     {
@@ -369,8 +369,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列力量种子，已有系列道具资料。",
       "decision_stale": false
     },
     {
@@ -387,8 +387,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列防御种子，已有系列道具资料。",
       "decision_stale": false
     },
     {
@@ -405,8 +405,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列敏捷种子，已有系列道具资料。",
       "decision_stale": false
     },
     {
@@ -423,8 +423,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列巨魔盾，已有对应系列装备资料。",
       "decision_stale": false
     },
     {
@@ -441,8 +441,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列力量之盾，已有对应系列装备资料。",
       "decision_stale": false
     },
     {
@@ -527,8 +527,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列冰刃，已有对应系列装备资料。",
       "decision_stale": false
     },
     {
@@ -545,8 +545,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列斩尸剑，已有对应系列装备资料。",
       "decision_stale": false
     },
     {
@@ -563,8 +563,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列恶魔之矛，已有对应系列装备资料。",
       "decision_stale": false
     },
     {
@@ -624,8 +624,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列霸王之斧，已有对应系列装备资料。",
       "decision_stale": false
     },
     {
@@ -642,8 +642,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列钢铁折扇，已有对应系列装备资料。",
       "decision_stale": false
     },
     {
@@ -660,8 +660,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列魔神之斧，已有对应系列装备资料。",
       "decision_stale": false
     },
     {
@@ -678,8 +678,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作歌尔达制作的特定面包，名称引用已有角色词条。",
       "decision_stale": false
     },
     {

@@ -591,6 +591,264 @@
       "nested_terms": [],
       "decision": "保留",
       "reason": "本作剧情中的特定不可思议水壶，与大树水壶作为不同现有道具名称管理。"
+    },
+    {
+      "source": "旅の石版",
+      "translations": [
+        "旅之石板"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "本作中用于迷宫路线的特定石板名称，保留现有名称表条目。"
+    },
+    {
+      "source": "たびのせきばん",
+      "translations": [
+        "旅之石板"
+      ],
+      "references": [],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "本作旅之石板的假名写法，保留现有名称表条目。"
+    },
+    {
+      "source": "大宮殿のカギ",
+      "translations": [
+        "大宫殿钥匙"
+      ],
+      "references": [],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "本作盗贼王大宫殿的剧情钥匙，名称指向已有本作地点。"
+    },
+    {
+      "source": "命の木の実",
+      "translations": [
+        "生命果实"
+      ],
+      "references": [
+        {
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Seed_of_life",
+          "english": "Seed of life",
+          "chinese": "生命果实"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列生命果实，已有系列资料明确列出对应道具名称。"
+    },
+    {
+      "source": "ちからのたね",
+      "translations": [
+        "力量种子"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Seed_of_strength",
+          "english": "Seed of strength",
+          "chinese": "力量种子"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列力量种子，已有系列道具资料。"
+    },
+    {
+      "source": "まもりのたね",
+      "translations": [
+        "防御种子"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Seed_of_defence",
+          "english": "Seed of defence",
+          "chinese": "防御种子"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列防御种子，已有系列道具资料。"
+    },
+    {
+      "source": "すばやさのたね",
+      "translations": [
+        "敏捷种子"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Seed_of_agility",
+          "english": "Seed of agility",
+          "chinese": "敏捷种子"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列敏捷种子，已有系列道具资料。"
+    },
+    {
+      "source": "オーガシールド",
+      "translations": [
+        "巨魔盾"
+      ],
+      "references": [
+        {
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Ogre_shield",
+          "english": "Ogre shield",
+          "chinese": "巨魔盾"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列巨魔盾，已有对应系列装备资料。"
+    },
+    {
+      "source": "ちからの盾",
+      "translations": [
+        "力量之盾"
+      ],
+      "references": [
+        {
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Power_shield",
+          "english": "Power shield",
+          "chinese": "力量之盾"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列力量之盾，已有对应系列装备资料。"
+    },
+    {
+      "source": "こおりのやいば",
+      "translations": [
+        "冰刃"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Icicle_dirk",
+          "english": "Icicle dirk",
+          "chinese": "冰刃"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列冰刃，已有对应系列装备资料。"
+    },
+    {
+      "source": "ゾンビキラー",
+      "translations": [
+        "斩尸剑"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Zombiesbane_%28Weapon%29",
+          "english": "Zombiesbane (Weapon)",
+          "chinese": "斩尸剑"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列斩尸剑，已有对应系列装备资料。"
+    },
+    {
+      "source": "デーモンスピア",
+      "translations": [
+        "恶魔之矛"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Demon_spear",
+          "english": "Demon spear",
+          "chinese": "恶魔之矛"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列恶魔之矛，已有对应系列装备资料。"
+    },
+    {
+      "source": "はおうのオノ",
+      "translations": [
+        "霸王之斧"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Conqueror%27s_axe",
+          "english": "Conqueror's axe",
+          "chinese": "霸王之斧"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列霸王之斧，已有对应系列装备资料。"
+    },
+    {
+      "source": "はがねのはりせん",
+      "translations": [
+        "钢铁折扇"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Slapstick",
+          "english": "Slapstick",
+          "chinese": "钢铁折扇"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列钢铁折扇，已有对应系列装备资料。"
+    },
+    {
+      "source": "まじんのオノ",
+      "translations": [
+        "魔神之斧"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Headsman%27s_axe",
+          "english": "Headsman's axe",
+          "chinese": "魔神之斧"
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列魔神之斧，已有对应系列装备资料。"
+    },
+    {
+      "source": "ゲルダの焼き立てパン",
+      "translations": [
+        "{{term:atlas:ゲルダ}}的现烤面包"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ゲルダ",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "本作歌尔达制作的特定面包，名称引用已有角色词条。"
     }
   ]
 }
