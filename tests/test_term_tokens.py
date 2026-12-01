@@ -403,6 +403,18 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_reviewed_compounds_follow_component_and_allow_override(self):
+  registry=term_tokens.load_registry()
+  report=json.loads((ROOT/'reports/状态设施与面包组合术语依赖.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(report['changes']),23)
+  for c in report['changes']:
+   base=c['base'];name=c['source'];previous=registry['internal'][base]
+   registry['internal'][base]=['新基础词']
+   self.assertIn('新基础词',term_tokens.expand('{{term:internal:'+name+'}}',registry))
+   registry['internal'][base]=previous
+   existing=registry['internal'][name];registry['internal'][name]=['独立完整名']
+   self.assertEqual(term_tokens.expand('{{term:internal:'+name+'}}',registry),'独立完整名')
+   registry['internal'][name]=existing
  def test_merge_family_variants_follow_components_and_full_name(self):
   registry=term_tokens.load_registry();registry['internal']['乗る']=['新骑乘']
   self.assertEqual(term_tokens.expand('{{term:internal:乗る系|0}}',registry),'新骑乘系')
