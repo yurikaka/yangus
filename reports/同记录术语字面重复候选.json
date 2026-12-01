@@ -4,7 +4,7 @@
   "input_sha256": {
     "translation/opening_events_draft.json": "ca0ddbf914d649d48eec3632cf0bf015b84b1c21e0b24bd9720cd897365f89ee",
     "translation/menu_settings_draft.json": "339ce425220705923a7bc39627b0efabe59622907be4109420539e82d7003f21",
-    "translation/part21_full_draft.json": "95ec8c74162aaba20d62071ce1ffcbf06cca4b589f474a7b46f8a2a61e0778c0",
+    "translation/part21_full_draft.json": "766685ea9b4a8d79ea2c5a93cdba57e6a8b86220ca553b87ed3789e95d2985cc",
     "translation/battle_messages_draft.json": "2c6a945ae54aab7a492b2905232087c9fbb4f501f4f9a583aa14b00ecba49946",
     "translation/shared_scenes/slot-4742.json": "9bd1f5ef10b4dd2138cf1070ca429b418db65194a102294037aac0a67e986c3a",
     "translation/shared_scenes/slot-4743.json": "6e171a4f87dc179b1d7b0a50ee0371db65c7acfa3783d983ecab5ae1bdb7d3f9",
@@ -13,7 +13,7 @@
     "translation/shared_scenes/slot-4746.json": "eedc013e049231f958dc9bd33ce5b19585f78714e8c54b7c63ff768922ba9bca",
     "translation/shared_scenes/slot-4747.json": "7f622f9ae290110876da2698e4681fcfc753d1951d9acd2de96ce9f932ef3825",
     "translation/shared_scenes/slot-4750.json": "f0453f7cc2e9ca45018496a56ef47a9bcdb6494be0c51bcd735c7711d702af8c",
-    "translation/shared_scenes/slot-4751.json": "3871765440c45eb081c7862ab0d8ccbbe2008d0462b9d972e4a4163e7da17413",
+    "translation/shared_scenes/slot-4751.json": "d3e7205dbffb983e515bd9a2de1ccc20d58f02e3bb9623288e1e4daf3e50b27f",
     "translation/shared_scenes/slot-4752.json": "7c92d2a67cf902258aa606b7dce54a1be859470f5b42d056c487cb304816bf9d",
     "translation/shared_scenes/slot-4753.json": "c1005508c181ec660cc6c5100e5bcc1cc2f8fc8fc1efb3ffe7e245e09fc66956",
     "translation/shared_scenes/slot-4754.json": "3ef022b6a41258c1002fbf93c3fc23d42c2f70e12ec9e5d28da01905b7c7369d",
@@ -60,7 +60,7 @@
     "translation/mov_scripts/mov01_03.json": "29c458f2c3562989257a862900b8e8890f40119bca7841026b2935cc5ba33154",
     "translation/mov_scripts/mov01_04.json": "6c26843278b4a6f336767f81944ad5d38d9d11888366b1a1d966233b82136e18",
     "translation/mov_scripts/mov01_05.json": "784ebe48994d8203c94a0e985d9889aa5ff3013d2f29c01b1ef925685d669640",
-    "translation/mov_scripts/mov01_06.json": "ddcf9c3a4a8f13b35933ab35d20c0fbf3b12ec535aa54cd6002c1ee4c28b042e",
+    "translation/mov_scripts/mov01_06.json": "a559fb11bfe7a310cf7bb9df4620c103240bc4505b7cf164ff9cc18e18b60544",
     "translation/mov_scripts/mov01_07.json": "e2df4fbda38a9de7bdeafddf29712555ee35c131b4687073c970f9aba95348b8",
     "translation/mov_scripts/mov01_08.json": "da01bae60f9b556489670fc1eb99e3291f0f8ea0cc0ccc6843ce78b845759040",
     "translation/mov_scripts/mov01_09.json": "7ec1ba46063fef4e00d024234aa1b0dfa0f8d6d2878ba6cb753221ebc56ba342",
@@ -74,9 +74,9 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "3ed4fdd4c10b441e277ec1f90c39b7a2120af2da2b4e7d5c898f5e1d2b4a6cb7"
+    "translation/glossary_internal.json": "899f9cbdd66f7e3563672e2759aab5cdefd7a0ca8d87f5b433821181aaa6f80f"
   },
-  "count": 21,
+  "count": 22,
   "candidates": [
     {
       "path": "translation/part21_full_draft.json",
@@ -92,6 +92,21 @@
         184,
         185,
         186
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0032",
+      "source_term": "魔法の水",
+      "translation": "魔法水",
+      "domain": "internal",
+      "variant": 1,
+      "source": "すてきな水差しに　魔法の水を入れることでできた魔法の水差し。ポタの大樹を成長させることができる。",
+      "literal": "在中注入而成的魔法水壶。可以让成长。",
+      "entries": [
+        1661,
+        1662,
+        1663
       ]
     },
     {

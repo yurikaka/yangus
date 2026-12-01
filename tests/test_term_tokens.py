@@ -57,6 +57,17 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual([term_tokens.expand(t,registry) for t in texts],['恐怖大水道','恐怖的大水道'])
   registry['internal']['おそろしの大水道']=['新水道','新的水道']
   self.assertEqual([term_tokens.expand(t,registry) for t in texts],['新水道','新的水道'])
+ def test_breath_staff_follows_context_variant(self):
+  registry=term_tokens.load_registry()
+  staff='{{term:internal:こおりのいきの杖}}'
+  self.assertEqual(term_tokens.expand(staff,registry),'寒冰气息之杖')
+  registry['internal']['こおりのいき'][1]='新冰息'
+  self.assertEqual(term_tokens.expand(staff,registry),'新冰息之杖')
+ def test_magic_water_context_variant_updates_from_glossary(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:魔法の水|1}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'魔法水')
+  registry['internal']['魔法の水'][1]='新魔水'
+  self.assertEqual(term_tokens.expand(marker,registry),'新魔水')
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]

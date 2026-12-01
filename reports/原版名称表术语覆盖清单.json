@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "95ec8c74162aaba20d62071ce1ffcbf06cca4b589f474a7b46f8a2a61e0778c0",
+  "structured_input_sha256": "766685ea9b4a8d79ea2c5a93cdba57e6a8b86220ca553b87ed3789e95d2985cc",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "3ed4fdd4c10b441e277ec1f90c39b7a2120af2da2b4e7d5c898f5e1d2b4a6cb7"
+    "translation/glossary_internal.json": "899f9cbdd66f7e3563672e2759aab5cdefd7a0ca8d87f5b433821181aaa6f80f"
   },
   "summary": {
     "00": {
@@ -20804,7 +20804,7 @@
       "source_spans": [
         "こおりのいき"
       ],
-      "translation": "{{term:internal:こおりのいき}}",
+      "translation": "{{term:internal:こおりのいき|0}}",
       "expanded_translation": "冰之气息",
       "status": "完整术语引用"
     },

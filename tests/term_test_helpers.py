@@ -131,9 +131,14 @@ DOTTED=json.loads((ROOT/'reports/姓名逐字间隔术语绑定.json').read_text
 DOTTED_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in DOTTED}
 DUNGEON_VARIANTS=json.loads((ROOT/'reports/恐怖大水道语境变体绑定.json').read_text(encoding='utf-8'))['changes']
 DUNGEON_VARIANTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in DUNGEON_VARIANTS}
+WATER_BREATH=json.loads((ROOT/'reports/魔法水与寒冰气息语境绑定.json').read_text(encoding='utf-8'))['changes']
+WATER_BREATH_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in WATER_BREATH}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in WATER_BREATH_BEFORE:
+  before,after=WATER_BREATH_BEFORE[key]
+  if value==after:value=before
  if key in DUNGEON_VARIANTS_BEFORE:
   before,after=DUNGEON_VARIANTS_BEFORE[key]
   if value==after:value=before

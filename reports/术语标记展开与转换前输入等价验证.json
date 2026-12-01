@@ -1,13 +1,13 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "3ed4fdd4c10b441e277ec1f90c39b7a2120af2da2b4e7d5c898f5e1d2b4a6cb7",
+  "internal_sha256": "899f9cbdd66f7e3563672e2759aab5cdefd7a0ca8d87f5b433821181aaa6f80f",
   "method": "从Git读取转换前结构化消息及登记字幕，展开术语后比较完整JSON；仅对明确列出的原始字节恒等编辑进行归一化，构建时核对源字节。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
     "files": 69,
     "rows": 87886,
-    "tagged_rows": 34558,
+    "tagged_rows": 34559,
     "mismatched_files": 0
   },
   "files": [
@@ -32,7 +32,7 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "95ec8c74162aaba20d62071ce1ffcbf06cca4b589f474a7b46f8a2a61e0778c0",
+      "tagged_sha256": "766685ea9b4a8d79ea2c5a93cdba57e6a8b86220ca553b87ed3789e95d2985cc",
       "rows": 4888,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [
@@ -55,7 +55,7 @@
           "translation": "水"
         }
       ],
-      "tagged_rows": 2788
+      "tagged_rows": 2789
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -132,7 +132,7 @@
     {
       "path": "translation/shared_scenes/slot-4751.json",
       "baseline_sha256": "212d63dcaf1de4c9e134cedce625ca0428fd71171fa91b9de29b09647d956cf6",
-      "tagged_sha256": "3871765440c45eb081c7862ab0d8ccbbe2008d0462b9d972e4a4163e7da17413",
+      "tagged_sha256": "d3e7205dbffb983e515bd9a2de1ccc20d58f02e3bb9623288e1e4daf3e50b27f",
       "rows": 1148,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
@@ -555,7 +555,7 @@
     {
       "path": "translation/mov_scripts/mov01_06.json",
       "baseline_sha256": "5ecfc49c77da284218f0b7f5ce2194947504bac0fd47fc83ccdaeceaa1540098",
-      "tagged_sha256": "ddcf9c3a4a8f13b35933ab35d20c0fbf3b12ec535aa54cd6002c1ee4c28b042e",
+      "tagged_sha256": "a559fb11bfe7a310cf7bb9df4620c103240bc4505b7cf164ff9cc18e18b60544",
       "rows": 32,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],

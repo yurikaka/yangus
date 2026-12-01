@@ -1,0 +1,50 @@
+{
+  "reason": "魔法の水の素是魔法之水的原料，现译省略“之”；こおりのいきの杖的说明明确说明杖会放出こおりのいき。保留现有译文，建立同一词条的语境变体，杖名称递归引用对应能力。以后改名应在词库中同时更新各语境变体。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1384,
+      "id": "6f:0012",
+      "before": "能喷出寒冰气息的杖。",
+      "after": "能喷出{{term:internal:こおりのいき|1}}的杖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1661,
+      "id": "79:0032",
+      "before": "在{{term:internal:すてきな水差し}}中注入{{term:internal:魔法の水}}",
+      "after": "在{{term:internal:すてきな水差し}}中注入{{term:internal:魔法の水|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3985,
+      "id": "ee:0035",
+      "before": "{{term:internal:こおりのいき}}",
+      "after": "{{term:internal:こおりのいき|0}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 687,
+      "id": "83:0128",
+      "before": "　　{{term:internal:マギー}}为了取魔法水的原料，",
+      "after": "　　{{term:internal:マギー}}为了取{{term:internal:魔法の水|1}}的原料，"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 23,
+      "id": "",
+      "before": "「最后注入的是　{{term:internal:魔法の水}}」",
+      "after": "「最后注入的是　{{term:internal:魔法の水|0}}」"
+    }
+  ],
+  "candidate_review": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0032",
+      "source": "できた魔法の水差し",
+      "literal": "魔法水壶",
+      "decision": "不把其中“魔法水”绑定为魔法の水",
+      "reason": "此处魔法の水差し指制作出来的魔法水壶，水差し是水壶，不能把跨越水差し的字面匹配视为独立的魔法の水。"
+    }
+  ]
+}
