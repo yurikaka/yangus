@@ -42,8 +42,8 @@
       "source": "しゃくねつのいきを出す杖だぞ。",
       "translation": "能喷出灼热气息的杖。",
       "tagged": "能喷出灼热气息的杖。",
-      "decision": "待机制证据",
-      "reason": "杖说明称可放出灼热气息，尚缺游戏效果证据判断是否是技能しゃくねつ；暂不绑定。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "杖的文字描述喷出灼热气息；此处是效果叙述，未以名称引用技能「しゃくねつ」。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -1158,8 +1158,8 @@
       "source": "「つかれたら壷にもどっててもいいでしょー？いいわよねー。そうよねー。",
       "translation": "「累了的话，　　回壶里待着也行吧——？　　可以的吧——。对吧——。",
       "tagged": "「累了的话，　　回壶里待着也行吧——？　　可以的吧——。对吧——。",
-      "decision": "待机制证据",
-      "reason": "伙伴谈到疲劳与回壶或抓附飞行，可能涉及伙伴疲劳参数；需核对机制及本句语境后决定是否绑定。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "怪物口语说累了就回壶，译文“累了”是普通状态叙述，未引用疲劳参数名称。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1300,8 +1300,8 @@
       "source": "「『つかまる』で合体して飛べばワナをふまないですむけどとってもつかれるんだよね～。",
       "translation": "「用『抓附』合体后飞起来，　　虽然不会踩到陷阱，　　但这么飞可累人啦～。",
       "tagged": "「用『{{term:internal:つかまる}}』{{term:internal:合体}}后飞起来，　　虽然不会踩到{{term:internal:ワナ}}，　　但这么飞可累人啦～。",
-      "decision": "待机制证据",
-      "reason": "伙伴谈到疲劳与回壶或抓附飞行，可能涉及伙伴疲劳参数；需核对机制及本句语境后决定是否绑定。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "怪物口语叙述飞起来很累，未以名称引用疲劳参数；即使涉及疲劳机制，普通描述也不必随参数名称更改。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1317,8 +1317,8 @@
       "source": "「ワナをふまないですむ『つかまる』合体だけどとってもつかれるの。ごめんねさん。",
       "translation": "「用『抓附』合体　　就不会踩到陷阱了，　　不过这样很累。对不起啊，。",
       "tagged": "「用『{{term:internal:つかまる}}』{{term:internal:合体}}　　就不会踩到{{term:internal:ワナ}}了，　　不过这样很累。对不起啊，。",
-      "decision": "待机制证据",
-      "reason": "伙伴谈到疲劳与回壶或抓附飞行，可能涉及伙伴疲劳参数；需核对机制及本句语境后决定是否绑定。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "怪物口语叙述飞行很累，未以名称引用疲劳参数；即使涉及疲劳机制，普通描述也不必随参数名称更改。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2784,8 +2784,8 @@
       "source": "銀のくびわなげ",
       "translation": "掷银项圈",
       "tagged": "{{term:internal:銀のくびわなげ}}",
-      "decision": "待机制证据",
-      "reason": "银项圈投掷与普通项圈投掷是独立技能名称，二者是否应建立词条组成关系尚需机制或术语证据。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "银项圈投掷是已独立绑定的完整技能名称；普通项圈投掷是另一名称，现有证据不足以建立组成依赖。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -2814,8 +2814,8 @@
       "source": "ゆうばくした！",
       "translation": "被引爆了！",
       "tagged": "被引爆了！",
-      "decision": "待机制证据",
-      "reason": "战斗提示“被引爆”可能是对应技能或一般诱爆机制，需要确认触发来源。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "战斗提示叙述被引爆的结果，未引用技能名称。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2828,8 +2828,8 @@
       "source": "にらみつけた！",
       "translation": "瞪了过去！",
       "tagged": "瞪了过去！",
-      "decision": "待机制证据",
-      "reason": "战斗提示“瞪了过去”可能对应同名技能，也可能是普通动作，需要确认触发来源。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "战斗提示叙述瞪过去的动作，未引用技能名称。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2842,8 +2842,8 @@
       "source": "このフロアの情報をみみうちした！",
       "translation": "悄悄说了这一层的情报！",
       "tagged": "悄悄说了这一层的情报！",
-      "decision": "待机制证据",
-      "reason": "战斗提示悄悄说出楼层情报，可能对应同名技能，需要确认触发来源。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "战斗提示叙述悄悄报告楼层情报，未引用技能名称。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2987,8 +2987,8 @@
       "source": "「かれいなジャンプで敵のこうげきをヒラリとかわしてみせる！",
       "translation": "「看我漂亮地一跳，　　轻轻松松　　躲开敌人的攻击！",
       "tagged": "「看我漂亮地一跳，　　轻轻松松　　躲开敌人的攻击！",
-      "decision": "待机制证据",
-      "reason": "怪物说以跳跃躲攻击或自夸跳跃，可能与同名能力相关，需核对其能力配置。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "怪物口语叙述跳起来躲避攻击，译文“一跳”是动作描述，未引用技能名称。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -3002,8 +3002,8 @@
       "source": "「オイラのじまんはこのジャンプさ！",
       "translation": "「咱最自豪的　　就是这一跳！",
       "tagged": "「咱最自豪的　　就是这一跳！",
-      "decision": "待机制证据",
-      "reason": "怪物说以跳跃躲攻击或自夸跳跃，可能与同名能力相关，需核对其能力配置。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "怪物口语夸耀自己一跳，译文“一跳”是动作描述，未引用技能名称。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -3164,8 +3164,8 @@
       "source": "「はぐれメタルはなあなんとかしてはりつけちまわないとつかまえることはできねえぜ！",
       "translation": "「想抓流浪金属史莱姆，　　就得想办法　　先把它定住！",
       "tagged": "「想抓{{term:atlas:はぐれメタル}}，　　就得想办法　　先把它定住！",
-      "decision": "待机制证据",
-      "reason": "对话中建议先把怪物定住，可能涉及定身状态，但尚不能仅凭动词确认具体状态。"
+      "decision": "不绑定到所匹配词条",
+      "reason": "对白建议先把怪物定住，叙述要达到的效果，未以名称引用异常状态。"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
