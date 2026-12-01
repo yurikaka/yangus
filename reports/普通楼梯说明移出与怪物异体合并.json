@@ -1,0 +1,221 @@
+{
+  "reason": "木、铁、水晶楼梯为普通楼梯材质描述，不是本作地名；整句道具说明展开并保留其中人名和道具标记。怪物名的平假名异体改为引用既有片假名词条，确保同一专名更新一致；不新增词条。",
+  "removed_entries": [
+    {
+      "source": "木の階段",
+      "translations": [
+        "木楼梯"
+      ],
+      "category": "迷宫",
+      "status": "项目暂定",
+      "basis": "战斗对白4767，8c:1910、8c:1914、8c:2790、8c:2798、8c:3110、8c:3114",
+      "notes": "植物系、兽系和鸟系伙伴对白均提到寻找木楼梯。原文提到隐藏时写「隐藏的木楼梯」。",
+      "disallowed_variants": [
+        "木之楼梯"
+      ]
+    },
+    {
+      "source": "クリスタルの階段",
+      "translations": [
+        "水晶楼梯"
+      ],
+      "category": "迷宫",
+      "status": "项目暂定",
+      "basis": "战斗对白4767，8c:2230、8c:2238、8c:3254、8c:3258、8c:3558、8c:3566",
+      "notes": "恶魔系、龙系和僵尸系伙伴对白均提到可寻找水晶楼梯。原文提到隐藏时写「隐藏的水晶楼梯」。"
+    },
+    {
+      "source": "鉄の階段",
+      "translations": [
+        "铁楼梯"
+      ],
+      "category": "迷宫",
+      "status": "项目暂定",
+      "basis": "战斗对白4767，8c:2998、8c:3006及水系伙伴同类提示",
+      "notes": "用于水系魔物能够找到的迷宫铁楼梯。原文提到隐藏时写「隐藏的铁楼梯」。"
+    },
+    {
+      "source": "ゲルダからもらったピアス。",
+      "translations": [
+        "{{term:atlas:ゲルダ}}送的{{term:internal:ピアス}}。"
+      ],
+      "category": "道具说明",
+      "status": "项目统一",
+      "basis": "与ゲルダのピアス的项目定译“歌尔达的耳环”一致",
+      "disallowed_variants": [
+        "歌尔达送的耳饰"
+      ],
+      "notes": "道具说明与名称保持一致。"
+    }
+  ],
+  "glossary_changes": [
+    {
+      "source": "まーじりんりん",
+      "variant": 0,
+      "before": "法师铃铃",
+      "after": "{{term:internal:マージリンリン}}"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1664,
+      "id": "79:0033",
+      "before": "{{term:internal:ゲルダからもらったピアス。}}",
+      "after": "{{term:atlas:ゲルダ}}送的{{term:internal:ピアス}}。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4470,
+      "id": "8c:0154",
+      "before": "「隐藏的{{term:internal:鉄の階段}}，",
+      "after": "「隐藏的铁楼梯，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4601,
+      "id": "8c:0198",
+      "before": "隐藏的{{term:internal:クリスタルの階段}}之类的，",
+      "after": "隐藏的水晶楼梯之类的，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4619,
+      "id": "8c:0206",
+      "before": "「隐藏的{{term:internal:クリスタルの階段}}，",
+      "after": "「隐藏的水晶楼梯，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6253,
+      "id": "8c:0818",
+      "before": "　　能发现{{term:internal:鉄の階段}}哦——。",
+      "after": "　　能发现铁楼梯哦——。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6276,
+      "id": "8c:0826",
+      "before": "「就算是隐藏的{{term:internal:鉄の階段}}，",
+      "after": "「就算是隐藏的铁楼梯，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7084,
+      "id": "8c:1110",
+      "before": "　　能找到隐藏的{{term:internal:木の階段}}哦。",
+      "after": "　　能找到隐藏的木楼梯哦。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7094,
+      "id": "8c:1114",
+      "before": "「想在迷宫里找到{{term:internal:木の階段}}，",
+      "after": "「想在迷宫里找到木楼梯，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9229,
+      "id": "8c:1910",
+      "before": "　　找到{{term:internal:木の階段}}。",
+      "after": "　　找到木楼梯。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9239,
+      "id": "8c:1914",
+      "before": "　　隐藏的{{term:internal:木の階段}}，",
+      "after": "　　隐藏的木楼梯，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10108,
+      "id": "8c:2230",
+      "before": "　　{{term:internal:クリスタルの階段}}哦。",
+      "after": "　　水晶楼梯哦。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10128,
+      "id": "8c:2238",
+      "before": "「想找{{term:internal:クリスタルの階段}}的话，",
+      "after": "「想找水晶楼梯的话，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11431,
+      "id": "8c:2790",
+      "before": "　　擅长找到{{term:internal:木の階段}}。",
+      "after": "　　擅长找到木楼梯。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11452,
+      "id": "8c:2798",
+      "before": "「想找隐藏的{{term:internal:木の階段}}，",
+      "after": "「想找隐藏的木楼梯，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12035,
+      "id": "8c:3006",
+      "before": "「想找到隐藏的{{term:internal:鉄の階段}}，",
+      "after": "「想找到隐藏的铁楼梯，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12327,
+      "id": "8c:3110",
+      "before": "　　{{term:internal:木の階段}}哦～。",
+      "after": "　　木楼梯哦～。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12336,
+      "id": "8c:3114",
+      "before": "「隐藏的{{term:internal:木の階段}}",
+      "after": "「隐藏的木楼梯"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12473,
+      "id": "8c:3162",
+      "before": "　　有{{term:internal:木の階段}}、{{term:internal:鉄の階段}}和{{term:internal:クリスタルの階段}}。",
+      "after": "　　有木楼梯、铁楼梯和水晶楼梯。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12684,
+      "id": "8c:3254",
+      "before": "　　绝不会错过{{term:internal:クリスタルの階段}}！",
+      "after": "　　绝不会错过水晶楼梯！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12693,
+      "id": "8c:3258",
+      "before": "「想找{{term:internal:クリスタルの階段}}的话，",
+      "after": "「想找水晶楼梯的话，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13508,
+      "id": "8c:3558",
+      "before": "　　{{term:internal:クリスタルの階段}}……。",
+      "after": "　　水晶楼梯……。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13527,
+      "id": "8c:3566",
+      "before": "「想找到{{term:internal:クリスタルの階段}}，",
+      "after": "「想找到水晶楼梯，"
+    }
+  ],
+  "reference_counts": {
+    "ゲルダからもらったピアス。": 1,
+    "鉄の階段": 5,
+    "クリスタルの階段": 9,
+    "木の階段": 9
+  }
+}

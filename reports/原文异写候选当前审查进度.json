@@ -2,10 +2,10 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "73c07a554b2f9046450e1fecee7da36244ed7a65907546903d5aacc78e2f02be",
+    "reports/原文含名称但译文异写候选.json": "b24a24d7874a3f4176aa0c65e37ba90ad7c32f7c65d57bce4f5a07524a97eeed",
     "reports/原文异写候选重复语境逐项判断.json": "13256a7240ce82d359e4d67be682c66beff216387804c5920b0b73fb5c2a9f4b",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
-    "reports/原文异写候选称谓子串逐项判断.json": "3659229f7a8418df8cf2368abd13d42f9bad1177e03b54a425da9d5ed54f5515"
+    "reports/原文异写候选称谓子串逐项判断.json": "0fbad4a3735d667c1199c108d0014541672a2e37e55a91b682823a66fb279162"
   },
   "count": {
     "不绑定到所匹配词条": 158,

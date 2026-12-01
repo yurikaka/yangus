@@ -6,8 +6,15 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_heading_cleanup(registry):
+def registry_before_stair_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/普通楼梯说明移出与怪物异体合并.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ return old
+
+def registry_before_heading_cleanup(registry):
+ old=registry_before_stair_cleanup(registry)
  report=json.loads((ROOT/'reports/普通说明标题与人名称谓退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -578,6 +585,20 @@ class TermTokenTests(unittest.TestCase):
   names=[e['after'] for e in report['changes'] if '{{term:internal:カーペー}}' in e['after']]
   self.assertTrue(names);registry['internal']['カーペー']=['新卡培']
   self.assertTrue(all('新卡培' in term_tokens.expand(t,registry) for t in names))
+ def test_generic_stairs_removed_and_monster_alias_tracks_base(self):
+  registry=term_tokens.load_registry();old=registry_before_stair_cleanup(registry)
+  report=json.loads((ROOT/'reports/普通楼梯说明移出与怪物异体合并.json').read_text(encoding='utf-8'))
+  removed={e['source'] for e in report['removed_entries']}
+  self.assertTrue(removed.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  for e in report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  registry['internal']['マージリンリン']=['新怪物名']
+  self.assertEqual(term_tokens.expand('{{term:internal:まーじりんりん}}',registry),'新怪物名')
+  names=[e['after'] for e in report['changes'] if '{{term:atlas:ゲルダ}}' in e['after']]
+  self.assertTrue(names);registry['atlas']['ゲルダ']=['新歌尔达']
+  self.assertTrue(all('新歌尔达' in term_tokens.expand(t,registry) for t in names))
  def test_specific_compounds_follow_component_and_allow_override(self):
   registry=term_tokens.load_registry()
   changes=json.loads((ROOT/'reports/高级草魔石大型地雷术语依赖.json').read_text(encoding='utf-8'))['changes']
@@ -653,7 +674,7 @@ class TermTokenTests(unittest.TestCase):
    self.assertIn('更新译名',term_tokens.expand(files[c['path']][c['entry']]['translation'],registry));registry['internal'][key]=previous
  def test_dungeon_terms_preserve_context_and_compound_dependencies(self):
   registry=term_tokens.load_registry()
-  self.assertEqual(term_tokens.expand('{{term:internal:クリスタルの階段}}',registry),'水晶楼梯')
+  self.assertNotIn('クリスタルの階段',registry['internal'])
   registry['internal']['睡眠のワナ']=['新睡眠陷阱']
   self.assertEqual(term_tokens.expand('{{term:internal:睡眠のワナ}}',registry),'新睡眠陷阱')
   report=json.loads((ROOT/'reports/迷宫地形及操作术语绑定.json').read_text(encoding='utf-8'))
