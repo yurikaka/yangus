@@ -1,0 +1,1476 @@
+{
+  "method": "按原版角色怪物表精确日文匹配，逐编号比较转换前原文，并验证当前表项引用对应内部词条或其图鉴主条目。",
+  "limitations": "只核对名称表身份与引用，不单凭表项断定角色、怪物或普通身份描述；无表内精确匹配的词条不在本报告范围。",
+  "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
+  "input_sha256": {
+    "current_table": "ada4052f1a8b13613107305a04fb519eb9e235f7bec95017aa9072d58593cfb7",
+    "baseline_table": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
+    "internal_glossary": "e00d7b5711d30aa4517066b07baee3907b9082933d969e2fc1be39a06f7e4f0a",
+    "atlas_glossary": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8"
+  },
+  "counts": {
+    "entries": 121,
+    "issues": 0
+  },
+  "entries": [
+    {
+      "source": "インヘーラー",
+      "category": "人名",
+      "translations": [
+        "因海勒"
+      ],
+      "ids": [
+        "80:0267",
+        "80:0298",
+        "80:0313"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ポッピ",
+      "category": "人名",
+      "translations": [
+        "波比"
+      ],
+      "ids": [
+        "80:0015"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ヤンパー",
+      "category": "人名",
+      "translations": [
+        "杨帕"
+      ],
+      "ids": [
+        "80:0008"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ドリー",
+      "category": "怪物",
+      "translations": [
+        "多利"
+      ],
+      "ids": [
+        "80:0048"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "マーマン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:マーマン}}"
+      ],
+      "ids": [
+        "80:0256"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ギガントビートル",
+      "category": "怪物",
+      "translations": [
+        "巨型甲虫"
+      ],
+      "ids": [
+        "80:0309"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "れんごくちょう",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:れんごくちょう}}"
+      ],
+      "ids": [
+        "80:0136"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "パペットマン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:パペットマン}}"
+      ],
+      "ids": [
+        "80:0181"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "マペットマン",
+      "category": "怪物",
+      "translations": [
+        "提线木偶人"
+      ],
+      "ids": [
+        "80:0319"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "大きめんどうし",
+      "category": "怪物",
+      "translations": [
+        "大{{term:atlas:きめんどうし}}"
+      ],
+      "ids": [
+        "80:0205"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "モリー",
+      "category": "人名",
+      "translations": [
+        "{{term:atlas:モリー}}"
+      ],
+      "ids": [
+        "80:0044"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "アイアンアント",
+      "category": "怪物",
+      "translations": [
+        "{{term:internal:アンアン}}"
+      ],
+      "ids": [
+        "80:0172"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ガーゴイル",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ガーゴイル}}"
+      ],
+      "ids": [
+        "80:0095"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "スカイフロッグ",
+      "category": "怪物",
+      "translations": [
+        "天空蛙"
+      ],
+      "ids": [
+        "80:0083"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ぐんたいガニ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ぐんたいガニ}}"
+      ],
+      "ids": [
+        "80:0163"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "キングマーマン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:キングマーマン}}"
+      ],
+      "ids": [
+        "80:0258"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "グレイトマーマン",
+      "category": "怪物",
+      "translations": [
+        "大师人鱼怪"
+      ],
+      "ids": [
+        "80:0259"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "マリー",
+      "category": "角色名",
+      "translations": [
+        "玛丽"
+      ],
+      "ids": [
+        "80:0046"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ミルドラース",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ミルドラース}}"
+      ],
+      "ids": [
+        "80:0093",
+        "80:0304"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "シドー",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:シドー}}"
+      ],
+      "ids": [
+        "80:0081"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "バズズ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:バズズ}}"
+      ],
+      "ids": [
+        "80:0192"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "グランバズズ",
+      "category": "怪物",
+      "translations": [
+        "大{{term:atlas:バズズ}}"
+      ],
+      "ids": [
+        "80:0306"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "デスニャーゴ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:デスニャーゴ}}"
+      ],
+      "ids": [
+        "80:0308"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ファーラット",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ファーラット}}"
+      ],
+      "ids": [
+        "80:0118"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "モコモコじゅう",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:モコモコじゅう}}"
+      ],
+      "ids": [
+        "80:0155"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ベロニャーゴ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ベロニャーゴ}}"
+      ],
+      "ids": [
+        "80:0279"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "いたずらもぐら",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:いたずらもぐら}}"
+      ],
+      "ids": [
+        "80:0243"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "さまようよろい",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:さまようよろい}}"
+      ],
+      "ids": [
+        "80:0075"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "オニオーン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:オニオーン}}"
+      ],
+      "ids": [
+        "80:0119"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ベビーサタン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ベビーサタン}}"
+      ],
+      "ids": [
+        "80:0175"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "プリズニャン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:プリズニャン}}"
+      ],
+      "ids": [
+        "80:0278"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "キャタピラー",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:キャタピラー}}"
+      ],
+      "ids": [
+        "80:0299"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "びっくりサタン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:びっくりサタン}}"
+      ],
+      "ids": [
+        "80:0315"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "がいこつけんし",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:がいこつけんし}}"
+      ],
+      "ids": [
+        "80:0085"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ベリアル",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ベリアル}}"
+      ],
+      "ids": [
+        "80:0137"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "スモールグール",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:スモールグール}}"
+      ],
+      "ids": [
+        "80:0162"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "じごくのハサミ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:じごくのハサミ}}"
+      ],
+      "ids": [
+        "80:0186"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ランドアーマー",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ランドアーマー}}"
+      ],
+      "ids": [
+        "80:0235"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "スペクテット",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:スペクテット}}"
+      ],
+      "ids": [
+        "80:0236"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ブチュチュンパ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ブチュチュンパ}}"
+      ],
+      "ids": [
+        "80:0254"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ゲルダ",
+      "category": "角色",
+      "translations": [
+        "{{term:atlas:ゲルダ}}"
+      ],
+      "ids": [
+        "80:0003",
+        "80:0004",
+        "80:0055",
+        "80:0056"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "じごくのよろい",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:じごくのよろい}}"
+      ],
+      "ids": [
+        "80:0131"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "かげのきし",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:かげのきし}}"
+      ],
+      "ids": [
+        "80:0143"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ファイヤーケロッグ",
+      "category": "怪物",
+      "translations": [
+        "烈火蛙"
+      ],
+      "ids": [
+        "80:0139"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "プラズママウス",
+      "category": "怪物",
+      "translations": [
+        "等离子鼠"
+      ],
+      "ids": [
+        "80:0238"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ドラゴンブッシュ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ドラゴン}}草"
+      ],
+      "ids": [
+        "80:0273"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ブラックルーン",
+      "category": "怪物",
+      "translations": [
+        "黑符文"
+      ],
+      "ids": [
+        "80:0225"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "グリゴンダンス",
+      "category": "怪物",
+      "translations": [
+        "格里贡舞者"
+      ],
+      "ids": [
+        "80:0317"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "おどる宝石",
+      "category": "怪物",
+      "translations": [
+        "舞动宝石"
+      ],
+      "ids": [
+        "80:0121"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "笑いぶくろ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:わらいぶくろ}}"
+      ],
+      "ids": [
+        "80:0180"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "シャーマン",
+      "category": "怪物",
+      "translations": [
+        "萨满"
+      ],
+      "ids": [
+        "80:0069"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "おおナメクジ",
+      "category": "怪物",
+      "translations": [
+        "巨型蛞蝓"
+      ],
+      "ids": [
+        "80:0082"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ぐんたいアリ",
+      "category": "怪物",
+      "translations": [
+        "军队蚁"
+      ],
+      "ids": [
+        "80:0092"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "バーサーカー",
+      "category": "怪物",
+      "translations": [
+        "狂战士"
+      ],
+      "ids": [
+        "80:0104"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ゾンビマスター",
+      "category": "怪物",
+      "translations": [
+        "僵尸操纵者"
+      ],
+      "ids": [
+        "80:0122"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "マクロベータ",
+      "category": "怪物",
+      "translations": [
+        "马克洛贝塔"
+      ],
+      "ids": [
+        "80:0123"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "うみうし",
+      "category": "怪物",
+      "translations": [
+        "海蛞蝓"
+      ],
+      "ids": [
+        "80:0138"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ゆうれい",
+      "category": "怪物",
+      "translations": [
+        "幽灵"
+      ],
+      "ids": [
+        "80:0157"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ホロゴースト",
+      "category": "怪物",
+      "translations": [
+        "残暴{{term:atlas:ゴースト}}"
+      ],
+      "ids": [
+        "80:0160"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ラリホーアント",
+      "category": "怪物",
+      "translations": [
+        "{{term:internal:ラリホー}}蚁"
+      ],
+      "ids": [
+        "80:0173"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ディープバイター",
+      "category": "怪物",
+      "translations": [
+        "深海撕咬者"
+      ],
+      "ids": [
+        "80:0234"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ベビーニュート",
+      "category": "怪物",
+      "translations": [
+        "幼崽龙"
+      ],
+      "ids": [
+        "80:0247"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "メラリザード",
+      "category": "怪物",
+      "translations": [
+        "美拉蜥蜴"
+      ],
+      "ids": [
+        "80:0248"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "アイスビックル",
+      "category": "怪物",
+      "translations": [
+        "冰雪钩爪"
+      ],
+      "ids": [
+        "80:0280"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "クローハンズ",
+      "category": "怪物",
+      "translations": [
+        "钩爪手"
+      ],
+      "ids": [
+        "80:0281"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "オーシャンクロー",
+      "category": "怪物",
+      "translations": [
+        "海洋钩爪"
+      ],
+      "ids": [
+        "80:0282"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ダークナイト",
+      "category": "怪物",
+      "translations": [
+        "暗黑骑士"
+      ],
+      "ids": [
+        "80:0292"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "デスカイザー",
+      "category": "怪物",
+      "translations": [
+        "死亡凯撒"
+      ],
+      "ids": [
+        "80:0297"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "タップデビル",
+      "category": "怪物",
+      "translations": [
+        "跳舞恶魔"
+      ],
+      "ids": [
+        "80:0316"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "トルネコ",
+      "category": "角色",
+      "translations": [
+        "特鲁尼克"
+      ],
+      "ids": [
+        "80:0005",
+        "80:0006"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "さそりかまきり",
+      "category": "角色或怪物",
+      "translations": [
+        "蝎子螳螂"
+      ],
+      "ids": [
+        "80:0084"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "テンツク",
+      "category": "角色或怪物",
+      "translations": [
+        "打击蛞蝓"
+      ],
+      "ids": [
+        "80:0103"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ラストテンツク",
+      "category": "角色或怪物",
+      "translations": [
+        "终极{{term:internal:テンツク}}"
+      ],
+      "ids": [
+        "80:0108"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "メガゴーレム",
+      "category": "角色或怪物",
+      "translations": [
+        "超级{{term:atlas:ゴーレム}}"
+      ],
+      "ids": [
+        "80:0126"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ヘルジュラシック",
+      "category": "角色或怪物",
+      "translations": [
+        "地狱猛龙"
+      ],
+      "ids": [
+        "80:0134"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "デーモントード",
+      "category": "角色或怪物",
+      "translations": [
+        "恶魔蟾蜍"
+      ],
+      "ids": [
+        "80:0140"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "キラーマンティス",
+      "category": "角色或怪物",
+      "translations": [
+        "杀手螳螂"
+      ],
+      "ids": [
+        "80:0141"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "メダパニシックル",
+      "category": "角色或怪物",
+      "translations": [
+        "{{term:internal:メダパニ}}镰刀"
+      ],
+      "ids": [
+        "80:0142"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ケダモン",
+      "category": "角色或怪物",
+      "translations": [
+        "猛兽怪"
+      ],
+      "ids": [
+        "80:0156"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "あやしいカゲ",
+      "category": "角色或怪物",
+      "translations": [
+        "可疑之影"
+      ],
+      "ids": [
+        "80:0159"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "プラチナキング",
+      "category": "角色或怪物",
+      "translations": [
+        "白金王"
+      ],
+      "ids": [
+        "80:0169"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "スーパーテンツク",
+      "category": "角色或怪物",
+      "translations": [
+        "超级{{term:internal:テンツク}}"
+      ],
+      "ids": [
+        "80:0176"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "たまねぎマン",
+      "category": "角色或怪物",
+      "translations": [
+        "洋葱侠"
+      ],
+      "ids": [
+        "80:0183"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "コロプリースト",
+      "category": "角色或怪物",
+      "translations": [
+        "小祭司"
+      ],
+      "ids": [
+        "80:0188"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "プチプリースト",
+      "category": "角色或怪物",
+      "translations": [
+        "迷你祭司"
+      ],
+      "ids": [
+        "80:0189"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "コロヒーロー",
+      "category": "角色或怪物",
+      "translations": [
+        "小英雄"
+      ],
+      "ids": [
+        "80:0198"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "コロファイター",
+      "category": "角色或怪物",
+      "translations": [
+        "小战士"
+      ],
+      "ids": [
+        "80:0199"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "コロマージ",
+      "category": "角色或怪物",
+      "translations": [
+        "小法师"
+      ],
+      "ids": [
+        "80:0200"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "サンダーラット",
+      "category": "角色或怪物",
+      "translations": [
+        "雷电鼠"
+      ],
+      "ids": [
+        "80:0209"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "アロードッグ",
+      "category": "角色或怪物",
+      "translations": [
+        "弓箭狗"
+      ],
+      "ids": [
+        "80:0213"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ドッグスナイパー",
+      "category": "角色或怪物",
+      "translations": [
+        "狙击狗"
+      ],
+      "ids": [
+        "80:0214"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "オルテカ",
+      "category": "角色或怪物",
+      "translations": [
+        "欧尔特加"
+      ],
+      "ids": [
+        "80:0222"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "なぞの神官",
+      "category": "角色或怪物",
+      "translations": [
+        "神秘神官"
+      ],
+      "ids": [
+        "80:0223"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "闇の司祭",
+      "category": "角色或怪物",
+      "translations": [
+        "暗之司祭"
+      ],
+      "ids": [
+        "80:0224"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ラストキラーマシン",
+      "category": "角色或怪物",
+      "translations": [
+        "终极{{term:atlas:キラーマシン}}"
+      ],
+      "ids": [
+        "80:0229"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "オオバサミ",
+      "category": "角色或怪物",
+      "translations": [
+        "大剪刀"
+      ],
+      "ids": [
+        "80:0230"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "プチヒーロー",
+      "category": "角色或怪物",
+      "translations": [
+        "迷你英雄"
+      ],
+      "ids": [
+        "80:0232"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "プチマージ",
+      "category": "角色或怪物",
+      "translations": [
+        "迷你法师"
+      ],
+      "ids": [
+        "80:0233"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "はりせんもぐら",
+      "category": "角色或怪物",
+      "translations": [
+        "针鼹鼠"
+      ],
+      "ids": [
+        "80:0237"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "まじんキノコ",
+      "category": "角色或怪物",
+      "translations": [
+        "魔神蘑菇"
+      ],
+      "ids": [
+        "80:0239"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "マンドラゴラ",
+      "category": "角色或怪物",
+      "translations": [
+        "曼德拉草"
+      ],
+      "ids": [
+        "80:0250"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ダンスキャロット",
+      "category": "角色或怪物",
+      "translations": [
+        "跳舞胡萝卜"
+      ],
+      "ids": [
+        "80:0251"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ポイズンキャロット",
+      "category": "角色或怪物",
+      "translations": [
+        "剧毒胡萝卜"
+      ],
+      "ids": [
+        "80:0252"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "リンリン",
+      "category": "角色或怪物",
+      "translations": [
+        "铃铃"
+      ],
+      "ids": [
+        "80:0268"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "アイスチャイム",
+      "category": "角色或怪物",
+      "translations": [
+        "冰铃"
+      ],
+      "ids": [
+        "80:0270"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "樹氷の竜",
+      "category": "角色或怪物",
+      "translations": [
+        "树冰之龙"
+      ],
+      "ids": [
+        "80:0272"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ワンダーフール",
+      "category": "角色或怪物",
+      "translations": [
+        "神奇愚犬"
+      ],
+      "ids": [
+        "80:0274"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "マッドドッグ",
+      "category": "角色或怪物",
+      "translations": [
+        "疯狗"
+      ],
+      "ids": [
+        "80:0275"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ダークデーブル",
+      "category": "角色或怪物",
+      "translations": [
+        "黑暗魔犬"
+      ],
+      "ids": [
+        "80:0276"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "かぶとこぞう",
+      "category": "角色或怪物",
+      "translations": [
+        "独角仙小子"
+      ],
+      "ids": [
+        "80:0286"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "アーマービートル",
+      "category": "角色或怪物",
+      "translations": [
+        "铠甲甲虫"
+      ],
+      "ids": [
+        "80:0287"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "アイアンダッシュ",
+      "category": "角色或怪物",
+      "translations": [
+        "钢铁犀"
+      ],
+      "ids": [
+        "80:0288"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "やみのみつかい",
+      "category": "角色或怪物",
+      "translations": [
+        "黑暗密使"
+      ],
+      "ids": [
+        "80:0289"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "プチファイター",
+      "category": "角色或怪物",
+      "translations": [
+        "迷你战士"
+      ],
+      "ids": [
+        "80:0302"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ゴールデンドラゴン",
+      "category": "角色或怪物",
+      "translations": [
+        "黄金{{term:atlas:ドラゴン}}"
+      ],
+      "ids": [
+        "80:0303"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "スカルマスター",
+      "category": "角色或怪物",
+      "translations": [
+        "骷髅大师"
+      ],
+      "ids": [
+        "80:0305"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ビッグハンマー",
+      "category": "角色或怪物",
+      "translations": [
+        "大锤"
+      ],
+      "ids": [
+        "80:0307"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ジャイアントホーン",
+      "category": "角色或怪物",
+      "translations": [
+        "巨型长角"
+      ],
+      "ids": [
+        "80:0311"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ヘルワーム",
+      "category": "角色或怪物",
+      "translations": [
+        "地狱蠕虫"
+      ],
+      "ids": [
+        "80:0312"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "めいおうのかげ",
+      "category": "角色或怪物",
+      "translations": [
+        "冥王之影"
+      ],
+      "ids": [
+        "80:0314"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    },
+    {
+      "source": "ドールマスター",
+      "category": "角色或怪物",
+      "translations": [
+        "玩偶大师"
+      ],
+      "ids": [
+        "80:0320"
+      ],
+      "status": "名称表身份匹配",
+      "issues": []
+    }
+  ]
+}
