@@ -4,13 +4,13 @@
   "input_sha256": {
     "translation/glossary_internal.json": "e00d7b5711d30aa4517066b07baee3907b9082933d969e2fc1be39a06f7e4f0a",
     "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
-    "reports/道具术语范围逐项决定.json": "8b9b984be3b900883431363c59e0cc43886fce5b04644a56e0a481b61860be0f",
+    "reports/道具术语范围逐项决定.json": "3130717cedbf15e8d036520eead0f488b984baf1a6007a5eaa60d31baf18948a",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8"
   },
   "count": 68,
   "decisions": {
-    "人工确认保留": 61,
-    "待逐项判断": 7
+    "人工确认保留": 63,
+    "待逐项判断": 5
   },
   "entries": [
     {
@@ -315,8 +315,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "本作名称表中存在该名称；检索本地377份DQ Wiki缓存未找到日文同名记录。仅凭名称表不能判断其是否为本作或DQ系列专名，暂保留待核实。",
+      "scope_decision": "人工确认保留",
+      "reason": "民间DQ系列辞典明确列出该道具在特鲁尼克1、2、3及本作出现；保留已有系列道具名称。来源和本作攻略表行见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
@@ -708,7 +708,7 @@
       "references": [],
       "nested_terms": [],
       "scope_decision": "待逐项判断",
-      "reason": "本作名称表中存在该名称；检索本地377份DQ Wiki缓存未找到日文同名记录。仅凭名称表不能判断其是否为本作或DQ系列专名，暂保留待核实。",
+      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
@@ -744,7 +744,7 @@
       ],
       "nested_terms": [],
       "scope_decision": "待逐项判断",
-      "reason": "本作名称表中存在该名称；检索本地377份DQ Wiki缓存未找到日文同名记录。仅凭名称表不能判断其是否为本作或DQ系列专名，暂保留待核实。",
+      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
@@ -798,7 +798,7 @@
       ],
       "nested_terms": [],
       "scope_decision": "待逐项判断",
-      "reason": "本作名称表中存在该名称；检索本地377份DQ Wiki缓存未找到日文同名记录。仅凭名称表不能判断其是否为本作或DQ系列专名，暂保留待核实。",
+      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
@@ -902,7 +902,7 @@
       ],
       "nested_terms": [],
       "scope_decision": "待逐项判断",
-      "reason": "本作名称表中存在该名称；检索本地377份DQ Wiki缓存未找到日文同名记录。仅凭名称表不能判断其是否为本作或DQ系列专名，暂保留待核实。",
+      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
@@ -919,8 +919,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "本作名称表中存在该名称；检索本地377份DQ Wiki缓存未找到日文同名记录。仅凭名称表不能判断其是否为本作或DQ系列专名，暂保留待核实。",
+      "scope_decision": "人工确认保留",
+      "reason": "民间DQ系列辞典记载该具名武器出现在特鲁尼克3及本作；保留已有系列装备名称。来源和本作攻略表行见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
@@ -1300,7 +1300,7 @@
       ],
       "nested_terms": [],
       "scope_decision": "待逐项判断",
-      "reason": "本作名称表中存在该名称；检索本地377份DQ Wiki缓存未找到日文同名记录。仅凭名称表不能判断其是否为本作或DQ系列专名，暂保留待核实。",
+      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {

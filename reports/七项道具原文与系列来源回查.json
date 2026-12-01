@@ -1,0 +1,66 @@
+{
+  "method": "只读访问本作攻略的武器、盾、卷轴及法杖表，按日文原名提取对应表行；系列出处另列民间辞典。",
+  "limitations": "攻略仅证明本作中存在该名称，不单独证明专名或系列独有；民间辞典并非官方资料，不证明官方中文译名。",
+  "access_date": "2026-12-01",
+  "game_guide": {
+    "weapon": {
+      "url": "https://miya.s16.xrea.com/yangus/item/buki.html",
+      "sha256": "13cd61e73ceec3cbb491203e5d0eb4918b58df9e9df8ba95c997f7fbc7e00a44",
+      "matches": {
+        "イーグルアイ": [
+          "イーグルアイ 1 +15 15000 2 必 ・・・・・・・・恐・・闘庭宮・竜・魔"
+        ],
+        "じごくのやいば": [
+          "じごくのやいば 7 +15 7000 6 痺 ・・・・・・・・恐・・闘庭宮・竜夢魔"
+        ],
+        "はんごろしの剣": [
+          "はんごろしの剣 1 +0 30000 2 半 ・・・・・・・・恐・幻・庭宮・竜夢魔"
+        ],
+        "ブレッドハンド": [
+          "ブレッドハンド 2 +15 3000 2 パ ・・・・・・・・恐・・闘庭宮・竜夢魔"
+        ]
+      }
+    },
+    "shield": {
+      "url": "https://miya.s16.xrea.com/yangus/item/tate.html",
+      "sha256": "8853942446ebf86539d286eb6b67e5539958bdb1c2b4f580cf150041a05ea992",
+      "matches": {
+        "ホワイトクロス": [
+          "ホワイトクロス 5 +10 3600 3 氷 ・・・・・・・盗恐・・闘庭宮・竜夢魔"
+        ]
+      }
+    },
+    "scroll": {
+      "url": "https://miya.s16.xrea.com/yangus/item/makimono.html",
+      "sha256": "39e974072ab6aa5e65c854bffac20ac4376385841cab6afef96bf968c6bded5e",
+      "matches": {
+        "聖域の巻物": [
+          "聖域の巻物 2000 置いた場所では打撃を受けない、一度置くと拾えない ・・・水奈灼・盗恐・幻闘庭宮・竜夢魔"
+        ]
+      }
+    },
+    "staff": {
+      "url": "https://miya.s16.xrea.com/yangus/item/tue.html",
+      "sha256": "c761da4dd721789484bf49b1c81b63cd584f60e44f22826c2da080e25b6cc991",
+      "matches": {
+        "雷神の杖": [
+          "雷神の杖 120 100のダメージを与える ・・・・・・・・恐・・闘庭宮・竜夢魔"
+        ]
+      }
+    }
+  },
+  "series_evidence": [
+    {
+      "source": "聖域の巻物",
+      "url": "https://wikiwiki.jp/dqdic3rd/%E3%80%90%E8%81%96%E5%9F%9F%E3%81%AE%E5%B7%BB%E7%89%A9%E3%80%91",
+      "evidence": "页面概述指出该卷轴出现在不可思议迷宫系列，目录列出特鲁尼克1、2、3和少年杨格斯。",
+      "source_type": "DQ系列民间辞典"
+    },
+    {
+      "source": "ブレッドハンド",
+      "url": "https://w.atwiki.jp/dq_dictionary_2han/pages/3965.html",
+      "evidence": "搜索索引摘要记录“トルネコ3、少年ヤンガスに登場する武器”；第三版辞典页面也列出特鲁尼克3与少年杨格斯。",
+      "source_type": "DQ系列民间辞典与搜索摘要"
+    }
+  ]
+}
