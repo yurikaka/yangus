@@ -1,9 +1,9 @@
-import json,sys,tempfile,unittest
+import collections,copy,json,sys,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
+import tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
@@ -40,6 +40,24 @@ class TermTokenTests(unittest.TestCase):
   registry=term_tokens.load_registry(); registry['internal']['好物'][2]='爱食'
   rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
   self.assertIn('爱食草类道具',term_tokens.expand(rows[11748]['translation'],registry))
+ def test_all_sliced_term_references_follow_short_and_long_updates(self):
+  registry=term_tokens.load_registry(); groups=collections.defaultdict(list)
+  for path in tokenize_terminology.paths():
+   for row in json.loads(path.read_text(encoding='utf-8')):
+    for m in term_tokens.MARKER.finditer(row.get('translation','')):
+     domain,key,index,start,end,style=m.groups()
+     if start is not None:
+      self.assertIsNone(style)
+      groups[(str(path),row.get('id'),domain,key,index)].append((int(start),int(end) if end else None,m.group()))
+  self.assertTrue(groups)
+  for (_,_,domain,key,index),parts in groups.items():
+   parts.sort(key=lambda p:p[0]); self.assertEqual(parts[0][0],0)
+   self.assertIsNone(parts[-1][1])
+   for left,right in zip(parts,parts[1:]):self.assertEqual(left[1],right[0])
+   for replacement in ('新','更新后的新名称'):
+    changed=copy.deepcopy(registry); n=int(index) if index is not None else 0
+    changed[domain][key][n]=replacement
+    self.assertEqual(''.join(term_tokens.expand(p[2],changed) for p in parts),replacement)
  def test_paralysis_effect_follows_glossary(self):
   registry=term_tokens.load_registry();registry['internal']['マヒ']=['新状态']
   rows=json.loads((ROOT/'translation/shared_scenes/slot-4750.json').read_text(encoding='utf-8'))
