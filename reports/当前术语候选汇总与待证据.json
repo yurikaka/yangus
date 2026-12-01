@@ -2,13 +2,13 @@
   "method": "按文件、编号、原文词条或中文候选与既有逐项判断对照，并单列四个新增同形候选；所有当前扫描候选均保留决定和原因。",
   "limitations": "只汇总这三类扫描的当前结果；不能覆盖未入库专名、未匹配简称、扫描误差或其他历史报告中的候选。暂不绑定表示当前缺证据，不是已证实对象无关。",
   "source_sha256": {
-    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形文本候选.json": "c4f5ab35aa789b5c9c185d04d28bd6a89707650fad4e2121e92b48568af5a589",
+    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形文本候选.json": "a00d0328fcc6f9a39d48e26ceb4372a869e546b0e222f96f38a2955f3e894211",
     "/home/yurikaka/dev/yangus/reports/术语标记剩余同形候选判断.json": "c4cbfb1e7f86817ec8fcaf296479768ef65112ed9fd0e513ef48215be7597160",
     "/home/yurikaka/dev/yangus/reports/能力术语剩余候选语境判断.json": "f1c7d064e43453ba5173c0197b86409d67859e8acb30b501d6361722911bff1a",
-    "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "15095593b5421367a9590ab2a32bdeef709381a5f4fd93eb8dc2a3f6b3f98d49",
+    "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "2fafdcadaaced2cfc3fb6b031c68208914371180c81d07452dc2f21b8b734c99",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选判断.json": "30831e8374f6c771e8adc5f6db4177e573b05df01e629c0d4b6008725f676de9",
     "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "75c55bd44e6ef39b123711487250c3ec68448079bcd821065778e28d4ab8b631",
-    "reports/当前术语原文匹配候选.json": "ac29270c03d8cc8e075a99b4db77e34dced2a5b2d3696d5affe67c5c11941281"
+    "reports/当前术语原文匹配候选.json": "f0e86ed3b666b242ad89cbfa37e53a7a47b02089f70aed7e9a2d096721c60bcb"
   },
   "counts": {
     "不绑定": 98,
@@ -43,6 +43,15 @@
       "candidate": "魔法水",
       "status": "不绑定",
       "reason": "魔法水壶对应魔法の水差し，魔法修饰水壶；中文前缀不是独立道具魔法の水。前一片段的魔法之水已绑定。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/part21_full_draft.json",
+      "id": "3c:0036",
+      "entry": 3317,
+      "candidate": "海狮",
+      "status": "不绑定",
+      "reason": "未鉴定卷轴使用普通海狮作为外观名称，日文アシカ不是怪物シーライオン。"
     },
     {
       "kind": "中文同形",
@@ -927,14 +936,6 @@
       "candidate": "とくせい",
       "status": "不绑定",
       "reason": "此处说看清合体的特性，指合体方式的一般性质，不是怪物能力分类中的特性。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/mov00_prologue_draft.json",
-      "id": "#13",
-      "candidate": "あやしい壷",
-      "status": "不绑定",
-      "reason": "序章描述壶看起来可疑；原文虽同形，未鉴定壶名称表与剧情中的壶没有身份对应证据。"
     },
     {
       "kind": "原文精确匹配",

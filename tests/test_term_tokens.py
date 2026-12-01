@@ -734,13 +734,16 @@ class TermTokenTests(unittest.TestCase):
   registry['internal']['怪物系别:虫']=['虫族']
   item=next(e for e in report['identity_raw_additions'] if e['id']=='ed:0005')
   self.assertEqual(term_tokens.expand(item['translation'],registry),'虫族')
- def test_unidentified_names_are_independent_and_update_from_glossary(self):
-  registry=term_tokens.load_registry();report=json.loads((ROOT/'reports/未鉴定名称表完整术语绑定.json').read_text(encoding='utf-8'))
-  self.assertEqual(len(report['changes']),400);self.assertEqual(len(report['skipped']),1)
+ def test_random_unidentified_appearance_labels_are_literal(self):
+  registry=term_tokens.load_registry()
+  report=json.loads((ROOT/'reports/未鉴定随机外观普通名称退出术语管理.json').read_text(encoding='utf-8'))
+  removed={e['source'] for e in report['removed_entries']}
+  self.assertEqual(len(removed),406)
+  self.assertTrue(removed.isdisjoint(registry['internal']))
   rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
   for change in report['changes']:
-   key=change['source'];previous=registry['internal'][key];registry['internal'][key]=['新未鉴定名称']
-   self.assertEqual(term_tokens.expand(rows[change['entry']]['translation'],registry),'新未鉴定名称');registry['internal'][key]=previous
+   for marker in term_tokens.MARKER.finditer(rows[change['entry']]['translation']):
+    self.assertFalse(marker.group(1)=='internal' and marker.group(2) in removed)
  def test_topic_titles_update_full_names_and_components(self):
   registry=term_tokens.load_registry();registry['internal']['戦闘']=['新战斗']
   self.assertEqual(term_tokens.expand('{{term:internal:戦闘勝利}}',registry),'新战斗胜利')

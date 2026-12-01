@@ -2,13 +2,13 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "68626f75c991d51503cc150501edb9078c28cdfd9ec0769e0a5f9dcc6210e044",
+    "reports/原文含名称但译文异写候选.json": "908747cf94c9e3bc7cc96187feb2a17c7a6b36460e49f11bf8893bac4e90ddd8",
     "reports/原文异写候选重复语境逐项判断.json": "fdef9a4c536bf1d255609894d126aaf7b95f09c5fc57aec97939139103bffe3d",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
-    "reports/原文异写候选称谓子串逐项判断.json": "7a09ef8c5b5cf0f73afe9f7d53c15219bce4efbaf3523d40ac0b32d8df73995e"
+    "reports/原文异写候选称谓子串逐项判断.json": "4607c770901377e155b75bb0171b91df653e36fcd037ddd3522396cb6ab13daf"
   },
   "count": {
-    "不绑定到所匹配词条": 466,
+    "不绑定到所匹配词条": 426,
     "不绑定": 36,
     "已独立绑定": 7,
     "待语境证据": 1
@@ -53,19 +53,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/opening_events_draft.json",
-      "id": "83:0113",
-      "entries": [
-        222,
-        223
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -655,30 +642,6 @@
     },
     {
       "path": "translation/part21_full_draft.json",
-      "id": "32:0046",
-      "entries": [
-        3072
-      ],
-      "domain": "internal",
-      "source_term": "やすそうな武器",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自なげやすそうな武器中的字符片段，是容易投掷的武器，不是便宜的武器。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "34:0011",
-      "entries": [
-        3137
-      ],
-      "domain": "internal",
-      "source_term": "パールの指輪",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配属于オパールの指輪，即欧泊戒指，而非珍珠戒指。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
       "id": "34:0033",
       "entries": [
         3159
@@ -698,31 +661,7 @@
       "domain": "internal",
       "source_term": "イオラ",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配属于アイオライト，即堇青石，并非伊欧拉咒文。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "35:0042",
-      "entries": [
-        3218
-      ],
-      "domain": "internal",
-      "source_term": "アリのお守り",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配属于シロアリのお守り，即白蚁护符，并非蚂蚁护符。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "3c:0036",
-      "entries": [
-        3317
-      ],
-      "domain": "internal",
-      "source_term": "シカの巻物",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配属于アシカの巻物，即海狮卷轴，并非鹿卷轴。",
+      "reason": "原文アイオライト是堇青石的材料名称，イオラ只是其中的文字子串，不是咒文名。",
       "basis": "语境逐项判断"
     },
     {
@@ -2179,19 +2118,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1764",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:1941",
       "entries": [
         312,
@@ -2560,19 +2486,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4743.json",
-      "id": "83:0046",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4743.json",
       "id": "83:0223",
       "entries": [
         312,
@@ -2599,19 +2512,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0347",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4744.json",
       "id": "83:0524",
       "entries": [
         312,
@@ -2634,19 +2534,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4745.json",
-      "id": "83:0268",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -2709,19 +2596,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0495",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -2835,19 +2709,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4747.json",
-      "id": "83:0247",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4747.json",
       "id": "83:0424",
       "entries": [
         312,
@@ -2883,19 +2744,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4750.json",
-      "id": "83:0356",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -2936,19 +2784,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0317",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -3053,19 +2888,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0161",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4752.json",
       "id": "83:0338",
       "entries": [
         312,
@@ -3134,19 +2956,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0541",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -3220,19 +3029,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4754.json",
-      "id": "83:0167",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4754.json",
       "id": "83:0344",
       "entries": [
         312,
@@ -3259,19 +3055,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4755.json",
-      "id": "83:0045",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4755.json",
       "id": "83:0222",
       "entries": [
         312,
@@ -3294,19 +3077,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4757.json",
-      "id": "83:0146",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -3378,19 +3148,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4758.json",
-      "id": "83:0349",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -3499,19 +3256,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4766.json",
-      "id": "83:0049",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4766.json",
       "id": "83:0226",
       "entries": [
         312,
@@ -3534,19 +3278,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0949",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -3762,19 +3493,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0724",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0901",
       "entries": [
         312,
@@ -3949,19 +3667,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0728",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0905",
       "entries": [
         312,
@@ -4105,19 +3810,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0729",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -4329,19 +4021,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0740",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
       "id": "83:0917",
       "entries": [
         312,
@@ -4524,19 +4203,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0724",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0901",
       "entries": [
         312,
@@ -4680,19 +4346,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0718",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -4872,19 +4525,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0726",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0903",
       "entries": [
         312,
@@ -5028,19 +4668,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0727",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -5192,19 +4819,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0735",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
       "id": "83:0912",
       "entries": [
         312,
@@ -5348,19 +4962,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0727",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -5540,19 +5141,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0743",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0920",
       "entries": [
         312,
@@ -5710,19 +5298,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0838",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -5916,19 +5491,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0729",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0906",
       "entries": [
         312,
@@ -6072,19 +5634,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0725",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -6236,19 +5785,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0731",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
       "id": "83:0908",
       "entries": [
         312,
@@ -6392,19 +5928,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0717",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {
@@ -6556,19 +6079,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0716",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
       "id": "83:0893",
       "entries": [
         312,
@@ -6716,19 +6226,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0709",
-      "entries": [
-        72,
-        73
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
       "id": "83:0886",
       "entries": [
         312,
@@ -6872,19 +6369,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/prison_dialogue_draft.json",
-      "id": "83:0121",
-      "entries": [
-        147,
-        148
-      ],
-      "domain": "internal",
-      "source_term": "ほそい壷",
-      "decision": "不绑定到所匹配词条",
-      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
       "basis": "语境逐项判断"
     },
     {

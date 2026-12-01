@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "da6f4da843a1f26841b444358093f1a44cd1452671dd6e8801a66ce4f8e99483",
+  "structured_input_sha256": "913cc010d4a7cdb123dd0642e0f81858e2cbf6e3691e9ca78573d22a92ce877b",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "c4ad93831f4d43b77ce8d8570e09127a719a14cfabbf60b8ff06dcbed5df1994"
+    "translation/glossary_internal.json": "64cb72997f15776fe76010731f0a62e89c8d5b325662986cc2658ea175e29c0a"
   },
   "summary": {
     "00": {
@@ -80,28 +80,28 @@
       "完整术语引用": 33
     },
     "32": {
-      "完整术语引用": 50
+      "字面待审": 50
     },
     "33": {
-      "完整术语引用": 50
+      "字面待审": 50
     },
     "34": {
-      "完整术语引用": 50
+      "字面待审": 50
     },
     "35": {
-      "完整术语引用": 50
+      "字面待审": 50
     },
     "3b": {
-      "完整术语引用": 50
+      "字面待审": 50
     },
     "3c": {
-      "完整术语引用": 50
+      "字面待审": 50
     },
     "3d": {
-      "完整术语引用": 50
+      "字面待审": 50
     },
     "3e": {
-      "完整术语引用": 51
+      "字面待审": 51
     },
     "7d": {
       "原版空记录": 13,
@@ -4710,3609 +4710,3609 @@
       "source_spans": [
         "おもそうな武器"
       ],
-      "translation": "{{term:internal:おもそうな武器}}",
+      "translation": "看起来很重的武器",
       "expanded_translation": "看起来很重的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0001",
       "source_spans": [
         "かるそうな武器"
       ],
-      "translation": "{{term:internal:かるそうな武器}}",
+      "translation": "看起来很轻的武器",
       "expanded_translation": "看起来很轻的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0002",
       "source_spans": [
         "いたそうな武器"
       ],
-      "translation": "{{term:internal:いたそうな武器}}",
+      "translation": "看着就很痛的武器",
       "expanded_translation": "看着就很痛的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0003",
       "source_spans": [
         "つよそうな武器"
       ],
-      "translation": "{{term:internal:つよそうな武器}}",
+      "translation": "看起来很强的武器",
       "expanded_translation": "看起来很强的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0004",
       "source_spans": [
         "よわそうな武器"
       ],
-      "translation": "{{term:internal:よわそうな武器}}",
+      "translation": "看起来很弱的武器",
       "expanded_translation": "看起来很弱的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0005",
       "source_spans": [
         "かたそうな武器"
       ],
-      "translation": "{{term:internal:かたそうな武器}}",
+      "translation": "看起来很坚硬的武器",
       "expanded_translation": "看起来很坚硬的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0006",
       "source_spans": [
         "やわらかそうな武器"
       ],
-      "translation": "{{term:internal:やわらかそうな武器}}",
+      "translation": "看起来很柔软的武器",
       "expanded_translation": "看起来很柔软的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0007",
       "source_spans": [
         "じょうぶそうな武器"
       ],
-      "translation": "{{term:internal:じょうぶそうな武器}}",
+      "translation": "看起来很结实的武器",
       "expanded_translation": "看起来很结实的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0008",
       "source_spans": [
         "もろそうな武器"
       ],
-      "translation": "{{term:internal:もろそうな武器}}",
+      "translation": "看起来很脆的武器",
       "expanded_translation": "看起来很脆的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0009",
       "source_spans": [
         "おおきそうな武器"
       ],
-      "translation": "{{term:internal:おおきそうな武器}}",
+      "translation": "看起来很大的武器",
       "expanded_translation": "看起来很大的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0010",
       "source_spans": [
         "ちいさそうな武器"
       ],
-      "translation": "{{term:internal:ちいさそうな武器}}",
+      "translation": "看起来很小的武器",
       "expanded_translation": "看起来很小的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0011",
       "source_spans": [
         "きれそうな武器"
       ],
-      "translation": "{{term:internal:きれそうな武器}}",
+      "translation": "看起来很锋利的武器",
       "expanded_translation": "看起来很锋利的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0012",
       "source_spans": [
         "きれなさそうな武器"
       ],
-      "translation": "{{term:internal:きれなさそうな武器}}",
+      "translation": "看起来切不动的武器",
       "expanded_translation": "看起来切不动的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0013",
       "source_spans": [
         "うつくしそうな武器"
       ],
-      "translation": "{{term:internal:うつくしそうな武器}}",
+      "translation": "看起来很美的武器",
       "expanded_translation": "看起来很美的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0014",
       "source_spans": [
         "みにくそうな武器"
       ],
-      "translation": "{{term:internal:みにくそうな武器}}",
+      "translation": "看起来很丑的武器",
       "expanded_translation": "看起来很丑的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0015",
       "source_spans": [
         "いたくなさそうな武器"
       ],
-      "translation": "{{term:internal:いたくなさそうな武器}}",
+      "translation": "看着不痛的武器",
       "expanded_translation": "看着不痛的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0016",
       "source_spans": [
         "ふるそうな武器"
       ],
-      "translation": "{{term:internal:ふるそうな武器}}",
+      "translation": "看起来很旧的武器",
       "expanded_translation": "看起来很旧的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0017",
       "source_spans": [
         "あたらしそうな武器"
       ],
-      "translation": "{{term:internal:あたらしそうな武器}}",
+      "translation": "看起来很新的武器",
       "expanded_translation": "看起来很新的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0018",
       "source_spans": [
         "ながそうな武器"
       ],
-      "translation": "{{term:internal:ながそうな武器}}",
+      "translation": "看起来很长的武器",
       "expanded_translation": "看起来很长的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0019",
       "source_spans": [
         "みじかそうな武器"
       ],
-      "translation": "{{term:internal:みじかそうな武器}}",
+      "translation": "看起来很短的武器",
       "expanded_translation": "看起来很短的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0020",
       "source_spans": [
         "くさそうな武器"
       ],
-      "translation": "{{term:internal:くさそうな武器}}",
+      "translation": "看起来很臭的武器",
       "expanded_translation": "看起来很臭的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0021",
       "source_spans": [
         "ごつそうな武器"
       ],
-      "translation": "{{term:internal:ごつそうな武器}}",
+      "translation": "看起来很粗笨的武器",
       "expanded_translation": "看起来很粗笨的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0022",
       "source_spans": [
         "たかそうな武器"
       ],
-      "translation": "{{term:internal:たかそうな武器}}",
+      "translation": "看起来很贵的武器",
       "expanded_translation": "看起来很贵的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0023",
       "source_spans": [
         "やすそうな武器"
       ],
-      "translation": "{{term:internal:やすそうな武器}}",
+      "translation": "看起来很便宜的武器",
       "expanded_translation": "看起来很便宜的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0024",
       "source_spans": [
         "きたなそうな武器"
       ],
-      "translation": "{{term:internal:きたなそうな武器}}",
+      "translation": "看起来很脏的武器",
       "expanded_translation": "看起来很脏的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0025",
       "source_spans": [
         "きれいそうな武器"
       ],
-      "translation": "{{term:internal:きれいそうな武器}}",
+      "translation": "看起来很干净的武器",
       "expanded_translation": "看起来很干净的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0026",
       "source_spans": [
         "こうごうしそうな武器"
       ],
-      "translation": "{{term:internal:こうごうしそうな武器}}",
+      "translation": "看起来富丽堂皇的武器",
       "expanded_translation": "看起来富丽堂皇的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0027",
       "source_spans": [
         "まがまがしそうな武器"
       ],
-      "translation": "{{term:internal:まがまがしそうな武器}}",
+      "translation": "看起来很不祥的武器",
       "expanded_translation": "看起来很不祥的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0028",
       "source_spans": [
         "しんぴてきな武器"
       ],
-      "translation": "{{term:internal:しんぴてきな武器}}",
+      "translation": "很神秘的武器",
       "expanded_translation": "很神秘的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0029",
       "source_spans": [
         "おそろしそうな武器"
       ],
-      "translation": "{{term:internal:おそろしそうな武器}}",
+      "translation": "看起来很可怕的武器",
       "expanded_translation": "看起来很可怕的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0030",
       "source_spans": [
         "あやしげな武器"
       ],
-      "translation": "{{term:internal:あやしげな武器}}",
+      "translation": "形迹可疑的武器",
       "expanded_translation": "形迹可疑的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0031",
       "source_spans": [
         "みわくてきな武器"
       ],
-      "translation": "{{term:internal:みわくてきな武器}}",
+      "translation": "很魅惑的武器",
       "expanded_translation": "很魅惑的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0032",
       "source_spans": [
         "かっこよさそうな武器"
       ],
-      "translation": "{{term:internal:かっこよさそうな武器}}",
+      "translation": "看起来很帅的武器",
       "expanded_translation": "看起来很帅的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0033",
       "source_spans": [
         "かっこわるそうな武器"
       ],
-      "translation": "{{term:internal:かっこわるそうな武器}}",
+      "translation": "看起来很逊的武器",
       "expanded_translation": "看起来很逊的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0034",
       "source_spans": [
         "かろやかな武器"
       ],
-      "translation": "{{term:internal:かろやかな武器}}",
+      "translation": "很轻盈的武器",
       "expanded_translation": "很轻盈的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0035",
       "source_spans": [
         "にぶそうな武器"
       ],
-      "translation": "{{term:internal:にぶそうな武器}}",
+      "translation": "看起来很钝的武器",
       "expanded_translation": "看起来很钝的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0036",
       "source_spans": [
         "いんしょうてきな武器"
       ],
-      "translation": "{{term:internal:いんしょうてきな武器}}",
+      "translation": "让人印象深刻的武器",
       "expanded_translation": "让人印象深刻的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0037",
       "source_spans": [
         "ごうかいな武器"
       ],
-      "translation": "{{term:internal:ごうかいな武器}}",
+      "translation": "很豪迈的武器",
       "expanded_translation": "很豪迈的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0038",
       "source_spans": [
         "さびてそうな武器"
       ],
-      "translation": "{{term:internal:さびてそうな武器}}",
+      "translation": "看起来生锈的武器",
       "expanded_translation": "看起来生锈的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0039",
       "source_spans": [
         "おれそうな武器"
       ],
-      "translation": "{{term:internal:おれそうな武器}}",
+      "translation": "看起来会折断的武器",
       "expanded_translation": "看起来会折断的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0040",
       "source_spans": [
         "するどそうな武器"
       ],
-      "translation": "{{term:internal:するどそうな武器}}",
+      "translation": "看起来很锐利的武器",
       "expanded_translation": "看起来很锐利的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0041",
       "source_spans": [
         "すべりそうな武器"
       ],
-      "translation": "{{term:internal:すべりそうな武器}}",
+      "translation": "看起来很滑的武器",
       "expanded_translation": "看起来很滑的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0042",
       "source_spans": [
         "おとしそうな武器"
       ],
-      "translation": "{{term:internal:おとしそうな武器}}",
+      "translation": "看起来会掉落的武器",
       "expanded_translation": "看起来会掉落的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0043",
       "source_spans": [
         "まがりそうな武器"
       ],
-      "translation": "{{term:internal:まがりそうな武器}}",
+      "translation": "看起来会弯曲的武器",
       "expanded_translation": "看起来会弯曲的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0044",
       "source_spans": [
         "めずらしそうな武器"
       ],
-      "translation": "{{term:internal:めずらしそうな武器}}",
+      "translation": "看起来很稀有的武器",
       "expanded_translation": "看起来很稀有的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0045",
       "source_spans": [
         "ありふれてそうな武器"
       ],
-      "translation": "{{term:internal:ありふれてそうな武器}}",
+      "translation": "看起来很常见的武器",
       "expanded_translation": "看起来很常见的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0046",
       "source_spans": [
         "なげやすそうな武器"
       ],
-      "translation": "{{term:internal:なげやすそうな武器}}",
+      "translation": "看起来很好投掷的武器",
       "expanded_translation": "看起来很好投掷的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0047",
       "source_spans": [
         "つめたそうな武器"
       ],
-      "translation": "{{term:internal:つめたそうな武器}}",
+      "translation": "看起来很冰冷的武器",
       "expanded_translation": "看起来很冰冷的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0048",
       "source_spans": [
         "すっぽぬけそうな武器"
       ],
-      "translation": "{{term:internal:すっぽぬけそうな武器}}",
+      "translation": "看起来会脱手的武器",
       "expanded_translation": "看起来会脱手的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "32:0049",
       "source_spans": [
         "こわれそうな武器"
       ],
-      "translation": "{{term:internal:こわれそうな武器}}",
+      "translation": "看起来会坏掉的武器",
       "expanded_translation": "看起来会坏掉的武器",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0000",
       "source_spans": [
         "もちやすそうな形の盾"
       ],
-      "translation": "{{term:internal:もちやすそうな形の盾}}",
+      "translation": "看起来好拿的盾",
       "expanded_translation": "看起来好拿的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0001",
       "source_spans": [
         "もちにくそうな形の盾"
       ],
-      "translation": "{{term:internal:もちにくそうな形の盾}}",
+      "translation": "看起来难拿的盾",
       "expanded_translation": "看起来难拿的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0002",
       "source_spans": [
         "きになる形の盾"
       ],
-      "translation": "{{term:internal:きになる形の盾}}",
+      "translation": "让人在意的盾",
       "expanded_translation": "让人在意的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0003",
       "source_spans": [
         "きみょうな形の盾"
       ],
-      "translation": "{{term:internal:きみょうな形の盾}}",
+      "translation": "形状奇特的盾",
       "expanded_translation": "形状奇特的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0004",
       "source_spans": [
         "りりしい形の盾"
       ],
-      "translation": "{{term:internal:りりしい形の盾}}",
+      "translation": "威风凛凛的盾",
       "expanded_translation": "威风凛凛的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0005",
       "source_spans": [
         "こうごうしい形の盾"
       ],
-      "translation": "{{term:internal:こうごうしい形の盾}}",
+      "translation": "富丽堂皇的盾",
       "expanded_translation": "富丽堂皇的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0006",
       "source_spans": [
         "はなやかな形の盾"
       ],
-      "translation": "{{term:internal:はなやかな形の盾}}",
+      "translation": "华丽的盾",
       "expanded_translation": "华丽的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0007",
       "source_spans": [
         "みっともない形の盾"
       ],
-      "translation": "{{term:internal:みっともない形の盾}}",
+      "translation": "寒碜的盾",
       "expanded_translation": "寒碜的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0008",
       "source_spans": [
         "りっぱな形の盾"
       ],
-      "translation": "{{term:internal:りっぱな形の盾}}",
+      "translation": "气派的盾",
       "expanded_translation": "气派的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0009",
       "source_spans": [
         "みごとな形の盾"
       ],
-      "translation": "{{term:internal:みごとな形の盾}}",
+      "translation": "精美的盾",
       "expanded_translation": "精美的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0010",
       "source_spans": [
         "すばらしい形の盾"
       ],
-      "translation": "{{term:internal:すばらしい形の盾}}",
+      "translation": "出色的盾",
       "expanded_translation": "出色的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0011",
       "source_spans": [
         "きりっとした形の盾"
       ],
-      "translation": "{{term:internal:きりっとした形の盾}}",
+      "translation": "利落精神的盾",
       "expanded_translation": "利落精神的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0012",
       "source_spans": [
         "みりょくてきな形の盾"
       ],
-      "translation": "{{term:internal:みりょくてきな形の盾}}",
+      "translation": "有魅力的盾",
       "expanded_translation": "有魅力的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0013",
       "source_spans": [
         "センスのよい形の盾"
       ],
-      "translation": "{{term:internal:センスのよい形の盾}}",
+      "translation": "品味出众的盾",
       "expanded_translation": "品味出众的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0014",
       "source_spans": [
         "おしゃれな形の盾"
       ],
-      "translation": "{{term:internal:おしゃれな形の盾}}",
+      "translation": "时髦的盾",
       "expanded_translation": "时髦的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0015",
       "source_spans": [
         "こせい的な形の盾"
       ],
-      "translation": "{{term:internal:こせい的な形の盾}}",
+      "translation": "有个性的盾",
       "expanded_translation": "有个性的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0016",
       "source_spans": [
         "きわどい形の盾"
       ],
-      "translation": "{{term:internal:きわどい形の盾}}",
+      "translation": "造型惊险的盾",
       "expanded_translation": "造型惊险的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0017",
       "source_spans": [
         "きかがく的な形の盾"
       ],
-      "translation": "{{term:internal:きかがく的な形の盾}}",
+      "translation": "几何形状的盾",
       "expanded_translation": "几何形状的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0018",
       "source_spans": [
         "ふぜいのある形の盾"
       ],
-      "translation": "{{term:internal:ふぜいのある形の盾}}",
+      "translation": "别有风韵的盾",
       "expanded_translation": "别有风韵的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0019",
       "source_spans": [
         "かわいらしい形の盾"
       ],
-      "translation": "{{term:internal:かわいらしい形の盾}}",
+      "translation": "可爱的盾",
       "expanded_translation": "可爱的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0020",
       "source_spans": [
         "こっけいな形の盾"
       ],
-      "translation": "{{term:internal:こっけいな形の盾}}",
+      "translation": "滑稽的盾",
       "expanded_translation": "滑稽的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0021",
       "source_spans": [
         "わらわれそうな形の盾"
       ],
-      "translation": "{{term:internal:わらわれそうな形の盾}}",
+      "translation": "像会被嘲笑的盾",
       "expanded_translation": "像会被嘲笑的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0022",
       "source_spans": [
         "ごうかな形の盾"
       ],
-      "translation": "{{term:internal:ごうかな形の盾}}",
+      "translation": "豪华的盾",
       "expanded_translation": "豪华的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0023",
       "source_spans": [
         "おそろしそうな形の盾"
       ],
-      "translation": "{{term:internal:おそろしそうな形の盾}}",
+      "translation": "看起来很可怕的盾",
       "expanded_translation": "看起来很可怕的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0024",
       "source_spans": [
         "きれいな形の盾"
       ],
-      "translation": "{{term:internal:きれいな形の盾}}",
+      "translation": "漂亮的盾",
       "expanded_translation": "漂亮的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0025",
       "source_spans": [
         "まるみのある形の盾"
       ],
-      "translation": "{{term:internal:まるみのある形の盾}}",
+      "translation": "圆润的盾",
       "expanded_translation": "圆润的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0026",
       "source_spans": [
         "あやしい形の盾"
       ],
-      "translation": "{{term:internal:あやしい形の盾}}",
+      "translation": "可疑的盾",
       "expanded_translation": "可疑的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0027",
       "source_spans": [
         "めずらしい形の盾"
       ],
-      "translation": "{{term:internal:めずらしい形の盾}}",
+      "translation": "稀有的盾",
       "expanded_translation": "稀有的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0028",
       "source_spans": [
         "つよそうな形の盾"
       ],
-      "translation": "{{term:internal:つよそうな形の盾}}",
+      "translation": "看起来很强的盾",
       "expanded_translation": "看起来很强的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0029",
       "source_spans": [
         "よわそうな形の盾"
       ],
-      "translation": "{{term:internal:よわそうな形の盾}}",
+      "translation": "看起来很弱的盾",
       "expanded_translation": "看起来很弱的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0030",
       "source_spans": [
         "ハイカラな形の盾"
       ],
-      "translation": "{{term:internal:ハイカラな形の盾}}",
+      "translation": "洋气的盾",
       "expanded_translation": "洋气的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0031",
       "source_spans": [
         "かたそうな形の盾"
       ],
-      "translation": "{{term:internal:かたそうな形の盾}}",
+      "translation": "看起来很坚硬的盾",
       "expanded_translation": "看起来很坚硬的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0032",
       "source_spans": [
         "しんぴてきな形の盾"
       ],
-      "translation": "{{term:internal:しんぴてきな形の盾}}",
+      "translation": "神秘的盾",
       "expanded_translation": "神秘的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0033",
       "source_spans": [
         "ふしぎな形の盾"
       ],
-      "translation": "{{term:internal:ふしぎな形の盾}}",
+      "translation": "不可思议的盾",
       "expanded_translation": "不可思议的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0034",
       "source_spans": [
         "はでな形の盾"
       ],
-      "translation": "{{term:internal:はでな形の盾}}",
+      "translation": "花哨的盾",
       "expanded_translation": "花哨的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0035",
       "source_spans": [
         "じみな形の盾"
       ],
-      "translation": "{{term:internal:じみな形の盾}}",
+      "translation": "朴素的盾",
       "expanded_translation": "朴素的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0036",
       "source_spans": [
         "しぶい形の盾"
       ],
-      "translation": "{{term:internal:しぶい形の盾}}",
+      "translation": "素雅别致的盾",
       "expanded_translation": "素雅别致的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0037",
       "source_spans": [
         "ごうりてきな形の盾"
       ],
-      "translation": "{{term:internal:ごうりてきな形の盾}}",
+      "translation": "设计合理的盾",
       "expanded_translation": "设计合理的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0038",
       "source_spans": [
         "たいらな形の盾"
       ],
-      "translation": "{{term:internal:たいらな形の盾}}",
+      "translation": "扁平的盾",
       "expanded_translation": "扁平的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0039",
       "source_spans": [
         "いような形の盾"
       ],
-      "translation": "{{term:internal:いような形の盾}}",
+      "translation": "形状异常的盾",
       "expanded_translation": "形状异常的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0040",
       "source_spans": [
         "ぶきみな形の盾"
       ],
-      "translation": "{{term:internal:ぶきみな形の盾}}",
+      "translation": "瘆人的盾",
       "expanded_translation": "瘆人的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0041",
       "source_spans": [
         "こふうな形の盾"
       ],
-      "translation": "{{term:internal:こふうな形の盾}}",
+      "translation": "古风的盾",
       "expanded_translation": "古风的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0042",
       "source_spans": [
         "かっこいい形の盾"
       ],
-      "translation": "{{term:internal:かっこいい形の盾}}",
+      "translation": "很帅的盾",
       "expanded_translation": "很帅的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0043",
       "source_spans": [
         "かっこわるい形の盾"
       ],
-      "translation": "{{term:internal:かっこわるい形の盾}}",
+      "translation": "很逊的盾",
       "expanded_translation": "很逊的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0044",
       "source_spans": [
         "すてきな形の盾"
       ],
-      "translation": "{{term:internal:すてきな形の盾}}",
+      "translation": "好看的盾",
       "expanded_translation": "好看的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0045",
       "source_spans": [
         "きもちわるい形の盾"
       ],
-      "translation": "{{term:internal:きもちわるい形の盾}}",
+      "translation": "让人不舒服的盾",
       "expanded_translation": "让人不舒服的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0046",
       "source_spans": [
         "へんな形の盾"
       ],
-      "translation": "{{term:internal:へんな形の盾}}",
+      "translation": "奇怪的盾",
       "expanded_translation": "奇怪的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0047",
       "source_spans": [
         "おもしろい形の盾"
       ],
-      "translation": "{{term:internal:おもしろい形の盾}}",
+      "translation": "有趣的盾",
       "expanded_translation": "有趣的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0048",
       "source_spans": [
         "よくある形の盾"
       ],
-      "translation": "{{term:internal:よくある形の盾}}",
+      "translation": "常见的盾",
       "expanded_translation": "常见的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "33:0049",
       "source_spans": [
         "ごつごつした形の盾"
       ],
-      "translation": "{{term:internal:ごつごつした形の盾}}",
+      "translation": "粗糙不平的盾",
       "expanded_translation": "粗糙不平的盾",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0000",
       "source_spans": [
         "パイロープの指輪"
       ],
-      "translation": "{{term:internal:パイロープの指輪}}",
+      "translation": "镁铝榴石戒指",
       "expanded_translation": "镁铝榴石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0001",
       "source_spans": [
         "アメジストの指輪"
       ],
-      "translation": "{{term:internal:アメジストの指輪}}",
+      "translation": "紫水晶戒指",
       "expanded_translation": "紫水晶戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0002",
       "source_spans": [
         "アクアマリンの指輪"
       ],
-      "translation": "{{term:internal:アクアマリンの指輪}}",
+      "translation": "海蓝宝石戒指",
       "expanded_translation": "海蓝宝石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0003",
       "source_spans": [
         "ダイヤモンドの指輪"
       ],
-      "translation": "{{term:internal:ダイヤモンドの指輪}}",
+      "translation": "钻石戒指",
       "expanded_translation": "钻石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0004",
       "source_spans": [
         "エメラルドの指輪"
       ],
-      "translation": "{{term:internal:エメラルドの指輪}}",
+      "translation": "祖母绿戒指",
       "expanded_translation": "祖母绿戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0005",
       "source_spans": [
         "パールの指輪"
       ],
-      "translation": "{{term:internal:パールの指輪}}",
+      "translation": "珍珠戒指",
       "expanded_translation": "珍珠戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0006",
       "source_spans": [
         "ムーンストーンの指輪"
       ],
-      "translation": "{{term:internal:ムーンストーンの指輪}}",
+      "translation": "月光石戒指",
       "expanded_translation": "月光石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0007",
       "source_spans": [
         "ルビーの指輪"
       ],
-      "translation": "{{term:internal:ルビーの指輪}}",
+      "translation": "红宝石戒指",
       "expanded_translation": "红宝石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0008",
       "source_spans": [
         "ペリドットの指輪"
       ],
-      "translation": "{{term:internal:ペリドットの指輪}}",
+      "translation": "橄榄石戒指",
       "expanded_translation": "橄榄石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0009",
       "source_spans": [
         "サファイアの指輪"
       ],
-      "translation": "{{term:internal:サファイアの指輪}}",
+      "translation": "蓝宝石戒指",
       "expanded_translation": "蓝宝石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0010",
       "source_spans": [
         "トルマリンの指輪"
       ],
-      "translation": "{{term:internal:トルマリンの指輪}}",
+      "translation": "碧玺戒指",
       "expanded_translation": "碧玺戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0011",
       "source_spans": [
         "オパールの指輪"
       ],
-      "translation": "{{term:internal:オパールの指輪}}",
+      "translation": "欧泊戒指",
       "expanded_translation": "欧泊戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0012",
       "source_spans": [
         "トパーズの指輪"
       ],
-      "translation": "{{term:internal:トパーズの指輪}}",
+      "translation": "黄玉戒指",
       "expanded_translation": "黄玉戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0013",
       "source_spans": [
         "シトリンの指輪"
       ],
-      "translation": "{{term:internal:シトリンの指輪}}",
+      "translation": "黄水晶戒指",
       "expanded_translation": "黄水晶戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0014",
       "source_spans": [
         "トルコ石の指輪"
       ],
-      "translation": "{{term:internal:トルコ石の指輪}}",
+      "translation": "绿松石戒指",
       "expanded_translation": "绿松石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0015",
       "source_spans": [
         "ジルコンの指輪"
       ],
-      "translation": "{{term:internal:ジルコンの指輪}}",
+      "translation": "锆石戒指",
       "expanded_translation": "锆石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0016",
       "source_spans": [
         "アンバーの指輪"
       ],
-      "translation": "{{term:internal:アンバーの指輪}}",
+      "translation": "琥珀戒指",
       "expanded_translation": "琥珀戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0017",
       "source_spans": [
         "アゲートの指輪"
       ],
-      "translation": "{{term:internal:アゲートの指輪}}",
+      "translation": "玛瑙戒指",
       "expanded_translation": "玛瑙戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0018",
       "source_spans": [
         "オニキスの指輪"
       ],
-      "translation": "{{term:internal:オニキスの指輪}}",
+      "translation": "黑玛瑙戒指",
       "expanded_translation": "黑玛瑙戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0019",
       "source_spans": [
         "ジェイドの指輪"
       ],
-      "translation": "{{term:internal:ジェイドの指輪}}",
+      "translation": "翡翠戒指",
       "expanded_translation": "翡翠戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0020",
       "source_spans": [
         "マラカイトの指輪"
       ],
-      "translation": "{{term:internal:マラカイトの指輪}}",
+      "translation": "孔雀石戒指",
       "expanded_translation": "孔雀石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0021",
       "source_spans": [
         "メノウの指輪"
       ],
-      "translation": "{{term:internal:メノウの指輪}}",
+      "translation": "玛瑙石戒指",
       "expanded_translation": "玛瑙石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0022",
       "source_spans": [
         "ラピスラズリの指輪"
       ],
-      "translation": "{{term:internal:ラピスラズリの指輪}}",
+      "translation": "青金石戒指",
       "expanded_translation": "青金石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0023",
       "source_spans": [
         "タンザナイトの指輪"
       ],
-      "translation": "{{term:internal:タンザナイトの指輪}}",
+      "translation": "坦桑石戒指",
       "expanded_translation": "坦桑石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0024",
       "source_spans": [
         "ヘマタイトの指輪"
       ],
-      "translation": "{{term:internal:ヘマタイトの指輪}}",
+      "translation": "赤铁矿戒指",
       "expanded_translation": "赤铁矿戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0025",
       "source_spans": [
         "クリソベリルの指輪"
       ],
-      "translation": "{{term:internal:クリソベリルの指輪}}",
+      "translation": "金绿宝石戒指",
       "expanded_translation": "金绿宝石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0026",
       "source_spans": [
         "ロードナイトの指輪"
       ],
-      "translation": "{{term:internal:ロードナイトの指輪}}",
+      "translation": "蔷薇辉石戒指",
       "expanded_translation": "蔷薇辉石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0027",
       "source_spans": [
         "スピネルの指輪"
       ],
-      "translation": "{{term:internal:スピネルの指輪}}",
+      "translation": "尖晶石戒指",
       "expanded_translation": "尖晶石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0028",
       "source_spans": [
         "ネフライトの指輪"
       ],
-      "translation": "{{term:internal:ネフライトの指輪}}",
+      "translation": "软玉戒指",
       "expanded_translation": "软玉戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0029",
       "source_spans": [
         "サーペンティンの指輪"
       ],
-      "translation": "{{term:internal:サーペンティンの指輪}}",
+      "translation": "蛇纹石戒指",
       "expanded_translation": "蛇纹石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0030",
       "source_spans": [
         "アマゾナイトの指輪"
       ],
-      "translation": "{{term:internal:アマゾナイトの指輪}}",
+      "translation": "天河石戒指",
       "expanded_translation": "天河石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0031",
       "source_spans": [
         "カルサイトの指輪"
       ],
-      "translation": "{{term:internal:カルサイトの指輪}}",
+      "translation": "方解石戒指",
       "expanded_translation": "方解石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0032",
       "source_spans": [
         "プラスチックの指輪"
       ],
-      "translation": "{{term:internal:プラスチックの指輪}}",
+      "translation": "塑料戒指",
       "expanded_translation": "塑料戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0033",
       "source_spans": [
         "フローライトの指輪"
       ],
-      "translation": "{{term:internal:フローライトの指輪}}",
+      "translation": "萤石戒指",
       "expanded_translation": "萤石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0034",
       "source_spans": [
         "クリソコーラの指輪"
       ],
-      "translation": "{{term:internal:クリソコーラの指輪}}",
+      "translation": "硅孔雀石戒指",
       "expanded_translation": "硅孔雀石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0035",
       "source_spans": [
         "ウルフェナイトの指輪"
       ],
-      "translation": "{{term:internal:ウルフェナイトの指輪}}",
+      "translation": "钼铅矿戒指",
       "expanded_translation": "钼铅矿戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0036",
       "source_spans": [
         "アズライトの指輪"
       ],
-      "translation": "{{term:internal:アズライトの指輪}}",
+      "translation": "蓝铜矿戒指",
       "expanded_translation": "蓝铜矿戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0037",
       "source_spans": [
         "カイアナイトの指輪"
       ],
-      "translation": "{{term:internal:カイアナイトの指輪}}",
+      "translation": "蓝晶石戒指",
       "expanded_translation": "蓝晶石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0038",
       "source_spans": [
         "アキシナイトの指輪"
       ],
-      "translation": "{{term:internal:アキシナイトの指輪}}",
+      "translation": "斧石戒指",
       "expanded_translation": "斧石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0039",
       "source_spans": [
         "ジャスパーの指輪"
       ],
-      "translation": "{{term:internal:ジャスパーの指輪}}",
+      "translation": "碧玉戒指",
       "expanded_translation": "碧玉戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0040",
       "source_spans": [
         "ジェダイトの指輪"
       ],
-      "translation": "{{term:internal:ジェダイトの指輪}}",
+      "translation": "硬玉戒指",
       "expanded_translation": "硬玉戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0041",
       "source_spans": [
         "カメオの指輪"
       ],
-      "translation": "{{term:internal:カメオの指輪}}",
+      "translation": "浮雕宝石戒指",
       "expanded_translation": "浮雕宝石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0042",
       "source_spans": [
         "ガーネットの指輪"
       ],
-      "translation": "{{term:internal:ガーネットの指輪}}",
+      "translation": "石榴石戒指",
       "expanded_translation": "石榴石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0043",
       "source_spans": [
         "アイオライトの指輪"
       ],
-      "translation": "{{term:internal:アイオライトの指輪}}",
+      "translation": "堇青石戒指",
       "expanded_translation": "堇青石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0044",
       "source_spans": [
         "モルガナイトの指輪"
       ],
-      "translation": "{{term:internal:モルガナイトの指輪}}",
+      "translation": "摩根石戒指",
       "expanded_translation": "摩根石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0045",
       "source_spans": [
         "スギライトの指輪"
       ],
-      "translation": "{{term:internal:スギライトの指輪}}",
+      "translation": "舒俱来石戒指",
       "expanded_translation": "舒俱来石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0046",
       "source_spans": [
         "クォーツの指輪"
       ],
-      "translation": "{{term:internal:クォーツの指輪}}",
+      "translation": "石英戒指",
       "expanded_translation": "石英戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0047",
       "source_spans": [
         "サンストーンの指輪"
       ],
-      "translation": "{{term:internal:サンストーンの指輪}}",
+      "translation": "日光石戒指",
       "expanded_translation": "日光石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0048",
       "source_spans": [
         "アメトリンの指輪"
       ],
-      "translation": "{{term:internal:アメトリンの指輪}}",
+      "translation": "紫黄晶戒指",
       "expanded_translation": "紫黄晶戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "34:0049",
       "source_spans": [
         "スフェーンの指輪"
       ],
-      "translation": "{{term:internal:スフェーンの指輪}}",
+      "translation": "榍石戒指",
       "expanded_translation": "榍石戒指",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0000",
       "source_spans": [
         "カマキリのお守り"
       ],
-      "translation": "{{term:internal:カマキリのお守り}}",
+      "translation": "螳螂护符",
       "expanded_translation": "螳螂护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0001",
       "source_spans": [
         "バッタのお守り"
       ],
-      "translation": "{{term:internal:バッタのお守り}}",
+      "translation": "蚂蚱护符",
       "expanded_translation": "蚂蚱护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0002",
       "source_spans": [
         "カブトムシのお守り"
       ],
-      "translation": "{{term:internal:カブトムシのお守り}}",
+      "translation": "独角仙护符",
       "expanded_translation": "独角仙护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0003",
       "source_spans": [
         "オニヤンマのお守り"
       ],
-      "translation": "{{term:internal:オニヤンマのお守り}}",
+      "translation": "大蜻蜓护符",
       "expanded_translation": "大蜻蜓护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0004",
       "source_spans": [
         "クワガタのお守り"
       ],
-      "translation": "{{term:internal:クワガタのお守り}}",
+      "translation": "锹形虫护符",
       "expanded_translation": "锹形虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0005",
       "source_spans": [
         "カナブンのお守り"
       ],
-      "translation": "{{term:internal:カナブンのお守り}}",
+      "translation": "金龟子护符",
       "expanded_translation": "金龟子护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0006",
       "source_spans": [
         "トンボのお守り"
       ],
-      "translation": "{{term:internal:トンボのお守り}}",
+      "translation": "蜻蜓护符",
       "expanded_translation": "蜻蜓护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0007",
       "source_spans": [
         "クモのお守り"
       ],
-      "translation": "{{term:internal:クモのお守り}}",
+      "translation": "蜘蛛护符",
       "expanded_translation": "蜘蛛护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0008",
       "source_spans": [
         "アブラゼミのお守り"
       ],
-      "translation": "{{term:internal:アブラゼミのお守り}}",
+      "translation": "油蝉护符",
       "expanded_translation": "油蝉护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0009",
       "source_spans": [
         "アリのお守り"
       ],
-      "translation": "{{term:internal:アリのお守り}}",
+      "translation": "蚂蚁护符",
       "expanded_translation": "蚂蚁护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0010",
       "source_spans": [
         "クマバチのお守り"
       ],
-      "translation": "{{term:internal:クマバチのお守り}}",
+      "translation": "熊蜂护符",
       "expanded_translation": "熊蜂护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0011",
       "source_spans": [
         "ムカデのお守り"
       ],
-      "translation": "{{term:internal:ムカデのお守り}}",
+      "translation": "蜈蚣护符",
       "expanded_translation": "蜈蚣护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0012",
       "source_spans": [
         "カゲロウのお守り"
       ],
-      "translation": "{{term:internal:カゲロウのお守り}}",
+      "translation": "蜉蝣护符",
       "expanded_translation": "蜉蝣护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0013",
       "source_spans": [
         "ハエのお守り"
       ],
-      "translation": "{{term:internal:ハエのお守り}}",
+      "translation": "苍蝇护符",
       "expanded_translation": "苍蝇护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0014",
       "source_spans": [
         "ホタルのお守り"
       ],
-      "translation": "{{term:internal:ホタルのお守り}}",
+      "translation": "萤火虫护符",
       "expanded_translation": "萤火虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0015",
       "source_spans": [
         "テントウムシのお守り"
       ],
-      "translation": "{{term:internal:テントウムシのお守り}}",
+      "translation": "瓢虫护符",
       "expanded_translation": "瓢虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0016",
       "source_spans": [
         "カミキリムシのお守り"
       ],
-      "translation": "{{term:internal:カミキリムシのお守り}}",
+      "translation": "天牛护符",
       "expanded_translation": "天牛护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0017",
       "source_spans": [
         "ハンミョウのお守り"
       ],
-      "translation": "{{term:internal:ハンミョウのお守り}}",
+      "translation": "虎甲虫护符",
       "expanded_translation": "虎甲虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0018",
       "source_spans": [
         "ナナフシのお守り"
       ],
-      "translation": "{{term:internal:ナナフシのお守り}}",
+      "translation": "竹节虫护符",
       "expanded_translation": "竹节虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0019",
       "source_spans": [
         "キリギリスのお守り"
       ],
-      "translation": "{{term:internal:キリギリスのお守り}}",
+      "translation": "螽斯护符",
       "expanded_translation": "螽斯护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0020",
       "source_spans": [
         "ゲンゴロウのお守り"
       ],
-      "translation": "{{term:internal:ゲンゴロウのお守り}}",
+      "translation": "龙虱护符",
       "expanded_translation": "龙虱护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0021",
       "source_spans": [
         "ミズスマシのお守り"
       ],
-      "translation": "{{term:internal:ミズスマシのお守り}}",
+      "translation": "豉甲护符",
       "expanded_translation": "豉甲护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0022",
       "source_spans": [
         "アメンボのお守り"
       ],
-      "translation": "{{term:internal:アメンボのお守り}}",
+      "translation": "水黾护符",
       "expanded_translation": "水黾护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0023",
       "source_spans": [
         "タマムシのお守り"
       ],
-      "translation": "{{term:internal:タマムシのお守り}}",
+      "translation": "吉丁虫护符",
       "expanded_translation": "吉丁虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0024",
       "source_spans": [
         "アゲハチョウのお守り"
       ],
-      "translation": "{{term:internal:アゲハチョウのお守り}}",
+      "translation": "凤蝶护符",
       "expanded_translation": "凤蝶护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0025",
       "source_spans": [
         "タガメのお守り"
       ],
-      "translation": "{{term:internal:タガメのお守り}}",
+      "translation": "田鳖护符",
       "expanded_translation": "田鳖护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0026",
       "source_spans": [
         "カのお守り"
       ],
-      "translation": "{{term:internal:カのお守り}}",
+      "translation": "蚊子护符",
       "expanded_translation": "蚊子护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0027",
       "source_spans": [
         "ゾウムシのお守り"
       ],
-      "translation": "{{term:internal:ゾウムシのお守り}}",
+      "translation": "象鼻虫护符",
       "expanded_translation": "象鼻虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0028",
       "source_spans": [
         "アリジゴクのお守り"
       ],
-      "translation": "{{term:internal:アリジゴクのお守り}}",
+      "translation": "蚁狮护符",
       "expanded_translation": "蚁狮护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0029",
       "source_spans": [
         "アブのお守り"
       ],
-      "translation": "{{term:internal:アブのお守り}}",
+      "translation": "牛虻护符",
       "expanded_translation": "牛虻护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0030",
       "source_spans": [
         "ミツバチのお守り"
       ],
-      "translation": "{{term:internal:ミツバチのお守り}}",
+      "translation": "蜜蜂护符",
       "expanded_translation": "蜜蜂护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0031",
       "source_spans": [
         "スズメバチのお守り"
       ],
-      "translation": "{{term:internal:スズメバチのお守り}}",
+      "translation": "胡蜂护符",
       "expanded_translation": "胡蜂护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0032",
       "source_spans": [
         "モンキチョウのお守り"
       ],
-      "translation": "{{term:internal:モンキチョウのお守り}}",
+      "translation": "黄蝶护符",
       "expanded_translation": "黄蝶护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0033",
       "source_spans": [
         "ダンゴムシのお守り"
       ],
-      "translation": "{{term:internal:ダンゴムシのお守り}}",
+      "translation": "鼠妇护符",
       "expanded_translation": "鼠妇护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0034",
       "source_spans": [
         "コオロギのお守り"
       ],
-      "translation": "{{term:internal:コオロギのお守り}}",
+      "translation": "蟋蟀护符",
       "expanded_translation": "蟋蟀护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0035",
       "source_spans": [
         "スズムシのお守り"
       ],
-      "translation": "{{term:internal:スズムシのお守り}}",
+      "translation": "铃虫护符",
       "expanded_translation": "铃虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0036",
       "source_spans": [
         "マツムシのお守り"
       ],
-      "translation": "{{term:internal:マツムシのお守り}}",
+      "translation": "松虫护符",
       "expanded_translation": "松虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0037",
       "source_spans": [
         "サソリのお守り"
       ],
-      "translation": "{{term:internal:サソリのお守り}}",
+      "translation": "蝎子护符",
       "expanded_translation": "蝎子护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0038",
       "source_spans": [
         "クマゼミのお守り"
       ],
-      "translation": "{{term:internal:クマゼミのお守り}}",
+      "translation": "熊蝉护符",
       "expanded_translation": "熊蝉护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0039",
       "source_spans": [
         "ミンミンゼミのお守り"
       ],
-      "translation": "{{term:internal:ミンミンゼミのお守り}}",
+      "translation": "鸣鸣蝉护符",
       "expanded_translation": "鸣鸣蝉护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0040",
       "source_spans": [
         "イナゴのお守り"
       ],
-      "translation": "{{term:internal:イナゴのお守り}}",
+      "translation": "蝗虫护符",
       "expanded_translation": "蝗虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0041",
       "source_spans": [
         "ギンヤンマのお守り"
       ],
-      "translation": "{{term:internal:ギンヤンマのお守り}}",
+      "translation": "银蜻蜓护符",
       "expanded_translation": "银蜻蜓护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0042",
       "source_spans": [
         "シロアリのお守り"
       ],
-      "translation": "{{term:internal:シロアリのお守り}}",
+      "translation": "白蚁护符",
       "expanded_translation": "白蚁护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0043",
       "source_spans": [
         "ミミズのお守り"
       ],
-      "translation": "{{term:internal:ミミズのお守り}}",
+      "translation": "蚯蚓护符",
       "expanded_translation": "蚯蚓护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0044",
       "source_spans": [
         "ゲジゲジのお守り"
       ],
-      "translation": "{{term:internal:ゲジゲジのお守り}}",
+      "translation": "蚰蜒护符",
       "expanded_translation": "蚰蜒护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0045",
       "source_spans": [
         "カイコのお守り"
       ],
-      "translation": "{{term:internal:カイコのお守り}}",
+      "translation": "蚕护符",
       "expanded_translation": "蚕护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0046",
       "source_spans": [
         "ケムシのお守り"
       ],
-      "translation": "{{term:internal:ケムシのお守り}}",
+      "translation": "毛毛虫护符",
       "expanded_translation": "毛毛虫护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0047",
       "source_spans": [
         "タイコウチのお守り"
       ],
-      "translation": "{{term:internal:タイコウチのお守り}}",
+      "translation": "水螳螂护符",
       "expanded_translation": "水螳螂护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0048",
       "source_spans": [
         "オケラのお守り"
       ],
-      "translation": "{{term:internal:オケラのお守り}}",
+      "translation": "蝼蛄护符",
       "expanded_translation": "蝼蛄护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "35:0049",
       "source_spans": [
         "カメムシのお守り"
       ],
-      "translation": "{{term:internal:カメムシのお守り}}",
+      "translation": "椿象护符",
       "expanded_translation": "椿象护符",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0000",
       "source_spans": [
         "あかい草"
       ],
-      "translation": "{{term:internal:あかい草}}",
+      "translation": "红色的草",
       "expanded_translation": "红色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0001",
       "source_spans": [
         "あおい草"
       ],
-      "translation": "{{term:internal:あおい草}}",
+      "translation": "蓝色的草",
       "expanded_translation": "蓝色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0002",
       "source_spans": [
         "きいろい草"
       ],
-      "translation": "{{term:internal:きいろい草}}",
+      "translation": "黄色的草",
       "expanded_translation": "黄色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0003",
       "source_spans": [
         "みどりの草"
       ],
-      "translation": "{{term:internal:みどりの草}}",
+      "translation": "绿色的草",
       "expanded_translation": "绿色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0004",
       "source_spans": [
         "しろい草"
       ],
-      "translation": "{{term:internal:しろい草}}",
+      "translation": "白色的草",
       "expanded_translation": "白色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0005",
       "source_spans": [
         "むらさきの草"
       ],
-      "translation": "{{term:internal:むらさきの草}}",
+      "translation": "紫色的草",
       "expanded_translation": "紫色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0006",
       "source_spans": [
         "ちゃ色の草"
       ],
-      "translation": "{{term:internal:ちゃ色の草}}",
+      "translation": "茶色的草",
       "expanded_translation": "茶色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0007",
       "source_spans": [
         "はい色の草"
       ],
-      "translation": "{{term:internal:はい色の草}}",
+      "translation": "灰色的草",
       "expanded_translation": "灰色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0008",
       "source_spans": [
         "みず色の草"
       ],
-      "translation": "{{term:internal:みず色の草}}",
+      "translation": "浅蓝色的草",
       "expanded_translation": "浅蓝色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0009",
       "source_spans": [
         "きみどりの草"
       ],
-      "translation": "{{term:internal:きみどりの草}}",
+      "translation": "黄绿色的草",
       "expanded_translation": "黄绿色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0010",
       "source_spans": [
         "かっ色の草"
       ],
-      "translation": "{{term:internal:かっ色の草}}",
+      "translation": "褐色的草",
       "expanded_translation": "褐色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0011",
       "source_spans": [
         "こがね色の草"
       ],
-      "translation": "{{term:internal:こがね色の草}}",
+      "translation": "金色的草",
       "expanded_translation": "金色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0012",
       "source_spans": [
         "こうはくの草"
       ],
-      "translation": "{{term:internal:こうはくの草}}",
+      "translation": "琥珀色的草",
       "expanded_translation": "琥珀色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0013",
       "source_spans": [
         "はだ色の草"
       ],
-      "translation": "{{term:internal:はだ色の草}}",
+      "translation": "肤色的草",
       "expanded_translation": "肤色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0014",
       "source_spans": [
         "そら色の草"
       ],
-      "translation": "{{term:internal:そら色の草}}",
+      "translation": "天蓝色的草",
       "expanded_translation": "天蓝色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0015",
       "source_spans": [
         "うすむらさきの草"
       ],
-      "translation": "{{term:internal:うすむらさきの草}}",
+      "translation": "淡紫色的草",
       "expanded_translation": "淡紫色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0016",
       "source_spans": [
         "こん色の草"
       ],
-      "translation": "{{term:internal:こん色の草}}",
+      "translation": "藏青色的草",
       "expanded_translation": "藏青色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0017",
       "source_spans": [
         "つち色の草"
       ],
-      "translation": "{{term:internal:つち色の草}}",
+      "translation": "土色的草",
       "expanded_translation": "土色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0018",
       "source_spans": [
         "ぐんじょう色の草"
       ],
-      "translation": "{{term:internal:ぐんじょう色の草}}",
+      "translation": "群青色的草",
       "expanded_translation": "群青色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0019",
       "source_spans": [
         "オレンジ色の草"
       ],
-      "translation": "{{term:internal:オレンジ色の草}}",
+      "translation": "橙色的草",
       "expanded_translation": "橙色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0020",
       "source_spans": [
         "ピンク色の草"
       ],
-      "translation": "{{term:internal:ピンク色の草}}",
+      "translation": "粉红色的草",
       "expanded_translation": "粉红色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0021",
       "source_spans": [
         "レモン色の草"
       ],
-      "translation": "{{term:internal:レモン色の草}}",
+      "translation": "柠檬色的草",
       "expanded_translation": "柠檬色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0022",
       "source_spans": [
         "たまむし色の草"
       ],
-      "translation": "{{term:internal:たまむし色の草}}",
+      "translation": "玉虫色的草",
       "expanded_translation": "玉虫色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0023",
       "source_spans": [
         "こげちゃ色の草"
       ],
-      "translation": "{{term:internal:こげちゃ色の草}}",
+      "translation": "焦茶色的草",
       "expanded_translation": "焦茶色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0024",
       "source_spans": [
         "しんくの草"
       ],
-      "translation": "{{term:internal:しんくの草}}",
+      "translation": "深红色的草",
       "expanded_translation": "深红色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0025",
       "source_spans": [
         "ばら色の草"
       ],
-      "translation": "{{term:internal:ばら色の草}}",
+      "translation": "玫瑰色的草",
       "expanded_translation": "玫瑰色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0026",
       "source_spans": [
         "やまぶき色の草"
       ],
-      "translation": "{{term:internal:やまぶき色の草}}",
+      "translation": "山吹色的草",
       "expanded_translation": "山吹色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0027",
       "source_spans": [
         "おうど色の草"
       ],
-      "translation": "{{term:internal:おうど色の草}}",
+      "translation": "黄土色的草",
       "expanded_translation": "黄土色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0028",
       "source_spans": [
         "うすみどりの草"
       ],
-      "translation": "{{term:internal:うすみどりの草}}",
+      "translation": "淡绿色的草",
       "expanded_translation": "淡绿色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0029",
       "source_spans": [
         "クリーム色の草"
       ],
-      "translation": "{{term:internal:クリーム色の草}}",
+      "translation": "奶油色的草",
       "expanded_translation": "奶油色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0030",
       "source_spans": [
         "ベージュ色の草"
       ],
-      "translation": "{{term:internal:ベージュ色の草}}",
+      "translation": "米色的草",
       "expanded_translation": "米色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0031",
       "source_spans": [
         "べに色の草"
       ],
-      "translation": "{{term:internal:べに色の草}}",
+      "translation": "绯红色的草",
       "expanded_translation": "绯红色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0032",
       "source_spans": [
         "にじ色の草"
       ],
-      "translation": "{{term:internal:にじ色の草}}",
+      "translation": "彩虹色的草",
       "expanded_translation": "彩虹色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0033",
       "source_spans": [
         "さくら色の草"
       ],
-      "translation": "{{term:internal:さくら色の草}}",
+      "translation": "樱色的草",
       "expanded_translation": "樱色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0034",
       "source_spans": [
         "ふかみどり色の草"
       ],
-      "translation": "{{term:internal:ふかみどり色の草}}",
+      "translation": "深绿色的草",
       "expanded_translation": "深绿色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0035",
       "source_spans": [
         "あい色の草"
       ],
-      "translation": "{{term:internal:あい色の草}}",
+      "translation": "靛蓝色的草",
       "expanded_translation": "靛蓝色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0036",
       "source_spans": [
         "だいだい色の草"
       ],
-      "translation": "{{term:internal:だいだい色の草}}",
+      "translation": "橙黄色的草",
       "expanded_translation": "橙黄色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0037",
       "source_spans": [
         "あおむらさき色の草"
       ],
-      "translation": "{{term:internal:あおむらさき色の草}}",
+      "translation": "蓝紫色的草",
       "expanded_translation": "蓝紫色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0038",
       "source_spans": [
         "あかむらさき色の草"
       ],
-      "translation": "{{term:internal:あかむらさき色の草}}",
+      "translation": "红紫色的草",
       "expanded_translation": "红紫色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0039",
       "source_spans": [
         "くろ色の草"
       ],
-      "translation": "{{term:internal:くろ色の草}}",
+      "translation": "黑色的草",
       "expanded_translation": "黑色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0040",
       "source_spans": [
         "わかば色の草"
       ],
-      "translation": "{{term:internal:わかば色の草}}",
+      "translation": "嫩叶色的草",
       "expanded_translation": "嫩叶色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0041",
       "source_spans": [
         "さんご色の草"
       ],
-      "translation": "{{term:internal:さんご色の草}}",
+      "translation": "珊瑚色的草",
       "expanded_translation": "珊瑚色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0042",
       "source_spans": [
         "あかね色の草"
       ],
-      "translation": "{{term:internal:あかね色の草}}",
+      "translation": "茜色的草",
       "expanded_translation": "茜色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0043",
       "source_spans": [
         "あま色の草"
       ],
-      "translation": "{{term:internal:あま色の草}}",
+      "translation": "亚麻色的草",
       "expanded_translation": "亚麻色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0044",
       "source_spans": [
         "うぐいす色の草"
       ],
-      "translation": "{{term:internal:うぐいす色の草}}",
+      "translation": "莺色的草",
       "expanded_translation": "莺色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0045",
       "source_spans": [
         "るり色の草"
       ],
-      "translation": "{{term:internal:るり色の草}}",
+      "translation": "琉璃色的草",
       "expanded_translation": "琉璃色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0046",
       "source_spans": [
         "まっちゃ色の草"
       ],
-      "translation": "{{term:internal:まっちゃ色の草}}",
+      "translation": "抹茶色的草",
       "expanded_translation": "抹茶色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0047",
       "source_spans": [
         "ライム色の草"
       ],
-      "translation": "{{term:internal:ライム色の草}}",
+      "translation": "青柠色的草",
       "expanded_translation": "青柠色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0048",
       "source_spans": [
         "ぎん色の草"
       ],
-      "translation": "{{term:internal:ぎん色の草}}",
+      "translation": "银色的草",
       "expanded_translation": "银色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3b:0049",
       "source_spans": [
         "こむぎ色の草"
       ],
-      "translation": "{{term:internal:こむぎ色の草}}",
+      "translation": "小麦色的草",
       "expanded_translation": "小麦色的草",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0000",
       "source_spans": [
         "キリンの巻物"
       ],
-      "translation": "{{term:internal:キリンの巻物}}",
+      "translation": "长颈鹿的卷轴",
       "expanded_translation": "长颈鹿的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0001",
       "source_spans": [
         "ネコの巻物"
       ],
-      "translation": "{{term:internal:ネコの巻物}}",
+      "translation": "猫的卷轴",
       "expanded_translation": "猫的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0002",
       "source_spans": [
         "トラの巻物"
       ],
-      "translation": "{{term:internal:トラの巻物}}",
+      "translation": "老虎的卷轴",
       "expanded_translation": "老虎的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0003",
       "source_spans": [
         "ネズミの巻物"
       ],
-      "translation": "{{term:internal:ネズミの巻物}}",
+      "translation": "老鼠的卷轴",
       "expanded_translation": "老鼠的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0004",
       "source_spans": [
         "イヌの巻物"
       ],
-      "translation": "{{term:internal:イヌの巻物}}",
+      "translation": "狗的卷轴",
       "expanded_translation": "狗的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0005",
       "source_spans": [
         "サルの巻物"
       ],
-      "translation": "{{term:internal:サルの巻物}}",
+      "translation": "猴子的卷轴",
       "expanded_translation": "猴子的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0006",
       "source_spans": [
         "タヌキの巻物"
       ],
-      "translation": "{{term:internal:タヌキの巻物}}",
+      "translation": "狸猫的卷轴",
       "expanded_translation": "狸猫的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0007",
       "source_spans": [
         "キツネの巻物"
       ],
-      "translation": "{{term:internal:キツネの巻物}}",
+      "translation": "狐狸的卷轴",
       "expanded_translation": "狐狸的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0008",
       "source_spans": [
         "ワシの巻物"
       ],
-      "translation": "{{term:internal:ワシの巻物}}",
+      "translation": "雕的卷轴",
       "expanded_translation": "雕的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0009",
       "source_spans": [
         "カラスの巻物"
       ],
-      "translation": "{{term:internal:カラスの巻物}}",
+      "translation": "乌鸦的卷轴",
       "expanded_translation": "乌鸦的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0010",
       "source_spans": [
         "スズメの巻物"
       ],
-      "translation": "{{term:internal:スズメの巻物}}",
+      "translation": "麻雀的卷轴",
       "expanded_translation": "麻雀的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0011",
       "source_spans": [
         "ヘビの巻物"
       ],
-      "translation": "{{term:internal:ヘビの巻物}}",
+      "translation": "蛇的卷轴",
       "expanded_translation": "蛇的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0012",
       "source_spans": [
         "カバの巻物"
       ],
-      "translation": "{{term:internal:カバの巻物}}",
+      "translation": "河马的卷轴",
       "expanded_translation": "河马的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0013",
       "source_spans": [
         "クマの巻物"
       ],
-      "translation": "{{term:internal:クマの巻物}}",
+      "translation": "熊的卷轴",
       "expanded_translation": "熊的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0014",
       "source_spans": [
         "サイの巻物"
       ],
-      "translation": "{{term:internal:サイの巻物}}",
+      "translation": "犀牛的卷轴",
       "expanded_translation": "犀牛的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0015",
       "source_spans": [
         "ゾウの巻物"
       ],
-      "translation": "{{term:internal:ゾウの巻物}}",
+      "translation": "大象的卷轴",
       "expanded_translation": "大象的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0016",
       "source_spans": [
         "パンダの巻物"
       ],
-      "translation": "{{term:internal:パンダの巻物}}",
+      "translation": "熊猫的卷轴",
       "expanded_translation": "熊猫的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0017",
       "source_spans": [
         "コアラの巻物"
       ],
-      "translation": "{{term:internal:コアラの巻物}}",
+      "translation": "考拉的卷轴",
       "expanded_translation": "考拉的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0018",
       "source_spans": [
         "ウサギの巻物"
       ],
-      "translation": "{{term:internal:ウサギの巻物}}",
+      "translation": "兔子的卷轴",
       "expanded_translation": "兔子的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0019",
       "source_spans": [
         "ウシの巻物"
       ],
-      "translation": "{{term:internal:ウシの巻物}}",
+      "translation": "牛的卷轴",
       "expanded_translation": "牛的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0020",
       "source_spans": [
         "ウマの巻物"
       ],
-      "translation": "{{term:internal:ウマの巻物}}",
+      "translation": "马的卷轴",
       "expanded_translation": "马的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0021",
       "source_spans": [
         "ヒツジの巻物"
       ],
-      "translation": "{{term:internal:ヒツジの巻物}}",
+      "translation": "绵羊的卷轴",
       "expanded_translation": "绵羊的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0022",
       "source_spans": [
         "ヤギの巻物"
       ],
-      "translation": "{{term:internal:ヤギの巻物}}",
+      "translation": "山羊的卷轴",
       "expanded_translation": "山羊的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0023",
       "source_spans": [
         "ブタの巻物"
       ],
-      "translation": "{{term:internal:ブタの巻物}}",
+      "translation": "猪的卷轴",
       "expanded_translation": "猪的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0024",
       "source_spans": [
         "シカの巻物"
       ],
-      "translation": "{{term:internal:シカの巻物}}",
+      "translation": "鹿的卷轴",
       "expanded_translation": "鹿的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0025",
       "source_spans": [
         "キジの巻物"
       ],
-      "translation": "{{term:internal:キジの巻物}}",
+      "translation": "野鸡的卷轴",
       "expanded_translation": "野鸡的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0026",
       "source_spans": [
         "ラクダの巻物"
       ],
-      "translation": "{{term:internal:ラクダの巻物}}",
+      "translation": "骆驼的卷轴",
       "expanded_translation": "骆驼的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0027",
       "source_spans": [
         "ロバの巻物"
       ],
-      "translation": "{{term:internal:ロバの巻物}}",
+      "translation": "驴的卷轴",
       "expanded_translation": "驴的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0028",
       "source_spans": [
         "ハトの巻物"
       ],
-      "translation": "{{term:internal:ハトの巻物}}",
+      "translation": "鸽子的卷轴",
       "expanded_translation": "鸽子的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0029",
       "source_spans": [
         "モグラの巻物"
       ],
-      "translation": "{{term:internal:モグラの巻物}}",
+      "translation": "鼹鼠的卷轴",
       "expanded_translation": "鼹鼠的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0030",
       "source_spans": [
         "タカの巻物"
       ],
-      "translation": "{{term:internal:タカの巻物}}",
+      "translation": "鹰的卷轴",
       "expanded_translation": "鹰的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0031",
       "source_spans": [
         "トカゲの巻物"
       ],
-      "translation": "{{term:internal:トカゲの巻物}}",
+      "translation": "蜥蜴的卷轴",
       "expanded_translation": "蜥蜴的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0032",
       "source_spans": [
         "イルカの巻物"
       ],
-      "translation": "{{term:internal:イルカの巻物}}",
+      "translation": "海豚的卷轴",
       "expanded_translation": "海豚的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0033",
       "source_spans": [
         "クジラの巻物"
       ],
-      "translation": "{{term:internal:クジラの巻物}}",
+      "translation": "鲸鱼的卷轴",
       "expanded_translation": "鲸鱼的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0034",
       "source_spans": [
         "ヒョウの巻物"
       ],
-      "translation": "{{term:internal:ヒョウの巻物}}",
+      "translation": "豹的卷轴",
       "expanded_translation": "豹的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0035",
       "source_spans": [
         "ラッコの巻物"
       ],
-      "translation": "{{term:internal:ラッコの巻物}}",
+      "translation": "海獭的卷轴",
       "expanded_translation": "海獭的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0036",
       "source_spans": [
         "アシカの巻物"
       ],
-      "translation": "{{term:internal:アシカの巻物}}",
+      "translation": "海狮的卷轴",
       "expanded_translation": "海狮的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0037",
       "source_spans": [
         "ニワトリの巻物"
       ],
-      "translation": "{{term:internal:ニワトリの巻物}}",
+      "translation": "鸡的卷轴",
       "expanded_translation": "鸡的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0038",
       "source_spans": [
         "シャチの巻物"
       ],
-      "translation": "{{term:internal:シャチの巻物}}",
+      "translation": "虎鲸的卷轴",
       "expanded_translation": "虎鲸的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0039",
       "source_spans": [
         "カッパの巻物"
       ],
-      "translation": "{{term:internal:カッパの巻物}}",
+      "translation": "河童的卷轴",
       "expanded_translation": "河童的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0040",
       "source_spans": [
         "ダチョウの巻物"
       ],
-      "translation": "{{term:internal:ダチョウの巻物}}",
+      "translation": "鸵鸟的卷轴",
       "expanded_translation": "鸵鸟的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0041",
       "source_spans": [
         "ムササビの巻物"
       ],
-      "translation": "{{term:internal:ムササビの巻物}}",
+      "translation": "飞鼠的卷轴",
       "expanded_translation": "飞鼠的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0042",
       "source_spans": [
         "リスの巻物"
       ],
-      "translation": "{{term:internal:リスの巻物}}",
+      "translation": "松鼠的卷轴",
       "expanded_translation": "松鼠的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0043",
       "source_spans": [
         "ゴリラの巻物"
       ],
-      "translation": "{{term:internal:ゴリラの巻物}}",
+      "translation": "大猩猩的卷轴",
       "expanded_translation": "大猩猩的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0044",
       "source_spans": [
         "カモメの巻物"
       ],
-      "translation": "{{term:internal:カモメの巻物}}",
+      "translation": "海鸥的卷轴",
       "expanded_translation": "海鸥的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0045",
       "source_spans": [
         "ライオンの巻物"
       ],
-      "translation": "{{term:internal:ライオンの巻物}}",
+      "translation": "狮子的卷轴",
       "expanded_translation": "狮子的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0046",
       "source_spans": [
         "ドールの巻物"
       ],
-      "translation": "{{term:internal:ドールの巻物}}",
+      "translation": "豺的卷轴",
       "expanded_translation": "豺的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0047",
       "source_spans": [
         "カメの巻物"
       ],
-      "translation": "{{term:internal:カメの巻物}}",
+      "translation": "乌龟的卷轴",
       "expanded_translation": "乌龟的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0048",
       "source_spans": [
         "ペンギンの巻物"
       ],
-      "translation": "{{term:internal:ペンギンの巻物}}",
+      "translation": "企鹅的卷轴",
       "expanded_translation": "企鹅的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3c:0049",
       "source_spans": [
         "フクロウの巻物"
       ],
-      "translation": "{{term:internal:フクロウの巻物}}",
+      "translation": "猫头鹰的卷轴",
       "expanded_translation": "猫头鹰的卷轴",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0000",
       "source_spans": [
         "スギの杖"
       ],
-      "translation": "{{term:internal:スギの杖}}",
+      "translation": "杉木之杖",
       "expanded_translation": "杉木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0001",
       "source_spans": [
         "マツの杖"
       ],
-      "translation": "{{term:internal:マツの杖}}",
+      "translation": "松木之杖",
       "expanded_translation": "松木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0002",
       "source_spans": [
         "カキの杖"
       ],
-      "translation": "{{term:internal:カキの杖}}",
+      "translation": "柿木之杖",
       "expanded_translation": "柿木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0003",
       "source_spans": [
         "ヤナギの杖"
       ],
-      "translation": "{{term:internal:ヤナギの杖}}",
+      "translation": "柳木之杖",
       "expanded_translation": "柳木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0004",
       "source_spans": [
         "サクラの杖"
       ],
-      "translation": "{{term:internal:サクラの杖}}",
+      "translation": "樱木之杖",
       "expanded_translation": "樱木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0005",
       "source_spans": [
         "ヒノキの杖"
       ],
-      "translation": "{{term:internal:ヒノキの杖}}",
+      "translation": "桧木之杖",
       "expanded_translation": "桧木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0006",
       "source_spans": [
         "クワの杖"
       ],
-      "translation": "{{term:internal:クワの杖}}",
+      "translation": "桑木之杖",
       "expanded_translation": "桑木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0007",
       "source_spans": [
         "キリの杖"
       ],
-      "translation": "{{term:internal:キリの杖}}",
+      "translation": "桐木之杖",
       "expanded_translation": "桐木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0008",
       "source_spans": [
         "ウメの杖"
       ],
-      "translation": "{{term:internal:ウメの杖}}",
+      "translation": "梅木之杖",
       "expanded_translation": "梅木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0009",
       "source_spans": [
         "クリの杖"
       ],
-      "translation": "{{term:internal:クリの杖}}",
+      "translation": "栗木之杖",
       "expanded_translation": "栗木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0010",
       "source_spans": [
         "ナシの杖"
       ],
-      "translation": "{{term:internal:ナシの杖}}",
+      "translation": "梨木之杖",
       "expanded_translation": "梨木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0011",
       "source_spans": [
         "カエデの杖"
       ],
-      "translation": "{{term:internal:カエデの杖}}",
+      "translation": "枫木之杖",
       "expanded_translation": "枫木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0012",
       "source_spans": [
         "ツバキの杖"
       ],
-      "translation": "{{term:internal:ツバキの杖}}",
+      "translation": "山茶木之杖",
       "expanded_translation": "山茶木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0013",
       "source_spans": [
         "カシの杖"
       ],
-      "translation": "{{term:internal:カシの杖}}",
+      "translation": "栎木之杖",
       "expanded_translation": "栎木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0014",
       "source_spans": [
         "イチョウの杖"
       ],
-      "translation": "{{term:internal:イチョウの杖}}",
+      "translation": "银杏木之杖",
       "expanded_translation": "银杏木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0015",
       "source_spans": [
         "ブナの杖"
       ],
-      "translation": "{{term:internal:ブナの杖}}",
+      "translation": "山毛榉木之杖",
       "expanded_translation": "山毛榉木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0016",
       "source_spans": [
         "モモの杖"
       ],
-      "translation": "{{term:internal:モモの杖}}",
+      "translation": "桃木之杖",
       "expanded_translation": "桃木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0017",
       "source_spans": [
         "モミジの杖"
       ],
-      "translation": "{{term:internal:モミジの杖}}",
+      "translation": "鸡爪槭之杖",
       "expanded_translation": "鸡爪槭之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0018",
       "source_spans": [
         "ヤシの杖"
       ],
-      "translation": "{{term:internal:ヤシの杖}}",
+      "translation": "椰木之杖",
       "expanded_translation": "椰木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0019",
       "source_spans": [
         "メープルの杖"
       ],
-      "translation": "{{term:internal:メープルの杖}}",
+      "translation": "糖槭之杖",
       "expanded_translation": "糖槭之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0020",
       "source_spans": [
         "ラワンの杖"
       ],
-      "translation": "{{term:internal:ラワンの杖}}",
+      "translation": "柳安木之杖",
       "expanded_translation": "柳安木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0021",
       "source_spans": [
         "ポプラの杖"
       ],
-      "translation": "{{term:internal:ポプラの杖}}",
+      "translation": "白杨木之杖",
       "expanded_translation": "白杨木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0022",
       "source_spans": [
         "スイショウの杖"
       ],
-      "translation": "{{term:internal:スイショウの杖}}",
+      "translation": "水晶之杖",
       "expanded_translation": "水晶之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0023",
       "source_spans": [
         "スミの杖"
       ],
-      "translation": "{{term:internal:スミの杖}}",
+      "translation": "炭之杖",
       "expanded_translation": "炭之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0024",
       "source_spans": [
         "アオダモの杖"
       ],
-      "translation": "{{term:internal:アオダモの杖}}",
+      "translation": "花曲柳之杖",
       "expanded_translation": "花曲柳之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0025",
       "source_spans": [
         "ラミンの杖"
       ],
-      "translation": "{{term:internal:ラミンの杖}}",
+      "translation": "拉敏木之杖",
       "expanded_translation": "拉敏木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0026",
       "source_spans": [
         "チークの杖"
       ],
-      "translation": "{{term:internal:チークの杖}}",
+      "translation": "柚木之杖",
       "expanded_translation": "柚木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0027",
       "source_spans": [
         "カリンの杖"
       ],
-      "translation": "{{term:internal:カリンの杖}}",
+      "translation": "花梨木之杖",
       "expanded_translation": "花梨木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0028",
       "source_spans": [
         "カバの杖"
       ],
-      "translation": "{{term:internal:カバの杖}}",
+      "translation": "桦木之杖",
       "expanded_translation": "桦木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0029",
       "source_spans": [
         "カツラの杖"
       ],
-      "translation": "{{term:internal:カツラの杖}}",
+      "translation": "连香树之杖",
       "expanded_translation": "连香树之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0030",
       "source_spans": [
         "ヤチダモの杖"
       ],
-      "translation": "{{term:internal:ヤチダモの杖}}",
+      "translation": "水曲柳之杖",
       "expanded_translation": "水曲柳之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0031",
       "source_spans": [
         "シオジの杖"
       ],
-      "translation": "{{term:internal:シオジの杖}}",
+      "translation": "白梣木之杖",
       "expanded_translation": "白梣木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0032",
       "source_spans": [
         "ミズメの杖"
       ],
-      "translation": "{{term:internal:ミズメの杖}}",
+      "translation": "水目木之杖",
       "expanded_translation": "水目木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0033",
       "source_spans": [
         "ナナカマドの杖"
       ],
-      "translation": "{{term:internal:ナナカマドの杖}}",
+      "translation": "花楸木之杖",
       "expanded_translation": "花楸木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0034",
       "source_spans": [
         "オークの杖"
       ],
-      "translation": "{{term:internal:オークの杖}}",
+      "translation": "橡木之杖",
       "expanded_translation": "橡木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0035",
       "source_spans": [
         "アスナロの杖"
       ],
-      "translation": "{{term:internal:アスナロの杖}}",
+      "translation": "罗汉柏之杖",
       "expanded_translation": "罗汉柏之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0036",
       "source_spans": [
         "エルムの杖"
       ],
-      "translation": "{{term:internal:エルムの杖}}",
+      "translation": "榆木之杖",
       "expanded_translation": "榆木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0037",
       "source_spans": [
         "アルダーの杖"
       ],
-      "translation": "{{term:internal:アルダーの杖}}",
+      "translation": "桤木之杖",
       "expanded_translation": "桤木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0038",
       "source_spans": [
         "タチバナの杖"
       ],
-      "translation": "{{term:internal:タチバナの杖}}",
+      "translation": "橘木之杖",
       "expanded_translation": "橘木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0039",
       "source_spans": [
         "エノキの杖"
       ],
-      "translation": "{{term:internal:エノキの杖}}",
+      "translation": "朴树之杖",
       "expanded_translation": "朴树之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0040",
       "source_spans": [
         "アッシュの杖"
       ],
-      "translation": "{{term:internal:アッシュの杖}}",
+      "translation": "梣木之杖",
       "expanded_translation": "梣木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0041",
       "source_spans": [
         "アローウッドの杖"
       ],
-      "translation": "{{term:internal:アローウッドの杖}}",
+      "translation": "箭木之杖",
       "expanded_translation": "箭木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0042",
       "source_spans": [
         "ホリーの杖"
       ],
-      "translation": "{{term:internal:ホリーの杖}}",
+      "translation": "冬青木之杖",
       "expanded_translation": "冬青木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0043",
       "source_spans": [
         "シラカバの杖"
       ],
-      "translation": "{{term:internal:シラカバの杖}}",
+      "translation": "白桦木之杖",
       "expanded_translation": "白桦木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0044",
       "source_spans": [
         "ウィローの杖"
       ],
-      "translation": "{{term:internal:ウィローの杖}}",
+      "translation": "垂柳之杖",
       "expanded_translation": "垂柳之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0045",
       "source_spans": [
         "バンプーの杖"
       ],
-      "translation": "{{term:internal:バンプーの杖}}",
+      "translation": "竹之杖",
       "expanded_translation": "竹之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0046",
       "source_spans": [
         "ユーの杖"
       ],
-      "translation": "{{term:internal:ユーの杖}}",
+      "translation": "红豆杉之杖",
       "expanded_translation": "红豆杉之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0047",
       "source_spans": [
         "イチイの杖"
       ],
-      "translation": "{{term:internal:イチイの杖}}",
+      "translation": "紫杉之杖",
       "expanded_translation": "紫杉之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0048",
       "source_spans": [
         "ホワイトオークの杖"
       ],
-      "translation": "{{term:internal:ホワイトオークの杖}}",
+      "translation": "白橡木之杖",
       "expanded_translation": "白橡木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3d:0049",
       "source_spans": [
         "エボニーの杖"
       ],
-      "translation": "{{term:internal:エボニーの杖}}",
+      "translation": "乌木之杖",
       "expanded_translation": "乌木之杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0000",
       "source_spans": [
         "ほそい壷"
       ],
-      "translation": "{{term:internal:ほそい壷}}",
+      "translation": "细长的壶",
       "expanded_translation": "细长的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0001",
       "source_spans": [
         "まるい壷"
       ],
-      "translation": "{{term:internal:まるい壷}}",
+      "translation": "圆的壶",
       "expanded_translation": "圆的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0002",
       "source_spans": [
         "しかくの壷"
       ],
-      "translation": "{{term:internal:しかくの壷}}",
+      "translation": "方形的壶",
       "expanded_translation": "方形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0003",
       "source_spans": [
         "くねった壷"
       ],
-      "translation": "{{term:internal:くねった壷}}",
+      "translation": "弯弯曲曲的壶",
       "expanded_translation": "弯弯曲曲的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0004",
       "source_spans": [
         "ステキな壷"
       ],
-      "translation": "{{term:internal:ステキな壷}}",
+      "translation": "漂亮的壶",
       "expanded_translation": "漂亮的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0005",
       "source_spans": [
         "あやしい壷"
       ],
-      "translation": "{{term:internal:あやしい壷}}",
+      "translation": "可疑的壶",
       "expanded_translation": "可疑的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0006",
       "source_spans": [
         "だえん形の壷"
       ],
-      "translation": "{{term:internal:だえん形の壷}}",
+      "translation": "椭圆形的壶",
       "expanded_translation": "椭圆形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0007",
       "source_spans": [
         "さんかくの壷"
       ],
-      "translation": "{{term:internal:さんかくの壷}}",
+      "translation": "三角形的壶",
       "expanded_translation": "三角形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0008",
       "source_spans": [
         "ほし形の壷"
       ],
-      "translation": "{{term:internal:ほし形の壷}}",
+      "translation": "星形的壶",
       "expanded_translation": "星形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0009",
       "source_spans": [
         "たまご形の壷"
       ],
-      "translation": "{{term:internal:たまご形の壷}}",
+      "translation": "蛋形的壶",
       "expanded_translation": "蛋形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0010",
       "source_spans": [
         "あさい壷"
       ],
-      "translation": "{{term:internal:あさい壷}}",
+      "translation": "浅的壶",
       "expanded_translation": "浅的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0011",
       "source_spans": [
         "ふかい壷"
       ],
-      "translation": "{{term:internal:ふかい壷}}",
+      "translation": "深的壶",
       "expanded_translation": "深的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0012",
       "source_spans": [
         "はんげつ形の壷"
       ],
-      "translation": "{{term:internal:はんげつ形の壷}}",
+      "translation": "半月形的壶",
       "expanded_translation": "半月形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0013",
       "source_spans": [
         "みかづき形の壷"
       ],
-      "translation": "{{term:internal:みかづき形の壷}}",
+      "translation": "月牙形的壶",
       "expanded_translation": "月牙形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0014",
       "source_spans": [
         "かたむいた壷"
       ],
-      "translation": "{{term:internal:かたむいた壷}}",
+      "translation": "倾斜的壶",
       "expanded_translation": "倾斜的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0015",
       "source_spans": [
         "ゆがんだ壷"
       ],
-      "translation": "{{term:internal:ゆがんだ壷}}",
+      "translation": "扭曲的壶",
       "expanded_translation": "扭曲的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0016",
       "source_spans": [
         "くびれた壷"
       ],
-      "translation": "{{term:internal:くびれた壷}}",
+      "translation": "细腰的壶",
       "expanded_translation": "细腰的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0017",
       "source_spans": [
         "ひょうたん形の壷"
       ],
-      "translation": "{{term:internal:ひょうたん形の壷}}",
+      "translation": "葫芦形的壶",
       "expanded_translation": "葫芦形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0018",
       "source_spans": [
         "でこぼこな壷"
       ],
-      "translation": "{{term:internal:でこぼこな壷}}",
+      "translation": "凹凸不平的壶",
       "expanded_translation": "凹凸不平的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0019",
       "source_spans": [
         "ひし形の壷"
       ],
-      "translation": "{{term:internal:ひし形の壷}}",
+      "translation": "菱形的壶",
       "expanded_translation": "菱形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0020",
       "source_spans": [
         "だるま形の壷"
       ],
-      "translation": "{{term:internal:だるま形の壷}}",
+      "translation": "达摩形的壶",
       "expanded_translation": "达摩形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0021",
       "source_spans": [
         "だい形の壷"
       ],
-      "translation": "{{term:internal:だい形の壷}}",
+      "translation": "梯形的壶",
       "expanded_translation": "梯形的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0022",
       "source_spans": [
         "すぼまった壷"
       ],
-      "translation": "{{term:internal:すぼまった壷}}",
+      "translation": "收口的壶",
       "expanded_translation": "收口的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0023",
       "source_spans": [
         "ごつごつした壷"
       ],
-      "translation": "{{term:internal:ごつごつした壷}}",
+      "translation": "嶙峋的壶",
       "expanded_translation": "嶙峋的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0024",
       "source_spans": [
         "ながい壷"
       ],
-      "translation": "{{term:internal:ながい壷}}",
+      "translation": "长长的壶",
       "expanded_translation": "长长的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0025",
       "source_spans": [
         "たかそうな壷"
       ],
-      "translation": "{{term:internal:たかそうな壷}}",
+      "translation": "看起来很贵的壶",
       "expanded_translation": "看起来很贵的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0026",
       "source_spans": [
         "とがった壷"
       ],
-      "translation": "{{term:internal:とがった壷}}",
+      "translation": "尖尖的壶",
       "expanded_translation": "尖尖的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0027",
       "source_spans": [
         "ふるめかしい壷"
       ],
-      "translation": "{{term:internal:ふるめかしい壷}}",
+      "translation": "古色古香的壶",
       "expanded_translation": "古色古香的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0028",
       "source_spans": [
         "キュートな壷"
       ],
-      "translation": "{{term:internal:キュートな壷}}",
+      "translation": "可爱的壶",
       "expanded_translation": "可爱的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0029",
       "source_spans": [
         "かくばった壷"
       ],
-      "translation": "{{term:internal:かくばった壷}}",
+      "translation": "棱角分明的壶",
       "expanded_translation": "棱角分明的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0030",
       "source_spans": [
         "ざらついた壷"
       ],
-      "translation": "{{term:internal:ざらついた壷}}",
+      "translation": "粗糙的壶",
       "expanded_translation": "粗糙的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0031",
       "source_spans": [
         "ツルツルした壷"
       ],
-      "translation": "{{term:internal:ツルツルした壷}}",
+      "translation": "滑溜溜的壶",
       "expanded_translation": "滑溜溜的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0032",
       "source_spans": [
         "なめらかな壷"
       ],
-      "translation": "{{term:internal:なめらかな壷}}",
+      "translation": "光滑的壶",
       "expanded_translation": "光滑的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0033",
       "source_spans": [
         "えぐれた壷"
       ],
-      "translation": "{{term:internal:えぐれた壷}}",
+      "translation": "凹陷的壶",
       "expanded_translation": "凹陷的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0034",
       "source_spans": [
         "へこんだ壷"
       ],
-      "translation": "{{term:internal:へこんだ壷}}",
+      "translation": "瘪了的壶",
       "expanded_translation": "瘪了的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0035",
       "source_spans": [
         "くちひろの壷"
       ],
-      "translation": "{{term:internal:くちひろの壷}}",
+      "translation": "广口的壶",
       "expanded_translation": "广口的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0036",
       "source_spans": [
         "よこながの壷"
       ],
-      "translation": "{{term:internal:よこながの壷}}",
+      "translation": "横长的壶",
       "expanded_translation": "横长的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0037",
       "source_spans": [
         "たてながの壷"
       ],
-      "translation": "{{term:internal:たてながの壷}}",
+      "translation": "纵长的壶",
       "expanded_translation": "纵长的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0038",
       "source_spans": [
         "こぐちな壷"
       ],
-      "translation": "{{term:internal:こぐちな壷}}",
+      "translation": "小口的壶",
       "expanded_translation": "小口的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0039",
       "source_spans": [
         "さらさらな壷"
       ],
-      "translation": "{{term:internal:さらさらな壷}}",
+      "translation": "干爽的壶",
       "expanded_translation": "干爽的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0040",
       "source_spans": [
         "あみめもようの壷"
       ],
-      "translation": "{{term:internal:あみめもようの壷}}",
+      "translation": "网纹的壶",
       "expanded_translation": "网纹的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0041",
       "source_spans": [
         "あざやかな壷"
       ],
-      "translation": "{{term:internal:あざやかな壷}}",
+      "translation": "鲜艳的壶",
       "expanded_translation": "鲜艳的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0042",
       "source_spans": [
         "きらびやかな壷"
       ],
-      "translation": "{{term:internal:きらびやかな壷}}",
+      "translation": "闪闪发光的壶",
       "expanded_translation": "闪闪发光的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0043",
       "source_spans": [
         "おしゃれな壷"
       ],
-      "translation": "{{term:internal:おしゃれな壷}}",
+      "translation": "时髦的壶",
       "expanded_translation": "时髦的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0044",
       "source_spans": [
         "はでな壷"
       ],
-      "translation": "{{term:internal:はでな壷}}",
+      "translation": "花哨的壶",
       "expanded_translation": "花哨的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0045",
       "source_spans": [
         "じみな壷"
       ],
-      "translation": "{{term:internal:じみな壷}}",
+      "translation": "朴素的壶",
       "expanded_translation": "朴素的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0046",
       "source_spans": [
         "つややかな壷"
       ],
-      "translation": "{{term:internal:つややかな壷}}",
+      "translation": "有光泽的壶",
       "expanded_translation": "有光泽的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0047",
       "source_spans": [
         "あでやかな壷"
       ],
-      "translation": "{{term:internal:あでやかな壷}}",
+      "translation": "艳丽的壶",
       "expanded_translation": "艳丽的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0048",
       "source_spans": [
         "おちついた壷"
       ],
-      "translation": "{{term:internal:おちついた壷}}",
+      "translation": "素雅的壶",
       "expanded_translation": "素雅的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0049",
       "source_spans": [
         "こふうな壷"
       ],
-      "translation": "{{term:internal:こふうな壷}}",
+      "translation": "古风的壶",
       "expanded_translation": "古风的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "3e:0050",
       "source_spans": [
         "ひびわれた壷"
       ],
-      "translation": "{{term:internal:ひびわれた壷}}",
+      "translation": "有裂纹的壶",
       "expanded_translation": "有裂纹的壶",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0000",

@@ -4,7 +4,7 @@
   "input_sha256": {
     "translation/opening_events_draft.json": "6df3b02a5a9f0e491e97ba9f5046d8ef5761f5f90720206ff5d996eba8b755e9",
     "translation/menu_settings_draft.json": "d9575898523f01a8b954a2e98d913f4e65394e5e32b6c9455cb9300b54c681a5",
-    "translation/part21_full_draft.json": "da6f4da843a1f26841b444358093f1a44cd1452671dd6e8801a66ce4f8e99483",
+    "translation/part21_full_draft.json": "913cc010d4a7cdb123dd0642e0f81858e2cbf6e3691e9ca78573d22a92ce877b",
     "translation/battle_messages_draft.json": "ccb6751af91697ce74af81278f30f085db61730ec28d4260928229d89ec3bc9a",
     "translation/shared_scenes/slot-4742.json": "d10ad9d03b39721a838b1f8aa9a554aae40279e2adccc3c9cbe21db2168595ba",
     "translation/shared_scenes/slot-4743.json": "94ff6d6c8d3cf1bfa7ed94998634fc2842aa54574e05675e52a51cb43f07ffef",
@@ -74,9 +74,9 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "c4ad93831f4d43b77ce8d8570e09127a719a14cfabbf60b8ff06dcbed5df1994"
+    "translation/glossary_internal.json": "64cb72997f15776fe76010731f0a62e89c8d5b325662986cc2658ea175e29c0a"
   },
-  "count": 510,
+  "count": 470,
   "candidates": [
     {
       "path": "translation/opening_events_draft.json",
@@ -128,22 +128,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/opening_events_draft.json",
-      "id": "83:0113",
-      "entries": [
-        222,
-        223
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/opening_events_draft.json",
@@ -887,36 +871,6 @@
     },
     {
       "path": "translation/part21_full_draft.json",
-      "id": "32:0046",
-      "entries": [
-        3072
-      ],
-      "source_term": "やすそうな武器",
-      "domain": "internal",
-      "variants": [
-        "看起来很便宜的武器"
-      ],
-      "source": "なげやすそうな武器",
-      "translation": "看起来很好投掷的武器",
-      "tagged": "{{term:internal:なげやすそうな武器}}"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "34:0011",
-      "entries": [
-        3137
-      ],
-      "source_term": "パールの指輪",
-      "domain": "internal",
-      "variants": [
-        "珍珠戒指"
-      ],
-      "source": "オパールの指輪",
-      "translation": "欧泊戒指",
-      "tagged": "{{term:internal:オパールの指輪}}"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
       "id": "34:0033",
       "entries": [
         3159
@@ -928,7 +882,7 @@
       ],
       "source": "フローライトの指輪",
       "translation": "萤石戒指",
-      "tagged": "{{term:internal:フローライトの指輪}}"
+      "tagged": "萤石戒指"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -943,37 +897,7 @@
       ],
       "source": "アイオライトの指輪",
       "translation": "堇青石戒指",
-      "tagged": "{{term:internal:アイオライトの指輪}}"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "35:0042",
-      "entries": [
-        3218
-      ],
-      "source_term": "アリのお守り",
-      "domain": "internal",
-      "variants": [
-        "蚂蚁护符"
-      ],
-      "source": "シロアリのお守り",
-      "translation": "白蚁护符",
-      "tagged": "{{term:internal:シロアリのお守り}}"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "3c:0036",
-      "entries": [
-        3317
-      ],
-      "source_term": "シカの巻物",
-      "domain": "internal",
-      "variants": [
-        "鹿的卷轴"
-      ],
-      "source": "アシカの巻物",
-      "translation": "海狮的卷轴",
-      "tagged": "{{term:internal:アシカの巻物}}"
+      "tagged": "堇青石戒指"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -988,7 +912,7 @@
       ],
       "source": "オークの杖",
       "translation": "橡木之杖",
-      "tagged": "{{term:internal:オークの杖}}"
+      "tagged": "橡木之杖"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -1003,7 +927,7 @@
       ],
       "source": "ホワイトオークの杖",
       "translation": "白橡木之杖",
-      "tagged": "{{term:internal:ホワイトオークの杖}}"
+      "tagged": "白橡木之杖"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -2759,22 +2683,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1764",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:1941",
       "entries": [
         312,
@@ -3238,22 +3146,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4743.json",
-      "id": "83:0046",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4743.json",
       "id": "83:0223",
       "entries": [
         312,
@@ -3287,22 +3179,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0347",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4744.json",
       "id": "83:0524",
       "entries": [
         312,
@@ -3333,22 +3209,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4745.json",
-      "id": "83:0268",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4745.json",
@@ -3426,22 +3286,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0495",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4746.json",
@@ -3583,22 +3427,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4747.json",
-      "id": "83:0247",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4747.json",
       "id": "83:0424",
       "entries": [
         312,
@@ -3649,22 +3477,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4750.json",
-      "id": "83:0356",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4750.json",
       "id": "83:0533",
       "entries": [
         312,
@@ -3712,22 +3524,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0317",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",
@@ -3856,22 +3652,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0161",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4752.json",
       "id": "83:0338",
       "entries": [
         312,
@@ -3963,22 +3743,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0541",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
       "id": "83:0718",
       "entries": [
         312,
@@ -4066,22 +3830,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4754.json",
-      "id": "83:0167",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4754.json",
       "id": "83:0344",
       "entries": [
         312,
@@ -4115,22 +3863,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4755.json",
-      "id": "83:0045",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4755.json",
       "id": "83:0222",
       "entries": [
         312,
@@ -4161,22 +3893,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4757.json",
-      "id": "83:0146",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4757.json",
@@ -4266,22 +3982,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4758.json",
-      "id": "83:0349",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4758.json",
@@ -4416,22 +4116,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4766.json",
-      "id": "83:0049",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4766.json",
       "id": "83:0226",
       "entries": [
         312,
@@ -4462,22 +4146,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0949",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
@@ -4751,22 +4419,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0724",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0901",
       "entries": [
         312,
@@ -4989,22 +4641,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0728",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0905",
       "entries": [
         312,
@@ -5189,22 +4825,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0729",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4771.json",
@@ -5471,22 +5091,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0740",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
       "id": "83:0917",
       "entries": [
         312,
@@ -5715,22 +5319,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0724",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0901",
       "entries": [
         312,
@@ -5915,22 +5503,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0718",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
@@ -6155,22 +5727,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0726",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0903",
       "entries": [
         312,
@@ -6355,22 +5911,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0727",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
@@ -6561,22 +6101,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0735",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
       "id": "83:0912",
       "entries": [
         312,
@@ -6761,22 +6285,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0727",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4778.json",
@@ -7001,22 +6509,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0743",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0920",
       "entries": [
         312,
@@ -7218,22 +6710,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0838",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -7477,22 +6953,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0729",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0906",
       "entries": [
         312,
@@ -7677,22 +7137,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0725",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
@@ -7883,22 +7327,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0731",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
       "id": "83:0908",
       "entries": [
         312,
@@ -8083,22 +7511,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0717",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
@@ -8289,22 +7701,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0716",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
       "id": "83:0893",
       "entries": [
         312,
@@ -8492,22 +7888,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0709",
-      "entries": [
-        72,
-        73
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
       "id": "83:0886",
       "entries": [
         312,
@@ -8692,22 +8072,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/prison_dialogue_draft.json",
-      "id": "83:0121",
-      "entries": [
-        147,
-        148
-      ],
-      "source_term": "ほそい壷",
-      "domain": "internal",
-      "variants": [
-        "细长的壶"
-      ],
-      "source": "壷がおいてある。クチのほそい壷だ。",
-      "translation": "这里放着一个壶。这是一个细口的壶。",
-      "tagged": "这里放着一个壶。这是一个细口的壶。"
     },
     {
       "path": "translation/prison_dialogue_draft.json",

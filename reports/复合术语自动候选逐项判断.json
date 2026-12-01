@@ -1,7 +1,7 @@
 {
   "method": "对自动生成的复合词候选，逐条对照原日文及词条身份；仅文字包含不能证明术语依赖。",
-  "glossary_sha256": "c4ad93831f4d43b77ce8d8570e09127a719a14cfabbf60b8ff06dcbed5df1994",
-  "scope": "当前23项未绑定组合候选逐条记录；普通动作退出词库后失效的历史候选另行保留。",
+  "glossary_sha256": "64cb72997f15776fe76010731f0a62e89c8d5b325662986cc2658ea175e29c0a",
+  "scope": "当前未绑定组合候选逐条记录；已移出术语库的历史候选另行保留。",
   "entries": [
     {
       "source": "メラリザード",
@@ -116,62 +116,6 @@
       "reason": "不同触发条件的分裂能力各有完整名称；当前缺少应随另一技能名联动的证据。"
     },
     {
-      "source": "きみどりの草",
-      "variant": 0,
-      "current": "黄绿色的草",
-      "proposed": "黄{{term:internal:みどりの草}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
-    },
-    {
-      "source": "うすむらさきの草",
-      "variant": 0,
-      "current": "淡紫色的草",
-      "proposed": "淡{{term:internal:むらさきの草}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
-    },
-    {
-      "source": "こげちゃ色の草",
-      "variant": 0,
-      "current": "焦茶色的草",
-      "proposed": "焦{{term:internal:ちゃ色の草}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
-    },
-    {
-      "source": "うすみどりの草",
-      "variant": 0,
-      "current": "淡绿色的草",
-      "proposed": "淡{{term:internal:みどりの草}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
-    },
-    {
-      "source": "まっちゃ色の草",
-      "variant": 0,
-      "current": "抹茶色的草",
-      "proposed": "抹{{term:internal:ちゃ色の草}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
-    },
-    {
-      "source": "シラカバの杖",
-      "variant": 0,
-      "current": "白桦木之杖",
-      "proposed": "白{{term:internal:カバの杖}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "白桦及白橡是木材名称，不是通过给另一法杖加颜色修饰构成的同一道具。"
-    },
-    {
-      "source": "ホワイトオークの杖",
-      "variant": 0,
-      "current": "白橡木之杖",
-      "proposed": "白{{term:internal:オークの杖}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "白桦及白橡是木材名称，不是通过给另一法杖加颜色修饰构成的同一道具。"
-    },
-    {
       "source": "怪物系别:スライム",
       "variant": 0,
       "current": "史莱姆",
@@ -199,6 +143,90 @@
         "proposed": "{{term:internal:ためる}}",
         "decision": "暂不建立递归依赖",
         "reason": "两者是独立能力名称，当前恰好同译蓄力；不能由同形推断必然联动。"
+      }
+    },
+    {
+      "source": "きみどりの草",
+      "reason": "未鉴定外观普通名称已移出术语库。",
+      "prior_decision": {
+        "source": "きみどりの草",
+        "variant": 0,
+        "current": "黄绿色的草",
+        "proposed": "黄{{term:internal:みどりの草}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+      }
+    },
+    {
+      "source": "うすむらさきの草",
+      "reason": "未鉴定外观普通名称已移出术语库。",
+      "prior_decision": {
+        "source": "うすむらさきの草",
+        "variant": 0,
+        "current": "淡紫色的草",
+        "proposed": "淡{{term:internal:むらさきの草}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+      }
+    },
+    {
+      "source": "こげちゃ色の草",
+      "reason": "未鉴定外观普通名称已移出术语库。",
+      "prior_decision": {
+        "source": "こげちゃ色の草",
+        "variant": 0,
+        "current": "焦茶色的草",
+        "proposed": "焦{{term:internal:ちゃ色の草}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+      }
+    },
+    {
+      "source": "うすみどりの草",
+      "reason": "未鉴定外观普通名称已移出术语库。",
+      "prior_decision": {
+        "source": "うすみどりの草",
+        "variant": 0,
+        "current": "淡绿色的草",
+        "proposed": "淡{{term:internal:みどりの草}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+      }
+    },
+    {
+      "source": "まっちゃ色の草",
+      "reason": "未鉴定外观普通名称已移出术语库。",
+      "prior_decision": {
+        "source": "まっちゃ色の草",
+        "variant": 0,
+        "current": "抹茶色的草",
+        "proposed": "抹{{term:internal:ちゃ色の草}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "完整颜色是独立的未鉴定名称，不能把黄绿、淡紫、焦茶或抹茶机械切成另一种颜色道具名称。"
+      }
+    },
+    {
+      "source": "シラカバの杖",
+      "reason": "未鉴定外观普通名称已移出术语库。",
+      "prior_decision": {
+        "source": "シラカバの杖",
+        "variant": 0,
+        "current": "白桦木之杖",
+        "proposed": "白{{term:internal:カバの杖}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "白桦及白橡是木材名称，不是通过给另一法杖加颜色修饰构成的同一道具。"
+      }
+    },
+    {
+      "source": "ホワイトオークの杖",
+      "reason": "未鉴定外观普通名称已移出术语库。",
+      "prior_decision": {
+        "source": "ホワイトオークの杖",
+        "variant": 0,
+        "current": "白橡木之杖",
+        "proposed": "白{{term:internal:オークの杖}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "白桦及白橡是木材名称，不是通过给另一法杖加颜色修饰构成的同一道具。"
       }
     }
   ]
