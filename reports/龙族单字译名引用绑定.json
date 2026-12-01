@@ -1,0 +1,26 @@
+{
+  "reason": "龙中之龙及龙族的龙指类别，绑定龙系类别基础词；另一处中文重复称呼同一条龙，与上一片段已有的怪物名称引用一致。",
+  "changes": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7633,
+      "id": "8c:1314",
+      "before": "「我可是龙中之龙。",
+      "after": "「我可是{{term:internal:怪物系别:ドラゴン}}中之{{term:internal:怪物系别:ドラゴン}}。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11592,
+      "id": "8c:2848",
+      "before": "　　也要把我当一条龙看哦。",
+      "after": "　　也要把我当一条{{term:atlas:ドラゴン}}看哦。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11699,
+      "id": "8c:2884",
+      "before": "　　龙族的一员呢！",
+      "after": "　　{{term:internal:怪物系别:ドラゴン}}族的一员呢！"
+    }
+  ]
+}

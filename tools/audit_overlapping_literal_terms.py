@@ -30,6 +30,9 @@ def find_keys(source, trie):
             found.update(node.get(None, ()))
     return found
 
+def eligible_translation(domain, value):
+    return len(value) >= 2 or (domain == 'atlas' and len(value) == 1)
+
 def scan():
     registry = term_tokens.load_registry()
     terms = collections.defaultdict(list)
@@ -39,7 +42,7 @@ def scan():
                 continue
             for index, value in enumerate(values):
                 zh = term_tokens.expand(value, registry)
-                if len(zh) >= 2:
+                if eligible_translation(domain, zh):
                     terms[key].append((domain, index, zh))
     trie = build_trie(terms)
     rows = []
@@ -62,7 +65,7 @@ def scan():
                                      'domain': domain, 'variant': index, 'source': source,
                                      'literal': literal, 'entries': [i for i, _ in group]})
     return {'method': '在同一记录中按所有起点和长度查找词库日文，并在移除标记后的中文中寻找现译；词条相互重叠时均检查。',
-            'limitations': '只生成语境候选，不证明同一实体；未收录名称、异体、动态数据、跨标记的字面内容仍可能漏检。',
+            'limitations': '只生成语境候选，不证明同一实体；图鉴单字译名易产生普通词误报。未收录名称、异体、动态数据、跨标记的字面内容仍可能漏检。',
             'input_sha256': hashes,
             'glossary_sha256': {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
                                 for p in (term_tokens.ATLAS, term_tokens.INTERNAL)},

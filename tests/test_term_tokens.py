@@ -33,6 +33,10 @@ class TermTokenTests(unittest.TestCase):
  def test_family_scan_joins_spans_and_ignores_japanese_spacing(self):
   source=audit_monster_family_fragments.joined_source([{'source':'スラ'}, {'source':'イム　'}, {'source':'系の'}])
   self.assertIn('スライム系',source)
+ def test_single_character_atlas_names_are_audited(self):
+  self.assertTrue(audit_overlapping_literal_terms.eligible_translation('atlas','龙'))
+  self.assertFalse(audit_overlapping_literal_terms.eligible_translation('internal','龙'))
+  self.assertTrue(audit_overlapping_literal_terms.eligible_translation('internal','龙族'))
  def test_overlapping_source_terms_are_all_found(self):
   trie=audit_overlapping_literal_terms.build_trie(['マヒ','マヒのたね','たね'])
   self.assertEqual(audit_overlapping_literal_terms.find_keys('マヒのたねを使う',trie),{'マヒ','マヒのたね','たね'})
@@ -58,6 +62,13 @@ class TermTokenTests(unittest.TestCase):
     changed=copy.deepcopy(registry); n=int(index) if index is not None else 0
     changed[domain][key][n]=replacement
     self.assertEqual(''.join(term_tokens.expand(p[2],changed) for p in parts),replacement)
+ def test_dragon_category_repetition_follows_glossary(self):
+  registry=term_tokens.load_registry(); registry['internal']['怪物系别:ドラゴン']=['飞龙']
+  rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
+  self.assertIn('飞龙中之飞龙',term_tokens.expand(rows[7633]['translation'],registry))
+  self.assertIn('飞龙族',term_tokens.expand(rows[11699]['translation'],registry))
+  registry['atlas']['ドラゴン']=['飞龙']
+  self.assertIn('一条飞龙',term_tokens.expand(rows[11592]['translation'],registry))
  def test_paralysis_effect_follows_glossary(self):
   registry=term_tokens.load_registry();registry['internal']['マヒ']=['新状态']
   rows=json.loads((ROOT/'translation/shared_scenes/slot-4750.json').read_text(encoding='utf-8'))
