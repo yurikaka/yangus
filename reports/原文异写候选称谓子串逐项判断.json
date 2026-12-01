@@ -1,5 +1,5 @@
 {
-  "method": "逐项核对职业指代、怪物全名和灼热技能的重叠匹配。",
+  "method": "逐项核对职业指代、怪物全名和灼热技能的重叠匹配。 补充逐项审查疲劳、恐惧和斗志的普通语境。",
   "limitations": "待机制证据不视为排除；只判断该匹配，不证明整句其他名称已覆盖。",
   "candidate_report_sha256": "98dbf57995068815decaaa4614d9ec3aa667a75a78979c7c3e757574a93e4ffe",
   "decisions": [
@@ -1034,6 +1034,1381 @@
       "tagged": "{{term:internal:おそろしの大水道|1}}{{term:internal:しゃくねつの大洞くつ}}{{term:internal:まぼろしの大雪道}}",
       "decision": "不绑定到所匹配词条",
       "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0000",
+      "entries": [
+        0,
+        1,
+        2
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "＊「おいヤンガスいいか？オレはつかれたんでひと眠りする。この壷にゃぜったいさわるなよ？",
+      "translation": "＊「喂，杨格斯，听好。　　我累了，要睡一会儿。　　绝对别碰这个壶，听见没？",
+      "tagged": "＊「喂，{{term:atlas:ヤンガス}}，听好。　　我累了，要睡一会儿。　　绝对别碰这个壶，听见没？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0290",
+      "entries": [
+        462,
+        463
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0411",
+      "entries": [
+        843,
+        844,
+        845,
+        846
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。何かボタンを押すとタイトルに戻ります。",
+      "translation": "辛苦了。请关闭电源。按任意键返回标题画面。",
+      "tagged": "辛苦了。请关闭电源。按任意键返回标题画面。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0015",
+      "entries": [
+        1372,
+        1373
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "辛苦了。请关闭电源。",
+      "tagged": "辛苦了。请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0030",
+      "entries": [
+        1651,
+        1652
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "source": "トルネコ「テンションの乗ったいちげきどうだーっ！",
+      "translation": "特鲁尼克「尝尝我蓄力后的一击，看招——！",
+      "tagged": "{{term:internal:トルネコ}}「尝尝我蓄力后的一击，看招——！",
+      "decision": "待机制证据",
+      "reason": "特鲁尼克的战斗教程可能指向游戏斗志机制，但“蓄力后”能否与该状态直接绑定还需核对。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0530",
+      "entries": [
+        2875,
+        2876,
+        2877
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "モリー「はぁはぁ……。ここは仲間との信頼を高めるのだ！けっこうつかれるのだたのむぞキッド！",
+      "translation": "莫力「呼、呼……这里要提升和伙伴的信赖哦！还挺累人的，拜托啦小子！",
+      "tagged": "{{term:atlas:モリー}}「呼、呼……这里要提升和伙伴的信赖哦！还挺累人的，拜托啦{{term:internal:キッド|0}}！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0621",
+      "entries": [
+        5691,
+        5692,
+        5693
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "よ。わらわはちぃとばかりつかれたぞ。なんとかせぬかほれほれ。",
+      "translation": "哟。　　妾身有点累了。　　想想办法啊，快点快点。",
+      "tagged": "哟。　　妾身有点累了。　　想想办法啊，快点快点。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0893",
+      "entries": [
+        6468,
+        6469,
+        6470
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "「つかれたら壷にもどっててもいいでしょー？いいわよねー。そうよねー。",
+      "translation": "「累了的话，　　回壶里待着也行吧——？　　可以的吧——。对吧——。",
+      "tagged": "「累了的话，　　回壶里待着也行吧——？　　可以的吧——。对吧——。",
+      "decision": "待机制证据",
+      "reason": "伙伴谈到疲劳与回壶或抓附飞行，可能涉及伙伴疲劳参数；需核对机制及本句语境后决定是否绑定。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0925",
+      "entries": [
+        6555,
+        6556,
+        6557
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "「たたかうするなかなかつかれる。でもファイトファイト。",
+      "translation": "「打仗，　　还挺累的。　　可是，加油，加油。",
+      "tagged": "「打仗，　　还挺累的。　　可是，加油，加油。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0988",
+      "entries": [
+        6743,
+        6744
+      ],
+      "domain": "internal",
+      "source_term": "おびえ",
+      "source": "「……ふふふっ。なにをおびえているの？",
+      "translation": "「……呵呵呵。　　在害怕什么呢？",
+      "tagged": "「……呵呵呵。　　在害怕什么呢？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "普通对话询问对方在害怕什么，没有明确指向恐惧状态标签。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1064",
+      "entries": [
+        6954,
+        6955,
+        6956
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "「これで空を飛ぶのもけっこうつかれるんだから。あそんでるわけじゃないのよ。",
+      "translation": "「真是的，飞在天上　　也很累人的好不好。　　人家又不是在玩。",
+      "tagged": "「真是的，飞在天上　　也很累人的好不好。　　人家又不是在玩。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1112",
+      "entries": [
+        7089,
+        7090,
+        7091
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "「やれやれ。としよりはいたわりなされ！ああつかれたつかれた。",
+      "translation": "「哎呀呀。　　要爱护老人家！　　啊——累死了累死了。",
+      "tagged": "「哎呀呀。　　要爱护老人家！　　啊——累死了累死了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1798",
+      "entries": [
+        8899,
+        8900,
+        8901,
+        8902
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "「おどりつかれたときにのカオを見るとなんかこういやされるんだ。",
+      "translation": "「跳舞跳累的时候，　　一看到的脸，　　不知怎么就觉得安心了。",
+      "tagged": "「跳舞跳累的时候，　　一看到的脸，　　不知怎么就觉得安心了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1997",
+      "entries": [
+        9481,
+        9482
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "source": "「仲間がいるっていいね。テンションも上がるわあ。",
+      "translation": "「有伙伴真好呢。　　干劲都上来了。",
+      "tagged": "「有伙伴真好呢。　　干劲都上来了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "伙伴日常对话中的干劲、兴奋等普通情绪表达，没有明确指向游戏斗志状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2012",
+      "entries": [
+        9524,
+        9525
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "source": "「どうしたのほらほらテンション上げていこう！",
+      "translation": "「怎么啦，　　来嘛来嘛，把干劲提起来！",
+      "tagged": "「怎么啦，　　来嘛来嘛，把干劲提起来！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "伙伴日常对话中的干劲、兴奋等普通情绪表达，没有明确指向游戏斗志状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2014",
+      "entries": [
+        9528,
+        9529,
+        9530
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "source": "のカオを見てるとなんだかかってにテンションが上がりそう！",
+      "translation": "这张脸呀，　　看着看着，　　我就觉得自己又来劲了！",
+      "tagged": "这张脸呀，　　看着看着，　　我就觉得自己又来劲了！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "伙伴日常对话中的干劲、兴奋等普通情绪表达，没有明确指向游戏斗志状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2118",
+      "entries": [
+        9828,
+        9829,
+        9830
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "「『つかまる』で合体して飛べばワナをふまないですむけどとってもつかれるんだよね～。",
+      "translation": "「用『抓附』合体后飞起来，　　虽然不会踩到陷阱，　　但这么飞可累人啦～。",
+      "tagged": "「用『{{term:internal:つかまる}}』{{term:internal:合体}}后飞起来，　　虽然不会踩到{{term:internal:ワナ}}，　　但这么飞可累人啦～。",
+      "decision": "待机制证据",
+      "reason": "伙伴谈到疲劳与回壶或抓附飞行，可能涉及伙伴疲劳参数；需核对机制及本句语境后决定是否绑定。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2126",
+      "entries": [
+        9850,
+        9851,
+        9852,
+        9853
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "「ワナをふまないですむ『つかまる』合体だけどとってもつかれるの。ごめんねさん。",
+      "translation": "「用『抓附』合体　　就不会踩到陷阱了，　　不过这样很累。对不起啊，。",
+      "tagged": "「用『{{term:internal:つかまる}}』{{term:internal:合体}}　　就不会踩到{{term:internal:ワナ}}了，　　不过这样很累。对不起啊，。",
+      "decision": "待机制证据",
+      "reason": "伙伴谈到疲劳与回壶或抓附飞行，可能涉及伙伴疲劳参数；需核对机制及本句语境后决定是否绑定。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2924",
+      "entries": [
+        11808,
+        11809,
+        11810
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "「戦いにつかれたならあたいのダンスでいやしたげる。でももっとつかれるかもね。",
+      "translation": "「战斗累了的话，　　我就跳支舞给你解解乏。　　不过说不定会更累哦。",
+      "tagged": "「战斗累了的话，　　我就跳支舞给你解解乏。　　不过说不定会更累哦。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3277",
+      "entries": [
+        12749,
+        12750,
+        12751
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "「ねえ～ん。足がつかれたよう。あんたぁ。おぶっておくれよう。",
+      "translation": "「呐～。　　我的脚走累了。　　你背我一会儿嘛。",
+      "tagged": "「呐～。　　我的脚走累了。　　你背我一会儿嘛。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3625",
+      "entries": [
+        13695,
+        13696,
+        13697
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "source": "「いけないねえ。トシがいもなくテンション上がっちゃいそうだよ！",
+      "translation": "「真不像话。　　阿姨我一大把年纪了，　　怎么也快兴奋起来了！",
+      "tagged": "「真不像话。　　阿姨我一大把年纪了，　　怎么也快兴奋起来了！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "伙伴日常对话中的干劲、兴奋等普通情绪表达，没有明确指向游戏斗志状态。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1941",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0502",
+      "entries": [
+        1733,
+        1734,
+        1735,
+        1736,
+        1737
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
+      "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
+      "tagged": "{{term:atlas:ゲルダ}}「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0751",
+      "entries": [
+        2368,
+        2369
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "＊「そのまま行ったらムダ足だポよ！ホントつかれさせないでくれポ。",
+      "translation": "＊「就这样去也是白跑一趟波！　　真是的，别折腾我波。",
+      "tagged": "＊「就这样去也是白跑一趟波！　　真是的，别折腾我波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1397",
+      "entries": [
+        4214,
+        4215,
+        4216,
+        4217
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "＊「おつかれさまでした勇者様。村長のシュロがお待ちしていますポ。",
+      "translation": "＊「辛苦了，勇者大人。　　村长修罗在等你波。",
+      "tagged": "＊「辛苦了，勇者大人。　　村长{{term:internal:シュロ}}在等你波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1399",
+      "entries": [
+        4221,
+        4222,
+        4223
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "＊「勇者様！！インへーラーをぶじたおされたようですポね。おつかれさまでしたポ。",
+      "translation": "＊「勇者大人！！　　看来您顺利打倒　　因海勒了波。辛苦您了波。",
+      "tagged": "＊「勇者大人！！　　看来您顺利打倒　　{{term:internal:インへーラー}}了波。辛苦您了波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1588",
+      "entries": [
+        4684,
+        4685
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「ねえヤンガスつかれてない？つかれたらあたしに言いなよ。",
+      "translation": "歌尔达「喂，杨格斯，你累不累？　　累了就跟我说。",
+      "tagged": "{{term:atlas:ゲルダ}}「喂，{{term:atlas:ヤンガス}}，你累不累？　　累了就跟我说。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1649",
+      "entries": [
+        4819,
+        4820
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "＊「おかえりなさいですポ勇者様！冒険おつかれさまでしたポ！",
+      "translation": "＊「欢迎回来波，勇者大人！　　冒险辛苦了波！",
+      "tagged": "＊「欢迎回来波，勇者大人！　　冒险辛苦了波！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0223",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0524",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0445",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0672",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0367",
+      "entries": [
+        1456,
+        1457
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "トルネコ「冒険につかれたら言ってくれ。私がヤンガスと代わろう。",
+      "translation": "特鲁尼克「冒险累了就跟我说。　　我来替杨格斯你上。",
+      "tagged": "{{term:internal:トルネコ}}「冒险累了就跟我说。　　我来替{{term:atlas:ヤンガス}}你上。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0369",
+      "entries": [
+        1461,
+        1462,
+        1463
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "トルネコ「冒険につかれたら言ってくれ。店番は君にまかせることになるが代わりに私がダンジョンへ行こう！",
+      "translation": "特鲁尼克「冒险累了就跟我说。　　看店的事就交给你了，　　换我去闯迷宫！",
+      "tagged": "{{term:internal:トルネコ}}「冒险累了就跟我说。　　看店的事就交给你了，　　换我去闯迷宫！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0424",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0106",
+      "entries": [
+        586,
+        587
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "アムズ「まぁ彫刻家のランスが見つかればこの先もわかるってもんよ！",
+      "translation": "阿姆斯「嘛，只要找到雕刻家兰斯　　今后的事自然也会明白的！",
+      "tagged": "{{term:internal:アムズ}}「嘛，只要找到{{term:internal:彫刻家}}{{term:internal:ランス}}　　今后的事自然也会明白的！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自“見つかれば”（如果找到）的内部字符，并非疲劳。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0533",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0494",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0338",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0004",
+      "entries": [
+        333,
+        334,
+        335,
+        336,
+        337
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
+      "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
+      "tagged": "{{term:atlas:ゲルダ}}「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0718",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0195",
+      "entries": [
+        652,
+        653,
+        654,
+        655,
+        656
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
+      "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
+      "tagged": "{{term:atlas:ゲルダ}}「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0484",
+      "entries": [
+        1738,
+        1739,
+        1740
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "『父もカギつきの日記にしたみたい。そのカギが見つかればこっそりと読めちゃうポになあ……。』",
+      "translation": "『爸爸好像也换成带锁的日记了。　要是能找到那把钥匙，　就能偷偷读到了波……。』",
+      "tagged": "『爸爸好像也换成带锁的日记了。　要是能找到那把钥匙，　就能偷偷读到了波……。』",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自“見つかれば”（如果找到）的内部字符，并非疲劳。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0344",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0222",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0323",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0014",
+      "entries": [
+        333,
+        334,
+        335,
+        336,
+        337
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
+      "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
+      "tagged": "{{term:atlas:ゲルダ}}「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0526",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0226",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:1126",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0699",
+      "entries": [
+        1821,
+        1822,
+        1823
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0901",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0474",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0905",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0478",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0906",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0479",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0917",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0490",
+      "entries": [
+        1758,
+        1759,
+        1760
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0901",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0474",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0895",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0468",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0903",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0476",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0904",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0477",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0912",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0485",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0904",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0477",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0920",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0493",
+      "entries": [
+        1758,
+        1759,
+        1760
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:1015",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0588",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0906",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0479",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0902",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0475",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0908",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0481",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0894",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0467",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0893",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0466",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0886",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0459",
+      "entries": [
+        1728,
+        1729,
+        1730
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
+      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0298",
+      "entries": [
+        387,
+        388
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "source": "おつかれさまでした。このまま電源をお切りください。",
+      "translation": "　　　　辛苦了。　　请关闭电源。",
+      "tagged": "　　　　辛苦了。　　请关闭电源。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
     }
-  ]
+  ],
+  "additional_candidate_report_sha256": "499a194010d10a932bb36fa0e44e35a3d814a3d65b1f023b0f092f4b2fe5e01a"
 }

@@ -112,6 +112,13 @@
       "candidate": "スライム",
       "status": "不绑定",
       "reason": "ed 表为怪物系别短标签，已绑定独立史莱姆系别词条；不依赖同日文的单只史莱姆怪物名称。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0988",
+      "candidate": "おびえ",
+      "status": "不绑定",
+      "reason": "伙伴对话询问对方“在害怕什么”，是普通动词用法，未明确指向游戏恐惧状态。"
     }
   ]
 }

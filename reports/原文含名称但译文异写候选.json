@@ -1,14 +1,14 @@
 {
-  "method": "逐记录拼接原文并移除空白，查找不少于三个字符的全部图鉴及内部词条；排除当前记录已引用该词或包含任何现译变体的情况。",
+  "method": "逐记录拼接原文并移除空白，查找不少于三个字符的全部图鉴及内部词条；排除当前记录已引用该词或包含不少于两字的现译变体的情况。",
   "limitations": "候选不等于遗漏：可能是普通词、代词、不同完整名称的子串或跨词重叠。未收录名称、短于三个字符的词、异体、动态字节、空白不同的译文以及恰好含现译但未绑定的情况可能漏检；不扫描含冒号的内部编号或虚拟词条。须逐项核实。",
   "input_sha256": {
     "translation/opening_events_draft.json": "ba210d77c17057c2de0eae7e69575f3ce329e274f1094c2265029ff94608653b",
-    "translation/menu_settings_draft.json": "339ce425220705923a7bc39627b0efabe59622907be4109420539e82d7003f21",
-    "translation/part21_full_draft.json": "8bb42013bee2bea299704a33fa64ddb5837ac1d12e68e29bd408777005b60530",
-    "translation/battle_messages_draft.json": "8eb1feff756289149cf230f1c9682915a4fdcd207f1446df3935367b5a234b73",
+    "translation/menu_settings_draft.json": "4569bdb8334a02f1bfb7e4b3660868146cead3824f9661a6b359c03201573e32",
+    "translation/part21_full_draft.json": "e4dc7c6a064b75b996ea5a042b0c9291295108d9241963f39496d3838b7a74b3",
+    "translation/battle_messages_draft.json": "3136ace32331d70376fad2bb8daeaef4c3bfa9a5dcbbded1f0808bc26c8e687d",
     "translation/shared_scenes/slot-4742.json": "a76bcaa603e8ef8555ecd5b90aeeae43f70d981b964efe9931f0c7a08caaee74",
     "translation/shared_scenes/slot-4743.json": "f1fa8f821e9b85ca738879cc150e59853937b7eed8a99c2b445a337af81ca956",
-    "translation/shared_scenes/slot-4744.json": "f90e5cd883f635de1896b90a9a7a2b52db7c5b831b4b52ec3b1ac62beebf914d",
+    "translation/shared_scenes/slot-4744.json": "c7f4b0558b55e641f4f942abe63734c672ce7f92cbd325009cd17fb7a1b34639",
     "translation/shared_scenes/slot-4745.json": "84db4afbdbbcb37700cfaed91f4a4fe6a775af7309c7a2b4101d810add37815c",
     "translation/shared_scenes/slot-4746.json": "5162f966fa7882a31abe346d4807011887b84b834dfd60929fcd18968233f4dd",
     "translation/shared_scenes/slot-4747.json": "2d9dd6b87fddae60a9f7505038e67a02bfc60bc8ff4f75850969744cfc3f5335",
@@ -33,7 +33,7 @@
     "translation/shared_scenes/slot-4777.json": "bb6c06caffde7590f2792f6f78e76df0551e0a4e859a2cffd27a0e628b639cfa",
     "translation/shared_scenes/slot-4778.json": "f671478d730b94d426285e8c0e451f5b3a184aa8d66199106d33342afa3fae0b",
     "translation/shared_scenes/slot-4779.json": "7a7833e9f0ba5d474791b62b29175253cfb343bf2253db0ebde85564ba2bfaba",
-    "translation/shared_scenes/slot-4780.json": "1550b5266d02c312588220416ce0b265991d57ce1d77589b4ea7b677c4ed1252",
+    "translation/shared_scenes/slot-4780.json": "2cba6953e57e25214944450f9209280120ad0638d2a4c48cca019e2009f0022e",
     "translation/shared_scenes/slot-4781.json": "1310df1bd41928744e8a96aab65f19eb92de79dfa6ceb8f5bcfa3acf41ea8fd5",
     "translation/shared_scenes/slot-4782.json": "3c449abd612b75a336fa27d590d2a5e8a4212abcf2180fb087415157aedcb786",
     "translation/shared_scenes/slot-4783.json": "8846732aae599e10deb45235d3d18f5cf0bf6be673bbaacdf74f71ed5817f9b7",
@@ -74,9 +74,9 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "4217aa998da175f4aac9e94b65c26fc27134d56a2174f121a608feb52dfe8a1b"
+    "translation/glossary_internal.json": "4141fff1a7a4be8fcea10c8f6a4a27abf691484fe5710c062da7889588d479da"
   },
-  "count": 564,
+  "count": 565,
   "candidates": [
     {
       "path": "translation/opening_events_draft.json",
@@ -89,7 +89,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "＊「おいヤンガスいいか？オレはつかれたんでひと眠りする。この壷にゃぜったいさわるなよ？",
       "translation": "＊「喂，杨格斯，听好。　　我累了，要睡一会儿。　　绝对别碰这个壶，听见没？",
@@ -154,7 +155,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -179,18 +181,18 @@
     },
     {
       "path": "translation/menu_settings_draft.json",
-      "id": "f1:0021",
+      "id": "e6:0011",
       "entries": [
-        151
+        194
       ],
-      "source_term": "おびえ",
-      "domain": "internal",
+      "source_term": "ドラゴン",
+      "domain": "atlas",
       "variants": [
-        "恐惧"
+        "龙"
       ],
-      "source": "おびえている",
-      "translation": "感到害怕",
-      "tagged": "感到害怕"
+      "source": "ドラゴン系",
+      "translation": "龙系",
+      "tagged": "{{term:internal:ドラゴン系}}"
     },
     {
       "path": "translation/menu_settings_draft.json",
@@ -336,6 +338,23 @@
     },
     {
       "path": "translation/part21_full_draft.json",
+      "id": "64:0025",
+      "entries": [
+        890,
+        891,
+        892
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "装備すると攻撃力が上がるぞ。ドラゴン系のモンスターにより大きなダメージを与えるぞ。",
+      "translation": "装备后攻击力提高。对龙系怪物造成更大的伤害。",
+      "tagged": "装备后攻击力提高。对{{term:internal:ドラゴン系}}{{term:internal:モンスター}}造成更大的伤害。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
       "id": "6f:0017",
       "entries": [
         1391
@@ -386,6 +405,22 @@
       "source": "いちど行ったことのあるダンジョンのつながりや現在自分がどのダンジョンにいるかを確認することができる。またいちど分岐階段のある部屋に入ると分岐階段の位置が記録され確認することができる。さらにいちど行ったことのあるダンジョンにジャンプできる「旅のトビラ」を使えるようになる。",
       "translation": "可以查看去过的迷宫之间如何相连，也能确认自己目前在哪座迷宫。此外，进入过分支楼梯所在的房间后，分支楼梯的位置会被记录下来，可供查看。还可以使用「旅之门」，直接前往曾经进入过的迷宫。",
       "tagged": "可以查看去过的迷宫之间如何相连，也能确认自己目前在哪座迷宫。此外，进入过分支楼梯所在的房间后，分支楼梯的位置会被记录下来，可供查看。还可以使用「{{term:internal:旅のトビラ}}」，直接前往曾经进入过的迷宫。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0015",
+      "entries": [
+        1619,
+        1620
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "ドラゴン系のモンスターに「がったいしようぜ」の命令ができるようになる。",
+      "translation": "可以对龙系怪物下达「合体」的指令。",
+      "tagged": "可以对{{term:internal:ドラゴン系}}{{term:internal:モンスター}}下达「{{term:internal:がったい}}」的指令。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -539,6 +574,23 @@
       "source": "アイアンダッシュ",
       "translation": "钢铁犀",
       "tagged": "{{term:internal:アイアンダッシュ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0014",
+      "entries": [
+        2057,
+        2058,
+        2059
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "＜竜殺しの印＞ドラゴン系のモンスターにより大きなダメージを与える。",
+      "translation": "＜屠龙之印＞对龙系怪物造成更大的伤害。",
+      "tagged": "＜{{term:internal:竜殺しの印}}＞对{{term:internal:ドラゴン系}}{{term:internal:モンスター}}造成更大的伤害。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -1053,6 +1105,21 @@
     },
     {
       "path": "translation/part21_full_draft.json",
+      "id": "ed:0001",
+      "entries": [
+        3943
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "ドラゴン",
+      "translation": "龙",
+      "tagged": "{{term:internal:怪物系别:ドラゴン}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
       "id": "ee:0029",
       "entries": [
         3979
@@ -1096,6 +1163,23 @@
       "source": "銀のくびわなげ",
       "translation": "掷银项圈",
       "tagged": "{{term:internal:銀のくびわなげ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0010",
+      "entries": [
+        4134,
+        4135,
+        4136
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "ドラゴン系に大ダメージを与える攻撃。",
+      "translation": "对龙系造成巨大伤害的攻击。",
+      "tagged": "对{{term:internal:ドラゴン系}}造成{{term:internal:大ダメージ}}的攻击。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -1148,36 +1232,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "81:0128",
-      "entries": [
-        309
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳"
-      ],
-      "source": "すこしつかれた！",
-      "translation": "有点累了！",
-      "tagged": "有点累了！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0201",
-      "entries": [
-        439
-      ],
-      "source_term": "おびえ",
-      "domain": "internal",
-      "variants": [
-        "恐惧"
-      ],
-      "source": "おびえだした！",
-      "translation": "害怕起来了！",
-      "tagged": "害怕起来了！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "81:0308",
       "entries": [
         613
@@ -1205,99 +1259,6 @@
       "source": "このフロアの情報をみみうちした！",
       "translation": "悄悄说了这一层的情报！",
       "tagged": "悄悄说了这一层的情报！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0382",
-      "entries": [
-        772
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳"
-      ],
-      "source": "つかれてきたようだ。",
-      "translation": "好像有点累了。",
-      "tagged": "好像有点累了。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0383",
-      "entries": [
-        774
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳"
-      ],
-      "source": "かなりつかれてしまったようだ。",
-      "translation": "好像相当累了。",
-      "tagged": "好像相当累了。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0384",
-      "entries": [
-        776
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳"
-      ],
-      "source": "つかれが限界ギリギリのようだ。",
-      "translation": "好像累到快极限了。",
-      "tagged": "好像累到快极限了。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0385",
-      "entries": [
-        778
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳"
-      ],
-      "source": "つかれが限界に達した！",
-      "translation": "累到极限了！",
-      "tagged": "累到极限了！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0386",
-      "entries": [
-        780,
-        781,
-        782
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳"
-      ],
-      "source": "壷の中に勝手に戻ってしまった！つかれているのでしばらく壷から出せなさそうだ。",
-      "translation": "擅自回壶里去了！因为累了，暂时没法把它放出来。",
-      "tagged": "擅自回壶里去了！因为累了，暂时没法把它放出来。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0388",
-      "entries": [
-        788,
-        789
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳"
-      ],
-      "source": "つかれているのでしばらく壷から出せなさそうだ。",
-      "translation": "因为累了，暂时没法把它放出来。",
-      "tagged": "因为累了，暂时没法把它放出来。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1331,7 +1292,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。何かボタンを押すとタイトルに戻ります。",
       "translation": "辛苦了。请关闭电源。按任意键返回标题画面。",
@@ -1370,22 +1332,6 @@
       "source": "冒険の書が見つかりませんでした。冒険を始めた時のメモリーカードメモリーカード差込口にさしてください。",
       "translation": "找不到冒险之书。请把开始冒险时的记忆卡插入记忆卡插槽。",
       "tagged": "找不到{{term:internal:冒険の書}}。请把开始冒险时的{{term:internal:メモリーカード}}插入{{term:internal:メモリーカード}}插槽。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0439",
-      "entries": [
-        925,
-        926
-      ],
-      "source_term": "おびえ",
-      "domain": "internal",
-      "variants": [
-        "恐惧"
-      ],
-      "source": "おびえているあいだは攻撃できない！",
-      "translation": "害怕期间无法攻击！",
-      "tagged": "害怕期间无法攻击！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1595,7 +1541,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "辛苦了。请关闭电源。",
@@ -1898,7 +1845,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "モリー「はぁはぁ……。ここは仲間との信頼を高めるのだ！けっこうつかれるのだたのむぞキッド！",
       "translation": "莫力「呼、呼……这里要提升和伙伴的信赖哦！还挺累人的，拜托啦小子！",
@@ -2155,7 +2103,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "よ。わらわはちぃとばかりつかれたぞ。なんとかせぬかほれほれ。",
       "translation": "哟。　　妾身有点累了。　　想想办法啊，快点快点。",
@@ -2223,7 +2172,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "「つかれたら壷にもどっててもいいでしょー？いいわよねー。そうよねー。",
       "translation": "「累了的话，　　回壶里待着也行吧——？　　可以的吧——。对吧——。",
@@ -2240,27 +2190,12 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "「たたかうするなかなかつかれる。でもファイトファイト。",
       "translation": "「打仗，　　还挺累的。　　可是，加油，加油。",
       "tagged": "「打仗，　　还挺累的。　　可是，加油，加油。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:0988",
-      "entries": [
-        6743,
-        6744
-      ],
-      "source_term": "おびえ",
-      "domain": "internal",
-      "variants": [
-        "恐惧"
-      ],
-      "source": "「……ふふふっ。なにをおびえているの？",
-      "translation": "「……呵呵呵。　　在害怕什么呢？",
-      "tagged": "「……呵呵呵。　　在害怕什么呢？"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2307,7 +2242,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "「これで空を飛ぶのもけっこうつかれるんだから。あそんでるわけじゃないのよ。",
       "translation": "「真是的，飞在天上　　也很累人的好不好。　　人家又不是在玩。",
@@ -2358,7 +2294,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "「やれやれ。としよりはいたわりなされ！ああつかれたつかれた。",
       "translation": "「哎呀呀。　　要爱护老人家！　　啊——累死了累死了。",
@@ -2447,6 +2384,23 @@
       "source": "「おれのシュミはゴミひろいだ。ひろってすぐにまたすてるけどな。",
       "translation": "「我的兴趣　　是捡垃圾。捡了又　　马上扔掉啦。",
       "tagged": "「我的兴趣　　是捡垃圾。捡了又　　马上扔掉啦。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1314",
+      "entries": [
+        7633,
+        7634,
+        7635
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "「ドラゴンの中のドラゴンたるこの私にすべてまかせておきたまえ。",
+      "translation": "「我可是龙中之龙。　　所有的事，　　都放心交给我吧。",
+      "tagged": "「我可是龙中之龙。　　所有的事，　　都放心交给我吧。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2545,7 +2499,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "「おどりつかれたときにのカオを見るとなんかこういやされるんだ。",
       "translation": "「跳舞跳累的时候，　　一看到的脸，　　不知怎么就觉得安心了。",
@@ -2636,6 +2591,40 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
+      "id": "8c:2018",
+      "entries": [
+        9539,
+        9540,
+        9541
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "「はりせんもぐらを血統にしてドラゴン系を配合するど。キラーパンサーが生まれるんだどー。",
+      "translation": "「以针鼹鼠为血统，　　再配上龙系魔物咧。　　就会生出杀人豹咧——。",
+      "tagged": "「以{{term:internal:はりせんもぐら}}为{{term:internal:血統}}，　　再配上{{term:internal:ドラゴン系}}魔物咧。　　就会生出{{term:atlas:キラーパンサー}}咧——。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2026",
+      "entries": [
+        9562,
+        9563,
+        9564
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "「キラーパンサーを作りたいならはりせんもぐらにドラゴン系を配合してみるといいよ。",
+      "translation": "「想要杀人豹的话，　　就试试给针鼹鼠　　配上龙系魔物吧。",
+      "tagged": "「想要{{term:atlas:キラーパンサー}}的话，　　就试试给{{term:internal:はりせんもぐら}}　　配上{{term:internal:ドラゴン系}}魔物吧。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
       "id": "8c:2050",
       "entries": [
         9628,
@@ -2663,7 +2652,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "「『つかまる』で合体して飛べばワナをふまないですむけどとってもつかれるんだよね～。",
       "translation": "「用『抓附』合体后飞起来，　　虽然不会踩到陷阱，　　但这么飞可累人啦～。",
@@ -2681,7 +2671,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "「ワナをふまないですむ『つかまる』合体だけどとってもつかれるの。ごめんねさん。",
       "translation": "「用『抓附』合体　　就不会踩到陷阱了，　　不过这样很累。对不起啊，。",
@@ -2758,6 +2749,23 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
+      "id": "8c:2884",
+      "entries": [
+        11697,
+        11698,
+        11699
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "「フンだ。オイラだってドラゴン族のはしくれなんだい！",
+      "translation": "「哼。　　俺也算是　　龙族的一员呢！",
+      "tagged": "「哼。　　俺也算是　　龙族的一员呢！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
       "id": "8c:2924",
       "entries": [
         11808,
@@ -2767,7 +2775,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "「戦いにつかれたならあたいのダンスでいやしたげる。でももっとつかれるかもね。",
       "translation": "「战斗累了的话，　　我就跳支舞给你解解乏。　　不过说不定会更累哦。",
@@ -2928,6 +2937,23 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
+      "id": "8c:3254",
+      "entries": [
+        12682,
+        12683,
+        12684
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "「ふふふオレたちドラゴン系の魔物はクリスタルの階段は見のがさないぜ！",
+      "translation": "「嘿嘿，我们龙系魔物　　眼睛可尖了，　　绝不会错过水晶楼梯！",
+      "tagged": "「嘿嘿，我们{{term:internal:ドラゴン系}}{{term:internal:魔物}}　　眼睛可尖了，　　绝不会错过{{term:internal:クリスタルの階段}}！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
       "id": "8c:3277",
       "entries": [
         12749,
@@ -2937,7 +2963,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "「ねえ～ん。足がつかれたよう。あんたぁ。おぶっておくれよう。",
       "translation": "「呐～。　　我的脚走累了。　　你背我一会儿嘛。",
@@ -3070,7 +3097,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -3123,7 +3151,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
       "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
@@ -3139,7 +3168,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "＊「そのまま行ったらムダ足だポよ！ホントつかれさせないでくれポ。",
       "translation": "＊「就这样去也是白跑一趟波！　　真是的，别折腾我波。",
@@ -3446,7 +3476,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "＊「おつかれさまでした勇者様。村長のシュロがお待ちしていますポ。",
       "translation": "＊「辛苦了，勇者大人。　　村长修罗在等你波。",
@@ -3463,7 +3494,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "＊「勇者様！！インへーラーをぶじたおされたようですポね。おつかれさまでしたポ。",
       "translation": "＊「勇者大人！！　　看来您顺利打倒　　因海勒了波。辛苦您了波。",
@@ -3479,7 +3511,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「ねえヤンガスつかれてない？つかれたらあたしに言いなよ。",
       "translation": "歌尔达「喂，杨格斯，你累不累？　　累了就跟我说。",
@@ -3512,7 +3545,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "＊「おかえりなさいですポ勇者様！冒険おつかれさまでしたポ！",
       "translation": "＊「欢迎回来波，勇者大人！　　冒险辛苦了波！",
@@ -3575,7 +3609,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -3640,7 +3675,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -3705,7 +3741,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -3814,7 +3851,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -3917,7 +3955,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "トルネコ「冒険につかれたら言ってくれ。私がヤンガスと代わろう。",
       "translation": "特鲁尼克「冒险累了就跟我说。　　我来替杨格斯你上。",
@@ -3934,7 +3973,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "トルネコ「冒険につかれたら言ってくれ。店番は君にまかせることになるが代わりに私がダンジョンへ行こう！",
       "translation": "特鲁尼克「冒险累了就跟我说。　　看店的事就交给你了，　　换我去闯迷宫！",
@@ -3982,7 +4022,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -4015,7 +4056,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "アムズ「まぁ彫刻家のランスが見つかればこの先もわかるってもんよ！",
       "translation": "阿姆斯「嘛，只要找到雕刻家兰斯　　今后的事自然也会明白的！",
@@ -4063,7 +4105,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -4145,7 +4188,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -4302,7 +4346,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -4338,7 +4383,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
       "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
@@ -4424,7 +4470,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -4460,7 +4507,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
       "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
@@ -4493,7 +4541,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "『父もカギつきの日記にしたみたい。そのカギが見つかればこっそりと読めちゃうポになあ……。』",
       "translation": "『爸爸好像也换成带锁的日记了。　要是能找到那把钥匙，　就能偷偷读到了波……。』",
@@ -4541,7 +4590,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -4606,7 +4656,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -4671,7 +4722,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -4707,7 +4759,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
       "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
@@ -4791,7 +4844,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -4954,7 +5008,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -5019,7 +5074,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -5140,7 +5196,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -5320,7 +5377,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -5441,7 +5499,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -5573,7 +5632,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -5694,7 +5754,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -5791,7 +5852,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -5912,7 +5974,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -6085,7 +6148,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -6206,7 +6270,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -6344,7 +6409,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -6465,7 +6531,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -6562,7 +6629,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -6683,7 +6751,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -6814,7 +6883,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -6935,7 +7005,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -7032,7 +7103,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -7153,7 +7225,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -7250,7 +7323,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -7371,7 +7445,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -7468,7 +7543,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -7589,7 +7665,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -7720,7 +7797,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -7841,7 +7919,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -7955,7 +8034,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -8076,7 +8156,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -8130,6 +8211,23 @@
       "source": "大風モンスターハウス",
       "translation": "大风怪物屋",
       "tagged": "大风{{term:internal:モンスターハウス}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0248",
+      "entries": [
+        2588,
+        2589,
+        2590
+      ],
+      "source_term": "ドラゴン",
+      "domain": "atlas",
+      "variants": [
+        "龙"
+      ],
+      "source": "モンスター：悪魔系モンスター：ドラゴン系モンスター：植物系",
+      "translation": "怪物：恶魔系怪物：龙系怪物：植物系",
+      "tagged": "{{term:internal:モンスター}}：{{term:internal:悪魔系}}{{term:internal:モンスター}}：{{term:internal:ドラゴン系}}{{term:internal:モンスター}}：{{term:internal:植物系}}"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -8209,7 +8307,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -8330,7 +8429,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -8427,7 +8527,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -8548,7 +8649,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -8645,7 +8747,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -8766,7 +8869,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -8863,7 +8967,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -8984,7 +9089,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -9081,7 +9187,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -9202,7 +9309,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -9299,7 +9407,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",
@@ -9420,7 +9529,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
       "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
@@ -9517,7 +9627,8 @@
       "source_term": "つかれ",
       "domain": "internal",
       "variants": [
-        "疲劳"
+        "疲劳",
+        "累"
       ],
       "source": "おつかれさまでした。このまま電源をお切りください。",
       "translation": "　　　　辛苦了。　　请关闭电源。",

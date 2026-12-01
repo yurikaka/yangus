@@ -1,0 +1,207 @@
+{
+  "reason": "七条伙伴疲劳及三条恐惧状态系统提示与对应状态标签一致；将动词化译法作为状态词条变体，保留当前显示。一般疲倦、寒暄或对话形容不自动绑定。已有复合状态和道具递归引用显式指定原变体。",
+  "glossary_dependencies": [
+    {
+      "source": "おびえの杖",
+      "variant": 0,
+      "before": "{{term:internal:おびえ}}之杖",
+      "after": "{{term:internal:おびえ|0}}之杖"
+    },
+    {
+      "source": "おびえの印",
+      "variant": 0,
+      "before": "{{term:internal:おびえ}}之印",
+      "after": "{{term:internal:おびえ|0}}之印"
+    },
+    {
+      "source": "おびえ状態",
+      "variant": 0,
+      "before": "{{term:internal:おびえ}}状态",
+      "after": "{{term:internal:おびえ|0}}状态"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 151,
+      "id": "f1:0021",
+      "before": "感到害怕",
+      "after": "感到{{term:internal:おびえ|1}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 28,
+      "id": "6d:0002",
+      "before": "扔向{{term:internal:仲間モンスター}}可略微消除{{term:internal:つかれ}}。",
+      "after": "扔向{{term:internal:仲間モンスター}}可略微消除{{term:internal:つかれ|0}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 34,
+      "id": "6d:0011",
+      "before": "扔向{{term:internal:仲間モンスター}}可完全消除{{term:internal:つかれ}}。",
+      "after": "扔向{{term:internal:仲間モンスター}}可完全消除{{term:internal:つかれ|0}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 357,
+      "id": "65:0009",
+      "before": "能消除{{term:internal:つかれ}}。这面盾不会生锈。",
+      "after": "能消除{{term:internal:つかれ|0}}。这面盾不会生锈。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1002,
+      "id": "66:0005",
+      "before": "{{term:internal:つかれ}}更难上升。",
+      "after": "{{term:internal:つかれ|0}}更难上升。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2182,
+      "id": "8d:0054",
+      "before": "可以消除其{{term:internal:つかれ}}。",
+      "after": "可以消除其{{term:internal:つかれ|0}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3441,
+      "id": "e9:0009",
+      "before": "{{term:internal:おびえ}}",
+      "after": "{{term:internal:おびえ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3552,
+      "id": "ea:0022",
+      "before": "{{term:internal:つかれ}}",
+      "after": "{{term:internal:つかれ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3739,
+      "id": "eb:0022",
+      "before": "「{{term:internal:つかれ}}」。",
+      "after": "「{{term:internal:つかれ|0}}」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3741,
+      "id": "eb:0022",
+      "before": "积累「{{term:internal:つかれ}}」。",
+      "after": "积累「{{term:internal:つかれ|0}}」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3742,
+      "id": "eb:0022",
+      "before": "伙伴的「{{term:internal:つかれ}}」达到上限后，",
+      "after": "伙伴的「{{term:internal:つかれ|0}}」达到上限后，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 309,
+      "id": "81:0128",
+      "before": "有点累了！",
+      "after": "有点{{term:internal:つかれ|1}}了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 439,
+      "id": "81:0201",
+      "before": "害怕起来了！",
+      "after": "{{term:internal:おびえ|1}}起来了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 441,
+      "id": "81:0202",
+      "before": "摆脱了{{term:internal:おびえ}}。",
+      "after": "摆脱了{{term:internal:おびえ|0}}。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 772,
+      "id": "81:0382",
+      "before": "好像有点累了。",
+      "after": "好像有点{{term:internal:つかれ|1}}了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 774,
+      "id": "81:0383",
+      "before": "好像相当累了。",
+      "after": "好像相当{{term:internal:つかれ|1}}了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 776,
+      "id": "81:0384",
+      "before": "好像累到快极限了。",
+      "after": "好像{{term:internal:つかれ|1}}到快极限了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 778,
+      "id": "81:0385",
+      "before": "累到极限了！",
+      "after": "{{term:internal:つかれ|1}}到极限了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 781,
+      "id": "81:0386",
+      "before": "因为累了，",
+      "after": "因为{{term:internal:つかれ|1}}了，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 788,
+      "id": "81:0388",
+      "before": "因为累了，",
+      "after": "因为{{term:internal:つかれ|1}}了，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 791,
+      "id": "81:0389",
+      "before": "{{term:internal:つかれ}}消除了，",
+      "after": "{{term:internal:つかれ|0}}消除了，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 925,
+      "id": "81:0439",
+      "before": "害怕期间",
+      "after": "{{term:internal:おびえ|1}}期间"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9455,
+      "id": "8c:1986",
+      "before": "　　既能缓解{{term:internal:つかれ}}，",
+      "after": "　　既能缓解{{term:internal:つかれ|0}}，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 730,
+      "id": "83:0110",
+      "before": "「{{term:internal:つかれ}}」",
+      "after": "「{{term:internal:つかれ|0}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 732,
+      "id": "83:0110",
+      "before": "「{{term:internal:つかれ}}」",
+      "after": "「{{term:internal:つかれ|0}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2637,
+      "id": "83:0261",
+      "before": "{{term:internal:つかれ}}",
+      "after": "{{term:internal:つかれ|0}}"
+    }
+  ]
+}

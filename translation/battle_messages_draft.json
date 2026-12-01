@@ -1857,7 +1857,7 @@
     "id": "81:0128",
     "span": 0,
     "source": "すこしつかれた！",
-    "translation": "有点累了！"
+    "translation": "有点{{term:internal:つかれ|1}}了！"
   },
   {
     "id": "81:0128",
@@ -2637,7 +2637,7 @@
     "id": "81:0201",
     "span": 0,
     "source": "おびえだした！",
-    "translation": "害怕起来了！"
+    "translation": "{{term:internal:おびえ|1}}起来了！"
   },
   {
     "id": "81:0201",
@@ -2649,7 +2649,7 @@
     "id": "81:0202",
     "span": 0,
     "source": "おびえをふりはらった。",
-    "translation": "摆脱了{{term:internal:おびえ}}。"
+    "translation": "摆脱了{{term:internal:おびえ|0}}。"
   },
   {
     "id": "81:0202",
@@ -4635,7 +4635,7 @@
     "id": "81:0382",
     "span": 0,
     "source": "つかれてきたようだ。",
-    "translation": "好像有点累了。"
+    "translation": "好像有点{{term:internal:つかれ|1}}了。"
   },
   {
     "id": "81:0382",
@@ -4647,7 +4647,7 @@
     "id": "81:0383",
     "span": 0,
     "source": "かなりつかれてしまったようだ。",
-    "translation": "好像相当累了。"
+    "translation": "好像相当{{term:internal:つかれ|1}}了。"
   },
   {
     "id": "81:0383",
@@ -4659,7 +4659,7 @@
     "id": "81:0384",
     "span": 0,
     "source": "つかれが限界ギリギリのようだ。",
-    "translation": "好像累到快极限了。"
+    "translation": "好像{{term:internal:つかれ|1}}到快极限了。"
   },
   {
     "id": "81:0384",
@@ -4671,7 +4671,7 @@
     "id": "81:0385",
     "span": 0,
     "source": "つかれが限界に達した！",
-    "translation": "累到极限了！"
+    "translation": "{{term:internal:つかれ|1}}到极限了！"
   },
   {
     "id": "81:0385",
@@ -4689,7 +4689,7 @@
     "id": "81:0386",
     "span": 1,
     "source": "つかれているので",
-    "translation": "因为累了，"
+    "translation": "因为{{term:internal:つかれ|1}}了，"
   },
   {
     "id": "81:0386",
@@ -4731,7 +4731,7 @@
     "id": "81:0388",
     "span": 0,
     "source": "つかれているので",
-    "translation": "因为累了，"
+    "translation": "因为{{term:internal:つかれ|1}}了，"
   },
   {
     "id": "81:0388",
@@ -4749,7 +4749,7 @@
     "id": "81:0389",
     "span": 0,
     "source": "つかれがとれて",
-    "translation": "{{term:internal:つかれ}}消除了，"
+    "translation": "{{term:internal:つかれ|0}}消除了，"
   },
   {
     "id": "81:0389",
@@ -5553,7 +5553,7 @@
     "id": "81:0439",
     "span": 0,
     "source": "おびえているあいだは",
-    "translation": "害怕期间"
+    "translation": "{{term:internal:おびえ|1}}期间"
   },
   {
     "id": "81:0439",
@@ -56733,7 +56733,7 @@
     "id": "8c:1986",
     "span": 1,
     "source": "　　つかれがとれて　ケガも",
-    "translation": "　　既能缓解{{term:internal:つかれ}}，"
+    "translation": "　　既能缓解{{term:internal:つかれ|0}}，"
   },
   {
     "id": "8c:1986",

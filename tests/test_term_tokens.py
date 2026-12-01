@@ -20,6 +20,9 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(deps,{('atlas','人物'),('internal','称呼')})
   registry['atlas']['人物']=['{{term:internal:称呼|1}}']
   with self.assertRaises(ValueError):audit_source_names_different_translation.dependencies('{{term:internal:称呼|1}}',registry)
+ def test_source_name_scan_does_not_hide_candidates_for_common_single_character_variant(self):
+  self.assertFalse(audit_source_names_different_translation.has_substantial_variant('我有点累了',['疲劳','累']))
+  self.assertTrue(audit_source_names_different_translation.has_substantial_variant('消除了疲劳',['疲劳','累']))
  def test_family_scan_joins_spans_and_ignores_japanese_spacing(self):
   source=audit_monster_family_fragments.joined_source([{'source':'スラ'}, {'source':'イム　'}, {'source':'系の'}])
   self.assertIn('スライム系',source)
@@ -118,6 +121,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'吐出灼热的火焰，')
   registry['internal']['しゃくねつ'][1]='新的火焰'
   self.assertEqual(term_tokens.expand(row['translation'],registry),'吐出新的火焰，')
+ def test_fatigue_and_fear_system_text_follow_verb_variants(self):
+  registry=term_tokens.load_registry()
+  for marker, original, replacement in [('{{term:internal:つかれ|1}}','累','疲惫'),('{{term:internal:おびえ|1}}','害怕','畏惧')]:
+   self.assertEqual(term_tokens.expand(marker,registry),original)
+   key='つかれ' if original=='累' else 'おびえ'
+   registry['internal'][key][1]=replacement
+   self.assertEqual(term_tokens.expand(marker,registry),replacement)
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]

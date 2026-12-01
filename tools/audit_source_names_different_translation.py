@@ -17,6 +17,10 @@ import tokenize_terminology
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def has_substantial_variant(text, variants):
+    return any(len(variant) >= 2 and variant in text for variant in variants)
+
+
 def dependencies(text, registry):
     result = set()
     def visit(value, stack):
@@ -60,12 +64,14 @@ def scan():
             bound = dependencies(tagged, registry)
             for key in sorted(audit_overlapping_literal_terms.find_keys(source, trie)):
                 for domain, variants in terms[key]:
-                    if (domain, key) in bound or any(v in translated for v in variants):
+                    # One-character variants such as “累” are too common to
+                    # suppress candidates merely because they occur nearby.
+                    if (domain, key) in bound or has_substantial_variant(translated, variants):
                         continue
                     rows.append({'path': rel, 'id': ident, 'entries': [i for i, _ in group],
                                  'source_term': key, 'domain': domain, 'variants': variants,
                                  'source': source, 'translation': translated, 'tagged': tagged})
-    return {'method': '逐记录拼接原文并移除空白，查找不少于三个字符的全部图鉴及内部词条；排除当前记录已引用该词或包含任何现译变体的情况。',
+    return {'method': '逐记录拼接原文并移除空白，查找不少于三个字符的全部图鉴及内部词条；排除当前记录已引用该词或包含不少于两字的现译变体的情况。',
             'limitations': '候选不等于遗漏：可能是普通词、代词、不同完整名称的子串或跨词重叠。未收录名称、短于三个字符的词、异体、动态字节、空白不同的译文以及恰好含现译但未绑定的情况可能漏检；不扫描含冒号的内部编号或虚拟词条。须逐项核实。',
             'input_sha256': hashes,
             'glossary_sha256': {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()

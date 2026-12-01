@@ -2,16 +2,16 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "499a194010d10a932bb36fa0e44e35a3d814a3d65b1f023b0f092f4b2fe5e01a",
+    "reports/原文含名称但译文异写候选.json": "7429f4f5610935d8966225dfc87bdcd2316a93d191d6cc4a336e3136bbf160ba",
     "reports/原文异写候选重复语境逐项判断.json": "e56c3a7fce3380dc6b45c2b0646c409bd2b893a643794aa1531058c13cd6c166",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
-    "reports/原文异写候选称谓子串逐项判断.json": "4c1a1728382d6ae90990a078e43e1c45a073b5afdb62f48615b82d7a9b720658"
+    "reports/原文异写候选称谓子串逐项判断.json": "1ec62428f3c2a9c18554088c6b3f890d79b9fc882921f52bb4d54416d445269c"
   },
   "count": {
-    "未判断": 146,
-    "不绑定到所匹配词条": 373,
+    "不绑定到所匹配词条": 456,
+    "未判断": 60,
     "不绑定": 36,
-    "待机制证据": 1,
+    "待机制证据": 5,
     "已独立绑定": 7,
     "待语境证据": 1
   },
@@ -26,9 +26,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/opening_events_draft.json",
@@ -79,9 +79,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/opening_events_draft.json",
@@ -99,12 +99,12 @@
     },
     {
       "path": "translation/menu_settings_draft.json",
-      "id": "f1:0021",
+      "id": "e6:0011",
       "entries": [
-        151
+        194
       ],
-      "domain": "internal",
-      "source_term": "おびえ",
+      "domain": "atlas",
+      "source_term": "ドラゴン",
       "decision": "未判断",
       "reason": "",
       "basis": ""
@@ -224,6 +224,20 @@
     },
     {
       "path": "translation/part21_full_draft.json",
+      "id": "64:0025",
+      "entries": [
+        890,
+        891,
+        892
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
       "id": "6f:0017",
       "entries": [
         1391
@@ -261,6 +275,19 @@
       ],
       "domain": "internal",
       "source_term": "ジャンプ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0015",
+      "entries": [
+        1619,
+        1620
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
       "decision": "未判断",
       "reason": "",
       "basis": ""
@@ -387,6 +414,20 @@
       "decision": "不绑定到所匹配词条",
       "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。",
       "basis": "语境逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0014",
+      "entries": [
+        2057,
+        2058,
+        2059
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -792,6 +833,18 @@
     },
     {
       "path": "translation/part21_full_draft.json",
+      "id": "ed:0001",
+      "entries": [
+        3943
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
       "id": "ee:0029",
       "entries": [
         3979
@@ -822,6 +875,20 @@
       ],
       "domain": "internal",
       "source_term": "くびわなげ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0010",
+      "entries": [
+        4134,
+        4135,
+        4136
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
       "decision": "未判断",
       "reason": "",
       "basis": ""
@@ -867,30 +934,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "81:0128",
-      "entries": [
-        309
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0201",
-      "entries": [
-        439
-      ],
-      "domain": "internal",
-      "source_term": "おびえ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "81:0308",
       "entries": [
         613
@@ -909,81 +952,6 @@
       ],
       "domain": "internal",
       "source_term": "みみうち",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0382",
-      "entries": [
-        772
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0383",
-      "entries": [
-        774
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0384",
-      "entries": [
-        776
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0385",
-      "entries": [
-        778
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0386",
-      "entries": [
-        780,
-        781,
-        782
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0388",
-      "entries": [
-        788,
-        789
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
       "decision": "未判断",
       "reason": "",
       "basis": ""
@@ -1016,9 +984,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1047,19 +1015,6 @@
       "decision": "不绑定到所匹配词条",
       "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
       "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0439",
-      "entries": [
-        925,
-        926
-      ],
-      "domain": "internal",
-      "source_term": "おびえ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1235,9 +1190,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1428,9 +1383,9 @@
       ],
       "domain": "internal",
       "source_term": "テンション",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "特鲁尼克的战斗教程可能指向游戏斗志机制，但“蓄力后”能否与该状态直接绑定还需核对。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1486,9 +1441,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1697,9 +1652,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1753,9 +1708,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "伙伴谈到疲劳与回壶或抓附飞行，可能涉及伙伴疲劳参数；需核对机制及本句语境后决定是否绑定。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1767,22 +1722,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:0988",
-      "entries": [
-        6743,
-        6744
-      ],
-      "domain": "internal",
-      "source_term": "おびえ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1822,9 +1764,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1864,9 +1806,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1933,6 +1875,20 @@
       ],
       "domain": "internal",
       "source_term": "すてる",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1314",
+      "entries": [
+        7633,
+        7634,
+        7635
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
       "decision": "未判断",
       "reason": "",
       "basis": ""
@@ -2018,9 +1974,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2059,9 +2015,9 @@
       ],
       "domain": "internal",
       "source_term": "テンション",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "伙伴日常对话中的干劲、兴奋等普通情绪表达，没有明确指向游戏斗志状态。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2072,9 +2028,9 @@
       ],
       "domain": "internal",
       "source_term": "テンション",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "伙伴日常对话中的干劲、兴奋等普通情绪表达，没有明确指向游戏斗志状态。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2086,6 +2042,34 @@
       ],
       "domain": "internal",
       "source_term": "テンション",
+      "decision": "不绑定到所匹配词条",
+      "reason": "伙伴日常对话中的干劲、兴奋等普通情绪表达，没有明确指向游戏斗志状态。",
+      "basis": "语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2018",
+      "entries": [
+        9539,
+        9540,
+        9541
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2026",
+      "entries": [
+        9562,
+        9563,
+        9564
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
       "decision": "未判断",
       "reason": "",
       "basis": ""
@@ -2115,9 +2099,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "伙伴谈到疲劳与回壶或抓附飞行，可能涉及伙伴疲劳参数；需核对机制及本句语境后决定是否绑定。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2130,9 +2114,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "伙伴谈到疲劳与回壶或抓附飞行，可能涉及伙伴疲劳参数；需核对机制及本句语境后决定是否绑定。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2193,6 +2177,20 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
+      "id": "8c:2884",
+      "entries": [
+        11697,
+        11698,
+        11699
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
       "id": "8c:2924",
       "entries": [
         11808,
@@ -2201,9 +2199,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2333,6 +2331,20 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
+      "id": "8c:3254",
+      "entries": [
+        12682,
+        12683,
+        12684
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
       "id": "8c:3277",
       "entries": [
         12749,
@@ -2341,9 +2353,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2383,9 +2395,9 @@
       ],
       "domain": "internal",
       "source_term": "テンション",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "伙伴日常对话中的干劲、兴奋等普通情绪表达，没有明确指向游戏斗志状态。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2450,9 +2462,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2494,9 +2506,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2507,9 +2519,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2753,9 +2765,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2767,9 +2779,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2780,9 +2792,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2807,9 +2819,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2858,9 +2870,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4743.json",
@@ -2911,9 +2923,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4744.json",
@@ -2964,9 +2976,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4745.json",
@@ -3053,9 +3065,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4746.json",
@@ -3136,9 +3148,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4746.json",
@@ -3150,9 +3162,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4747.json",
@@ -3189,9 +3201,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4747.json",
@@ -3216,9 +3228,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自“見つかれば”（如果找到）的内部字符，并非疲劳。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4750.json",
@@ -3255,9 +3267,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4750.json",
@@ -3322,9 +3334,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",
@@ -3449,9 +3461,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
@@ -3479,9 +3491,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
@@ -3548,9 +3560,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4753.json",
@@ -3578,9 +3590,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4753.json",
@@ -3605,9 +3617,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自“見つかれば”（如果找到）的内部字符，并非疲劳。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4754.json",
@@ -3644,9 +3656,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4754.json",
@@ -3697,9 +3709,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4755.json",
@@ -3750,9 +3762,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4757.json",
@@ -3780,9 +3792,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4757.json",
@@ -3848,9 +3860,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4758.json",
@@ -3979,9 +3991,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4766.json",
@@ -4032,9 +4044,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
@@ -4127,9 +4139,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
@@ -4270,9 +4282,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
@@ -4365,9 +4377,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
@@ -4471,9 +4483,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
@@ -4566,9 +4578,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
@@ -4645,9 +4657,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4771.json",
@@ -4740,9 +4752,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4771.json",
@@ -4879,9 +4891,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
@@ -4974,9 +4986,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
@@ -5088,9 +5100,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
@@ -5183,9 +5195,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
@@ -5262,9 +5274,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
@@ -5357,9 +5369,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
@@ -5464,9 +5476,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
@@ -5559,9 +5571,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
@@ -5638,9 +5650,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
@@ -5733,9 +5745,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
@@ -5812,9 +5824,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
@@ -5907,9 +5919,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
@@ -5986,9 +5998,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4778.json",
@@ -6081,9 +6093,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4778.json",
@@ -6188,9 +6200,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
@@ -6283,9 +6295,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
@@ -6376,9 +6388,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -6471,9 +6483,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -6514,6 +6526,20 @@
       "decision": "不绑定到所匹配词条",
       "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0248",
+      "entries": [
+        2588,
+        2589,
+        2590
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -6578,9 +6604,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
@@ -6673,9 +6699,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
@@ -6752,9 +6778,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
@@ -6847,9 +6873,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
@@ -6926,9 +6952,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
@@ -7021,9 +7047,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
@@ -7100,9 +7126,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
@@ -7195,9 +7221,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
@@ -7274,9 +7300,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
@@ -7369,9 +7395,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
@@ -7448,9 +7474,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
@@ -7543,9 +7569,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
@@ -7622,9 +7648,9 @@
       ],
       "domain": "internal",
       "source_term": "つかれ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/prison_dialogue_draft.json",

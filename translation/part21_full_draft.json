@@ -171,7 +171,7 @@
     "id": "6d:0002",
     "span": 3,
     "source": "仲間モンスターに投げるとつかれを少し取るぞ。",
-    "translation": "扔向{{term:internal:仲間モンスター}}可略微消除{{term:internal:つかれ}}。"
+    "translation": "扔向{{term:internal:仲間モンスター}}可略微消除{{term:internal:つかれ|0}}。"
   },
   {
     "id": "6d:0009",
@@ -207,7 +207,7 @@
     "id": "6d:0011",
     "span": 3,
     "source": "仲間モンスターに投げるとつかれを完全に取るぞ。",
-    "translation": "扔向{{term:internal:仲間モンスター}}可完全消除{{term:internal:つかれ}}。"
+    "translation": "扔向{{term:internal:仲間モンスター}}可完全消除{{term:internal:つかれ|0}}。"
   },
   {
     "id": "6d:0013",
@@ -2145,7 +2145,7 @@
     "id": "65:0009",
     "span": 2,
     "source": "つかれがとれるぞ。この盾はサビないぞ。",
-    "translation": "能消除{{term:internal:つかれ}}。这面盾不会生锈。"
+    "translation": "能消除{{term:internal:つかれ|0}}。这面盾不会生锈。"
   },
   {
     "id": "01:0010",
@@ -6015,7 +6015,7 @@
     "id": "66:0005",
     "span": 1,
     "source": "つかれが　あがりにくくなるぞ。",
-    "translation": "{{term:internal:つかれ}}更难上升。"
+    "translation": "{{term:internal:つかれ|0}}更难上升。"
   },
   {
     "id": "66:0006",
@@ -13095,7 +13095,7 @@
     "id": "8d:0054",
     "span": 2,
     "source": "つかれがとれる。",
-    "translation": "可以消除其{{term:internal:つかれ}}。"
+    "translation": "可以消除其{{term:internal:つかれ|0}}。"
   },
   {
     "id": "8d:0054",
@@ -20649,7 +20649,7 @@
     "id": "e9:0009",
     "span": 0,
     "source": "おびえ",
-    "translation": "{{term:internal:おびえ}}"
+    "translation": "{{term:internal:おびえ|0}}"
   },
   {
     "id": "e9:0010",
@@ -21315,7 +21315,7 @@
     "id": "ea:0022",
     "span": 0,
     "source": "つかれ",
-    "translation": "{{term:internal:つかれ}}"
+    "translation": "{{term:internal:つかれ|0}}"
   },
   {
     "id": "ea:0023",
@@ -22437,7 +22437,7 @@
     "id": "eb:0022",
     "span": 1,
     "source": "たまっていきます。",
-    "translation": "「{{term:internal:つかれ}}」。"
+    "translation": "「{{term:internal:つかれ|0}}」。"
   },
   {
     "id": "eb:0022",
@@ -22449,13 +22449,13 @@
     "id": "eb:0022",
     "span": 3,
     "source": "たまっていきます。",
-    "translation": "积累「{{term:internal:つかれ}}」。"
+    "translation": "积累「{{term:internal:つかれ|0}}」。"
   },
   {
     "id": "eb:0022",
     "span": 4,
     "source": "仲間の「つかれ」がＭＡＸになると　その仲間は",
-    "translation": "伙伴的「{{term:internal:つかれ}}」达到上限后，"
+    "translation": "伙伴的「{{term:internal:つかれ|0}}」达到上限后，"
   },
   {
     "id": "eb:0022",

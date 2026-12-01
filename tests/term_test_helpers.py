@@ -143,9 +143,14 @@ MERCHANT_TITLES=json.loads((ROOT/'reports/三名商人完整称谓语境绑定.j
 MERCHANT_TITLES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MERCHANT_TITLES}
 SCORCHING_DESCRIPTION=json.loads((ROOT/'reports/灼热之焰说明语境绑定.json').read_text(encoding='utf-8'))['changes']
 SCORCHING_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in SCORCHING_DESCRIPTION}
+STATUS_VERBS=json.loads((ROOT/'reports/疲劳恐惧状态动词语境绑定.json').read_text(encoding='utf-8'))['changes']
+STATUS_VERBS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in STATUS_VERBS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in STATUS_VERBS_BEFORE:
+  before,after=STATUS_VERBS_BEFORE[key]
+  if value==after:value=before
  if key in SCORCHING_DESCRIPTION_BEFORE:
   before,after=SCORCHING_DESCRIPTION_BEFORE[key]
   if value==after:value=before

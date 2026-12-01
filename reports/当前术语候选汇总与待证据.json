@@ -7,11 +7,11 @@
     "/home/yurikaka/dev/yangus/reports/能力术语剩余候选语境判断.json": "f1c7d064e43453ba5173c0197b86409d67859e8acb30b501d6361722911bff1a",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "93f562aca21aaea3cede8c3b291096dcd3635ba681764b67e406bd7c68a7b074",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选判断.json": "30831e8374f6c771e8adc5f6db4177e573b05df01e629c0d4b6008725f676de9",
-    "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "751f27692335e9da055e5bbaebe6c1a6be4e1f7a17a337d0f7ace6b561ef35cb",
-    "reports/当前术语原文匹配候选.json": "ca6dc6d1fb48bf7b48267b2d26f6f8feea2dd7544ada5b66e84435c0fff05cc1"
+    "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "435f1ca8d0a526fab262789624c85e3cc1e3030a7c0d49f71e4bdebee368feca",
+    "reports/当前术语原文匹配候选.json": "10c72018883cf1a66bce62c2e129b35c28494375c9c2770f55a9710d2ab8ed6a"
   },
   "counts": {
-    "不绑定": 100,
+    "不绑定": 101,
     "暂不绑定": 3,
     "待机制证据": 7,
     "未判断": 0
@@ -919,6 +919,14 @@
       "candidate": "からぶり",
       "status": "待机制证据",
       "reason": "描述趁目标攻击落空时收服，是否等同可施加的打空状态需要机制证据。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0988",
+      "candidate": "おびえ",
+      "status": "不绑定",
+      "reason": "伙伴对话询问对方“在害怕什么”，是普通动词用法，未明确指向游戏恐惧状态。"
     },
     {
       "kind": "原文精确匹配",
