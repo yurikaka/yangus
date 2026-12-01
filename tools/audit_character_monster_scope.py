@@ -11,11 +11,16 @@ import term_tokens
 ROOT = Path(__file__).resolve().parent.parent
 TABLE = ROOT / 'translation/part21_full_draft.json'
 OUTPUT = ROOT / 'reports/角色怪物名称表范围身份复核.json'
+MANUAL = ROOT / 'reports/神官司祭及树冰龙怪物身份复核.json'
 BASELINE = '218ae41140f4c47993712bbe8569814aecc6debd'
 CATEGORIES = {'怪物', '角色或怪物', '角色', '角色名', '人名'}
 
 
-def audit(entries, current, baseline, registry):
+def audit(entries, current, baseline, registry, manual=()):
+    manual = list(manual)
+    by_source = {entry['source']: entry for entry in manual}
+    if len(by_source) != len(manual):
+        raise ValueError('duplicate character/monster scope decision')
     names = collections.defaultdict(list)
     prior = collections.defaultdict(list)
     for row in current:
@@ -48,8 +53,15 @@ def audit(entries, current, baseline, registry):
             referenced = ('internal', source) in dependencies or (alias and ('atlas', source) in dependencies)
             if not referenced:
                 issues.append(f'{ident}: 未引用该内部名称词条或其图鉴主条目')
-        result.append({'source': source, 'category': entry['category'], 'translations': entry.get('translations', []),
-                       'ids': ids, 'status': '名称表身份匹配' if not issues else '待核对', 'issues': issues})
+        snapshot = {'source': source, 'category': entry['category'], 'translations': entry.get('translations', []), 'ids': ids}
+        reviewed = by_source.get(source)
+        current_review = bool(reviewed and reviewed.get('decision') == '保留' and reviewed.get('reason')
+                              and all(reviewed.get(key) == value for key, value in snapshot.items())
+                              and reviewed.get('evidence', {}).get('url') and reviewed.get('evidence', {}).get('sha256')
+                              and not issues)
+        result.append({**snapshot, 'status': '名称表身份匹配' if not issues else '待核对', 'issues': issues,
+                       'scope_decision': '已核对保留' if current_review else '范围待判断',
+                       'scope_review_stale': bool(reviewed and not current_review)})
     return result
 
 
@@ -57,8 +69,9 @@ def main():
     table_raw = TABLE.read_bytes()
     glossary_raw = term_tokens.INTERNAL.read_bytes()
     atlas_raw = term_tokens.ATLAS.read_bytes()
+    manual_raw = MANUAL.read_bytes()
     old_raw = subprocess.check_output(['git', 'show', BASELINE + ':translation/part21_full_draft.json'], cwd=ROOT)
-    entries = audit(json.loads(glossary_raw)['entries'], json.loads(table_raw), json.loads(old_raw), term_tokens.load_registry())
+    entries = audit(json.loads(glossary_raw)['entries'], json.loads(table_raw), json.loads(old_raw), term_tokens.load_registry(), json.loads(manual_raw)['entries'])
     issues = [e['source'] for e in entries if e['issues']]
     report = {'method': '按原版角色怪物表精确日文匹配，逐编号比较转换前原文，并验证当前表项引用对应内部词条或其图鉴主条目。',
               'limitations': '只核对名称表身份与引用，不单凭表项断定角色、怪物或普通身份描述；无表内精确匹配的词条不在本报告范围。',
@@ -66,8 +79,9 @@ def main():
               'input_sha256': {'current_table': hashlib.sha256(table_raw).hexdigest(),
                                'baseline_table': hashlib.sha256(old_raw).hexdigest(),
                                'internal_glossary': hashlib.sha256(glossary_raw).hexdigest(),
-                               'atlas_glossary': hashlib.sha256(atlas_raw).hexdigest()},
-              'counts': {'entries': len(entries), 'issues': len(issues)}, 'entries': entries}
+                               'atlas_glossary': hashlib.sha256(atlas_raw).hexdigest(),
+                               'manual_review': hashlib.sha256(manual_raw).hexdigest()},
+              'counts': {'entries': len(entries), 'issues': len(issues), 'scope_decisions': dict(collections.Counter(e['scope_decision'] for e in entries))}, 'entries': entries}
     OUTPUT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(report['counts'], ensure_ascii=False))
     if issues:

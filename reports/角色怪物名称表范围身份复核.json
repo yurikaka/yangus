@@ -6,11 +6,16 @@
     "current_table": "ada4052f1a8b13613107305a04fb519eb9e235f7bec95017aa9072d58593cfb7",
     "baseline_table": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
     "internal_glossary": "101d38c68c6f832c7847e82636942d4b11602b69098c6ea63f1e1ea943cfa72e",
-    "atlas_glossary": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8"
+    "atlas_glossary": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
+    "manual_review": "e2d4b630714b4c82d8ff52aa9effe721605f7cfc84de31ae7887da6d4d3946f9"
   },
   "counts": {
     "entries": 121,
-    "issues": 0
+    "issues": 0,
+    "scope_decisions": {
+      "范围待判断": 118,
+      "已核对保留": 3
+    }
   },
   "entries": [
     {
@@ -25,7 +30,9 @@
         "80:0313"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ポッピ",
@@ -37,7 +44,9 @@
         "80:0015"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ヤンパー",
@@ -49,7 +58,9 @@
         "80:0008"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ドリー",
@@ -61,7 +72,9 @@
         "80:0048"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "マーマン",
@@ -73,7 +86,9 @@
         "80:0256"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ギガントビートル",
@@ -85,7 +100,9 @@
         "80:0309"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "れんごくちょう",
@@ -97,7 +114,9 @@
         "80:0136"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "パペットマン",
@@ -109,7 +128,9 @@
         "80:0181"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "マペットマン",
@@ -121,7 +142,9 @@
         "80:0319"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "大きめんどうし",
@@ -133,7 +156,9 @@
         "80:0205"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "モリー",
@@ -145,7 +170,9 @@
         "80:0044"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "アイアンアント",
@@ -157,7 +184,9 @@
         "80:0172"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ガーゴイル",
@@ -169,7 +198,9 @@
         "80:0095"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "スカイフロッグ",
@@ -181,7 +212,9 @@
         "80:0083"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ぐんたいガニ",
@@ -193,7 +226,9 @@
         "80:0163"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "キングマーマン",
@@ -205,7 +240,9 @@
         "80:0258"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "グレイトマーマン",
@@ -217,7 +254,9 @@
         "80:0259"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "マリー",
@@ -229,7 +268,9 @@
         "80:0046"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ミルドラース",
@@ -242,7 +283,9 @@
         "80:0304"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "シドー",
@@ -254,7 +297,9 @@
         "80:0081"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "バズズ",
@@ -266,7 +311,9 @@
         "80:0192"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "グランバズズ",
@@ -278,7 +325,9 @@
         "80:0306"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "デスニャーゴ",
@@ -290,7 +339,9 @@
         "80:0308"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ファーラット",
@@ -302,7 +353,9 @@
         "80:0118"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "モコモコじゅう",
@@ -314,7 +367,9 @@
         "80:0155"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ベロニャーゴ",
@@ -326,7 +381,9 @@
         "80:0279"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "いたずらもぐら",
@@ -338,7 +395,9 @@
         "80:0243"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "さまようよろい",
@@ -350,7 +409,9 @@
         "80:0075"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "オニオーン",
@@ -362,7 +423,9 @@
         "80:0119"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ベビーサタン",
@@ -374,7 +437,9 @@
         "80:0175"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "プリズニャン",
@@ -386,7 +451,9 @@
         "80:0278"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "キャタピラー",
@@ -398,7 +465,9 @@
         "80:0299"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "びっくりサタン",
@@ -410,7 +479,9 @@
         "80:0315"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "がいこつけんし",
@@ -422,7 +493,9 @@
         "80:0085"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ベリアル",
@@ -434,7 +507,9 @@
         "80:0137"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "スモールグール",
@@ -446,7 +521,9 @@
         "80:0162"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "じごくのハサミ",
@@ -458,7 +535,9 @@
         "80:0186"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ランドアーマー",
@@ -470,7 +549,9 @@
         "80:0235"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "スペクテット",
@@ -482,7 +563,9 @@
         "80:0236"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ブチュチュンパ",
@@ -494,7 +577,9 @@
         "80:0254"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ゲルダ",
@@ -509,7 +594,9 @@
         "80:0056"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "じごくのよろい",
@@ -521,7 +608,9 @@
         "80:0131"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "かげのきし",
@@ -533,7 +622,9 @@
         "80:0143"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ファイヤーケロッグ",
@@ -545,7 +636,9 @@
         "80:0139"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "プラズママウス",
@@ -557,7 +650,9 @@
         "80:0238"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ドラゴンブッシュ",
@@ -569,7 +664,9 @@
         "80:0273"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ブラックルーン",
@@ -581,7 +678,9 @@
         "80:0225"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "グリゴンダンス",
@@ -593,7 +692,9 @@
         "80:0317"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "おどる宝石",
@@ -605,7 +706,9 @@
         "80:0121"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "笑いぶくろ",
@@ -617,7 +720,9 @@
         "80:0180"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "シャーマン",
@@ -629,7 +734,9 @@
         "80:0069"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "おおナメクジ",
@@ -641,7 +748,9 @@
         "80:0082"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ぐんたいアリ",
@@ -653,7 +762,9 @@
         "80:0092"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "バーサーカー",
@@ -665,7 +776,9 @@
         "80:0104"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ゾンビマスター",
@@ -677,7 +790,9 @@
         "80:0122"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "マクロベータ",
@@ -689,7 +804,9 @@
         "80:0123"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "うみうし",
@@ -701,7 +818,9 @@
         "80:0138"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ゆうれい",
@@ -713,7 +832,9 @@
         "80:0157"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ホロゴースト",
@@ -725,7 +846,9 @@
         "80:0160"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ラリホーアント",
@@ -737,7 +860,9 @@
         "80:0173"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ディープバイター",
@@ -749,7 +874,9 @@
         "80:0234"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ベビーニュート",
@@ -761,7 +888,9 @@
         "80:0247"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "メラリザード",
@@ -773,7 +902,9 @@
         "80:0248"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "アイスビックル",
@@ -785,7 +916,9 @@
         "80:0280"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "クローハンズ",
@@ -797,7 +930,9 @@
         "80:0281"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "オーシャンクロー",
@@ -809,7 +944,9 @@
         "80:0282"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ダークナイト",
@@ -821,7 +958,9 @@
         "80:0292"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "デスカイザー",
@@ -833,7 +972,9 @@
         "80:0297"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "タップデビル",
@@ -845,7 +986,9 @@
         "80:0316"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "トルネコ",
@@ -858,7 +1001,9 @@
         "80:0006"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "さそりかまきり",
@@ -870,7 +1015,9 @@
         "80:0084"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "テンツク",
@@ -882,7 +1029,9 @@
         "80:0103"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ラストテンツク",
@@ -894,7 +1043,9 @@
         "80:0108"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "メガゴーレム",
@@ -906,7 +1057,9 @@
         "80:0126"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ヘルジュラシック",
@@ -918,7 +1071,9 @@
         "80:0134"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "デーモントード",
@@ -930,7 +1085,9 @@
         "80:0140"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "キラーマンティス",
@@ -942,7 +1099,9 @@
         "80:0141"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "メダパニシックル",
@@ -954,7 +1113,9 @@
         "80:0142"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ケダモン",
@@ -966,7 +1127,9 @@
         "80:0156"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "あやしいカゲ",
@@ -978,7 +1141,9 @@
         "80:0159"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "プラチナキング",
@@ -990,7 +1155,9 @@
         "80:0169"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "スーパーテンツク",
@@ -1002,7 +1169,9 @@
         "80:0176"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "たまねぎマン",
@@ -1014,7 +1183,9 @@
         "80:0183"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "コロプリースト",
@@ -1026,7 +1197,9 @@
         "80:0188"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "プチプリースト",
@@ -1038,7 +1211,9 @@
         "80:0189"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "コロヒーロー",
@@ -1050,7 +1225,9 @@
         "80:0198"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "コロファイター",
@@ -1062,7 +1239,9 @@
         "80:0199"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "コロマージ",
@@ -1074,7 +1253,9 @@
         "80:0200"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "サンダーラット",
@@ -1086,7 +1267,9 @@
         "80:0209"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "アロードッグ",
@@ -1098,7 +1281,9 @@
         "80:0213"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ドッグスナイパー",
@@ -1110,7 +1295,9 @@
         "80:0214"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "オルテカ",
@@ -1122,7 +1309,9 @@
         "80:0222"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "なぞの神官",
@@ -1134,7 +1323,9 @@
         "80:0223"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "已核对保留",
+      "scope_review_stale": false
     },
     {
       "source": "闇の司祭",
@@ -1146,7 +1337,9 @@
         "80:0224"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "已核对保留",
+      "scope_review_stale": false
     },
     {
       "source": "ラストキラーマシン",
@@ -1158,7 +1351,9 @@
         "80:0229"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "オオバサミ",
@@ -1170,7 +1365,9 @@
         "80:0230"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "プチヒーロー",
@@ -1182,7 +1379,9 @@
         "80:0232"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "プチマージ",
@@ -1194,7 +1393,9 @@
         "80:0233"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "はりせんもぐら",
@@ -1206,7 +1407,9 @@
         "80:0237"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "まじんキノコ",
@@ -1218,7 +1421,9 @@
         "80:0239"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "マンドラゴラ",
@@ -1230,7 +1435,9 @@
         "80:0250"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ダンスキャロット",
@@ -1242,7 +1449,9 @@
         "80:0251"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ポイズンキャロット",
@@ -1254,7 +1463,9 @@
         "80:0252"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "リンリン",
@@ -1266,7 +1477,9 @@
         "80:0268"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "アイスチャイム",
@@ -1278,7 +1491,9 @@
         "80:0270"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "樹氷の竜",
@@ -1290,7 +1505,9 @@
         "80:0272"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "已核对保留",
+      "scope_review_stale": false
     },
     {
       "source": "ワンダーフール",
@@ -1302,7 +1519,9 @@
         "80:0274"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "マッドドッグ",
@@ -1314,7 +1533,9 @@
         "80:0275"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ダークデーブル",
@@ -1326,7 +1547,9 @@
         "80:0276"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "かぶとこぞう",
@@ -1338,7 +1561,9 @@
         "80:0286"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "アーマービートル",
@@ -1350,7 +1575,9 @@
         "80:0287"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "アイアンダッシュ",
@@ -1362,7 +1589,9 @@
         "80:0288"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "やみのみつかい",
@@ -1374,7 +1603,9 @@
         "80:0289"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "プチファイター",
@@ -1386,7 +1617,9 @@
         "80:0302"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ゴールデンドラゴン",
@@ -1398,7 +1631,9 @@
         "80:0303"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "スカルマスター",
@@ -1410,7 +1645,9 @@
         "80:0305"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ビッグハンマー",
@@ -1422,7 +1659,9 @@
         "80:0307"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ジャイアントホーン",
@@ -1434,7 +1673,9 @@
         "80:0311"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ヘルワーム",
@@ -1446,7 +1687,9 @@
         "80:0312"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "めいおうのかげ",
@@ -1458,7 +1701,9 @@
         "80:0314"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     },
     {
       "source": "ドールマスター",
@@ -1470,7 +1715,9 @@
         "80:0320"
       ],
       "status": "名称表身份匹配",
-      "issues": []
+      "issues": [],
+      "scope_decision": "范围待判断",
+      "scope_review_stale": false
     }
   ]
 }

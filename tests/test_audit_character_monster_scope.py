@@ -14,6 +14,14 @@ class CharacterMonsterScopeTests(unittest.TestCase):
         original = {'id': '80:0001', 'source': '怪物', 'translation': '怪兽'}
         registry = {'internal': {'怪物': ['怪兽']}, 'atlas': {}}
         self.assertEqual(audit_character_monster_scope.audit(entries, [row], [original], registry)[0]['status'], '名称表身份匹配')
+        decision = {'source': '怪物', 'category': '怪物', 'translations': ['怪兽'], 'ids': ['80:0001'],
+                    'decision': '保留', 'reason': 'DQ怪物', 'evidence': {'url': 'https://example.test', 'sha256': 'abc'}}
+        reviewed = audit_character_monster_scope.audit(entries, [row], [original], registry, [decision])[0]
+        self.assertEqual(reviewed['scope_decision'], '已核对保留')
+        entries[0]['translations'] = ['变动']
+        stale = audit_character_monster_scope.audit(entries, [row], [original], registry, [decision])[0]
+        self.assertTrue(stale['scope_review_stale'])
+        entries[0]['translations'] = ['怪兽']
         original['source'] = '其他'
         self.assertEqual(audit_character_monster_scope.audit(entries, [row], [original], registry)[0]['status'], '待核对')
         original['source'] = '怪物'
