@@ -3,7 +3,7 @@
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
     "translation/part21_full_draft.json": "35699279da8cdf922b42519d2e29059df74b07b699eb035161f3bb16d1f79e5a",
-    "reports/术语库范围人工逐项判断.json": "5d6da9edb6c33cf287716cf5c5b4bbc5b5b94621189f1e5d9ebb00ae10f49d90",
+    "reports/术语库范围人工逐项判断.json": "0c213912c035f3c2e87b3ef54e984c0e45d8f47b5fd7afaaafecb62695a42489",
     "translation/battle_messages_draft.json": "095e337838e14669cb319e5d5230c494591bdebbf59e04654fd7a38ae9b7eab3",
     "translation/opening_events_draft.json": "a33b86e50037d768ad4859a56fe8ddfc8e112392cc822434d2e8c0ccfc130c43",
     "translation/shared_scenes/slot-4742.json": "3cec97873b39db0f2980a67ee588a7f46bbbe958c99d34ec6c1bf5270b37011e",
@@ -17,14 +17,16 @@
     "translation/shared_scenes/slot-4752.json": "acab233178c2e2ffb66ec312e39f5ea220361e718e6bb60ef1bc1e56ac045832",
     "translation/shared_scenes/slot-4753.json": "f655c39e455c2d309513ea1ad186b7bdc040be35bf82876ebe853e2278048550",
     "translation/shared_scenes/slot-4780.json": "9842ae3dc439d835f45e4a74e8b289cb1fabab4a10145a6021e825c0ed70cdb7",
+    "translation/shared_scenes/slot-4746.json": "a4cc11c63da85648ab0a7870a6d9a6afb7b0eed7857dffe3a39fabb20c67dd9c",
+    "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
     "translation/glossary_internal.json": "8405bdbcde13096141c195406ae03dacaadb1c388ff53dc8b6a2527a9ea8032a"
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 116,
+    "人工核对保留": 131,
     "名册依据": 1125,
-    "待人工核对": 52
+    "待人工核对": 37
   },
   "entries": [
     {
@@ -12646,8 +12648,18 @@
       "translations": [
         "幼狮团"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4746.json",
+        "id": "83:0188",
+        "entries": [
+          1050,
+          1051,
+          1052
+        ],
+        "source": "ゲルダ「えっ　ヤンパーって……　　あの　ヤングライオン団の？　　じゃあ　ヤンガスも　盗賊ってわけ？",
+        "tagged": "{{term:atlas:ゲルダ}}「诶，{{term:internal:ヤンパー}}……　　是那个{{term:internal:ヤングライオン団}}的？　　那{{term:atlas:ヤンガス}}也是盗贼喽？"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12679,8 +12691,16 @@
       "translations": [
         "超级{{term:atlas:モリー}}合体"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/mov_scripts/mov00_09.json",
+        "id": null,
+        "entries": [
+          13
+        ],
+        "source": "「スーパーモリー合体！！」",
+        "tagged": "「{{term:internal:スーパーモリー合体}}！！」"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12690,8 +12710,16 @@
       "translations": [
         "{{term:internal:ポッタル}}族"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f3:0002",
+        "entries": [
+          411
+        ],
+        "source": "ポッタル族のテーマ",
+        "tagged": "{{term:internal:ポッタル族}}主题曲"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12758,8 +12786,16 @@
       "translations": [
         "造壶歌"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f3:0031",
+        "entries": [
+          440
+        ],
+        "source": "水差しつくり歌",
+        "tagged": "{{term:internal:水差しつくり歌}}"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -13698,8 +13734,24 @@
       "translations": [
         "不可思议的迷宫"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "eb:0010",
+        "entries": [
+          3639,
+          3640,
+          3641,
+          3642,
+          3643,
+          3644,
+          3645,
+          3646,
+          3647
+        ],
+        "source": "ダンジョンの階段の上では　不思議のダンジョンのチカラで　そのときの状態を記録する「中断セーブ」をすることができます。ただし「中断セーブ」の記録は　いちどしか記録することができず　「中断セーブ」からのプレイのとちゅうで電源を切ってしまうと不思議のダンジョンのチカラがきえて　冒険を失敗した状態でスタートしてしまうので注意しましょう。",
+        "tagged": "站在迷宫的楼梯上，可以借助{{term:internal:不思議のダンジョン}}的力量，进行记录当前状态的「中断存档」。不过「中断存档」的记录只能保存一次，而且从「中断存档」继续游玩的中途切断电源，{{term:internal:不思議のダンジョン}}的力量就会消失，会以冒险失败的状态重新开始，请务必注意。"
+      },
       "documented_basis": "共享文本 83:0272；字幕内部术语表“不思議のダンジョンマスター”"
     },
     {
@@ -13766,8 +13818,18 @@
       "translations": [
         "波塔鲁"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4742.json",
+        "id": "83:0455",
+        "entries": [
+          1612,
+          1613,
+          1614
+        ],
+        "source": "ゲルダ「今の声って　ポッタルの番兵じゃない！？　　ヤンガス　トルネコさんが　　ヤバいんじゃない？　行くわよ！",
+        "tagged": "{{term:atlas:ゲルダ}}「刚才的声音是{{term:internal:ポッタル}}的哨兵！？　　{{term:atlas:ヤンガス}}，{{term:internal:トルネコ}}先生　　是不是出事了？快走！"
+      },
       "documented_basis": "ポッタル族、ポッタルランド现有项目术语；共享文本 83:0455"
     },
     {
@@ -14136,8 +14198,18 @@
       "translations": [
         "怪物斗技大会"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4745.json",
+        "id": "83:0217",
+        "entries": [
+          650,
+          651,
+          652
+        ],
+        "source": "モリー「ああ　なんということだ。　　モンスター・バトルロードは　女性の　　参加も　大カンゲイなのだが。",
+        "tagged": "{{term:atlas:モリー}}「啊啊，怎么会这样。　　{{term:internal:モンスター・バトルロード}}可是非常　　欢迎女性参加的啊。"
+      },
       "documented_basis": "4745 83:0210／0211／0217／0219"
     },
     {
@@ -14460,8 +14532,19 @@
       "translations": [
         "迷你族、小个子族"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "ef:0049",
+        "entries": [
+          4264,
+          4265,
+          4266,
+          4267
+        ],
+        "source": "プチコロのチカラを集めて雷を部屋内の敵に落とす。使用者は力を使い切るため封印状態になる。",
+        "tagged": "汇集{{term:internal:プチコロ}}伙伴的力量，向房间内的敌人降下雷电。使用者会因耗尽力量而被封印。"
+      },
       "documented_basis": "4787 技能说明 ef:0049、4767 伙伴对白 8c:2614、8c:2622及图鉴名称"
     },
     {
@@ -15035,8 +15118,16 @@
       "translations": [
         "徽章王"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0029",
+        "entries": [
+          1737
+        ],
+        "source": "メダル王",
+        "tagged": "{{term:internal:メダル王}}"
+      },
       "documented_basis": "4754 7b:0000、83:0100/0122 与兑换说明"
     },
     {
@@ -15335,8 +15426,18 @@
       "translations": [
         "{{term:atlas:ヤンガス}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:0289",
+        "entries": [
+          4860,
+          4861,
+          4862
+        ],
+        "source": "「ぴぴっ。　　オンセイ　カクニン。　　やんがすト　ハンメイ。",
+        "tagged": "「哔哔。　　语音，确认。　　判定为{{term:internal:やんがす}}。"
+      },
       "documented_basis": "伙伴对白的平假名称呼对应杨格斯"
     },
     {
@@ -15368,8 +15469,17 @@
       "translations": [
         "{{term:internal:カーペー}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4742.json",
+        "id": "83:0100",
+        "entries": [
+          786,
+          787
+        ],
+        "source": "カーぺー「……と　いうわけで　オラの店について　　くわしく　せつめいを　しておくポか？",
+        "tagged": "{{term:internal:カーぺー}}「……就是这样，要不要我　　详细说明一下我的店波？"
+      },
       "documented_basis": "当前结构化文本中的日文与既有术语逐项对应"
     },
     {
@@ -15451,8 +15561,18 @@
       "translations": [
         "喵格斯"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:3354",
+        "entries": [
+          12971,
+          12972,
+          12973
+        ],
+        "source": "「ニャンガスは　　りそうてきな　ご主人さまニャン。　　ニャーも　ハナが高いニャン！",
+        "tagged": "「{{term:internal:ニャンガス}}　　是理想的主人喵。　　喵也很得意喵！"
+      },
       "documented_basis": "战斗伙伴对白 8c:3353–3357"
     },
     {
@@ -29723,8 +29843,16 @@
       "translations": [
         "全力进攻"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f2:0052",
+        "entries": [
+          52
+        ],
+        "source": "ガンガンいこうぜ",
+        "tagged": "{{term:internal:ガンガンいこうぜ}}"
+      },
       "documented_basis": "菜单 f2:0052–0058 及伙伴教学"
     },
     {
@@ -29734,8 +29862,16 @@
       "translations": [
         "均衡作战"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f2:0053",
+        "entries": [
+          53
+        ],
+        "source": "バッチリがんばれ",
+        "tagged": "{{term:internal:バッチリがんばれ}}"
+      },
       "documented_basis": "菜单 f2:0052–0058 及伙伴教学"
     },
     {
@@ -29745,8 +29881,16 @@
       "translations": [
         "珍惜性命"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f2:0054",
+        "entries": [
+          54
+        ],
+        "source": "いのちをだいじに",
+        "tagged": "{{term:internal:いのちをだいじに}}"
+      },
       "documented_basis": "菜单 f2:0052–0058 及伙伴教学"
     },
     {
