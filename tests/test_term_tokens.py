@@ -232,6 +232,12 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual([term_tokens.expand(t,registry) for t in markers],['出售储藏室物品','从储藏室出售'])
   registry['internal']['そうこからうる'][0]='卖出'
   self.assertEqual(term_tokens.expand(markers[0],registry),'卖出')
+ def test_shop_command_variants_are_independently_editable(self):
+  registry=term_tokens.load_registry()
+  markers=['{{term:internal:うりにきた|0}}','{{term:internal:うりにきた|1}}']
+  self.assertEqual([term_tokens.expand(t,registry) for t in markers],['出售','来卖东西'])
+  registry['internal']['うりにきた']=['售出','我要卖东西']
+  self.assertEqual([term_tokens.expand(t,registry) for t in markers],['售出','我要卖东西'])
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

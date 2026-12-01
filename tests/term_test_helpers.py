@@ -179,9 +179,14 @@ SHOP_GUIDE=json.loads((ROOT/'reports/冒险心得与畅销商品名称绑定.jso
 SHOP_GUIDE_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in SHOP_GUIDE}
 WAREHOUSE_COMMANDS=json.loads((ROOT/'reports/仓库指令名称绑定.json').read_text(encoding='utf-8'))['changes']
 WAREHOUSE_COMMANDS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in WAREHOUSE_COMMANDS}
+SHOP_COMMANDS=json.loads((ROOT/'reports/店铺与伙伴菜单指令绑定.json').read_text(encoding='utf-8'))['changes']
+SHOP_COMMANDS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in SHOP_COMMANDS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in SHOP_COMMANDS_BEFORE:
+  before,after=SHOP_COMMANDS_BEFORE[key]
+  if value==after:value=before
  if key in WAREHOUSE_COMMANDS_BEFORE:
   before,after=WAREHOUSE_COMMANDS_BEFORE[key]
   if value==after:value=before

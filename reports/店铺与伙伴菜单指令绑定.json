@@ -1,0 +1,735 @@
+{
+  "reason": "七种指令在菜单和对应帮助中具有明确相同的日文名称；保留原有中文差异作为词库语境变体，不把普通同形动作自动合并。",
+  "counts": {
+    "なかまをあずける": 3,
+    "なかまをつれだす": 3,
+    "かいにきた": 5,
+    "うりにきた": 26,
+    "うれすじをきく": 22,
+    "おかねをあずける": 22,
+    "おかねをひきだす": 22
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 42,
+      "id": "f2:0042",
+      "before": "寄存伙伴",
+      "after": "{{term:internal:なかまをあずける|0}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 43,
+      "id": "f2:0043",
+      "before": "带出伙伴",
+      "after": "{{term:internal:なかまをつれだす}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 92,
+      "id": "f2:0094",
+      "before": "购买",
+      "after": "{{term:internal:かいにきた|0}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 93,
+      "id": "f2:0095",
+      "before": "出售",
+      "after": "{{term:internal:うりにきた|0}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 97,
+      "id": "f2:0099",
+      "before": "询问热销品",
+      "after": "{{term:internal:うれすじをきく|0}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 98,
+      "id": "f2:0100",
+      "before": "存钱",
+      "after": "{{term:internal:おかねをあずける}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 99,
+      "id": "f2:0101",
+      "before": "取钱",
+      "after": "{{term:internal:おかねをひきだす}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 336,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 337,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 338,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 339,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 432,
+      "id": "7b:0003",
+      "before": "「寄放伙伴」",
+      "after": "「{{term:internal:なかまをあずける|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 433,
+      "id": "7b:0004",
+      "before": "「带出伙伴」",
+      "after": "「{{term:internal:なかまをつれだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 439,
+      "id": "7b:0010",
+      "before": "「寄放伙伴」",
+      "after": "「{{term:internal:なかまをあずける|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 440,
+      "id": "7b:0011",
+      "before": "「带出伙伴」",
+      "after": "「{{term:internal:なかまをつれだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 805,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 806,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 807,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 808,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 424,
+      "id": "7b:0002",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 827,
+      "id": "7b:0001",
+      "before": "「来买东西」",
+      "after": "「{{term:internal:かいにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 453,
+      "id": "7b:0002",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 457,
+      "id": "7b:0008",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 1159,
+      "id": "7b:0001",
+      "before": "「来买东西」",
+      "after": "「{{term:internal:かいにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 1161,
+      "id": "7b:0007",
+      "before": "「来买东西」",
+      "after": "「{{term:internal:かいにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 825,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 826,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 827,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 828,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 424,
+      "id": "7b:0002",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 1127,
+      "id": "7b:0001",
+      "before": "「来买东西」",
+      "after": "「{{term:internal:かいにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 555,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 556,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 557,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 558,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 555,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 556,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 557,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 558,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「存钱」",
+      "after": "「{{term:internal:おかねをあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「取钱」",
+      "after": "「{{term:internal:おかねをひきだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「来卖东西」",
+      "after": "「{{term:internal:うりにきた|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「问畅销品」",
+      "after": "「{{term:internal:うれすじをきく|1}}」"
+    }
+  ]
+}
