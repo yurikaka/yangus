@@ -7,11 +7,11 @@
     "/home/yurikaka/dev/yangus/reports/能力术语剩余候选语境判断.json": "f1c7d064e43453ba5173c0197b86409d67859e8acb30b501d6361722911bff1a",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "93f562aca21aaea3cede8c3b291096dcd3635ba681764b67e406bd7c68a7b074",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选判断.json": "30831e8374f6c771e8adc5f6db4177e573b05df01e629c0d4b6008725f676de9",
-    "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "5ad6e7855146235fe8239e38c281ae078d8295a10ec4afb4b49485a0929422b2",
-    "reports/当前术语原文匹配候选.json": "598a9882a81175bf3fe151738dd03f20f3bd7a7b9f5ded8f477881209b42b1cc"
+    "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "75c55bd44e6ef39b123711487250c3ec68448079bcd821065778e28d4ab8b631",
+    "reports/当前术语原文匹配候选.json": "a9debeab965ab586298ab119bab43c0367407829b9454441536b7b3e8a8bc16d"
   },
   "counts": {
-    "不绑定": 99,
+    "不绑定": 281,
     "暂不绑定": 3,
     "待机制证据": 5,
     "未判断": 0
@@ -835,6 +835,22 @@
     {
       "kind": "原文精确匹配",
       "file": "translation/battle_messages_draft.json",
+      "id": "82:0166",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/battle_messages_draft.json",
+      "id": "82:0198",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/battle_messages_draft.json",
       "id": "82:0458",
       "candidate": "封印",
       "status": "不绑定",
@@ -930,11 +946,1451 @@
     },
     {
       "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0083",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0100",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0123",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0130",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0153",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0001",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0002",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0004",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0199",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0066",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0001",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0083",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0100",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0123",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0130",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0153",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0146",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0053",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0083",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0100",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0123",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0130",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0153",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0195",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
       "file": "translation/shared_scenes/slot-4779.json",
       "id": "83:0178",
       "candidate": "とくせい",
       "status": "不绑定",
       "reason": "此处说看清合体的特性，指合体方式的一般性质，不是怪物能力分类中的特性。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0003",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0023",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0000",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0060",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0061",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0063",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0126",
+      "candidate": "せつめい",
+      "status": "不绑定",
+      "reason": "逐条按原文与译文核对：此处指讲解或说明内容；若同句引用「说明」菜单项，该引用已单独绑定。"
     },
     {
       "kind": "原文精确匹配",

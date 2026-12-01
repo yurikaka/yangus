@@ -1,0 +1,454 @@
+{
+  "reason": "菜单中的说明选项以及原文明确带引号引用该选项或说明窗口的文字使用同一固定名称；仅绑定这些明确位置，不自动替换一般叙述。",
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 5,
+      "id": "f2:0005",
+      "before": "说明",
+      "after": "{{term:internal:せつめい}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 47,
+      "id": "f2:0047",
+      "before": "说明",
+      "after": "{{term:internal:せつめい}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 446,
+      "id": "7c:0039",
+      "before": "而且该道具的「说明」窗口里也会",
+      "after": "而且该道具的「{{term:internal:せつめい}}」窗口里也会"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 595,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 727,
+      "id": "83:0063",
+      "before": "选「说明」就行。",
+      "after": "选「{{term:internal:せつめい}}」就行。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 794,
+      "id": "83:0103",
+      "before": "　　就选「说明」波。",
+      "after": "　　就选「{{term:internal:せつめい}}」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 862,
+      "id": "83:0133",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2072,
+      "id": "83:0628",
+      "before": "　　先看看『说明』就好波。",
+      "after": "　　先看看『{{term:internal:せつめい}}』就好波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 508,
+      "id": "83:0004",
+      "before": "　　就选「说明」波。",
+      "after": "　　就选「{{term:internal:せつめい}}」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 717,
+      "id": "83:0001",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 338,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 470,
+      "id": "83:0063",
+      "before": "选「说明」就行。",
+      "after": "选「{{term:internal:せつめい}}」就行。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 535,
+      "id": "83:0103",
+      "before": "　　就选「说明」波。",
+      "after": "　　就选「{{term:internal:せつめい}}」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 603,
+      "id": "83:0133",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 915,
+      "id": "7c:0039",
+      "before": "而且该道具的「说明」窗口里也会",
+      "after": "而且该道具的「{{term:internal:せつめい}}」窗口里也会"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 511,
+      "id": "83:0003",
+      "before": "　　就选「说明」波。",
+      "after": "　　就选「{{term:internal:せつめい}}」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 510,
+      "id": "83:0003",
+      "before": "　　选「说明」就好波。",
+      "after": "　　选「{{term:internal:せつめい}}」就好波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 573,
+      "id": "83:0033",
+      "before": "　　请选「说明」波。",
+      "after": "　　请选「{{term:internal:せつめい}}」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 338,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 470,
+      "id": "83:0063",
+      "before": "选「说明」就行。",
+      "after": "选「{{term:internal:せつめい}}」就行。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 535,
+      "id": "83:0103",
+      "before": "　　就选「说明」波。",
+      "after": "　　就选「{{term:internal:せつめい}}」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 603,
+      "id": "83:0133",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 935,
+      "id": "7c:0039",
+      "before": "而且该道具的「说明」窗口里也会",
+      "after": "而且该道具的「{{term:internal:せつめい}}」窗口里也会"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 511,
+      "id": "83:0003",
+      "before": "　　就选择「说明」吧。",
+      "after": "　　就选择「{{term:internal:せつめい}}」吧。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 516,
+      "id": "83:0003",
+      "before": "　　想听的时候就选「说明」波。",
+      "after": "　　想听的时候就选「{{term:internal:せつめい}}」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 641,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 588,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 588,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「说明」。",
+      "after": "　　就选「{{term:internal:せつめい}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 558,
+      "id": "83:0061",
+      "before": "　　就选「说明」！",
+      "after": "　　就选「{{term:internal:せつめい}}」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 529,
+      "id": "83:0003",
+      "before": "　　就选「说明」波。",
+      "after": "　　就选「{{term:internal:せつめい}}」波。",
+      "reason": "日文在上一片段引用「せつめい」选项，中文选项名称位于本片段。"
+    }
+  ]
+}

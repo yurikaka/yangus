@@ -245,6 +245,13 @@ class TermTokenTests(unittest.TestCase):
    hits=[e['translation'] for e in rows if '{{term:internal:そこでまってて}}' in e.get('translation','')]
    self.assertTrue(hits)
    self.assertTrue(all('待在原处' in term_tokens.expand(t,registry) for t in hits))
+ def test_explanation_menu_and_help_follow_same_term(self):
+  registry=term_tokens.load_registry();registry['internal']['せつめい']=['介绍']
+  for path in (ROOT/'translation/menu_settings_draft.json',ROOT/'translation/shared_scenes/slot-4742.json'):
+   rows=json.loads(path.read_text(encoding='utf-8'))
+   hits=[e['translation'] for e in rows if '{{term:internal:せつめい}}' in e.get('translation','')]
+   self.assertTrue(hits)
+   self.assertTrue(all('介绍' in term_tokens.expand(t,registry) for t in hits))
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

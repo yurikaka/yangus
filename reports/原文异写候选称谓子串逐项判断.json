@@ -3343,6 +3343,99 @@
       "tagged": "「现在死掉的话呢……。　　能拿到特制的　　{{term:atlas:しにがみ}}挂件哦——。",
       "decision": "不绑定到所匹配词条",
       "reason": "此处とくせい修饰死神挂件，译为“特制”，是同音普通词，不是能力分类“特性”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0000",
+      "entries": [
+        499,
+        500,
+        501
+      ],
+      "domain": "internal",
+      "source_term": "せつめい",
+      "source": "ポッピ「ボクから牧舎と仲間モンスターについてせつめいしてあげるポ。聞いていくポ？",
+      "translation": "波比「我来给你讲讲　　牧舍和伙伴怪物的事波。　　要听吗波？",
+      "tagged": "{{term:internal:ポッピ}}「我来给你讲讲　　{{term:internal:牧舎}}和{{term:internal:仲間モンスター}}的事波。　　要听吗波？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0161",
+      "entries": [
+        882,
+        883,
+        884
+      ],
+      "domain": "internal",
+      "source_term": "せつめい",
+      "source": "ポッピ「やあよく来てくれたっポね。さっそく安眠所についてバッチリせつめいするポよ！",
+      "translation": "波比「呀，你来了波。　　这就给你好好　　讲讲安眠所波！",
+      "tagged": "{{term:internal:ポッピ}}「呀，你来了波。　　这就给你好好　　讲讲{{term:internal:安眠所}}波！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0200",
+      "entries": [
+        987,
+        988,
+        989
+      ],
+      "domain": "internal",
+      "source_term": "せつめい",
+      "source": "ポッピ「やあよく来てくれたっポね。さっそく安眠所についてバッチリせつめいするポよ！",
+      "translation": "波比「呀，你来了波。　　这就给你好好　　讲讲安眠所波！",
+      "tagged": "{{term:internal:ポッピ}}「呀，你来了波。　　这就给你好好　　讲讲{{term:internal:安眠所}}波！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0000",
+      "entries": [
+        523,
+        524
+      ],
+      "domain": "internal",
+      "source_term": "せつめい",
+      "source": "ブラミ「まずはぼくの店のことについてくわしくせつめいを聞きたいポかな？",
+      "translation": "布拉米「要不要先听我　　详细介绍一下本店的情况波？",
+      "tagged": "{{term:internal:ブラミ}}「要不要先听我　　详细介绍一下本店的情况波？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0001",
+      "entries": [
+        525,
+        526
+      ],
+      "domain": "internal",
+      "source_term": "せつめい",
+      "source": "ブラミ「印をはずすことについてくわしくせつめいを聞いておくポかな？",
+      "translation": "布拉米「要不要听我　　详细讲讲怎么卸下印记波？",
+      "tagged": "{{term:internal:ブラミ}}「要不要听我　　详细讲讲怎么卸下印记波？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0027",
+      "entries": [
+        575,
+        576
+      ],
+      "domain": "internal",
+      "source_term": "せつめい",
+      "source": "マギー「呪いをとくことについてくわしくせつめいをしておこうか？",
+      "translation": "麦基「要不要详细讲讲　　解除诅咒的事波？",
+      "tagged": "{{term:internal:マギー}}「要不要详细讲讲　　解除诅咒的事波？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。"
     }
   ],
   "additional_candidate_report_sha256": "499a194010d10a932bb36fa0e44e35a3d814a3d65b1f023b0f092f4b2fe5e01a",

@@ -183,9 +183,14 @@ SHOP_COMMANDS=json.loads((ROOT/'reports/店铺与伙伴菜单指令绑定.json')
 SHOP_COMMANDS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in SHOP_COMMANDS}
 PARTNER_TACTICS=json.loads((ROOT/'reports/伙伴战术指令名称绑定.json').read_text(encoding='utf-8'))['changes']
 PARTNER_TACTICS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PARTNER_TACTICS}
+EXPLANATION_COMMAND=json.loads((ROOT/'reports/说明菜单与帮助名称绑定.json').read_text(encoding='utf-8'))['changes']
+EXPLANATION_COMMAND_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in EXPLANATION_COMMAND}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in EXPLANATION_COMMAND_BEFORE:
+  before,after=EXPLANATION_COMMAND_BEFORE[key]
+  if value==after:value=before
  if key in PARTNER_TACTICS_BEFORE:
   before,after=PARTNER_TACTICS_BEFORE[key]
   if value==after:value=before
