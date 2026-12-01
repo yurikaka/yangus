@@ -359,6 +359,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual([term_tokens.expand(t,registry) for t in texts],['恐怖大水道','恐怖的大水道'])
   registry['internal']['おそろしの大水道']=['新水道','新的水道']
   self.assertEqual([term_tokens.expand(t,registry) for t in texts],['新水道','新的水道'])
+ def test_blizzard_staff_follows_existing_ability_without_changing_output(self):
+  registry=term_tokens.load_registry()
+  change=json.loads((ROOT/'reports/刺骨暴风雪之杖引用既有技能.json').read_text(encoding='utf-8'))
+  self.assertEqual(registry['internal'][change['source']][0],change['after'])
+  self.assertEqual(term_tokens.expand(change['after'],registry),change['before'])
+  registry['internal'][change['skill']]=['新技能']
+  self.assertEqual(term_tokens.expand('{{term:internal:こごえる吹雪の杖}}',registry),'新技能之杖')
  def test_breath_staff_follows_context_variant(self):
   registry=term_tokens.load_registry()
   staff='{{term:internal:こおりのいき|1}}之杖'

@@ -2613,12 +2613,12 @@
     {
       "source": "こごえる吹雪の杖",
       "translations": [
-        "刺骨暴风雪之杖"
+        "{{term:internal:こごえるふぶき}}之杖"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
       "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+      "notes": "继承当前构建译文，技能部分引用既有こごえるふぶき；完整道具名称仍可单独调整。"
     },
     {
       "source": "ザキの杖",

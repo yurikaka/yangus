@@ -1091,7 +1091,7 @@
     {
       "source": "こごえる吹雪の杖",
       "translations": [
-        "刺骨暴风雪之杖"
+        "{{term:internal:こごえるふぶき}}之杖"
       ],
       "references": [
         {
@@ -1101,9 +1101,16 @@
           "chinese": ""
         }
       ],
-      "nested_terms": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "こごえるふぶき",
+          "valid": true
+        }
+      ],
       "decision": "保留",
-      "reason": "包含本作及DQ系列技能“こごえるふぶき”的汉字写法；目前完整词条尚未绑定该技能，先保留并列入后续绑定核对。"
+      "reason": "包含本作及DQ系列技能“こごえるふぶき”的汉字写法；现有完整词条已绑定该技能，保留具名道具。"
     },
     {
       "source": "はげしい炎の杖",
