@@ -1087,6 +1087,40 @@
       "nested_terms": [],
       "decision": "保留",
       "reason": "道具名称包含DQ系列灼热技能名；保留现有完整词条，技能词条目前未与之绑定，后续需核对语境再处理。"
+    },
+    {
+      "source": "こごえる吹雪の杖",
+      "translations": [
+        "刺骨暴风雪之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "包含本作及DQ系列技能“こごえるふぶき”的汉字写法；目前完整词条尚未绑定该技能，先保留并列入后续绑定核对。"
+    },
+    {
+      "source": "はげしい炎の杖",
+      "translations": [
+        "烈焰之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "包含本作及DQ系列技能“はげしいほのお”的汉字写法；当前译文为烈焰，完整词条尚未与技能绑定，先保留并列入后续语义核对。"
     }
   ]
 }
