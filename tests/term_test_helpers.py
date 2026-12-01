@@ -155,9 +155,14 @@ MYSTERY_PITCHER=json.loads((ROOT/'reports/不可思议水壶名称绑定.json').
 MYSTERY_PITCHER_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MYSTERY_PITCHER}
 FAVORITE_NOUN=json.loads((ROOT/'reports/好物名词语境绑定.json').read_text(encoding='utf-8'))['changes']
 FAVORITE_NOUN_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in FAVORITE_NOUN}
+MERGE_DESCRIPTION=json.loads((ROOT/'reports/合体方式说明名称绑定.json').read_text(encoding='utf-8'))['changes']
+MERGE_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MERGE_DESCRIPTION}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in MERGE_DESCRIPTION_BEFORE:
+  before,after=MERGE_DESCRIPTION_BEFORE[key]
+  if value==after:value=before
  if key in FAVORITE_NOUN_BEFORE:
   before,after=FAVORITE_NOUN_BEFORE[key]
   if value==after:value=before

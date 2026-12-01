@@ -1,0 +1,26 @@
+{
+  "reason": "合体方式名称表明确列出融合和つかまる；对应说明为四种方式之一，中文已有对应名称，将字面名称绑定到各自独立词条。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3763,
+      "id": "eb:0025",
+      "before": "「融合」主要适用于较大的人形{{term:internal:魔物}}，",
+      "after": "「{{term:internal:融合}}」主要适用于较大的人形{{term:internal:魔物}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3766,
+      "id": "eb:0025",
+      "before": "融合时，伙伴几乎所有",
+      "after": "{{term:internal:融合}}时，伙伴几乎所有"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3772,
+      "id": "eb:0026",
+      "before": "「抓附」主要适用于飞行{{term:internal:魔物}}。",
+      "after": "「{{term:internal:つかまる}}」主要适用于飞行{{term:internal:魔物}}。"
+    }
+  ]
+}
