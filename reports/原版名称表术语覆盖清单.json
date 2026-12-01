@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "6fbf1868d3ac5838c30ae6c4352b315e6572eff57aef0a666f6f853ab565344f",
+  "structured_input_sha256": "8f4a2798ccdcfd88bf08b078955daafaa6b342ebe864cea53962b44f66948e8e",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "f8a20b314f3c848bea9316376ade5e861b0f0e04ab3b94da175af385e23a3287"
+    "translation/glossary_internal.json": "417ea56f2a9e92ec5a71341a7ce7e8864f08027f9d2d48780c733d33a9324d0c"
   },
   "summary": {
     "00": {
@@ -105,27 +105,27 @@
     },
     "7d": {
       "原版空记录": 13,
-      "字面待审": 16,
-      "完整术语引用": 286,
+      "字面待审": 19,
+      "完整术语引用": 275,
       "特殊结构待审": 3,
-      "部分术语引用待审": 4
+      "部分术语引用待审": 12
     },
     "7e": {
       "原版空记录": 13,
-      "字面待审": 16,
-      "完整术语引用": 286,
+      "字面待审": 19,
+      "完整术语引用": 275,
       "特殊结构待审": 3,
-      "部分术语引用待审": 4
+      "部分术语引用待审": 12
     },
     "7f": {
       "占位或非名称": 2,
       "字面待审": 3
     },
     "80": {
-      "字面待审": 16,
-      "完整术语引用": 299,
+      "字面待审": 19,
+      "完整术语引用": 288,
       "特殊结构待审": 3,
-      "部分术语引用待审": 4
+      "部分术语引用待审": 12
     },
     "8e": {
       "占位或非名称": 1,
@@ -146,13 +146,12 @@
     },
     "ea": {
       "占位或非名称": 14,
-      "字面待审": 15,
-      "完整术语引用": 24,
-      "部分术语引用待审": 1
+      "字面待审": 17,
+      "完整术语引用": 23
     },
     "ec": {
-      "字面待审": 7,
-      "完整术语引用": 23,
+      "字面待审": 11,
+      "完整术语引用": 19,
       "特殊结构待审": 3,
       "部分术语引用待审": 10
     },
@@ -8464,9 +8463,9 @@
       "source_spans": [
         "道具屋の息子"
       ],
-      "translation": "{{term:internal:道具屋の息子}}",
+      "translation": "{{term:internal:道具屋|0}}老板的儿子",
       "expanded_translation": "道具店老板的儿子",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7d:0017",
@@ -8518,18 +8517,18 @@
       "source_spans": [
         "ポッピの祖父"
       ],
-      "translation": "{{term:internal:ポッピの祖父}}",
+      "translation": "{{term:internal:ポッピ}}的爷爷",
       "expanded_translation": "波比的爷爷",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7d:0023",
       "source_spans": [
         "魔法屋の夫"
       ],
-      "translation": "{{term:internal:魔法屋の夫}}",
+      "translation": "{{term:internal:魔法屋|0}}老板的丈夫",
       "expanded_translation": "魔法店老板的丈夫",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7d:0024",
@@ -8545,9 +8544,9 @@
       "source_spans": [
         "魔法屋の息子"
       ],
-      "translation": "{{term:internal:魔法屋の息子|0}}",
+      "translation": "{{term:internal:魔法屋|0}}老板的儿子",
       "expanded_translation": "魔法店老板的儿子",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7d:0026",
@@ -8563,9 +8562,9 @@
       "source_spans": [
         "武器屋の母"
       ],
-      "translation": "{{term:internal:武器屋の母}}",
+      "translation": "{{term:internal:武器屋|0}}老板的母亲",
       "expanded_translation": "武器店老板的母亲",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7d:0028",
@@ -8590,54 +8589,54 @@
       "source_spans": [
         "鍛冶屋の妻"
       ],
-      "translation": "{{term:internal:鍛冶屋の妻}}",
+      "translation": "铁匠的妻子",
       "expanded_translation": "铁匠的妻子",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0031",
       "source_spans": [
         "道具屋の妻"
       ],
-      "translation": "{{term:internal:道具屋の妻}}",
+      "translation": "{{term:internal:道具屋|0}}老板娘",
       "expanded_translation": "道具店老板娘",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7d:0032",
       "source_spans": [
         "保険屋の妹"
       ],
-      "translation": "{{term:internal:保険屋の妹}}",
+      "translation": "{{term:internal:保険屋}}老板的妹妹",
       "expanded_translation": "保险店老板的妹妹",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7d:0033",
       "source_spans": [
         "武器屋の娘"
       ],
-      "translation": "{{term:internal:武器屋の娘|0}}",
+      "translation": "{{term:internal:武器屋|0}}老板的女儿",
       "expanded_translation": "武器店老板的女儿",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7d:0034",
       "source_spans": [
         "村長の娘"
       ],
-      "translation": "{{term:internal:村長の娘}}",
+      "translation": "村长的女儿",
       "expanded_translation": "村长的女儿",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0035",
       "source_spans": [
         "鍛冶屋の娘"
       ],
-      "translation": "{{term:internal:鍛冶屋の娘}}",
+      "translation": "铁匠的女儿",
       "expanded_translation": "铁匠的女儿",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7d:0036",
@@ -11307,9 +11306,9 @@
       "source_spans": [
         "道具屋の息子"
       ],
-      "translation": "{{term:internal:道具屋の息子}}",
+      "translation": "{{term:internal:道具屋|0}}老板的儿子",
       "expanded_translation": "道具店老板的儿子",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7e:0017",
@@ -11361,18 +11360,18 @@
       "source_spans": [
         "ポッピの祖父"
       ],
-      "translation": "{{term:internal:ポッピの祖父}}",
+      "translation": "{{term:internal:ポッピ}}的爷爷",
       "expanded_translation": "波比的爷爷",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7e:0023",
       "source_spans": [
         "魔法屋の夫"
       ],
-      "translation": "{{term:internal:魔法屋の夫}}",
+      "translation": "{{term:internal:魔法屋|0}}老板的丈夫",
       "expanded_translation": "魔法店老板的丈夫",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7e:0024",
@@ -11388,9 +11387,9 @@
       "source_spans": [
         "魔法屋の息子"
       ],
-      "translation": "{{term:internal:魔法屋の息子|0}}",
+      "translation": "{{term:internal:魔法屋|0}}老板的儿子",
       "expanded_translation": "魔法店老板的儿子",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7e:0026",
@@ -11406,9 +11405,9 @@
       "source_spans": [
         "武器屋の母"
       ],
-      "translation": "{{term:internal:武器屋の母}}",
+      "translation": "{{term:internal:武器屋|0}}老板的母亲",
       "expanded_translation": "武器店老板的母亲",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7e:0028",
@@ -11433,54 +11432,54 @@
       "source_spans": [
         "鍛冶屋の妻"
       ],
-      "translation": "{{term:internal:鍛冶屋の妻}}",
+      "translation": "铁匠的妻子",
       "expanded_translation": "铁匠的妻子",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0031",
       "source_spans": [
         "道具屋の妻"
       ],
-      "translation": "{{term:internal:道具屋の妻}}",
+      "translation": "{{term:internal:道具屋|0}}老板娘",
       "expanded_translation": "道具店老板娘",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7e:0032",
       "source_spans": [
         "保険屋の妹"
       ],
-      "translation": "{{term:internal:保険屋の妹}}",
+      "translation": "{{term:internal:保険屋}}老板的妹妹",
       "expanded_translation": "保险店老板的妹妹",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7e:0033",
       "source_spans": [
         "武器屋の娘"
       ],
-      "translation": "{{term:internal:武器屋の娘|0}}",
+      "translation": "{{term:internal:武器屋|0}}老板的女儿",
       "expanded_translation": "武器店老板的女儿",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "7e:0034",
       "source_spans": [
         "村長の娘"
       ],
-      "translation": "{{term:internal:村長の娘}}",
+      "translation": "村长的女儿",
       "expanded_translation": "村长的女儿",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0035",
       "source_spans": [
         "鍛冶屋の娘"
       ],
-      "translation": "{{term:internal:鍛冶屋の娘}}",
+      "translation": "铁匠的女儿",
       "expanded_translation": "铁匠的女儿",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "7e:0036",
@@ -14195,9 +14194,9 @@
       "source_spans": [
         "道具屋の息子"
       ],
-      "translation": "{{term:internal:道具屋の息子}}",
+      "translation": "{{term:internal:道具屋|0}}老板的儿子",
       "expanded_translation": "道具店老板的儿子",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "80:0017",
@@ -14249,18 +14248,18 @@
       "source_spans": [
         "ポッピの祖父"
       ],
-      "translation": "{{term:internal:ポッピの祖父}}",
+      "translation": "{{term:internal:ポッピ}}的爷爷",
       "expanded_translation": "波比的爷爷",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "80:0023",
       "source_spans": [
         "魔法屋の夫"
       ],
-      "translation": "{{term:internal:魔法屋の夫}}",
+      "translation": "{{term:internal:魔法屋|0}}老板的丈夫",
       "expanded_translation": "魔法店老板的丈夫",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "80:0024",
@@ -14276,9 +14275,9 @@
       "source_spans": [
         "魔法屋の息子"
       ],
-      "translation": "{{term:internal:魔法屋の息子|0}}",
+      "translation": "{{term:internal:魔法屋|0}}老板的儿子",
       "expanded_translation": "魔法店老板的儿子",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "80:0026",
@@ -14294,9 +14293,9 @@
       "source_spans": [
         "武器屋の母"
       ],
-      "translation": "{{term:internal:武器屋の母}}",
+      "translation": "{{term:internal:武器屋|0}}老板的母亲",
       "expanded_translation": "武器店老板的母亲",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "80:0028",
@@ -14321,54 +14320,54 @@
       "source_spans": [
         "鍛冶屋の妻"
       ],
-      "translation": "{{term:internal:鍛冶屋の妻}}",
+      "translation": "铁匠的妻子",
       "expanded_translation": "铁匠的妻子",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0031",
       "source_spans": [
         "道具屋の妻"
       ],
-      "translation": "{{term:internal:道具屋の妻}}",
+      "translation": "{{term:internal:道具屋|0}}老板娘",
       "expanded_translation": "道具店老板娘",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "80:0032",
       "source_spans": [
         "保険屋の妹"
       ],
-      "translation": "{{term:internal:保険屋の妹}}",
+      "translation": "{{term:internal:保険屋}}老板的妹妹",
       "expanded_translation": "保险店老板的妹妹",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "80:0033",
       "source_spans": [
         "武器屋の娘"
       ],
-      "translation": "{{term:internal:武器屋の娘|0}}",
+      "translation": "{{term:internal:武器屋|0}}老板的女儿",
       "expanded_translation": "武器店老板的女儿",
-      "status": "完整术语引用"
+      "status": "部分术语引用待审"
     },
     {
       "id": "80:0034",
       "source_spans": [
         "村長の娘"
       ],
-      "translation": "{{term:internal:村長の娘}}",
+      "translation": "村长的女儿",
       "expanded_translation": "村长的女儿",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0035",
       "source_spans": [
         "鍛冶屋の娘"
       ],
-      "translation": "{{term:internal:鍛冶屋の娘}}",
+      "translation": "铁匠的女儿",
       "expanded_translation": "铁匠的女儿",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "80:0036",
@@ -19536,9 +19535,9 @@
       "source_spans": [
         "おなか"
       ],
-      "translation": "{{term:internal:満腹度}}",
+      "translation": "饱腹度",
       "expanded_translation": "饱腹度",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ea:0004",
@@ -19842,9 +19841,9 @@
       "source_spans": [
         "未識別アイテム"
       ],
-      "translation": "{{term:internal:未識別}}道具",
+      "translation": "未鉴定道具",
       "expanded_translation": "未鉴定道具",
-      "status": "部分术语引用待审"
+      "status": "字面待审"
     },
     {
       "id": "ea:0038",
@@ -20013,9 +20012,9 @@
       "source_spans": [
         "大工"
       ],
-      "translation": "{{term:internal:大工}}",
+      "translation": "木匠",
       "expanded_translation": "木匠",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ec:0003",
@@ -20040,18 +20039,18 @@
       "source_spans": [
         "彫刻家"
       ],
-      "translation": "{{term:internal:彫刻家}}",
+      "translation": "雕刻家",
       "expanded_translation": "雕刻家",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ec:0006",
       "source_spans": [
         "鍛冶屋"
       ],
-      "translation": "{{term:internal:鍛冶屋|1}}",
+      "translation": "铁匠铺",
       "expanded_translation": "铁匠铺",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ec:0007",
@@ -20204,9 +20203,9 @@
       "source_spans": [
         "鍛冶屋"
       ],
-      "translation": "{{term:internal:鍛冶屋|1}}",
+      "translation": "铁匠铺",
       "expanded_translation": "铁匠铺",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ec:0024",

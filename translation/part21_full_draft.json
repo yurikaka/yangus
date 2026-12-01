@@ -669,7 +669,7 @@
     "id": "6d:0020",
     "span": 2,
     "source": "おなかの最大値が　少し下がってしまうぞ。",
-    "translation": "{{term:internal:おなかの最大値}}也会略微下降。"
+    "translation": "饱腹度上限也会略微下降。"
   },
   {
     "id": "09:0021",
@@ -747,7 +747,7 @@
     "id": "6d:0025",
     "span": 1,
     "source": "おなかの最大値が",
-    "translation": "{{term:internal:おなかの最大値}}"
+    "translation": "饱腹度上限"
   },
   {
     "id": "6d:0025",
@@ -1065,7 +1065,7 @@
     "id": "6c:0002",
     "span": 2,
     "source": "おなかの最大値もふえるぞ。",
-    "translation": "还会提高{{term:internal:おなかの最大値}}。"
+    "translation": "还会提高饱腹度上限。"
   },
   {
     "id": "08:0003",
@@ -2091,7 +2091,7 @@
     "id": "65:0006",
     "span": 2,
     "source": "ダシがしみ出ておなかがふくらむぞ。",
-    "translation": "会渗出高汤，恢复{{term:internal:満腹度}}。"
+    "translation": "会渗出高汤，恢复饱腹度。"
   },
   {
     "id": "01:0007",
@@ -6327,7 +6327,7 @@
     "id": "67:0011",
     "span": 1,
     "source": "おなかがへらなくなるぞ。",
-    "translation": "{{term:internal:満腹度}}都不会减少。"
+    "translation": "饱腹度都不会减少。"
   },
   {
     "id": "67:0012",
@@ -10347,7 +10347,7 @@
     "id": "80:0016",
     "span": 0,
     "source": "道具屋の息子",
-    "translation": "{{term:internal:道具屋の息子}}"
+    "translation": "{{term:internal:道具屋|0}}老板的儿子"
   },
   {
     "id": "80:0017",
@@ -10383,13 +10383,13 @@
     "id": "80:0022",
     "span": 0,
     "source": "ポッピの祖父",
-    "translation": "{{term:internal:ポッピの祖父}}"
+    "translation": "{{term:internal:ポッピ}}的爷爷"
   },
   {
     "id": "80:0023",
     "span": 0,
     "source": "魔法屋の夫",
-    "translation": "{{term:internal:魔法屋の夫}}"
+    "translation": "{{term:internal:魔法屋|0}}老板的丈夫"
   },
   {
     "id": "80:0024",
@@ -10401,7 +10401,7 @@
     "id": "80:0025",
     "span": 0,
     "source": "魔法屋の息子",
-    "translation": "{{term:internal:魔法屋の息子|0}}"
+    "translation": "{{term:internal:魔法屋|0}}老板的儿子"
   },
   {
     "id": "80:0026",
@@ -10413,7 +10413,7 @@
     "id": "80:0027",
     "span": 0,
     "source": "武器屋の母",
-    "translation": "{{term:internal:武器屋の母}}"
+    "translation": "{{term:internal:武器屋|0}}老板的母亲"
   },
   {
     "id": "80:0028",
@@ -10431,37 +10431,37 @@
     "id": "80:0030",
     "span": 0,
     "source": "鍛冶屋の妻",
-    "translation": "{{term:internal:鍛冶屋の妻}}"
+    "translation": "铁匠的妻子"
   },
   {
     "id": "80:0031",
     "span": 0,
     "source": "道具屋の妻",
-    "translation": "{{term:internal:道具屋の妻}}"
+    "translation": "{{term:internal:道具屋|0}}老板娘"
   },
   {
     "id": "80:0032",
     "span": 0,
     "source": "保険屋の妹",
-    "translation": "{{term:internal:保険屋の妹}}"
+    "translation": "{{term:internal:保険屋}}老板的妹妹"
   },
   {
     "id": "80:0033",
     "span": 0,
     "source": "武器屋の娘",
-    "translation": "{{term:internal:武器屋の娘|0}}"
+    "translation": "{{term:internal:武器屋|0}}老板的女儿"
   },
   {
     "id": "80:0034",
     "span": 0,
     "source": "村長の娘",
-    "translation": "{{term:internal:村長の娘}}"
+    "translation": "村长的女儿"
   },
   {
     "id": "80:0035",
     "span": 0,
     "source": "鍛冶屋の娘",
-    "translation": "{{term:internal:鍛冶屋の娘}}"
+    "translation": "铁匠的女儿"
   },
   {
     "id": "80:0036",
@@ -14559,7 +14559,7 @@
     "id": "7d:0016",
     "span": 0,
     "source": "道具屋の息子",
-    "translation": "{{term:internal:道具屋の息子}}"
+    "translation": "{{term:internal:道具屋|0}}老板的儿子"
   },
   {
     "id": "7d:0017",
@@ -14595,13 +14595,13 @@
     "id": "7d:0022",
     "span": 0,
     "source": "ポッピの祖父",
-    "translation": "{{term:internal:ポッピの祖父}}"
+    "translation": "{{term:internal:ポッピ}}的爷爷"
   },
   {
     "id": "7d:0023",
     "span": 0,
     "source": "魔法屋の夫",
-    "translation": "{{term:internal:魔法屋の夫}}"
+    "translation": "{{term:internal:魔法屋|0}}老板的丈夫"
   },
   {
     "id": "7d:0024",
@@ -14613,7 +14613,7 @@
     "id": "7d:0025",
     "span": 0,
     "source": "魔法屋の息子",
-    "translation": "{{term:internal:魔法屋の息子|0}}"
+    "translation": "{{term:internal:魔法屋|0}}老板的儿子"
   },
   {
     "id": "7d:0026",
@@ -14625,7 +14625,7 @@
     "id": "7d:0027",
     "span": 0,
     "source": "武器屋の母",
-    "translation": "{{term:internal:武器屋の母}}"
+    "translation": "{{term:internal:武器屋|0}}老板的母亲"
   },
   {
     "id": "7d:0028",
@@ -14643,37 +14643,37 @@
     "id": "7d:0030",
     "span": 0,
     "source": "鍛冶屋の妻",
-    "translation": "{{term:internal:鍛冶屋の妻}}"
+    "translation": "铁匠的妻子"
   },
   {
     "id": "7d:0031",
     "span": 0,
     "source": "道具屋の妻",
-    "translation": "{{term:internal:道具屋の妻}}"
+    "translation": "{{term:internal:道具屋|0}}老板娘"
   },
   {
     "id": "7d:0032",
     "span": 0,
     "source": "保険屋の妹",
-    "translation": "{{term:internal:保険屋の妹}}"
+    "translation": "{{term:internal:保険屋}}老板的妹妹"
   },
   {
     "id": "7d:0033",
     "span": 0,
     "source": "武器屋の娘",
-    "translation": "{{term:internal:武器屋の娘|0}}"
+    "translation": "{{term:internal:武器屋|0}}老板的女儿"
   },
   {
     "id": "7d:0034",
     "span": 0,
     "source": "村長の娘",
-    "translation": "{{term:internal:村長の娘}}"
+    "translation": "村长的女儿"
   },
   {
     "id": "7d:0035",
     "span": 0,
     "source": "鍛冶屋の娘",
-    "translation": "{{term:internal:鍛冶屋の娘}}"
+    "translation": "铁匠的女儿"
   },
   {
     "id": "7d:0036",
@@ -16407,7 +16407,7 @@
     "id": "7e:0016",
     "span": 0,
     "source": "道具屋の息子",
-    "translation": "{{term:internal:道具屋の息子}}"
+    "translation": "{{term:internal:道具屋|0}}老板的儿子"
   },
   {
     "id": "7e:0017",
@@ -16443,13 +16443,13 @@
     "id": "7e:0022",
     "span": 0,
     "source": "ポッピの祖父",
-    "translation": "{{term:internal:ポッピの祖父}}"
+    "translation": "{{term:internal:ポッピ}}的爷爷"
   },
   {
     "id": "7e:0023",
     "span": 0,
     "source": "魔法屋の夫",
-    "translation": "{{term:internal:魔法屋の夫}}"
+    "translation": "{{term:internal:魔法屋|0}}老板的丈夫"
   },
   {
     "id": "7e:0024",
@@ -16461,7 +16461,7 @@
     "id": "7e:0025",
     "span": 0,
     "source": "魔法屋の息子",
-    "translation": "{{term:internal:魔法屋の息子|0}}"
+    "translation": "{{term:internal:魔法屋|0}}老板的儿子"
   },
   {
     "id": "7e:0026",
@@ -16473,7 +16473,7 @@
     "id": "7e:0027",
     "span": 0,
     "source": "武器屋の母",
-    "translation": "{{term:internal:武器屋の母}}"
+    "translation": "{{term:internal:武器屋|0}}老板的母亲"
   },
   {
     "id": "7e:0028",
@@ -16491,37 +16491,37 @@
     "id": "7e:0030",
     "span": 0,
     "source": "鍛冶屋の妻",
-    "translation": "{{term:internal:鍛冶屋の妻}}"
+    "translation": "铁匠的妻子"
   },
   {
     "id": "7e:0031",
     "span": 0,
     "source": "道具屋の妻",
-    "translation": "{{term:internal:道具屋の妻}}"
+    "translation": "{{term:internal:道具屋|0}}老板娘"
   },
   {
     "id": "7e:0032",
     "span": 0,
     "source": "保険屋の妹",
-    "translation": "{{term:internal:保険屋の妹}}"
+    "translation": "{{term:internal:保険屋}}老板的妹妹"
   },
   {
     "id": "7e:0033",
     "span": 0,
     "source": "武器屋の娘",
-    "translation": "{{term:internal:武器屋の娘|0}}"
+    "translation": "{{term:internal:武器屋|0}}老板的女儿"
   },
   {
     "id": "7e:0034",
     "span": 0,
     "source": "村長の娘",
-    "translation": "{{term:internal:村長の娘}}"
+    "translation": "村长的女儿"
   },
   {
     "id": "7e:0035",
     "span": 0,
     "source": "鍛冶屋の娘",
-    "translation": "{{term:internal:鍛冶屋の娘}}"
+    "translation": "铁匠的女儿"
   },
   {
     "id": "7e:0036",
@@ -19359,31 +19359,31 @@
     "id": "36:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位{{term:internal:未識別}}箭"
+    "translation": "占位未鉴定箭"
   },
   {
     "id": "37:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位{{term:internal:未識別}}箭"
+    "translation": "占位未鉴定箭"
   },
   {
     "id": "38:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位{{term:internal:未識別}}箭"
+    "translation": "占位未鉴定箭"
   },
   {
     "id": "39:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位{{term:internal:未識別}}箭"
+    "translation": "占位未鉴定箭"
   },
   {
     "id": "3a:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位{{term:internal:未識別}}箭"
+    "translation": "占位未鉴定箭"
   },
   {
     "id": "3b:0000",
@@ -21201,7 +21201,7 @@
     "id": "ea:0003",
     "span": 0,
     "source": "おなか",
-    "translation": "{{term:internal:満腹度}}"
+    "translation": "饱腹度"
   },
   {
     "id": "ea:0004",
@@ -21405,7 +21405,7 @@
     "id": "ea:0037",
     "span": 0,
     "source": "未識別アイテム",
-    "translation": "{{term:internal:未識別}}道具"
+    "translation": "未鉴定道具"
   },
   {
     "id": "ea:0038",
@@ -21579,13 +21579,13 @@
     "id": "eb:0003",
     "span": 1,
     "source": "おなかがへっていきます。",
-    "translation": "{{term:internal:満腹度}}都会下降。"
+    "translation": "饱腹度都会下降。"
   },
   {
     "id": "eb:0003",
     "span": 2,
     "source": "おなかがへりすぎて０になってしまうと　こんどは",
-    "translation": "{{term:internal:満腹度}}降到０后，"
+    "translation": "饱腹度降到０后，"
   },
   {
     "id": "eb:0003",
@@ -21597,13 +21597,13 @@
     "id": "eb:0003",
     "span": 4,
     "source": "おなかの状況は　画面左上のおなかゲージで",
-    "translation": "{{term:internal:満腹度}}可以在画面左上角的"
+    "translation": "饱腹度可以在画面左上角的"
   },
   {
     "id": "eb:0003",
     "span": 5,
     "source": "確認することができます。",
-    "translation": "{{term:internal:満腹度}}计量条上查看。"
+    "translation": "饱腹度计量条上查看。"
   },
   {
     "id": "eb:0003",
@@ -21747,7 +21747,7 @@
     "id": "eb:0008",
     "span": 1,
     "source": "おなかが　すく代わりにテンションを１段階",
-    "translation": "会消耗{{term:internal:満腹度}}，"
+    "translation": "会消耗饱腹度，"
   },
   {
     "id": "eb:0008",
@@ -21909,7 +21909,7 @@
     "id": "eb:0011",
     "span": 3,
     "source": "パラメーターが上がります。",
-    "translation": "{{term:internal:パラメーター|0}}都会提升。"
+    "translation": "参数都会提升。"
   },
   {
     "id": "eb:0011",
@@ -22179,7 +22179,7 @@
     "id": "eb:0017",
     "span": 0,
     "source": "仲間の魔物には「信頼度」というパラメーターが",
-    "translation": "{{term:internal:仲間の魔物}}有名为「信赖度」的{{term:internal:パラメーター|0}}。"
+    "translation": "{{term:internal:仲間の魔物}}有名为「信赖度」的参数。"
   },
   {
     "id": "eb:0017",
@@ -22209,7 +22209,7 @@
     "id": "eb:0017",
     "span": 5,
     "source": "ふえたり　その仲間のパラメーターがアップしたり",
-    "translation": "会增加，伙伴的{{term:internal:パラメーター|0}}也会"
+    "translation": "会增加，伙伴的参数也会"
   },
   {
     "id": "eb:0017",
@@ -22275,7 +22275,7 @@
     "id": "eb:0019",
     "span": 1,
     "source": "ＨＰや　つよさなどのパラメーターが上がります。",
-    "translation": "ＨＰ和强度等{{term:internal:パラメーター|0}}都会提升。"
+    "translation": "ＨＰ和强度等参数都会提升。"
   },
   {
     "id": "eb:0019",
@@ -23115,7 +23115,7 @@
     "id": "eb:0037",
     "span": 3,
     "source": "落ちていることがあります。未識別アイテムは　",
-    "translation": "这就是{{term:internal:未識別}}道具。"
+    "translation": "这就是未鉴定道具。"
   },
   {
     "id": "eb:0037",
@@ -23151,7 +23151,7 @@
     "id": "eb:0037",
     "span": 9,
     "source": "地上に持って帰ると識別されます。",
-    "translation": "{{term:internal:未識別}}道具带回地面后会自动鉴定。"
+    "translation": "未鉴定道具带回地面后会自动鉴定。"
   },
   {
     "id": "eb:0038",
@@ -23391,7 +23391,7 @@
     "id": "ec:0002",
     "span": 0,
     "source": "大工",
-    "translation": "{{term:internal:大工}}"
+    "translation": "木匠"
   },
   {
     "id": "ec:0003",
@@ -23409,13 +23409,13 @@
     "id": "ec:0005",
     "span": 0,
     "source": "彫刻家",
-    "translation": "{{term:internal:彫刻家}}"
+    "translation": "雕刻家"
   },
   {
     "id": "ec:0006",
     "span": 0,
     "source": "鍛冶屋",
-    "translation": "{{term:internal:鍛冶屋|1}}"
+    "translation": "铁匠铺"
   },
   {
     "id": "ec:0007",
@@ -23529,7 +23529,7 @@
     "id": "ec:0023",
     "span": 0,
     "source": "鍛冶屋",
-    "translation": "{{term:internal:鍛冶屋|1}}"
+    "translation": "铁匠铺"
   },
   {
     "id": "ec:0024",
@@ -25953,7 +25953,7 @@
     "id": "ef:0072",
     "span": 0,
     "source": "未識別のアイテムを鑑定する。",
-    "translation": "鉴定{{term:internal:未識別}}的道具。"
+    "translation": "鉴定未鉴定的道具。"
   },
   {
     "id": "ef:0073",
@@ -28257,19 +28257,19 @@
     "id": "3f:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位{{term:internal:未識別}}箭"
+    "translation": "占位未鉴定箭"
   },
   {
     "id": "40:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位{{term:internal:未識別}}箭"
+    "translation": "占位未鉴定箭"
   },
   {
     "id": "41:0000",
     "span": 0,
     "source": "ダミー未識別矢",
-    "translation": "占位{{term:internal:未識別}}箭"
+    "translation": "占位未鉴定箭"
   },
   {
     "id": "eb:0015",

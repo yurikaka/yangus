@@ -156,17 +156,6 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用诡异的舞蹈，')
   registry['internal']['あやしいおどり'][1]='神秘舞蹈'
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用神秘舞蹈，')
- def test_weapon_shop_daughter_variants_follow_shared_shop_term(self):
-  registry=term_tokens.load_registry()
-  variants=['{{term:internal:武器屋の娘|0}}','{{term:internal:武器屋の娘|1}}']
-  self.assertEqual([term_tokens.expand(t,registry) for t in variants],['武器店老板的女儿','武器店的女儿'])
-  registry['internal']['武器屋'][0]='兵器铺'
-  self.assertEqual([term_tokens.expand(t,registry) for t in variants],['兵器铺老板的女儿','兵器铺的女儿'])
- def test_maggie_son_variant_follows_maggie(self):
-  registry=term_tokens.load_registry();marker='{{term:internal:魔法屋の息子|2}}'
-  self.assertEqual(term_tokens.expand(marker,registry),'麦基的儿子')
-  registry['internal']['マギー']=['新名字']
-  self.assertEqual(term_tokens.expand(marker,registry),'新名字的儿子')
  def test_ritual_context_variant_updates_from_glossary(self):
   registry=term_tokens.load_registry();marker='{{term:internal:復活の儀|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'复活的仪式')
@@ -465,14 +454,6 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand('{{term:internal:不思議なパンツ|1}}',registry),'不可思议的裤子')
   registry['internal']['不思議なパンツ']=['新译一','新译二']
   self.assertEqual(term_tokens.expand('{{term:internal:不思議なパンツ|1}}',registry),'新译二')
- def test_family_title_preserves_variants_and_nested_names(self):
-  registry=term_tokens.load_registry();first='{{term:internal:魔法屋の息子|0}}';second='{{term:internal:魔法屋の息子|1}}'
-  self.assertEqual(term_tokens.expand(first,registry),'魔法店老板的儿子')
-  self.assertEqual(term_tokens.expand(second,registry),'魔法店的儿子')
-  registry['internal']['魔法屋'][0]='新商店'
-  self.assertEqual(term_tokens.expand(first,registry),'新商店老板的儿子')
-  registry['internal']['魔法屋の息子'][0]='角色新称谓'
-  self.assertEqual(term_tokens.expand(first,registry),'角色新称谓')
  def test_role_followup_updates_from_full_term(self):
   registry=term_tokens.load_registry()
   changes=json.loads((ROOT/'reports/角色称谓漏绑补充.json').read_text(encoding='utf-8'))['changes']
@@ -525,24 +506,12 @@ class TermTokenTests(unittest.TestCase):
    if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
    row=files[path][change['entry']]
    self.assertIn('新徽章',term_tokens.expand(row['translation'],registry))
- def test_kid_address_variants_update_all_bound_occurrences(self):
-  registry=term_tokens.load_registry();registry['internal']['キッド']=['新称呼甲','新称呼乙']
-  report=json.loads((ROOT/'reports/莫力称呼キッド术语绑定.json').read_text(encoding='utf-8'))
-  self.assertEqual(len(report['changes']),911)
-  self.assertEqual(len(report['not_bound']),99)
-  files={}
-  for change in report['changes']:
-   path=change['path']
-   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
-   row=files[path][change['entry']]
-   variant=1 if '{{term:internal:キッド|1}}' in row['translation'] else 0
-   self.assertIn(registry['internal']['キッド'][variant],term_tokens.expand(row['translation'],registry))
  def test_stone_and_baby_terms_update_reviewed_text(self):
   registry=term_tokens.load_registry()
   self.assertEqual(term_tokens.expand('{{term:internal:リレミトストーン}}',registry),'里雷米特石')
   registry['internal']['リレミト']=['新咒文']
   self.assertEqual(term_tokens.expand('{{term:internal:リレミトストーン}}',registry),'新咒文石')
-  names={'リレミトストーン':'新设施','ベイビー':'新称呼','とうろくバッジ':'新徽章'}
+  names={'リレミトストーン':'新设施','とうろくバッジ':'新徽章'}
   for key,value in names.items():registry['internal'][key]=[value]
   changes=json.loads((ROOT/'reports/里雷米特石与宝贝称呼术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(changes),32)
@@ -551,8 +520,8 @@ class TermTokenTests(unittest.TestCase):
    path=change['path']
    if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
    row=files[path][change['entry']]
-   key=next(k for k in names if '{{term:internal:'+k+'}}' in row['translation'])
-   self.assertIn(names[key],term_tokens.expand(row['translation'],registry))
+   key=next((k for k in names if '{{term:internal:'+k+'}}' in row['translation']),None)
+   if key:self.assertIn(names[key],term_tokens.expand(row['translation'],registry))
  def test_compound_static_names_are_independently_configurable(self):
   registry=term_tokens.load_registry()
   registry['atlas']['ヤンガス']=['新杨格斯']
@@ -604,8 +573,25 @@ class TermTokenTests(unittest.TestCase):
   record=next(e for e in message_table.parse(rebuilt)['messages'] if e['id']=='83:0000')
   self.assertEqual(bytes.fromhex(record['raw_hex']),'新毒\n'.encode('utf-8'))
  def test_generic_categories_removed_preserving_names_and_text(self):
-  registry=term_tokens.load_registry();old=copy.deepcopy(registry)
+  registry=term_tokens.load_registry();prior=copy.deepcopy(registry)
+  roles=json.loads((ROOT/'reports/普通称谓职业及参数退出术语管理.json').read_text(encoding='utf-8'))
+  for e in roles['removed_entries']:prior['internal'][e['source']]=e['translations']
+  for e in roles['glossary_changes']:prior['internal'][e['source']][e['variant']]=e['before']
+  old=copy.deepcopy(prior)
   report=json.loads((ROOT/'reports/通用类别菜单及匿名标签退出术语管理.json').read_text(encoding='utf-8'))
+  removed={e['source'] for e in report['removed_entries']}
+  self.assertTrue(removed.isdisjoint(registry['internal']))
+  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+  for e in report['glossary_changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],prior))
+  for e in report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],prior))
+  registry['internal']['倉庫']=['储藏室']
+  self.assertEqual(term_tokens.expand('{{term:internal:倉庫のカギ}}',registry),'储藏室钥匙')
+ def test_generic_roles_removed_preserving_proper_names(self):
+  registry=term_tokens.load_registry();old=copy.deepcopy(registry)
+  report=json.loads((ROOT/'reports/普通称谓职业及参数退出术语管理.json').read_text(encoding='utf-8'))
   removed={e['source'] for e in report['removed_entries']}
   self.assertTrue(removed.isdisjoint(registry['internal']))
   for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
@@ -614,8 +600,9 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   for e in report['changes']:
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
-  registry['internal']['倉庫']=['储藏室']
-  self.assertEqual(term_tokens.expand('{{term:internal:倉庫のカギ}}',registry),'储藏室钥匙')
+  names=[e['after'] for e in report['changes'] if '{{term:internal:マギー}}' in e['after']]
+  self.assertTrue(names);registry['internal']['マギー']=['新麦基']
+  self.assertTrue(all('新麦基' in term_tokens.expand(t,registry) for t in names))
  def test_specific_compounds_follow_component_and_allow_override(self):
   registry=term_tokens.load_registry()
   changes=json.loads((ROOT/'reports/高级草魔石大型地雷术语依赖.json').read_text(encoding='utf-8'))['changes']
@@ -634,7 +621,7 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(report['changes']),23)
   for c in report['changes']:
    base=c['base'];name=c['source']
-   if base not in registry['internal']:continue
+   if base not in registry['internal'] or name not in registry['internal']:continue
    previous=registry['internal'][base]
    registry['internal'][base]=['新基础词']
    self.assertIn('新基础词',term_tokens.expand('{{term:internal:'+name+'}}',registry))

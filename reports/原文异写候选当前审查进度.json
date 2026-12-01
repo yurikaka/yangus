@@ -2,14 +2,14 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "170ef93d01494141efafbdb14d9505b7f62adcd037d3cce1d4d2656202eae7f0",
+    "reports/原文含名称但译文异写候选.json": "a6cff0bfaae52003a457d95c1770403f7314af547109145fe3327127b4e81f33",
     "reports/原文异写候选重复语境逐项判断.json": "51506670255ba1cf5f9360a78c0ba9752ba379533b00b84674533e5c927a7e15",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
-    "reports/原文异写候选称谓子串逐项判断.json": "d542c730348eb48569be054c00ba867e1e05749f2e60199adc37a2832eac0793"
+    "reports/原文异写候选称谓子串逐项判断.json": "b4c3d16e7520f9c9570559190bc2f9f8f8aa45211b1b741336711298cab761dc"
   },
   "count": {
-    "不绑定到所匹配词条": 336,
-    "不绑定": 36,
+    "不绑定到所匹配词条": 211,
+    "不绑定": 61,
     "已独立绑定": 7,
     "待语境证据": 1
   },
@@ -829,9 +829,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -843,9 +843,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -857,9 +857,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -873,9 +873,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -887,9 +887,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -901,9 +901,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -916,9 +916,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -930,9 +930,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -946,9 +946,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -962,9 +962,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -976,9 +976,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -991,9 +991,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1008,9 +1008,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1022,9 +1022,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1036,9 +1036,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1052,9 +1052,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1067,9 +1067,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1082,9 +1082,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1096,9 +1096,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1110,9 +1110,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1126,9 +1126,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1140,9 +1140,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1156,9 +1156,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1172,9 +1172,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1188,37 +1188,9 @@
       ],
       "domain": "atlas",
       "source_term": "モリー",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "82:0512",
-      "entries": [
-        2835,
-        2836,
-        2837
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "82:0541",
-      "entries": [
-        2909,
-        2910,
-        2911
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
+      "decision": "不绑定",
+      "reason": "モリー仅是メモリーカード（记忆卡）的内部片段，不是人物莫力。",
+      "basis": "图鉴异写逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1469,20 +1441,6 @@
       "source_term": "ジャンプ",
       "decision": "不绑定到所匹配词条",
       "reason": "怪物口语夸耀自己一跳，译文“一跳”是动作描述，未引用技能名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1249",
-      "entries": [
-        7474,
-        7475,
-        7476
-      ],
-      "domain": "internal",
-      "source_term": "すてる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "对话中捡了垃圾又扔掉是普通动作，不是菜单指令名称。",
       "basis": "语境逐项判断"
     },
     {
@@ -2363,36 +2321,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0064",
-      "entries": [
-        601,
-        602,
-        603,
-        604
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0067",
-      "entries": [
-        612,
-        613,
-        614,
-        615
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4753.json",
       "id": "83:0521",
       "entries": [
@@ -2589,73 +2517,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0069",
-      "entries": [
-        659,
-        660,
-        661
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0070",
-      "entries": [
-        662,
-        663,
-        664
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0402",
-      "entries": [
-        923,
-        924
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0413",
-      "entries": [
-        952,
-        953
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0434",
-      "entries": [
-        1003,
-        1004
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
       "id": "83:0710",
       "entries": [
         1848,
@@ -2773,73 +2634,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0177",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0188",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0209",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0485",
       "entries": [
         1784,
@@ -2920,73 +2714,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0181",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0192",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0213",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0489",
       "entries": [
         1784,
@@ -3036,73 +2763,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0182",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0193",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0214",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
       "basis": "语境逐项判断"
     },
     {
@@ -3220,73 +2880,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0069",
-      "entries": [
-        606,
-        607,
-        608
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0070",
-      "entries": [
-        609,
-        610,
-        611
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0193",
-      "entries": [
-        860,
-        861
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0204",
-      "entries": [
-        889,
-        890
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0225",
-      "entries": [
-        940,
-        941
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
       "id": "83:0501",
       "entries": [
         1785,
@@ -3375,73 +2968,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0177",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0188",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0209",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0485",
       "entries": [
         1784,
@@ -3491,73 +3017,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0171",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0182",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0203",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
       "basis": "语境逐项判断"
     },
     {
@@ -3643,73 +3102,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0179",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0190",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0211",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0487",
       "entries": [
         1784,
@@ -3759,73 +3151,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0180",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0191",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0212",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
       "basis": "语境逐项判断"
     },
     {
@@ -3883,73 +3208,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0188",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0199",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0220",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
       "id": "83:0496",
       "entries": [
         1784,
@@ -3999,73 +3257,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0180",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0191",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0212",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
       "basis": "语境逐项判断"
     },
     {
@@ -4151,73 +3342,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0069",
-      "entries": [
-        606,
-        607,
-        608
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0070",
-      "entries": [
-        609,
-        610,
-        611
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0196",
-      "entries": [
-        860,
-        861
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0207",
-      "entries": [
-        889,
-        890
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0228",
-      "entries": [
-        940,
-        941
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0504",
       "entries": [
         1785,
@@ -4281,73 +3405,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0291",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0302",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0323",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
       "basis": "语境逐项判断"
     },
     {
@@ -4447,73 +3504,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0182",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0193",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0214",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0490",
       "entries": [
         1784,
@@ -4563,73 +3553,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0178",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0189",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0210",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
       "basis": "语境逐项判断"
     },
     {
@@ -4687,73 +3610,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0184",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0195",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0216",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
       "id": "83:0492",
       "entries": [
         1784,
@@ -4803,73 +3659,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0170",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0181",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0202",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
       "basis": "语境逐项判断"
     },
     {
@@ -4927,73 +3716,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0069",
-      "entries": [
-        605,
-        606,
-        607
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0070",
-      "entries": [
-        608,
-        609,
-        610
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0169",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0180",
-      "entries": [
-        888,
-        889
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0201",
-      "entries": [
-        939,
-        940
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
       "id": "83:0477",
       "entries": [
         1784,
@@ -5043,73 +3765,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0069",
-      "entries": [
-        576,
-        577,
-        578
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0070",
-      "entries": [
-        579,
-        580,
-        581
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0162",
-      "entries": [
-        830,
-        831
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0173",
-      "entries": [
-        859,
-        860
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0194",
-      "entries": [
-        910,
-        911
-      ],
-      "domain": "internal",
-      "source_term": "キッド",
-      "decision": "不绑定到所匹配词条",
-      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
       "basis": "语境逐项判断"
     },
     {

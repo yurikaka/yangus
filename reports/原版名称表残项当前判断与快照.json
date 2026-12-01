@@ -2,7 +2,7 @@
   "scope": "原版154槽21段指定名称组中，当前分类为字面、部分引用或特殊结构的全部记录。完整标记不证明身份或语义正确；不覆盖其他资源。",
   "method": "逐项核对现有审查记录的原文、可用译文及当前扫描，保留当前完整扫描快照；四条泛称补充逐项判断。三处场景标签身份未明，不作为排除。",
   "inputs_sha256": {
-    "reports/原版名称表术语覆盖清单.json": "dc0fd11a6f1bec8b1da3395bd118bd0d2dd51b124329e5efb3a77ba1e9a2a1c0",
+    "reports/原版名称表术语覆盖清单.json": "e890cf275e71b76ba9edf330536336ce23ce9d1df7791e1b1831b30277a1d4ce",
     "reports/名称表剩余条目审查.json": "c9a716dfa0143a637d132cfa8ec2b37758365bf35e0971d7db2d7504b366c47f",
     "reports/心得及场景名称表待审清单.json": "fd91903f9b832ac4e2b10eae2e4c341e671648d1759408540913c4e4f6b2740d"
   },
@@ -11,7 +11,7 @@
     "暂不绑定完整条目": 21,
     "普通类别标签，暂不作为专名": 6,
     "名称片段已绑定，其他数据保留": 3,
-    "非专名": 477,
+    "非专名": 515,
     "保留描述": 18,
     "已绑定名称，保留结构": 3,
     "身份待证据": 3
@@ -7949,13 +7949,13 @@
         "source_spans": [
           "未識別アイテム"
         ],
-        "translation": "{{term:internal:未識別}}道具",
+        "translation": "未鉴定道具",
         "expanded_translation": "未鉴定道具",
-        "status": "部分术语引用待审"
+        "status": "字面待审"
       },
       "decision": "非专名",
-      "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
-      "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+      "reason": "普通未鉴定状态描述，原中文保持不变。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
     },
     {
       "id": "ea:0038",
@@ -7986,6 +7986,576 @@
       "decision": "非专名",
       "reason": "匿名角色标签、普通动作或通用菜单分类，不是人物、地点或技能专名；保留原文对应译文。",
       "basis": "reports/通用类别菜单及匿名标签退出术语管理.json"
+    },
+    {
+      "id": "7d:0016",
+      "snapshot": {
+        "id": "7d:0016",
+        "source_spans": [
+          "道具屋の息子"
+        ],
+        "translation": "{{term:internal:道具屋|0}}老板的儿子",
+        "expanded_translation": "道具店老板的儿子",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0022",
+      "snapshot": {
+        "id": "7d:0022",
+        "source_spans": [
+          "ポッピの祖父"
+        ],
+        "translation": "{{term:internal:ポッピ}}的爷爷",
+        "expanded_translation": "波比的爷爷",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0023",
+      "snapshot": {
+        "id": "7d:0023",
+        "source_spans": [
+          "魔法屋の夫"
+        ],
+        "translation": "{{term:internal:魔法屋|0}}老板的丈夫",
+        "expanded_translation": "魔法店老板的丈夫",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0025",
+      "snapshot": {
+        "id": "7d:0025",
+        "source_spans": [
+          "魔法屋の息子"
+        ],
+        "translation": "{{term:internal:魔法屋|0}}老板的儿子",
+        "expanded_translation": "魔法店老板的儿子",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0027",
+      "snapshot": {
+        "id": "7d:0027",
+        "source_spans": [
+          "武器屋の母"
+        ],
+        "translation": "{{term:internal:武器屋|0}}老板的母亲",
+        "expanded_translation": "武器店老板的母亲",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0030",
+      "snapshot": {
+        "id": "7d:0030",
+        "source_spans": [
+          "鍛冶屋の妻"
+        ],
+        "translation": "铁匠的妻子",
+        "expanded_translation": "铁匠的妻子",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0031",
+      "snapshot": {
+        "id": "7d:0031",
+        "source_spans": [
+          "道具屋の妻"
+        ],
+        "translation": "{{term:internal:道具屋|0}}老板娘",
+        "expanded_translation": "道具店老板娘",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0032",
+      "snapshot": {
+        "id": "7d:0032",
+        "source_spans": [
+          "保険屋の妹"
+        ],
+        "translation": "{{term:internal:保険屋}}老板的妹妹",
+        "expanded_translation": "保险店老板的妹妹",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0033",
+      "snapshot": {
+        "id": "7d:0033",
+        "source_spans": [
+          "武器屋の娘"
+        ],
+        "translation": "{{term:internal:武器屋|0}}老板的女儿",
+        "expanded_translation": "武器店老板的女儿",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0034",
+      "snapshot": {
+        "id": "7d:0034",
+        "source_spans": [
+          "村長の娘"
+        ],
+        "translation": "村长的女儿",
+        "expanded_translation": "村长的女儿",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7d:0035",
+      "snapshot": {
+        "id": "7d:0035",
+        "source_spans": [
+          "鍛冶屋の娘"
+        ],
+        "translation": "铁匠的女儿",
+        "expanded_translation": "铁匠的女儿",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0016",
+      "snapshot": {
+        "id": "7e:0016",
+        "source_spans": [
+          "道具屋の息子"
+        ],
+        "translation": "{{term:internal:道具屋|0}}老板的儿子",
+        "expanded_translation": "道具店老板的儿子",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0022",
+      "snapshot": {
+        "id": "7e:0022",
+        "source_spans": [
+          "ポッピの祖父"
+        ],
+        "translation": "{{term:internal:ポッピ}}的爷爷",
+        "expanded_translation": "波比的爷爷",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0023",
+      "snapshot": {
+        "id": "7e:0023",
+        "source_spans": [
+          "魔法屋の夫"
+        ],
+        "translation": "{{term:internal:魔法屋|0}}老板的丈夫",
+        "expanded_translation": "魔法店老板的丈夫",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0025",
+      "snapshot": {
+        "id": "7e:0025",
+        "source_spans": [
+          "魔法屋の息子"
+        ],
+        "translation": "{{term:internal:魔法屋|0}}老板的儿子",
+        "expanded_translation": "魔法店老板的儿子",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0027",
+      "snapshot": {
+        "id": "7e:0027",
+        "source_spans": [
+          "武器屋の母"
+        ],
+        "translation": "{{term:internal:武器屋|0}}老板的母亲",
+        "expanded_translation": "武器店老板的母亲",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0030",
+      "snapshot": {
+        "id": "7e:0030",
+        "source_spans": [
+          "鍛冶屋の妻"
+        ],
+        "translation": "铁匠的妻子",
+        "expanded_translation": "铁匠的妻子",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0031",
+      "snapshot": {
+        "id": "7e:0031",
+        "source_spans": [
+          "道具屋の妻"
+        ],
+        "translation": "{{term:internal:道具屋|0}}老板娘",
+        "expanded_translation": "道具店老板娘",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0032",
+      "snapshot": {
+        "id": "7e:0032",
+        "source_spans": [
+          "保険屋の妹"
+        ],
+        "translation": "{{term:internal:保険屋}}老板的妹妹",
+        "expanded_translation": "保险店老板的妹妹",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0033",
+      "snapshot": {
+        "id": "7e:0033",
+        "source_spans": [
+          "武器屋の娘"
+        ],
+        "translation": "{{term:internal:武器屋|0}}老板的女儿",
+        "expanded_translation": "武器店老板的女儿",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0034",
+      "snapshot": {
+        "id": "7e:0034",
+        "source_spans": [
+          "村長の娘"
+        ],
+        "translation": "村长的女儿",
+        "expanded_translation": "村长的女儿",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "7e:0035",
+      "snapshot": {
+        "id": "7e:0035",
+        "source_spans": [
+          "鍛冶屋の娘"
+        ],
+        "translation": "铁匠的女儿",
+        "expanded_translation": "铁匠的女儿",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0016",
+      "snapshot": {
+        "id": "80:0016",
+        "source_spans": [
+          "道具屋の息子"
+        ],
+        "translation": "{{term:internal:道具屋|0}}老板的儿子",
+        "expanded_translation": "道具店老板的儿子",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0022",
+      "snapshot": {
+        "id": "80:0022",
+        "source_spans": [
+          "ポッピの祖父"
+        ],
+        "translation": "{{term:internal:ポッピ}}的爷爷",
+        "expanded_translation": "波比的爷爷",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0023",
+      "snapshot": {
+        "id": "80:0023",
+        "source_spans": [
+          "魔法屋の夫"
+        ],
+        "translation": "{{term:internal:魔法屋|0}}老板的丈夫",
+        "expanded_translation": "魔法店老板的丈夫",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0025",
+      "snapshot": {
+        "id": "80:0025",
+        "source_spans": [
+          "魔法屋の息子"
+        ],
+        "translation": "{{term:internal:魔法屋|0}}老板的儿子",
+        "expanded_translation": "魔法店老板的儿子",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0027",
+      "snapshot": {
+        "id": "80:0027",
+        "source_spans": [
+          "武器屋の母"
+        ],
+        "translation": "{{term:internal:武器屋|0}}老板的母亲",
+        "expanded_translation": "武器店老板的母亲",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0030",
+      "snapshot": {
+        "id": "80:0030",
+        "source_spans": [
+          "鍛冶屋の妻"
+        ],
+        "translation": "铁匠的妻子",
+        "expanded_translation": "铁匠的妻子",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0031",
+      "snapshot": {
+        "id": "80:0031",
+        "source_spans": [
+          "道具屋の妻"
+        ],
+        "translation": "{{term:internal:道具屋|0}}老板娘",
+        "expanded_translation": "道具店老板娘",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0032",
+      "snapshot": {
+        "id": "80:0032",
+        "source_spans": [
+          "保険屋の妹"
+        ],
+        "translation": "{{term:internal:保険屋}}老板的妹妹",
+        "expanded_translation": "保险店老板的妹妹",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0033",
+      "snapshot": {
+        "id": "80:0033",
+        "source_spans": [
+          "武器屋の娘"
+        ],
+        "translation": "{{term:internal:武器屋|0}}老板的女儿",
+        "expanded_translation": "武器店老板的女儿",
+        "status": "部分术语引用待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0034",
+      "snapshot": {
+        "id": "80:0034",
+        "source_spans": [
+          "村長の娘"
+        ],
+        "translation": "村长的女儿",
+        "expanded_translation": "村长的女儿",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "80:0035",
+      "snapshot": {
+        "id": "80:0035",
+        "source_spans": [
+          "鍛冶屋の娘"
+        ],
+        "translation": "铁匠的女儿",
+        "expanded_translation": "铁匠的女儿",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "ea:0003",
+      "snapshot": {
+        "id": "ea:0003",
+        "source_spans": [
+          "おなか"
+        ],
+        "translation": "饱腹度",
+        "expanded_translation": "饱腹度",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "ec:0002",
+      "snapshot": {
+        "id": "ec:0002",
+        "source_spans": [
+          "大工"
+        ],
+        "translation": "木匠",
+        "expanded_translation": "木匠",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "ec:0005",
+      "snapshot": {
+        "id": "ec:0005",
+        "source_spans": [
+          "彫刻家"
+        ],
+        "translation": "雕刻家",
+        "expanded_translation": "雕刻家",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "ec:0006",
+      "snapshot": {
+        "id": "ec:0006",
+        "source_spans": [
+          "鍛冶屋"
+        ],
+        "translation": "铁匠铺",
+        "expanded_translation": "铁匠铺",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "ec:0023",
+      "snapshot": {
+        "id": "ec:0023",
+        "source_spans": [
+          "鍛冶屋"
+        ],
+        "translation": "铁匠铺",
+        "expanded_translation": "铁匠铺",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
+      "basis": "reports/普通称谓职业及参数退出术语管理.json"
     }
   ]
 }
