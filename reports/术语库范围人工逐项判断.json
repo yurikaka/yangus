@@ -1915,50 +1915,6 @@
     },
     {
       "domain": "internal",
-      "source": "魔法の鉱石",
-      "category": "道具",
-      "translations": [
-        "魔法矿石"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "79:0031",
-        "entries": [
-          1657,
-          1658,
-          1659,
-          1660
-        ],
-        "source": "大樹の水差しを作る過程でできた　水差し。不思議のハンマーで　魔法の鉱石をたたきのばしてつくる。だれもが見とれて立ち止まってしまうほどにすてきな水差し。",
-        "tagged": "制作{{term:internal:大樹の水差し}}过程中产生的水壶。用{{term:internal:不思議のハンマー}}把{{term:internal:魔法の鉱石}}敲打延展而成。漂亮得让任何人都看得出神而停下脚步。"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "魔法の水",
-      "category": "道具",
-      "translations": [
-        "魔法之水",
-        "魔法水"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "79:0032",
-        "entries": [
-          1661,
-          1662,
-          1663
-        ],
-        "source": "すてきな水差しに　魔法の水を入れることでできた魔法の水差し。ポタの大樹を成長させることができる。",
-        "tagged": "在{{term:internal:すてきな水差し}}中注入{{term:internal:魔法の水|0}}而成的魔法水壶。可以让{{term:internal:ポタの大樹}}成长。"
-      }
-    },
-    {
-      "domain": "internal",
       "source": "不思議の壷",
       "category": "道具",
       "translations": [
@@ -2051,27 +2007,6 @@
         ],
         "source": "不思議な鍵",
         "tagged": "{{term:internal:不思議な鍵}}"
-      }
-    },
-    {
-      "domain": "internal",
-      "source": "魔法の原木",
-      "category": "道具",
-      "translations": [
-        "魔法原木"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
-        "id": "82:0073",
-        "entries": [
-          1747,
-          1748,
-          1749
-        ],
-        "source": "カーペー「この　まどわしの森で　魔法の原木を　　てにいれて　これに乗ろうとしたとこまでは　　おぼえているのポが……。",
-        "tagged": "{{term:internal:カーペー}}「俺在这座{{term:internal:まどわしの森}}里拿到了{{term:internal:魔法の原木}}，正要站到石头上，到这儿为止俺还记得波……"
       }
     },
     {

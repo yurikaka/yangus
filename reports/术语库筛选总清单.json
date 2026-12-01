@@ -2,30 +2,30 @@
   "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
-    "translation/part21_full_draft.json": "b18a07042de1a44d804f76c85c6d5871409364273e6ece1b1fecc218cc69b187",
-    "reports/术语库范围人工逐项判断.json": "cf49fa4fe9c5235b66a4e9af37ed83d0c3979f9e23d805d414a44cab118c17f6",
-    "translation/battle_messages_draft.json": "dbda15242519195964c0384e2443e5fc9ff0ac2efe651a2be797894def04e8f8",
+    "translation/part21_full_draft.json": "89f473bb6f8599b6026e4933813316a304b7d6595a13d872d6ee4910f214a1d8",
+    "reports/术语库范围人工逐项判断.json": "7d9ddb819cd972191bb8f54efe59a75666b3b9c450c3f4b7c79978069ee0009b",
+    "translation/battle_messages_draft.json": "43965570097ed0cd37e68d8bf69113fe62800fad163bd38405843a1dd93e7feb",
     "translation/opening_events_draft.json": "d067a059d98d9e495afd46a73b3b63149641f2f3aa93c18f8851ae8ff9705d6a",
-    "translation/shared_scenes/slot-4742.json": "3a42939babd74006ca7230c23e16dbfdf903de63d32dbc8053f343175ea044cc",
+    "translation/shared_scenes/slot-4742.json": "aeacc165ef1f2ba167412c95602ca2c496091b64251b47e0d5273dc9022e876b",
     "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
-    "translation/menu_settings_draft.json": "202f9abe0333381c40f7b096e0e0e1da6b27d9cde467bdc061b112d7352c82dd",
+    "translation/menu_settings_draft.json": "94564a6880b4c45ef9cbfd08a9193eb5bbbfe316fa630b72621a7597e25113e2",
     "translation/shared_scenes/slot-4744.json": "eb5fd5436e114e001e18e27628df0c787d8eca45268132d1147734f0a3f0d648",
-    "translation/shared_scenes/slot-4758.json": "160325bfae89a7c2fd01bf158d246352113538efeb57ee955f06570f32483b5b",
+    "translation/shared_scenes/slot-4758.json": "5eae259aa9451d49dce84adc7ac40f2e6951a4250a7e9ceec6647a588122bf67",
     "translation/shared_scenes/slot-4768.json": "e1ce85da16d8a06b809a1eef55ba573f2b0849219114a74f6d3f8fe424cdddf6",
     "translation/mov00_prologue_draft.json": "0cfdf78f33e34ffbd3f724531abc61eeb2ece8544269d7a32303226c4d4e6d5b",
-    "translation/shared_scenes/slot-4745.json": "a8f901205df94f8afc4412940c6055e2d9969a7e51f4c2fdf4a927b9e555cd57",
+    "translation/shared_scenes/slot-4745.json": "489753b9b7142a8abd8528064e85c667ec9cf0e5ebbb3dc891fa077eb7a290f9",
     "translation/shared_scenes/slot-4752.json": "f5f9619f4dc8acf7cf7b9dee3bcd16cbac6afc9e6bd451f6f18f6132a295901d",
-    "translation/shared_scenes/slot-4753.json": "18b291622c2b9c20ece8f9a62b98c789bbb065ed4b8fdfb88a509e3731957f67",
-    "translation/shared_scenes/slot-4780.json": "63348abb009f62018be4ad557c51ebe34b6ac74d8d6354527c947cc57650a06d",
+    "translation/shared_scenes/slot-4753.json": "95c45183dedfb0ee4d81d39d99f7a43d85f24cd7d3da095758f8e3e101b70560",
+    "translation/shared_scenes/slot-4780.json": "e9cbe827ed03c18601cb06bfffbf4cbf084aa7d1c5da04411504d45857b49fa2",
     "translation/shared_scenes/slot-4746.json": "2f2a9fbe63db9a8d565e3eaea585e418faef065fbf500bb607264f01f2553b42",
     "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
-    "translation/glossary_internal.json": "db4b694a902f12baeba62217464e01bea9e0655896ed31c0fab9c99635901292"
+    "translation/glossary_internal.json": "69dd8ed887d326c593f153c103c15dbb9e2a42ac8d8c97529dd13d25a3127cb3"
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 139,
-    "名册依据": 1087
+    "人工核对保留": 136,
+    "名册依据": 1056
   },
   "entries": [
     {
@@ -12415,45 +12415,6 @@
     },
     {
       "domain": "internal",
-      "source": "すてきなハンマー",
-      "category": "道具",
-      "translations": [
-        "漂亮的锤子"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0029"
-      ],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "すてきな水差し",
-      "category": "道具",
-      "translations": [
-        "漂亮的水壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0031"
-      ],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "みごとな持ち柄",
-      "category": "道具",
-      "translations": [
-        "精美的锤柄"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0028"
-      ],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
       "source": "ゲルダのピアス",
       "category": "道具",
       "translations": [
@@ -12534,84 +12495,6 @@
       "evidence": [
         "15:0032"
       ],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "魔法の原木",
-      "category": "道具",
-      "translations": [
-        "魔法原木"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
-        "id": "82:0073",
-        "entries": [
-          1747,
-          1748,
-          1749
-        ],
-        "source": "カーペー「この　まどわしの森で　魔法の原木を　　てにいれて　これに乗ろうとしたとこまでは　　おぼえているのポが……。",
-        "tagged": "{{term:internal:カーペー}}「俺在这座{{term:internal:まどわしの森}}里拿到了{{term:internal:魔法の原木}}，正要站到石头上，到这儿为止俺还记得波……"
-      },
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "魔法の木材",
-      "category": "道具",
-      "translations": [
-        "魔法木材"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "15:0027"
-      ],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "魔法の水",
-      "category": "道具",
-      "translations": [
-        "魔法之水",
-        "魔法水"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "79:0032",
-        "entries": [
-          1661,
-          1662,
-          1663
-        ],
-        "source": "すてきな水差しに　魔法の水を入れることでできた魔法の水差し。ポタの大樹を成長させることができる。",
-        "tagged": "在{{term:internal:すてきな水差し}}中注入{{term:internal:魔法の水|0}}而成的魔法水壶。可以让{{term:internal:ポタの大樹}}成长。"
-      },
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "魔法の鉱石",
-      "category": "道具",
-      "translations": [
-        "魔法矿石"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "79:0031",
-        "entries": [
-          1657,
-          1658,
-          1659,
-          1660
-        ],
-        "source": "大樹の水差しを作る過程でできた　水差し。不思議のハンマーで　魔法の鉱石をたたきのばしてつくる。だれもが見とれて立ち止まってしまうほどにすてきな水差し。",
-        "tagged": "制作{{term:internal:大樹の水差し}}过程中产生的水壶。用{{term:internal:不思議のハンマー}}把{{term:internal:魔法の鉱石}}敲打延展而成。漂亮得让任何人都看得出神而停下脚步。"
-      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -14151,19 +14034,6 @@
     },
     {
       "domain": "internal",
-      "source": "魔法の石",
-      "category": "道具",
-      "translations": [
-        "魔法之石"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "05:0001"
-      ],
-      "documented_basis": "道具栏、剧情和战斗提示对照"
-    },
-    {
-      "domain": "internal",
       "source": "マヌーサの杖",
       "category": "道具",
       "translations": [
@@ -14432,19 +14302,6 @@
         "tagged": "汇集{{term:internal:プチコロ}}伙伴的力量，向房间内的敌人降下雷电。使用者会因耗尽力量而被封印。"
       },
       "documented_basis": "4787 技能说明 ef:0049、4767 伙伴对白 8c:2614、8c:2622及图鉴名称"
-    },
-    {
-      "domain": "internal",
-      "source": "装備はずしのワナ",
-      "category": "陷阱",
-      "translations": [
-        "卸除装备陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0005"
-      ],
-      "documented_basis": "战斗对白4767，8c:3010、8c:3018及陷阱表"
     },
     {
       "domain": "internal",
@@ -16344,19 +16201,6 @@
     },
     {
       "domain": "internal",
-      "source": "毒草",
-      "category": "道具",
-      "translations": [
-        "毒草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0019"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "はらぺこ草",
       "category": "道具",
       "translations": [
@@ -16573,19 +16417,6 @@
       "status": "名册依据",
       "evidence": [
         "09:0032"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "ようがん石",
-      "category": "道具",
-      "translations": [
-        "熔岩石"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "05:0002"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -21806,305 +21637,6 @@
         "source": "おそろしの大水道",
         "tagged": "{{term:internal:おそろしの大水道|0}}"
       },
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "回転盤",
-      "category": "陷阱",
-      "translations": [
-        "旋转盘"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0000"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "木の矢のワナ",
-      "category": "陷阱",
-      "translations": [
-        "木箭陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0001"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "鉄の矢のワナ",
-      "category": "陷阱",
-      "translations": [
-        "铁箭陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0002"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "毒の矢のワナ",
-      "category": "陷阱",
-      "translations": [
-        "毒箭陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0003"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "封印のワナ",
-      "category": "陷阱",
-      "translations": [
-        "封印陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0004"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "落とし穴のワナ",
-      "category": "陷阱",
-      "translations": [
-        "落穴陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0006"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "ビックリのワナ",
-      "category": "陷阱",
-      "translations": [
-        "惊吓陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0007"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "サビのワナ",
-      "category": "陷阱",
-      "translations": [
-        "生锈陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0008"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "泥のワナ",
-      "category": "陷阱",
-      "translations": [
-        "泥沼陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0009"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "ワープのワナ",
-      "category": "陷阱",
-      "translations": [
-        "传送陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0010"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "鉄球のワナ",
-      "category": "陷阱",
-      "translations": [
-        "铁球陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0011"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "落石のワナ",
-      "category": "陷阱",
-      "translations": [
-        "落石陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0012"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "召喚のワナ",
-      "category": "陷阱",
-      "translations": [
-        "召唤陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0013"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "ゼロ化のワナ",
-      "category": "陷阱",
-      "translations": [
-        "归零陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0014"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "睡眠のワナ",
-      "category": "陷阱",
-      "translations": [
-        "睡眠陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0015"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "バクスイのワナ",
-      "category": "陷阱",
-      "translations": [
-        "熟睡陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0016"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "地雷",
-      "category": "陷阱",
-      "translations": [
-        "地雷"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0017"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "どしゃぶりのワナ",
-      "category": "陷阱",
-      "translations": [
-        "暴雨陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0018"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "モンスター化のワナ",
-      "category": "陷阱",
-      "translations": [
-        "怪物化陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0019"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "呪いのワナ",
-      "category": "陷阱",
-      "translations": [
-        "诅咒陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0020"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "鈍足のワナ",
-      "category": "陷阱",
-      "translations": [
-        "减速陷阱"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0021"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "大型地雷",
-      "category": "陷阱",
-      "translations": [
-        "大型{{term:internal:地雷}}"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0022"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 游戏名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "トラバサミ",
-      "category": "陷阱",
-      "translations": [
-        "捕兽夹"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "f5:0023"
-      ],
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {

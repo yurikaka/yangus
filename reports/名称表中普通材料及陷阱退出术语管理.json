@@ -1,0 +1,1156 @@
+{
+  "reason": "名称表中的普通材料、外观描述和陷阱通称退出术语管理，具体人名、地名、怪物和技能名称继续保留。",
+  "reasons": {
+    "封印のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "泥のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "バクスイのワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "みごとな持ち柄": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "ゼロ化のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "木の矢のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "魔法の水": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "召喚のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "落石のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "ワープのワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "魔法の原木": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "ようがん石": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "落とし穴のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "どしゃぶりのワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "鉄球のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "地雷": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "回転盤": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "睡眠のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "毒草": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "サビのワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "すてきなハンマー": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "鈍足のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "鉄の矢のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "毒の矢のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "魔法の鉱石": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "魔法の木材": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "魔法の石": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "すてきな水差し": "普通材料或按外观描述的物品；剧情用途本身不使普通名称成为专名。",
+    "呪いのワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "ビックリのワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "装備はずしのワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "トラバサミ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "大型地雷": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。",
+    "モンスター化のワナ": "普通陷阱、机关或按效果描述的陷阱名称，不属于本作或DQ系列专名。"
+  },
+  "removed_entries": [
+    {
+      "source": "封印のワナ",
+      "translations": [
+        "封印陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "泥のワナ",
+      "translations": [
+        "泥沼陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "バクスイのワナ",
+      "translations": [
+        "熟睡陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "みごとな持ち柄",
+      "translations": [
+        "精美的锤柄"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
+      "disallowed_variants": [
+        "漂亮的握柄",
+        "漂亮的壶柄",
+        "漂亮的锤柄"
+      ]
+    },
+    {
+      "source": "ゼロ化のワナ",
+      "translations": [
+        "归零陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "木の矢のワナ",
+      "translations": [
+        "木箭陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "魔法の水",
+      "translations": [
+        "魔法之水",
+        "魔法水"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。造壶收尾材料。中文为项目内部现用译法，不宣称官方。 保留当前语境中的两种译法；以后修订时需同时更新两个变体。"
+    },
+    {
+      "source": "召喚のワナ",
+      "translations": [
+        "召唤陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "落石のワナ",
+      "translations": [
+        "落石陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "ワープのワナ",
+      "translations": [
+        "传送陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "魔法の原木",
+      "translations": [
+        "魔法原木"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。制壶歌中的材料名，与 魔法の木材 为同一制作流程的前后形态（原木刨制成木材）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "ようがん石",
+      "translations": [
+        "熔岩石"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "落とし穴のワナ",
+      "translations": [
+        "落穴陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "どしゃぶりのワナ",
+      "translations": [
+        "暴雨陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "鉄球のワナ",
+      "translations": [
+        "铁球陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "地雷",
+      "translations": [
+        "地雷"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "回転盤",
+      "translations": [
+        "旋转盘"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "睡眠のワナ",
+      "translations": [
+        "睡眠陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "毒草",
+      "translations": [
+        "毒草"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "サビのワナ",
+      "translations": [
+        "生锈陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "すてきなハンマー",
+      "translations": [
+        "漂亮的锤子"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
+      "disallowed_variants": [
+        "好锤子",
+        "漂亮锤子"
+      ]
+    },
+    {
+      "source": "鈍足のワナ",
+      "translations": [
+        "减速陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "鉄の矢のワナ",
+      "translations": [
+        "铁箭陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "毒の矢のワナ",
+      "translations": [
+        "毒箭陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "魔法の鉱石",
+      "translations": [
+        "魔法矿石"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文（全部术语只有近似条“魔法の木材”，不视为同一条）。制壶歌材料名。类别说明：S04 批原列为“其他”，S06 批列为“道具”，合并取“道具”。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "魔法の木材",
+      "translations": [
+        "魔法木材"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 not-found），无中文；其余 3 份无此条。制壶歌中的材料名（魔法の原木加工后的形态）。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "魔法の石",
+      "category": "道具",
+      "translations": [
+        "魔法之石"
+      ],
+      "status": "项目统一",
+      "basis": "道具栏、剧情和战斗提示对照",
+      "disallowed_variants": [
+        "魔法石"
+      ]
+    },
+    {
+      "source": "すてきな水差し",
+      "translations": [
+        "漂亮的水壶"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 not-found），无中文；其余 3 份无此条。中间产物，区别于注入魔法之水后才成为的成品“大樹の水差し”。中文为项目内部现用译法，不宣称官方。",
+      "disallowed_variants": [
+        "漂亮水壶"
+      ]
+    },
+    {
+      "source": "呪いのワナ",
+      "translations": [
+        "诅咒陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "ビックリのワナ",
+      "translations": [
+        "惊吓陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "装備はずしのワナ",
+      "translations": [
+        "卸除装备陷阱"
+      ],
+      "category": "陷阱",
+      "status": "项目暂定",
+      "basis": "战斗对白4767，8c:3010、8c:3018及陷阱表",
+      "notes": "沿用陷阱表现行名称。伙伴对白说明受诅咒的武器或盾牌也能被卸下。"
+    },
+    {
+      "source": "トラバサミ",
+      "translations": [
+        "捕兽夹"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "大型地雷",
+      "translations": [
+        "大型{{term:internal:地雷}}"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    },
+    {
+      "source": "モンスター化のワナ",
+      "translations": [
+        "怪物化陷阱"
+      ],
+      "category": "陷阱",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 游戏名称表",
+      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+    }
+  ],
+  "glossary_changes": [],
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 187,
+      "id": "f1:0060",
+      "before": "被{{term:internal:トラバサミ}}陷阱夹住",
+      "after": "被捕兽夹陷阱夹住"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 105,
+      "id": "09:0019",
+      "before": "{{term:internal:毒草}}",
+      "after": "毒草"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 256,
+      "id": "05:0001",
+      "before": "{{term:internal:魔法の石}}",
+      "after": "魔法之石"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 259,
+      "id": "05:0002",
+      "before": "{{term:internal:ようがん石}}",
+      "after": "熔岩石"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 774,
+      "id": "15:0027",
+      "before": "{{term:internal:魔法の木材}}",
+      "after": "魔法木材"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 775,
+      "id": "15:0028",
+      "before": "{{term:internal:みごとな持ち柄}}",
+      "after": "精美的锤柄"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 776,
+      "id": "15:0029",
+      "before": "{{term:internal:すてきなハンマー}}",
+      "after": "漂亮的锤子"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 778,
+      "id": "15:0031",
+      "before": "{{term:internal:すてきな水差し}}",
+      "after": "漂亮的水壶"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1645,
+      "id": "79:0027",
+      "before": "制作{{term:internal:大樹の水差し}}过程中产生的{{term:internal:魔法の木材}}。",
+      "after": "制作{{term:internal:大樹の水差し}}过程中产生的魔法木材。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1647,
+      "id": "79:0028",
+      "before": "制作{{term:internal:大樹の水差し}}的过程中，用{{term:internal:魔法の木材}}做成的",
+      "after": "制作{{term:internal:大樹の水差し}}的过程中，用魔法木材做成的"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1650,
+      "id": "79:0029",
+      "before": "制作{{term:internal:大樹の水差し}}的过程中，给{{term:internal:みごとな持ち柄}}",
+      "after": "制作{{term:internal:大樹の水差し}}的过程中，给精美的锤柄"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1652,
+      "id": "79:0029",
+      "before": "{{term:internal:すてきなハンマー}}，漂亮得",
+      "after": "漂亮的锤子，漂亮得"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1655,
+      "id": "79:0030",
+      "before": "在{{term:internal:すてきなハンマー}}上刻了『复活之铭』，",
+      "after": "在漂亮的锤子上刻了『复活之铭』，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1658,
+      "id": "79:0031",
+      "before": "用{{term:internal:不思議のハンマー}}把{{term:internal:魔法の鉱石}}",
+      "after": "用{{term:internal:不思議のハンマー}}把魔法矿石"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1661,
+      "id": "79:0032",
+      "before": "在{{term:internal:すてきな水差し}}中注入{{term:internal:魔法の水|0}}",
+      "after": "在漂亮的水壶中注入魔法之水"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3446,
+      "id": "e9:0014",
+      "before": "{{term:internal:トラバサミ}}",
+      "after": "捕兽夹"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4672,
+      "id": "f5:0000",
+      "before": "{{term:internal:回転盤}}",
+      "after": "旋转盘"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4673,
+      "id": "f5:0001",
+      "before": "{{term:internal:木の矢のワナ}}",
+      "after": "木箭陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4674,
+      "id": "f5:0002",
+      "before": "{{term:internal:鉄の矢のワナ}}",
+      "after": "铁箭陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4675,
+      "id": "f5:0003",
+      "before": "{{term:internal:毒の矢のワナ}}",
+      "after": "毒箭陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4676,
+      "id": "f5:0004",
+      "before": "{{term:internal:封印のワナ}}",
+      "after": "封印陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4677,
+      "id": "f5:0005",
+      "before": "{{term:internal:装備はずしのワナ}}",
+      "after": "卸除装备陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4678,
+      "id": "f5:0006",
+      "before": "{{term:internal:落とし穴のワナ}}",
+      "after": "落穴陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4679,
+      "id": "f5:0007",
+      "before": "{{term:internal:ビックリのワナ}}",
+      "after": "惊吓陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4680,
+      "id": "f5:0008",
+      "before": "{{term:internal:サビのワナ}}",
+      "after": "生锈陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4681,
+      "id": "f5:0009",
+      "before": "{{term:internal:泥のワナ}}",
+      "after": "泥沼陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4682,
+      "id": "f5:0010",
+      "before": "{{term:internal:ワープのワナ}}",
+      "after": "传送陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4683,
+      "id": "f5:0011",
+      "before": "{{term:internal:鉄球のワナ}}",
+      "after": "铁球陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4684,
+      "id": "f5:0012",
+      "before": "{{term:internal:落石のワナ}}",
+      "after": "落石陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4685,
+      "id": "f5:0013",
+      "before": "{{term:internal:召喚のワナ}}",
+      "after": "召唤陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4686,
+      "id": "f5:0014",
+      "before": "{{term:internal:ゼロ化のワナ}}",
+      "after": "归零陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4687,
+      "id": "f5:0015",
+      "before": "{{term:internal:睡眠のワナ}}",
+      "after": "睡眠陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4688,
+      "id": "f5:0016",
+      "before": "{{term:internal:バクスイのワナ}}",
+      "after": "熟睡陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4689,
+      "id": "f5:0017",
+      "before": "{{term:internal:地雷}}",
+      "after": "地雷"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4690,
+      "id": "f5:0018",
+      "before": "{{term:internal:どしゃぶりのワナ}}",
+      "after": "暴雨陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4691,
+      "id": "f5:0019",
+      "before": "{{term:internal:モンスター化のワナ}}",
+      "after": "怪物化陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4692,
+      "id": "f5:0020",
+      "before": "{{term:internal:呪いのワナ}}",
+      "after": "诅咒陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4693,
+      "id": "f5:0021",
+      "before": "{{term:internal:鈍足のワナ}}",
+      "after": "减速陷阱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4694,
+      "id": "f5:0022",
+      "before": "{{term:internal:大型地雷}}",
+      "after": "大型地雷"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4695,
+      "id": "f5:0023",
+      "before": "{{term:internal:トラバサミ}}",
+      "after": "捕兽夹"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5,
+      "id": "81:0061",
+      "before": "被{{term:internal:トラバサミ}}夹住，无法移动！",
+      "after": "被捕兽夹夹住，无法移动！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 22,
+      "id": "81:0239",
+      "before": "{{term:internal:トラバサミ}}松开了。",
+      "after": "捕兽夹松开了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 28,
+      "id": "81:0275",
+      "before": "踩到了{{term:internal:回転盤}}！",
+      "after": "踩到了旋转盘！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 30,
+      "id": "81:0277",
+      "before": "踩到了{{term:internal:ワープのワナ}}！",
+      "after": "踩到了传送陷阱！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 32,
+      "id": "81:0279",
+      "before": "{{term:internal:地雷}}爆炸了！",
+      "after": "地雷爆炸了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 36,
+      "id": "81:0284",
+      "before": "被{{term:internal:トラバサミ}}夹住了！",
+      "after": "被捕兽夹夹住了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1238,
+      "id": "81:0555",
+      "before": "{{term:internal:トラバサミ}}松开了。",
+      "after": "捕兽夹松开了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1747,
+      "id": "82:0073",
+      "before": "{{term:internal:カーペー}}「俺在这座{{term:internal:まどわしの森}}里拿到了{{term:internal:魔法の原木}}，",
+      "after": "{{term:internal:カーペー}}「俺在这座{{term:internal:まどわしの森}}里拿到了魔法原木，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2050,
+      "id": "82:0200",
+      "before": "{{term:internal:魔法の鉱石}}波……",
+      "after": "魔法矿石波……"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10502,
+      "id": "8c:2370",
+      "before": "{{term:internal:魔法の石}}作为配合礼物时，",
+      "after": "魔法之石作为配合礼物时，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10529,
+      "id": "8c:2378",
+      "before": "{{term:internal:魔法の石}}毛嘎！",
+      "after": "魔法之石毛嘎！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12047,
+      "id": "8c:3010",
+      "before": "　　就去踩{{term:internal:装備はずしのワナ}}吧。",
+      "after": "　　就去踩卸除装备陷阱吧。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12065,
+      "id": "8c:3018",
+      "before": "「{{term:internal:装備はずしのワナ}}，",
+      "after": "「卸除装备陷阱，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12177,
+      "id": "8c:3058",
+      "before": "{{term:internal:魔法の石}}……",
+      "after": "魔法之石……"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12211,
+      "id": "8c:3070",
+      "before": "{{term:internal:魔法の石}}，一定能成。",
+      "after": "魔法之石，一定能成。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13316,
+      "id": "8c:3474",
+      "before": "「要是被{{term:internal:トラバサミ}}夹住，",
+      "after": "「要是被捕兽夹夹住，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13350,
+      "id": "8c:3486",
+      "before": "「要是中了{{term:internal:トラバサミ}}陷阱，",
+      "after": "「要是中了捕兽夹陷阱，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1876,
+      "id": "83:0564",
+      "before": "{{term:internal:魔法の木材}}",
+      "after": "魔法木材"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1886,
+      "id": "83:0567",
+      "before": "　　——{{term:internal:魔法の原木}}，",
+      "after": "　　——魔法原木，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1916,
+      "id": "83:0575",
+      "before": "{{term:internal:魔法の木材}}",
+      "after": "魔法木材"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1947,
+      "id": "83:0587",
+      "before": "　　——{{term:internal:魔法の原木}}，",
+      "after": "　　——魔法原木，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2762,
+      "id": "83:0887",
+      "before": "{{term:internal:すてきなハンマー}}",
+      "after": "漂亮的锤子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3107,
+      "id": "83:1014",
+      "before": "　　{{term:internal:魔法の鉱石}}，去了",
+      "after": "　　魔法矿石，去了"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3110,
+      "id": "83:1015",
+      "before": "{{term:internal:ランス}}「顺带一提，{{term:internal:魔法の鉱石}}是超～级",
+      "after": "{{term:internal:ランス}}「顺带一提，魔法矿石是超～级"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 981,
+      "id": "83:0192",
+      "before": "{{term:internal:魔法の石}}",
+      "after": "魔法之石"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 984,
+      "id": "83:0193",
+      "before": "{{term:internal:魔法の石}}",
+      "after": "魔法之石"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 1018,
+      "id": "83:0200",
+      "before": "{{term:internal:魔法の石}}",
+      "after": "魔法之石"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 1021,
+      "id": "83:0201",
+      "before": "{{term:internal:魔法の石}}",
+      "after": "魔法之石"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 581,
+      "id": "83:0104",
+      "before": "{{term:internal:すてきなハンマー}}",
+      "after": "漂亮的锤子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 643,
+      "id": "83:0109",
+      "before": "{{term:internal:みごとな持ち柄}}",
+      "after": "精美的锤柄"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 625,
+      "id": "83:0104",
+      "before": "{{term:internal:すてきな水差し}}",
+      "after": "漂亮的水壶"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 632,
+      "id": "83:0107",
+      "before": "{{term:internal:すてきな水差し}}",
+      "after": "漂亮的水壶"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 638,
+      "id": "83:0110",
+      "before": "{{term:internal:すてきな水差し}}，",
+      "after": "漂亮的水壶，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 687,
+      "id": "83:0128",
+      "before": "　　{{term:internal:マギー}}为了取{{term:internal:魔法の水|1}}的原料，",
+      "after": "　　{{term:internal:マギー}}为了取魔法水的原料，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 962,
+      "id": "83:0271",
+      "before": "{{term:internal:みごとな持ち柄}}",
+      "after": "精美的锤柄"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 863,
+      "id": "83:0197",
+      "before": "{{term:internal:魔法の石}}的话，我的店里",
+      "after": "魔法之石的话，我的店里"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 875,
+      "id": "83:0201",
+      "before": "{{term:internal:魔法の石}}",
+      "after": "魔法之石"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 879,
+      "id": "83:0202",
+      "before": "{{term:internal:魔法の石}}就给你波。",
+      "after": "魔法之石就给你波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 881,
+      "id": "83:0203",
+      "before": "{{term:internal:魔法の石}}",
+      "after": "魔法之石"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 884,
+      "id": "83:0204",
+      "before": "{{term:internal:魔法の石}}弄丢了",
+      "after": "魔法之石弄丢了"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 922,
+      "id": "83:0217",
+      "before": "{{term:internal:魔法の石}}",
+      "after": "魔法之石"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2376,
+      "id": "83:0177",
+      "before": "「{{term:internal:水差しつくり歌}}·{{term:internal:魔法の木材}}」",
+      "after": "「{{term:internal:水差しつくり歌}}·魔法木材」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2382,
+      "id": "83:0179",
+      "before": "「{{term:internal:水差しつくり歌}}·{{term:internal:みごとな持ち柄}}」",
+      "after": "「{{term:internal:水差しつくり歌}}·精美的锤柄」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2385,
+      "id": "83:0180",
+      "before": "「{{term:internal:水差しつくり歌}}·{{term:internal:すてきなハンマー}}」",
+      "after": "「{{term:internal:水差しつくり歌}}·漂亮的锤子」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2400,
+      "id": "83:0185",
+      "before": "「{{term:internal:水差しつくり歌}}·{{term:internal:すてきな水差し}}」",
+      "after": "「{{term:internal:水差しつくり歌}}·漂亮的水壶」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2475,
+      "id": "83:0210",
+      "before": "「{{term:internal:水差しつくり歌}}·{{term:internal:魔法の木材}}」",
+      "after": "「{{term:internal:水差しつくり歌}}·魔法木材」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2481,
+      "id": "83:0212",
+      "before": "「{{term:internal:水差しつくり歌}}·{{term:internal:みごとな持ち柄}}」",
+      "after": "「{{term:internal:水差しつくり歌}}·精美的锤柄」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2484,
+      "id": "83:0213",
+      "before": "「{{term:internal:水差しつくり歌}}·{{term:internal:すてきなハンマー}}」",
+      "after": "「{{term:internal:水差しつくり歌}}·漂亮的锤子」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2499,
+      "id": "83:0218",
+      "before": "「{{term:internal:水差しつくり歌}}·{{term:internal:すてきな水差し}}」",
+      "after": "「{{term:internal:水差しつくり歌}}·漂亮的水壶」"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_08.json",
+      "entry": 21,
+      "id": null,
+      "before": "「{{term:internal:魔法の原木}}　有了\t木匠刨一刨　唰唰唰唰」",
+      "after": "「魔法原木　有了\t木匠刨一刨　唰唰唰唰」"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_08.json",
+      "entry": 22,
+      "id": null,
+      "before": "「{{term:internal:魔法の木材}}　大功告成～」",
+      "after": "「魔法木材　大功告成～」"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_10.json",
+      "entry": 9,
+      "id": null,
+      "before": "「{{term:internal:道具屋|1}}摆弄木材\t{{term:internal:みごとな持ち柄}}　做好了」",
+      "after": "「{{term:internal:道具屋|1}}摆弄木材\t精美的锤柄　做好了」"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_11.json",
+      "entry": 5,
+      "id": null,
+      "before": "「{{term:internal:武器屋|1}}打造的　锤头\t和{{term:internal:みごとな持ち柄}}　装一起」",
+      "after": "「{{term:internal:武器屋|1}}打造的　锤头\t和精美的锤柄　装一起」"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_11.json",
+      "entry": 6,
+      "id": null,
+      "before": "「{{term:internal:すてきなハンマー}}　完成了！」",
+      "after": "「漂亮的锤子　完成了！」"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_11.json",
+      "entry": 8,
+      "id": null,
+      "before": "「{{term:internal:すてきなハンマー}}\t这样就做好了波」",
+      "after": "「漂亮的锤子\t这样就做好了波」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_01.json",
+      "entry": 6,
+      "id": null,
+      "before": "{{term:internal:ランス}}　拿起那把{{term:internal:すてきなハンマー}}",
+      "after": "{{term:internal:ランス}}　拿起那把漂亮的锤子"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_01.json",
+      "entry": 15,
+      "id": null,
+      "before": "{{term:internal:すてきなハンマー}}里　刻入了复活之铭",
+      "after": "漂亮的锤子里　刻入了复活之铭"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_03.json",
+      "entry": 7,
+      "id": null,
+      "before": "「{{term:internal:魔法の鉱石}}　咚咚铿铿\t眼见着　变了形状～」",
+      "after": "「魔法矿石　咚咚铿铿\t眼见着　变了形状～」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_03.json",
+      "entry": 8,
+      "id": null,
+      "before": "「{{term:internal:すてきな水差し}}　完成了！」",
+      "after": "「漂亮的水壶　完成了！」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_03.json",
+      "entry": 9,
+      "id": null,
+      "before": "{{term:internal:すてきな水差し}}　顺利完成",
+      "after": "漂亮的水壶　顺利完成"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 6,
+      "id": null,
+      "before": "「{{term:internal:魔法の原木}}　有了」",
+      "after": "「魔法原木　有了」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 8,
+      "id": null,
+      "before": "「{{term:internal:魔法の木材}}　大功告成～」",
+      "after": "「魔法木材　大功告成～」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 10,
+      "id": null,
+      "before": "「{{term:internal:みごとな持ち柄}}　做好了」",
+      "after": "「精美的锤柄　做好了」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 13,
+      "id": null,
+      "before": "「和{{term:internal:みごとな持ち柄}}　装一起」",
+      "after": "「和精美的锤柄　装一起」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 14,
+      "id": null,
+      "before": "「{{term:internal:すてきなハンマー}}　完成了！」",
+      "after": "「漂亮的锤子　完成了！」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 20,
+      "id": null,
+      "before": "「{{term:internal:魔法の鉱石}}　咚咚铿铿」",
+      "after": "「魔法矿石　咚咚铿铿」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 22,
+      "id": null,
+      "before": "「{{term:internal:すてきな水差し}}　完成了！」",
+      "after": "「漂亮的水壶　完成了！」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 23,
+      "id": null,
+      "before": "「最后注入的是　{{term:internal:魔法の水|0}}」",
+      "after": "「最后注入的是　魔法之水」"
+    }
+  ],
+  "atlas_changes": []
+}

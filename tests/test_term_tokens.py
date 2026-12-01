@@ -6,8 +6,16 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_glossary_scope,audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_equipment_cleanup(registry):
+def registry_before_traps_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/名称表中普通材料及陷阱退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ for e in report['atlas_changes']:old['atlas'][e['source']]=[e['before']]
+ return old
+
+def registry_before_equipment_cleanup(registry):
+ old=registry_before_traps_cleanup(registry)
  report=json.loads((ROOT/'reports/名称表中普通装备及器具退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -277,11 +285,9 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(staff,registry),'寒冰气息之杖')
   registry['internal']['こおりのいき'][1]='新冰息'
   self.assertEqual(term_tokens.expand(staff,registry),'新冰息之杖')
- def test_magic_water_context_variant_updates_from_glossary(self):
-  registry=term_tokens.load_registry();marker='{{term:internal:魔法の水|1}}'
-  self.assertEqual(term_tokens.expand(marker,registry),'魔法水')
-  registry['internal']['魔法の水'][1]='新魔水'
-  self.assertEqual(term_tokens.expand(marker,registry),'新魔水')
+ def test_generic_magic_water_is_literal(self):
+  registry=term_tokens.load_registry()
+  self.assertNotIn('魔法の水',registry['internal'])
  def test_ability_description_variant_follows_glossary(self):
   registry=term_tokens.load_registry()
   rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
@@ -701,7 +707,7 @@ class TermTokenTests(unittest.TestCase):
   registry['internal']['ドラゴン系']=['新龙系']
   self.assertEqual(term_tokens.expand('{{term:internal:ドラゴン系}}',registry),'新龙系')
  def test_common_materials_removed_with_named_item_intact(self):
-  registry=term_tokens.load_registry();old=registry_before_material_cleanup(registry)
+  current=term_tokens.load_registry();registry=registry_before_traps_cleanup(current);old=registry_before_material_cleanup(current)
   report=json.loads((ROOT/'reports/普通材料与部件名称退出术语管理.json').read_text(encoding='utf-8'))
   removed={e['source'] for e in report['removed_entries']}
   self.assertTrue(removed.isdisjoint(registry['internal']))
@@ -711,6 +717,12 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['atlas']['ゲルダ']=['新歌尔达']
   self.assertEqual(term_tokens.expand('{{term:internal:ゲルダのピアス}}',registry),'新歌尔达的耳环')
+ def test_generic_materials_and_traps_removed_without_output_changes(self):
+  registry=term_tokens.load_registry();old=registry_before_traps_cleanup(registry)
+  report=json.loads((ROOT/'reports/名称表中普通材料及陷阱退出术语管理.json').read_text(encoding='utf-8'))
+  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']+report['atlas_changes']+report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
  def test_generic_equipment_removed_without_output_changes(self):
   registry=term_tokens.load_registry();old=registry_before_equipment_cleanup(registry)
   report=json.loads((ROOT/'reports/名称表中普通装备及器具退出术语管理.json').read_text(encoding='utf-8'))
@@ -746,7 +758,7 @@ class TermTokenTests(unittest.TestCase):
   for e in report['glossary_changes']+report['changes']:
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
  def test_generic_group_descriptions_removed_without_changing_output(self):
-  registry=term_tokens.load_registry();old=registry_before_groups_cleanup(registry)
+  current=term_tokens.load_registry();registry=registry_before_traps_cleanup(current);old=registry_before_groups_cleanup(current)
   report=json.loads((ROOT/'reports/普通群体与剧情描述退出术语管理.json').read_text(encoding='utf-8'))
   self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
   for e in report['glossary_changes']+report['changes']:
@@ -771,7 +783,9 @@ class TermTokenTests(unittest.TestCase):
   changes=json.loads((ROOT/'reports/高级草魔石大型地雷术语依赖.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(changes),3)
   for change in changes:
-   base=change['base'];name=change['source'];previous=registry['internal'][base]
+   base=change['base'];name=change['source']
+   if base not in registry['internal'] or name not in registry['internal']:continue
+   previous=registry['internal'][base]
    registry['internal'][base]=['新基础词']
    self.assertIn('新基础词',term_tokens.expand('{{term:internal:'+name+'}}',registry))
    registry['internal'][base]=previous;previous=registry['internal'][name]

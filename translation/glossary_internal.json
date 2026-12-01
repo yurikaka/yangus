@@ -153,48 +153,6 @@
       "notes": "由不思議の壷构成的世界名称；单独保留完整短语以检查壶中世界的连贯译法，同时保留壶的短词条。中文为项目内部现用译法，不宣称官方。"
     },
     {
-      "source": "すてきなハンマー",
-      "translations": [
-        "漂亮的锤子"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "项目暂定统一译名；匹配日文原词时检查已知异译。",
-      "disallowed_variants": [
-        "好锤子",
-        "漂亮锤子"
-      ]
-    },
-    {
-      "source": "すてきな水差し",
-      "translations": [
-        "漂亮的水壶"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 not-found），无中文；其余 3 份无此条。中间产物，区别于注入魔法之水后才成为的成品“大樹の水差し”。中文为项目内部现用译法，不宣称官方。",
-      "disallowed_variants": [
-        "漂亮水壶"
-      ]
-    },
-    {
-      "source": "みごとな持ち柄",
-      "translations": [
-        "精美的锤柄"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "项目暂定统一译名，依据原词与语境；构建检查已知旧译法。",
-      "disallowed_variants": [
-        "漂亮的握柄",
-        "漂亮的壶柄",
-        "漂亮的锤柄"
-      ]
-    },
-    {
       "source": "ゲルダのピアス",
       "translations": [
         "{{term:atlas:ゲルダ}}的耳环"
@@ -265,47 +223,6 @@
       "disallowed_variants": [
         "大树水壶"
       ]
-    },
-    {
-      "source": "魔法の原木",
-      "translations": [
-        "魔法原木"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "4 份术语文件均无此日文。制壶歌中的材料名，与 魔法の木材 为同一制作流程的前后形态（原木刨制成木材）。中文为项目内部现用译法，不宣称官方。"
-    },
-    {
-      "source": "魔法の木材",
-      "translations": [
-        "魔法木材"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "全部术语及来源状态.tsv 有此日文（item，状态 not-found），无中文；其余 3 份无此条。制壶歌中的材料名（魔法の原木加工后的形态）。中文为项目内部现用译法，不宣称官方。"
-    },
-    {
-      "source": "魔法の水",
-      "translations": [
-        "魔法之水",
-        "魔法水"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "4 份术语文件均无此日文。造壶收尾材料。中文为项目内部现用译法，不宣称官方。 保留当前语境中的两种译法；以后修订时需同时更新两个变体。"
-    },
-    {
-      "source": "魔法の鉱石",
-      "translations": [
-        "魔法矿石"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "4 份术语文件均无此日文（全部术语只有近似条“魔法の木材”，不视为同一条）。制壶歌材料名。类别说明：S04 批原列为“其他”，S06 批列为“道具”，合并取“道具”。中文为项目内部现用译法，不宣称官方。"
     },
     {
       "source": "ドリー",
@@ -1279,18 +1196,6 @@
       "notes": "82:0117、0125 与道具说明均采用“圣宝”；剧情指集齐三件后开启通路。"
     },
     {
-      "source": "魔法の石",
-      "category": "道具",
-      "translations": [
-        "魔法之石"
-      ],
-      "status": "项目统一",
-      "basis": "道具栏、剧情和战斗提示对照",
-      "disallowed_variants": [
-        "魔法石"
-      ]
-    },
-    {
       "source": "マヌーサの杖",
       "category": "道具",
       "translations": [
@@ -1469,16 +1374,6 @@
       "disallowed_variants": [
         "普奇可罗"
       ]
-    },
-    {
-      "source": "装備はずしのワナ",
-      "translations": [
-        "卸除装备陷阱"
-      ],
-      "category": "陷阱",
-      "status": "项目暂定",
-      "basis": "战斗对白4767，8c:3010、8c:3018及陷阱表",
-      "notes": "沿用陷阱表现行名称。伙伴对白说明受诅咒的武器或盾牌也能被卸下。"
     },
     {
       "source": "みかわしきゃく",
@@ -2870,16 +2765,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "毒草",
-      "translations": [
-        "毒草"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "はらぺこ草",
       "translations": [
         "饥饿草"
@@ -3043,16 +2928,6 @@
       "source": "ルーラ草",
       "translations": [
         "{{term:internal:ルーラ}}草"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "ようがん石",
-      "translations": [
-        "熔岩石"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -6996,236 +6871,6 @@
         "恐怖的大水道"
       ],
       "category": "迷宫",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "回転盤",
-      "translations": [
-        "旋转盘"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "木の矢のワナ",
-      "translations": [
-        "木箭陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "鉄の矢のワナ",
-      "translations": [
-        "铁箭陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "毒の矢のワナ",
-      "translations": [
-        "毒箭陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "封印のワナ",
-      "translations": [
-        "封印陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "落とし穴のワナ",
-      "translations": [
-        "落穴陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "ビックリのワナ",
-      "translations": [
-        "惊吓陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "サビのワナ",
-      "translations": [
-        "生锈陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "泥のワナ",
-      "translations": [
-        "泥沼陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "ワープのワナ",
-      "translations": [
-        "传送陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "鉄球のワナ",
-      "translations": [
-        "铁球陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "落石のワナ",
-      "translations": [
-        "落石陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "召喚のワナ",
-      "translations": [
-        "召唤陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "ゼロ化のワナ",
-      "translations": [
-        "归零陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "睡眠のワナ",
-      "translations": [
-        "睡眠陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "バクスイのワナ",
-      "translations": [
-        "熟睡陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "地雷",
-      "translations": [
-        "地雷"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "どしゃぶりのワナ",
-      "translations": [
-        "暴雨陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "モンスター化のワナ",
-      "translations": [
-        "怪物化陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "呪いのワナ",
-      "translations": [
-        "诅咒陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "鈍足のワナ",
-      "translations": [
-        "减速陷阱"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "大型地雷",
-      "translations": [
-        "大型{{term:internal:地雷}}"
-      ],
-      "category": "陷阱",
-      "status": "游戏名称表现用译名，待语义和来源审查",
-      "basis": "translation/part21_full_draft.json 游戏名称表",
-      "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
-    },
-    {
-      "source": "トラバサミ",
-      "translations": [
-        "捕兽夹"
-      ],
-      "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
       "basis": "translation/part21_full_draft.json 游戏名称表",
       "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"

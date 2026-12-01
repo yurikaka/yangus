@@ -223,9 +223,14 @@ PLAIN_OBJECTS=json.loads((ROOT/'reports/名称表中普通食品及器具退出�
 PLAIN_OBJECTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_OBJECTS}
 PLAIN_EQUIPMENT=json.loads((ROOT/'reports/名称表中普通装备及器具退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_EQUIPMENT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_EQUIPMENT}
+PLAIN_TRAPS=json.loads((ROOT/'reports/名称表中普通材料及陷阱退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_TRAPS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_TRAPS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_TRAPS_BEFORE:
+  before,after=PLAIN_TRAPS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_EQUIPMENT_BEFORE:
   before,after=PLAIN_EQUIPMENT_BEFORE[key]
   if value==after:value=before
