@@ -1,0 +1,1240 @@
+{
+  "reason": "这些条目是说明、买卖、存取钱、寄存伙伴等普通菜单动作，不是本作或DQ系列专有名称；引用展开回原译文，保留游戏特有的战术和其他专名。",
+  "removed": [
+    "うりにきた",
+    "うれすじをきく",
+    "おかねをあずける",
+    "おかねをひきだす",
+    "かいにきた",
+    "せつめい",
+    "ためる",
+    "なかまをあずける",
+    "なかまをつれだす",
+    "めいをほる"
+  ],
+  "counts": {
+    "せつめい": 64,
+    "なかまをあずける": 3,
+    "なかまをつれだす": 3,
+    "ためる": 5,
+    "かいにきた": 5,
+    "うりにきた": 26,
+    "うれすじをきく": 22,
+    "おかねをあずける": 22,
+    "おかねをひきだす": 22,
+    "めいをほる": 1
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 5,
+      "id": "f2:0005",
+      "before": "{{term:internal:せつめい}}",
+      "after": "说明"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 42,
+      "id": "f2:0042",
+      "before": "{{term:internal:なかまをあずける|0}}",
+      "after": "寄存伙伴"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 43,
+      "id": "f2:0043",
+      "before": "{{term:internal:なかまをつれだす}}",
+      "after": "带出伙伴"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 47,
+      "id": "f2:0047",
+      "before": "{{term:internal:せつめい}}",
+      "after": "说明"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 78,
+      "id": "f2:0079",
+      "before": "{{term:internal:ためる}}",
+      "after": "蓄力"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 92,
+      "id": "f2:0094",
+      "before": "{{term:internal:かいにきた|0}}",
+      "after": "购买"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 93,
+      "id": "f2:0095",
+      "before": "{{term:internal:うりにきた|0}}",
+      "after": "出售"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 97,
+      "id": "f2:0099",
+      "before": "{{term:internal:うれすじをきく|0}}",
+      "after": "询问热销品"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 98,
+      "id": "f2:0100",
+      "before": "{{term:internal:おかねをあずける}}",
+      "after": "存钱"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 99,
+      "id": "f2:0101",
+      "before": "{{term:internal:おかねをひきだす}}",
+      "after": "取钱"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 122,
+      "id": "f2:0131",
+      "before": "{{term:internal:めいをほる}}",
+      "after": "刻铭文"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3623,
+      "id": "eb:0008",
+      "before": "选择主菜单的「{{term:internal:ためる}}」，",
+      "after": "选择主菜单的「蓄力」，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1042,
+      "id": "81:0487",
+      "before": "主菜单的『{{term:internal:ためる}}』",
+      "after": "主菜单的『蓄力』"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2608,
+      "id": "82:0434",
+      "before": "『{{term:internal:ためる}}』，",
+      "after": "『蓄力』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2624,
+      "id": "82:0440",
+      "before": "主菜单的『{{term:internal:ためる}}』",
+      "after": "主菜单的『蓄力』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 336,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 337,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 338,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 339,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 446,
+      "id": "7c:0039",
+      "before": "而且该道具的「{{term:internal:せつめい}}」窗口里也会",
+      "after": "而且该道具的「说明」窗口里也会"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 595,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 727,
+      "id": "83:0063",
+      "before": "选「{{term:internal:せつめい}}」就行。",
+      "after": "选「说明」就行。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 794,
+      "id": "83:0103",
+      "before": "　　就选「{{term:internal:せつめい}}」波。",
+      "after": "　　就选「说明」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 862,
+      "id": "83:0133",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2072,
+      "id": "83:0628",
+      "before": "　　先看看『{{term:internal:せつめい}}』就好波。",
+      "after": "　　先看看『说明』就好波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 432,
+      "id": "7b:0003",
+      "before": "「{{term:internal:なかまをあずける|1}}」",
+      "after": "「寄放伙伴」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 433,
+      "id": "7b:0004",
+      "before": "「{{term:internal:なかまをつれだす}}」",
+      "after": "「带出伙伴」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 439,
+      "id": "7b:0010",
+      "before": "「{{term:internal:なかまをあずける|1}}」",
+      "after": "「寄放伙伴」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 440,
+      "id": "7b:0011",
+      "before": "「{{term:internal:なかまをつれだす}}」",
+      "after": "「带出伙伴」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 508,
+      "id": "83:0004",
+      "before": "　　就选「{{term:internal:せつめい}}」波。",
+      "after": "　　就选「说明」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 717,
+      "id": "83:0001",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 338,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 470,
+      "id": "83:0063",
+      "before": "选「{{term:internal:せつめい}}」就行。",
+      "after": "选「说明」就行。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 535,
+      "id": "83:0103",
+      "before": "　　就选「{{term:internal:せつめい}}」波。",
+      "after": "　　就选「说明」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 603,
+      "id": "83:0133",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 805,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 806,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 807,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 808,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 915,
+      "id": "7c:0039",
+      "before": "而且该道具的「{{term:internal:せつめい}}」窗口里也会",
+      "after": "而且该道具的「说明」窗口里也会"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 424,
+      "id": "7b:0002",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 511,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」波。",
+      "after": "　　就选「说明」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 827,
+      "id": "7b:0001",
+      "before": "「{{term:internal:かいにきた|1}}」",
+      "after": "「来买东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 453,
+      "id": "7b:0002",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 457,
+      "id": "7b:0008",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 510,
+      "id": "83:0003",
+      "before": "　　选「{{term:internal:せつめい}}」就好波。",
+      "after": "　　选「说明」就好波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 573,
+      "id": "83:0033",
+      "before": "　　请选「{{term:internal:せつめい}}」波。",
+      "after": "　　请选「说明」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 1159,
+      "id": "7b:0001",
+      "before": "「{{term:internal:かいにきた|1}}」",
+      "after": "「来买东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 1161,
+      "id": "7b:0007",
+      "before": "「{{term:internal:かいにきた|1}}」",
+      "after": "「来买东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 529,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」波。",
+      "after": "　　就选「说明」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 338,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 470,
+      "id": "83:0063",
+      "before": "选「{{term:internal:せつめい}}」就行。",
+      "after": "选「说明」就行。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 535,
+      "id": "83:0103",
+      "before": "　　就选「{{term:internal:せつめい}}」波。",
+      "after": "　　就选「说明」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 603,
+      "id": "83:0133",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 825,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 826,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 827,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 828,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 935,
+      "id": "7c:0039",
+      "before": "而且该道具的「{{term:internal:せつめい}}」窗口里也会",
+      "after": "而且该道具的「说明」窗口里也会"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 511,
+      "id": "83:0003",
+      "before": "　　就选择「{{term:internal:せつめい}}」吧。",
+      "after": "　　就选择「说明」吧。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 424,
+      "id": "7b:0002",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 516,
+      "id": "83:0003",
+      "before": "　　想听的时候就选「{{term:internal:せつめい}}」波。",
+      "after": "　　想听的时候就选「说明」波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 1127,
+      "id": "7b:0001",
+      "before": "「{{term:internal:かいにきた|1}}」",
+      "after": "「来买东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 641,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 555,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 556,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 557,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 558,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 588,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 555,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 556,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 557,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 558,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 588,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 554,
+      "id": "7b:0003",
+      "before": "「{{term:internal:おかねをあずける}}」",
+      "after": "「存钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 555,
+      "id": "7b:0004",
+      "before": "「{{term:internal:おかねをひきだす}}」",
+      "after": "「取钱」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 556,
+      "id": "7b:0005",
+      "before": "「{{term:internal:うりにきた|1}}」",
+      "after": "「来卖东西」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 557,
+      "id": "7b:0006",
+      "before": "「{{term:internal:うれすじをきく|1}}」",
+      "after": "「问畅销品」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 587,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 336,
+      "id": "83:0003",
+      "before": "　　就选「{{term:internal:せつめい}}」。",
+      "after": "　　就选「说明」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 558,
+      "id": "83:0061",
+      "before": "　　就选「{{term:internal:せつめい}}」！",
+      "after": "　　就选「说明」！"
+    }
+  ]
+}

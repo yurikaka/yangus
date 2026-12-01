@@ -1,7 +1,7 @@
 {
   "method": "对自动生成的复合词候选，逐条对照原日文及词条身份；仅文字包含不能证明术语依赖。",
-  "glossary_sha256": "9530480ecada451a28dc1ef93a3da05d1221b508a84de623a6df4ebdcd42f87b",
-  "scope": "排除已有递归引用的候选；本轮24项均暂不建立依赖，后续若有官方命名或语境证据可重新判断。",
+  "glossary_sha256": "a7cca586a32eec54b74f160728a6a24c2953193ab4b35f36f1f8d962d632ca9b",
+  "scope": "当前23项未绑定组合候选逐条记录；普通动作退出词库后失效的历史候选另行保留。",
   "entries": [
     {
       "source": "メラリザード",
@@ -18,14 +18,6 @@
       "proposed": "{{term:atlas:マンドラ}}",
       "decision": "暂不建立递归依赖",
       "reason": "与图鉴マンドラ是不同日文怪物名；中文同形不足以证明它们是同一实体，词库已有独立维护说明。"
-    },
-    {
-      "source": "ちからをためる",
-      "variant": 0,
-      "current": "蓄力",
-      "proposed": "{{term:internal:ためる}}",
-      "decision": "暂不建立递归依赖",
-      "reason": "两者是独立能力名称，当前恰好同译蓄力；不能由同形推断必然联动。"
     },
     {
       "source": "マヒャド",
@@ -194,6 +186,20 @@
       "proposed": "{{term:atlas:ドラゴン}}",
       "decision": "暂不建立递归依赖",
       "reason": "类别称谓与同名具体怪物处于不同语义层级，可以分别有官方译名；不能仅凭当前中文同形建立必然依赖。"
+    }
+  ],
+  "removed_candidates": [
+    {
+      "source": "ちからをためる",
+      "reason": "普通动作「ためる」已移出术语库，该自动子串候选不再存在。",
+      "prior_decision": {
+        "source": "ちからをためる",
+        "variant": 0,
+        "current": "蓄力",
+        "proposed": "{{term:internal:ためる}}",
+        "decision": "暂不建立递归依赖",
+        "reason": "两者是独立能力名称，当前恰好同译蓄力；不能由同形推断必然联动。"
+      }
     }
   ]
 }

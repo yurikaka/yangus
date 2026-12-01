@@ -294,12 +294,14 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual([term_tokens.expand(t,registry) for t in markers],['出售储藏室物品','从储藏室出售'])
   registry['internal']['そうこからうる'][0]='卖出'
   self.assertEqual(term_tokens.expand(markers[0],registry),'卖出')
- def test_shop_command_variants_are_independently_editable(self):
+ def test_common_menu_commands_are_literal(self):
   registry=term_tokens.load_registry()
-  markers=['{{term:internal:うりにきた|0}}','{{term:internal:うりにきた|1}}']
-  self.assertEqual([term_tokens.expand(t,registry) for t in markers],['出售','来卖东西'])
-  registry['internal']['うりにきた']=['售出','我要卖东西']
-  self.assertEqual([term_tokens.expand(t,registry) for t in markers],['售出','我要卖东西'])
+  report=json.loads((ROOT/'reports/普通菜单动作退出术语管理.json').read_text(encoding='utf-8'))
+  self.assertTrue(all(key not in registry['internal'] for key in report['removed']))
+  for change in report['changes']:
+   row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
+   for marker in term_tokens.MARKER.finditer(row['translation']):
+    self.assertFalse(marker.group(1)=='internal' and marker.group(2) in report['removed'])
  def test_partner_tactic_menu_and_dialogue_follow_glossary(self):
   registry=term_tokens.load_registry();registry['internal']['そこでまってて']=['待在原处']
   for name in ('menu_settings_draft.json','battle_messages_draft.json'):
@@ -307,13 +309,6 @@ class TermTokenTests(unittest.TestCase):
    hits=[e['translation'] for e in rows if '{{term:internal:そこでまってて}}' in e.get('translation','')]
    self.assertTrue(hits)
    self.assertTrue(all('待在原处' in term_tokens.expand(t,registry) for t in hits))
- def test_explanation_menu_and_help_follow_same_term(self):
-  registry=term_tokens.load_registry();registry['internal']['せつめい']=['介绍']
-  for path in (ROOT/'translation/menu_settings_draft.json',ROOT/'translation/shared_scenes/slot-4742.json'):
-   rows=json.loads(path.read_text(encoding='utf-8'))
-   hits=[e['translation'] for e in rows if '{{term:internal:せつめい}}' in e.get('translation','')]
-   self.assertTrue(hits)
-   self.assertTrue(all('介绍' in term_tokens.expand(t,registry) for t in hits))
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

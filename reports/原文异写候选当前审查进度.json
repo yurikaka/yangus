@@ -2,13 +2,13 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "36dd0485c12a627f7ed8cc35322f2b513cee8c8aa9181a1520c9f02c46dd7568",
+    "reports/原文含名称但译文异写候选.json": "6e94af3af408cfe4d27a780c7f7027f57d3f2f8b91172844ad99a7582987eb91",
     "reports/原文异写候选重复语境逐项判断.json": "fdef9a4c536bf1d255609894d126aaf7b95f09c5fc57aec97939139103bffe3d",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
     "reports/原文异写候选称谓子串逐项判断.json": "07c8570a7f73a2b848bcb96fd0cfba95ec18e0113c63b276ddd1003dcbf04911"
   },
   "count": {
-    "不绑定到所匹配词条": 526,
+    "不绑定到所匹配词条": 482,
     "不绑定": 36,
     "已独立绑定": 7,
     "待语境证据": 1
@@ -79,20 +79,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/opening_events_draft.json",
-      "id": "83:0293",
-      "entries": [
-        466,
-        467,
-        468
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -1374,21 +1360,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "82:0084",
-      "entries": [
-        1775,
-        1776,
-        1777,
-        1778
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。 斗志标记仅显式指定原有变体，展开译文未改变。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "82:0424",
       "entries": [
         2577,
@@ -2453,20 +2424,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1944",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:0250",
       "entries": [
         1114,
@@ -2522,19 +2479,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:0980",
-      "entries": [
-        3016,
-        3017
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -2860,20 +2804,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4743.json",
-      "id": "83:0226",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4744.json",
       "id": "83:0327",
       "entries": [
@@ -2913,62 +2843,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0527",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0000",
-      "entries": [
-        499,
-        500,
-        501
-      ],
-      "domain": "internal",
-      "source_term": "せつめい",
-      "decision": "不绑定到所匹配词条",
-      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0161",
-      "entries": [
-        882,
-        883,
-        884
-      ],
-      "domain": "internal",
-      "source_term": "せつめい",
-      "decision": "不绑定到所匹配词条",
-      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0200",
-      "entries": [
-        987,
-        988,
-        989
-      ],
-      "domain": "internal",
-      "source_term": "せつめい",
-      "decision": "不绑定到所匹配词条",
-      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4745.json",
       "id": "83:0248",
       "entries": [
@@ -3005,20 +2879,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4745.json",
-      "id": "83:0448",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -3094,20 +2954,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0675",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -3234,20 +3080,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4747.json",
-      "id": "83:0427",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4747.json",
       "id": "83:0106",
       "entries": [
         586,
@@ -3296,20 +3128,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4750.json",
-      "id": "83:0536",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -3363,46 +3181,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0497",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0000",
-      "entries": [
-        523,
-        524
-      ],
-      "domain": "internal",
-      "source_term": "せつめい",
-      "decision": "不绑定到所匹配词条",
-      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0001",
-      "entries": [
-        525,
-        526
-      ],
-      "domain": "internal",
-      "source_term": "せつめい",
-      "decision": "不绑定到所匹配词条",
-      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。",
       "basis": "语境逐项判断"
     },
     {
@@ -3520,20 +3298,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0341",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4752.json",
       "id": "83:0004",
       "entries": [
         333,
@@ -3619,20 +3383,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0721",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
       "id": "83:0195",
       "entries": [
         652,
@@ -3714,20 +3464,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4754.json",
-      "id": "83:0347",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4755.json",
       "id": "83:0025",
       "entries": [
@@ -3767,20 +3503,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4755.json",
-      "id": "83:0225",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4757.json",
       "id": "83:0126",
       "entries": [
@@ -3817,20 +3539,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4757.json",
-      "id": "83:0326",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -3919,20 +3627,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4758.json",
-      "id": "83:0529",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4758.json",
       "id": "83:0153",
       "entries": [
         498,
@@ -3944,19 +3638,6 @@
       "source_term": "しゃくねつ",
       "decision": "不绑定到所匹配词条",
       "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4758.json",
-      "id": "83:0027",
-      "entries": [
-        575,
-        576
-      ],
-      "domain": "internal",
-      "source_term": "せつめい",
-      "decision": "不绑定到所匹配词条",
-      "reason": "此处是讲解或介绍的普通动词，中文译作讲讲或介绍，并非引用「说明」菜单名称。",
       "basis": "语境逐项判断"
     },
     {
@@ -4062,20 +3743,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4766.json",
-      "id": "83:0229",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4768.json",
       "id": "83:0929",
       "entries": [
@@ -4112,20 +3779,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:1129",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -4354,20 +4007,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0904",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -4555,20 +4194,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0908",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -4725,20 +4350,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0909",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -4963,20 +4574,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0920",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
       "id": "83:0069",
       "entries": [
         606,
@@ -5172,20 +4769,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0904",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -5342,20 +4925,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0898",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -5548,20 +5117,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0906",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -5718,20 +5273,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0907",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -5896,20 +5437,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0915",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -6066,20 +5593,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0907",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -6272,20 +5785,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0923",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0069",
       "entries": [
         606,
@@ -6456,20 +5955,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:1018",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -6676,20 +6161,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0909",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -6846,20 +6317,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0905",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -7024,20 +6481,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0911",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -7194,20 +6637,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0897",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
@@ -7372,20 +6801,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0896",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -7546,20 +6961,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0889",
-      "entries": [
-        316,
-        317,
-        318
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
       "id": "83:0069",
       "entries": [
         576,
@@ -7716,20 +7117,6 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/prison_dialogue_draft.json",
-      "id": "83:0301",
-      "entries": [
-        391,
-        392,
-        393
-      ],
-      "domain": "internal",
-      "source_term": "ためる",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
       "basis": "语境逐项判断"
     },
     {
