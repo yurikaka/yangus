@@ -238,6 +238,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual([term_tokens.expand(t,registry) for t in markers],['出售','来卖东西'])
   registry['internal']['うりにきた']=['售出','我要卖东西']
   self.assertEqual([term_tokens.expand(t,registry) for t in markers],['售出','我要卖东西'])
+ def test_partner_tactic_menu_and_dialogue_follow_glossary(self):
+  registry=term_tokens.load_registry();registry['internal']['そこでまってて']=['待在原处']
+  for name in ('menu_settings_draft.json','battle_messages_draft.json'):
+   rows=json.loads((ROOT/'translation'/name).read_text(encoding='utf-8'))
+   hits=[e['translation'] for e in rows if '{{term:internal:そこでまってて}}' in e.get('translation','')]
+   self.assertTrue(hits)
+   self.assertTrue(all('待在原处' in term_tokens.expand(t,registry) for t in hits))
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

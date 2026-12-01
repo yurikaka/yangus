@@ -1,0 +1,105 @@
+{
+  "reason": "伙伴战术菜单给出七个完整固定名称；原地等候在伙伴教学中也以同一指令名引用。逐项按对应日文绑定，保留现有译文与控制符。",
+  "counts": {
+    "ガンガンいこうぜ": 1,
+    "バッチリがんばれ": 1,
+    "いのちをだいじに": 1,
+    "とにかくにげて": 1,
+    "いっしょにいてね": 1,
+    "のうりょくつかうな": 1,
+    "そこでまってて": 7
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 52,
+      "id": "f2:0052",
+      "before": "全力进攻",
+      "after": "{{term:internal:ガンガンいこうぜ}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 53,
+      "id": "f2:0053",
+      "before": "均衡作战",
+      "after": "{{term:internal:バッチリがんばれ}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 54,
+      "id": "f2:0054",
+      "before": "珍惜性命",
+      "after": "{{term:internal:いのちをだいじに}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 55,
+      "id": "f2:0055",
+      "before": "优先逃跑",
+      "after": "{{term:internal:とにかくにげて}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 56,
+      "id": "f2:0056",
+      "before": "跟着我",
+      "after": "{{term:internal:いっしょにいてね}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 57,
+      "id": "f2:0057",
+      "before": "禁用能力",
+      "after": "{{term:internal:のうりょくつかうな}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 58,
+      "id": "f2:0058",
+      "before": "原地等候",
+      "after": "{{term:internal:そこでまってて}}"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9908,
+      "id": "8c:2146",
+      "before": "「先让伙伴『原地等候』，",
+      "after": "「先让伙伴『{{term:internal:そこでまってて}}』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9930,
+      "id": "8c:2154",
+      "before": "「先让伙伴『原地等候』，",
+      "after": "「先让伙伴『{{term:internal:そこでまってて}}』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10407,
+      "id": "8c:2338",
+      "before": "「先让伙伴『原地等候』，",
+      "after": "「先让伙伴『{{term:internal:そこでまってて}}』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10441,
+      "id": "8c:2350",
+      "before": "「先让伙伴『原地等候』，",
+      "after": "「先让伙伴『{{term:internal:そこでまってて}}』，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2583,
+      "id": "83:0826",
+      "before": "「原地等候」",
+      "after": "「{{term:internal:そこでまってて}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2610,
+      "id": "83:0834",
+      "before": "「原地等候」",
+      "after": "「{{term:internal:そこでまってて}}」"
+    }
+  ]
+}
