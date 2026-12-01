@@ -421,7 +421,7 @@
     {
       "source": "スーパーモリー合体",
       "translations": [
-        "超级{{term:atlas:モリー}}{{term:internal:合体}}"
+        "超级{{term:atlas:モリー}}合体"
       ],
       "category": "其他",
       "status": "项目暂定",
@@ -509,19 +509,6 @@
       "disallowed_variants": [
         "制壶歌",
         "运水工之歌"
-      ]
-    },
-    {
-      "source": "盗めないモノ",
-      "translations": [
-        "不可盗之物"
-      ],
-      "category": "其他",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "4 份术语文件均无此日文。剧情关键概念。另见 mov01_09:17 以动词短语 盗めなかったモノ（译“唯一没能盗走的东西”）表述同一概念，日文不同，不构成同名异译，译法是否统一需裁定。中文为项目内部现用译法，不宣称官方。",
-      "disallowed_variants": [
-        "偷不到的东西"
       ]
     },
     {
@@ -989,32 +976,6 @@
       "notes": "与普通莫利之壶区分；外部术语表未收录该全称。"
     },
     {
-      "source": "牧舎めいぼ",
-      "translations": [
-        "{{term:internal:牧舎}}名册"
-      ],
-      "category": "系统",
-      "status": "项目暂定",
-      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
-      "notes": "游戏系统标签，实际显示应进一步核对。"
-    },
-    {
-      "source": "仲間モンスター",
-      "translations": [
-        "伙伴怪物"
-      ],
-      "category": "系统",
-      "status": "项目审查定稿",
-      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
-      "notes": "伙伴系统中与「仲間の魔物」指同一类伙伴，按原文用词区分。另见「仲間のモンスター」。",
-      "disallowed_variants": [
-        "伙伴魔物",
-        "同伴魔物",
-        "魔物伙伴",
-        "伙伴的魔物"
-      ]
-    },
-    {
       "source": "ほし草",
       "translations": [
         "干草"
@@ -1053,19 +1014,6 @@
       "status": "项目暂定",
       "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
       "notes": "报告列为外部有日文无中文；与帕德奇亚之根是不同词条，须核实剧情。"
-    },
-    {
-      "source": "配合",
-      "translations": [
-        "配合",
-        "配上",
-        "配出",
-        "配"
-      ],
-      "category": "系统",
-      "status": "项目暂定",
-      "basis": "主文本4745审查；对照外部词表",
-      "notes": "怪物系统术语，结合界面与上下文；并非普通动词一律固定译法。 怪物配方语境使用配上、配出或配，作为同一系统术语的语境变体，改名时需检查各变体。"
     },
     {
       "source": "ギガントビートル",
@@ -1410,49 +1358,12 @@
     {
       "source": "配合所",
       "translations": [
-        "{{term:internal:配合|0}}所"
+        "配合所"
       ],
       "category": "设施",
       "status": "项目暂定",
       "basis": "项目关键术语.tsv；共享文本 83:1342",
       "notes": "旧项目词表与牧舍·配合所复合地名均一致；项目用语，非官方来源。"
-    },
-    {
-      "source": "仲間の魔物",
-      "translations": [
-        "伙伴魔物"
-      ],
-      "category": "系统",
-      "status": "项目审查定稿",
-      "basis": "translation/part21_full_draft.json 系统说明；battle_messages_draft.json",
-      "notes": "伙伴系统中与「仲間モンスター」指同一类伙伴，按原文用词区分。普通叙事中的所属关系可按句意展开。",
-      "disallowed_variants": [
-        "伙伴怪物",
-        "同伴魔物",
-        "魔物伙伴",
-        "伙伴的魔物"
-      ]
-    },
-    {
-      "source": "乗る",
-      "category": "合体系统",
-      "basis": "menu_settings_draft.json；part21_full_draft.json",
-      "translations": [
-        "骑乘",
-        "骑"
-      ],
-      "status": "项目审查定稿",
-      "notes": "杨格斯骑在魔物身上。菜单 f3:0161 与合体状态 ea:0024 已一致。 合体方式说明中的动词用法使用“骑”语境变体。"
-    },
-    {
-      "source": "乗せる",
-      "category": "合体系统",
-      "basis": "menu_settings_draft.json；part21_full_draft.json",
-      "translations": [
-        "头顶"
-      ],
-      "status": "项目审查定稿",
-      "notes": "魔物坐在杨格斯头上，玩法说明 eb:0023 明确方向。槽 4787 的合体状态 ea:0023、槽 4788 的菜单 f3:0163 和图鉴分类 e6:0020 均使用“头顶”。"
     },
     {
       "source": "キングマーマン",
@@ -1483,22 +1394,6 @@
       ],
       "status": "项目审查定稿",
       "notes": "装备刻字、出售提示和雕刻服务说明统一用“铭文”。完整机制专名“復活の銘”固定为“复活之铭”。根据共享文本 7b:0039、7b:0040、7c:0040 和 4746 雕刻对话作项目编辑判断。"
-    },
-    {
-      "source": "仲間のモンスター",
-      "translations": [
-        "伙伴怪物"
-      ],
-      "category": "系统",
-      "status": "项目审查定稿",
-      "basis": "battle_messages_draft.json 82:0484；slot-4745.json 83:0121",
-      "notes": "与「仲間モンスター」同译伙伴怪物。",
-      "disallowed_variants": [
-        "伙伴魔物",
-        "同伴魔物",
-        "魔物伙伴",
-        "伙伴的魔物"
-      ]
     },
     {
       "source": "ハウス",
@@ -1873,7 +1768,7 @@
     {
       "source": "クリスタルの階段",
       "translations": [
-        "{{term:internal:クリスタル|1}}楼梯"
+        "水晶楼梯"
       ],
       "category": "迷宫",
       "status": "项目暂定",
@@ -1906,7 +1801,7 @@
     {
       "source": "装備はずしのワナ",
       "translations": [
-        "卸除装备{{term:internal:ワナ}}"
+        "卸除装备陷阱"
       ],
       "category": "陷阱",
       "status": "项目暂定",
@@ -2351,20 +2246,6 @@
       ]
     },
     {
-      "source": "飛び道具",
-      "translations": [
-        "飞行道具",
-        "远程武器"
-      ],
-      "category": "道具类别",
-      "status": "项目暂定",
-      "basis": "游戏心得 eb:0027 包括回旋镖、石头及射出的箭",
-      "notes": "标准类别名为飞行道具；怪物对自身的口语描述可用远程武器。避免“投掷道具”排除射箭。",
-      "disallowed_variants": [
-        "投掷道具"
-      ]
-    },
-    {
       "source": "こげパン",
       "translations": [
         "焦香{{term:internal:パン}}"
@@ -2695,16 +2576,6 @@
         "{{term:internal:牧舎}}"
       ],
       "category": "地名",
-      "status": "原文表记变体",
-      "basis": "当前结构化文本中的日文与既有术语逐项对应",
-      "notes": "指向原术语，译名随主条目更新。"
-    },
-    {
-      "source": "ぼくしゃめいぼ",
-      "translations": [
-        "{{term:internal:ぼくしゃ}}名册"
-      ],
-      "category": "系统",
       "status": "原文表记变体",
       "basis": "当前结构化文本中的日文与既有术语逐项对应",
       "notes": "指向原术语，译名随主条目更新。"
@@ -4372,7 +4243,7 @@
     {
       "source": "合体の指輪",
       "translations": [
-        "{{term:internal:合体}}之戒"
+        "合体之戒"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -6416,7 +6287,7 @@
     {
       "source": "ワナこわし",
       "translations": [
-        "破坏{{term:internal:ワナ}}"
+        "破坏陷阱"
       ],
       "category": "能力或咒文",
       "status": "游戏能力名称表现用译名，待语义和来源审查",
@@ -7602,7 +7473,7 @@
     {
       "source": "ワナの印",
       "translations": [
-        "{{term:internal:ワナ}}之印"
+        "陷阱之印"
       ],
       "category": "印记",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7883,7 +7754,7 @@
     {
       "source": "木の矢のワナ",
       "translations": [
-        "{{term:internal:木の矢}}{{term:internal:ワナ}}"
+        "{{term:internal:木の矢}}陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7893,7 +7764,7 @@
     {
       "source": "鉄の矢のワナ",
       "translations": [
-        "{{term:internal:鉄の矢}}{{term:internal:ワナ}}"
+        "{{term:internal:鉄の矢}}陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7903,7 +7774,7 @@
     {
       "source": "毒の矢のワナ",
       "translations": [
-        "{{term:internal:毒の矢}}{{term:internal:ワナ}}"
+        "{{term:internal:毒の矢}}陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7913,7 +7784,7 @@
     {
       "source": "封印のワナ",
       "translations": [
-        "封印{{term:internal:ワナ}}"
+        "封印陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7923,7 +7794,7 @@
     {
       "source": "落とし穴のワナ",
       "translations": [
-        "落穴{{term:internal:ワナ}}"
+        "落穴陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7933,7 +7804,7 @@
     {
       "source": "ビックリのワナ",
       "translations": [
-        "惊吓{{term:internal:ワナ}}"
+        "惊吓陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7943,7 +7814,7 @@
     {
       "source": "サビのワナ",
       "translations": [
-        "生锈{{term:internal:ワナ}}"
+        "生锈陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7953,7 +7824,7 @@
     {
       "source": "泥のワナ",
       "translations": [
-        "泥沼{{term:internal:ワナ}}"
+        "泥沼陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7963,7 +7834,7 @@
     {
       "source": "ワープのワナ",
       "translations": [
-        "传送{{term:internal:ワナ}}"
+        "传送陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7973,7 +7844,7 @@
     {
       "source": "鉄球のワナ",
       "translations": [
-        "铁球{{term:internal:ワナ}}"
+        "铁球陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7983,7 +7854,7 @@
     {
       "source": "落石のワナ",
       "translations": [
-        "落石{{term:internal:ワナ}}"
+        "落石陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7993,7 +7864,7 @@
     {
       "source": "召喚のワナ",
       "translations": [
-        "召唤{{term:internal:ワナ}}"
+        "召唤陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8003,7 +7874,7 @@
     {
       "source": "ゼロ化のワナ",
       "translations": [
-        "归零{{term:internal:ワナ}}"
+        "归零陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8013,7 +7884,7 @@
     {
       "source": "睡眠のワナ",
       "translations": [
-        "睡眠{{term:internal:ワナ}}"
+        "睡眠陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8023,7 +7894,7 @@
     {
       "source": "バクスイのワナ",
       "translations": [
-        "熟睡{{term:internal:ワナ}}"
+        "熟睡陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8043,7 +7914,7 @@
     {
       "source": "どしゃぶりのワナ",
       "translations": [
-        "暴雨{{term:internal:ワナ}}"
+        "暴雨陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8053,7 +7924,7 @@
     {
       "source": "モンスター化のワナ",
       "translations": [
-        "怪物化{{term:internal:ワナ}}"
+        "怪物化陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8063,7 +7934,7 @@
     {
       "source": "呪いのワナ",
       "translations": [
-        "诅咒{{term:internal:ワナ}}"
+        "诅咒陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8073,7 +7944,7 @@
     {
       "source": "鈍足のワナ",
       "translations": [
-        "减速{{term:internal:ワナ}}"
+        "减速陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -13119,7 +12990,7 @@
     {
       "source": "おくりもの配合",
       "translations": [
-        "赠礼{{term:internal:配合|0}}"
+        "赠礼配合"
       ],
       "category": "系统名称",
       "status": "游戏现用译名，待语义审查",
@@ -13330,36 +13201,6 @@
       "notes": "原版场景标签中明确的活动名称。"
     },
     {
-      "source": "合体",
-      "translations": [
-        "合体"
-      ],
-      "category": "合体系统",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得或场景名称表及对应正文",
-      "notes": "游戏中的伙伴合体机制，区别于道具合成和配合。"
-    },
-    {
-      "source": "がったい",
-      "translations": [
-        "{{term:internal:合体}}"
-      ],
-      "category": "合体系统",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得或场景名称表及对应正文",
-      "notes": "合体的假名写法；仅在游戏机制语境绑定。"
-    },
-    {
-      "source": "融合",
-      "translations": [
-        "融合"
-      ],
-      "category": "合体系统",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得或场景名称表及对应正文",
-      "notes": "四种伙伴合体方式之一，独立于普通叙述中其他融合。"
-    },
-    {
       "source": "地下牢",
       "translations": [
         "地下牢",
@@ -13421,50 +13262,9 @@
       "notes": "原版场景标签的完整名称；与トルネコの店保留独立词条。"
     },
     {
-      "source": "クリスタル",
-      "translations": [
-        "水晶",
-        "水晶"
-      ],
-      "category": "迷宫机制",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得标题与对应说明",
-      "notes": "第一变体为迷宫反射体；第二变体为隐藏楼梯材质，现译相同但独立管理。"
-    },
-    {
-      "source": "ワナ",
-      "translations": [
-        "陷阱"
-      ],
-      "category": "迷宫机制",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得标题与对应说明",
-      "notes": "迷宫陷阱通称；具体陷阱保留完整独立条目。"
-    },
-    {
-      "source": "水路",
-      "translations": [
-        "水路"
-      ],
-      "category": "迷宫机制",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得标题与对应说明",
-      "notes": "迷宫可进入的水路地形。"
-    },
-    {
-      "source": "くらやみ",
-      "translations": [
-        "黑暗"
-      ],
-      "category": "迷宫机制",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得标题与对应说明",
-      "notes": "迷宫中限制视野的黑暗；普通隐喻另行判断。"
-    },
-    {
       "source": "ドクのワナ",
       "translations": [
-        "中毒{{term:internal:ワナ}}"
+        "中毒陷阱"
       ],
       "category": "陷阱描述",
       "status": "游戏现用译名，具体陷阱身份待机制证据",
@@ -13544,7 +13344,7 @@
     {
       "source": "がったい状態「乗せる」",
       "translations": [
-        "{{term:internal:がったい}}状态「{{term:internal:乗せる}}」"
+        "合体状态「头顶」"
       ],
       "category": "心得或曲目标题",
       "status": "游戏现用译名，待语义及来源审查",
@@ -13554,7 +13354,7 @@
     {
       "source": "がったい状態「乗る」",
       "translations": [
-        "{{term:internal:がったい}}状态「{{term:internal:乗る|0}}」"
+        "合体状态「骑乘」"
       ],
       "category": "心得或曲目标题",
       "status": "游戏现用译名，待语义及来源审查",
@@ -13564,7 +13364,7 @@
     {
       "source": "がったい状態「融合」",
       "translations": [
-        "{{term:internal:がったい}}状态「{{term:internal:融合}}」"
+        "合体状态「融合」"
       ],
       "category": "心得或曲目标题",
       "status": "游戏现用译名，待语义及来源审查",
@@ -13574,7 +13374,7 @@
     {
       "source": "がったい状態「つかまる」",
       "translations": [
-        "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」"
+        "合体状态「{{term:internal:つかまる}}」"
       ],
       "category": "心得或曲目标题",
       "status": "游戏现用译名，待语义及来源审查",
@@ -13782,50 +13582,6 @@
       "notes": "完整系别名称默认引用独立系别标签，不依赖同形单只怪物名称。"
     },
     {
-      "source": "乗る系",
-      "translations": [
-        "{{term:internal:乗る|0}}系",
-        "『{{term:internal:乗る|0}}』系"
-      ],
-      "category": "合体方式分组",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "怪物图鉴 e6:0018–0021 和剧情中按合体方式分组的说明",
-      "notes": "与怪物系别表独立；保留图鉴和对白的引号差异，默认递归引用对应合体方式。"
-    },
-    {
-      "source": "乗せる系",
-      "translations": [
-        "{{term:internal:乗せる}}系",
-        "『{{term:internal:乗せる}}』系"
-      ],
-      "category": "合体方式分组",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "怪物图鉴 e6:0018–0021 和剧情中按合体方式分组的说明",
-      "notes": "与怪物系别表独立；保留图鉴和对白的引号差异，默认递归引用对应合体方式。"
-    },
-    {
-      "source": "つかまる系",
-      "translations": [
-        "{{term:internal:つかまる}}系",
-        "『{{term:internal:つかまる}}』系"
-      ],
-      "category": "合体方式分组",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "怪物图鉴 e6:0018–0021 和剧情中按合体方式分组的说明",
-      "notes": "与怪物系别表独立；保留图鉴和对白的引号差异，默认递归引用对应合体方式。"
-    },
-    {
-      "source": "融合系",
-      "translations": [
-        "{{term:internal:融合}}系",
-        "『{{term:internal:融合}}』系"
-      ],
-      "category": "合体方式分组",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "怪物图鉴 e6:0018–0021 和剧情中按合体方式分组的说明",
-      "notes": "与怪物系别表独立；保留图鉴和对白的引号差异，默认递归引用对应合体方式。"
-    },
-    {
       "source": "不思議の水差し",
       "translations": [
         "不可思议的水壶"
@@ -13844,26 +13600,6 @@
       "status": "游戏现用译名，待来源审查",
       "basis": "translation/part21_full_draft.json 79:0024–0026 的钥匙说明",
       "notes": "三把日记钥匙说明中使用的名称；保留现译，不推断是任何特定角色的日记或官方译名。"
-    },
-    {
-      "source": "基本配合",
-      "translations": [
-        "基本{{term:internal:配合|0}}"
-      ],
-      "category": "合体系统",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "槽4745及4768–4785的怪物图鉴说明",
-      "notes": "怪物图鉴中的固定栏目；独立词条递归引用配合，允许以后单独修改完整名称。"
-    },
-    {
-      "source": "ぼうけんのこころえ",
-      "translations": [
-        "冒险心得"
-      ],
-      "category": "系统名称",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "菜单及伙伴教学",
-      "notes": "按整条记录核对对应原文，保留现有译名及片段边界。"
     },
     {
       "source": "ガンガンいこうぜ",

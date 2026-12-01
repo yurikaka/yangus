@@ -3,43 +3,43 @@
   "limitations": "候选不等于遗漏：可能是普通词、代词、不同完整名称的子串或跨词重叠。未收录名称、短于3个字符的词、异体、动态字节、空白不同的译文以及恰好含现译但未绑定的情况可能漏检；不扫描含冒号的内部编号或虚拟词条。须逐项核实。",
   "input_sha256": {
     "translation/opening_events_draft.json": "56939742f5a708a2677533d58d3c6c128a52f0789c909cb93ff1dbada7f4b73c",
-    "translation/menu_settings_draft.json": "75972a188d2cef9fb665f7668c66f9df0b63e08628991267006e69f0e106c484",
-    "translation/part21_full_draft.json": "8f4a2798ccdcfd88bf08b078955daafaa6b342ebe864cea53962b44f66948e8e",
-    "translation/battle_messages_draft.json": "634a86b581dd67a53f1224f16cf1647d1a08bfbf579f2a65f497d22e43cbc29b",
-    "translation/shared_scenes/slot-4742.json": "62ff3c999aa56014e4d811746d282a0430e1bb66a8361737472bb4628c0b7986",
+    "translation/menu_settings_draft.json": "360b2feaa9308ba65308efbd5598c4be95d1dbcd5a39e0a3d9f52520d16743f7",
+    "translation/part21_full_draft.json": "df73f98575566965e0c7b3db8b30b5c4403e5506ca376924c39bc937ddbe8fea",
+    "translation/battle_messages_draft.json": "3cdbfc48e58806c94146b51ea3417f98a74aa6c118460a863ad3be1155d3c91c",
+    "translation/shared_scenes/slot-4742.json": "96917dfeec891727cd891fa215fadf4713b8b10ff509dc2f5d2cb6aa7637629a",
     "translation/shared_scenes/slot-4743.json": "c5764a1658c3e0b9a833c7864d1468175edba9211a918ff092122f83f7a49d4c",
-    "translation/shared_scenes/slot-4744.json": "44515e191b2f90329afcf903d81e9a4154ba92b0fe9e5f8862151aefdbbdee62",
-    "translation/shared_scenes/slot-4745.json": "b928a2830391dba6185d07584fdadcbb65c2925c6c55c7854c15aafc1cbe9da2",
-    "translation/shared_scenes/slot-4746.json": "72f21fd1fadce648e313ae2236f240b779eece096abaab5de93b0ef146a75a81",
-    "translation/shared_scenes/slot-4747.json": "419d829295a6f83dcb5ee60ff5ab5f94c13f125bd50db2c42d8c59c503493486",
-    "translation/shared_scenes/slot-4750.json": "1b637234ea5e921c226f15c274f8b4c5a622a24cbc5bd3a95131a896ffa839dd",
+    "translation/shared_scenes/slot-4744.json": "55fc32d0158bd808a4239a9dc7b78b2ea4aa7408c319f9493c81360d04517a55",
+    "translation/shared_scenes/slot-4745.json": "94fdf22fd25006f46666860cbc4490cfe2cb36973273ccd3872d36f85a99c9ef",
+    "translation/shared_scenes/slot-4746.json": "ef0d10e49375ea9554afc61b498c03622ff58e7395efb5b7b1cf88574c9f2e15",
+    "translation/shared_scenes/slot-4747.json": "02653888a5010ab77b9278d0adf7faba8b50d4013ab21b4b6fa67261b6888740",
+    "translation/shared_scenes/slot-4750.json": "1100eaa6aaf29bb0213fcb0a26c7f22ed2ea05984e52f86c772411778d515f4b",
     "translation/shared_scenes/slot-4751.json": "bfd83b26e10a04f5dafa1bff0a2ac7980381eb612bdccac012a294512aa96574",
     "translation/shared_scenes/slot-4752.json": "fd11635348f69b0a0ab2ca3576c38f162e365c9c49601e80c5a1e6ce4aa198d1",
-    "translation/shared_scenes/slot-4753.json": "9ae2fc42234b94a400010e3d6d950323674d4a671443ea0f2503c6106978c3e3",
+    "translation/shared_scenes/slot-4753.json": "35d15e4f7c6b6c2b38e0348472ef66ebc28c14439398b8032ff2461cf5723eec",
     "translation/shared_scenes/slot-4754.json": "b617c9890d78b11eca4435fbfcfdf5a0a4aff57906b3358d921f74e06d5e564c",
     "translation/shared_scenes/slot-4755.json": "1b1d6ddfaed53a9e4ae3228f0b63228f67c1717b250827a9de36b67cff67f1da",
-    "translation/shared_scenes/slot-4757.json": "9c92edca38404855264d21b0bc73803b92cb9e8a38a938294402239951327053",
+    "translation/shared_scenes/slot-4757.json": "27f6a49319a7c5aad6a23e51c3587d4998a599977d4e6c974a47795cb5e1a498",
     "translation/shared_scenes/slot-4758.json": "0571eb5a0c17389a8cde928269e8cdf4e1766126a7e1f8dacf7549f9a89355f9",
-    "translation/shared_scenes/slot-4766.json": "194dffd13d389790ea9d3036bf64464b57951d093c7dd86de52481757e0ed588",
-    "translation/shared_scenes/slot-4768.json": "6c2d932d0b814e82a4b9f9f1a6c61f495b8941b31b14588761e07111c658781f",
-    "translation/shared_scenes/slot-4769.json": "6dbab6af37ad79037cc57a411099e35b2d8add22316467a806cfe259e763ff58",
-    "translation/shared_scenes/slot-4770.json": "4bd754cebd2f832a59042197b7b56bbbaea4d536ba6824f77db34ae4b4a8160d",
-    "translation/shared_scenes/slot-4771.json": "4e0562fb6bda2402a33b2ca1f2683608ee6653e032b5107c017ef47125bba917",
-    "translation/shared_scenes/slot-4772.json": "0e6a5aeb5f4aa376d49081d723cf610ebdf59ad14d9549792f0d78215a39c931",
-    "translation/shared_scenes/slot-4773.json": "45a00b3c031d2b4beea791f16a04bf219d83b62c8e3c8cd8f3ae4432e4b8ce12",
-    "translation/shared_scenes/slot-4774.json": "9545ab4cdb92708c6c9e9e1c2bf33d2ae60488bce1c5cf43eb83478432db8750",
-    "translation/shared_scenes/slot-4775.json": "75de10d2e4c5e11667ca9e7c10803e6a816f2f34c3c21c31905fa3df8faa57d4",
-    "translation/shared_scenes/slot-4776.json": "ec32f3b38cafd7e6f2ba0decaadb6fd6a733d22c20808642621191be819a6d55",
-    "translation/shared_scenes/slot-4777.json": "417569efb9828a933ca35290c8c58878abf8b2d4e38c8af1ed63d90f47ca7c1e",
-    "translation/shared_scenes/slot-4778.json": "70448eed00c8036282d3169a8220f9fa1ec59a4c88e697c07b3d8862e0659f2e",
-    "translation/shared_scenes/slot-4779.json": "a45116fba3e964caf05864c8dc5df4271918a614283d18b424b3adc0720ec30e",
-    "translation/shared_scenes/slot-4780.json": "f86371cbd926b3ed8c262a188e5001399da299aae3fd37435024c0b572589fb6",
-    "translation/shared_scenes/slot-4781.json": "c59b8bc62eb59c1d0d325839e96130601048a33f083d1fea58d7cc7914d37d50",
-    "translation/shared_scenes/slot-4782.json": "9e1c507d3eb9bb8d05219e10ce2cc3076ddeb4dc5f7c249f67a637623e37a018",
-    "translation/shared_scenes/slot-4783.json": "50f6b3935597277df865efb4ec2826862498b19ca30f3f1114b7d8c7fd45876a",
-    "translation/shared_scenes/slot-4784.json": "c59cc44a4101aa8024dd358ee807e045cca94448b8ffee877f1551c3e49908dd",
-    "translation/shared_scenes/slot-4785.json": "2792dd59e7c30ec334e2e15d6ff23ae7dae759521d754a76ece75a97b2adc208",
-    "translation/shared_scenes/slot-4786.json": "06b55a3b5333d471cddd6f7b5333633a02bc64be738fefcd9b690529d815d527",
+    "translation/shared_scenes/slot-4766.json": "4a9e2ebdd6cda60c0f7e0a701ffe0bb2937416c2c3289fb0383e85b0cdee53ab",
+    "translation/shared_scenes/slot-4768.json": "a7d5bbaaa1c38982b643833716afe0056055126cd1bb77b09407f626a4630e41",
+    "translation/shared_scenes/slot-4769.json": "319c6002bf6ab7e13670dcfd9c3cf598a176ccde4b0e7d03ecdf237b21bcbbd4",
+    "translation/shared_scenes/slot-4770.json": "28d57c3ee6dd7b2df7cb43c7d9ef6bf63c2c0d06709a42a7f626be9d5e0e6903",
+    "translation/shared_scenes/slot-4771.json": "3919058ff6514a821fa8e63c03367ad404461daa4746aae3bcbacb2128438df6",
+    "translation/shared_scenes/slot-4772.json": "c1fedc17d3fac0c43a72314a6cd766161a966560654a2eb2f456fa7cc3c47518",
+    "translation/shared_scenes/slot-4773.json": "e6a220ed801471fb88077f68636678fe7ff71a7cb1871783a7efe35c72fe3a97",
+    "translation/shared_scenes/slot-4774.json": "079fb5a413500ba508a9329d446ecf27f7ec84ef69e15d585f046a3800a5c617",
+    "translation/shared_scenes/slot-4775.json": "f1286f9c816efd7ff2e7345a9e01f75335d40ca233e2f0ad9d3d7bf48f2fb5d6",
+    "translation/shared_scenes/slot-4776.json": "f073fb92949a0b43dd7d70b965562103ff9143221e1a7254bbbb1f028b2a9ac1",
+    "translation/shared_scenes/slot-4777.json": "3ac88853e06465f3662a5e755b1f6091ade283e3b834f77818d1732cde5eb5e0",
+    "translation/shared_scenes/slot-4778.json": "03e139ecb166d4a087f8a7d38550f78d7de2fc7f9b8a0618db9f2f4a071313f2",
+    "translation/shared_scenes/slot-4779.json": "342440bdcad840ad392d3b2478f0875cdff7120c40fae152872bb7246eecc2a3",
+    "translation/shared_scenes/slot-4780.json": "74d9b4ac9a40a5d67e60d1358405af4e446815c1160a5aff09fd70b7a98be75d",
+    "translation/shared_scenes/slot-4781.json": "06c5656b01d52a9c0ebf1d842352afeafadd9caf9bb5b86e00f5482c4715814b",
+    "translation/shared_scenes/slot-4782.json": "fab53e70bc25438c5e984fa7e07ade856431453198cf7601cedd21d667af3776",
+    "translation/shared_scenes/slot-4783.json": "43beb4632f1bb300f6e5538ec29480a578e19265fba584e449b5c782dab5eaa4",
+    "translation/shared_scenes/slot-4784.json": "afd902baf17bd40b4e4045cdc6b151878a9f39a2df93925442e4c289cfac400b",
+    "translation/shared_scenes/slot-4785.json": "45aae4f79c353713e30bca48faa4558242968fb4e110fe3363b5af462452db9c",
+    "translation/shared_scenes/slot-4786.json": "702fba720c6269f5c607efa4e75a811e7b76bae6cb12b4cc3572c66e899f8458",
     "translation/prison_dialogue_draft.json": "d9aafef24a64c18a93eb38ca2b68c99d5f67346984f006df5cfc5415701f2905",
     "translation/mov00_prologue_draft.json": "7cd7d3c533dd20c2c26b506fef71336abe4756f0bfa3cb621a977f20a3da5a1d",
     "translation/mov_scripts/mov00_01.json": "189c91fbf917aac8303aded5f191d743b5ecd6a913e36d9f42f9e8a721addf03",
@@ -63,7 +63,7 @@
     "translation/mov_scripts/mov01_06.json": "c46109b7bd9ace1d21b9b8d9fe886c399164072ee6d6a59f30fac820eabb0644",
     "translation/mov_scripts/mov01_07.json": "e2df4fbda38a9de7bdeafddf29712555ee35c131b4687073c970f9aba95348b8",
     "translation/mov_scripts/mov01_08.json": "ad771d72fece5e368a33d853b6832d9bcceb8b51dab7e391c397af0cb8296cc5",
-    "translation/mov_scripts/mov01_09.json": "b50df34560cefec97508c198ccdf8caf52d41458784c92456fe8ce025a6f06da",
+    "translation/mov_scripts/mov01_09.json": "8b11985e56e8574f7dd733fdba4a1ad0000bfe8fca5ab2528756d98d731214d1",
     "translation/mov_scripts/mov01_10.json": "7f7a74be0691deb7a89d7884fb4f4ffe234de26164a516262c9b69fddfa9c463",
     "translation/mov_scripts/mov01_11.json": "ce27c6e2daba87903ec802f8c6aaca0a77beea7f629ff88e7e91e9cc2d9c75d6",
     "translation/mov_scripts/mov01_12.json": "e76d1e55760ee9fe040292d3dc24c56c0863b6253760f878a6bd68004e1e1d41",
@@ -74,7 +74,7 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "417ea56f2a9e92ec5a71341a7ce7e8864f08027f9d2d48780c733d33a9324d0c"
+    "translation/glossary_internal.json": "1bb28eb2ae21c5e147773274b204174f30a8495ebce4cec0c729e813a21cdfed"
   },
   "count": 280,
   "candidates": [
@@ -352,7 +352,7 @@
       ],
       "source": "ドラゴン系のモンスターに「がったいしようぜ」の命令ができるようになる。",
       "translation": "可以对龙系怪物下达「合体」的指令。",
-      "tagged": "可以对{{term:internal:ドラゴン系}}怪物下达「{{term:internal:がったい}}」的指令。"
+      "tagged": "可以对{{term:internal:ドラゴン系}}怪物下达「合体」的指令。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -913,7 +913,7 @@
       ],
       "source": "仲間の魔物には「信頼度」というパラメーターがあります。この信頼度は仲間のレベルを上げたりアイテムをあげたりするとアップします。信頼度が低いうちは壷から出てくれませんが逆に信頼度が高ければ与えられる命令がふえたりその仲間のパラメーターがアップしたりします。",
       "translation": "伙伴魔物有名为「信赖度」的参数。信赖度会在伙伴升级或赠送道具时提升。信赖度低的时候，魔物不愿从壶里出来；相反，信赖度高的话，可以下达的指令会增加，伙伴的参数也会提升。",
-      "tagged": "{{term:internal:仲間の魔物}}有名为「信赖度」的参数。信赖度会在伙伴升级或赠送道具时提升。信赖度低的时候，魔物不愿从壶里出来；相反，信赖度高的话，可以下达的指令会增加，伙伴的参数也会提升。"
+      "tagged": "伙伴魔物有名为「信赖度」的参数。信赖度会在伙伴升级或赠送道具时提升。信赖度低的时候，魔物不愿从壶里出来；相反，信赖度高的话，可以下达的指令会增加，伙伴的参数也会提升。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -1587,7 +1587,7 @@
       ],
       "source": "「我らを血統にしてホークブリザードを配合すればれんごくちょうが生まれるであろう。",
       "translation": "「以我们为血统，配上暴雪鹰的话，就能生出炼狱鸟吧。",
-      "tagged": "「以我们为血统，{{term:internal:配合|1}}{{term:atlas:ホークブリザード}}的话，就能生出{{term:atlas:れんごくちょう}}吧。"
+      "tagged": "「以我们为血统，配上{{term:atlas:ホークブリザード}}的话，就能生出{{term:atlas:れんごくちょう}}吧。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1604,7 +1604,7 @@
       ],
       "source": "「れんごくちょうがほしいならひくいどりを血統にしてホークブリザードを配合すればいいの。",
       "translation": "「想要炼狱鸟的话，以食火鸟为血统配上暴雪鹰就好啦。",
-      "tagged": "「想要{{term:atlas:れんごくちょう}}的话，以{{term:atlas:ひくいどり}}为血统{{term:internal:配合|1}}{{term:atlas:ホークブリザード}}就好啦。"
+      "tagged": "「想要{{term:atlas:れんごくちょう}}的话，以{{term:atlas:ひくいどり}}为血统配上{{term:atlas:ホークブリザード}}就好啦。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1621,7 +1621,7 @@
       ],
       "source": "「ひくいどりを血統に悪魔系ゾンビ系水系を配合するとホークブリザードが生まれるぎゃ！",
       "translation": "「以食火鸟为血统，　　配上恶魔系、僵尸系或水系，　　就能生出暴雪鹰嘎！",
-      "tagged": "「以{{term:atlas:ひくいどり}}为血统，　　{{term:internal:配合|1}}{{term:internal:悪魔系}}、{{term:internal:ゾンビ系}}或{{term:internal:水系}}，　　就能生出{{term:atlas:ホークブリザード}}嘎！"
+      "tagged": "「以{{term:atlas:ひくいどり}}为血统，　　配上{{term:internal:悪魔系}}、{{term:internal:ゾンビ系}}或{{term:internal:水系}}，　　就能生出{{term:atlas:ホークブリザード}}嘎！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1638,7 +1638,7 @@
       ],
       "source": "「ホークブリザードがほしいならひくいどりを血統に悪魔やゾンビや水系を配合ぎゃ！",
       "translation": "「想要暴雪鹰的话，　　就以食火鸟为血统，　　配上恶魔系、僵尸系或水系嘎！",
-      "tagged": "「想要{{term:atlas:ホークブリザード}}的话，　　就以{{term:atlas:ひくいどり}}为血统，　　{{term:internal:配合|1}}恶魔系、僵尸系或{{term:internal:水系}}嘎！"
+      "tagged": "「想要{{term:atlas:ホークブリザード}}的话，　　就以{{term:atlas:ひくいどり}}为血统，　　配上恶魔系、僵尸系或{{term:internal:水系}}嘎！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1672,7 +1672,7 @@
       ],
       "source": "「アンクルホーンを血統にキングマーマンを配合してみろ。ヘルバトラーが生まれちまうぜ！",
       "translation": "「以巨角兽人为血统，　　配上人鱼王，　　就能培育出地狱斗士！",
-      "tagged": "「以{{term:atlas:アンクルホーン}}为血统，　　{{term:internal:配合|1}}{{term:atlas:キングマーマン}}，　　就能培育出{{term:atlas:ヘルバトラー}}！"
+      "tagged": "「以{{term:atlas:アンクルホーン}}为血统，　　配上{{term:atlas:キングマーマン}}，　　就能培育出{{term:atlas:ヘルバトラー}}！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1689,7 +1689,7 @@
       ],
       "source": "「ヘルバトラーならアンクルホーンを血統にしてキングマーマンと配合でオーケーよ。",
       "translation": "「地狱斗士的话，　　以巨角兽人为血统，　　配上人鱼王就行啦。",
-      "tagged": "「{{term:atlas:ヘルバトラー}}的话，　　以{{term:atlas:アンクルホーン}}为血统，　　{{term:internal:配合|1}}{{term:atlas:キングマーマン}}就行啦。"
+      "tagged": "「{{term:atlas:ヘルバトラー}}的话，　　以{{term:atlas:アンクルホーン}}为血统，　　配上{{term:atlas:キングマーマン}}就行啦。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1740,7 +1740,7 @@
       ],
       "source": "「アトラスを血統に牛の魔物を配合するとボストロールが生まれる……じじのマメちしきじゃ。",
       "translation": "「以阿特拉斯为血统，　　配上牛形的魔物，　　就能生出食人魔头目……老夫的一点小知识。",
-      "tagged": "「以{{term:atlas:アトラス}}为血统，　　{{term:internal:配合|1}}牛形的魔物，　　就能生出{{term:atlas:ボストロール}}……老夫的一点小知识。"
+      "tagged": "「以{{term:atlas:アトラス}}为血统，　　配上牛形的魔物，　　就能生出{{term:atlas:ボストロール}}……老夫的一点小知识。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1757,7 +1757,7 @@
       ],
       "source": "「ボストロールってヤツはアトラスに牛のような悪魔を配合し生まれ出ると聞いたことがあるねえ。",
       "translation": "「食人魔头目那家伙，　　是阿特拉斯配上　　牛一样的恶魔生出来的，我听说过哦。",
-      "tagged": "「{{term:atlas:ボストロール}}那家伙，　　是{{term:atlas:アトラス}}{{term:internal:配合|1}}　　牛一样的恶魔生出来的，我听说过哦。"
+      "tagged": "「{{term:atlas:ボストロール}}那家伙，　　是{{term:atlas:アトラス}}配上　　牛一样的恶魔生出来的，我听说过哦。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1791,7 +1791,7 @@
       ],
       "source": "「ボストロールを血統にしデスストーカーを配合してみよ。トロルの王が生まれるであろう。",
       "translation": "「以食人魔头目为血统，　　配上死亡追踪者试试。　　应该会诞下食人魔大王吧。",
-      "tagged": "「以{{term:atlas:ボストロール}}为血统，　　{{term:internal:配合|1}}{{term:atlas:デスストーカー}}试试。　　应该会诞下{{term:atlas:トロル}}大王吧。"
+      "tagged": "「以{{term:atlas:ボストロール}}为血统，　　配上{{term:atlas:デスストーカー}}试试。　　应该会诞下{{term:atlas:トロル}}大王吧。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1892,7 +1892,7 @@
       ],
       "source": "「マーマンの王様を血統にキラーパンサーを配合するとグレイトなマーマンが生まれるよ！",
       "translation": "「以人鱼王为血统，　　配上杀人豹，　　就会生出大师人鱼怪哦！",
-      "tagged": "「以{{term:atlas:キングマーマン}}为血统，　　{{term:internal:配合|1}}{{term:atlas:キラーパンサー}}，　　就会生出{{term:internal:グレイトマーマン}}哦！"
+      "tagged": "「以{{term:atlas:キングマーマン}}为血统，　　配上{{term:atlas:キラーパンサー}}，　　就会生出{{term:internal:グレイトマーマン}}哦！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1978,7 +1978,7 @@
       ],
       "source": "「はりせんもぐらを血統にしてドラゴン系を配合するど。キラーパンサーが生まれるんだどー。",
       "translation": "「以针鼹鼠为血统，　　再配上龙系魔物咧。　　就会生出杀人豹咧——。",
-      "tagged": "「以{{term:internal:はりせんもぐら}}为血统，　　再{{term:internal:配合|1}}{{term:internal:ドラゴン系}}魔物咧。　　就会生出{{term:atlas:キラーパンサー}}咧——。"
+      "tagged": "「以{{term:internal:はりせんもぐら}}为血统，　　再配上{{term:internal:ドラゴン系}}魔物咧。　　就会生出{{term:atlas:キラーパンサー}}咧——。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1995,7 +1995,7 @@
       ],
       "source": "「キラーパンサーを作りたいならはりせんもぐらにドラゴン系を配合してみるといいよ。",
       "translation": "「想要杀人豹的话，　　就试试给针鼹鼠　　配上龙系魔物吧。",
-      "tagged": "「想要{{term:atlas:キラーパンサー}}的话，　　就试试给{{term:internal:はりせんもぐら}}　　{{term:internal:配合|1}}{{term:internal:ドラゴン系}}魔物吧。"
+      "tagged": "「想要{{term:atlas:キラーパンサー}}的话，　　就试试给{{term:internal:はりせんもぐら}}　　配上{{term:internal:ドラゴン系}}魔物吧。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2116,7 +2116,7 @@
       ],
       "source": "「キングマーマンを血統に足がいっぱいのスライムを配合するとだいおうキッズが生まれるのだ。",
       "translation": "「以人鱼王为血统，　　配上长了好多条腿的史莱姆，　　就会生出幼年大王乌贼哦。",
-      "tagged": "「以{{term:atlas:キングマーマン}}为血统，　　{{term:internal:配合|1}}长了好多条腿的{{term:atlas:スライム}}，　　就会生出{{term:atlas:だいおうキッズ}}哦。"
+      "tagged": "「以{{term:atlas:キングマーマン}}为血统，　　配上长了好多条腿的{{term:atlas:スライム}}，　　就会生出{{term:atlas:だいおうキッズ}}哦。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2133,7 +2133,7 @@
       ],
       "source": "「だいおうキッズはキングマーマンに足がたくさんあるスライムを配合すると生まれるの。",
       "translation": "「幼年大王乌贼啊，　　给人鱼王配上长了好多条腿的　　史莱姆，就能生出来哦。",
-      "tagged": "「{{term:atlas:だいおうキッズ}}啊，　　给{{term:atlas:キングマーマン}}{{term:internal:配合|1}}长了好多条腿的　　{{term:atlas:スライム}}，就能生出来哦。"
+      "tagged": "「{{term:atlas:だいおうキッズ}}啊，　　给{{term:atlas:キングマーマン}}配上长了好多条腿的　　{{term:atlas:スライム}}，就能生出来哦。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2150,7 +2150,7 @@
       ],
       "source": "「デスカイザーはヘルバトラーにグレイトマーマンを配合すれば生まれるようだ。",
       "translation": "「死亡凯撒啊，　　听说给地狱斗士配上大师人鱼怪，　　就能生出来。",
-      "tagged": "「{{term:internal:デスカイザー}}啊，　　听说给{{term:atlas:ヘルバトラー}}{{term:internal:配合|1}}{{term:internal:グレイトマーマン}}，　　就能生出来。"
+      "tagged": "「{{term:internal:デスカイザー}}啊，　　听说给{{term:atlas:ヘルバトラー}}配上{{term:internal:グレイトマーマン}}，　　就能生出来。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2167,7 +2167,7 @@
       ],
       "source": "「ヘルバトラーを血統にグレイトマーマンを配合するとデスカイザーが生まれるのよ！",
       "translation": "「以地狱斗士为血统，　　配上大师人鱼怪，　　就能生出死亡凯撒哦！",
-      "tagged": "「以{{term:atlas:ヘルバトラー}}为血统，　　{{term:internal:配合|1}}{{term:internal:グレイトマーマン}}，　　就能生出{{term:internal:デスカイザー}}哦！"
+      "tagged": "「以{{term:atlas:ヘルバトラー}}为血统，　　配上{{term:internal:グレイトマーマン}}，　　就能生出{{term:internal:デスカイザー}}哦！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2218,7 +2218,7 @@
       ],
       "source": "「ぼくたちを血統にして水系の魔物を配合するとデザートゴーストが生まれるワン！",
       "translation": "「以我们为血统，　　再配上水系魔物，　　就会生出沙漠幽灵汪！",
-      "tagged": "「以我们为血统，　　再{{term:internal:配合|1}}{{term:internal:水系}}魔物，　　就会生出{{term:atlas:デザートゴースト}}汪！"
+      "tagged": "「以我们为血统，　　再配上{{term:internal:水系}}魔物，　　就会生出{{term:atlas:デザートゴースト}}汪！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2235,7 +2235,7 @@
       ],
       "source": "「デザートゴーストを配合で生み出したいならあたしを血統に水系の魔物を配合だワン！",
       "translation": "「想配出沙漠幽灵，　　就以我为血统，　　再配上水系魔物汪！",
-      "tagged": "「想{{term:internal:配合|2}}{{term:atlas:デザートゴースト}}，　　就以我为血统，　　再{{term:internal:配合|1}}{{term:internal:水系}}魔物汪！"
+      "tagged": "「想配出{{term:atlas:デザートゴースト}}，　　就以我为血统，　　再配上{{term:internal:水系}}魔物汪！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2270,7 +2270,7 @@
       ],
       "source": "「マペットマンを血統にスライムスライムベスを配合するとドルイドが生まれるの！",
       "translation": "「以提线木偶人为血统，　　配上史莱姆或史莱姆贝斯，　　就能生出德鲁伊哦！",
-      "tagged": "「以{{term:internal:マペットマン}}为血统，　　{{term:internal:配合|1}}{{term:atlas:スライム}}或{{term:atlas:スライムベス}}，　　就能生出{{term:atlas:ドルイド}}哦！"
+      "tagged": "「以{{term:internal:マペットマン}}为血统，　　配上{{term:atlas:スライム}}或{{term:atlas:スライムベス}}，　　就能生出{{term:atlas:ドルイド}}哦！"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2339,7 +2339,7 @@
       ],
       "source": "ゲルダ「フン！そんな水路なんてあたしの足ならジャンプいっぱつでこえられるわね。",
       "translation": "歌尔达「哼！那种水路　　凭我的脚力一跳就　　能跨过去。",
-      "tagged": "{{term:atlas:ゲルダ}}「哼！那种{{term:internal:水路}}　　凭我的脚力一跳就　　能跨过去。"
+      "tagged": "{{term:atlas:ゲルダ}}「哼！那种水路　　凭我的脚力一跳就　　能跨过去。"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2835,7 +2835,7 @@
       ],
       "source": "キュリオ「おにくを牧舎の仲間の魔物にあげればすぐにヤンガスになついてくれるポよ。",
       "translation": "库里奥「把肉喂给牧舍的　　伙伴魔物，它们马上　　就会亲近你波。",
-      "tagged": "{{term:internal:キュリオ}}「把肉喂给{{term:internal:牧舎}}的　　{{term:internal:仲間の魔物}}，它们马上　　就会亲近你波。"
+      "tagged": "{{term:internal:キュリオ}}「把肉喂给{{term:internal:牧舎}}的　　伙伴魔物，它们马上　　就会亲近你波。"
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",
@@ -3689,7 +3689,7 @@
       ],
       "source": "＊「さらにモンスターだらけワナだらけの部屋『モンスターハウス』もあるポじゃ！もし入ってしまったら無理せず逃げるのじゃポ！",
       "translation": "＊「而且还有满是怪物满是陷阱的房间　　『怪物屋』波！要是　　闯进去了，别硬撑快逃吧波！",
-      "tagged": "＊「而且还有满是怪物满是{{term:internal:ワナ}}的房间　　『{{term:internal:モンスターハウス}}』波！要是　　闯进去了，别硬撑快逃吧波！"
+      "tagged": "＊「而且还有满是怪物满是陷阱的房间　　『{{term:internal:モンスターハウス}}』波！要是　　闯进去了，别硬撑快逃吧波！"
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
@@ -3711,7 +3711,7 @@
       ],
       "source": "＊「さらに！ここにはクリスタルの秘密の階段ツルツルすべる床そしてモンスターハウスなどがあるポじゃ。",
       "translation": "＊「而且！这里有水晶的秘密楼梯　　光溜溜打滑的地板　还有　　怪物屋　等等波。",
-      "tagged": "＊「而且！这里有{{term:internal:クリスタル|1}}的秘密楼梯　　光溜溜打滑的地板　还有　　{{term:internal:モンスターハウス}}　等等波。"
+      "tagged": "＊「而且！这里有水晶的秘密楼梯　　光溜溜打滑的地板　还有　　{{term:internal:モンスターハウス}}　等等波。"
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",

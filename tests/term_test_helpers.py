@@ -201,9 +201,14 @@ PLAIN_CATEGORIES=json.loads((ROOT/'reports/通用类别菜单及匿名标签退�
 PLAIN_CATEGORIES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_CATEGORIES}
 PLAIN_ROLES=json.loads((ROOT/'reports/普通称谓职业及参数退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_ROLES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_ROLES}
+PLAIN_SYSTEMS=json.loads((ROOT/'reports/普通系统机制与物体退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_SYSTEMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_SYSTEMS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_SYSTEMS_BEFORE:
+  before,after=PLAIN_SYSTEMS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_ROLES_BEFORE:
   before,after=PLAIN_ROLES_BEFORE[key]
   if value==after:value=before

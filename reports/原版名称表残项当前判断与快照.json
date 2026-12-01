@@ -2,7 +2,7 @@
   "scope": "原版154槽21段指定名称组中，当前分类为字面、部分引用或特殊结构的全部记录。完整标记不证明身份或语义正确；不覆盖其他资源。",
   "method": "逐项核对现有审查记录的原文、可用译文及当前扫描，保留当前完整扫描快照；四条泛称补充逐项判断。三处场景标签身份未明，不作为排除。",
   "inputs_sha256": {
-    "reports/原版名称表术语覆盖清单.json": "e890cf275e71b76ba9edf330536336ce23ce9d1df7791e1b1831b30277a1d4ce",
+    "reports/原版名称表术语覆盖清单.json": "87ebcf13d8cef79820f156dbab8974d92833a06ca8aae158fc38a0545f2b1297",
     "reports/名称表剩余条目审查.json": "c9a716dfa0143a637d132cfa8ec2b37758365bf35e0971d7db2d7504b366c47f",
     "reports/心得及场景名称表待审清单.json": "fd91903f9b832ac4e2b10eae2e4c341e671648d1759408540913c4e4f6b2740d"
   },
@@ -11,7 +11,7 @@
     "暂不绑定完整条目": 21,
     "普通类别标签，暂不作为专名": 6,
     "名称片段已绑定，其他数据保留": 3,
-    "非专名": 515,
+    "非专名": 521,
     "保留描述": 18,
     "已绑定名称，保留结构": 3,
     "身份待证据": 3
@@ -8556,6 +8556,96 @@
       "decision": "非专名",
       "reason": "普通职业、亲属关系或状态参数；相关人物名及地点名若存在已保留标记。",
       "basis": "reports/普通称谓职业及参数退出术语管理.json"
+    },
+    {
+      "id": "ea:0021",
+      "snapshot": {
+        "id": "ea:0021",
+        "source_spans": [
+          "がったい"
+        ],
+        "translation": "合体",
+        "expanded_translation": "合体",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通系统动作、物体类别或场景描述，不是本作地名或DQ系列命名技能；原中文保持不变。",
+      "basis": "reports/普通系统机制与物体退出术语管理.json"
+    },
+    {
+      "id": "ea:0027",
+      "snapshot": {
+        "id": "ea:0027",
+        "source_spans": [
+          "飛び道具"
+        ],
+        "translation": "飞行道具",
+        "expanded_translation": "飞行道具",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通系统动作、物体类别或场景描述，不是本作地名或DQ系列命名技能；原中文保持不变。",
+      "basis": "reports/普通系统机制与物体退出术语管理.json"
+    },
+    {
+      "id": "ea:0031",
+      "snapshot": {
+        "id": "ea:0031",
+        "source_spans": [
+          "水路"
+        ],
+        "translation": "水路",
+        "expanded_translation": "水路",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通系统动作、物体类别或场景描述，不是本作地名或DQ系列命名技能；原中文保持不变。",
+      "basis": "reports/普通系统机制与物体退出术语管理.json"
+    },
+    {
+      "id": "ea:0032",
+      "snapshot": {
+        "id": "ea:0032",
+        "source_spans": [
+          "クリスタル"
+        ],
+        "translation": "水晶",
+        "expanded_translation": "水晶",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通系统动作、物体类别或场景描述，不是本作地名或DQ系列命名技能；原中文保持不变。",
+      "basis": "reports/普通系统机制与物体退出术语管理.json"
+    },
+    {
+      "id": "ea:0033",
+      "snapshot": {
+        "id": "ea:0033",
+        "source_spans": [
+          "ワナ"
+        ],
+        "translation": "陷阱",
+        "expanded_translation": "陷阱",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通系统动作、物体类别或场景描述，不是本作地名或DQ系列命名技能；原中文保持不变。",
+      "basis": "reports/普通系统机制与物体退出术语管理.json"
+    },
+    {
+      "id": "ea:0034",
+      "snapshot": {
+        "id": "ea:0034",
+        "source_spans": [
+          "くらやみ"
+        ],
+        "translation": "黑暗",
+        "expanded_translation": "黑暗",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通系统动作、物体类别或场景描述，不是本作地名或DQ系列命名技能；原中文保持不变。",
+      "basis": "reports/普通系统机制与物体退出术语管理.json"
     }
   ]
 }

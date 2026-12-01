@@ -2,11 +2,11 @@
   "method": "逐项按文件、编号、位置、源词、原文、译文和标记匹配审查记录，变化即视为未判断。",
   "limitations": "仅覆盖二字词条的异写候选；不覆盖单字、未入库名称及现译相同但未绑定的情况。",
   "input_sha256": {
-    "reports/两字原文名称异写候选.json": "ad1878a0f40721c29fc8aea4f7d3b6df995cce3c5da5058fbdb506be59f9bc6c",
-    "reports/两字候选子串与骑乘判断.json": "e3f64be20653ccc2d394f960386a0d35a4d7484aa9e10ae01e70aec7a7cf68c7"
+    "reports/两字原文名称异写候选.json": "d531181f97bc8c4dbf102326aeef4510c1ac8c59943b691966a02e563eb97c34",
+    "reports/两字候选子串与骑乘判断.json": "3bc41bbe916c11a0c1ca07d3a2b5ae94288ccd75c7e49e32890ed6dc8eeaf2cf"
   },
   "counts": {
-    "不绑定": 322
+    "不绑定": 294
   },
   "entries": [
     {
@@ -132,28 +132,6 @@
       "source_term": "パン",
       "decision": "不绑定",
       "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "02:0015",
-      "entries": [
-        499
-      ],
-      "domain": "internal",
-      "source_term": "ワナ",
-      "decision": "不绑定",
-      "reason": "匹配出现在已绑定的避陷阱戒指或避陷阱护符完整名称中，不能单独替换其子串。"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "03:0016",
-      "entries": [
-        526
-      ],
-      "domain": "internal",
-      "source_term": "ワナ",
-      "decision": "不绑定",
-      "reason": "匹配出现在已绑定的避陷阱戒指或避陷阱护符完整名称中，不能单独替换其子串。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -585,25 +563,6 @@
     },
     {
       "path": "translation/part21_full_draft.json",
-      "id": "eb:0025",
-      "entries": [
-        3763,
-        3764,
-        3765,
-        3766,
-        3767,
-        3768,
-        3769,
-        3770,
-        3771
-      ],
-      "domain": "internal",
-      "source_term": "合体",
-      "decision": "不绑定",
-      "reason": "本段说明融合方式，现已将两处融合名称绑定独立词条；其余合体状态在中文按融合方式或句子语境表达。"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
       "id": "eb:0027",
       "entries": [
         3781,
@@ -641,30 +600,6 @@
       "source_term": "マヒ",
       "decision": "不绑定",
       "reason": "マヒャド及マヒャドぎり是独立冰系咒文或技能，不是麻痹状态。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "82:0072",
-      "entries": [
-        1745,
-        1746
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "此处是站到石头上，不是骑乘怪物的合体方式。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "82:0075",
-      "entries": [
-        1753,
-        1754
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "此处是站到石头上，不是骑乘怪物的合体方式。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -821,19 +756,6 @@
       "source_term": "パン",
       "decision": "不绑定",
       "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:2194",
-      "entries": [
-        10002,
-        10003,
-        10004
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "怪物提醒骑在自己背上时注意尖刺，“骑”是普通动作叙述，未以名称引用菜单指令；是否能实际触发合体不改变该词在句中的用法。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1020,19 +942,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:3474",
-      "entries": [
-        13316,
-        13317,
-        13318
-      ],
-      "domain": "internal",
-      "source_term": "ワナ",
-      "decision": "不绑定",
-      "reason": "译文仅保留捕兽夹完整名称，原文陷阱一词被吸收进名称，没有独立译文可绑定。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:3490",
       "entries": [
         13361,
@@ -1081,20 +990,6 @@
       "source_term": "ダイ",
       "decision": "不绑定",
       "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1022",
-      "entries": [
-        3131,
-        3132,
-        3133,
-        3134
-      ],
-      "domain": "internal",
-      "source_term": "水路",
-      "decision": "不绑定",
-      "reason": "此处中文“下水”是进入水中的动作，并非对水路地形名称的简称。"
     },
     {
       "path": "translation/shared_scenes/slot-4743.json",
@@ -1402,19 +1297,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0828",
-      "entries": [
-        2125,
-        2126,
-        2127
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0755",
       "entries": [
@@ -1537,19 +1419,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0603",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
@@ -1676,19 +1545,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0607",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4771.json",
       "id": "83:0760",
       "entries": [
@@ -1811,19 +1667,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0608",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
@@ -1950,19 +1793,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0619",
-      "entries": [
-        2062,
-        2063,
-        2064
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0755",
       "entries": [
@@ -2085,19 +1915,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0603",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
@@ -2224,19 +2041,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0597",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0757",
       "entries": [
@@ -2361,19 +2165,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0605",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4776.json",
       "id": "83:0758",
       "entries": [
@@ -2496,19 +2287,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0606",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
@@ -2635,19 +2413,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0614",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4778.json",
       "id": "83:0758",
       "entries": [
@@ -2770,19 +2535,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0606",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
@@ -2909,19 +2661,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0622",
-      "entries": [
-        2062,
-        2063,
-        2064
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4780.json",
       "id": "83:0869",
       "entries": [
@@ -3044,19 +2783,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0717",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -3250,19 +2976,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0608",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4782.json",
       "id": "83:0756",
       "entries": [
@@ -3385,19 +3098,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0604",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
@@ -3524,19 +3224,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0610",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4784.json",
       "id": "83:0748",
       "entries": [
@@ -3659,19 +3346,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0596",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
@@ -3798,19 +3472,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0595",
-      "entries": [
-        2061,
-        2062,
-        2063
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4786.json",
       "id": "83:0740",
       "entries": [
@@ -3935,19 +3596,6 @@
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
     },
     {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0588",
-      "entries": [
-        2032,
-        2033,
-        2034
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
-    },
-    {
       "path": "translation/prison_dialogue_draft.json",
       "id": "83:0152",
       "entries": [
@@ -3969,17 +3617,6 @@
       "source_term": "イオ",
       "decision": "不绑定",
       "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
-    },
-    {
-      "path": "translation/mov_scripts/mov00_09.json",
-      "id": "#6",
-      "entries": [
-        6
-      ],
-      "domain": "internal",
-      "source_term": "乗る",
-      "decision": "不绑定",
-      "reason": "此处是自称姓名的名乗る，并非骑乘。"
     }
   ]
 }

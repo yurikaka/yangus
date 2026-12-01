@@ -6,6 +6,13 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
+def registry_before_system_cleanup(registry):
+ old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/普通系统机制与物体退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ return old
+
 class TermTokenTests(unittest.TestCase):
  def test_compound_review_detects_new_and_changed_candidates(self):
   internal={'entries':[{'source':'甲乙','translations':['甲乙']}]}; candidate={'source':'甲乙','variant':0,'after':'{{term:internal:甲}}乙'}
@@ -175,20 +182,6 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'吐出灼热的火焰，')
   registry['internal']['しゃくねつ'][1]='新的火焰'
   self.assertEqual(term_tokens.expand(row['translation'],registry),'吐出新的火焰，')
- def test_merge_mode_description_follows_mode_name(self):
-  registry=term_tokens.load_registry()
-  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
-  row=next(e for e in rows if e.get('id')=='eb:0025' and '{{term:internal:融合}}时' in e.get('translation',''))
-  self.assertIn('融合时',term_tokens.expand(row['translation'],registry))
-  registry['internal']['融合']=['新名称']
-  self.assertIn('新名称时',term_tokens.expand(row['translation'],registry))
- def test_ride_description_follows_verb_variant(self):
-  registry=term_tokens.load_registry()
-  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
-  row=next(e for e in rows if e.get('id')=='eb:0024' and e.get('span')==1)
-  self.assertIn('骑在',term_tokens.expand(row['translation'],registry))
-  registry['internal']['乗る'][1]='坐'
-  self.assertIn('坐在',term_tokens.expand(row['translation'],registry))
  def test_cross_span_ability_description_follows_glossary(self):
   registry=term_tokens.load_registry()
   rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
@@ -222,20 +215,6 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(targets),3)
   registry['internal']['カギ日記']=['新日记']
   self.assertTrue(all('新日记' in term_tokens.expand(e['translation'],registry) for e in targets))
- def test_basic_breeding_is_independently_editable_and_recursive(self):
-  registry=term_tokens.load_registry();marker='{{term:internal:基本配合}}'
-  self.assertEqual(term_tokens.expand(marker,registry),'基本配合')
-  registry['internal']['配合'][0]='结合'
-  self.assertEqual(term_tokens.expand(marker,registry),'基本结合')
-  registry['internal']['基本配合']=['新栏目']
-  self.assertEqual(term_tokens.expand(marker,registry),'新栏目')
- def test_shop_and_guide_names_follow_glossary(self):
-  registry=term_tokens.load_registry()
-  for key,old in [('ぼうけんのこころえ','冒险心得')]:
-   marker='{{term:internal:'+key+'}}'
-   self.assertEqual(term_tokens.expand(marker,registry),old)
-   registry['internal'][key]=['新名称']
-   self.assertEqual(term_tokens.expand(marker,registry),'新名称')
  def test_common_menu_commands_are_literal(self):
   registry=term_tokens.load_registry()
   report=json.loads((ROOT/'reports/普通菜单动作退出术语管理.json').read_text(encoding='utf-8'))
@@ -256,13 +235,6 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')
   registry['internal']['テンション'][1]='积蓄斗志'
   self.assertEqual(term_tokens.expand(marker,registry),'积蓄斗志')
- def test_breeding_recipe_variant_follows_glossary(self):
-  registry=term_tokens.load_registry()
-  rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
-  row=next(e for e in rows if e.get('id')=='8c:0022' and '{{term:internal:配合|1}}' in e.get('translation',''))
-  self.assertIn('配上',term_tokens.expand(row['translation'],registry))
-  registry['internal']['配合'][1]='融合上'
-  self.assertIn('融合上',term_tokens.expand(row['translation'],registry))
  def test_mysterious_pitcher_is_independent_from_tree_pitcher(self):
   registry=term_tokens.load_registry();marker='{{term:internal:不思議の水差し}}'
   self.assertEqual(term_tokens.expand(marker,registry),'不可思议的水壶')
@@ -470,8 +442,6 @@ class TermTokenTests(unittest.TestCase):
  def test_gift_breeding_complete_term_and_components(self):
   registry=term_tokens.load_registry();marker='{{term:internal:おくりもの配合}}'
   self.assertEqual(term_tokens.expand(marker,registry),'赠礼配合')
-  registry['internal']['配合']=['新配合']
-  self.assertEqual(term_tokens.expand(marker,registry),'赠礼新配合')
   registry['internal']['おくりもの配合']=['功能新名称']
   changes=json.loads((ROOT/'reports/完整赠礼配合与重复类别术语绑定.json').read_text(encoding='utf-8'))['changes']
   bound=[c for c in changes if marker in c['after']]
@@ -547,7 +517,7 @@ class TermTokenTests(unittest.TestCase):
    marker=next(m for m in term_tokens.MARKER.finditer(row['translation']) if m.group(2) in ('ハイテンション','スーパーハイテンション'))
    self.assertIn(registry['internal'][marker.group(2)][int(marker.group(3))],term_tokens.expand(row['translation'],registry))
  def test_common_states_removed_without_changing_output_or_names(self):
-  registry=term_tokens.load_registry();prior=copy.deepcopy(registry)
+  registry=term_tokens.load_registry();prior=registry_before_system_cleanup(registry)
   generic=json.loads((ROOT/'reports/通用类别菜单及匿名标签退出术语管理.json').read_text(encoding='utf-8'))
   for e in generic['removed_entries']:prior['internal'][e['source']]=e['translations']
   for e in generic['glossary_changes']:prior['internal'][e['source']][e['variant']]=e['before']
@@ -573,7 +543,7 @@ class TermTokenTests(unittest.TestCase):
   record=next(e for e in message_table.parse(rebuilt)['messages'] if e['id']=='83:0000')
   self.assertEqual(bytes.fromhex(record['raw_hex']),'新毒\n'.encode('utf-8'))
  def test_generic_categories_removed_preserving_names_and_text(self):
-  registry=term_tokens.load_registry();prior=copy.deepcopy(registry)
+  registry=term_tokens.load_registry();prior=registry_before_system_cleanup(registry)
   roles=json.loads((ROOT/'reports/普通称谓职业及参数退出术语管理.json').read_text(encoding='utf-8'))
   for e in roles['removed_entries']:prior['internal'][e['source']]=e['translations']
   for e in roles['glossary_changes']:prior['internal'][e['source']][e['variant']]=e['before']
@@ -590,19 +560,30 @@ class TermTokenTests(unittest.TestCase):
   registry['internal']['倉庫']=['储藏室']
   self.assertEqual(term_tokens.expand('{{term:internal:倉庫のカギ}}',registry),'储藏室钥匙')
  def test_generic_roles_removed_preserving_proper_names(self):
-  registry=term_tokens.load_registry();old=copy.deepcopy(registry)
+  registry=term_tokens.load_registry();prior=registry_before_system_cleanup(registry);old=copy.deepcopy(prior)
   report=json.loads((ROOT/'reports/普通称谓职业及参数退出术语管理.json').read_text(encoding='utf-8'))
   removed={e['source'] for e in report['removed_entries']}
   self.assertTrue(removed.isdisjoint(registry['internal']))
   for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
   for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
   for e in report['glossary_changes']:
-   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],prior))
   for e in report['changes']:
-   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],prior))
   names=[e['after'] for e in report['changes'] if '{{term:internal:マギー}}' in e['after']]
   self.assertTrue(names);registry['internal']['マギー']=['新麦基']
   self.assertTrue(all('新麦基' in term_tokens.expand(t,registry) for t in names))
+ def test_generic_system_words_removed_preserving_names_and_text(self):
+  registry=term_tokens.load_registry();old=registry_before_system_cleanup(registry)
+  report=json.loads((ROOT/'reports/普通系统机制与物体退出术语管理.json').read_text(encoding='utf-8'))
+  removed={e['source'] for e in report['removed_entries']}
+  self.assertTrue(removed.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  for e in report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  registry['atlas']['モリー']=['新莫力']
+  self.assertEqual(term_tokens.expand('{{term:internal:スーパーモリー合体}}',registry),'超级新莫力合体')
  def test_specific_compounds_follow_component_and_allow_override(self):
   registry=term_tokens.load_registry()
   changes=json.loads((ROOT/'reports/高级草魔石大型地雷术语依赖.json').read_text(encoding='utf-8'))['changes']
@@ -629,17 +610,6 @@ class TermTokenTests(unittest.TestCase):
    existing=registry['internal'][name];registry['internal'][name]=['独立完整名']
    self.assertEqual(term_tokens.expand('{{term:internal:'+name+'}}',registry),'独立完整名')
    registry['internal'][name]=existing
- def test_merge_family_variants_follow_components_and_full_name(self):
-  registry=term_tokens.load_registry();registry['internal']['乗る']=['新骑乘']
-  self.assertEqual(term_tokens.expand('{{term:internal:乗る系|0}}',registry),'新骑乘系')
-  self.assertEqual(term_tokens.expand('{{term:internal:乗る系|1}}',registry),'『新骑乘』系')
-  changes=json.loads((ROOT/'reports/合体方式分组术语绑定.json').read_text(encoding='utf-8'))['changes']
-  self.assertEqual(len(changes),11);files={}
-  for change in changes:
-   path=change['path']
-   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
-   key=change['terms'][0];previous=registry['internal'][key];registry['internal'][key]=['新分组','新分组']
-   self.assertIn('新分组',term_tokens.expand(files[path][change['entry']]['translation'],registry));registry['internal'][key]=previous
  def test_monster_family_labels_are_independent_of_monster_names(self):
   registry=term_tokens.load_registry();registry['atlas']['スライム']=['新怪物名']
   self.assertEqual(term_tokens.expand('{{term:internal:スライム系}}',registry),'史莱姆系')
@@ -686,11 +656,9 @@ class TermTokenTests(unittest.TestCase):
    previous=registry['internal'][key];registry['internal'][key]=['更新译名']*len(previous)
    self.assertIn('更新译名',term_tokens.expand(files[c['path']][c['entry']]['translation'],registry));registry['internal'][key]=previous
  def test_dungeon_terms_preserve_context_and_compound_dependencies(self):
-  registry=term_tokens.load_registry();registry['internal']['クリスタル']=['新反射体','新材质']
-  self.assertEqual(term_tokens.expand('{{term:internal:クリスタルの階段}}',registry),'新材质楼梯')
-  registry['internal']['ワナ']=['新陷阱']
-  self.assertEqual(term_tokens.expand('{{term:internal:睡眠のワナ}}',registry),'睡眠新陷阱')
-  self.assertEqual(term_tokens.expand('{{term:internal:ドクのワナ}}',registry),'中毒新陷阱')
+  registry=term_tokens.load_registry()
+  self.assertEqual(term_tokens.expand('{{term:internal:クリスタルの階段}}',registry),'水晶楼梯')
+  registry['internal']['ドクのワナ']=['中毒新陷阱']
   poison=json.loads((ROOT/'reports/毒陷阱描述术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(poison),19)
   for change in poison:
@@ -713,10 +681,10 @@ class TermTokenTests(unittest.TestCase):
     self.assertIn('新术语',term_tokens.expand(files[path][change['entry']]['translation'],registry))
     registry['internal'][key]=previous
  def test_map_system_terms_and_components_follow_glossary(self):
-  registry=term_tokens.load_registry();registry['internal']['合体']=['新合体']
-  self.assertEqual(term_tokens.expand('{{term:internal:がったい}}',registry),'新合体')
-  self.assertEqual(term_tokens.expand('{{term:internal:合体の指輪}}',registry),'新合体之戒')
-  self.assertEqual(term_tokens.expand('{{term:internal:スーパーモリー合体}}',registry),'超级莫力新合体')
+  registry=term_tokens.load_registry();registry['internal']['合体の指輪']=['新戒指']
+  self.assertEqual(term_tokens.expand('{{term:internal:合体の指輪}}',registry),'新戒指')
+  registry['atlas']['モリー']=['新莫力']
+  self.assertEqual(term_tokens.expand('{{term:internal:スーパーモリー合体}}',registry),'超级新莫力合体')
   registry['internal']['地下牢'][0]='新地下牢'
   self.assertIn('新地下牢',term_tokens.expand('{{term:internal:ポタの大樹の地下牢}}',registry))
   report=json.loads((ROOT/'reports/心得场景机制与地点术语绑定.json').read_text(encoding='utf-8'))
