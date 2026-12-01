@@ -25,6 +25,23 @@ class CharacterMonsterScopeTests(unittest.TestCase):
             evidence['local_cache'] = '../outside.json'
             self.assertFalse(audit_character_monster_scope.evidence_current('怪物', evidence, root))
 
+    def test_atlas_identity_requires_matching_hashed_source_review(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            atlas = root / 'atlas.json'
+            atlas.write_text(json.dumps({'entries': [{'source': '怪物'}]}, ensure_ascii=False), encoding='utf-8')
+            digest = hashlib.sha256(atlas.read_bytes()).hexdigest()
+            identity = root / 'identity.json'
+            identity.write_text(json.dumps({'input_sha256': {'atlas.json': digest}, 'entries': [
+                {'source': '怪物', 'status': '其他依据待核对', 'corroborating_name_sources': ['DQM4']}
+            ]}, ensure_ascii=False), encoding='utf-8')
+            evidence = {'kind': 'atlas_identity', 'url': 'https://example.test', 'sha256': digest,
+                        'atlas_path': 'atlas.json', 'identity_report': 'identity.json'}
+            self.assertTrue(audit_character_monster_scope.evidence_current('怪物', evidence, root))
+            self.assertFalse(audit_character_monster_scope.evidence_current('别的', evidence, root))
+            atlas.write_text('{}', encoding='utf-8')
+            self.assertFalse(audit_character_monster_scope.evidence_current('怪物', evidence, root))
+
     def test_requires_original_name_and_reference(self):
         entries = [{'source': '怪物', 'category': '怪物', 'translations': ['怪兽']}]
         row = {'id': '80:0001', 'source': '怪物', 'translation': '{{term:internal:怪物}}'}

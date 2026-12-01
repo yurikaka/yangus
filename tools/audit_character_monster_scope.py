@@ -20,6 +20,22 @@ CATEGORIES = {'怪物', '角色或怪物', '角色', '角色名', '人名'}
 def evidence_current(source, evidence, root=ROOT):
     if not evidence.get('url') or not evidence.get('sha256'):
         return False
+    if evidence.get('kind') == 'atlas_identity':
+        path = (root / evidence.get('atlas_path', '')).resolve()
+        identity_path = (root / evidence.get('identity_report', '')).resolve()
+        if not path.is_relative_to(root.resolve()) or not identity_path.is_relative_to(root.resolve()):
+            return False
+        try:
+            raw = path.read_bytes()
+            identity = json.loads(identity_path.read_text(encoding='utf-8'))
+            matches = [row for row in json.loads(raw)['entries'] if row.get('source') == source]
+            verified = [row for row in identity['entries'] if row.get('source') == source and
+                        (row.get('status') == '来源日文及中文记录匹配' or
+                         (row.get('status') == '其他依据待核对' and row.get('corroborating_name_sources')))]
+            return (hashlib.sha256(raw).hexdigest() == evidence['sha256'] and len(matches) == 1
+                    and len(verified) == 1 and identity['input_sha256'].get(evidence['atlas_path']) == evidence['sha256'])
+        except (ValueError, OSError, TypeError, KeyError):
+            return False
     cache = evidence.get('local_cache')
     if not cache:
         return True
