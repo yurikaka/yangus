@@ -1,0 +1,124 @@
+{
+  "reason": "按ee技能名称与ef同编号说明逐项对照：现有中文在对应说明中保留技能名称或其动作形式，绑定词条并保留原句。冷场的故事跨片段引用同一词条并保留边界；洗脸谚语中的后一次普通洗脸不绑定。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4153,
+      "id": "ef:0017",
+      "before": "并将其轻微撞飞。",
+      "after": "并将其轻微{{term:internal:つきとばし}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4211,
+      "id": "ef:0035",
+      "before": "吐出冰之气息，",
+      "after": "吐出{{term:internal:こおりのいき|0}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4280,
+      "id": "ef:0054",
+      "before": "投掷项圈，",
+      "after": "投{{term:internal:くびわなげ}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4299,
+      "id": "ef:0061",
+      "before": "刮起狂风，",
+      "after": "刮起{{term:internal:きょうふう}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4341,
+      "id": "ef:0079",
+      "before": "用柔和的光之波动，",
+      "after": "用柔和的{{term:internal:ひかりのはどう}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4348,
+      "id": "ef:0081",
+      "before": "用冷场的",
+      "after": "用{{term:internal:冷めるストーリー#0:3}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4349,
+      "id": "ef:0081",
+      "before": "故事木偶剧，",
+      "after": "{{term:internal:冷めるストーリー#3:}}木偶剧，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4397,
+      "id": "ef:0098",
+      "before": "从口中吐出墨汁，",
+      "after": "从口中吐出{{term:internal:イカスミ}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4422,
+      "id": "ef:0105",
+      "before": "专注地在地面上画画，",
+      "after": "专注地在地面上{{term:internal:おえかき}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4424,
+      "id": "ef:0106",
+      "before": "洗脸。",
+      "after": "{{term:internal:かおをあらう}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4446,
+      "id": "ef:0113",
+      "before": "连续攻击２次。",
+      "after": "{{term:internal:れんぞくこうげき}}２次。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4488,
+      "id": "ef:0125",
+      "before": "稳住脚步",
+      "after": "{{term:internal:ふんばる}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4546,
+      "id": "ef:0134",
+      "before": "倒下时有时会留下坟墓，",
+      "after": "倒下时有时会{{term:internal:はかおとし}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4630,
+      "id": "ef:0148",
+      "before": "可以穿墙",
+      "after": "可以{{term:internal:かべぬけ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4642,
+      "id": "ef:0150",
+      "before": "任性行动。",
+      "after": "{{term:internal:きまぐれ}}行动。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4648,
+      "id": "ef:0151",
+      "before": "拼命逃跑。",
+      "after": "{{term:internal:ひっしでにげる}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4654,
+      "id": "ef:0152",
+      "before": "观察情况。",
+      "after": "{{term:internal:ようすをみる}}。"
+    }
+  ]
+}
