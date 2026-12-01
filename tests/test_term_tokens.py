@@ -182,6 +182,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'解除了中毒状态。')
   registry['internal']['毒']=['剧毒']
   self.assertEqual(term_tokens.expand(row['translation'],registry),'解除了中剧毒状态。')
+ def test_partner_poison_dialogue_follows_status_term(self):
+  registry=term_tokens.load_registry()
+  rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
+  row=next(e for e in rows if e.get('id')=='8c:2210' and '{{term:internal:毒状態|1}}' in e.get('translation',''))
+  self.assertIn('中毒',term_tokens.expand(row['translation'],registry))
+  registry['internal']['毒状態'][1]='新状态'
+  self.assertIn('新状态',term_tokens.expand(row['translation'],registry))
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

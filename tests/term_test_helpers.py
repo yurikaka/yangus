@@ -165,9 +165,14 @@ WHIP_DESCRIPTION=json.loads((ROOT/'reports/麻痹之鞭技能说明绑定.json')
 WHIP_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in WHIP_DESCRIPTION}
 POISON_FEEDBACK=json.loads((ROOT/'reports/中毒状态说明与反馈绑定.json').read_text(encoding='utf-8'))['changes']
 POISON_FEEDBACK_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in POISON_FEEDBACK}
+PARTNER_POISON=json.loads((ROOT/'reports/伙伴中毒麻痹教学绑定.json').read_text(encoding='utf-8'))['changes']
+PARTNER_POISON_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PARTNER_POISON}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PARTNER_POISON_BEFORE:
+  before,after=PARTNER_POISON_BEFORE[key]
+  if value==after:value=before
  if key in POISON_FEEDBACK_BEFORE:
   before,after=POISON_FEEDBACK_BEFORE[key]
   if value==after:value=before

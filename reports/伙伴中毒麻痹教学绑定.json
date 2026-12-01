@@ -1,0 +1,19 @@
+{
+  "reason": "对白明确并列中毒与麻痹，并说明将伙伴收回壶中可解除状态；将中毒绑定现有状态动词变体，保留现译。",
+  "changes": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10048,
+      "id": "8c:2210",
+      "before": "「中毒或{{term:internal:マヒ}}了的伙伴，",
+      "after": "「{{term:internal:毒状態|1}}或{{term:internal:マヒ}}了的伙伴，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10082,
+      "id": "8c:2222",
+      "before": "「伙伴要是中毒或{{term:internal:マヒ}}了，",
+      "after": "「伙伴要是{{term:internal:毒状態|1}}或{{term:internal:マヒ}}了，"
+    }
+  ]
+}
