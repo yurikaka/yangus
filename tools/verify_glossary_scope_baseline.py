@@ -26,9 +26,27 @@ def added_terms(baseline, registry):
     return result
 
 
+def glossary_sources(path):
+    """Read all identities, including entries with no translation variants."""
+    entries = json.loads(Path(path).read_text(encoding='utf-8'))['entries']
+    if not isinstance(entries, list):
+        raise ValueError('glossary entries must be a list')
+    sources = []
+    for entry in entries:
+        if not isinstance(entry, dict) or not isinstance(entry.get('source'), str) or not entry['source']:
+            raise ValueError('invalid glossary source')
+        sources.append(entry['source'])
+    if len(sources) != len(set(sources)):
+        raise ValueError('duplicate glossary source')
+    return sources
+
+
+def current_sources():
+    return {'internal': glossary_sources(term_tokens.INTERNAL), 'atlas': glossary_sources(term_tokens.ATLAS)}
+
 def main():
     baseline = json.loads(BASELINE.read_text(encoding='utf-8'))
-    result = added_terms(baseline, term_tokens.load_registry())
+    result = added_terms(baseline, current_sources())
     print(json.dumps({'baseline_commit': baseline['baseline_commit'], 'added': result}, ensure_ascii=False))
     if any(result.values()):
         raise SystemExit(1)
