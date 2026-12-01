@@ -400,6 +400,16 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_topic_titles_update_full_names_and_components(self):
+  registry=term_tokens.load_registry();registry['internal']['戦闘']=['新战斗']
+  self.assertEqual(term_tokens.expand('{{term:internal:戦闘勝利}}',registry),'新战斗胜利')
+  report=json.loads((ROOT/'reports/心得曲目完整标题术语绑定.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(report['changes']),18)
+  files={}
+  for c in report['changes']:
+   if c['path'] not in files:files[c['path']]=json.loads((ROOT/c['path']).read_text(encoding='utf-8'))
+   key=c['terms'][0];previous=registry['internal'][key];registry['internal'][key]=['新标题']
+   self.assertIn('新标题',term_tokens.expand(files[c['path']][c['entry']]['translation'],registry));registry['internal'][key]=previous
  def test_item_states_and_exhaustion_variants_propagate(self):
   registry=term_tokens.load_registry();registry['internal']['未識別']=['新鉴定状态']
   self.assertEqual(term_tokens.expand('{{term:internal:未識別アイテム}}',registry),'新鉴定状态道具')

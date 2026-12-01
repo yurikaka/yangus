@@ -1,6 +1,6 @@
 {
   "scope": "仅覆盖名称表扫描残项；判断不代表其他资源没有遗漏。",
-  "source_audit_sha256": "fcc4a68249e2bfbaec0b65294f70c811c86c532cf002cf545cb53314124f49e5",
+  "source_audit_sha256": "8bea3ba1064d66465cf9f77d2f216b3dae9e7f427acadf58a3b0c88df935125e",
   "entries": [
     {
       "id": "05:0000",
@@ -240,5 +240,5 @@
       "reason": "描述 NPC 蘑菇战用途的标签，缺少证据认定为专名。"
     }
   ],
-  "additional_scope": "新加入的 ea 与 ec 名称表尚待逐项判断，见 reports/心得及场景名称表待审清单.json。"
+  "additional_scope": "ea 与 ec 剩余记录已逐项判断；三处内部标签身份仍待证据，见 reports/心得及场景名称表待审清单.json。"
 }

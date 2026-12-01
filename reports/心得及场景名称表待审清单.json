@@ -1,35 +1,8 @@
 {
-  "scope": "原版名称表 ea 心得标题与 ec 场景标签中尚待人工判断的记录；不暗示每项都必须入库。",
-  "source_sha256": "fcc4a68249e2bfbaec0b65294f70c811c86c532cf002cf545cb53314124f49e5",
-  "count": 36,
+  "scope": "原版名称表 ea 心得标题与 ec 场景标签中的剩余记录逐项判断；状态表示扫描分类，不代表必须入库。",
+  "source_sha256": "8bea3ba1064d66465cf9f77d2f216b3dae9e7f427acadf58a3b0c88df935125e",
+  "count": 25,
   "entries": [
-    {
-      "id": "ea:0005",
-      "source_spans": [
-        "戦闘"
-      ],
-      "translation": "战斗",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0007",
-      "source_spans": [
-        "方向転換"
-      ],
-      "translation": "转换方向",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0011",
-      "source_spans": [
-        "ヤンガスのレベル"
-      ],
-      "translation": "{{term:atlas:ヤンガス}}的等级",
-      "status": "部分术语引用待审",
-      "decision": "待逐项判断"
-    },
     {
       "id": "ea:0013",
       "source_spans": [
@@ -37,7 +10,8 @@
       ],
       "translation": "列表的多选",
       "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。"
     },
     {
       "id": "ea:0014",
@@ -46,7 +20,8 @@
       ],
       "translation": "列表的调换",
       "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。"
     },
     {
       "id": "ea:0015",
@@ -55,7 +30,8 @@
       ],
       "translation": "让{{term:internal:モンスター}}成为伙伴",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。"
     },
     {
       "id": "ea:0016",
@@ -64,34 +40,8 @@
       ],
       "translation": "与伙伴互动",
       "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0017",
-      "source_spans": [
-        "仲間の信頼度"
-      ],
-      "translation": "伙伴的{{term:internal:信頼度}}",
-      "status": "部分术语引用待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0018",
-      "source_spans": [
-        "仲間のめいれい"
-      ],
-      "translation": "伙伴的指令",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0019",
-      "source_spans": [
-        "仲間のレベル"
-      ],
-      "translation": "伙伴的等级",
-      "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。"
     },
     {
       "id": "ea:0020",
@@ -100,52 +50,8 @@
       ],
       "translation": "放出４只以上伙伴时",
       "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0023",
-      "source_spans": [
-        "がったい状態「乗せる」"
-      ],
-      "translation": "{{term:internal:がったい}}状态「{{term:internal:乗せる}}」",
-      "status": "部分术语引用待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0024",
-      "source_spans": [
-        "がったい状態「乗る」"
-      ],
-      "translation": "{{term:internal:がったい}}状态「{{term:internal:乗る}}」",
-      "status": "部分术语引用待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0025",
-      "source_spans": [
-        "がったい状態「融合」"
-      ],
-      "translation": "{{term:internal:がったい}}状态「{{term:internal:融合}}」",
-      "status": "部分术语引用待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0026",
-      "source_spans": [
-        "がったい状態「つかまる」"
-      ],
-      "translation": "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」",
-      "status": "部分术语引用待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0035",
-      "source_spans": [
-        "隠し秘密の通路の見つけ方"
-      ],
-      "translation": "隐藏{{term:internal:秘密の通路}}的寻找方法",
-      "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "心得标题为操作、教程或条件描述；其中已有明确术语已绑定，现阶段无证据需把整个句子作为独立专名。"
     },
     {
       "id": "ec:0008",
@@ -155,7 +61,8 @@
       ],
       "translation": null,
       "status": "特殊结构待审",
-      "decision": "待逐项判断"
+      "decision": "已绑定名称，保留结构",
+      "reason": "原始记录含地点与入口两个文本片段，地点已有独立术语引用；入口为普通位置描述，ec:0039 另含 WARP 原始前缀，均保留控制结构。"
     },
     {
       "id": "ec:0009",
@@ -165,7 +72,8 @@
       ],
       "translation": null,
       "status": "特殊结构待审",
-      "decision": "待逐项判断"
+      "decision": "已绑定名称，保留结构",
+      "reason": "原始记录含地点与入口两个文本片段，地点已有独立术语引用；入口为普通位置描述，ec:0039 另含 WARP 原始前缀，均保留控制结构。"
     },
     {
       "id": "ec:0011",
@@ -174,7 +82,8 @@
       ],
       "translation": "调试房间",
       "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "调试房间或影片房间的内部用途描述，缺少作为游戏专名管理的依据。"
     },
     {
       "id": "ec:0014",
@@ -183,7 +92,8 @@
       ],
       "translation": "屋外·大树复活",
       "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "屋外场景按剧情阶段或初始状态区分的内部标签，属于场景描述。"
     },
     {
       "id": "ec:0016",
@@ -192,7 +102,8 @@
       ],
       "translation": "{{term:internal:牧舎}}　带安眠室",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "牧舍名已绑定；带或无安眠室为场景条件描述。"
     },
     {
       "id": "ec:0021",
@@ -201,7 +112,8 @@
       ],
       "translation": "{{term:internal:地下牢|1}}·逃脱前",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "地下牢名已绑定；逃脱前后为场景阶段描述。"
     },
     {
       "id": "ec:0024",
@@ -210,7 +122,8 @@
       ],
       "translation": "{{term:internal:地下牢|1}}·逃脱后",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "地下牢名已绑定；逃脱前后为场景阶段描述。"
     },
     {
       "id": "ec:0026",
@@ -219,7 +132,8 @@
       ],
       "translation": "{{term:internal:安眠所}}２Ｆ",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "安眠所名已绑定；楼层数字为位置描述，保留原有字符。"
     },
     {
       "id": "ec:0027",
@@ -228,7 +142,8 @@
       ],
       "translation": "{{term:internal:安眠所}}１Ｆ",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "安眠所名已绑定；楼层数字为位置描述，保留原有字符。"
     },
     {
       "id": "ec:0028",
@@ -237,7 +152,8 @@
       ],
       "translation": "{{term:internal:牧舎}}　无安眠室",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "牧舍名已绑定；带或无安眠室为场景条件描述。"
     },
     {
       "id": "ec:0031",
@@ -246,7 +162,8 @@
       ],
       "translation": "屋外·初期",
       "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "屋外场景按剧情阶段或初始状态区分的内部标签，属于场景描述。"
     },
     {
       "id": "ec:0032",
@@ -255,7 +172,8 @@
       ],
       "translation": "屋外·{{term:internal:倉庫}}",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "仓库、特鲁尼克店或保险店已绑定；屋外为场景方位描述。"
     },
     {
       "id": "ec:0033",
@@ -264,7 +182,8 @@
       ],
       "translation": "屋外·{{term:internal:トルネコ店}}",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "仓库、特鲁尼克店或保险店已绑定；屋外为场景方位描述。"
     },
     {
       "id": "ec:0034",
@@ -273,7 +192,8 @@
       ],
       "translation": "屋外·{{term:internal:保険屋}}",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "仓库、特鲁尼克店或保险店已绑定；屋外为场景方位描述。"
     },
     {
       "id": "ec:0035",
@@ -282,7 +202,8 @@
       ],
       "translation": "屋外·帕拉帕拉",
       "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "待身份证据",
+      "reason": "场景标签包含パラパラ或メチャ；现有记录不足以确认这些片段是角色、事件还是内部标识，避免建立错误专名依赖。"
     },
     {
       "id": "ec:0036",
@@ -291,7 +212,8 @@
       ],
       "translation": "屋外·紫空梅查",
       "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "待身份证据",
+      "reason": "场景标签包含パラパラ或メチャ；现有记录不足以确认这些片段是角色、事件还是内部标识，避免建立错误专名依赖。"
     },
     {
       "id": "ec:0037",
@@ -300,7 +222,8 @@
       ],
       "translation": "屋外·青空梅查",
       "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "待身份证据",
+      "reason": "场景标签包含パラパラ或メチャ；现有记录不足以确认这些片段是角色、事件还是内部标识，避免建立错误专名依赖。"
     },
     {
       "id": "ec:0038",
@@ -309,7 +232,8 @@
       ],
       "translation": "{{term:atlas:ヤンガス}}的梦",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "杨格斯名字已绑定；梦为普通剧情场景描述。"
     },
     {
       "id": "ec:0039",
@@ -319,7 +243,8 @@
       ],
       "translation": null,
       "status": "特殊结构待审",
-      "decision": "待逐项判断"
+      "decision": "已绑定名称，保留结构",
+      "reason": "原始记录含地点与入口两个文本片段，地点已有独立术语引用；入口为普通位置描述，ec:0039 另含 WARP 原始前缀，均保留控制结构。"
     },
     {
       "id": "ec:0040",
@@ -328,7 +253,8 @@
       ],
       "translation": "影片房间",
       "status": "字面待审",
-      "decision": "待逐项判断"
+      "decision": "保留描述",
+      "reason": "调试房间或影片房间的内部用途描述，缺少作为游戏专名管理的依据。"
     }
   ]
 }

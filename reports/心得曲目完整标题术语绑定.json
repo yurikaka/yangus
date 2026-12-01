@@ -1,0 +1,235 @@
+{
+  "scope": "明确的心得标题及曲目名称；保留组合词依赖与现有文本。",
+  "counts": {
+    "仲間のレベル": 3,
+    "戦闘": 1,
+    "方向転換": 1,
+    "ヤンガスのレベル": 1,
+    "仲間の信頼度": 4,
+    "仲間のめいれい": 1,
+    "がったい状態「乗せる」": 1,
+    "がったい状態「乗る」": 1,
+    "がったい状態「融合」": 1,
+    "がったい状態「つかまる」": 1,
+    "隠し秘密の通路の見つけ方": 1,
+    "戦闘勝利": 2
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 129,
+      "id": "f2:0140",
+      "span": 0,
+      "before": "带回伙伴的等级",
+      "after": "带回{{term:internal:仲間のレベル}}",
+      "terms": [
+        "仲間のレベル"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 454,
+      "id": "f3:0045",
+      "span": 0,
+      "before": "战斗胜利",
+      "after": "{{term:internal:戦闘勝利}}",
+      "terms": [
+        "戦闘勝利"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3535,
+      "id": "ea:0005",
+      "span": 0,
+      "before": "战斗",
+      "after": "{{term:internal:戦闘}}",
+      "terms": [
+        "戦闘"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3537,
+      "id": "ea:0007",
+      "span": 0,
+      "before": "转换方向",
+      "after": "{{term:internal:方向転換}}",
+      "terms": [
+        "方向転換"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3541,
+      "id": "ea:0011",
+      "span": 0,
+      "before": "{{term:atlas:ヤンガス}}的等级",
+      "after": "{{term:internal:ヤンガスのレベル}}",
+      "terms": [
+        "ヤンガスのレベル"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3547,
+      "id": "ea:0017",
+      "span": 0,
+      "before": "伙伴的{{term:internal:信頼度}}",
+      "after": "{{term:internal:仲間の信頼度}}",
+      "terms": [
+        "仲間の信頼度"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3548,
+      "id": "ea:0018",
+      "span": 0,
+      "before": "伙伴的指令",
+      "after": "{{term:internal:仲間のめいれい}}",
+      "terms": [
+        "仲間のめいれい"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3549,
+      "id": "ea:0019",
+      "span": 0,
+      "before": "伙伴的等级",
+      "after": "{{term:internal:仲間のレベル}}",
+      "terms": [
+        "仲間のレベル"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3553,
+      "id": "ea:0023",
+      "span": 0,
+      "before": "{{term:internal:がったい}}状态「{{term:internal:乗せる}}」",
+      "after": "{{term:internal:がったい状態「乗せる」}}",
+      "terms": [
+        "がったい状態「乗せる」"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3554,
+      "id": "ea:0024",
+      "span": 0,
+      "before": "{{term:internal:がったい}}状态「{{term:internal:乗る}}」",
+      "after": "{{term:internal:がったい状態「乗る」}}",
+      "terms": [
+        "がったい状態「乗る」"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3555,
+      "id": "ea:0025",
+      "span": 0,
+      "before": "{{term:internal:がったい}}状态「{{term:internal:融合}}」",
+      "after": "{{term:internal:がったい状態「融合」}}",
+      "terms": [
+        "がったい状態「融合」"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3556,
+      "id": "ea:0026",
+      "span": 0,
+      "before": "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」",
+      "after": "{{term:internal:がったい状態「つかまる」}}",
+      "terms": [
+        "がったい状態「つかまる」"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3565,
+      "id": "ea:0035",
+      "span": 0,
+      "before": "隐藏{{term:internal:秘密の通路}}的寻找方法",
+      "after": "{{term:internal:隠し秘密の通路の見つけ方}}",
+      "terms": [
+        "隠し秘密の通路の見つけ方"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2784,
+      "id": "82:0494",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「这样伙伴的{{term:internal:信頼度}}",
+      "after": "{{term:atlas:モリー}}「这样{{term:internal:仲間の信頼度}}",
+      "terms": [
+        "仲間の信頼度"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 473,
+      "id": "7c:0009",
+      "span": 2,
+      "before": "提升伙伴的{{term:internal:信頼度}}。",
+      "after": "提升{{term:internal:仲間の信頼度}}。",
+      "terms": [
+        "仲間の信頼度"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2401,
+      "id": "83:0218",
+      "span": 0,
+      "before": "战斗胜利",
+      "after": "{{term:internal:戦闘勝利}}",
+      "terms": [
+        "戦闘勝利"
+      ],
+      "reason": "原文完整心得或曲目标题，保留现译和已有术语组成关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3836,
+      "id": "eb:0035",
+      "span": 3,
+      "before": "伙伴的{{term:internal:信頼度}}高的话，",
+      "after": "{{term:internal:仲間の信頼度}}高的话，",
+      "terms": [
+        "仲間の信頼度"
+      ],
+      "reason": "完整名称在同记录的相邻片段中移动，按原文绑定并保留原有控制边界。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2863,
+      "id": "82:0525",
+      "span": 1,
+      "before": "看来伙伴的等级提升了！",
+      "after": "看来{{term:internal:仲間のレベル}}提升了！",
+      "terms": [
+        "仲間のレベル"
+      ],
+      "reason": "完整名称在同记录的相邻片段中移动，按原文绑定并保留原有控制边界。"
+    }
+  ]
+}

@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "70bd510acd6a70e25ee9c85bf5bce2e718a3101c3195fd1a719afa3f82e70f8d",
+  "structured_input_sha256": "5e9e3adcf186e8fcdd47e396550623258f8b6772b8f8e2d0012b50c11707358b",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "5809d5439ee20eaaa0fc3455ff2a61551d81890bb6df50a39fd6be1af4fd4850"
+    "translation/glossary_internal.json": "855d9ec7d4fa36746b8dc81082a0a32a606f8018b93314b7e2ae40adc9696400"
   },
   "summary": {
     "00": {
@@ -114,9 +114,9 @@
     },
     "ea": {
       "占位或非名称": 14,
-      "字面待审": 8,
-      "完整术语引用": 24,
-      "部分术语引用待审": 8
+      "字面待审": 4,
+      "完整术语引用": 35,
+      "部分术语引用待审": 1
     },
     "ec": {
       "字面待审": 7,
@@ -15836,9 +15836,9 @@
       "source_spans": [
         "戦闘"
       ],
-      "translation": "战斗",
+      "translation": "{{term:internal:戦闘}}",
       "expanded_translation": "战斗",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0006",
@@ -15854,9 +15854,9 @@
       "source_spans": [
         "方向転換"
       ],
-      "translation": "转换方向",
+      "translation": "{{term:internal:方向転換}}",
       "expanded_translation": "转换方向",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0008",
@@ -15890,9 +15890,9 @@
       "source_spans": [
         "ヤンガスのレベル"
       ],
-      "translation": "{{term:atlas:ヤンガス}}的等级",
+      "translation": "{{term:internal:ヤンガスのレベル}}",
       "expanded_translation": "杨格斯的等级",
-      "status": "部分术语引用待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0012",
@@ -15944,27 +15944,27 @@
       "source_spans": [
         "仲間の信頼度"
       ],
-      "translation": "伙伴的{{term:internal:信頼度}}",
+      "translation": "{{term:internal:仲間の信頼度}}",
       "expanded_translation": "伙伴的信赖度",
-      "status": "部分术语引用待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0018",
       "source_spans": [
         "仲間のめいれい"
       ],
-      "translation": "伙伴的指令",
+      "translation": "{{term:internal:仲間のめいれい}}",
       "expanded_translation": "伙伴的指令",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0019",
       "source_spans": [
         "仲間のレベル"
       ],
-      "translation": "伙伴的等级",
+      "translation": "{{term:internal:仲間のレベル}}",
       "expanded_translation": "伙伴的等级",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0020",
@@ -15998,36 +15998,36 @@
       "source_spans": [
         "がったい状態「乗せる」"
       ],
-      "translation": "{{term:internal:がったい}}状态「{{term:internal:乗せる}}」",
+      "translation": "{{term:internal:がったい状態「乗せる」}}",
       "expanded_translation": "合体状态「头顶」",
-      "status": "部分术语引用待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0024",
       "source_spans": [
         "がったい状態「乗る」"
       ],
-      "translation": "{{term:internal:がったい}}状态「{{term:internal:乗る}}」",
+      "translation": "{{term:internal:がったい状態「乗る」}}",
       "expanded_translation": "合体状态「骑乘」",
-      "status": "部分术语引用待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0025",
       "source_spans": [
         "がったい状態「融合」"
       ],
-      "translation": "{{term:internal:がったい}}状态「{{term:internal:融合}}」",
+      "translation": "{{term:internal:がったい状態「融合」}}",
       "expanded_translation": "合体状态「融合」",
-      "status": "部分术语引用待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0026",
       "source_spans": [
         "がったい状態「つかまる」"
       ],
-      "translation": "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」",
+      "translation": "{{term:internal:がったい状態「つかまる」}}",
       "expanded_translation": "合体状态「抓附」",
-      "status": "部分术语引用待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0027",
@@ -16106,9 +16106,9 @@
       "source_spans": [
         "隠し秘密の通路の見つけ方"
       ],
-      "translation": "隐藏{{term:internal:秘密の通路}}的寻找方法",
+      "translation": "{{term:internal:隠し秘密の通路の見つけ方}}",
       "expanded_translation": "隐藏秘密通道的寻找方法",
-      "status": "部分术语引用待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0036",
