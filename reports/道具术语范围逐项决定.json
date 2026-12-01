@@ -349,6 +349,248 @@
       ],
       "decision": "保留",
       "reason": "以DQ系列角色米尔德拉斯命名的特定魔石，名称引用该角色。"
+    },
+    {
+      "source": "パデキアの根っこ",
+      "translations": [
+        "帕德奇亚之根"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "帕德奇亚是DQ系列虚构植物名称，该词条标识其根部；目前无单独的帕德奇亚词条。"
+    },
+    {
+      "source": "不思議のハンマー",
+      "translations": [
+        "不可思议之锤"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "本作与不可思议之壶相关的剧情关键道具，保留现有具名道具。"
+    },
+    {
+      "source": "不思議の壷",
+      "translations": [
+        "不可思议的壶"
+      ],
+      "references": [],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "本作剧情核心的不可思议之壶，也是已有壶中世界地点名称的组成部分。"
+    },
+    {
+      "source": "大樹の水差し",
+      "translations": [
+        "大树的水壶"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "本作波塔大树剧情中的特定水壶，保留现有关键道具名称。"
+    },
+    {
+      "source": "スノキアの根っこ",
+      "translations": [
+        "斯诺奇亚之根"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "斯诺奇亚是本作虚构植物名称，该词条标识其根部；目前无单独的斯诺奇亚词条。"
+    },
+    {
+      "source": "くさなぎの剣",
+      "translations": [
+        "草薙剑"
+      ],
+      "references": [
+        {
+          "status": "no-zh-anywhere",
+          "url": "https://dragonquest.fandom.com/wiki/Orochi%27s_sword",
+          "english": "Orochi's sword",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "DQ系列具名武器，现有外部道具资料提供同一日文名称对应依据。"
+    },
+    {
+      "source": "スライムハンマー",
+      "translations": [
+        "{{term:atlas:スライム}}锤"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "スライム",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "DQ系列史莱姆相关具名装备，名称引用已有怪物名称。"
+    },
+    {
+      "source": "はぐれメタルの剣",
+      "translations": [
+        "{{term:atlas:はぐれメタル}}之剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "はぐれメタル",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "DQ系列流浪金属史莱姆相关装备，名称引用已有怪物名称。"
+    },
+    {
+      "source": "メタルキングの剣",
+      "translations": [
+        "{{term:atlas:メタルキング}}之剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "メタルキング",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "DQ系列金属史莱姆王相关装备，名称引用已有怪物名称。"
+    },
+    {
+      "source": "メタルキングの槍",
+      "translations": [
+        "{{term:atlas:メタルキング}}之枪"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "メタルキング",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "DQ系列金属史莱姆王相关装备，名称引用已有怪物名称。"
+    },
+    {
+      "source": "ザキの杖",
+      "translations": [
+        "扎奇之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "名称包含DQ系列即死咒文ザキ；目前没有独立ザキ词条，保留原有完整词条。"
+    },
+    {
+      "source": "ドルイドの杖",
+      "translations": [
+        "{{term:atlas:ドルイド}}之杖"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ドルイド",
+          "valid": true
+        }
+      ],
+      "decision": "保留",
+      "reason": "以DQ怪物德鲁伊命名的法杖，名称引用已有怪物名称。"
+    },
+    {
+      "source": "不思議の水差し",
+      "translations": [
+        "不可思议的水壶"
+      ],
+      "references": [],
+      "nested_terms": [],
+      "decision": "保留",
+      "reason": "本作剧情中的特定不可思议水壶，与大树水壶作为不同现有道具名称管理。"
     }
   ]
 }

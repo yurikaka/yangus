@@ -4,13 +4,13 @@
   "input_sha256": {
     "translation/glossary_internal.json": "9a7b70a55dc495d552955fbd11f472c27c9866867d5505dabc20ea1c4fbfdcbb",
     "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
-    "reports/道具术语范围逐项决定.json": "4a57ceba193782236660b01384bdf426db844ac098f6cf9529a4aa5584a501c9",
+    "reports/道具术语范围逐项决定.json": "ea758a91b1ca71984fb862adde5d5f9f3c46d49096ad5da5ada167d93a132b61",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8"
   },
   "count": 76,
   "decisions": {
-    "人工确认保留": 16,
-    "待逐项判断": 60
+    "人工确认保留": 29,
+    "待逐项判断": 47
   },
   "entries": [
     {
@@ -52,8 +52,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "帕德奇亚是DQ系列虚构植物名称，该词条标识其根部；目前无单独的帕德奇亚词条。",
       "decision_stale": false
     },
     {
@@ -70,8 +70,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作与不可思议之壶相关的剧情关键道具，保留现有具名道具。",
       "decision_stale": false
     },
     {
@@ -81,8 +81,8 @@
       ],
       "references": [],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作剧情核心的不可思议之壶，也是已有壶中世界地点名称的组成部分。",
       "decision_stale": false
     },
     {
@@ -99,8 +99,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作波塔大树剧情中的特定水壶，保留现有关键道具名称。",
       "decision_stale": false
     },
     {
@@ -171,8 +171,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "斯诺奇亚是本作虚构植物名称，该词条标识其根部；目前无单独的斯诺奇亚词条。",
       "decision_stale": false
     },
     {
@@ -851,8 +851,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列具名武器，现有外部道具资料提供同一日文名称对应依据。",
       "decision_stale": false
     },
     {
@@ -912,8 +912,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列史莱姆相关具名装备，名称引用已有怪物名称。",
       "decision_stale": false
     },
     {
@@ -955,8 +955,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列流浪金属史莱姆相关装备，名称引用已有怪物名称。",
       "decision_stale": false
     },
     {
@@ -1142,8 +1142,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列金属史莱姆王相关装备，名称引用已有怪物名称。",
       "decision_stale": false
     },
     {
@@ -1167,8 +1167,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ系列金属史莱姆王相关装备，名称引用已有怪物名称。",
       "decision_stale": false
     },
     {
@@ -1364,8 +1364,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "名称包含DQ系列即死咒文ザキ；目前没有独立ザキ词条，保留原有完整词条。",
       "decision_stale": false
     },
     {
@@ -1407,8 +1407,8 @@
           "valid": true
         }
       ],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "以DQ怪物德鲁伊命名的法杖，名称引用已有怪物名称。",
       "decision_stale": false
     },
     {
@@ -1454,8 +1454,8 @@
       ],
       "references": [],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "",
+      "scope_decision": "人工确认保留",
+      "reason": "本作剧情中的特定不可思议水壶，与大树水壶作为不同现有道具名称管理。",
       "decision_stale": false
     }
   ]
