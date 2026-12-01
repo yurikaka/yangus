@@ -25,6 +25,21 @@ class CharacterMonsterScopeTests(unittest.TestCase):
             evidence['local_cache'] = '../outside.json'
             self.assertFalse(audit_character_monster_scope.evidence_current('怪物', evidence, root))
 
+    def test_story_evidence_requires_current_text_and_exact_reference(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / 'story.json'
+            row = {'id': '1', 'source': '名前「こんにちは', 'translation': '{{term:internal:名前}}「你好'}
+            path.write_text(json.dumps([row], ensure_ascii=False), encoding='utf-8')
+            evidence = {'kind': 'story_text', 'path': 'story.json', 'entry': 0, 'id': '1',
+                        'japanese': row['source'], 'tagged': row['translation'],
+                        'sha256': hashlib.sha256(path.read_bytes()).hexdigest()}
+            self.assertTrue(audit_character_monster_scope.evidence_current('名前', evidence, root))
+            self.assertFalse(audit_character_monster_scope.evidence_current('別名', evidence, root))
+            row['translation'] = '姓名「你好'
+            path.write_text(json.dumps([row], ensure_ascii=False), encoding='utf-8')
+            self.assertFalse(audit_character_monster_scope.evidence_current('名前', evidence, root))
+
     def test_game_roster_extract_requires_exact_entry_and_source_hash(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

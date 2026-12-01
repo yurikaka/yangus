@@ -18,6 +18,19 @@ CATEGORIES = {'怪物', '角色或怪物', '角色', '角色名', '人名'}
 
 
 def evidence_current(source, evidence, root=ROOT):
+    if evidence.get('kind') == 'story_text':
+        path = (root / evidence.get('path', '')).resolve()
+        if not path.is_relative_to(root.resolve()) or not path.is_file():
+            return False
+        try:
+            raw = path.read_bytes()
+            row = json.loads(raw)[evidence['entry']]
+            return (hashlib.sha256(raw).hexdigest() == evidence['sha256'] and row.get('id') == evidence.get('id')
+                    and row.get('source') == evidence['japanese'] and row.get('translation') == evidence['tagged']
+                    and source in row.get('source', '')
+                    and '{{term:internal:' + source + '}}' in row.get('translation', ''))
+        except (ValueError, OSError, IndexError, TypeError, KeyError):
+            return False
     if not evidence.get('url') or not evidence.get('sha256'):
         return False
     if evidence.get('kind') == 'game_roster_extract':

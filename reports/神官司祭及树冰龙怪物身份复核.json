@@ -2202,6 +2202,135 @@
         "sha256": "204dbf96631717e1d78109134d0f46398d3726d6d9ad271da0236e7d4311d85c",
         "extract_path": "reports/本作伙伴怪物日文名册来源核对.json"
       }
+    },
+    {
+      "source": "インヘーラー",
+      "category": "人名",
+      "translations": [
+        "因海勒"
+      ],
+      "ids": [
+        "80:0267",
+        "80:0298",
+        "80:0313"
+      ],
+      "decision": "保留",
+      "reason": "本作剧情或字幕中以该日文名称指代具体角色或怪物；名称表编号与原始游戏文本一致。",
+      "evidence": {
+        "kind": "story_text",
+        "path": "translation/battle_messages_draft.json",
+        "entry": 2136,
+        "id": "82:0236",
+        "japanese": "インヘーラー「ぐぶぅ……うむむ。",
+        "tagged": "{{term:internal:インヘーラー}}「咕呜……唔唔。",
+        "sha256": "1371968c9b054abaa3a4c86a832c99b0952d423496184aaaa203a65f95eb6137"
+      }
+    },
+    {
+      "source": "ポッピ",
+      "category": "人名",
+      "translations": [
+        "波比"
+      ],
+      "ids": [
+        "80:0015"
+      ],
+      "decision": "保留",
+      "reason": "本作剧情或字幕中以该日文名称指代具体角色或怪物；名称表编号与原始游戏文本一致。",
+      "evidence": {
+        "kind": "story_text",
+        "path": "translation/opening_events_draft.json",
+        "entry": 240,
+        "id": "83:0124",
+        "japanese": "中に　ポッピのらくがき帳が　入っていた！",
+        "tagged": "里面有{{term:internal:ポッピ}}的涂鸦本！",
+        "sha256": "ecf3a97bf94e25b73dab47ce06f550e5a520cf95b89e327ac05a6a9153b46c2f"
+      }
+    },
+    {
+      "source": "ヤンパー",
+      "category": "人名",
+      "translations": [
+        "杨帕"
+      ],
+      "ids": [
+        "80:0008"
+      ],
+      "decision": "保留",
+      "reason": "本作剧情或字幕中以该日文名称指代具体角色或怪物；名称表编号与原始游戏文本一致。",
+      "evidence": {
+        "kind": "story_text",
+        "path": "translation/opening_events_draft.json",
+        "entry": 6,
+        "id": "83:0002",
+        "japanese": "ヤンパー「ぐぅおーう　ぐぅおーう……。",
+        "tagged": "{{term:internal:ヤンパー}}「呼噜——呼噜——……",
+        "sha256": "ecf3a97bf94e25b73dab47ce06f550e5a520cf95b89e327ac05a6a9153b46c2f"
+      }
+    },
+    {
+      "source": "ドリー",
+      "category": "怪物",
+      "translations": [
+        "多利"
+      ],
+      "ids": [
+        "80:0048"
+      ],
+      "decision": "保留",
+      "reason": "本作剧情或字幕中以该日文名称指代具体角色或怪物；名称表编号与原始游戏文本一致。",
+      "evidence": {
+        "kind": "story_text",
+        "path": "translation/mov_scripts/mov00_09.json",
+        "entry": 16,
+        "id": null,
+        "japanese": "「このドリーは\t人をおそうことなど　ないのに」",
+        "tagged": "「这{{term:internal:ドリー}}呀\t可是不会袭击人的」",
+        "sha256": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010"
+      }
+    },
+    {
+      "source": "マリー",
+      "category": "角色名",
+      "translations": [
+        "玛丽"
+      ],
+      "ids": [
+        "80:0046"
+      ],
+      "decision": "保留",
+      "reason": "本作剧情或字幕中以该日文名称指代具体角色或怪物；名称表编号与原始游戏文本一致。",
+      "evidence": {
+        "kind": "story_text",
+        "path": "translation/shared_scenes/slot-4745.json",
+        "entry": 662,
+        "id": "83:0223",
+        "japanese": "マリー「これからは　私も　モリーちゃんと",
+        "tagged": "{{term:internal:マリー}}「以后我也会和{{term:atlas:モリー}}酱",
+        "sha256": "eb0c9a3d9fabd575ba06232bee7a5422bab2ce08b709b2b1133638dd8acb7231"
+      }
+    },
+    {
+      "source": "トルネコ",
+      "category": "角色",
+      "translations": [
+        "特鲁尼克"
+      ],
+      "ids": [
+        "80:0005",
+        "80:0006"
+      ],
+      "decision": "保留",
+      "reason": "本作剧情或字幕中以该日文名称指代具体角色或怪物；名称表编号与原始游戏文本一致。",
+      "evidence": {
+        "kind": "story_text",
+        "path": "translation/opening_events_draft.json",
+        "entry": 162,
+        "id": "83:0079",
+        "japanese": "トルネコは　足もとをしらべた。",
+        "tagged": "{{term:internal:トルネコ}}调查了脚下。",
+        "sha256": "ecf3a97bf94e25b73dab47ce06f550e5a520cf95b89e327ac05a6a9153b46c2f"
+      }
     }
   ]
 }
