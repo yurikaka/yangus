@@ -1,0 +1,572 @@
+{
+  "reason": "名称表中的普通戒指和护符效果描述退出术语管理，含DQ专名的饰品继续保留。",
+  "reasons": {
+    "呪いよけのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "ワナよけの指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "すばやさの指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "眠らずのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "会心の指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "遠投のお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "命の指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "おたからの指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "ちからの指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "しびれずのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "ハラヘラズのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "黄金のお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "ハラペコの指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "ぬすみよけのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "通過のお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "回復の指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "へた投げのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "命中の指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "サビずのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "しあわせの指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "毒よけのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "ハンターのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "合体の指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "幸運の指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "ハラモチの指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "狩人の指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "よくみえのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "ワナぬけのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "まもりの指輪": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。",
+    "まんぷくのお守り": "普通戒指或护符的效果、用途或材质描述，非本作或DQ系列专有名称。"
+  },
+  "removed_entries": [
+    {
+      "source": "呪いよけのお守り",
+      "translations": [
+        "防咒护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ワナよけの指輪",
+      "translations": [
+        "避阱之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "すばやさの指輪",
+      "translations": [
+        "敏捷之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "眠らずのお守り",
+      "translations": [
+        "不眠护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "会心の指輪",
+      "translations": [
+        "会心之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "遠投のお守り",
+      "translations": [
+        "远投护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "命の指輪",
+      "translations": [
+        "生命之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "おたからの指輪",
+      "translations": [
+        "宝物之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ちからの指輪",
+      "translations": [
+        "力量之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "しびれずのお守り",
+      "translations": [
+        "防麻护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ハラヘラズのお守り",
+      "translations": [
+        "不饿护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "黄金のお守り",
+      "translations": [
+        "黄金护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ハラペコの指輪",
+      "translations": [
+        "易饿之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ぬすみよけのお守り",
+      "translations": [
+        "防盗护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "通過のお守り",
+      "translations": [
+        "穿透护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "回復の指輪",
+      "translations": [
+        "恢复之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "へた投げのお守り",
+      "translations": [
+        "拙投护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "命中の指輪",
+      "translations": [
+        "命中之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "サビずのお守り",
+      "translations": [
+        "防锈护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "しあわせの指輪",
+      "translations": [
+        "幸福之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "毒よけのお守り",
+      "translations": [
+        "防毒护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ハンターのお守り",
+      "translations": [
+        "猎人护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "合体の指輪",
+      "translations": [
+        "合体之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "幸運の指輪",
+      "translations": [
+        "幸运之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ハラモチの指輪",
+      "translations": [
+        "耐饿之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "狩人の指輪",
+      "translations": [
+        "猎人之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "よくみえのお守り",
+      "translations": [
+        "明目护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ワナぬけのお守り",
+      "translations": [
+        "脱阱护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "まもりの指輪",
+      "translations": [
+        "守护之戒"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "まんぷくのお守り",
+      "translations": [
+        "满腹护符"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    }
+  ],
+  "glossary_changes": [],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 484,
+      "id": "02:0000",
+      "before": "{{term:internal:命の指輪}}",
+      "after": "生命之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 485,
+      "id": "02:0001",
+      "before": "{{term:internal:おたからの指輪}}",
+      "after": "宝物之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 486,
+      "id": "02:0002",
+      "before": "{{term:internal:会心の指輪}}",
+      "after": "会心之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 487,
+      "id": "02:0003",
+      "before": "{{term:internal:回復の指輪}}",
+      "after": "恢复之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 488,
+      "id": "02:0004",
+      "before": "{{term:internal:狩人の指輪}}",
+      "after": "猎人之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 489,
+      "id": "02:0005",
+      "before": "{{term:internal:合体の指輪}}",
+      "after": "合体之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 491,
+      "id": "02:0007",
+      "before": "{{term:internal:幸運の指輪}}",
+      "after": "幸运之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 492,
+      "id": "02:0008",
+      "before": "{{term:internal:しあわせの指輪}}",
+      "after": "幸福之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 493,
+      "id": "02:0009",
+      "before": "{{term:internal:すばやさの指輪}}",
+      "after": "敏捷之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 494,
+      "id": "02:0010",
+      "before": "{{term:internal:ちからの指輪}}",
+      "after": "力量之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 495,
+      "id": "02:0011",
+      "before": "{{term:internal:ハラペコの指輪}}",
+      "after": "易饿之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 496,
+      "id": "02:0012",
+      "before": "{{term:internal:ハラモチの指輪}}",
+      "after": "耐饿之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 497,
+      "id": "02:0013",
+      "before": "{{term:internal:まもりの指輪}}",
+      "after": "守护之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 498,
+      "id": "02:0014",
+      "before": "{{term:internal:命中の指輪}}",
+      "after": "命中之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 499,
+      "id": "02:0015",
+      "before": "{{term:internal:ワナよけの指輪}}",
+      "after": "避阱之戒"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 511,
+      "id": "03:0001",
+      "before": "{{term:internal:遠投のお守り}}",
+      "after": "远投护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 512,
+      "id": "03:0002",
+      "before": "{{term:internal:黄金のお守り}}",
+      "after": "黄金护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 513,
+      "id": "03:0003",
+      "before": "{{term:internal:サビずのお守り}}",
+      "after": "防锈护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 514,
+      "id": "03:0004",
+      "before": "{{term:internal:しびれずのお守り}}",
+      "after": "防麻护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 515,
+      "id": "03:0005",
+      "before": "{{term:internal:通過のお守り}}",
+      "after": "穿透护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 516,
+      "id": "03:0006",
+      "before": "{{term:internal:毒よけのお守り}}",
+      "after": "防毒护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 517,
+      "id": "03:0007",
+      "before": "{{term:internal:ぬすみよけのお守り}}",
+      "after": "防盗护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 519,
+      "id": "03:0009",
+      "before": "{{term:internal:眠らずのお守り}}",
+      "after": "不眠护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 520,
+      "id": "03:0010",
+      "before": "{{term:internal:呪いよけのお守り}}",
+      "after": "防咒护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 521,
+      "id": "03:0011",
+      "before": "{{term:internal:ハラヘラズのお守り}}",
+      "after": "不饿护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 522,
+      "id": "03:0012",
+      "before": "{{term:internal:ハンターのお守り}}",
+      "after": "猎人护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 523,
+      "id": "03:0013",
+      "before": "{{term:internal:へた投げのお守り}}",
+      "after": "拙投护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 524,
+      "id": "03:0014",
+      "before": "{{term:internal:まんぷくのお守り}}",
+      "after": "满腹护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 525,
+      "id": "03:0015",
+      "before": "{{term:internal:よくみえのお守り}}",
+      "after": "明目护符"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 526,
+      "id": "03:0016",
+      "before": "{{term:internal:ワナぬけのお守り}}",
+      "after": "脱阱护符"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2299,
+      "id": "82:0309",
+      "before": "{{term:internal:会心の指輪}}（临时）！",
+      "after": "会心之戒（临时）！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9324,
+      "id": "8c:1942",
+      "before": "{{term:internal:遠投のお守り}}后，",
+      "after": "远投护符后，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9348,
+      "id": "8c:1950",
+      "before": "{{term:internal:遠投のお守り}}，再投出",
+      "after": "远投护符，再投出"
+    }
+  ],
+  "atlas_changes": []
+}
