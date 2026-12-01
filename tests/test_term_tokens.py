@@ -51,6 +51,12 @@ class TermTokenTests(unittest.TestCase):
   registry['atlas']['ヤンガス']=['杨']
   self.assertEqual(term_tokens.expand(marker,registry),'杨')
   with self.assertRaises(ValueError):term_tokens.expand('{{term:atlas:ヤンガス@unknown}}',registry)
+ def test_dungeon_context_variants_remain_in_glossary(self):
+  registry=term_tokens.load_registry()
+  texts=['{{term:internal:おそろしの大水道|0}}','{{term:internal:おそろしの大水道|1}}']
+  self.assertEqual([term_tokens.expand(t,registry) for t in texts],['恐怖大水道','恐怖的大水道'])
+  registry['internal']['おそろしの大水道']=['新水道','新的水道']
+  self.assertEqual([term_tokens.expand(t,registry) for t in texts],['新水道','新的水道'])
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]

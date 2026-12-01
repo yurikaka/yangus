@@ -1,0 +1,61 @@
+{
+  "reason": "同一迷宫在名称表和三处场景中分别使用“恐怖大水道”和“恐怖的大水道”。为保证构建字节不变，在同一术语条目保留两个显式译法；修改名称时应在词库内同时更新两个语境变体。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2320,
+      "id": "8f:0030",
+      "before": "{{term:internal:おそろしの大水道}}",
+      "after": "{{term:internal:おそろしの大水道|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2346,
+      "id": "8f:0056",
+      "before": "{{term:internal:おそろしの大水道}}",
+      "after": "{{term:internal:おそろしの大水道|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2365,
+      "id": "8f:0075",
+      "before": "{{term:internal:おそろしの大水道}}",
+      "after": "{{term:internal:おそろしの大水道|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2384,
+      "id": "8f:0094",
+      "before": "{{term:internal:おそろしの大水道}}",
+      "after": "{{term:internal:おそろしの大水道|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2403,
+      "id": "8f:0113",
+      "before": "{{term:internal:おそろしの大水道}}",
+      "after": "{{term:internal:おそろしの大水道|0}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2430,
+      "id": "83:0233",
+      "before": "要前往迷宫Ｑ（恐怖的大水道）的",
+      "after": "要前往迷宫Ｑ（{{term:internal:おそろしの大水道|1}}）的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2466,
+      "id": "83:0251",
+      "before": "设置为迷宫Ｑ（恐怖的大水道）的",
+      "after": "设置为迷宫Ｑ（{{term:internal:おそろしの大水道|1}}）的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2681,
+      "id": "83:0275",
+      "before": "恐怖的大水道",
+      "after": "{{term:internal:おそろしの大水道|1}}"
+    }
+  ]
+}
