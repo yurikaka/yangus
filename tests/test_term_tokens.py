@@ -403,6 +403,18 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_specific_compounds_follow_component_and_allow_override(self):
+  registry=term_tokens.load_registry()
+  changes=json.loads((ROOT/'reports/高级草魔石大型地雷术语依赖.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),3)
+  for change in changes:
+   base=change['base'];name=change['source'];previous=registry['internal'][base]
+   registry['internal'][base]=['新基础词']
+   self.assertIn('新基础词',term_tokens.expand('{{term:internal:'+name+'}}',registry))
+   registry['internal'][base]=previous;previous=registry['internal'][name]
+   registry['internal'][name]=['独立完整名']
+   self.assertEqual(term_tokens.expand('{{term:internal:'+name+'}}',registry),'独立完整名')
+   registry['internal'][name]=previous
  def test_reviewed_compounds_follow_component_and_allow_override(self):
   registry=term_tokens.load_registry()
   report=json.loads((ROOT/'reports/状态设施与面包组合术语依赖.json').read_text(encoding='utf-8'))

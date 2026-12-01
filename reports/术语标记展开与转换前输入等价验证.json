@@ -1,7 +1,7 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "7522ab7bfca975c652ca17a021b61585fd2da5b08ff5548979711c11ed9b8213",
+  "internal_sha256": "f798dbcf561479bcfd7d024703f421e82a64b0e8598a80a1b2b0c7f84d737828",
   "method": "从Git读取转换前结构化消息及登记字幕，展开术语后比较完整JSON；仅对明确列出的原始字节恒等编辑进行归一化，构建时核对源字节。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {

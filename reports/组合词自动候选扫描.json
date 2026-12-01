@@ -1,0 +1,3980 @@
+{
+  "method": "仅对日文源词包含更短词条且现有中文译名也包含对应译名的组合项建立引用；更短源词保证无自引用，展开必须完全一致。",
+  "limitations": "仅覆盖可安全自动匹配的组合；未匹配不代表不存在依赖。",
+  "changes": [
+    {
+      "source": "ヤンガスたち",
+      "variant": 0,
+      "before": "杨格斯一行人",
+      "after": "{{term:atlas:ヤンガス}}一行人",
+      "references": [
+        {
+          "source_term": "ヤンガス",
+          "prior": "杨格斯",
+          "marker": "{{term:atlas:ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "source": "ヤンガスたち",
+      "variant": 1,
+      "before": "杨格斯一行",
+      "after": "{{term:atlas:ヤンガス}}一行",
+      "references": [
+        {
+          "source_term": "ヤンガス",
+          "prior": "杨格斯",
+          "marker": "{{term:atlas:ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "source": "パルミド地方",
+      "variant": 0,
+      "before": "帕尔米德地区",
+      "after": "{{term:internal:パルミド}}地区",
+      "references": [
+        {
+          "source_term": "パルミド",
+          "prior": "帕尔米德",
+          "marker": "{{term:internal:パルミド}}"
+        }
+      ]
+    },
+    {
+      "source": "パルミド地方",
+      "variant": 1,
+      "before": "帕尔米德的地区",
+      "after": "{{term:internal:パルミド}}的地区",
+      "references": [
+        {
+          "source_term": "パルミド",
+          "prior": "帕尔米德",
+          "marker": "{{term:internal:パルミド}}"
+        }
+      ]
+    },
+    {
+      "source": "不思議の壷の世界",
+      "variant": 0,
+      "before": "不可思议的壶中世界",
+      "after": "{{term:internal:不思議の壷}}中世界",
+      "references": [
+        {
+          "source_term": "不思議の壷",
+          "prior": "不可思议的壶",
+          "marker": "{{term:internal:不思議の壷}}"
+        }
+      ]
+    },
+    {
+      "source": "みごとな持ち柄",
+      "variant": 0,
+      "before": "精美的锤柄",
+      "after": "精美的{{term:internal:持ち柄}}",
+      "references": [
+        {
+          "source_term": "持ち柄",
+          "prior": "锤柄",
+          "marker": "{{term:internal:持ち柄}}"
+        }
+      ]
+    },
+    {
+      "source": "ゲルダのピアス",
+      "variant": 0,
+      "before": "歌尔达的耳环",
+      "after": "{{term:atlas:ゲルダ}}的{{term:internal:ピアス}}",
+      "references": [
+        {
+          "source_term": "ゲルダ",
+          "prior": "歌尔达",
+          "marker": "{{term:atlas:ゲルダ}}"
+        },
+        {
+          "source_term": "ピアス",
+          "prior": "耳环",
+          "marker": "{{term:internal:ピアス}}"
+        }
+      ]
+    },
+    {
+      "source": "リレミトの巻物",
+      "variant": 0,
+      "before": "里雷米特卷轴",
+      "after": "{{term:internal:リレミト}}卷轴",
+      "references": [
+        {
+          "source_term": "リレミト",
+          "prior": "里雷米特",
+          "marker": "{{term:internal:リレミト}}"
+        }
+      ]
+    },
+    {
+      "source": "スーパーモリー合体",
+      "variant": 0,
+      "before": "超级莫力合体",
+      "after": "超级{{term:atlas:モリー}}{{term:internal:合体}}",
+      "references": [
+        {
+          "source_term": "モリー",
+          "prior": "莫力",
+          "marker": "{{term:atlas:モリー}}"
+        },
+        {
+          "source_term": "合体",
+          "prior": "合体",
+          "marker": "{{term:internal:合体}}"
+        }
+      ]
+    },
+    {
+      "source": "ポッタル族",
+      "variant": 0,
+      "before": "波塔鲁族",
+      "after": "{{term:internal:ポッタル}}族",
+      "references": [
+        {
+          "source_term": "ポッタル",
+          "prior": "波塔鲁",
+          "marker": "{{term:internal:ポッタル}}"
+        }
+      ]
+    },
+    {
+      "source": "不思議のダンジョンマスター",
+      "variant": 0,
+      "before": "不可思议的迷宫大师",
+      "after": "{{term:internal:不思議のダンジョン}}大师",
+      "references": [
+        {
+          "source_term": "不思議のダンジョン",
+          "prior": "不可思议的迷宫",
+          "marker": "{{term:internal:不思議のダンジョン}}"
+        }
+      ]
+    },
+    {
+      "source": "伝説の大盗賊",
+      "variant": 0,
+      "before": "传说的大盗贼",
+      "after": "传说的{{term:internal:大盗賊}}",
+      "references": [
+        {
+          "source_term": "大盗賊",
+          "prior": "大盗贼",
+          "marker": "{{term:internal:大盗賊}}"
+        }
+      ]
+    },
+    {
+      "source": "伝説の大盗賊",
+      "variant": 1,
+      "before": "传说中的大盗贼",
+      "after": "传说中的{{term:internal:大盗賊}}",
+      "references": [
+        {
+          "source_term": "大盗賊",
+          "prior": "大盗贼",
+          "marker": "{{term:internal:大盗賊}}"
+        }
+      ]
+    },
+    {
+      "source": "ポッタルランドの屋外",
+      "variant": 0,
+      "before": "波塔鲁之地·屋外",
+      "after": "{{term:internal:ポッタルランド}}·屋外",
+      "references": [
+        {
+          "source_term": "ポッタルランド",
+          "prior": "波塔鲁之地",
+          "marker": "{{term:internal:ポッタルランド}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎の居間",
+      "variant": 0,
+      "before": "牧舍·客厅",
+      "after": "{{term:internal:牧舎}}·客厅",
+      "references": [
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎の配合所",
+      "variant": 0,
+      "before": "牧舍·配合所",
+      "after": "{{term:internal:牧舎}}·{{term:internal:配合所}}",
+      "references": [
+        {
+          "source_term": "配合所",
+          "prior": "配合所",
+          "marker": "{{term:internal:配合所}}"
+        },
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "ヤンガスたちのいえ",
+      "variant": 0,
+      "before": "杨格斯一行人的家",
+      "after": "{{term:internal:ヤンガスたち|0}}的家",
+      "references": [
+        {
+          "source_term": "ヤンガスたち",
+          "prior": "杨格斯一行人",
+          "marker": "{{term:internal:ヤンガスたち|0}}"
+        }
+      ]
+    },
+    {
+      "source": "ポタの大樹の地下牢",
+      "variant": 0,
+      "before": "波塔大树·地下牢",
+      "after": "{{term:internal:ポタの大樹}}·{{term:internal:地下牢|0}}",
+      "references": [
+        {
+          "source_term": "ポタの大樹",
+          "prior": "波塔大树",
+          "marker": "{{term:internal:ポタの大樹}}"
+        },
+        {
+          "source_term": "地下牢",
+          "prior": "地下牢",
+          "marker": "{{term:internal:地下牢|0}}"
+        }
+      ]
+    },
+    {
+      "source": "ポタの大樹の村長の家",
+      "variant": 0,
+      "before": "波塔大树·村长的家",
+      "after": "{{term:internal:ポタの大樹}}·{{term:internal:村長の家}}",
+      "references": [
+        {
+          "source_term": "ポタの大樹",
+          "prior": "波塔大树",
+          "marker": "{{term:internal:ポタの大樹}}"
+        },
+        {
+          "source_term": "村長の家",
+          "prior": "村长的家",
+          "marker": "{{term:internal:村長の家}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎の安眠所の2階",
+      "variant": 0,
+      "before": "牧舍安眠所·2层",
+      "after": "{{term:internal:牧舎}}{{term:internal:安眠所}}·2层",
+      "references": [
+        {
+          "source_term": "安眠所",
+          "prior": "安眠所",
+          "marker": "{{term:internal:安眠所}}"
+        },
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎の安眠所の1階",
+      "variant": 0,
+      "before": "牧舍安眠所·1层",
+      "after": "{{term:internal:牧舎}}{{term:internal:安眠所}}·1层",
+      "references": [
+        {
+          "source_term": "安眠所",
+          "prior": "安眠所",
+          "marker": "{{term:internal:安眠所}}"
+        },
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "ポタの大樹の兵士宿舎",
+      "variant": 0,
+      "before": "波塔大树·士兵宿舍",
+      "after": "{{term:internal:ポタの大樹}}·{{term:internal:兵士宿舎}}",
+      "references": [
+        {
+          "source_term": "ポタの大樹",
+          "prior": "波塔大树",
+          "marker": "{{term:internal:ポタの大樹}}"
+        },
+        {
+          "source_term": "兵士宿舎",
+          "prior": "士兵宿舍",
+          "marker": "{{term:internal:兵士宿舎}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ遺跡 昼の間",
+      "variant": 0,
+      "before": "犍陀多遗迹·白昼",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}",
+      "references": [
+        {
+          "source_term": "カンダタ遺跡",
+          "prior": "犍陀多遗迹",
+          "marker": "{{term:internal:カンダタ遺跡}}"
+        },
+        {
+          "source_term": "昼の間",
+          "prior": "白昼",
+          "marker": "{{term:internal:昼の間}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ遺跡 夜の間",
+      "variant": 0,
+      "before": "犍陀多遗迹·黑夜",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}",
+      "references": [
+        {
+          "source_term": "カンダタ遺跡",
+          "prior": "犍陀多遗迹",
+          "marker": "{{term:internal:カンダタ遺跡}}"
+        },
+        {
+          "source_term": "夜の間",
+          "prior": "黑夜",
+          "marker": "{{term:internal:夜の間}}"
+        }
+      ]
+    },
+    {
+      "source": "もっとまどわしの森",
+      "variant": 0,
+      "before": "更深迷幻之森",
+      "after": "更深{{term:internal:まどわしの森}}",
+      "references": [
+        {
+          "source_term": "まどわしの森",
+          "prior": "迷幻之森",
+          "marker": "{{term:internal:まどわしの森}}"
+        }
+      ]
+    },
+    {
+      "source": "インパスの壷",
+      "variant": 0,
+      "before": "伊恩帕斯之壶",
+      "after": "{{term:internal:インパス}}之壶",
+      "references": [
+        {
+          "source_term": "インパス",
+          "prior": "伊恩帕斯",
+          "marker": "{{term:internal:インパス}}"
+        }
+      ]
+    },
+    {
+      "source": "モリーの壷",
+      "variant": 0,
+      "before": "莫力之壶",
+      "after": "{{term:atlas:モリー}}之壶",
+      "references": [
+        {
+          "source_term": "モリー",
+          "prior": "莫力",
+          "marker": "{{term:atlas:モリー}}"
+        }
+      ]
+    },
+    {
+      "source": "上モリーの壷",
+      "variant": 0,
+      "before": "高级莫力之壶",
+      "after": "高级{{term:internal:モリーの壷}}",
+      "references": [
+        {
+          "source_term": "モリーの壷",
+          "prior": "莫力之壶",
+          "marker": "{{term:internal:モリーの壷}}"
+        }
+      ]
+    },
+    {
+      "source": "牧舎めいぼ",
+      "variant": 0,
+      "before": "牧舍名册",
+      "after": "{{term:internal:牧舎}}名册",
+      "references": [
+        {
+          "source_term": "牧舎",
+          "prior": "牧舍",
+          "marker": "{{term:internal:牧舎}}"
+        }
+      ]
+    },
+    {
+      "source": "仲間モンスター",
+      "variant": 0,
+      "before": "伙伴怪物",
+      "after": "伙伴{{term:internal:モンスター}}",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスターブック",
+      "variant": 0,
+      "before": "怪物图鉴",
+      "after": "{{term:internal:モンスター}}图鉴",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "大きめんどうし",
+      "variant": 0,
+      "before": "大鬼面道士",
+      "after": "大{{term:atlas:きめんどうし}}",
+      "references": [
+        {
+          "source_term": "きめんどうし",
+          "prior": "鬼面道士",
+          "marker": "{{term:atlas:きめんどうし}}"
+        }
+      ]
+    },
+    {
+      "source": "ポッタルランド",
+      "variant": 0,
+      "before": "波塔鲁之地",
+      "after": "{{term:internal:ポッタル}}之地",
+      "references": [
+        {
+          "source_term": "ポッタル",
+          "prior": "波塔鲁",
+          "marker": "{{term:internal:ポッタル}}"
+        }
+      ]
+    },
+    {
+      "source": "不思議のパンの実",
+      "variant": 0,
+      "before": "不可思议的面包果实",
+      "after": "不可思议的{{term:internal:パン}}果实",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "倉庫のカギ",
+      "variant": 0,
+      "before": "仓库钥匙",
+      "after": "{{term:internal:倉庫}}钥匙",
+      "references": [
+        {
+          "source_term": "倉庫",
+          "prior": "仓库",
+          "marker": "{{term:internal:倉庫}}"
+        }
+      ]
+    },
+    {
+      "source": "アイアンアント",
+      "variant": 0,
+      "before": "铁蚁",
+      "after": "{{term:internal:アンアン}}",
+      "references": [
+        {
+          "source_term": "アンアン",
+          "prior": "铁蚁",
+          "marker": "{{term:internal:アンアン}}"
+        }
+      ]
+    },
+    {
+      "source": "マヒのたね",
+      "variant": 0,
+      "before": "麻痹种子",
+      "after": "{{term:internal:マヒ}}种子",
+      "references": [
+        {
+          "source_term": "マヒ",
+          "prior": "麻痹",
+          "marker": "{{term:internal:マヒ}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスターハウス",
+      "variant": 0,
+      "before": "怪物屋",
+      "after": "{{term:internal:モンスター}}屋",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "ドラゴンのこころ",
+      "variant": 0,
+      "before": "龙之心",
+      "after": "{{term:atlas:ドラゴン}}之心",
+      "references": [
+        {
+          "source_term": "ドラゴン",
+          "prior": "龙",
+          "marker": "{{term:atlas:ドラゴン}}"
+        }
+      ]
+    },
+    {
+      "source": "配合所",
+      "variant": 0,
+      "before": "配合所",
+      "after": "{{term:internal:配合}}所",
+      "references": [
+        {
+          "source_term": "配合",
+          "prior": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "source": "仲間の魔物",
+      "variant": 0,
+      "before": "伙伴魔物",
+      "after": "伙伴{{term:internal:魔物}}",
+      "references": [
+        {
+          "source_term": "魔物",
+          "prior": "魔物",
+          "marker": "{{term:internal:魔物}}"
+        }
+      ]
+    },
+    {
+      "source": "仲間のモンスター",
+      "variant": 0,
+      "before": "伙伴怪物",
+      "after": "伙伴{{term:internal:モンスター}}",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ様",
+      "variant": 0,
+      "before": "犍陀多大人",
+      "after": "{{term:atlas:カンダタ}}大人",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        }
+      ]
+    },
+    {
+      "source": "もっと不思議のダンジョン",
+      "variant": 0,
+      "before": "更加不可思议的迷宫",
+      "after": "更加{{term:internal:不思議のダンジョン}}",
+      "references": [
+        {
+          "source_term": "不思議のダンジョン",
+          "prior": "不可思议的迷宫",
+          "marker": "{{term:internal:不思議のダンジョン}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスター・バトルロード",
+      "variant": 0,
+      "before": "怪物斗技大会",
+      "after": "{{term:internal:モンスター}}斗技大会",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスターのこころ",
+      "variant": 0,
+      "before": "怪物之心",
+      "after": "{{term:internal:モンスター}}之心",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "『さくせん』",
+      "variant": 0,
+      "before": "战术",
+      "after": "{{term:internal:さくせん|0}}",
+      "references": [
+        {
+          "source_term": "さくせん",
+          "prior": "战术",
+          "marker": "{{term:internal:さくせん|0}}"
+        }
+      ]
+    },
+    {
+      "source": "「さくせん」",
+      "variant": 0,
+      "before": "战术",
+      "after": "{{term:internal:さくせん|0}}",
+      "references": [
+        {
+          "source_term": "さくせん",
+          "prior": "战术",
+          "marker": "{{term:internal:さくせん|0}}"
+        }
+      ]
+    },
+    {
+      "source": "からぶり状態",
+      "variant": 0,
+      "before": "打空状态",
+      "after": "{{term:internal:からぶり}}状态",
+      "references": [
+        {
+          "source_term": "からぶり",
+          "prior": "打空",
+          "marker": "{{term:internal:からぶり}}"
+        }
+      ]
+    },
+    {
+      "source": "めつぶし状態",
+      "variant": 0,
+      "before": "目盲状态",
+      "after": "{{term:internal:めつぶし}}状态",
+      "references": [
+        {
+          "source_term": "めつぶし",
+          "prior": "目盲",
+          "marker": "{{term:internal:めつぶし}}"
+        }
+      ]
+    },
+    {
+      "source": "マヌーサの杖",
+      "variant": 0,
+      "before": "玛努萨之杖",
+      "after": "{{term:internal:マヌーサ}}之杖",
+      "references": [
+        {
+          "source_term": "マヌーサ",
+          "prior": "玛努萨",
+          "marker": "{{term:internal:マヌーサ}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタのオーブ",
+      "variant": 0,
+      "before": "犍陀多的宝珠",
+      "after": "{{term:atlas:カンダタ}}的宝珠",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        }
+      ]
+    },
+    {
+      "source": "マージリンリン",
+      "variant": 0,
+      "before": "法师铃铃",
+      "after": "法师{{term:internal:リンリン}}",
+      "references": [
+        {
+          "source_term": "リンリン",
+          "prior": "铃铃",
+          "marker": "{{term:internal:リンリン}}"
+        }
+      ]
+    },
+    {
+      "source": "クリスタルの階段",
+      "variant": 0,
+      "before": "水晶楼梯",
+      "after": "{{term:internal:クリスタル|0}}楼梯",
+      "references": [
+        {
+          "source_term": "クリスタル",
+          "prior": "水晶",
+          "marker": "{{term:internal:クリスタル|0}}"
+        }
+      ]
+    },
+    {
+      "source": "装備はずしのワナ",
+      "variant": 0,
+      "before": "卸除装备陷阱",
+      "after": "卸除装备{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "シドーの魔石",
+      "variant": 0,
+      "before": "席德魔石",
+      "after": "{{term:atlas:シドー}}魔石",
+      "references": [
+        {
+          "source_term": "シドー",
+          "prior": "席德",
+          "marker": "{{term:atlas:シドー}}"
+        }
+      ]
+    },
+    {
+      "source": "グランバズズ",
+      "variant": 0,
+      "before": "大帕祖祖",
+      "after": "大{{term:atlas:バズズ}}",
+      "references": [
+        {
+          "source_term": "バズズ",
+          "prior": "帕祖祖",
+          "marker": "{{term:atlas:バズズ}}"
+        }
+      ]
+    },
+    {
+      "source": "がいこつけんし",
+      "variant": 0,
+      "before": "骸骨剑士",
+      "after": "{{term:atlas:がいこつ}}剑士",
+      "references": [
+        {
+          "source_term": "がいこつ",
+          "prior": "骸骨",
+          "marker": "{{term:atlas:がいこつ}}"
+        }
+      ]
+    },
+    {
+      "source": "スモールグール",
+      "variant": 0,
+      "before": "小型食尸鬼",
+      "after": "小型{{term:atlas:グール}}",
+      "references": [
+        {
+          "source_term": "グール",
+          "prior": "食尸鬼",
+          "marker": "{{term:atlas:グール}}"
+        }
+      ]
+    },
+    {
+      "source": "ゲルダからもらったピアス。",
+      "variant": 0,
+      "before": "歌尔达送的耳环。",
+      "after": "{{term:atlas:ゲルダ}}送的{{term:internal:ピアス}}。",
+      "references": [
+        {
+          "source_term": "ゲルダ",
+          "prior": "歌尔达",
+          "marker": "{{term:atlas:ゲルダ}}"
+        },
+        {
+          "source_term": "ピアス",
+          "prior": "耳环",
+          "marker": "{{term:internal:ピアス}}"
+        }
+      ]
+    },
+    {
+      "source": "こげパン",
+      "variant": 0,
+      "before": "焦香面包",
+      "after": "焦香{{term:internal:パン}}",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "アストロンのたね",
+      "variant": 0,
+      "before": "阿斯托罗恩种子",
+      "after": "{{term:internal:アストロン}}种子",
+      "references": [
+        {
+          "source_term": "アストロン",
+          "prior": "阿斯托罗恩",
+          "marker": "{{term:internal:アストロン}}"
+        }
+      ]
+    },
+    {
+      "source": "キュリオ「母ちゃん　ほったらかし",
+      "variant": 0,
+      "before": "库里奥「一直把老婆",
+      "after": "{{term:internal:キュリオ}}「一直把老婆",
+      "references": [
+        {
+          "source_term": "キュリオ",
+          "prior": "库里奥",
+          "marker": "{{term:internal:キュリオ}}"
+        }
+      ]
+    },
+    {
+      "source": "おびえの杖",
+      "variant": 0,
+      "before": "恐惧之杖",
+      "after": "{{term:internal:おびえ}}之杖",
+      "references": [
+        {
+          "source_term": "おびえ",
+          "prior": "恐惧",
+          "marker": "{{term:internal:おびえ}}"
+        }
+      ]
+    },
+    {
+      "source": "ホイミの杖",
+      "variant": 0,
+      "before": "霍伊米之杖",
+      "after": "{{term:internal:ホイミ}}之杖",
+      "references": [
+        {
+          "source_term": "ホイミ",
+          "prior": "霍伊米",
+          "marker": "{{term:internal:ホイミ}}"
+        }
+      ]
+    },
+    {
+      "source": "上やくそう",
+      "variant": 0,
+      "before": "上等药草",
+      "after": "上等{{term:internal:やくそう}}",
+      "references": [
+        {
+          "source_term": "やくそう",
+          "prior": "药草",
+          "marker": "{{term:internal:やくそう}}"
+        }
+      ]
+    },
+    {
+      "source": "特やくそう",
+      "variant": 0,
+      "before": "特级药草",
+      "after": "特级{{term:internal:やくそう}}",
+      "references": [
+        {
+          "source_term": "やくそう",
+          "prior": "药草",
+          "marker": "{{term:internal:やくそう}}"
+        }
+      ]
+    },
+    {
+      "source": "イオの巻物",
+      "variant": 0,
+      "before": "伊欧卷轴",
+      "after": "{{term:internal:イオ}}卷轴",
+      "references": [
+        {
+          "source_term": "イオ",
+          "prior": "伊欧",
+          "marker": "{{term:internal:イオ}}"
+        }
+      ]
+    },
+    {
+      "source": "ベホマラーの巻物",
+      "variant": 0,
+      "before": "贝霍玛拉卷轴",
+      "after": "{{term:internal:ベホマラー}}卷轴",
+      "references": [
+        {
+          "source_term": "ベホマラー",
+          "prior": "贝霍玛拉",
+          "marker": "{{term:internal:ベホマラー}}"
+        }
+      ]
+    },
+    {
+      "source": "ドラゴンブッシュ",
+      "variant": 0,
+      "before": "龙草",
+      "after": "{{term:atlas:ドラゴン}}草",
+      "references": [
+        {
+          "source_term": "ドラゴン",
+          "prior": "龙",
+          "marker": "{{term:atlas:ドラゴン}}"
+        }
+      ]
+    },
+    {
+      "source": "じばくの杖",
+      "variant": 0,
+      "before": "自爆之杖",
+      "after": "{{term:internal:じばく}}之杖",
+      "references": [
+        {
+          "source_term": "じばく",
+          "prior": "自爆",
+          "marker": "{{term:internal:じばく}}"
+        }
+      ]
+    },
+    {
+      "source": "大混乱状態",
+      "variant": 0,
+      "before": "大混乱状态",
+      "after": "大{{term:internal:混乱状態|0}}",
+      "references": [
+        {
+          "source_term": "混乱状態",
+          "prior": "混乱状态",
+          "marker": "{{term:internal:混乱状態|0}}"
+        }
+      ]
+    },
+    {
+      "source": "ぼくしゃめいぼ",
+      "variant": 0,
+      "before": "牧舍名册",
+      "after": "{{term:internal:ぼくしゃ}}名册",
+      "references": [
+        {
+          "source_term": "ぼくしゃ",
+          "prior": "牧舍",
+          "marker": "{{term:internal:ぼくしゃ}}"
+        }
+      ]
+    },
+    {
+      "source": "はぐれメタルの盾",
+      "variant": 0,
+      "before": "流浪金属史莱姆盾",
+      "after": "{{term:atlas:はぐれメタル}}盾",
+      "references": [
+        {
+          "source_term": "はぐれメタル",
+          "prior": "流浪金属史莱姆",
+          "marker": "{{term:atlas:はぐれメタル}}"
+        }
+      ]
+    },
+    {
+      "source": "メタルキングの盾",
+      "variant": 0,
+      "before": "金属史莱姆王盾",
+      "after": "{{term:atlas:メタルキング}}盾",
+      "references": [
+        {
+          "source_term": "メタルキング",
+          "prior": "金属史莱姆王",
+          "marker": "{{term:atlas:メタルキング}}"
+        }
+      ]
+    },
+    {
+      "source": "ホロゴースト",
+      "variant": 0,
+      "before": "残暴鬼魂",
+      "after": "残暴{{term:atlas:ゴースト}}",
+      "references": [
+        {
+          "source_term": "ゴースト",
+          "prior": "鬼魂",
+          "marker": "{{term:atlas:ゴースト}}"
+        }
+      ]
+    },
+    {
+      "source": "ラリホーアント",
+      "variant": 0,
+      "before": "拉里霍蚁",
+      "after": "{{term:internal:ラリホー}}蚁",
+      "references": [
+        {
+          "source_term": "ラリホー",
+          "prior": "拉里霍",
+          "marker": "{{term:internal:ラリホー}}"
+        }
+      ]
+    },
+    {
+      "source": "メラリザード",
+      "variant": 0,
+      "before": "美拉蜥蜴",
+      "after": "{{term:internal:メラ}}蜥蜴",
+      "references": [
+        {
+          "source_term": "メラ",
+          "prior": "美拉",
+          "marker": "{{term:internal:メラ}}"
+        }
+      ]
+    },
+    {
+      "source": "ドラゴンキラー",
+      "variant": 0,
+      "before": "斩龙剑",
+      "after": "斩{{term:atlas:ドラゴン}}剑",
+      "references": [
+        {
+          "source_term": "ドラゴン",
+          "prior": "龙",
+          "marker": "{{term:atlas:ドラゴン}}"
+        }
+      ]
+    },
+    {
+      "source": "上いやし草",
+      "variant": 0,
+      "before": "高级治愈草",
+      "after": "高级{{term:internal:いやし草}}",
+      "references": [
+        {
+          "source_term": "いやし草",
+          "prior": "治愈草",
+          "marker": "{{term:internal:いやし草}}"
+        }
+      ]
+    },
+    {
+      "source": "めつぶし草",
+      "variant": 0,
+      "before": "目盲草",
+      "after": "{{term:internal:めつぶし}}草",
+      "references": [
+        {
+          "source_term": "めつぶし",
+          "prior": "目盲",
+          "marker": "{{term:internal:めつぶし}}"
+        }
+      ]
+    },
+    {
+      "source": "黄金のパン",
+      "variant": 0,
+      "before": "黄金面包",
+      "after": "黄金{{term:internal:パン}}",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "大きなパン",
+      "variant": 0,
+      "before": "大面包",
+      "after": "大{{term:internal:パン}}",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "きょだいなパン",
+      "variant": 0,
+      "before": "巨大面包",
+      "after": "巨大{{term:internal:パン}}",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "くさったパン",
+      "variant": 0,
+      "before": "腐烂的面包",
+      "after": "腐烂的{{term:internal:パン}}",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "くさりきったパン",
+      "variant": 0,
+      "before": "完全腐烂的面包",
+      "after": "完全腐烂的{{term:internal:パン}}",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "黒こげパン",
+      "variant": 0,
+      "before": "焦黑面包",
+      "after": "焦黑{{term:internal:パン}}",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "ゲルダの焼き立てパン",
+      "variant": 0,
+      "before": "歌尔达的现烤面包",
+      "after": "{{term:atlas:ゲルダ}}的现烤{{term:internal:パン}}",
+      "references": [
+        {
+          "source_term": "ゲルダ",
+          "prior": "歌尔达",
+          "marker": "{{term:atlas:ゲルダ}}"
+        },
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "ぬれたパン",
+      "variant": 0,
+      "before": "湿面包",
+      "after": "湿{{term:internal:パン}}",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "ザメハ草",
+      "variant": 0,
+      "before": "扎美哈草",
+      "after": "{{term:internal:ザメハ}}草",
+      "references": [
+        {
+          "source_term": "ザメハ",
+          "prior": "扎美哈",
+          "marker": "{{term:internal:ザメハ}}"
+        }
+      ]
+    },
+    {
+      "source": "メダパニ草",
+      "variant": 0,
+      "before": "美达帕尼草",
+      "after": "{{term:internal:メダパニ}}草",
+      "references": [
+        {
+          "source_term": "メダパニ",
+          "prior": "美达帕尼",
+          "marker": "{{term:internal:メダパニ}}"
+        }
+      ]
+    },
+    {
+      "source": "ラリホー草",
+      "variant": 0,
+      "before": "拉里霍草",
+      "after": "{{term:internal:ラリホー}}草",
+      "references": [
+        {
+          "source_term": "ラリホー",
+          "prior": "拉里霍",
+          "marker": "{{term:internal:ラリホー}}"
+        }
+      ]
+    },
+    {
+      "source": "ルーラ草",
+      "variant": 0,
+      "before": "鲁拉草",
+      "after": "{{term:internal:ルーラ}}草",
+      "references": [
+        {
+          "source_term": "ルーラ",
+          "prior": "鲁拉",
+          "marker": "{{term:internal:ルーラ}}"
+        }
+      ]
+    },
+    {
+      "source": "メダパニブーメラン",
+      "variant": 0,
+      "before": "美达帕尼回旋镖",
+      "after": "{{term:internal:メダパニ}}回旋镖",
+      "references": [
+        {
+          "source_term": "メダパニ",
+          "prior": "美达帕尼",
+          "marker": "{{term:internal:メダパニ}}"
+        }
+      ]
+    },
+    {
+      "source": "倉庫の壷",
+      "variant": 0,
+      "before": "仓库之壶",
+      "after": "{{term:internal:倉庫}}之壶",
+      "references": [
+        {
+          "source_term": "倉庫",
+          "prior": "仓库",
+          "marker": "{{term:internal:倉庫}}"
+        }
+      ]
+    },
+    {
+      "source": "スライムハンマー",
+      "variant": 0,
+      "before": "史莱姆锤",
+      "after": "{{term:atlas:スライム}}锤",
+      "references": [
+        {
+          "source_term": "スライム",
+          "prior": "史莱姆",
+          "marker": "{{term:atlas:スライム}}"
+        }
+      ]
+    },
+    {
+      "source": "はぐれメタルの剣",
+      "variant": 0,
+      "before": "流浪金属史莱姆之剑",
+      "after": "{{term:atlas:はぐれメタル}}之剑",
+      "references": [
+        {
+          "source_term": "はぐれメタル",
+          "prior": "流浪金属史莱姆",
+          "marker": "{{term:atlas:はぐれメタル}}"
+        }
+      ]
+    },
+    {
+      "source": "封印剣",
+      "variant": 0,
+      "before": "封印剑",
+      "after": "{{term:internal:封印}}剑",
+      "references": [
+        {
+          "source_term": "封印",
+          "prior": "封印",
+          "marker": "{{term:internal:封印}}"
+        }
+      ]
+    },
+    {
+      "source": "メタルキングの剣",
+      "variant": 0,
+      "before": "金属史莱姆王之剑",
+      "after": "{{term:atlas:メタルキング}}之剑",
+      "references": [
+        {
+          "source_term": "メタルキング",
+          "prior": "金属史莱姆王",
+          "marker": "{{term:atlas:メタルキング}}"
+        }
+      ]
+    },
+    {
+      "source": "メタルキングの槍",
+      "variant": 0,
+      "before": "金属史莱姆王之枪",
+      "after": "{{term:atlas:メタルキング}}之枪",
+      "references": [
+        {
+          "source_term": "メタルキング",
+          "prior": "金属史莱姆王",
+          "marker": "{{term:atlas:メタルキング}}"
+        }
+      ]
+    },
+    {
+      "source": "合体の指輪",
+      "variant": 0,
+      "before": "合体之戒",
+      "after": "{{term:internal:合体}}之戒",
+      "references": [
+        {
+          "source_term": "合体",
+          "prior": "合体",
+          "marker": "{{term:internal:合体}}"
+        }
+      ]
+    },
+    {
+      "source": "インパスのお守り",
+      "variant": 0,
+      "before": "伊恩帕斯护符",
+      "after": "{{term:internal:インパス}}护符",
+      "references": [
+        {
+          "source_term": "インパス",
+          "prior": "伊恩帕斯",
+          "marker": "{{term:internal:インパス}}"
+        }
+      ]
+    },
+    {
+      "source": "インヘーラーの魔石",
+      "variant": 0,
+      "before": "因海勒魔石",
+      "after": "{{term:internal:インヘーラー}}魔石",
+      "references": [
+        {
+          "source_term": "インヘーラー",
+          "prior": "因海勒",
+          "marker": "{{term:internal:インヘーラー}}"
+        }
+      ]
+    },
+    {
+      "source": "エスタークの魔石",
+      "variant": 0,
+      "before": "艾斯塔克魔石",
+      "after": "{{term:atlas:エスターク}}魔石",
+      "references": [
+        {
+          "source_term": "エスターク",
+          "prior": "艾斯塔克",
+          "marker": "{{term:atlas:エスターク}}"
+        }
+      ]
+    },
+    {
+      "source": "オルテカの魔石",
+      "variant": 0,
+      "before": "欧尔特加魔石",
+      "after": "{{term:internal:オルテカ}}魔石",
+      "references": [
+        {
+          "source_term": "オルテカ",
+          "prior": "欧尔特加",
+          "marker": "{{term:internal:オルテカ}}"
+        }
+      ]
+    },
+    {
+      "source": "デスピサロの魔石",
+      "variant": 0,
+      "before": "死亡皮萨罗魔石",
+      "after": "{{term:atlas:デスピサロ}}魔石",
+      "references": [
+        {
+          "source_term": "デスピサロ",
+          "prior": "死亡皮萨罗",
+          "marker": "{{term:atlas:デスピサロ}}"
+        }
+      ]
+    },
+    {
+      "source": "ミルドラースの魔石",
+      "variant": 0,
+      "before": "米尔德拉斯魔石",
+      "after": "{{term:atlas:ミルドラース}}魔石",
+      "references": [
+        {
+          "source_term": "ミルドラース",
+          "prior": "米尔德拉斯",
+          "marker": "{{term:atlas:ミルドラース}}"
+        }
+      ]
+    },
+    {
+      "source": "うしろむきの巻物",
+      "variant": 0,
+      "before": "背向卷轴",
+      "after": "{{term:internal:うしろむき}}卷轴",
+      "references": [
+        {
+          "source_term": "うしろむき",
+          "prior": "背向",
+          "marker": "{{term:internal:うしろむき}}"
+        }
+      ]
+    },
+    {
+      "source": "シャナクの巻物",
+      "variant": 0,
+      "before": "夏纳克卷轴",
+      "after": "{{term:internal:シャナク}}卷轴",
+      "references": [
+        {
+          "source_term": "シャナク",
+          "prior": "夏纳克",
+          "marker": "{{term:internal:シャナク}}"
+        }
+      ]
+    },
+    {
+      "source": "はりつけの巻物",
+      "variant": 0,
+      "before": "定身卷轴",
+      "after": "{{term:internal:はりつけ}}卷轴",
+      "references": [
+        {
+          "source_term": "はりつけ",
+          "prior": "定身",
+          "marker": "{{term:internal:はりつけ}}"
+        }
+      ]
+    },
+    {
+      "source": "封印の巻物",
+      "variant": 0,
+      "before": "封印卷轴",
+      "after": "{{term:internal:封印}}卷轴",
+      "references": [
+        {
+          "source_term": "封印",
+          "prior": "封印",
+          "marker": "{{term:internal:封印}}"
+        }
+      ]
+    },
+    {
+      "source": "マヒの巻物",
+      "variant": 0,
+      "before": "麻痹卷轴",
+      "after": "{{term:internal:マヒ}}卷轴",
+      "references": [
+        {
+          "source_term": "マヒ",
+          "prior": "麻痹",
+          "marker": "{{term:internal:マヒ}}"
+        }
+      ]
+    },
+    {
+      "source": "メダパニの巻物",
+      "variant": 0,
+      "before": "美达帕尼卷轴",
+      "after": "{{term:internal:メダパニ}}卷轴",
+      "references": [
+        {
+          "source_term": "メダパニ",
+          "prior": "美达帕尼",
+          "marker": "{{term:internal:メダパニ}}"
+        }
+      ]
+    },
+    {
+      "source": "レミーラの巻物",
+      "variant": 0,
+      "before": "雷米拉卷轴",
+      "after": "{{term:internal:レミーラ}}卷轴",
+      "references": [
+        {
+          "source_term": "レミーラ",
+          "prior": "雷米拉",
+          "marker": "{{term:internal:レミーラ}}"
+        }
+      ]
+    },
+    {
+      "source": "かえんのいきの杖",
+      "variant": 0,
+      "before": "火焰气息之杖",
+      "after": "{{term:internal:かえんのいき}}之杖",
+      "references": [
+        {
+          "source_term": "かえんのいき",
+          "prior": "火焰气息",
+          "marker": "{{term:internal:かえんのいき}}"
+        }
+      ]
+    },
+    {
+      "source": "かがやくいきの杖",
+      "variant": 0,
+      "before": "闪耀气息之杖",
+      "after": "{{term:internal:かがやくいき}}之杖",
+      "references": [
+        {
+          "source_term": "かがやくいき",
+          "prior": "闪耀气息",
+          "marker": "{{term:internal:かがやくいき}}"
+        }
+      ]
+    },
+    {
+      "source": "キアリーの杖",
+      "variant": 0,
+      "before": "奇亚里之杖",
+      "after": "{{term:internal:キアリー}}之杖",
+      "references": [
+        {
+          "source_term": "キアリー",
+          "prior": "奇亚里",
+          "marker": "{{term:internal:キアリー}}"
+        }
+      ]
+    },
+    {
+      "source": "キアリクの杖",
+      "variant": 0,
+      "before": "奇亚利克之杖",
+      "after": "{{term:internal:キアリク}}之杖",
+      "references": [
+        {
+          "source_term": "キアリク",
+          "prior": "奇亚利克",
+          "marker": "{{term:internal:キアリク}}"
+        }
+      ]
+    },
+    {
+      "source": "ジゴスパークの杖",
+      "variant": 0,
+      "before": "吉果斯帕克之杖",
+      "after": "{{term:internal:ジゴスパーク}}之杖",
+      "references": [
+        {
+          "source_term": "ジゴスパーク",
+          "prior": "吉果斯帕克",
+          "marker": "{{term:internal:ジゴスパーク}}"
+        }
+      ]
+    },
+    {
+      "source": "スカラの杖",
+      "variant": 0,
+      "before": "斯卡拉之杖",
+      "after": "{{term:internal:スカラ}}之杖",
+      "references": [
+        {
+          "source_term": "スカラ",
+          "prior": "斯卡拉",
+          "marker": "{{term:internal:スカラ}}"
+        }
+      ]
+    },
+    {
+      "source": "つめたいいきの杖",
+      "variant": 0,
+      "before": "冰冷气息之杖",
+      "after": "{{term:internal:つめたいいき}}之杖",
+      "references": [
+        {
+          "source_term": "つめたいいき",
+          "prior": "冰冷气息",
+          "marker": "{{term:internal:つめたいいき}}"
+        }
+      ]
+    },
+    {
+      "source": "ドルイドの杖",
+      "variant": 0,
+      "before": "德鲁伊之杖",
+      "after": "{{term:atlas:ドルイド}}之杖",
+      "references": [
+        {
+          "source_term": "ドルイド",
+          "prior": "德鲁伊",
+          "marker": "{{term:atlas:ドルイド}}"
+        }
+      ]
+    },
+    {
+      "source": "バイキルトの杖",
+      "variant": 0,
+      "before": "拜基鲁特之杖",
+      "after": "{{term:internal:バイキルト}}之杖",
+      "references": [
+        {
+          "source_term": "バイキルト",
+          "prior": "拜基鲁特",
+          "marker": "{{term:internal:バイキルト}}"
+        }
+      ]
+    },
+    {
+      "source": "バシルーラの杖",
+      "variant": 0,
+      "before": "巴希鲁拉之杖",
+      "after": "{{term:internal:バシルーラ}}之杖",
+      "references": [
+        {
+          "source_term": "バシルーラ",
+          "prior": "巴希鲁拉",
+          "marker": "{{term:internal:バシルーラ}}"
+        }
+      ]
+    },
+    {
+      "source": "ひのいきの杖",
+      "variant": 0,
+      "before": "火之气息之杖",
+      "after": "{{term:internal:ひのいき}}之杖",
+      "references": [
+        {
+          "source_term": "ひのいき",
+          "prior": "火之气息",
+          "marker": "{{term:internal:ひのいき}}"
+        }
+      ]
+    },
+    {
+      "source": "ピオリムの杖",
+      "variant": 0,
+      "before": "皮欧利姆之杖",
+      "after": "{{term:internal:ピオリム}}之杖",
+      "references": [
+        {
+          "source_term": "ピオリム",
+          "prior": "皮欧利姆",
+          "marker": "{{term:internal:ピオリム}}"
+        }
+      ]
+    },
+    {
+      "source": "封印の杖",
+      "variant": 0,
+      "before": "封印之杖",
+      "after": "{{term:internal:封印}}之杖",
+      "references": [
+        {
+          "source_term": "封印",
+          "prior": "封印",
+          "marker": "{{term:internal:封印}}"
+        }
+      ]
+    },
+    {
+      "source": "ぶんれつの杖",
+      "variant": 0,
+      "before": "分裂之杖",
+      "after": "{{term:internal:ぶんれつ}}之杖",
+      "references": [
+        {
+          "source_term": "ぶんれつ",
+          "prior": "分裂",
+          "marker": "{{term:internal:ぶんれつ}}"
+        }
+      ]
+    },
+    {
+      "source": "ボミオスの杖",
+      "variant": 0,
+      "before": "波米欧斯之杖",
+      "after": "{{term:internal:ボミオス}}之杖",
+      "references": [
+        {
+          "source_term": "ボミオス",
+          "prior": "波米欧斯",
+          "marker": "{{term:internal:ボミオス}}"
+        }
+      ]
+    },
+    {
+      "source": "マヒの杖",
+      "variant": 0,
+      "before": "麻痹之杖",
+      "after": "{{term:internal:マヒ}}之杖",
+      "references": [
+        {
+          "source_term": "マヒ",
+          "prior": "麻痹",
+          "marker": "{{term:internal:マヒ}}"
+        }
+      ]
+    },
+    {
+      "source": "メダパニの杖",
+      "variant": 0,
+      "before": "美达帕尼之杖",
+      "after": "{{term:internal:メダパニ}}之杖",
+      "references": [
+        {
+          "source_term": "メダパニ",
+          "prior": "美达帕尼",
+          "marker": "{{term:internal:メダパニ}}"
+        }
+      ]
+    },
+    {
+      "source": "メラゾーマの杖",
+      "variant": 0,
+      "before": "美拉佐玛之杖",
+      "after": "{{term:internal:メラゾーマ}}之杖",
+      "references": [
+        {
+          "source_term": "メラゾーマ",
+          "prior": "美拉佐玛",
+          "marker": "{{term:internal:メラゾーマ}}"
+        }
+      ]
+    },
+    {
+      "source": "メラの杖",
+      "variant": 0,
+      "before": "美拉之杖",
+      "after": "{{term:internal:メラ}}之杖",
+      "references": [
+        {
+          "source_term": "メラ",
+          "prior": "美拉",
+          "marker": "{{term:internal:メラ}}"
+        }
+      ]
+    },
+    {
+      "source": "メラミの杖",
+      "variant": 0,
+      "before": "美拉米之杖",
+      "after": "{{term:internal:メラミ}}之杖",
+      "references": [
+        {
+          "source_term": "メラミ",
+          "prior": "美拉米",
+          "marker": "{{term:internal:メラミ}}"
+        }
+      ]
+    },
+    {
+      "source": "ラリホーの杖",
+      "variant": 0,
+      "before": "拉里霍之杖",
+      "after": "{{term:internal:ラリホー}}之杖",
+      "references": [
+        {
+          "source_term": "ラリホー",
+          "prior": "拉里霍",
+          "marker": "{{term:internal:ラリホー}}"
+        }
+      ]
+    },
+    {
+      "source": "ルカニの杖",
+      "variant": 0,
+      "before": "鲁卡尼之杖",
+      "after": "{{term:internal:ルカニ}}之杖",
+      "references": [
+        {
+          "source_term": "ルカニ",
+          "prior": "鲁卡尼",
+          "marker": "{{term:internal:ルカニ}}"
+        }
+      ]
+    },
+    {
+      "source": "ラストテンツク",
+      "variant": 0,
+      "before": "终极打击蛞蝓",
+      "after": "终极{{term:internal:テンツク}}",
+      "references": [
+        {
+          "source_term": "テンツク",
+          "prior": "打击蛞蝓",
+          "marker": "{{term:internal:テンツク}}"
+        }
+      ]
+    },
+    {
+      "source": "メガゴーレム",
+      "variant": 0,
+      "before": "超级巨像兵",
+      "after": "超级{{term:atlas:ゴーレム}}",
+      "references": [
+        {
+          "source_term": "ゴーレム",
+          "prior": "巨像兵",
+          "marker": "{{term:atlas:ゴーレム}}"
+        }
+      ]
+    },
+    {
+      "source": "メダパニシックル",
+      "variant": 0,
+      "before": "美达帕尼镰刀",
+      "after": "{{term:internal:メダパニ}}镰刀",
+      "references": [
+        {
+          "source_term": "メダパニ",
+          "prior": "美达帕尼",
+          "marker": "{{term:internal:メダパニ}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ子分",
+      "variant": 0,
+      "before": "犍陀多手下",
+      "after": "{{term:atlas:カンダタ}}手下",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        }
+      ]
+    },
+    {
+      "source": "スーパーテンツク",
+      "variant": 0,
+      "before": "超级打击蛞蝓",
+      "after": "超级{{term:internal:テンツク}}",
+      "references": [
+        {
+          "source_term": "テンツク",
+          "prior": "打击蛞蝓",
+          "marker": "{{term:internal:テンツク}}"
+        }
+      ]
+    },
+    {
+      "source": "ラストキラーマシン",
+      "variant": 0,
+      "before": "终极杀戮机器",
+      "after": "终极{{term:atlas:キラーマシン}}",
+      "references": [
+        {
+          "source_term": "キラーマシン",
+          "prior": "杀戮机器",
+          "marker": "{{term:atlas:キラーマシン}}"
+        }
+      ]
+    },
+    {
+      "source": "マンドラゴラ",
+      "variant": 0,
+      "before": "曼德拉草",
+      "after": "{{term:atlas:マンドラ}}",
+      "references": [
+        {
+          "source_term": "マンドラ",
+          "prior": "曼德拉草",
+          "marker": "{{term:atlas:マンドラ}}"
+        }
+      ]
+    },
+    {
+      "source": "ゴールデンドラゴン",
+      "variant": 0,
+      "before": "黄金龙",
+      "after": "黄金{{term:atlas:ドラゴン}}",
+      "references": [
+        {
+          "source_term": "ドラゴン",
+          "prior": "龙",
+          "marker": "{{term:atlas:ドラゴン}}"
+        }
+      ]
+    },
+    {
+      "source": "スライムたたき",
+      "variant": 0,
+      "before": "痛打史莱姆",
+      "after": "痛打{{term:atlas:スライム}}",
+      "references": [
+        {
+          "source_term": "スライム",
+          "prior": "史莱姆",
+          "marker": "{{term:atlas:スライム}}"
+        }
+      ]
+    },
+    {
+      "source": "ドラゴンぎり",
+      "variant": 0,
+      "before": "斩龙",
+      "after": "斩{{term:atlas:ドラゴン}}",
+      "references": [
+        {
+          "source_term": "ドラゴン",
+          "prior": "龙",
+          "marker": "{{term:atlas:ドラゴン}}"
+        }
+      ]
+    },
+    {
+      "source": "マヒャドぎり",
+      "variant": 0,
+      "before": "玛夏德斩",
+      "after": "{{term:internal:マヒャド}}斩",
+      "references": [
+        {
+          "source_term": "マヒャド",
+          "prior": "玛夏德",
+          "marker": "{{term:internal:マヒャド}}"
+        }
+      ]
+    },
+    {
+      "source": "ちからをためる",
+      "variant": 0,
+      "before": "蓄力",
+      "after": "{{term:internal:ためる}}",
+      "references": [
+        {
+          "source_term": "ためる",
+          "prior": "蓄力",
+          "marker": "{{term:internal:ためる}}"
+        }
+      ]
+    },
+    {
+      "source": "マヒャド",
+      "variant": 0,
+      "before": "玛夏德",
+      "after": "玛{{term:internal:ヒャド}}",
+      "references": [
+        {
+          "source_term": "ヒャド",
+          "prior": "夏德",
+          "marker": "{{term:internal:ヒャド}}"
+        }
+      ]
+    },
+    {
+      "source": "メラミ",
+      "variant": 0,
+      "before": "美拉米",
+      "after": "{{term:internal:メラ}}米",
+      "references": [
+        {
+          "source_term": "メラ",
+          "prior": "美拉",
+          "marker": "{{term:internal:メラ}}"
+        }
+      ]
+    },
+    {
+      "source": "メラゾーマ",
+      "variant": 0,
+      "before": "美拉佐玛",
+      "after": "{{term:internal:メラ}}佐玛",
+      "references": [
+        {
+          "source_term": "メラ",
+          "prior": "美拉",
+          "marker": "{{term:internal:メラ}}"
+        }
+      ]
+    },
+    {
+      "source": "イオラ",
+      "variant": 0,
+      "before": "伊欧拉",
+      "after": "{{term:internal:イオ}}拉",
+      "references": [
+        {
+          "source_term": "イオ",
+          "prior": "伊欧",
+          "marker": "{{term:internal:イオ}}"
+        }
+      ]
+    },
+    {
+      "source": "イオナズン",
+      "variant": 0,
+      "before": "伊欧纳珍",
+      "after": "{{term:internal:イオ}}纳珍",
+      "references": [
+        {
+          "source_term": "イオ",
+          "prior": "伊欧",
+          "marker": "{{term:internal:イオ}}"
+        }
+      ]
+    },
+    {
+      "source": "木の矢うち",
+      "variant": 0,
+      "before": "射木箭",
+      "after": "射{{term:internal:木の矢}}",
+      "references": [
+        {
+          "source_term": "木の矢",
+          "prior": "木箭",
+          "marker": "{{term:internal:木の矢}}"
+        }
+      ]
+    },
+    {
+      "source": "鉄の矢うち",
+      "variant": 0,
+      "before": "射铁箭",
+      "after": "射{{term:internal:鉄の矢}}",
+      "references": [
+        {
+          "source_term": "鉄の矢",
+          "prior": "铁箭",
+          "marker": "{{term:internal:鉄の矢}}"
+        }
+      ]
+    },
+    {
+      "source": "銀の矢うち",
+      "variant": 0,
+      "before": "射银箭",
+      "after": "射{{term:internal:銀の矢}}",
+      "references": [
+        {
+          "source_term": "銀の矢",
+          "prior": "银箭",
+          "marker": "{{term:internal:銀の矢}}"
+        }
+      ]
+    },
+    {
+      "source": "毒の矢うち",
+      "variant": 0,
+      "before": "射毒箭",
+      "after": "射{{term:internal:毒の矢}}",
+      "references": [
+        {
+          "source_term": "毒の矢",
+          "prior": "毒箭",
+          "marker": "{{term:internal:毒の矢}}"
+        }
+      ]
+    },
+    {
+      "source": "ベホイミ",
+      "variant": 0,
+      "before": "贝霍伊米",
+      "after": "贝{{term:internal:ホイミ}}",
+      "references": [
+        {
+          "source_term": "ホイミ",
+          "prior": "霍伊米",
+          "marker": "{{term:internal:ホイミ}}"
+        }
+      ]
+    },
+    {
+      "source": "ベホマラー",
+      "variant": 0,
+      "before": "贝霍玛拉",
+      "after": "{{term:internal:ベホマ}}拉",
+      "references": [
+        {
+          "source_term": "ベホマ",
+          "prior": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "source": "ベホマズン",
+      "variant": 0,
+      "before": "贝霍玛曾",
+      "after": "{{term:internal:ベホマ}}曾",
+      "references": [
+        {
+          "source_term": "ベホマ",
+          "prior": "贝霍玛",
+          "marker": "{{term:internal:ベホマ}}"
+        }
+      ]
+    },
+    {
+      "source": "ワナこわし",
+      "variant": 0,
+      "before": "破坏陷阱",
+      "after": "破坏{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "バシルーラ",
+      "variant": 0,
+      "before": "巴希鲁拉",
+      "after": "巴希{{term:internal:ルーラ}}",
+      "references": [
+        {
+          "source_term": "ルーラ",
+          "prior": "鲁拉",
+          "marker": "{{term:internal:ルーラ}}"
+        }
+      ]
+    },
+    {
+      "source": "マヒむこう",
+      "variant": 0,
+      "before": "麻痹无效",
+      "after": "{{term:internal:マヒ}}无效",
+      "references": [
+        {
+          "source_term": "マヒ",
+          "prior": "麻痹",
+          "marker": "{{term:internal:マヒ}}"
+        }
+      ]
+    },
+    {
+      "source": "こおりでぶんれつ",
+      "variant": 0,
+      "before": "受冰分裂",
+      "after": "受冰{{term:internal:ぶんれつ}}",
+      "references": [
+        {
+          "source_term": "ぶんれつ",
+          "prior": "分裂",
+          "marker": "{{term:internal:ぶんれつ}}"
+        }
+      ]
+    },
+    {
+      "source": "ほのおでぶんれつ",
+      "variant": 0,
+      "before": "受火分裂",
+      "after": "受火{{term:internal:ぶんれつ}}",
+      "references": [
+        {
+          "source_term": "ぶんれつ",
+          "prior": "分裂",
+          "marker": "{{term:internal:ぶんれつ}}"
+        }
+      ]
+    },
+    {
+      "source": "どくでぶんれつ",
+      "variant": 0,
+      "before": "受毒分裂",
+      "after": "受毒{{term:internal:ぶんれつ}}",
+      "references": [
+        {
+          "source_term": "ぶんれつ",
+          "prior": "分裂",
+          "marker": "{{term:internal:ぶんれつ}}"
+        }
+      ]
+    },
+    {
+      "source": "じばくのかまえ",
+      "variant": 0,
+      "before": "自爆架势",
+      "after": "{{term:internal:じばく}}架势",
+      "references": [
+        {
+          "source_term": "じばく",
+          "prior": "自爆",
+          "marker": "{{term:internal:じばく}}"
+        }
+      ]
+    },
+    {
+      "source": "スライムのこころ",
+      "variant": 0,
+      "before": "史莱姆之心",
+      "after": "{{term:atlas:スライム}}之心",
+      "references": [
+        {
+          "source_term": "スライム",
+          "prior": "史莱姆",
+          "marker": "{{term:atlas:スライム}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタのマスク",
+      "variant": 0,
+      "before": "犍陀多的面具",
+      "after": "{{term:atlas:カンダタ}}的面具",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタのマント",
+      "variant": 0,
+      "before": "犍陀多的披风",
+      "after": "{{term:atlas:カンダタ}}的披风",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタのパンツ",
+      "variant": 0,
+      "before": "犍陀多的内裤",
+      "after": "{{term:atlas:カンダタ}}的内裤",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        }
+      ]
+    },
+    {
+      "source": "封印の印",
+      "variant": 0,
+      "before": "封印之印",
+      "after": "{{term:internal:封印}}之印",
+      "references": [
+        {
+          "source_term": "封印",
+          "prior": "封印",
+          "marker": "{{term:internal:封印}}"
+        }
+      ]
+    },
+    {
+      "source": "マヒの印",
+      "variant": 0,
+      "before": "麻痹之印",
+      "after": "{{term:internal:マヒ}}之印",
+      "references": [
+        {
+          "source_term": "マヒ",
+          "prior": "麻痹",
+          "marker": "{{term:internal:マヒ}}"
+        }
+      ]
+    },
+    {
+      "source": "おびえの印",
+      "variant": 0,
+      "before": "恐惧之印",
+      "after": "{{term:internal:おびえ}}之印",
+      "references": [
+        {
+          "source_term": "おびえ",
+          "prior": "恐惧",
+          "marker": "{{term:internal:おびえ}}"
+        }
+      ]
+    },
+    {
+      "source": "パンの印",
+      "variant": 0,
+      "before": "面包之印",
+      "after": "{{term:internal:パン}}之印",
+      "references": [
+        {
+          "source_term": "パン",
+          "prior": "面包",
+          "marker": "{{term:internal:パン}}"
+        }
+      ]
+    },
+    {
+      "source": "からぶりの印",
+      "variant": 0,
+      "before": "打空之印",
+      "after": "{{term:internal:からぶり}}之印",
+      "references": [
+        {
+          "source_term": "からぶり",
+          "prior": "打空",
+          "marker": "{{term:internal:からぶり}}"
+        }
+      ]
+    },
+    {
+      "source": "スライム殺しの印",
+      "variant": 0,
+      "before": "史莱姆杀手之印",
+      "after": "{{term:atlas:スライム}}杀手之印",
+      "references": [
+        {
+          "source_term": "スライム",
+          "prior": "史莱姆",
+          "marker": "{{term:atlas:スライム}}"
+        }
+      ]
+    },
+    {
+      "source": "ワナの印",
+      "variant": 0,
+      "before": "陷阱之印",
+      "after": "{{term:internal:ワナ}}之印",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "鉄化の印",
+      "variant": 0,
+      "before": "铁化之印",
+      "after": "{{term:internal:鉄化}}之印",
+      "references": [
+        {
+          "source_term": "鉄化",
+          "prior": "铁化",
+          "marker": "{{term:internal:鉄化}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ遺跡・昼の間",
+      "variant": 0,
+      "before": "犍陀多遗迹·白昼",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:昼の間}}",
+      "references": [
+        {
+          "source_term": "カンダタ遺跡",
+          "prior": "犍陀多遗迹",
+          "marker": "{{term:internal:カンダタ遺跡}}"
+        },
+        {
+          "source_term": "昼の間",
+          "prior": "白昼",
+          "marker": "{{term:internal:昼の間}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ遺跡・夜の間",
+      "variant": 0,
+      "before": "犍陀多遗迹·黑夜",
+      "after": "{{term:internal:カンダタ遺跡}}·{{term:internal:夜の間}}",
+      "references": [
+        {
+          "source_term": "カンダタ遺跡",
+          "prior": "犍陀多遗迹",
+          "marker": "{{term:internal:カンダタ遺跡}}"
+        },
+        {
+          "source_term": "夜の間",
+          "prior": "黑夜",
+          "marker": "{{term:internal:夜の間}}"
+        }
+      ]
+    },
+    {
+      "source": "木の矢のワナ",
+      "variant": 0,
+      "before": "木箭陷阱",
+      "after": "{{term:internal:木の矢}}{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "木の矢",
+          "prior": "木箭",
+          "marker": "{{term:internal:木の矢}}"
+        },
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "鉄の矢のワナ",
+      "variant": 0,
+      "before": "铁箭陷阱",
+      "after": "{{term:internal:鉄の矢}}{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "鉄の矢",
+          "prior": "铁箭",
+          "marker": "{{term:internal:鉄の矢}}"
+        },
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "毒の矢のワナ",
+      "variant": 0,
+      "before": "毒箭陷阱",
+      "after": "{{term:internal:毒の矢}}{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "毒の矢",
+          "prior": "毒箭",
+          "marker": "{{term:internal:毒の矢}}"
+        },
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "封印のワナ",
+      "variant": 0,
+      "before": "封印陷阱",
+      "after": "{{term:internal:封印}}{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        },
+        {
+          "source_term": "封印",
+          "prior": "封印",
+          "marker": "{{term:internal:封印}}"
+        }
+      ]
+    },
+    {
+      "source": "落とし穴のワナ",
+      "variant": 0,
+      "before": "落穴陷阱",
+      "after": "落穴{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "ビックリのワナ",
+      "variant": 0,
+      "before": "惊吓陷阱",
+      "after": "惊吓{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "サビのワナ",
+      "variant": 0,
+      "before": "生锈陷阱",
+      "after": "生锈{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "泥のワナ",
+      "variant": 0,
+      "before": "泥沼陷阱",
+      "after": "泥沼{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "ワープのワナ",
+      "variant": 0,
+      "before": "传送陷阱",
+      "after": "传送{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "鉄球のワナ",
+      "variant": 0,
+      "before": "铁球陷阱",
+      "after": "铁球{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "落石のワナ",
+      "variant": 0,
+      "before": "落石陷阱",
+      "after": "落石{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "召喚のワナ",
+      "variant": 0,
+      "before": "召唤陷阱",
+      "after": "召唤{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "ゼロ化のワナ",
+      "variant": 0,
+      "before": "归零陷阱",
+      "after": "归零{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "睡眠のワナ",
+      "variant": 0,
+      "before": "睡眠陷阱",
+      "after": "{{term:internal:睡眠}}{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        },
+        {
+          "source_term": "睡眠",
+          "prior": "睡眠",
+          "marker": "{{term:internal:睡眠}}"
+        }
+      ]
+    },
+    {
+      "source": "バクスイのワナ",
+      "variant": 0,
+      "before": "熟睡陷阱",
+      "after": "熟睡{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "どしゃぶりのワナ",
+      "variant": 0,
+      "before": "暴雨陷阱",
+      "after": "暴雨{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスター化のワナ",
+      "variant": 0,
+      "before": "怪物化陷阱",
+      "after": "{{term:internal:モンスター}}化{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        },
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "呪いのワナ",
+      "variant": 0,
+      "before": "诅咒陷阱",
+      "after": "诅咒{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "鈍足のワナ",
+      "variant": 0,
+      "before": "减速陷阱",
+      "after": "减速{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "大型地雷",
+      "variant": 0,
+      "before": "大型地雷",
+      "after": "大型{{term:internal:地雷}}",
+      "references": [
+        {
+          "source_term": "地雷",
+          "prior": "地雷",
+          "marker": "{{term:internal:地雷}}"
+        }
+      ]
+    },
+    {
+      "source": "ポッタ菜のソテー",
+      "variant": 0,
+      "before": "黄油炒波塔菜",
+      "after": "黄油炒{{term:internal:ポッタ菜}}",
+      "references": [
+        {
+          "source_term": "ポッタ菜",
+          "prior": "波塔菜",
+          "marker": "{{term:internal:ポッタ菜}}"
+        }
+      ]
+    },
+    {
+      "source": "ポタル貝の壷焼き",
+      "variant": 0,
+      "before": "壶烤波塔贝",
+      "after": "壶烤{{term:internal:ポタル貝}}",
+      "references": [
+        {
+          "source_term": "ポタル貝",
+          "prior": "波塔贝",
+          "marker": "{{term:internal:ポタル貝}}"
+        }
+      ]
+    },
+    {
+      "source": "モリー・フラッシュ",
+      "variant": 0,
+      "before": "莫力·闪光",
+      "after": "{{term:atlas:モリー}}·闪光",
+      "references": [
+        {
+          "source_term": "モリー",
+          "prior": "莫力",
+          "marker": "{{term:atlas:モリー}}"
+        }
+      ]
+    },
+    {
+      "source": "モリー・フラッシュ・スペシャル",
+      "variant": 0,
+      "before": "莫力·闪光·特别版",
+      "after": "{{term:internal:モリー・フラッシュ}}·特别版",
+      "references": [
+        {
+          "source_term": "モリー・フラッシュ",
+          "prior": "莫力·闪光",
+          "marker": "{{term:internal:モリー・フラッシュ}}"
+        }
+      ]
+    },
+    {
+      "source": "モリー・フラッシュ・ダイナマイト",
+      "variant": 0,
+      "before": "莫力·闪光·劲爆版",
+      "after": "{{term:internal:モリー・フラッシュ}}·劲爆版",
+      "references": [
+        {
+          "source_term": "モリー・フラッシュ",
+          "prior": "莫力·闪光",
+          "marker": "{{term:internal:モリー・フラッシュ}}"
+        }
+      ]
+    },
+    {
+      "source": "少年ヤンガス",
+      "variant": 0,
+      "before": "少年杨格斯",
+      "after": "少年{{term:atlas:ヤンガス}}",
+      "references": [
+        {
+          "source_term": "ヤンガス",
+          "prior": "杨格斯",
+          "marker": "{{term:atlas:ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "source": "少年ヤンガスと不思議のダンジョン",
+      "variant": 0,
+      "before": "少年杨格斯与不可思议的迷宫",
+      "after": "{{term:internal:少年ヤンガス}}与{{term:internal:不思議のダンジョン}}",
+      "references": [
+        {
+          "source_term": "不思議のダンジョン",
+          "prior": "不可思议的迷宫",
+          "marker": "{{term:internal:不思議のダンジョン}}"
+        },
+        {
+          "source_term": "少年ヤンガス",
+          "prior": "少年杨格斯",
+          "marker": "{{term:internal:少年ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "source": "大工のカーペー",
+      "variant": 0,
+      "before": "木匠卡培",
+      "after": "{{term:internal:大工}}{{term:internal:カーペー}}",
+      "references": [
+        {
+          "source_term": "カーペー",
+          "prior": "卡培",
+          "marker": "{{term:internal:カーペー}}"
+        },
+        {
+          "source_term": "大工",
+          "prior": "木匠",
+          "marker": "{{term:internal:大工}}"
+        }
+      ]
+    },
+    {
+      "source": "道具屋キュリオ",
+      "variant": 0,
+      "before": "道具店库里奥",
+      "after": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}",
+      "references": [
+        {
+          "source_term": "キュリオ",
+          "prior": "库里奥",
+          "marker": "{{term:internal:キュリオ}}"
+        },
+        {
+          "source_term": "道具屋",
+          "prior": "道具店",
+          "marker": "{{term:internal:道具屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "武器屋アムズ",
+      "variant": 0,
+      "before": "武器店阿姆斯",
+      "after": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}",
+      "references": [
+        {
+          "source_term": "アムズ",
+          "prior": "阿姆斯",
+          "marker": "{{term:internal:アムズ}}"
+        },
+        {
+          "source_term": "武器屋",
+          "prior": "武器店",
+          "marker": "{{term:internal:武器屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "鍛冶屋ブラミ",
+      "variant": 0,
+      "before": "铁匠布拉米",
+      "after": "{{term:internal:鍛冶屋|0}}{{term:internal:ブラミ}}",
+      "references": [
+        {
+          "source_term": "ブラミ",
+          "prior": "布拉米",
+          "marker": "{{term:internal:ブラミ}}"
+        },
+        {
+          "source_term": "鍛冶屋",
+          "prior": "铁匠",
+          "marker": "{{term:internal:鍛冶屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "村長シュロ",
+      "variant": 0,
+      "before": "村长修罗",
+      "after": "村长{{term:internal:シュロ}}",
+      "references": [
+        {
+          "source_term": "シュロ",
+          "prior": "修罗",
+          "marker": "{{term:internal:シュロ}}"
+        }
+      ]
+    },
+    {
+      "source": "保険屋ランス",
+      "variant": 0,
+      "before": "保险店兰斯",
+      "after": "{{term:internal:保険屋}}{{term:internal:ランス}}",
+      "references": [
+        {
+          "source_term": "保険屋",
+          "prior": "保险店",
+          "marker": "{{term:internal:保険屋}}"
+        },
+        {
+          "source_term": "ランス",
+          "prior": "兰斯",
+          "marker": "{{term:internal:ランス}}"
+        }
+      ]
+    },
+    {
+      "source": "魔法屋マギー",
+      "variant": 0,
+      "before": "魔法店麦基",
+      "after": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}",
+      "references": [
+        {
+          "source_term": "魔法屋",
+          "prior": "魔法店",
+          "marker": "{{term:internal:魔法屋|0}}"
+        },
+        {
+          "source_term": "マギー",
+          "prior": "麦基",
+          "marker": "{{term:internal:マギー}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスターじいさん",
+      "variant": 0,
+      "before": "怪物老人",
+      "after": "{{term:internal:モンスター}}老人",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "道具屋の息子",
+      "variant": 0,
+      "before": "道具店老板的儿子",
+      "after": "{{term:internal:道具屋|0}}老板的儿子",
+      "references": [
+        {
+          "source_term": "道具屋",
+          "prior": "道具店",
+          "marker": "{{term:internal:道具屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "ポッピの祖父",
+      "variant": 0,
+      "before": "波比的爷爷",
+      "after": "{{term:internal:ポッピ}}的爷爷",
+      "references": [
+        {
+          "source_term": "ポッピ",
+          "prior": "波比",
+          "marker": "{{term:internal:ポッピ}}"
+        }
+      ]
+    },
+    {
+      "source": "魔法屋の夫",
+      "variant": 0,
+      "before": "魔法店老板的丈夫",
+      "after": "{{term:internal:魔法屋|0}}老板的丈夫",
+      "references": [
+        {
+          "source_term": "魔法屋",
+          "prior": "魔法店",
+          "marker": "{{term:internal:魔法屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "魔法屋の息子",
+      "variant": 0,
+      "before": "魔法店老板的儿子",
+      "after": "{{term:internal:魔法屋|0}}老板的儿子",
+      "references": [
+        {
+          "source_term": "魔法屋",
+          "prior": "魔法店",
+          "marker": "{{term:internal:魔法屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "魔法屋の息子",
+      "variant": 1,
+      "before": "魔法店的儿子",
+      "after": "{{term:internal:魔法屋|0}}的儿子",
+      "references": [
+        {
+          "source_term": "魔法屋",
+          "prior": "魔法店",
+          "marker": "{{term:internal:魔法屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "武器屋の母",
+      "variant": 0,
+      "before": "武器店老板的母亲",
+      "after": "{{term:internal:武器屋|0}}老板的母亲",
+      "references": [
+        {
+          "source_term": "武器屋",
+          "prior": "武器店",
+          "marker": "{{term:internal:武器屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "鍛冶屋の妻",
+      "variant": 0,
+      "before": "铁匠的妻子",
+      "after": "{{term:internal:鍛冶屋|0}}的妻子",
+      "references": [
+        {
+          "source_term": "鍛冶屋",
+          "prior": "铁匠",
+          "marker": "{{term:internal:鍛冶屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "道具屋の妻",
+      "variant": 0,
+      "before": "道具店老板娘",
+      "after": "{{term:internal:道具屋|0}}老板娘",
+      "references": [
+        {
+          "source_term": "道具屋",
+          "prior": "道具店",
+          "marker": "{{term:internal:道具屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "武器屋の娘",
+      "variant": 0,
+      "before": "武器店老板的女儿",
+      "after": "{{term:internal:武器屋|0}}老板的女儿",
+      "references": [
+        {
+          "source_term": "武器屋",
+          "prior": "武器店",
+          "marker": "{{term:internal:武器屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "鍛冶屋の娘",
+      "variant": 0,
+      "before": "铁匠的女儿",
+      "after": "{{term:internal:鍛冶屋|0}}的女儿",
+      "references": [
+        {
+          "source_term": "鍛冶屋",
+          "prior": "铁匠",
+          "marker": "{{term:internal:鍛冶屋|0}}"
+        }
+      ]
+    },
+    {
+      "source": "保険屋の妹",
+      "variant": 0,
+      "before": "保险店老板的妹妹",
+      "after": "{{term:internal:保険屋}}老板的妹妹",
+      "references": [
+        {
+          "source_term": "保険屋",
+          "prior": "保险店",
+          "marker": "{{term:internal:保険屋}}"
+        }
+      ]
+    },
+    {
+      "source": "おくりもの配合",
+      "variant": 0,
+      "before": "赠礼配合",
+      "after": "{{term:internal:おくりもの|1}}{{term:internal:配合}}",
+      "references": [
+        {
+          "source_term": "おくりもの",
+          "prior": "赠礼",
+          "marker": "{{term:internal:おくりもの|1}}"
+        },
+        {
+          "source_term": "配合",
+          "prior": "配合",
+          "marker": "{{term:internal:配合}}"
+        }
+      ]
+    },
+    {
+      "source": "カンダタ遺跡",
+      "variant": 0,
+      "before": "犍陀多遗迹",
+      "after": "{{term:atlas:カンダタ}}遗迹",
+      "references": [
+        {
+          "source_term": "カンダタ",
+          "prior": "犍陀多",
+          "marker": "{{term:atlas:カンダタ}}"
+        }
+      ]
+    },
+    {
+      "source": "リレミトストーン",
+      "variant": 0,
+      "before": "里雷米特石",
+      "after": "{{term:internal:リレミト}}石",
+      "references": [
+        {
+          "source_term": "リレミト",
+          "prior": "里雷米特",
+          "marker": "{{term:internal:リレミト}}"
+        }
+      ]
+    },
+    {
+      "source": "ヤンガスハウス",
+      "variant": 0,
+      "before": "杨格斯之家",
+      "after": "{{term:atlas:ヤンガス}}之家",
+      "references": [
+        {
+          "source_term": "ヤンガス",
+          "prior": "杨格斯",
+          "marker": "{{term:atlas:ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "source": "ミスターキュリオ",
+      "variant": 0,
+      "before": "库里奥先生",
+      "after": "{{term:internal:キュリオ}}先生",
+      "references": [
+        {
+          "source_term": "キュリオ",
+          "prior": "库里奥",
+          "marker": "{{term:internal:キュリオ}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスターマスター",
+      "variant": 0,
+      "before": "怪物大师",
+      "after": "{{term:internal:モンスター}}大师",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        }
+      ]
+    },
+    {
+      "source": "ハイテンション",
+      "variant": 0,
+      "before": "高斗志",
+      "after": "高{{term:internal:テンション}}",
+      "references": [
+        {
+          "source_term": "テンション",
+          "prior": "斗志",
+          "marker": "{{term:internal:テンション}}"
+        }
+      ]
+    },
+    {
+      "source": "ハイテンション",
+      "variant": 1,
+      "before": "斗志高昂",
+      "after": "{{term:internal:テンション}}高昂",
+      "references": [
+        {
+          "source_term": "テンション",
+          "prior": "斗志",
+          "marker": "{{term:internal:テンション}}"
+        }
+      ]
+    },
+    {
+      "source": "スーパーハイテンション",
+      "variant": 0,
+      "before": "超高斗志",
+      "after": "超{{term:internal:ハイテンション|0}}",
+      "references": [
+        {
+          "source_term": "ハイテンション",
+          "prior": "高斗志",
+          "marker": "{{term:internal:ハイテンション|0}}"
+        }
+      ]
+    },
+    {
+      "source": "スーパーハイテンション",
+      "variant": 1,
+      "before": "超级斗志高昂",
+      "after": "超级{{term:internal:ハイテンション|1}}",
+      "references": [
+        {
+          "source_term": "ハイテンション",
+          "prior": "斗志高昂",
+          "marker": "{{term:internal:ハイテンション|1}}"
+        }
+      ]
+    },
+    {
+      "source": "封印状態",
+      "variant": 0,
+      "before": "封印状态",
+      "after": "{{term:internal:封印}}状态",
+      "references": [
+        {
+          "source_term": "封印",
+          "prior": "封印",
+          "marker": "{{term:internal:封印}}"
+        }
+      ]
+    },
+    {
+      "source": "封印状態",
+      "variant": 1,
+      "before": "封印",
+      "after": "{{term:internal:封印}}",
+      "references": [
+        {
+          "source_term": "封印",
+          "prior": "封印",
+          "marker": "{{term:internal:封印}}"
+        }
+      ]
+    },
+    {
+      "source": "混乱状態",
+      "variant": 0,
+      "before": "混乱状态",
+      "after": "{{term:internal:混乱}}状态",
+      "references": [
+        {
+          "source_term": "混乱",
+          "prior": "混乱",
+          "marker": "{{term:internal:混乱}}"
+        }
+      ]
+    },
+    {
+      "source": "混乱状態",
+      "variant": 1,
+      "before": "混乱",
+      "after": "{{term:internal:混乱}}",
+      "references": [
+        {
+          "source_term": "混乱",
+          "prior": "混乱",
+          "marker": "{{term:internal:混乱}}"
+        }
+      ]
+    },
+    {
+      "source": "睡眠状態",
+      "variant": 0,
+      "before": "睡眠状态",
+      "after": "{{term:internal:睡眠}}状态",
+      "references": [
+        {
+          "source_term": "睡眠",
+          "prior": "睡眠",
+          "marker": "{{term:internal:睡眠}}"
+        }
+      ]
+    },
+    {
+      "source": "おびえ状態",
+      "variant": 0,
+      "before": "恐惧状态",
+      "after": "{{term:internal:おびえ}}状态",
+      "references": [
+        {
+          "source_term": "おびえ",
+          "prior": "恐惧",
+          "marker": "{{term:internal:おびえ}}"
+        }
+      ]
+    },
+    {
+      "source": "はりつけ状態",
+      "variant": 0,
+      "before": "定身状态",
+      "after": "{{term:internal:はりつけ}}状态",
+      "references": [
+        {
+          "source_term": "はりつけ",
+          "prior": "定身",
+          "marker": "{{term:internal:はりつけ}}"
+        }
+      ]
+    },
+    {
+      "source": "氷結状態",
+      "variant": 0,
+      "before": "冰冻状态",
+      "after": "{{term:internal:氷結}}状态",
+      "references": [
+        {
+          "source_term": "氷結",
+          "prior": "冰冻",
+          "marker": "{{term:internal:氷結}}"
+        }
+      ]
+    },
+    {
+      "source": "鉄化状態",
+      "variant": 0,
+      "before": "铁化状态",
+      "after": "{{term:internal:鉄化}}状态",
+      "references": [
+        {
+          "source_term": "鉄化",
+          "prior": "铁化",
+          "marker": "{{term:internal:鉄化}}"
+        }
+      ]
+    },
+    {
+      "source": "倍速状態",
+      "variant": 0,
+      "before": "倍速状态",
+      "after": "{{term:internal:倍速|0}}状态",
+      "references": [
+        {
+          "source_term": "倍速",
+          "prior": "倍速",
+          "marker": "{{term:internal:倍速|0}}"
+        }
+      ]
+    },
+    {
+      "source": "踊り状態",
+      "variant": 0,
+      "before": "跳舞状态",
+      "after": "{{term:internal:踊り}}状态",
+      "references": [
+        {
+          "source_term": "踊り",
+          "prior": "跳舞",
+          "marker": "{{term:internal:踊り}}"
+        }
+      ]
+    },
+    {
+      "source": "じばく状態",
+      "variant": 0,
+      "before": "自爆状态",
+      "after": "{{term:internal:じばく}}状态",
+      "references": [
+        {
+          "source_term": "じばく",
+          "prior": "自爆",
+          "marker": "{{term:internal:じばく}}"
+        }
+      ]
+    },
+    {
+      "source": "うしろむき状態",
+      "variant": 0,
+      "before": "背向状态",
+      "after": "{{term:internal:うしろむき}}状态",
+      "references": [
+        {
+          "source_term": "うしろむき",
+          "prior": "背向",
+          "marker": "{{term:internal:うしろむき}}"
+        }
+      ]
+    },
+    {
+      "source": "レミーラ状態",
+      "variant": 0,
+      "before": "雷米拉状态",
+      "after": "{{term:internal:レミーラ}}状态",
+      "references": [
+        {
+          "source_term": "レミーラ",
+          "prior": "雷米拉",
+          "marker": "{{term:internal:レミーラ}}"
+        }
+      ]
+    },
+    {
+      "source": "攻撃力アップ状態",
+      "variant": 0,
+      "before": "攻击力提升",
+      "after": "{{term:internal:攻撃力アップ}}",
+      "references": [
+        {
+          "source_term": "攻撃力アップ",
+          "prior": "攻击力提升",
+          "marker": "{{term:internal:攻撃力アップ}}"
+        }
+      ]
+    },
+    {
+      "source": "睡眠ガス",
+      "variant": 0,
+      "before": "睡眠气体",
+      "after": "{{term:internal:睡眠}}气体",
+      "references": [
+        {
+          "source_term": "睡眠",
+          "prior": "睡眠",
+          "marker": "{{term:internal:睡眠}}"
+        }
+      ]
+    },
+    {
+      "source": "大混乱のテーマ",
+      "variant": 0,
+      "before": "大混乱主题曲",
+      "after": "大{{term:internal:混乱}}主题曲",
+      "references": [
+        {
+          "source_term": "混乱",
+          "prior": "混乱",
+          "marker": "{{term:internal:混乱}}"
+        }
+      ]
+    },
+    {
+      "source": "トルネコの店",
+      "variant": 0,
+      "before": "特鲁尼克的店",
+      "after": "{{term:internal:トルネコ}}的店",
+      "references": [
+        {
+          "source_term": "トルネコ",
+          "prior": "特鲁尼克",
+          "marker": "{{term:internal:トルネコ}}"
+        }
+      ]
+    },
+    {
+      "source": "トルネコの店",
+      "variant": 1,
+      "before": "特鲁尼克店",
+      "after": "{{term:internal:トルネコ}}店",
+      "references": [
+        {
+          "source_term": "トルネコ",
+          "prior": "特鲁尼克",
+          "marker": "{{term:internal:トルネコ}}"
+        }
+      ]
+    },
+    {
+      "source": "地下配合所",
+      "variant": 0,
+      "before": "地下配合所",
+      "after": "地下{{term:internal:配合所}}",
+      "references": [
+        {
+          "source_term": "配合所",
+          "prior": "配合所",
+          "marker": "{{term:internal:配合所}}"
+        }
+      ]
+    },
+    {
+      "source": "モンスター配合所",
+      "variant": 0,
+      "before": "怪物配合所",
+      "after": "{{term:internal:モンスター}}{{term:internal:配合所}}",
+      "references": [
+        {
+          "source_term": "モンスター",
+          "prior": "怪物",
+          "marker": "{{term:internal:モンスター}}"
+        },
+        {
+          "source_term": "配合所",
+          "prior": "配合所",
+          "marker": "{{term:internal:配合所}}"
+        }
+      ]
+    },
+    {
+      "source": "トルネコ店",
+      "variant": 0,
+      "before": "特鲁尼克店",
+      "after": "{{term:internal:トルネコ}}店",
+      "references": [
+        {
+          "source_term": "トルネコ",
+          "prior": "特鲁尼克",
+          "marker": "{{term:internal:トルネコ}}"
+        }
+      ]
+    },
+    {
+      "source": "ドクのワナ",
+      "variant": 0,
+      "before": "中毒陷阱",
+      "after": "中毒{{term:internal:ワナ}}",
+      "references": [
+        {
+          "source_term": "ワナ",
+          "prior": "陷阱",
+          "marker": "{{term:internal:ワナ}}"
+        }
+      ]
+    },
+    {
+      "source": "未識別アイテム",
+      "variant": 0,
+      "before": "未鉴定道具",
+      "after": "{{term:internal:未識別}}道具",
+      "references": [
+        {
+          "source_term": "未識別",
+          "prior": "未鉴定",
+          "marker": "{{term:internal:未識別}}"
+        }
+      ]
+    },
+    {
+      "source": "戦闘勝利",
+      "variant": 0,
+      "before": "战斗胜利",
+      "after": "{{term:internal:戦闘}}胜利",
+      "references": [
+        {
+          "source_term": "戦闘",
+          "prior": "战斗",
+          "marker": "{{term:internal:戦闘}}"
+        }
+      ]
+    },
+    {
+      "source": "ヤンガスのレベル",
+      "variant": 0,
+      "before": "杨格斯的等级",
+      "after": "{{term:atlas:ヤンガス}}的等级",
+      "references": [
+        {
+          "source_term": "ヤンガス",
+          "prior": "杨格斯",
+          "marker": "{{term:atlas:ヤンガス}}"
+        }
+      ]
+    },
+    {
+      "source": "仲間の信頼度",
+      "variant": 0,
+      "before": "伙伴的信赖度",
+      "after": "伙伴的{{term:internal:信頼度}}",
+      "references": [
+        {
+          "source_term": "信頼度",
+          "prior": "信赖度",
+          "marker": "{{term:internal:信頼度}}"
+        }
+      ]
+    },
+    {
+      "source": "がったい状態「乗せる」",
+      "variant": 0,
+      "before": "合体状态「头顶」",
+      "after": "{{term:internal:がったい}}状态「{{term:internal:乗せる}}」",
+      "references": [
+        {
+          "source_term": "がったい",
+          "prior": "合体",
+          "marker": "{{term:internal:がったい}}"
+        },
+        {
+          "source_term": "乗せる",
+          "prior": "头顶",
+          "marker": "{{term:internal:乗せる}}"
+        }
+      ]
+    },
+    {
+      "source": "がったい状態「乗る」",
+      "variant": 0,
+      "before": "合体状态「骑乘」",
+      "after": "{{term:internal:がったい}}状态「{{term:internal:乗る}}」",
+      "references": [
+        {
+          "source_term": "がったい",
+          "prior": "合体",
+          "marker": "{{term:internal:がったい}}"
+        },
+        {
+          "source_term": "乗る",
+          "prior": "骑乘",
+          "marker": "{{term:internal:乗る}}"
+        }
+      ]
+    },
+    {
+      "source": "がったい状態「融合」",
+      "variant": 0,
+      "before": "合体状态「融合」",
+      "after": "{{term:internal:がったい}}状态「{{term:internal:融合}}」",
+      "references": [
+        {
+          "source_term": "がったい",
+          "prior": "合体",
+          "marker": "{{term:internal:がったい}}"
+        },
+        {
+          "source_term": "融合",
+          "prior": "融合",
+          "marker": "{{term:internal:融合}}"
+        }
+      ]
+    },
+    {
+      "source": "がったい状態「つかまる」",
+      "variant": 0,
+      "before": "合体状态「抓附」",
+      "after": "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」",
+      "references": [
+        {
+          "source_term": "がったい",
+          "prior": "合体",
+          "marker": "{{term:internal:がったい}}"
+        },
+        {
+          "source_term": "つかまる",
+          "prior": "抓附",
+          "marker": "{{term:internal:つかまる}}"
+        }
+      ]
+    },
+    {
+      "source": "隠し秘密の通路の見つけ方",
+      "variant": 0,
+      "before": "隐藏秘密通道的寻找方法",
+      "after": "隐藏{{term:internal:秘密の通路}}的寻找方法",
+      "references": [
+        {
+          "source_term": "秘密の通路",
+          "prior": "秘密通道",
+          "marker": "{{term:internal:秘密の通路}}"
+        }
+      ]
+    },
+    {
+      "source": "ミズスマシのお守り",
+      "variant": 0,
+      "before": "豉甲护符",
+      "after": "{{term:internal:ミズスマシ}}护符",
+      "references": [
+        {
+          "source_term": "ミズスマシ",
+          "prior": "豉甲",
+          "marker": "{{term:internal:ミズスマシ}}"
+        }
+      ]
+    },
+    {
+      "source": "アメンボのお守り",
+      "variant": 0,
+      "before": "水黾护符",
+      "after": "{{term:internal:アメンボ}}护符",
+      "references": [
+        {
+          "source_term": "アメンボ",
+          "prior": "水黾",
+          "marker": "{{term:internal:アメンボ}}"
+        }
+      ]
+    },
+    {
+      "source": "タイコウチのお守り",
+      "variant": 0,
+      "before": "水螳螂护符",
+      "after": "{{term:internal:タイコウチ}}护符",
+      "references": [
+        {
+          "source_term": "タイコウチ",
+          "prior": "水螳螂",
+          "marker": "{{term:internal:タイコウチ}}"
+        }
+      ]
+    },
+    {
+      "source": "きみどりの草",
+      "variant": 0,
+      "before": "黄绿色的草",
+      "after": "黄{{term:internal:みどりの草}}",
+      "references": [
+        {
+          "source_term": "みどりの草",
+          "prior": "绿色的草",
+          "marker": "{{term:internal:みどりの草}}"
+        }
+      ]
+    },
+    {
+      "source": "うすむらさきの草",
+      "variant": 0,
+      "before": "淡紫色的草",
+      "after": "淡{{term:internal:むらさきの草}}",
+      "references": [
+        {
+          "source_term": "むらさきの草",
+          "prior": "紫色的草",
+          "marker": "{{term:internal:むらさきの草}}"
+        }
+      ]
+    },
+    {
+      "source": "こげちゃ色の草",
+      "variant": 0,
+      "before": "焦茶色的草",
+      "after": "焦{{term:internal:ちゃ色の草}}",
+      "references": [
+        {
+          "source_term": "ちゃ色の草",
+          "prior": "茶色的草",
+          "marker": "{{term:internal:ちゃ色の草}}"
+        }
+      ]
+    },
+    {
+      "source": "うすみどりの草",
+      "variant": 0,
+      "before": "淡绿色的草",
+      "after": "淡{{term:internal:みどりの草}}",
+      "references": [
+        {
+          "source_term": "みどりの草",
+          "prior": "绿色的草",
+          "marker": "{{term:internal:みどりの草}}"
+        }
+      ]
+    },
+    {
+      "source": "まっちゃ色の草",
+      "variant": 0,
+      "before": "抹茶色的草",
+      "after": "抹{{term:internal:ちゃ色の草}}",
+      "references": [
+        {
+          "source_term": "ちゃ色の草",
+          "prior": "茶色的草",
+          "marker": "{{term:internal:ちゃ色の草}}"
+        }
+      ]
+    },
+    {
+      "source": "カツラの杖",
+      "variant": 0,
+      "before": "连香树之杖",
+      "after": "{{term:internal:カツラ}}之杖",
+      "references": [
+        {
+          "source_term": "カツラ",
+          "prior": "连香树",
+          "marker": "{{term:internal:カツラ}}"
+        }
+      ]
+    },
+    {
+      "source": "エノキの杖",
+      "variant": 0,
+      "before": "朴树之杖",
+      "after": "{{term:internal:エノキ}}之杖",
+      "references": [
+        {
+          "source_term": "エノキ",
+          "prior": "朴树",
+          "marker": "{{term:internal:エノキ}}"
+        }
+      ]
+    },
+    {
+      "source": "シラカバの杖",
+      "variant": 0,
+      "before": "白桦木之杖",
+      "after": "白{{term:internal:カバの杖}}",
+      "references": [
+        {
+          "source_term": "カバの杖",
+          "prior": "桦木之杖",
+          "marker": "{{term:internal:カバの杖}}"
+        }
+      ]
+    },
+    {
+      "source": "ホワイトオークの杖",
+      "variant": 0,
+      "before": "白橡木之杖",
+      "after": "白{{term:internal:オークの杖}}",
+      "references": [
+        {
+          "source_term": "オークの杖",
+          "prior": "橡木之杖",
+          "marker": "{{term:internal:オークの杖}}"
+        }
+      ]
+    },
+    {
+      "source": "怪物系别:スライム",
+      "variant": 0,
+      "before": "史莱姆",
+      "after": "{{term:atlas:スライム}}",
+      "references": [
+        {
+          "source_term": "スライム",
+          "prior": "史莱姆",
+          "marker": "{{term:atlas:スライム}}"
+        }
+      ]
+    },
+    {
+      "source": "怪物系别:ドラゴン",
+      "variant": 0,
+      "before": "龙",
+      "after": "{{term:atlas:ドラゴン}}",
+      "references": [
+        {
+          "source_term": "ドラゴン",
+          "prior": "龙",
+          "marker": "{{term:atlas:ドラゴン}}"
+        }
+      ]
+    },
+    {
+      "source": "スライム系",
+      "variant": 0,
+      "before": "史莱姆系",
+      "after": "{{term:atlas:スライム}}系",
+      "references": [
+        {
+          "source_term": "スライム",
+          "prior": "史莱姆",
+          "marker": "{{term:atlas:スライム}}"
+        }
+      ]
+    },
+    {
+      "source": "ドラゴン系",
+      "variant": 0,
+      "before": "龙系",
+      "after": "{{term:atlas:ドラゴン}}系",
+      "references": [
+        {
+          "source_term": "ドラゴン",
+          "prior": "龙",
+          "marker": "{{term:atlas:ドラゴン}}"
+        }
+      ]
+    },
+    {
+      "source": "乗る系",
+      "variant": 0,
+      "before": "骑乘系",
+      "after": "{{term:internal:乗る}}系",
+      "references": [
+        {
+          "source_term": "乗る",
+          "prior": "骑乘",
+          "marker": "{{term:internal:乗る}}"
+        }
+      ]
+    },
+    {
+      "source": "乗る系",
+      "variant": 1,
+      "before": "『骑乘』系",
+      "after": "『{{term:internal:乗る}}』系",
+      "references": [
+        {
+          "source_term": "乗る",
+          "prior": "骑乘",
+          "marker": "{{term:internal:乗る}}"
+        }
+      ]
+    },
+    {
+      "source": "乗せる系",
+      "variant": 0,
+      "before": "头顶系",
+      "after": "{{term:internal:乗せる}}系",
+      "references": [
+        {
+          "source_term": "乗せる",
+          "prior": "头顶",
+          "marker": "{{term:internal:乗せる}}"
+        }
+      ]
+    },
+    {
+      "source": "乗せる系",
+      "variant": 1,
+      "before": "『头顶』系",
+      "after": "『{{term:internal:乗せる}}』系",
+      "references": [
+        {
+          "source_term": "乗せる",
+          "prior": "头顶",
+          "marker": "{{term:internal:乗せる}}"
+        }
+      ]
+    },
+    {
+      "source": "つかまる系",
+      "variant": 0,
+      "before": "抓附系",
+      "after": "{{term:internal:つかまる}}系",
+      "references": [
+        {
+          "source_term": "つかまる",
+          "prior": "抓附",
+          "marker": "{{term:internal:つかまる}}"
+        }
+      ]
+    },
+    {
+      "source": "つかまる系",
+      "variant": 1,
+      "before": "『抓附』系",
+      "after": "『{{term:internal:つかまる}}』系",
+      "references": [
+        {
+          "source_term": "つかまる",
+          "prior": "抓附",
+          "marker": "{{term:internal:つかまる}}"
+        }
+      ]
+    },
+    {
+      "source": "融合系",
+      "variant": 0,
+      "before": "融合系",
+      "after": "{{term:internal:融合}}系",
+      "references": [
+        {
+          "source_term": "融合",
+          "prior": "融合",
+          "marker": "{{term:internal:融合}}"
+        }
+      ]
+    },
+    {
+      "source": "融合系",
+      "variant": 1,
+      "before": "『融合』系",
+      "after": "『{{term:internal:融合}}』系",
+      "references": [
+        {
+          "source_term": "融合",
+          "prior": "融合",
+          "marker": "{{term:internal:融合}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "scope": "本次自动组合扫描中，当前仍为字面且有子词命中的候选逐项判断；仅覆盖该扫描。",
+  "source_sha256": "c5eab09a6b7eb553b377601ce20f4725b292ab1f12908301c1354faf38fe085d",
+  "limitation": "自动扫描的候选不涵盖不同译法、非字面组合或未入库名称。",
+  "entries": [
+    {
+      "source": "マージリンリン",
+      "current": "法师铃铃",
+      "automatic_suggestion": "法师{{term:internal:リンリン}}",
+      "decision": "不自动绑定",
+      "reason": "不同怪物名称相互包含或与咒文同形，不能仅凭名称构词强制继承。"
+    },
+    {
+      "source": "メラリザード",
+      "current": "美拉蜥蜴",
+      "automatic_suggestion": "{{term:internal:メラ}}蜥蜴",
+      "decision": "不自动绑定",
+      "reason": "不同怪物名称相互包含或与咒文同形，不能仅凭名称构词强制继承。"
+    },
+    {
+      "source": "ラストテンツク",
+      "current": "终极打击蛞蝓",
+      "automatic_suggestion": "终极{{term:internal:テンツク}}",
+      "decision": "不自动绑定",
+      "reason": "不同怪物名称相互包含或与咒文同形，不能仅凭名称构词强制继承。"
+    },
+    {
+      "source": "スーパーテンツク",
+      "current": "超级打击蛞蝓",
+      "automatic_suggestion": "超级{{term:internal:テンツク}}",
+      "decision": "不自动绑定",
+      "reason": "不同怪物名称相互包含或与咒文同形，不能仅凭名称构词强制继承。"
+    },
+    {
+      "source": "マンドラゴラ",
+      "current": "曼德拉草",
+      "automatic_suggestion": "{{term:atlas:マンドラ}}",
+      "decision": "不自动绑定",
+      "reason": "不同怪物名称相互包含或与咒文同形，不能仅凭名称构词强制继承。"
+    },
+    {
+      "source": "ちからをためる",
+      "current": "蓄力",
+      "automatic_suggestion": "{{term:internal:ためる}}",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "マヒャド",
+      "current": "玛夏德",
+      "automatic_suggestion": "玛{{term:internal:ヒャド}}",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "メラミ",
+      "current": "美拉米",
+      "automatic_suggestion": "{{term:internal:メラ}}米",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "メラゾーマ",
+      "current": "美拉佐玛",
+      "automatic_suggestion": "{{term:internal:メラ}}佐玛",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "イオラ",
+      "current": "伊欧拉",
+      "automatic_suggestion": "{{term:internal:イオ}}拉",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "イオナズン",
+      "current": "伊欧纳珍",
+      "automatic_suggestion": "{{term:internal:イオ}}纳珍",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "ベホイミ",
+      "current": "贝霍伊米",
+      "automatic_suggestion": "贝{{term:internal:ホイミ}}",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "ベホマラー",
+      "current": "贝霍玛拉",
+      "automatic_suggestion": "{{term:internal:ベホマ}}拉",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "ベホマズン",
+      "current": "贝霍玛曾",
+      "automatic_suggestion": "{{term:internal:ベホマ}}曾",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "バシルーラ",
+      "current": "巴希鲁拉",
+      "automatic_suggestion": "巴希{{term:internal:ルーラ}}",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "こおりでぶんれつ",
+      "current": "受冰分裂",
+      "automatic_suggestion": "受冰{{term:internal:ぶんれつ}}",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "ほのおでぶんれつ",
+      "current": "受火分裂",
+      "automatic_suggestion": "受火{{term:internal:ぶんれつ}}",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "どくでぶんれつ",
+      "current": "受毒分裂",
+      "automatic_suggestion": "受毒{{term:internal:ぶんれつ}}",
+      "decision": "不自动绑定",
+      "reason": "不同能力或咒文作为独立名称，效果或拼写包含不证明未来译名应自动联动。"
+    },
+    {
+      "source": "きみどりの草",
+      "current": "黄绿色的草",
+      "automatic_suggestion": "黄{{term:internal:みどりの草}}",
+      "decision": "不自动绑定",
+      "reason": "未鉴定名称的日文字串或中文部分重叠不证明是另一个未鉴定名称的组合；保持独立。"
+    },
+    {
+      "source": "うすむらさきの草",
+      "current": "淡紫色的草",
+      "automatic_suggestion": "淡{{term:internal:むらさきの草}}",
+      "decision": "不自动绑定",
+      "reason": "未鉴定名称的日文字串或中文部分重叠不证明是另一个未鉴定名称的组合；保持独立。"
+    },
+    {
+      "source": "こげちゃ色の草",
+      "current": "焦茶色的草",
+      "automatic_suggestion": "焦{{term:internal:ちゃ色の草}}",
+      "decision": "不自动绑定",
+      "reason": "未鉴定名称的日文字串或中文部分重叠不证明是另一个未鉴定名称的组合；保持独立。"
+    },
+    {
+      "source": "うすみどりの草",
+      "current": "淡绿色的草",
+      "automatic_suggestion": "淡{{term:internal:みどりの草}}",
+      "decision": "不自动绑定",
+      "reason": "未鉴定名称的日文字串或中文部分重叠不证明是另一个未鉴定名称的组合；保持独立。"
+    },
+    {
+      "source": "まっちゃ色の草",
+      "current": "抹茶色的草",
+      "automatic_suggestion": "抹{{term:internal:ちゃ色の草}}",
+      "decision": "不自动绑定",
+      "reason": "未鉴定名称的日文字串或中文部分重叠不证明是另一个未鉴定名称的组合；保持独立。"
+    },
+    {
+      "source": "シラカバの杖",
+      "current": "白桦木之杖",
+      "automatic_suggestion": "白{{term:internal:カバの杖}}",
+      "decision": "不自动绑定",
+      "reason": "未鉴定名称的日文字串或中文部分重叠不证明是另一个未鉴定名称的组合；保持独立。"
+    },
+    {
+      "source": "ホワイトオークの杖",
+      "current": "白橡木之杖",
+      "automatic_suggestion": "白{{term:internal:オークの杖}}",
+      "decision": "不自动绑定",
+      "reason": "未鉴定名称的日文字串或中文部分重叠不证明是另一个未鉴定名称的组合；保持独立。"
+    },
+    {
+      "source": "怪物系别:スライム",
+      "current": "史莱姆",
+      "automatic_suggestion": "{{term:atlas:スライム}}",
+      "decision": "不自动绑定",
+      "reason": "系别标签与单只怪物名称按已确认决定保持独立。"
+    },
+    {
+      "source": "怪物系别:ドラゴン",
+      "current": "龙",
+      "automatic_suggestion": "{{term:atlas:ドラゴン}}",
+      "decision": "不自动绑定",
+      "reason": "系别标签与单只怪物名称按已确认决定保持独立。"
+    }
+  ]
+}
