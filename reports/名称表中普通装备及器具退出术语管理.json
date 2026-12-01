@@ -1,0 +1,521 @@
+{
+  "reason": "名称表包含普通装备和器具名称；排除一般材料及状态描述，保留本作或DQ具名物品。",
+  "reasons": {
+    "兵士の剣": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "ぬれた巻物": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "おおかなづち": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "こうらの盾": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "ウォーハンマー": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "金の剣": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "のこぎりがたな": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "黄金の矢": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "毒の矢": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "黄金のブーメラン": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "銀のブーメラン": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "鉄のブーメラン": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "黄金の盾": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "黄金の壷": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "ラウンドシールド": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "シェフのおなべ": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。",
+    "きれいな指輪": "普通器具、材质或状态描述；名称表有该物品不等于它是本作或DQ专名。"
+  },
+  "removed_entries": [
+    {
+      "source": "兵士の剣",
+      "translations": [
+        "士兵的剑"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:0411；全部术语及来源状态.tsv",
+      "notes": "旧表给出“士兵的剑”，来源为 Dragon Quest Wiki 社区条目；旧表 verified 不等于已核实官方简体译名。"
+    },
+    {
+      "source": "ぬれた巻物",
+      "category": "道具",
+      "translations": [
+        "浸湿的卷轴"
+      ],
+      "status": "项目统一",
+      "basis": "道具栏、剧情和战斗提示对照",
+      "disallowed_variants": [
+        "淋湿的卷轴"
+      ]
+    },
+    {
+      "source": "おおかなづち",
+      "translations": [
+        "大铁锤"
+      ],
+      "category": "道具",
+      "status": "项目现译，待语义复核",
+      "basis": "4787 00:0006 装备名，区别怪物ブラウニー。",
+      "notes": "为保留现有译文的独立条目；不因中文同形而自动合并不同日文。"
+    },
+    {
+      "source": "こうらの盾",
+      "translations": [
+        "甲壳盾"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Shell_shield",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "ウォーハンマー",
+      "translations": [
+        "战锤"
+      ],
+      "category": "道具",
+      "status": "既有外部来源，待语境核查",
+      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/War_hammer",
+      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
+    },
+    {
+      "source": "金の剣",
+      "translations": [
+        "金剑"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "のこぎりがたな",
+      "translations": [
+        "锯刀"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "黄金の矢",
+      "translations": [
+        "黄金箭"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "毒の矢",
+      "translations": [
+        "毒箭"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "黄金のブーメラン",
+      "translations": [
+        "黄金回旋镖"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "銀のブーメラン",
+      "translations": [
+        "银回旋镖"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "鉄のブーメラン",
+      "translations": [
+        "铁回旋镖"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "黄金の盾",
+      "translations": [
+        "黄金盾"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "黄金の壷",
+      "translations": [
+        "黄金之壶"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ラウンドシールド",
+      "translations": [
+        "圆盾"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "シェフのおなべ",
+      "translations": [
+        "厨师的锅"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "きれいな指輪",
+      "translations": [
+        "漂亮戒指"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    }
+  ],
+  "glossary_changes": [
+    {
+      "source": "毒の矢うち",
+      "variant": 0,
+      "before": "射{{term:internal:毒の矢}}",
+      "after": "射毒箭"
+    },
+    {
+      "source": "毒の矢のワナ",
+      "variant": 0,
+      "before": "{{term:internal:毒の矢}}陷阱",
+      "after": "毒箭陷阱"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 139,
+      "id": "04:0001",
+      "before": "{{term:internal:黄金の矢}}",
+      "after": "黄金箭"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 154,
+      "id": "04:0007",
+      "before": "{{term:internal:毒の矢}}",
+      "after": "毒箭"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 265,
+      "id": "07:0000",
+      "before": "{{term:internal:黄金のブーメラン}}",
+      "after": "黄金回旋镖"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 273,
+      "id": "07:0002",
+      "before": "{{term:internal:銀のブーメラン}}",
+      "after": "银回旋镖"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 277,
+      "id": "07:0003",
+      "before": "{{term:internal:鉄のブーメラン}}",
+      "after": "铁回旋镖"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 288,
+      "id": "0c:0001",
+      "before": "{{term:internal:黄金の壷}}",
+      "after": "黄金之壶"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 331,
+      "id": "01:0002",
+      "before": "{{term:internal:黄金の盾}}",
+      "after": "黄金盾"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 342,
+      "id": "01:0005",
+      "before": "{{term:internal:こうらの盾}}",
+      "after": "甲壳盾"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 345,
+      "id": "01:0006",
+      "before": "{{term:internal:シェフのおなべ}}",
+      "after": "厨师的锅"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 387,
+      "id": "01:0018",
+      "before": "{{term:internal:ラウンドシールド}}",
+      "after": "圆盾"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 421,
+      "id": "00:0004",
+      "before": "{{term:internal:ウォーハンマー}}",
+      "after": "战锤"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 423,
+      "id": "00:0006",
+      "before": "{{term:internal:おおかなづち}}",
+      "after": "大铁锤"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 424,
+      "id": "00:0007",
+      "before": "{{term:internal:金の剣}}",
+      "after": "金剑"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 443,
+      "id": "00:0026",
+      "before": "{{term:internal:のこぎりがたな}}",
+      "after": "锯刀"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 454,
+      "id": "00:0037",
+      "before": "{{term:internal:兵士の剣}}",
+      "after": "士兵的剑"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 490,
+      "id": "02:0006",
+      "before": "{{term:internal:きれいな指輪}}",
+      "after": "漂亮戒指"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 611,
+      "id": "0a:0007",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 612,
+      "id": "0a:0008",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 613,
+      "id": "0a:0009",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 614,
+      "id": "0a:0010",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 615,
+      "id": "0a:0011",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 616,
+      "id": "0a:0012",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 617,
+      "id": "0a:0013",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 618,
+      "id": "0a:0014",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 619,
+      "id": "0a:0015",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 620,
+      "id": "0a:0016",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 621,
+      "id": "0a:0017",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 622,
+      "id": "0a:0018",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 623,
+      "id": "0a:0019",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 624,
+      "id": "0a:0020",
+      "before": "{{term:internal:ぬれた巻物}}",
+      "after": "浸湿的卷轴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4277,
+      "id": "ef:0053",
+      "before": "射出{{term:internal:毒の矢}}，",
+      "after": "射出毒箭，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 49,
+      "id": "81:0454",
+      "before": "{{term:internal:毒の矢}}飞过来了！",
+      "after": "毒箭飞过来了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1840,
+      "id": "82:0113",
+      "before": "{{term:internal:のこぎりがたな}}（临时）！",
+      "after": "锯刀（临时）！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7345,
+      "id": "8c:1202",
+      "before": "{{term:internal:毒の矢}}』，",
+      "after": "毒箭』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7369,
+      "id": "8c:1210",
+      "before": "{{term:internal:毒の矢}}』，听说就会诞生。",
+      "after": "毒箭』，听说就会诞生。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7647,
+      "id": "8c:1318",
+      "before": "{{term:internal:黄金の矢}}』，",
+      "after": "黄金箭』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7661,
+      "id": "8c:1322",
+      "before": "{{term:internal:黄金の矢}}』",
+      "after": "黄金箭』"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8712,
+      "id": "8c:1734",
+      "before": "{{term:internal:毒の矢}}。",
+      "after": "毒箭。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8733,
+      "id": "8c:1742",
+      "before": "{{term:internal:毒の矢}}当作礼物，",
+      "after": "毒箭当作礼物，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9629,
+      "id": "8c:2050",
+      "before": "{{term:internal:黄金の壷}}』的东西，",
+      "after": "黄金之壶』的东西，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9663,
+      "id": "8c:2062",
+      "before": "{{term:internal:黄金の壷}}』的话，",
+      "after": "黄金之壶』的话，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1506,
+      "id": "83:0411",
+      "before": "{{term:internal:兵士の剣}}",
+      "after": "士兵的剑"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 722,
+      "id": "83:0147",
+      "before": "{{term:internal:ウォーハンマー}}",
+      "after": "战锤"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 725,
+      "id": "83:0148",
+      "before": "{{term:internal:ウォーハンマー}}是对被称作{{term:internal:物質系}}的",
+      "after": "战锤是对被称作{{term:internal:物質系}}的"
+    }
+  ],
+  "atlas_changes": []
+}

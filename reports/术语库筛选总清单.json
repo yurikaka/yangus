@@ -2,15 +2,15 @@
   "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
-    "translation/part21_full_draft.json": "43ba25149931bb8200f9251331ea820087ef3d3a0c2192fe2c3d0961c9b4cda2",
+    "translation/part21_full_draft.json": "b18a07042de1a44d804f76c85c6d5871409364273e6ece1b1fecc218cc69b187",
     "reports/术语库范围人工逐项判断.json": "cf49fa4fe9c5235b66a4e9af37ed83d0c3979f9e23d805d414a44cab118c17f6",
-    "translation/battle_messages_draft.json": "8f9599874690ebc9b21c524b0dadfb9660bb01f7776753a0a82ec0795960163b",
+    "translation/battle_messages_draft.json": "dbda15242519195964c0384e2443e5fc9ff0ac2efe651a2be797894def04e8f8",
     "translation/opening_events_draft.json": "d067a059d98d9e495afd46a73b3b63149641f2f3aa93c18f8851ae8ff9705d6a",
-    "translation/shared_scenes/slot-4742.json": "e4dc8d8e7aa4cc46ade3c73d01576153ea8cf808bb43f0e39d47067d7964b42e",
+    "translation/shared_scenes/slot-4742.json": "3a42939babd74006ca7230c23e16dbfdf903de63d32dbc8053f343175ea044cc",
     "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
     "translation/menu_settings_draft.json": "202f9abe0333381c40f7b096e0e0e1da6b27d9cde467bdc061b112d7352c82dd",
     "translation/shared_scenes/slot-4744.json": "eb5fd5436e114e001e18e27628df0c787d8eca45268132d1147734f0a3f0d648",
-    "translation/shared_scenes/slot-4758.json": "e9c8a9afc511c69012837b69a4ba7d38aafd84af1830178abf4962fd7aa16ddd",
+    "translation/shared_scenes/slot-4758.json": "160325bfae89a7c2fd01bf158d246352113538efeb57ee955f06570f32483b5b",
     "translation/shared_scenes/slot-4768.json": "e1ce85da16d8a06b809a1eef55ba573f2b0849219114a74f6d3f8fe424cdddf6",
     "translation/mov00_prologue_draft.json": "0cfdf78f33e34ffbd3f724531abc61eeb2ece8544269d7a32303226c4d4e6d5b",
     "translation/shared_scenes/slot-4745.json": "a8f901205df94f8afc4412940c6055e2d9969a7e51f4c2fdf4a927b9e555cd57",
@@ -20,12 +20,12 @@
     "translation/shared_scenes/slot-4746.json": "2f2a9fbe63db9a8d565e3eaea585e418faef065fbf500bb607264f01f2553b42",
     "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
-    "translation/glossary_internal.json": "9f17a4d9cf27cb6156d6fd8ad38b618a1592cabccb8dcbeda92305e7509d3735"
+    "translation/glossary_internal.json": "db4b694a902f12baeba62217464e01bea9e0655896ed31c0fab9c99635901292"
   },
   "counts": {
     "图鉴或用户依据": 1103,
     "人工核对保留": 139,
-    "名册依据": 1104
+    "名册依据": 1087
   },
   "entries": [
     {
@@ -13684,19 +13684,6 @@
     },
     {
       "domain": "internal",
-      "source": "兵士の剣",
-      "category": "道具",
-      "translations": [
-        "士兵的剑"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "00:0037"
-      ],
-      "documented_basis": "共享文本 83:0411；全部术语及来源状态.tsv"
-    },
-    {
-      "domain": "internal",
       "source": "やくそう",
       "category": "道具",
       "translations": [
@@ -14224,32 +14211,6 @@
       "status": "名册依据",
       "evidence": [
         "15:0017"
-      ],
-      "documented_basis": "道具栏、剧情和战斗提示对照"
-    },
-    {
-      "domain": "internal",
-      "source": "ぬれた巻物",
-      "category": "道具",
-      "translations": [
-        "浸湿的卷轴"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0a:0007",
-        "0a:0008",
-        "0a:0009",
-        "0a:0010",
-        "0a:0011",
-        "0a:0012",
-        "0a:0013",
-        "0a:0014",
-        "0a:0015",
-        "0a:0016",
-        "0a:0017",
-        "0a:0018",
-        "0a:0019",
-        "0a:0020"
       ],
       "documented_basis": "道具栏、剧情和战斗提示对照"
     },
@@ -15491,19 +15452,6 @@
     },
     {
       "domain": "internal",
-      "source": "おおかなづち",
-      "category": "道具",
-      "translations": [
-        "大铁锤"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "00:0006"
-      ],
-      "documented_basis": "4787 00:0006 装备名，区别怪物ブラウニー。"
-    },
-    {
-      "domain": "internal",
       "source": "アンアン",
       "category": "怪物昵称",
       "translations": [
@@ -15870,19 +15818,6 @@
     },
     {
       "domain": "internal",
-      "source": "こうらの盾",
-      "category": "道具",
-      "translations": [
-        "甲壳盾"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "01:0005"
-      ],
-      "documented_basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Shell_shield"
-    },
-    {
-      "domain": "internal",
       "source": "ちからの盾",
       "category": "道具",
       "translations": [
@@ -16201,19 +16136,6 @@
     },
     {
       "domain": "internal",
-      "source": "ウォーハンマー",
-      "category": "道具",
-      "translations": [
-        "战锤"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "00:0004"
-      ],
-      "documented_basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/War_hammer"
-    },
-    {
-      "domain": "internal",
       "source": "グリンガムのムチ",
       "category": "道具",
       "translations": [
@@ -16526,19 +16448,6 @@
     },
     {
       "domain": "internal",
-      "source": "黄金の矢",
-      "category": "道具",
-      "translations": [
-        "黄金箭"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "04:0001"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "影ぬいの矢",
       "category": "道具",
       "translations": [
@@ -16547,19 +16456,6 @@
       "status": "名册依据",
       "evidence": [
         "04:0003"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "毒の矢",
-      "category": "道具",
-      "translations": [
-        "毒箭"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "04:0007"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -16695,45 +16591,6 @@
     },
     {
       "domain": "internal",
-      "source": "黄金のブーメラン",
-      "category": "道具",
-      "translations": [
-        "黄金回旋镖"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "07:0000"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "銀のブーメラン",
-      "category": "道具",
-      "translations": [
-        "银回旋镖"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "07:0002"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "鉄のブーメラン",
-      "category": "道具",
-      "translations": [
-        "铁回旋镖"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "07:0003"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "メダパニブーメラン",
       "category": "道具",
       "translations": [
@@ -16742,19 +16599,6 @@
       "status": "名册依据",
       "evidence": [
         "07:0004"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "黄金の壷",
-      "category": "道具",
-      "translations": [
-        "黄金之壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0c:0001"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -16903,19 +16747,6 @@
     },
     {
       "domain": "internal",
-      "source": "黄金の盾",
-      "category": "道具",
-      "translations": [
-        "黄金盾"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "01:0002"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "大おやぶんの盾",
       "category": "道具",
       "translations": [
@@ -16924,19 +16755,6 @@
       "status": "名册依据",
       "evidence": [
         "01:0003"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "シェフのおなべ",
-      "category": "道具",
-      "translations": [
-        "厨师的锅"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "01:0006"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -17020,19 +16838,6 @@
     },
     {
       "domain": "internal",
-      "source": "ラウンドシールド",
-      "category": "道具",
-      "translations": [
-        "圆盾"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "01:0018"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "イーグルアイ",
       "category": "道具",
       "translations": [
@@ -17080,19 +16885,6 @@
       "status": "名册依据",
       "evidence": [
         "00:0003"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "金の剣",
-      "category": "道具",
-      "translations": [
-        "金剑"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "00:0007"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -17171,19 +16963,6 @@
       "status": "名册依据",
       "evidence": [
         "00:0022"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "のこぎりがたな",
-      "category": "道具",
-      "translations": [
-        "锯刀"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "00:0026"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -17444,19 +17223,6 @@
       "status": "名册依据",
       "evidence": [
         "02:0005"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "きれいな指輪",
-      "category": "道具",
-      "translations": [
-        "漂亮戒指"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "02:0006"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -19849,7 +19615,7 @@
       "source": "毒の矢うち",
       "category": "能力或咒文",
       "translations": [
-        "射{{term:internal:毒の矢}}"
+        "射毒箭"
       ],
       "status": "名册依据",
       "evidence": [
@@ -22086,7 +21852,7 @@
       "source": "毒の矢のワナ",
       "category": "陷阱",
       "translations": [
-        "{{term:internal:毒の矢}}陷阱"
+        "毒箭陷阱"
       ],
       "status": "名册依据",
       "evidence": [

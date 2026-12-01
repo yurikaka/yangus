@@ -965,16 +965,6 @@
       "notes": "旧表日文有条目但无中文、来源状态 not-found；为本项目当前译法，不代表官方。"
     },
     {
-      "source": "兵士の剣",
-      "translations": [
-        "士兵的剑"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "共享文本 83:0411；全部术语及来源状态.tsv",
-      "notes": "旧表给出“士兵的剑”，来源为 Dragon Quest Wiki 社区条目；旧表 verified 不等于已核实官方简体译名。"
-    },
-    {
       "source": "やくそう",
       "translations": [
         "药草"
@@ -1347,18 +1337,6 @@
       "basis": "道具栏、剧情和战斗提示对照",
       "disallowed_variants": [
         "犍陀多宝珠"
-      ]
-    },
-    {
-      "source": "ぬれた巻物",
-      "category": "道具",
-      "translations": [
-        "浸湿的卷轴"
-      ],
-      "status": "项目统一",
-      "basis": "道具栏、剧情和战斗提示对照",
-      "disallowed_variants": [
-        "淋湿的卷轴"
       ]
     },
     {
@@ -2262,16 +2240,6 @@
       "notes": "角色被起的猫系昵称，与尼ャゴス怪物图鉴名称不是同一日文。"
     },
     {
-      "source": "おおかなづち",
-      "translations": [
-        "大铁锤"
-      ],
-      "category": "道具",
-      "status": "项目现译，待语义复核",
-      "basis": "4787 00:0006 装备名，区别怪物ブラウニー。",
-      "notes": "为保留现有译文的独立条目；不因中文同形而自动合并不同日文。"
-    },
-    {
       "source": "アンアン",
       "translations": [
         "铁蚁"
@@ -2499,16 +2467,6 @@
       "category": "道具",
       "status": "既有外部来源，待语境核查",
       "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Ogre_shield",
-      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
-    },
-    {
-      "source": "こうらの盾",
-      "translations": [
-        "甲壳盾"
-      ],
-      "category": "道具",
-      "status": "既有外部来源，待语境核查",
-      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Shell_shield",
       "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
     },
     {
@@ -2752,16 +2710,6 @@
       "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
     },
     {
-      "source": "ウォーハンマー",
-      "translations": [
-        "战锤"
-      ],
-      "category": "道具",
-      "status": "既有外部来源，待语境核查",
-      "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/War_hammer",
-      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
-    },
-    {
       "source": "グリンガムのムチ",
       "translations": [
         "古林盖姆之鞭"
@@ -3002,29 +2950,9 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "黄金の矢",
-      "translations": [
-        "黄金箭"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "影ぬいの矢",
       "translations": [
         "缚影箭"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "毒の矢",
-      "translations": [
-        "毒箭"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3132,49 +3060,9 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "黄金のブーメラン",
-      "translations": [
-        "黄金回旋镖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "銀のブーメラン",
-      "translations": [
-        "银回旋镖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "鉄のブーメラン",
-      "translations": [
-        "铁回旋镖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "メダパニブーメラン",
       "translations": [
         "{{term:internal:メダパニ}}回旋镖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "黄金の壷",
-      "translations": [
-        "黄金之壶"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3292,29 +3180,9 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "黄金の盾",
-      "translations": [
-        "黄金盾"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "大おやぶんの盾",
       "translations": [
         "大首领之盾"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "シェフのおなべ",
-      "translations": [
-        "厨师的锅"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3382,16 +3250,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "ラウンドシールド",
-      "translations": [
-        "圆盾"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "イーグルアイ",
       "translations": [
         "鹰眼"
@@ -3425,16 +3283,6 @@
       "source": "ウィンドスピア",
       "translations": [
         "风之矛"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "金の剣",
-      "translations": [
-        "金剑"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3495,16 +3343,6 @@
       "source": "突風の剣",
       "translations": [
         "疾风剑"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "のこぎりがたな",
-      "translations": [
-        "锯刀"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3705,16 +3543,6 @@
       "source": "合体の指輪",
       "translations": [
         "合体之戒"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "きれいな指輪",
-      "translations": [
-        "漂亮戒指"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -5558,7 +5386,7 @@
     {
       "source": "毒の矢うち",
       "translations": [
-        "射{{term:internal:毒の矢}}"
+        "射毒箭"
       ],
       "category": "能力或咒文",
       "status": "游戏能力名称表现用译名，待语义和来源审查",
@@ -7205,7 +7033,7 @@
     {
       "source": "毒の矢のワナ",
       "translations": [
-        "{{term:internal:毒の矢}}陷阱"
+        "毒箭陷阱"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
