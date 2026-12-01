@@ -1,0 +1,2038 @@
+{
+  "method": "逐条列出当前道具词条、原有外部来源状态和嵌套术语；不自动判断是否符合专名范围。",
+  "limitations": "来源未找到不证明不是DQ专名；有来源、包含专名或存在于游戏名称表也不足以单独判定完整名称的范围。",
+  "input_sha256": {
+    "translation/glossary_internal.json": "d36888344fdaac17ce9c875e2aa1f8b93bbaf0fbb70f06a1ecab9b12a4352e44",
+    "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
+    "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8"
+  },
+  "count": 110,
+  "entries": [
+    {
+      "source": "ゲルダのピアス",
+      "translations": [
+        "{{term:atlas:ゲルダ}}的耳环"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ゲルダ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "パデキアの根っこ",
+      "translations": [
+        "帕德奇亚之根"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "リレミトの巻物",
+      "translations": [
+        "{{term:internal:リレミト}}卷轴"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "リレミト",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "不思議のハンマー",
+      "translations": [
+        "不可思议之锤"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "不思議の壷",
+      "translations": [
+        "不可思议的壶"
+      ],
+      "references": [],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "大樹の水差し",
+      "translations": [
+        "大树的水壶"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "インパスの壷",
+      "translations": [
+        "{{term:internal:インパス}}之壶"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "インパス",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "モリーの壷",
+      "translations": [
+        "{{term:atlas:モリー}}之壶"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "モリー",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "上モリーの壷",
+      "translations": [
+        "高级{{term:internal:モリーの壷}}"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "モリーの壷",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ものしりの杖",
+      "translations": [
+        "博识之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "スノキアの根っこ",
+      "translations": [
+        "斯诺奇亚之根"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "旅の石版",
+      "translations": [
+        "旅之石板"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "たびのせきばん",
+      "translations": [
+        "旅之石板"
+      ],
+      "references": [],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "マヌーサの杖",
+      "translations": [
+        "{{term:internal:マヌーサ}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "マヌーサ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "大宮殿のカギ",
+      "translations": [
+        "大宫殿钥匙"
+      ],
+      "references": [],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "カンダタのオーブ",
+      "translations": [
+        "{{term:atlas:カンダタ}}的宝珠"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "カンダタ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "正義のそろばん",
+      "translations": [
+        "正义算盘"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "シドーの魔石",
+      "translations": [
+        "{{term:atlas:シドー}}魔石"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "シドー",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ちいさなメダル",
+      "translations": [
+        "小徽章"
+      ],
+      "references": [
+        {
+          "status": "dqwiki-no-zh-cn",
+          "url": "https://dragon-quest.org/wiki/Mini_medal",
+          "english": "Mini medal",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ホイミの杖",
+      "translations": [
+        "{{term:internal:ホイミ}}之杖"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ホイミ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "イオの巻物",
+      "translations": [
+        "{{term:internal:イオ}}卷轴"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "イオ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ベホマラーの巻物",
+      "translations": [
+        "{{term:internal:ベホマラー}}卷轴"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ベホマラー",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "しあわせのたね",
+      "translations": [
+        "幸福种子"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "聖域の巻物",
+      "translations": [
+        "圣域卷轴"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "世界樹の葉",
+      "translations": [
+        "世界树之叶"
+      ],
+      "references": [
+        {
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Yggdrasil_leaf",
+          "english": "Yggdrasil leaf",
+          "chinese": "世界树之叶"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "命の木の実",
+      "translations": [
+        "生命果实"
+      ],
+      "references": [
+        {
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Seed_of_life",
+          "english": "Seed of life",
+          "chinese": "生命果实"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ちからのたね",
+      "translations": [
+        "力量种子"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Seed_of_strength",
+          "english": "Seed of strength",
+          "chinese": "力量种子"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "まもりのたね",
+      "translations": [
+        "防御种子"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Seed_of_defence",
+          "english": "Seed of defence",
+          "chinese": "防御种子"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "すばやさのたね",
+      "translations": [
+        "敏捷种子"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Seed_of_agility",
+          "english": "Seed of agility",
+          "chinese": "敏捷种子"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "オーガシールド",
+      "translations": [
+        "巨魔盾"
+      ],
+      "references": [
+        {
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Ogre_shield",
+          "english": "Ogre shield",
+          "chinese": "巨魔盾"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ちからの盾",
+      "translations": [
+        "力量之盾"
+      ],
+      "references": [
+        {
+          "status": "verified-alt-spelling",
+          "url": "https://dragon-quest.org/wiki/Power_shield",
+          "english": "Power shield",
+          "chinese": "力量之盾"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "はぐれメタルの盾",
+      "translations": [
+        "{{term:atlas:はぐれメタル}}盾"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Liquid_metal_shield",
+          "english": "Liquid metal shield",
+          "chinese": "流浪金属史莱姆盾"
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "はぐれメタル",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メタルキングの盾",
+      "translations": [
+        "{{term:atlas:メタルキング}}盾"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Metal_king_shield",
+          "english": "Metal king shield",
+          "chinese": "金属史莱姆王盾"
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "メタルキング",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "グリンガムのムチ",
+      "translations": [
+        "古林盖姆之鞭"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Gringham_whip",
+          "english": "Gringham whip",
+          "chinese": "古林盖姆之鞭"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "こおりのやいば",
+      "translations": [
+        "冰刃"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Icicle_dirk",
+          "english": "Icicle dirk",
+          "chinese": "冰刃"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ゾンビキラー",
+      "translations": [
+        "斩尸剑"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Zombiesbane_%28Weapon%29",
+          "english": "Zombiesbane (Weapon)",
+          "chinese": "斩尸剑"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "デーモンスピア",
+      "translations": [
+        "恶魔之矛"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Demon_spear",
+          "english": "Demon spear",
+          "chinese": "恶魔之矛"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "どくばり",
+      "translations": [
+        "毒针"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Poison_needle",
+          "english": "Poison needle",
+          "chinese": "毒针"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ドラゴンキラー",
+      "translations": [
+        "斩{{term:atlas:ドラゴン}}剑"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Dragonsbane_%28Weapon%29",
+          "english": "Dragonsbane (Weapon)",
+          "chinese": "斩龙剑"
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ドラゴン",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "はおうのオノ",
+      "translations": [
+        "霸王之斧"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Conqueror%27s_axe",
+          "english": "Conqueror's axe",
+          "chinese": "霸王之斧"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "はがねのはりせん",
+      "translations": [
+        "钢铁折扇"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Slapstick",
+          "english": "Slapstick",
+          "chinese": "钢铁折扇"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "まじんのオノ",
+      "translations": [
+        "魔神之斧"
+      ],
+      "references": [
+        {
+          "status": "verified",
+          "url": "https://dragon-quest.org/wiki/Headsman%27s_axe",
+          "english": "Headsman's axe",
+          "chinese": "魔神之斧"
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ゲルダの焼き立てパン",
+      "translations": [
+        "{{term:atlas:ゲルダ}}的现烤面包"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ゲルダ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ザメハ草",
+      "translations": [
+        "{{term:internal:ザメハ}}草"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ザメハ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メダパニ草",
+      "translations": [
+        "{{term:internal:メダパニ}}草"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "メダパニ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ラリホー草",
+      "translations": [
+        "{{term:internal:ラリホー}}草"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ラリホー",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ルーラ草",
+      "translations": [
+        "{{term:internal:ルーラ}}草"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ルーラ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メダパニブーメラン",
+      "translations": [
+        "{{term:internal:メダパニ}}回旋镖"
+      ],
+      "references": [],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "メダパニ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ふぶきの盾",
+      "translations": [
+        "暴风雪之盾"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ホワイトクロス",
+      "translations": [
+        "白十字盾"
+      ],
+      "references": [],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "みかがみの盾",
+      "translations": [
+        "水镜之盾"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "やいばの盾",
+      "translations": [
+        "利刃之盾"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "イーグルアイ",
+      "translations": [
+        "鹰眼"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "いなずまの剣",
+      "translations": [
+        "闪电剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "インセクトキラー",
+      "translations": [
+        "杀虫剑"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ウィンドスピア",
+      "translations": [
+        "风之矛"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "くさなぎの剣",
+      "translations": [
+        "草薙剑"
+      ],
+      "references": [
+        {
+          "status": "no-zh-anywhere",
+          "url": "https://dragonquest.fandom.com/wiki/Orochi%27s_sword",
+          "english": "Orochi's sword",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "げんわくの剣",
+      "translations": [
+        "幻惑剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "じごくのやいば",
+      "translations": [
+        "地狱之刃"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "スライムハンマー",
+      "translations": [
+        "{{term:atlas:スライム}}锤"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "スライム",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "はかいの鉄球",
+      "translations": [
+        "破坏铁球"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "はぐれメタルの剣",
+      "translations": [
+        "{{term:atlas:はぐれメタル}}之剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "はぐれメタル",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "はやぶさの剣",
+      "translations": [
+        "隼剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "はんごろしの剣",
+      "translations": [
+        "半杀剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ハンターソード",
+      "translations": [
+        "猎人剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "封印剣",
+      "translations": [
+        "封印剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ブレッドハンド",
+      "translations": [
+        "面包手"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ベビーフォーク",
+      "translations": [
+        "宝贝叉"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "炎の剣",
+      "translations": [
+        "炎之剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "まじんのかなづち",
+      "translations": [
+        "魔神铁锤"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "まどろみの剣",
+      "translations": [
+        "瞌睡剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メタルキングの剣",
+      "translations": [
+        "{{term:atlas:メタルキング}}之剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "メタルキング",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メタルキングの槍",
+      "translations": [
+        "{{term:atlas:メタルキング}}之枪"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "メタルキング",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "妖精の剣",
+      "translations": [
+        "妖精之剑"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "インパスのお守り",
+      "translations": [
+        "{{term:internal:インパス}}护符"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "インパス",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "インヘーラーの魔石",
+      "translations": [
+        "{{term:internal:インヘーラー}}魔石"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "インヘーラー",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "エスタークの魔石",
+      "translations": [
+        "{{term:atlas:エスターク}}魔石"
+      ],
+      "references": [
+        {
+          "status": "no-zh-anywhere",
+          "url": "https://dragonquest.fandom.com/wiki/Estark%27s_magistone",
+          "english": "Estark's magistone",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "エスターク",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "オルテカの魔石",
+      "translations": [
+        "{{term:internal:オルテカ}}魔石"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "オルテカ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "デスピサロの魔石",
+      "translations": [
+        "{{term:atlas:デスピサロ}}魔石"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "デスピサロ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ミルドラースの魔石",
+      "translations": [
+        "{{term:atlas:ミルドラース}}魔石"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ミルドラース",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "銀のたてごとの巻物",
+      "translations": [
+        "银琴卷轴"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "シャナクの巻物",
+      "translations": [
+        "{{term:internal:シャナク}}卷轴"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "シャナク",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メダパニの巻物",
+      "translations": [
+        "{{term:internal:メダパニ}}卷轴"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "メダパニ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "レミーラの巻物",
+      "translations": [
+        "{{term:internal:レミーラ}}卷轴"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "レミーラ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "かえんのいきの杖",
+      "translations": [
+        "{{term:internal:かえんのいき}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "かえんのいき",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "かがやくいきの杖",
+      "translations": [
+        "{{term:internal:かがやくいき}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "かがやくいき",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "キアリーの杖",
+      "translations": [
+        "{{term:internal:キアリー}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "キアリー",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "キアリクの杖",
+      "translations": [
+        "{{term:internal:キアリク}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "キアリク",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "こおりのいきの杖",
+      "translations": [
+        "{{term:internal:こおりのいき|1}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "こおりのいき",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "こごえる吹雪の杖",
+      "translations": [
+        "刺骨暴风雪之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ザキの杖",
+      "translations": [
+        "扎奇之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "しゃくねつの杖",
+      "translations": [
+        "灼热之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ジゴスパークの杖",
+      "translations": [
+        "{{term:internal:ジゴスパーク}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ジゴスパーク",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "スカラの杖",
+      "translations": [
+        "{{term:internal:スカラ}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "スカラ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "つめたいいきの杖",
+      "translations": [
+        "{{term:internal:つめたいいき|0}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "つめたいいき",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ドルイドの杖",
+      "translations": [
+        "{{term:atlas:ドルイド}}之杖"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "atlas",
+          "source": "ドルイド",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "はげしい炎の杖",
+      "translations": [
+        "烈焰之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "バイキルトの杖",
+      "translations": [
+        "{{term:internal:バイキルト}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "バイキルト",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "バシルーラの杖",
+      "translations": [
+        "{{term:internal:バシルーラ}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "バシルーラ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ひのいきの杖",
+      "translations": [
+        "{{term:internal:ひのいき}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ひのいき",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ピオリムの杖",
+      "translations": [
+        "{{term:internal:ピオリム}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ピオリム",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ボミオスの杖",
+      "translations": [
+        "{{term:internal:ボミオス}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ボミオス",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メダパニの杖",
+      "translations": [
+        "{{term:internal:メダパニ}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "メダパニ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メラゾーマの杖",
+      "translations": [
+        "{{term:internal:メラゾーマ}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "メラゾーマ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メラの杖",
+      "translations": [
+        "{{term:internal:メラ}}之杖"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "メラ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "メラミの杖",
+      "translations": [
+        "{{term:internal:メラミ}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "メラミ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "雷神の杖",
+      "translations": [
+        "雷神之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ラリホーの杖",
+      "translations": [
+        "{{term:internal:ラリホー}}之杖"
+      ],
+      "references": [
+        {
+          "status": "no-fandom-kanji-match",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ラリホー",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "ルカニの杖",
+      "translations": [
+        "{{term:internal:ルカニ}}之杖"
+      ],
+      "references": [
+        {
+          "status": "not-found",
+          "url": "",
+          "english": "",
+          "chinese": ""
+        }
+      ],
+      "nested_terms": [
+        {
+          "variant": 0,
+          "domain": "internal",
+          "source": "ルカニ",
+          "valid": true
+        }
+      ],
+      "scope_decision": "待逐项判断"
+    },
+    {
+      "source": "不思議の水差し",
+      "translations": [
+        "不可思议的水壶"
+      ],
+      "references": [],
+      "nested_terms": [],
+      "scope_decision": "待逐项判断"
+    }
+  ]
+}
