@@ -3,7 +3,7 @@
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
     "translation/part21_full_draft.json": "dbbafee8189af41766068fb0b68bb5a39230170870b0cfb8d04dbf2f6c518dec",
-    "reports/术语库范围人工逐项判断.json": "a7bb299d2ad080a3db7a1d5b5212e52aebdbefe7ccd983f737f32352964044a6",
+    "reports/术语库范围人工逐项判断.json": "18344e660ee6eccfbba4dbd2befb5d6446a19502d492c78fefbea0721c4719fd",
     "translation/battle_messages_draft.json": "b2d0a6080a7b8951e3c36d7d53c91055dba9d88157065804db63fd2b88f62abe",
     "translation/opening_events_draft.json": "2d6aa964c0c2670f04d21f3b6f98ad30931c3c55a814325087fc3e190a00d445",
     "translation/shared_scenes/slot-4742.json": "c613e10cf7b8677afb142720ebc57f1c332bfe6735333795e6d647380c45ec93",
@@ -24,9 +24,9 @@
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 141,
+    "人工核对保留": 142,
     "名册依据": 1125,
-    "待人工核对": 12
+    "待人工核对": 11
   },
   "entries": [
     {
@@ -14358,8 +14358,48 @@
       "translations": [
         "{{term:atlas:くさった死体}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "kind": "atlas_alias",
+        "path": "translation/glossary_monster_atlas.json",
+        "atlas_entry": {
+          "source": "くさった死体",
+          "translation": "腐烂尸体",
+          "basis": "DQM4",
+          "references": {
+            "DQM4": [
+              {
+                "zh": "腐烂尸体",
+                "url": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/walking-corpse/",
+                "meta": "470, 僵尸系, 级别 F",
+                "has_chinese": true
+              }
+            ],
+            "DQM3": [
+              {
+                "zh": "腐烂尸体",
+                "number": 439,
+                "english": "Walking Corpse"
+              }
+            ],
+            "DQTACT": [
+              {
+                "zh": "腐烂尸体",
+                "url": "https://wiki.biligame.com/dqtact/Characters/number049"
+              }
+            ]
+          },
+          "url": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/walking-corpse/",
+          "prior_decision": {
+            "source": "くさった死体",
+            "translation": "腐烂尸体",
+            "basis": "DQM4",
+            "url": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/walking-corpse/",
+            "evidence": "页面存档同一条目直接列出日文与中文。"
+          },
+          "evidence": "本地DQM4列表提供日文与中文；列表提取的逐项来源保存在references。"
+        }
+      },
       "documented_basis": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/walking-corpse/"
     },
     {

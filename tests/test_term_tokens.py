@@ -106,6 +106,16 @@ class TermTokenTests(unittest.TestCase):
    self.assertTrue(audit_glossary_scope.manual_is_current(entry,review,root))
    row['source']='另一地点';path.write_text(json.dumps({'1':row},ensure_ascii=False),encoding='utf-8')
    self.assertFalse(audit_glossary_scope.manual_is_current(entry,review,root))
+ def test_glossary_atlas_alias_requires_current_entry_and_reference(self):
+  entry={'source':'怪物','category':'怪物名称','translations':['{{term:atlas:怪物}}']}
+  atlas={'source':'怪物','translation':'怪物名','basis':'DQM4'}
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d);(root/'translation').mkdir();path=root/'translation/glossary_monster_atlas.json'
+   path.write_text(json.dumps({'entries':[atlas]},ensure_ascii=False),encoding='utf-8')
+   review={'source':'怪物','category':'怪物名称','translations':entry['translations'],'decision':'保留','reason':'怪物名','evidence':{'kind':'atlas_alias','path':'translation/glossary_monster_atlas.json','atlas_entry':dict(atlas)}}
+   self.assertTrue(audit_glossary_scope.manual_is_current(entry,review,root))
+   atlas['translation']='改变';path.write_text(json.dumps({'entries':[atlas]},ensure_ascii=False),encoding='utf-8')
+   self.assertFalse(audit_glossary_scope.manual_is_current(entry,review,root))
  def test_glossary_scope_review_follows_existing_name_dependency(self):
   entry={'source':'地点','category':'地名','translations':['地名']}
   registry={'atlas':{},'internal':{'地点':['地名'],'地点地方':['{{term:internal:地点}}地区']}}

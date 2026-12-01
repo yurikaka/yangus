@@ -2799,6 +2799,57 @@
         "source": "も　あたまに　　なんか　つけると　いいぜー。　　タホとか　よおー。",
         "tagged": "啊，头上也该　　戴点什么才好。　　这样就能叫{{term:internal:タホ}}啦——。"
       }
+    },
+    {
+      "domain": "internal",
+      "source": "くさった死体",
+      "category": "怪物名称",
+      "translations": [
+        "{{term:atlas:くさった死体}}"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列具体怪物名称；内部词条明确引用同名图鉴词条，图鉴保留DQM4及DQM3对应证据。",
+      "evidence": {
+        "kind": "atlas_alias",
+        "path": "translation/glossary_monster_atlas.json",
+        "atlas_entry": {
+          "source": "くさった死体",
+          "translation": "腐烂尸体",
+          "basis": "DQM4",
+          "references": {
+            "DQM4": [
+              {
+                "zh": "腐烂尸体",
+                "url": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/walking-corpse/",
+                "meta": "470, 僵尸系, 级别 F",
+                "has_chinese": true
+              }
+            ],
+            "DQM3": [
+              {
+                "zh": "腐烂尸体",
+                "number": 439,
+                "english": "Walking Corpse"
+              }
+            ],
+            "DQTACT": [
+              {
+                "zh": "腐烂尸体",
+                "url": "https://wiki.biligame.com/dqtact/Characters/number049"
+              }
+            ]
+          },
+          "url": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/walking-corpse/",
+          "prior_decision": {
+            "source": "くさった死体",
+            "translation": "腐烂尸体",
+            "basis": "DQM4",
+            "url": "https://dqm.mtwildwood.net/zh-hans/dqm4/monsters/walking-corpse/",
+            "evidence": "页面存档同一条目直接列出日文与中文。"
+          },
+          "evidence": "本地DQM4列表提供日文与中文；列表提取的逐项来源保存在references。"
+        }
+      }
     }
   ]
 }

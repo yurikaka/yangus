@@ -50,6 +50,17 @@ def manual_is_current(entry, review, root=ROOT):
     path = (root / evidence.get('path', '')).resolve()
     if not path.is_relative_to(root.resolve()) or not path.is_file():
         return False
+    if evidence.get('kind') == 'atlas_alias':
+        if evidence.get('path') != 'translation/glossary_monster_atlas.json':
+            return False
+        try:
+            matches = [row for row in json.loads(path.read_text(encoding='utf-8'))['entries']
+                       if row.get('source') == entry['source']]
+        except (ValueError, KeyError, TypeError):
+            return False
+        return (len(matches) == 1 and matches[0] == evidence.get('atlas_entry')
+                and entry.get('translations') == ['{{term:atlas:' + entry['source'] + '}}']
+                and matches[0].get('basis') in {'DQM4', 'DQM3', 'DQTACT', 'DQTACT（与当前译名一致）', '用户明确指定', '既有来源或用户指定保留'})
     if evidence.get('kind') == 'banner':
         if evidence.get('path') != 'translation/banners.json' or entry.get('category') != '地名':
             return False
