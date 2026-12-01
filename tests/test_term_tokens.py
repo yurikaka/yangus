@@ -6,8 +6,16 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_glossary_scope,audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_story_items_cleanup(registry):
+def registry_before_item_states_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/名称表中普通道具状态描述退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ for e in report['atlas_changes']:old['atlas'][e['source']]=[e['before']]
+ return old
+
+def registry_before_story_items_cleanup(registry):
+ old=registry_before_item_states_cleanup(registry)
  report=json.loads((ROOT/'reports/名称表中普通剧情物品与类别退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -372,13 +380,9 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(''.join(term_tokens.expand(e['translation'],registry) for e in spans),'用冷场的故事木偶剧，')
   registry['internal']['冷めるストーリー']=['新剧情']
   self.assertEqual(''.join(term_tokens.expand(e['translation'],registry) for e in spans),'用新剧情木偶剧，')
- def test_locked_diary_key_descriptions_follow_single_glossary_entry(self):
+ def test_locked_diary_is_literal(self):
   registry=term_tokens.load_registry()
-  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
-  targets=[e for e in rows if e.get('id') in ('79:0024','79:0025','79:0026') and '{{term:internal:カギ日記}}' in e.get('translation','')]
-  self.assertEqual(len(targets),3)
-  registry['internal']['カギ日記']=['新日记']
-  self.assertTrue(all('新日记' in term_tokens.expand(e['translation'],registry) for e in targets))
+  self.assertNotIn('カギ日記',registry['internal'])
  def test_common_menu_commands_are_literal(self):
   registry=term_tokens.load_registry()
   report=json.loads((ROOT/'reports/普通菜单动作退出术语管理.json').read_text(encoding='utf-8'))
@@ -751,6 +755,12 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['atlas']['ゲルダ']=['新歌尔达']
   self.assertEqual(term_tokens.expand('{{term:internal:ゲルダのピアス}}',registry),'新歌尔达的耳环')
+ def test_generic_item_states_removed_without_output_changes(self):
+  registry=term_tokens.load_registry();old=registry_before_item_states_cleanup(registry)
+  report=json.loads((ROOT/'reports/名称表中普通道具状态描述退出术语管理.json').read_text(encoding='utf-8'))
+  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']+report['atlas_changes']+report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
  def test_generic_story_items_removed_and_monster_names_kept(self):
   registry=term_tokens.load_registry();old=registry_before_story_items_cleanup(registry)
   report=json.loads((ROOT/'reports/名称表中普通剧情物品与类别退出术语管理.json').read_text(encoding='utf-8'))

@@ -2,11 +2,11 @@
   "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
-    "translation/part21_full_draft.json": "c9cdae5741b50d284e8a3d8c23c13463eb33d149a2ac3221b2baa8328890f9f7",
-    "reports/术语库范围人工逐项判断.json": "adb7b004352ad6fca33a9c3c11ea28a4614c0e3b43defc11136e7e085580918e",
+    "translation/part21_full_draft.json": "8d166eeebe6075fbbe5c114440b480c3253a88d7fdac720638c1e39127bb8ff8",
+    "reports/术语库范围人工逐项判断.json": "f4c47f7d247c1268849a783ed6dbf10dd7761aad51b430a1a86aaf49dce578a7",
     "translation/battle_messages_draft.json": "37b76b4db852ee42766a36290309cdb1abd961834bbdffd9c416e1c62ff6f640",
     "translation/opening_events_draft.json": "4d72a7f50ee0c636de8955dbf8caf6c053370d4d9ad028741f1226a45981fb7f",
-    "translation/shared_scenes/slot-4742.json": "0f51ec42001bd0f61d2d06dac2a6022d96bec01defc52ce4e4f37ee12e4d029b",
+    "translation/shared_scenes/slot-4742.json": "12c40a5a1986302cb128ad2c40662d713f1768d0b20c77e461cd4f77d5295d7b",
     "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
     "translation/menu_settings_draft.json": "94564a6880b4c45ef9cbfd08a9193eb5bbbfe316fa630b72621a7597e25113e2",
     "translation/shared_scenes/slot-4744.json": "5b25ffc29d0ed8315d96c62c9b9bd7c111334aa8b9ef0172bf3a02ffc975e2c4",
@@ -20,12 +20,12 @@
     "translation/shared_scenes/slot-4746.json": "447bd152e84fea74f91037d2ea0865f7170988edd56b8c9fa9b6ba70c45ba84d",
     "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
-    "translation/glossary_internal.json": "2993d50b08752031b7ca31c468125416e4689ca3d4ba2dd1f4400eb43310f261"
+    "translation/glossary_internal.json": "e8e27068ae26db2c44a90a7f6b718775a2c1e98bae08322d835a22548d5e7d28"
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 121,
-    "名册依据": 908
+    "人工核对保留": 120,
+    "名册依据": 899
   },
   "entries": [
     {
@@ -13728,19 +13728,6 @@
     },
     {
       "domain": "internal",
-      "source": "マヒのたね",
-      "category": "道具",
-      "translations": [
-        "麻痹种子"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0023"
-      ],
-      "documented_basis": "共享文本 83:1082、1141；现有道具译文"
-    },
-    {
-      "domain": "internal",
       "source": "配合所",
       "category": "设施",
       "translations": [
@@ -15756,58 +15743,6 @@
     },
     {
       "domain": "internal",
-      "source": "ふこうのたね",
-      "category": "道具",
-      "translations": [
-        "不幸种子"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0021"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "まいごのたね",
-      "category": "道具",
-      "translations": [
-        "迷路种子"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0022"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "影ぬいの矢",
-      "category": "道具",
-      "translations": [
-        "缚影箭"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "04:0003"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "まじんの矢",
-      "category": "道具",
-      "translations": [
-        "魔神箭"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "04:0009"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "ゲルダの焼き立てパン",
       "category": "道具",
       "translations": [
@@ -15816,19 +15751,6 @@
       "status": "名册依据",
       "evidence": [
         "08:0006"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "ゲキドのたね",
-      "category": "道具",
-      "translations": [
-        "激怒种子"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0006"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -15894,45 +15816,6 @@
       "status": "名册依据",
       "evidence": [
         "07:0004"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "へんげの壷",
-      "category": "道具",
-      "translations": [
-        "变化之壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0c:0011"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "まものの壷",
-      "category": "道具",
-      "translations": [
-        "魔物之壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0c:0013"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "大おやぶんの盾",
-      "category": "道具",
-      "translations": [
-        "大首领之盾"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "01:0003"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -26397,26 +26280,6 @@
         "tagged": "不可思议的披风不可思议的裤子{{term:internal:不思議の水差し}}耳环"
       },
       "documented_basis": "原版槽4780的83:0246名称列表"
-    },
-    {
-      "domain": "internal",
-      "source": "カギ日記",
-      "category": "道具",
-      "translations": [
-        "上锁日记"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "79:0024",
-        "entries": [
-          1639,
-          1640
-        ],
-        "source": "ポッタルランドで　はやっている「カギ日記」を読めちゃう　ひみつのカギ。",
-        "tagged": "可以阅读在{{term:internal:ポッタルランド}}流行的「{{term:internal:カギ日記}}」的秘密钥匙。"
-      },
-      "documented_basis": "translation/part21_full_draft.json 79:0024–0026 的钥匙说明"
     },
     {
       "domain": "internal",

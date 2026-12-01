@@ -1,0 +1,352 @@
+{
+  "reason": "名称表中的普通道具状态及用途描述退出术语管理，具名人物、地点、怪物和技能名称继续保留。",
+  "reasons": {
+    "ふこうのたね": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。",
+    "まじんの矢": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。",
+    "マヒのたね": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。",
+    "へんげの壷": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。",
+    "まものの壷": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。",
+    "カギ日記": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。",
+    "影ぬいの矢": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。",
+    "まいごのたね": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。",
+    "ゲキドのたね": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。",
+    "大おやぶんの盾": "按效果、状态或物品用途描述的普通道具名称；现有来源未表明它是人物、地点、怪物或具名技能。"
+  },
+  "removed_entries": [
+    {
+      "source": "ふこうのたね",
+      "translations": [
+        "不幸种子"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "まじんの矢",
+      "translations": [
+        "魔神箭"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "マヒのたね",
+      "translations": [
+        "麻痹种子"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "共享文本 83:1082、1141；现有道具译文",
+      "notes": "现有剧情译名；应与道具表和商店界面核对，非官方译名证据。"
+    },
+    {
+      "source": "へんげの壷",
+      "translations": [
+        "变化之壶"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "まものの壷",
+      "translations": [
+        "魔物之壶"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "カギ日記",
+      "translations": [
+        "上锁日记"
+      ],
+      "category": "道具",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "translation/part21_full_draft.json 79:0024–0026 的钥匙说明",
+      "notes": "三把日记钥匙说明中使用的名称；保留现译，不推断是任何特定角色的日记或官方译名。"
+    },
+    {
+      "source": "影ぬいの矢",
+      "translations": [
+        "缚影箭"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "まいごのたね",
+      "translations": [
+        "迷路种子"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ゲキドのたね",
+      "translations": [
+        "激怒种子"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "大おやぶんの盾",
+      "translations": [
+        "大首领之盾"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    }
+  ],
+  "glossary_changes": [],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 112,
+      "id": "09:0021",
+      "before": "{{term:internal:ふこうのたね}}",
+      "after": "不幸种子"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 115,
+      "id": "09:0022",
+      "before": "{{term:internal:まいごのたね}}",
+      "after": "迷路种子"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 118,
+      "id": "09:0023",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 143,
+      "id": "04:0003",
+      "before": "{{term:internal:影ぬいの矢}}",
+      "after": "缚影箭"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 162,
+      "id": "04:0009",
+      "before": "{{term:internal:まじんの矢}}",
+      "after": "魔神箭"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 236,
+      "id": "09:0006",
+      "before": "{{term:internal:ゲキドのたね}}",
+      "after": "激怒种子"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 316,
+      "id": "0c:0011",
+      "before": "{{term:internal:へんげの壷}}",
+      "after": "变化之壶"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 319,
+      "id": "0c:0013",
+      "before": "{{term:internal:まものの壷}}",
+      "after": "魔物之壶"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 335,
+      "id": "01:0003",
+      "before": "{{term:internal:大おやぶんの盾}}",
+      "after": "大首领之盾"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1640,
+      "id": "79:0024",
+      "before": "「{{term:internal:カギ日記}}」的秘密钥匙。",
+      "after": "「上锁日记」的秘密钥匙。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1642,
+      "id": "79:0025",
+      "before": "「{{term:internal:カギ日記}}」的秘密钥匙。",
+      "after": "「上锁日记」的秘密钥匙。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1644,
+      "id": "79:0026",
+      "before": "「{{term:internal:カギ日記}}」的秘密钥匙。",
+      "after": "「上锁日记」的秘密钥匙。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3297,
+      "id": "83:1082",
+      "before": "{{term:internal:マヒのたね}}波，",
+      "after": "麻痹种子波，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3472,
+      "id": "83:1141",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3477,
+      "id": "83:1142",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3490,
+      "id": "83:1145",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3495,
+      "id": "83:1146",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3503,
+      "id": "83:1148",
+      "before": "{{term:internal:マヒのたね}}已经在{{term:internal:道具屋|0}}开卖了波！",
+      "after": "麻痹种子已经在{{term:internal:道具屋|0}}开卖了波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3553,
+      "id": "83:1164",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3576,
+      "id": "83:1170",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 770,
+      "id": "83:0165",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 776,
+      "id": "83:0167",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 789,
+      "id": "83:0173",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 795,
+      "id": "83:0174",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 802,
+      "id": "83:0176",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 811,
+      "id": "83:0179",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 827,
+      "id": "83:0183",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 834,
+      "id": "83:0185",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 868,
+      "id": "83:0195",
+      "before": "{{term:internal:マヒのたね}}！",
+      "after": "麻痹种子！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 875,
+      "id": "83:0197",
+      "before": "{{term:internal:マヒのたね}}！",
+      "after": "麻痹种子！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 502,
+      "id": "83:0140",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 503,
+      "id": "83:0150",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 506,
+      "id": "83:0152",
+      "before": "{{term:internal:マヒのたね}}",
+      "after": "麻痹种子"
+    }
+  ],
+  "atlas_changes": []
+}

@@ -1689,26 +1689,6 @@
     },
     {
       "domain": "internal",
-      "source": "カギ日記",
-      "category": "道具",
-      "translations": [
-        "上锁日记"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
-        "id": "79:0024",
-        "entries": [
-          1639,
-          1640
-        ],
-        "source": "ポッタルランドで　はやっている「カギ日記」を読めちゃう　ひみつのカギ。",
-        "tagged": "可以阅读在{{term:internal:ポッタルランド}}流行的「{{term:internal:カギ日記}}」的秘密钥匙。"
-      }
-    },
-    {
-      "domain": "internal",
       "source": "不思議の壷",
       "category": "道具",
       "translations": [
