@@ -6,7 +6,7 @@ import message_table,term_tokens
 
 ROOT=Path(__file__).resolve().parent.parent
 INPUT=ROOT/'translation/part21_full_draft.json'
-GROUPS={f'{n:02x}' for n in range(16)}|{'14','15','7d','7e','80','8e','8f','e9','ee','f5'}
+GROUPS={f'{n:02x}' for n in range(16)}|{'14','15','7d','7e','80','8e','8f','e9','ea','ec','ee','f5'}
 def main():
  p=argparse.ArgumentParser();p.add_argument('--slot154',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
  raw=a.slot154.read_bytes();digest=hashlib.sha256(raw).hexdigest()
@@ -25,7 +25,7 @@ def main():
   elif len(spans)==1 and len(items)==1 and items[0].get('span')==0 and items[0].get('source')==spans[0]['text']:
    item=items[0];text=item['translation'];row['translation']=text;row['expanded_translation']=term_tokens.expand(text,registry)
    if term_tokens.MARKER.fullmatch(text):status='完整术语引用'
-   elif spans[0]['text'].startswith(('ダミー','能力名称予備')) or spans[0]['text'] in ('－－－－－－－－－－','？？？','？？？のこころ','不正なダンジョン名','印スロット'):
+   elif spans[0]['text'].startswith(('ダミー','能力名称予備','心得予備')) or set(spans[0]['text'])=={'？'} or spans[0]['text'] in ('－－－－－－－－－－','？？？のこころ','不正なダンジョン名','印スロット'):
     status='占位或非名称'
    elif group=='0d' and spans[0]['text']=='ゴールド':status='普通货币名'
    elif term_tokens.MARKER.search(text):status='部分术语引用待审'

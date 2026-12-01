@@ -400,6 +400,22 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_facility_names_and_compounds_follow_glossary(self):
+  registry=term_tokens.load_registry();registry['internal']['倉庫']=['新仓库']
+  self.assertEqual(term_tokens.expand('{{term:internal:倉庫のカギ}}',registry),'新仓库钥匙')
+  self.assertEqual(term_tokens.expand('{{term:internal:倉庫の壷}}',registry),'新仓库之壶')
+  registry['internal']['トルネコ']=['新店主']
+  self.assertEqual(term_tokens.expand('{{term:internal:トルネコの店|0}}',registry),'新店主的店')
+  self.assertEqual(term_tokens.expand('{{term:internal:トルネコの店|1}}',registry),'新店主店')
+  report=json.loads((ROOT/'reports/设施与重要物品名称术语绑定.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(report['changes']),356)
+  files={}
+  for c in report['changes']:
+   if c['path'] not in files:files[c['path']]=json.loads((ROOT/c['path']).read_text(encoding='utf-8'))
+   key=c['source_term'];previous=registry['internal'][key]
+   registry['internal'][key]=['新设施']*len(previous)
+   self.assertIn('新设施',term_tokens.expand(files[c['path']][c['entry']]['translation'],registry))
+   registry['internal'][key]=previous
  def test_equivalence_only_allows_the_declared_identity_raw_edit(self):
   path='translation/part21_full_draft.json'
   extra=verify_term_conversion_equivalence.IDENTITY_RAW_ADDITIONS[path][0]

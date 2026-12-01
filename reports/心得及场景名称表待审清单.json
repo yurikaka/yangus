@@ -1,0 +1,496 @@
+{
+  "scope": "原版名称表 ea 心得标题与 ec 场景标签中尚待人工判断的记录；不暗示每项都必须入库。",
+  "source_sha256": "ade510334d9b085e6b13ec23171eaa5066eed51df9603dbcb1e5bea89e6e2cc3",
+  "count": 54,
+  "entries": [
+    {
+      "id": "ea:0001",
+      "source_spans": [
+        "全体マップ"
+      ],
+      "translation": "全体地图",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0002",
+      "source_spans": [
+        "メッセージりれき"
+      ],
+      "translation": "消息记录",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0003",
+      "source_spans": [
+        "おなか"
+      ],
+      "translation": "饱腹度",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0004",
+      "source_spans": [
+        "ダッシュ"
+      ],
+      "translation": "冲刺",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0005",
+      "source_spans": [
+        "戦闘"
+      ],
+      "translation": "战斗",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0006",
+      "source_spans": [
+        "ちからつきる"
+      ],
+      "translation": "力尽",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0007",
+      "source_spans": [
+        "方向転換"
+      ],
+      "translation": "转换方向",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0009",
+      "source_spans": [
+        "スピード回復"
+      ],
+      "translation": "加速恢复",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0011",
+      "source_spans": [
+        "ヤンガスのレベル"
+      ],
+      "translation": "{{term:atlas:ヤンガス}}的等级",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0013",
+      "source_spans": [
+        "リストの複数選択"
+      ],
+      "translation": "列表的多选",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0014",
+      "source_spans": [
+        "リストの入れ替え"
+      ],
+      "translation": "列表的调换",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0015",
+      "source_spans": [
+        "モンスターを仲間にする"
+      ],
+      "translation": "让{{term:internal:モンスター}}成为伙伴",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0016",
+      "source_spans": [
+        "仲間にはたらきかける"
+      ],
+      "translation": "与伙伴互动",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0017",
+      "source_spans": [
+        "仲間の信頼度"
+      ],
+      "translation": "伙伴的{{term:internal:信頼度}}",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0018",
+      "source_spans": [
+        "仲間のめいれい"
+      ],
+      "translation": "伙伴的指令",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0019",
+      "source_spans": [
+        "仲間のレベル"
+      ],
+      "translation": "伙伴的等级",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0020",
+      "source_spans": [
+        "仲間を４匹以上だすと"
+      ],
+      "translation": "放出４只以上伙伴时",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0021",
+      "source_spans": [
+        "がったい"
+      ],
+      "translation": "合体",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0022",
+      "source_spans": [
+        "つかれ"
+      ],
+      "translation": "疲劳",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0023",
+      "source_spans": [
+        "がったい状態「乗せる」"
+      ],
+      "translation": "合体状态「{{term:internal:乗せる}}」",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0024",
+      "source_spans": [
+        "がったい状態「乗る」"
+      ],
+      "translation": "合体状态「{{term:internal:乗る}}」",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0025",
+      "source_spans": [
+        "がったい状態「融合」"
+      ],
+      "translation": "合体状态「融合」",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0026",
+      "source_spans": [
+        "がったい状態「つかまる」"
+      ],
+      "translation": "合体状态「{{term:internal:つかまる}}」",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0031",
+      "source_spans": [
+        "水路"
+      ],
+      "translation": "水路",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0032",
+      "source_spans": [
+        "クリスタル"
+      ],
+      "translation": "水晶",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0033",
+      "source_spans": [
+        "ワナ"
+      ],
+      "translation": "陷阱",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0034",
+      "source_spans": [
+        "くらやみ"
+      ],
+      "translation": "黑暗",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0035",
+      "source_spans": [
+        "隠し秘密の通路の見つけ方"
+      ],
+      "translation": "隐藏{{term:internal:秘密の通路}}的寻找方法",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0037",
+      "source_spans": [
+        "未識別アイテム"
+      ],
+      "translation": "{{term:internal:未識別}}道具",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0038",
+      "source_spans": [
+        "祝福されたアイテム"
+      ],
+      "translation": "受祝福的道具",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ea:0039",
+      "source_spans": [
+        "呪われたアイテム"
+      ],
+      "translation": "被诅咒的道具",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0008",
+      "source_spans": [
+        "カンダタ遺跡",
+        "入口"
+      ],
+      "translation": null,
+      "status": "特殊结构待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0009",
+      "source_spans": [
+        "まどわしの森",
+        "入口"
+      ],
+      "translation": null,
+      "status": "特殊结构待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0011",
+      "source_spans": [
+        "デバッグルーム"
+      ],
+      "translation": "调试房间",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0014",
+      "source_spans": [
+        "屋外・大樹復活"
+      ],
+      "translation": "屋外·大树复活",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0015",
+      "source_spans": [
+        "放牧場"
+      ],
+      "translation": "放牧场",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0016",
+      "source_spans": [
+        "牧舎　安眠室あり"
+      ],
+      "translation": "{{term:internal:牧舎}}　带安眠室",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0020",
+      "source_spans": [
+        "盗賊アジト"
+      ],
+      "translation": "盗贼据点",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0021",
+      "source_spans": [
+        "地下牢・脱出前"
+      ],
+      "translation": "地牢·逃脱前",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0024",
+      "source_spans": [
+        "地下牢・脱出後"
+      ],
+      "translation": "地牢·逃脱后",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0025",
+      "source_spans": [
+        "村長の家"
+      ],
+      "translation": "村长的家",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0026",
+      "source_spans": [
+        "安眠所２Ｆ"
+      ],
+      "translation": "{{term:internal:安眠所}}２Ｆ",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0027",
+      "source_spans": [
+        "安眠所１Ｆ"
+      ],
+      "translation": "{{term:internal:安眠所}}１Ｆ",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0028",
+      "source_spans": [
+        "牧舎　安眠室なし"
+      ],
+      "translation": "{{term:internal:牧舎}}　无安眠室",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0031",
+      "source_spans": [
+        "屋外・初期"
+      ],
+      "translation": "屋外·初期",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0032",
+      "source_spans": [
+        "屋外・倉庫"
+      ],
+      "translation": "屋外·{{term:internal:倉庫}}",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0033",
+      "source_spans": [
+        "屋外・トルネコ店"
+      ],
+      "translation": "屋外·{{term:internal:トルネコ}}店",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0034",
+      "source_spans": [
+        "屋外・保険屋"
+      ],
+      "translation": "屋外·保险店",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0035",
+      "source_spans": [
+        "屋外・パラパラ"
+      ],
+      "translation": "屋外·帕拉帕拉",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0036",
+      "source_spans": [
+        "屋外・紫空メチャ"
+      ],
+      "translation": "屋外·紫空梅查",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0037",
+      "source_spans": [
+        "屋外・青空メチャ"
+      ],
+      "translation": "屋外·青空梅查",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0038",
+      "source_spans": [
+        "ヤンガスの夢"
+      ],
+      "translation": "{{term:atlas:ヤンガス}}的梦",
+      "status": "部分术语引用待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0039",
+      "source_spans": [
+        "まどわしの森",
+        "入口"
+      ],
+      "translation": null,
+      "status": "特殊结构待审",
+      "decision": "待逐项判断"
+    },
+    {
+      "id": "ec:0040",
+      "source_spans": [
+        "ムービー部屋"
+      ],
+      "translation": "影片房间",
+      "status": "字面待审",
+      "decision": "待逐项判断"
+    }
+  ]
+}

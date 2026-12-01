@@ -107,11 +107,16 @@ STATE_LABELS=json.loads((ROOT/'reports/条件名称表状态术语绑定.json').
 STATE_LABELS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in STATE_LABELS}
 STATE_CONTEXT=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
 STATE_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in STATE_CONTEXT}
+FACILITY_TERMS=json.loads((ROOT/'reports/设施与重要物品名称术语绑定.json').read_text(encoding='utf-8'))['changes']
+FACILITY_TERMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in FACILITY_TERMS}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in FACILITY_TERMS_BEFORE:
+  before,after=FACILITY_TERMS_BEFORE[key]
+  if value==after:value=before
  if key in STATE_CONTEXT_BEFORE:
   before,after=STATE_CONTEXT_BEFORE[key]
   if value==after:value=before

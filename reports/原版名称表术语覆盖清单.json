@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "8405157e10836f6aa75749430dbc73f3f7747f462e54b47c5043bfbc6a6b6625",
+  "structured_input_sha256": "c430f735617085167631bc30a072a1ed0bf49dd0e126dd2b26fc3c65768048c9",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "d7d8feafa0067fe16392599e865a6fb83042798e6c61c396104dbaf24ddb9715"
+    "translation/glossary_internal.json": "13616e7cf1ada6982b679a71f601f40844ae5f5d97973cc1ce925f1be2fe2382"
   },
   "summary": {
     "00": {
@@ -111,6 +111,18 @@
       "占位或非名称": 74,
       "原始编码完整术语引用": 1,
       "完整术语引用": 24
+    },
+    "ea": {
+      "占位或非名称": 14,
+      "字面待审": 23,
+      "完整术语引用": 9,
+      "部分术语引用待审": 8
+    },
+    "ec": {
+      "字面待审": 13,
+      "完整术语引用": 20,
+      "特殊结构待审": 3,
+      "部分术语引用待审": 7
     },
     "ee": {
       "占位或非名称": 10,
@@ -15773,6 +15785,882 @@
       "translation": "占位条件７４",
       "expanded_translation": "占位条件７４",
       "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0000",
+      "source_spans": [
+        "？？？？？？？"
+      ],
+      "translation": "？？？？？？？",
+      "expanded_translation": "？？？？？？？",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0001",
+      "source_spans": [
+        "全体マップ"
+      ],
+      "translation": "全体地图",
+      "expanded_translation": "全体地图",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0002",
+      "source_spans": [
+        "メッセージりれき"
+      ],
+      "translation": "消息记录",
+      "expanded_translation": "消息记录",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0003",
+      "source_spans": [
+        "おなか"
+      ],
+      "translation": "饱腹度",
+      "expanded_translation": "饱腹度",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0004",
+      "source_spans": [
+        "ダッシュ"
+      ],
+      "translation": "冲刺",
+      "expanded_translation": "冲刺",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0005",
+      "source_spans": [
+        "戦闘"
+      ],
+      "translation": "战斗",
+      "expanded_translation": "战斗",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0006",
+      "source_spans": [
+        "ちからつきる"
+      ],
+      "translation": "力尽",
+      "expanded_translation": "力尽",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0007",
+      "source_spans": [
+        "方向転換"
+      ],
+      "translation": "转换方向",
+      "expanded_translation": "转换方向",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0008",
+      "source_spans": [
+        "テンション"
+      ],
+      "translation": "{{term:internal:テンション}}",
+      "expanded_translation": "斗志",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ea:0009",
+      "source_spans": [
+        "スピード回復"
+      ],
+      "translation": "加速恢复",
+      "expanded_translation": "加速恢复",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0010",
+      "source_spans": [
+        "中断セーブ"
+      ],
+      "translation": "{{term:internal:中断セーブ}}",
+      "expanded_translation": "中断存档",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ea:0011",
+      "source_spans": [
+        "ヤンガスのレベル"
+      ],
+      "translation": "{{term:atlas:ヤンガス}}的等级",
+      "expanded_translation": "杨格斯的等级",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ea:0012",
+      "source_spans": [
+        "だいじなもの"
+      ],
+      "translation": "{{term:internal:だいじなもの}}",
+      "expanded_translation": "重要物品",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ea:0013",
+      "source_spans": [
+        "リストの複数選択"
+      ],
+      "translation": "列表的多选",
+      "expanded_translation": "列表的多选",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0014",
+      "source_spans": [
+        "リストの入れ替え"
+      ],
+      "translation": "列表的调换",
+      "expanded_translation": "列表的调换",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0015",
+      "source_spans": [
+        "モンスターを仲間にする"
+      ],
+      "translation": "让{{term:internal:モンスター}}成为伙伴",
+      "expanded_translation": "让怪物成为伙伴",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ea:0016",
+      "source_spans": [
+        "仲間にはたらきかける"
+      ],
+      "translation": "与伙伴互动",
+      "expanded_translation": "与伙伴互动",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0017",
+      "source_spans": [
+        "仲間の信頼度"
+      ],
+      "translation": "伙伴的{{term:internal:信頼度}}",
+      "expanded_translation": "伙伴的信赖度",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ea:0018",
+      "source_spans": [
+        "仲間のめいれい"
+      ],
+      "translation": "伙伴的指令",
+      "expanded_translation": "伙伴的指令",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0019",
+      "source_spans": [
+        "仲間のレベル"
+      ],
+      "translation": "伙伴的等级",
+      "expanded_translation": "伙伴的等级",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0020",
+      "source_spans": [
+        "仲間を４匹以上だすと"
+      ],
+      "translation": "放出４只以上伙伴时",
+      "expanded_translation": "放出４只以上伙伴时",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0021",
+      "source_spans": [
+        "がったい"
+      ],
+      "translation": "合体",
+      "expanded_translation": "合体",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0022",
+      "source_spans": [
+        "つかれ"
+      ],
+      "translation": "疲劳",
+      "expanded_translation": "疲劳",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0023",
+      "source_spans": [
+        "がったい状態「乗せる」"
+      ],
+      "translation": "合体状态「{{term:internal:乗せる}}」",
+      "expanded_translation": "合体状态「头顶」",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ea:0024",
+      "source_spans": [
+        "がったい状態「乗る」"
+      ],
+      "translation": "合体状态「{{term:internal:乗る}}」",
+      "expanded_translation": "合体状态「骑乘」",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ea:0025",
+      "source_spans": [
+        "がったい状態「融合」"
+      ],
+      "translation": "合体状态「融合」",
+      "expanded_translation": "合体状态「融合」",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0026",
+      "source_spans": [
+        "がったい状態「つかまる」"
+      ],
+      "translation": "合体状态「{{term:internal:つかまる}}」",
+      "expanded_translation": "合体状态「抓附」",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ea:0027",
+      "source_spans": [
+        "飛び道具"
+      ],
+      "translation": "{{term:internal:飛び道具|0}}",
+      "expanded_translation": "飞行道具",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ea:0028",
+      "source_spans": [
+        "旅の石版"
+      ],
+      "translation": "{{term:internal:旅の石版}}",
+      "expanded_translation": "旅之石板",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ea:0029",
+      "source_spans": [
+        "旅のトビラ"
+      ],
+      "translation": "{{term:internal:旅のトビラ}}",
+      "expanded_translation": "旅之门",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ea:0030",
+      "source_spans": [
+        "秘密の通路"
+      ],
+      "translation": "{{term:internal:秘密の通路}}",
+      "expanded_translation": "秘密通道",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ea:0031",
+      "source_spans": [
+        "水路"
+      ],
+      "translation": "水路",
+      "expanded_translation": "水路",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0032",
+      "source_spans": [
+        "クリスタル"
+      ],
+      "translation": "水晶",
+      "expanded_translation": "水晶",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0033",
+      "source_spans": [
+        "ワナ"
+      ],
+      "translation": "陷阱",
+      "expanded_translation": "陷阱",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0034",
+      "source_spans": [
+        "くらやみ"
+      ],
+      "translation": "黑暗",
+      "expanded_translation": "黑暗",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0035",
+      "source_spans": [
+        "隠し秘密の通路の見つけ方"
+      ],
+      "translation": "隐藏{{term:internal:秘密の通路}}的寻找方法",
+      "expanded_translation": "隐藏秘密通道的寻找方法",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ea:0036",
+      "source_spans": [
+        "モンスターブック"
+      ],
+      "translation": "{{term:internal:モンスターブック}}",
+      "expanded_translation": "怪物图鉴",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ea:0037",
+      "source_spans": [
+        "未識別アイテム"
+      ],
+      "translation": "{{term:internal:未識別}}道具",
+      "expanded_translation": "未鉴定道具",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ea:0038",
+      "source_spans": [
+        "祝福されたアイテム"
+      ],
+      "translation": "受祝福的道具",
+      "expanded_translation": "受祝福的道具",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0039",
+      "source_spans": [
+        "呪われたアイテム"
+      ],
+      "translation": "被诅咒的道具",
+      "expanded_translation": "被诅咒的道具",
+      "status": "字面待审"
+    },
+    {
+      "id": "ea:0040",
+      "source_spans": [
+        "合成の壷"
+      ],
+      "translation": "{{term:internal:合成の壷}}",
+      "expanded_translation": "合成之壶",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ea:0041",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0042",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0043",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0044",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0045",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0046",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0047",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0048",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0049",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0050",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0051",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0052",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ea:0053",
+      "source_spans": [
+        "心得予備"
+      ],
+      "translation": "备用心得",
+      "expanded_translation": "备用心得",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "ec:0000",
+      "source_spans": [
+        "牧舎"
+      ],
+      "translation": "{{term:internal:牧舎}}",
+      "expanded_translation": "牧舍",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0001",
+      "source_spans": [
+        "倉庫"
+      ],
+      "translation": "{{term:internal:倉庫}}",
+      "expanded_translation": "仓库",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0002",
+      "source_spans": [
+        "大工"
+      ],
+      "translation": "{{term:internal:大工}}",
+      "expanded_translation": "木匠",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0003",
+      "source_spans": [
+        "道具屋"
+      ],
+      "translation": "{{term:internal:道具屋|0}}",
+      "expanded_translation": "道具店",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0004",
+      "source_spans": [
+        "武器屋"
+      ],
+      "translation": "{{term:internal:武器屋|0}}",
+      "expanded_translation": "武器店",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0005",
+      "source_spans": [
+        "彫刻家"
+      ],
+      "translation": "{{term:internal:彫刻家}}",
+      "expanded_translation": "雕刻家",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0006",
+      "source_spans": [
+        "鍛冶屋"
+      ],
+      "translation": "{{term:internal:鍛冶屋|1}}",
+      "expanded_translation": "铁匠铺",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0007",
+      "source_spans": [
+        "魔法屋"
+      ],
+      "translation": "{{term:internal:魔法屋|0}}",
+      "expanded_translation": "魔法店",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0008",
+      "source_spans": [
+        "カンダタ遺跡",
+        "入口"
+      ],
+      "edit_count": 2,
+      "raw_hex": "ffff0630ab30f330c030bf907a8de120ffff02516553e30a",
+      "status": "特殊结构待审"
+    },
+    {
+      "id": "ec:0009",
+      "source_spans": [
+        "まどわしの森",
+        "入口"
+      ],
+      "edit_count": 2,
+      "raw_hex": "ffff06307e3069308f3057306e68ee20ffff02516553e30a",
+      "status": "特殊结构待审"
+    },
+    {
+      "id": "ec:0010",
+      "source_spans": [
+        "ポタの大樹"
+      ],
+      "translation": "{{term:internal:ポタの大樹}}",
+      "expanded_translation": "波塔大树",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0011",
+      "source_spans": [
+        "デバッグルーム"
+      ],
+      "translation": "调试房间",
+      "expanded_translation": "调试房间",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0012",
+      "source_spans": [
+        "乙女心クイズ"
+      ],
+      "translation": "{{term:internal:乙女心クイズ}}",
+      "expanded_translation": "少女心问答",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0013",
+      "source_spans": [
+        "地下配合所"
+      ],
+      "translation": "{{term:internal:地下配合所}}",
+      "expanded_translation": "地下配合所",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0014",
+      "source_spans": [
+        "屋外・大樹復活"
+      ],
+      "translation": "屋外·大树复活",
+      "expanded_translation": "屋外·大树复活",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0015",
+      "source_spans": [
+        "放牧場"
+      ],
+      "translation": "放牧场",
+      "expanded_translation": "放牧场",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0016",
+      "source_spans": [
+        "牧舎　安眠室あり"
+      ],
+      "translation": "{{term:internal:牧舎}}　带安眠室",
+      "expanded_translation": "牧舍　带安眠室",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ec:0017",
+      "source_spans": [
+        "モンスター配合所"
+      ],
+      "translation": "{{term:internal:モンスター配合所}}",
+      "expanded_translation": "怪物配合所",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0018",
+      "source_spans": [
+        "ヤンガスハウス"
+      ],
+      "translation": "{{term:internal:ヤンガスハウス}}",
+      "expanded_translation": "杨格斯之家",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0019",
+      "source_spans": [
+        "武器屋"
+      ],
+      "translation": "{{term:internal:武器屋|0}}",
+      "expanded_translation": "武器店",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0020",
+      "source_spans": [
+        "盗賊アジト"
+      ],
+      "translation": "盗贼据点",
+      "expanded_translation": "盗贼据点",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0021",
+      "source_spans": [
+        "地下牢・脱出前"
+      ],
+      "translation": "地牢·逃脱前",
+      "expanded_translation": "地牢·逃脱前",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0022",
+      "source_spans": [
+        "道具屋"
+      ],
+      "translation": "{{term:internal:道具屋|0}}",
+      "expanded_translation": "道具店",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0023",
+      "source_spans": [
+        "鍛冶屋"
+      ],
+      "translation": "{{term:internal:鍛冶屋|1}}",
+      "expanded_translation": "铁匠铺",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0024",
+      "source_spans": [
+        "地下牢・脱出後"
+      ],
+      "translation": "地牢·逃脱后",
+      "expanded_translation": "地牢·逃脱后",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0025",
+      "source_spans": [
+        "村長の家"
+      ],
+      "translation": "村长的家",
+      "expanded_translation": "村长的家",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0026",
+      "source_spans": [
+        "安眠所２Ｆ"
+      ],
+      "translation": "{{term:internal:安眠所}}２Ｆ",
+      "expanded_translation": "安眠所２Ｆ",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ec:0027",
+      "source_spans": [
+        "安眠所１Ｆ"
+      ],
+      "translation": "{{term:internal:安眠所}}１Ｆ",
+      "expanded_translation": "安眠所１Ｆ",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ec:0028",
+      "source_spans": [
+        "牧舎　安眠室なし"
+      ],
+      "translation": "{{term:internal:牧舎}}　无安眠室",
+      "expanded_translation": "牧舍　无安眠室",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ec:0029",
+      "source_spans": [
+        "兵士宿舎"
+      ],
+      "translation": "{{term:internal:兵士宿舎}}",
+      "expanded_translation": "士兵宿舍",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0030",
+      "source_spans": [
+        "魔法屋"
+      ],
+      "translation": "{{term:internal:魔法屋|0}}",
+      "expanded_translation": "魔法店",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0031",
+      "source_spans": [
+        "屋外・初期"
+      ],
+      "translation": "屋外·初期",
+      "expanded_translation": "屋外·初期",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0032",
+      "source_spans": [
+        "屋外・倉庫"
+      ],
+      "translation": "屋外·{{term:internal:倉庫}}",
+      "expanded_translation": "屋外·仓库",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ec:0033",
+      "source_spans": [
+        "屋外・トルネコ店"
+      ],
+      "translation": "屋外·{{term:internal:トルネコ}}店",
+      "expanded_translation": "屋外·特鲁尼克店",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ec:0034",
+      "source_spans": [
+        "屋外・保険屋"
+      ],
+      "translation": "屋外·保险店",
+      "expanded_translation": "屋外·保险店",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0035",
+      "source_spans": [
+        "屋外・パラパラ"
+      ],
+      "translation": "屋外·帕拉帕拉",
+      "expanded_translation": "屋外·帕拉帕拉",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0036",
+      "source_spans": [
+        "屋外・紫空メチャ"
+      ],
+      "translation": "屋外·紫空梅查",
+      "expanded_translation": "屋外·紫空梅查",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0037",
+      "source_spans": [
+        "屋外・青空メチャ"
+      ],
+      "translation": "屋外·青空梅查",
+      "expanded_translation": "屋外·青空梅查",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0038",
+      "source_spans": [
+        "ヤンガスの夢"
+      ],
+      "translation": "{{term:atlas:ヤンガス}}的梦",
+      "expanded_translation": "杨格斯的梦",
+      "status": "部分术语引用待审"
+    },
+    {
+      "id": "ec:0039",
+      "source_spans": [
+        "まどわしの森",
+        "入口"
+      ],
+      "edit_count": 2,
+      "raw_hex": "5741525020ffff06307e3069308f3057306e68ee20ffff02516553e30a",
+      "status": "特殊结构待审"
+    },
+    {
+      "id": "ec:0040",
+      "source_spans": [
+        "ムービー部屋"
+      ],
+      "translation": "影片房间",
+      "expanded_translation": "影片房间",
+      "status": "字面待审"
+    },
+    {
+      "id": "ec:0041",
+      "source_spans": [
+        "トルネコの店"
+      ],
+      "translation": "{{term:internal:トルネコの店|0}}",
+      "expanded_translation": "特鲁尼克的店",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "ec:0042",
+      "source_spans": [
+        "配合所"
+      ],
+      "translation": "{{term:internal:配合所}}",
+      "expanded_translation": "配合所",
+      "status": "完整术语引用"
     },
     {
       "id": "ee:0000",

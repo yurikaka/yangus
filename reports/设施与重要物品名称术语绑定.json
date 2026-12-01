@@ -1,0 +1,3648 @@
+{
+  "scope": "原版名称表和已登记正文中设施、商店及重要物品分类；相同中文不能单独作为关联依据。",
+  "counts": {
+    "倉庫": 258,
+    "だいじなもの": 6,
+    "乙女心クイズ": 1,
+    "地下配合所": 21,
+    "モンスター配合所": 1,
+    "兵士宿舎": 2,
+    "トルネコの店": 67
+  },
+  "changes": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 473,
+      "id": "83:0296",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 108,
+      "id": "f2:0110",
+      "span": 0,
+      "source_term": "だいじなもの",
+      "before": "重要物品",
+      "after": "{{term:internal:だいじなもの}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 368,
+      "id": "f0:0058",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "仓库道具数量",
+      "after": "{{term:internal:倉庫}}道具数量",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 312,
+      "id": "70:0008",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "就会送到仓库。",
+      "after": "就会送到{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1585,
+      "id": "79:0001",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以打开仓库了。",
+      "after": "可以打开{{term:internal:倉庫}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3542,
+      "id": "ea:0012",
+      "span": 0,
+      "source_term": "だいじなもの",
+      "before": "重要物品",
+      "after": "{{term:internal:だいじなもの}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3666,
+      "id": "eb:0013",
+      "span": 4,
+      "source_term": "倉庫",
+      "before": "在仓库、持有物品及其他",
+      "after": "在{{term:internal:倉庫}}、持有物品及其他",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3897,
+      "id": "ec:0001",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3910,
+      "id": "ec:0012",
+      "span": 0,
+      "source_term": "乙女心クイズ",
+      "before": "少女心问答",
+      "after": "{{term:internal:乙女心クイズ}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3911,
+      "id": "ec:0013",
+      "span": 0,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}",
+      "after": "{{term:internal:地下配合所}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3915,
+      "id": "ec:0017",
+      "span": 0,
+      "source_term": "モンスター配合所",
+      "before": "{{term:internal:モンスター}}{{term:internal:配合所}}",
+      "after": "{{term:internal:モンスター配合所}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3927,
+      "id": "ec:0029",
+      "span": 0,
+      "source_term": "兵士宿舎",
+      "before": "士兵宿舍",
+      "after": "{{term:internal:兵士宿舎}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3930,
+      "id": "ec:0032",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "屋外·仓库",
+      "after": "屋外·{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3940,
+      "id": "ec:0041",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "{{term:internal:トルネコ}}的店",
+      "after": "{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 981,
+      "id": "81:0468",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "仓库已满，",
+      "after": "{{term:internal:倉庫}}已满，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 984,
+      "id": "81:0469",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "仓库已满，",
+      "after": "{{term:internal:倉庫}}已满，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 323,
+      "id": "83:1947",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 333,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 347,
+      "id": "7b:0014",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "关于仓库",
+      "after": "关于{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 348,
+      "id": "7b:0015",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库出售",
+      "after": "从{{term:internal:倉庫}}出售",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 361,
+      "id": "7b:0028",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "关于扩建仓库",
+      "after": "关于扩建{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 365,
+      "id": "7b:0032",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "关于扩建仓库",
+      "after": "关于扩建{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 387,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 389,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 402,
+      "id": "7c:0014",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以把冒险中得到的道具存进仓库，",
+      "after": "可以把冒险中得到的道具存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 404,
+      "id": "7c:0014",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "只要把道具存在仓库里，即使冒险",
+      "after": "只要把道具存在{{term:internal:倉庫}}里，即使冒险",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 408,
+      "id": "7c:0015",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "存在仓库里的道具不用取出来，",
+      "after": "存在{{term:internal:倉庫}}里的道具不用取出来，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 411,
+      "id": "7c:0016",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "存进仓库。",
+      "after": "存进{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 412,
+      "id": "7c:0017",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "使用这个指令，可以把存在仓库里的道具",
+      "after": "使用这个指令，可以把存在{{term:internal:倉庫}}里的道具",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 413,
+      "id": "7c:0017",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "从仓库取出来。",
+      "after": "从{{term:internal:倉庫}}取出来。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 414,
+      "id": "7c:0018",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "使用这个指令，可以把存在仓库里的道具",
+      "after": "使用这个指令，可以把存在{{term:internal:倉庫}}里的道具",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 416,
+      "id": "7c:0028",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以把仓库扩建，让仓库里",
+      "after": "可以把{{term:internal:倉庫}}扩建，让{{term:internal:倉庫}}里",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 420,
+      "id": "7c:0029",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "扩建仓库。",
+      "after": "扩建{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 425,
+      "id": "7c:0030",
+      "span": 4,
+      "source_term": "倉庫",
+      "before": "扩建仓库的时候，{{term:internal:カーペー}}要做",
+      "after": "扩建{{term:internal:倉庫}}的时候，{{term:internal:カーペー}}要做",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 429,
+      "id": "7c:0032",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以把仓库扩建，让仓库里",
+      "after": "可以把{{term:internal:倉庫}}扩建，让{{term:internal:倉庫}}里",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 434,
+      "id": "7c:0032",
+      "span": 5,
+      "source_term": "倉庫",
+      "before": "那边的工作，无法请他扩建仓库。",
+      "after": "那边的工作，无法请他扩建{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 494,
+      "id": "83:1718",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーペー}}「对了对了，仓库",
+      "after": "{{term:internal:カーペー}}「对了对了，{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 720,
+      "id": "83:0060",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "这里好像是{{term:internal:カーペー}}帮忙盖的仓库。",
+      "after": "这里好像是{{term:internal:カーペー}}帮忙盖的{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 721,
+      "id": "83:0060",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "上面写着仓库的说明……。",
+      "after": "上面写着{{term:internal:倉庫}}的说明……。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 722,
+      "id": "83:0060",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "要读读仓库的说明吗？",
+      "after": "要读读{{term:internal:倉庫}}的说明吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 723,
+      "id": "83:0061",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "请选择要存入仓库的道具。",
+      "after": "请选择要存入{{term:internal:倉庫}}的道具。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 724,
+      "id": "83:0062",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "这里是仓库。",
+      "after": "这里是{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 728,
+      "id": "83:0064",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是仓库满了，",
+      "after": "可是{{term:internal:倉庫}}满了，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 730,
+      "id": "83:0065",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是连一件能存进仓库的东西",
+      "after": "可是连一件能存进{{term:internal:倉庫}}的东西",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 732,
+      "id": "83:0066",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "取消存入仓库。",
+      "after": "取消存入{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 733,
+      "id": "83:0067",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "取消从仓库出售。",
+      "after": "取消从{{term:internal:倉庫}}出售。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 736,
+      "id": "83:0069",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "存进了仓库！",
+      "after": "存进了{{term:internal:倉庫}}！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 737,
+      "id": "83:0070",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "把道具存进了仓库！",
+      "after": "把道具存进了{{term:internal:倉庫}}！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 738,
+      "id": "83:0071",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "请选择要从仓库取出的道具。",
+      "after": "请选择要从{{term:internal:倉庫}}取出的道具。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 739,
+      "id": "83:0072",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "取消从仓库取出。",
+      "after": "取消从{{term:internal:倉庫}}取出。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 740,
+      "id": "83:0073",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是仓库里什么也没放！",
+      "after": "可是{{term:internal:倉庫}}里什么也没放！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 743,
+      "id": "83:0075",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "在仓库还有别的事吗？",
+      "after": "在{{term:internal:倉庫}}还有别的事吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 744,
+      "id": "83:0076",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是仓库里没有",
+      "after": "可是{{term:internal:倉庫}}里没有",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 748,
+      "id": "83:0078",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "请从仓库里选择要卖的东西。",
+      "after": "请从{{term:internal:倉庫}}里选择要卖的东西。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 755,
+      "id": "83:0081",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "把道具从仓库卖掉了！",
+      "after": "把道具从{{term:internal:倉庫}}卖掉了！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 770,
+      "id": "83:0088",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "要把那些道具存进仓库吗？",
+      "after": "要把那些道具存进{{term:internal:倉庫}}吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 771,
+      "id": "83:0089",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "存进仓库吗？",
+      "after": "存进{{term:internal:倉庫}}吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 772,
+      "id": "83:0090",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "要把那些道具从仓库取出来吗？",
+      "after": "要把那些道具从{{term:internal:倉庫}}取出来吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 773,
+      "id": "83:0091",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库取出来吗？",
+      "after": "从{{term:internal:倉庫}}取出来吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 775,
+      "id": "83:0092",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库",
+      "after": "从{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 777,
+      "id": "83:0093",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库取出了道具！",
+      "after": "从{{term:internal:倉庫}}取出了道具！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 778,
+      "id": "83:0094",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "还有想从仓库取出来的东西吗？",
+      "after": "还有想从{{term:internal:倉庫}}取出来的东西吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 801,
+      "id": "83:0107",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　扩建仓库得花点时间波，",
+      "after": "　　扩建{{term:internal:倉庫}}得花点时间波，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 804,
+      "id": "83:0108",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　我把仓库扩大波，",
+      "after": "　　我把{{term:internal:倉庫}}扩大波，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 812,
+      "id": "83:0111",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「嗯——可是仓库和{{term:internal:安眠所}}",
+      "after": "{{term:internal:カーぺー}}「嗯——可是{{term:internal:倉庫}}和{{term:internal:安眠所}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 817,
+      "id": "83:0113",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「要扩建仓库波。",
+      "after": "{{term:internal:カーぺー}}「要扩建{{term:internal:倉庫}}波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 822,
+      "id": "83:0114",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　等想再扩建仓库了",
+      "after": "　　等想再扩建{{term:internal:倉庫}}了",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 826,
+      "id": "83:0116",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　我把仓库扩建好波。",
+      "after": "　　我把{{term:internal:倉庫}}扩建好波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 836,
+      "id": "83:0120",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「哦，这次仓库就扩建到头了波。",
+      "after": "{{term:internal:カーぺー}}「哦，这次{{term:internal:倉庫}}就扩建到头了波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 848,
+      "id": "83:0127",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「嗯？仓库已经够大了波。",
+      "after": "{{term:internal:カーぺー}}「嗯？{{term:internal:倉庫}}已经够大了波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1391,
+      "id": "83:0367",
+      "span": 0,
+      "source_term": "だいじなもの",
+      "before": "{{term:internal:不思議のパンの実}}这样的重要物品，",
+      "after": "{{term:internal:不思議のパンの実}}这样的{{term:internal:だいじなもの}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1392,
+      "id": "83:0367",
+      "span": 1,
+      "source_term": "だいじなもの",
+      "before": "可以在『{{term:internal:『さくせん』}}』的『重要物品』中",
+      "after": "可以在『{{term:internal:『さくせん』}}』的『{{term:internal:だいじなもの}}』中",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1894,
+      "id": "83:0570",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーペー}}「我盖了一间仓库，",
+      "after": "{{term:internal:カーペー}}「我盖了一间{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1897,
+      "id": "83:0571",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーペー}}「只要调查仓库的门，",
+      "after": "{{term:internal:カーペー}}「只要调查{{term:internal:倉庫}}的门，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1898,
+      "id": "83:0571",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　就能在仓库里",
+      "after": "　　就能在{{term:internal:倉庫}}里",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1901,
+      "id": "83:0572",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "试试仓库",
+      "after": "试试{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1912,
+      "id": "83:0574",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1955,
+      "id": "83:0590",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーペー}}「我盖了一间仓库，",
+      "after": "{{term:internal:カーペー}}「我盖了一间{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1958,
+      "id": "83:0591",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーペー}}「只要调查仓库的门，",
+      "after": "{{term:internal:カーペー}}「只要调查{{term:internal:倉庫}}的门，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1959,
+      "id": "83:0591",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　就能在仓库里",
+      "after": "　　就能在{{term:internal:倉庫}}里",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1962,
+      "id": "83:0592",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "试试仓库",
+      "after": "试试{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1972,
+      "id": "83:0594",
+      "span": 0,
+      "source_term": "だいじなもの",
+      "before": "{{term:internal:倉庫のカギ}}这样的重要物品，",
+      "after": "{{term:internal:倉庫のカギ}}这样的{{term:internal:だいじなもの}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1974,
+      "id": "83:0594",
+      "span": 2,
+      "source_term": "だいじなもの",
+      "before": "『重要物品』",
+      "after": "『{{term:internal:だいじなもの}}』",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1979,
+      "id": "83:0595",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1981,
+      "id": "83:0596",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーペー}}「只要调查仓库的门，",
+      "after": "{{term:internal:カーペー}}「只要调查{{term:internal:倉庫}}的门，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1982,
+      "id": "83:0596",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　就能在仓库里",
+      "after": "　　就能在{{term:internal:倉庫}}里",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1984,
+      "id": "83:0597",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーペー}}「赶紧用用仓库波。",
+      "after": "{{term:internal:カーペー}}「赶紧用用{{term:internal:倉庫}}波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1987,
+      "id": "83:0598",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "打量着仓库……。",
+      "after": "打量着{{term:internal:倉庫}}……。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1989,
+      "id": "83:0599",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　在仓库使用",
+      "after": "　　在{{term:internal:倉庫}}使用",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1990,
+      "id": "83:0599",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "　　『放入』『取出』『出售仓库物品』的时候……",
+      "after": "　　『放入』『取出』『出售{{term:internal:倉庫}}物品』的时候……",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1998,
+      "id": "83:0601",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:ポッピ}}「这种批量选择，在仓库以外",
+      "after": "{{term:internal:ポッピ}}「这种批量选择，在{{term:internal:倉庫}}以外",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2009,
+      "id": "83:0605",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーペー}}「不错的仓库吧波？",
+      "after": "{{term:internal:カーペー}}「不错的{{term:internal:倉庫}}吧波？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2011,
+      "id": "83:0606",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーペー}}「不过呢，要是仓库",
+      "after": "{{term:internal:カーペー}}「不过呢，要是{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2013,
+      "id": "83:0606",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "　　再帮你把仓库扩大波！",
+      "after": "　　再帮你把{{term:internal:倉庫}}扩大波！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2034,
+      "id": "83:0614",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2041,
+      "id": "83:0616",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:ポッピ}}「老爸盖了仓库，还挺",
+      "after": "{{term:internal:ポッピ}}「老爸盖了{{term:internal:倉庫}}，还挺",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2044,
+      "id": "83:0616",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2057,
+      "id": "83:0621",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　盖了间仓库的波。",
+      "after": "　　盖了间{{term:internal:倉庫}}的波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2065,
+      "id": "83:0625",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　把仓库再扩大点波。",
+      "after": "　　把{{term:internal:倉庫}}再扩大点波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2340,
+      "id": "83:0739",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　其他的随身物品存进仓库",
+      "after": "　　其他的随身物品存进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2350,
+      "id": "83:0742",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "　　仓库之类的地方比较好波。",
+      "after": "　　{{term:internal:倉庫}}之类的地方比较好波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2377,
+      "id": "83:0754",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　存进仓库波。",
+      "after": "　　存进{{term:internal:倉庫}}波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2492,
+      "id": "83:0797",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　存进仓库波。",
+      "after": "　　存进{{term:internal:倉庫}}波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4345,
+      "id": "83:1445",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "　　也得存进仓库或丢掉，再来波。",
+      "after": "　　也得存进{{term:internal:倉庫}}或丢掉，再来波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4349,
+      "id": "83:1447",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「请把随身物品放进仓库",
+      "after": "＊「请把随身物品放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 323,
+      "id": "83:0229",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 323,
+      "id": "83:0530",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 323,
+      "id": "83:0451",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 323,
+      "id": "83:0678",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 463,
+      "id": "83:0060",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "这里好像是{{term:internal:カーペー}}帮忙盖的仓库。",
+      "after": "这里好像是{{term:internal:カーペー}}帮忙盖的{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 464,
+      "id": "83:0060",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "上面写着仓库的说明……。",
+      "after": "上面写着{{term:internal:倉庫}}的说明……。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 465,
+      "id": "83:0060",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "要读读仓库的说明吗？",
+      "after": "要读读{{term:internal:倉庫}}的说明吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 466,
+      "id": "83:0061",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "请选择要存入仓库的道具。",
+      "after": "请选择要存入{{term:internal:倉庫}}的道具。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 467,
+      "id": "83:0062",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "这里是仓库。",
+      "after": "这里是{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 471,
+      "id": "83:0064",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是仓库满了，",
+      "after": "可是{{term:internal:倉庫}}满了，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 473,
+      "id": "83:0065",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是连一件能存进仓库的东西",
+      "after": "可是连一件能存进{{term:internal:倉庫}}的东西",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 475,
+      "id": "83:0066",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "取消存入仓库。",
+      "after": "取消存入{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 476,
+      "id": "83:0067",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "取消从仓库出售。",
+      "after": "取消从{{term:internal:倉庫}}出售。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 479,
+      "id": "83:0069",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "存进了仓库！",
+      "after": "存进了{{term:internal:倉庫}}！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 480,
+      "id": "83:0070",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "把道具存进了仓库！",
+      "after": "把道具存进了{{term:internal:倉庫}}！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 481,
+      "id": "83:0071",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "请选择要从仓库取出的道具。",
+      "after": "请选择要从{{term:internal:倉庫}}取出的道具。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 482,
+      "id": "83:0072",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "取消从仓库取出。",
+      "after": "取消从{{term:internal:倉庫}}取出。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 483,
+      "id": "83:0073",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是仓库里什么也没放！",
+      "after": "可是{{term:internal:倉庫}}里什么也没放！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 486,
+      "id": "83:0075",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "在仓库还有别的事吗？",
+      "after": "在{{term:internal:倉庫}}还有别的事吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 487,
+      "id": "83:0076",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是仓库里没有",
+      "after": "可是{{term:internal:倉庫}}里没有",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 491,
+      "id": "83:0078",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "请从仓库里选择要卖的东西。",
+      "after": "请从{{term:internal:倉庫}}里选择要卖的东西。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 498,
+      "id": "83:0081",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "把道具从仓库卖掉了！",
+      "after": "把道具从{{term:internal:倉庫}}卖掉了！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 513,
+      "id": "83:0088",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "要把那些道具存进仓库吗？",
+      "after": "要把那些道具存进{{term:internal:倉庫}}吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 514,
+      "id": "83:0089",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "存进仓库吗？",
+      "after": "存进{{term:internal:倉庫}}吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 515,
+      "id": "83:0090",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "要把那些道具从仓库取出来吗？",
+      "after": "要把那些道具从{{term:internal:倉庫}}取出来吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 516,
+      "id": "83:0091",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库取出来吗？",
+      "after": "从{{term:internal:倉庫}}取出来吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 517,
+      "id": "83:0092",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库",
+      "after": "从{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 519,
+      "id": "83:0093",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库取出了道具！",
+      "after": "从{{term:internal:倉庫}}取出了道具！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 520,
+      "id": "83:0094",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "还有想从仓库取出来的东西吗？",
+      "after": "还有想从{{term:internal:倉庫}}取出来的东西吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 542,
+      "id": "83:0107",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　扩建仓库得花点时间波，",
+      "after": "　　扩建{{term:internal:倉庫}}得花点时间波，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 545,
+      "id": "83:0108",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　我把仓库扩大波，",
+      "after": "　　我把{{term:internal:倉庫}}扩大波，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 553,
+      "id": "83:0111",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「嗯——可是仓库和{{term:internal:安眠所}}",
+      "after": "{{term:internal:カーぺー}}「嗯——可是{{term:internal:倉庫}}和{{term:internal:安眠所}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 558,
+      "id": "83:0113",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「要扩建仓库波。",
+      "after": "{{term:internal:カーぺー}}「要扩建{{term:internal:倉庫}}波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 563,
+      "id": "83:0114",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　等想再扩建仓库了",
+      "after": "　　等想再扩建{{term:internal:倉庫}}了",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 567,
+      "id": "83:0116",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　我把仓库扩建好波。",
+      "after": "　　我把{{term:internal:倉庫}}扩建好波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 577,
+      "id": "83:0120",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「哦，这次仓库就扩建到头了波。",
+      "after": "{{term:internal:カーぺー}}「哦，这次{{term:internal:倉庫}}就扩建到头了波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 589,
+      "id": "83:0127",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「嗯？仓库已经够大了波。",
+      "after": "{{term:internal:カーぺー}}「嗯？{{term:internal:倉庫}}已经够大了波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 664,
+      "id": "83:0199",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 671,
+      "id": "83:0201",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:ポッピ}}「老爸盖了仓库，还挺",
+      "after": "{{term:internal:ポッピ}}「老爸盖了{{term:internal:倉庫}}，还挺",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 674,
+      "id": "83:0201",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 802,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 816,
+      "id": "7b:0014",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "关于仓库",
+      "after": "关于{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 817,
+      "id": "7b:0015",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库出售",
+      "after": "从{{term:internal:倉庫}}出售",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 830,
+      "id": "7b:0028",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "关于扩建仓库",
+      "after": "关于扩建{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 834,
+      "id": "7b:0032",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "关于扩建仓库",
+      "after": "关于扩建{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 856,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 858,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 871,
+      "id": "7c:0014",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以把冒险中得到的道具存进仓库，",
+      "after": "可以把冒险中得到的道具存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 873,
+      "id": "7c:0014",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "只要把道具存在仓库里，即使冒险",
+      "after": "只要把道具存在{{term:internal:倉庫}}里，即使冒险",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 877,
+      "id": "7c:0015",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "存在仓库里的道具不用取出来，",
+      "after": "存在{{term:internal:倉庫}}里的道具不用取出来，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 880,
+      "id": "7c:0016",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "存进仓库。",
+      "after": "存进{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 881,
+      "id": "7c:0017",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "使用这个指令，可以把存在仓库里的道具",
+      "after": "使用这个指令，可以把存在{{term:internal:倉庫}}里的道具",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 882,
+      "id": "7c:0017",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "从仓库取出来。",
+      "after": "从{{term:internal:倉庫}}取出来。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 883,
+      "id": "7c:0018",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "使用这个指令，可以把存在仓库里的道具",
+      "after": "使用这个指令，可以把存在{{term:internal:倉庫}}里的道具",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 885,
+      "id": "7c:0028",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以把仓库扩建，让仓库里",
+      "after": "可以把{{term:internal:倉庫}}扩建，让{{term:internal:倉庫}}里",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 889,
+      "id": "7c:0029",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "扩建仓库。",
+      "after": "扩建{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 894,
+      "id": "7c:0030",
+      "span": 4,
+      "source_term": "倉庫",
+      "before": "扩建仓库的时候，{{term:internal:カーペー}}要做",
+      "after": "扩建{{term:internal:倉庫}}的时候，{{term:internal:カーペー}}要做",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 898,
+      "id": "7c:0032",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以把仓库扩建，让仓库里",
+      "after": "可以把{{term:internal:倉庫}}扩建，让{{term:internal:倉庫}}里",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 903,
+      "id": "7c:0032",
+      "span": 5,
+      "source_term": "倉庫",
+      "before": "那边的工作，无法请他扩建仓库。",
+      "after": "那边的工作，无法请他扩建{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1090,
+      "id": "83:0204",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　仓库已经建好了？",
+      "after": "　　{{term:internal:倉庫}}已经建好了？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1097,
+      "id": "83:0206",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "　　寄存在仓库里好了。",
+      "after": "　　寄存在{{term:internal:倉庫}}里好了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1618,
+      "id": "83:0449",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "门的那边是{{term:internal:トルネコ}}的店。",
+      "after": "门的那边是{{term:internal:トルネコの店|0}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1621,
+      "id": "83:0450",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "门的那边是{{term:internal:トルネコ}}的店。",
+      "after": "门的那边是{{term:internal:トルネコの店|0}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 323,
+      "id": "83:0430",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 824,
+      "id": "83:0202",
+      "span": 0,
+      "source_term": "兵士宿舎",
+      "before": "＊「……不过，士兵宿舍那家伙",
+      "after": "＊「……不过，{{term:internal:兵士宿舎}}那家伙",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 323,
+      "id": "83:0539",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 651,
+      "id": "83:0112",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　把行李寄放到仓库",
+      "after": "　　把行李寄放到{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 688,
+      "id": "83:0129",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　把行李寄放到仓库",
+      "after": "　　把行李寄放到{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 323,
+      "id": "83:0500",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 323,
+      "id": "83:0344",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 351,
+      "id": "83:0015",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 358,
+      "id": "83:0017",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:ポッピ}}「老爸盖了仓库，还挺",
+      "after": "{{term:internal:ポッピ}}「老爸盖了{{term:internal:倉庫}}，还挺",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 361,
+      "id": "83:0017",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 559,
+      "id": "83:0048",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　那就把行李寄放到仓库去。",
+      "after": "　　那就把行李寄放到{{term:internal:倉庫}}去。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 617,
+      "id": "83:0068",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　那就把行李寄放到仓库去。",
+      "after": "　　那就把行李寄放到{{term:internal:倉庫}}去。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 323,
+      "id": "83:0724",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 463,
+      "id": "83:0060",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "这里好像是{{term:internal:カーペー}}帮忙盖的仓库。",
+      "after": "这里好像是{{term:internal:カーペー}}帮忙盖的{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 464,
+      "id": "83:0060",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "上面写着仓库的说明……。",
+      "after": "上面写着{{term:internal:倉庫}}的说明……。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 465,
+      "id": "83:0060",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "要读读仓库的说明吗？",
+      "after": "要读读{{term:internal:倉庫}}的说明吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 466,
+      "id": "83:0061",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "请选择要存入仓库的道具。",
+      "after": "请选择要存入{{term:internal:倉庫}}的道具。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 467,
+      "id": "83:0062",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "这里是仓库。",
+      "after": "这里是{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 471,
+      "id": "83:0064",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是仓库满了，",
+      "after": "可是{{term:internal:倉庫}}满了，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 473,
+      "id": "83:0065",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是连一件能存进仓库的东西",
+      "after": "可是连一件能存进{{term:internal:倉庫}}的东西",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 475,
+      "id": "83:0066",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "取消存入仓库。",
+      "after": "取消存入{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 476,
+      "id": "83:0067",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "取消从仓库出售。",
+      "after": "取消从{{term:internal:倉庫}}出售。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 479,
+      "id": "83:0069",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "存进了仓库！",
+      "after": "存进了{{term:internal:倉庫}}！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 480,
+      "id": "83:0070",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "把道具存进了仓库！",
+      "after": "把道具存进了{{term:internal:倉庫}}！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 481,
+      "id": "83:0071",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "请选择要从仓库取出的道具。",
+      "after": "请选择要从{{term:internal:倉庫}}取出的道具。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 482,
+      "id": "83:0072",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "取消从仓库取出。",
+      "after": "取消从{{term:internal:倉庫}}取出。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 483,
+      "id": "83:0073",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是仓库里什么也没放！",
+      "after": "可是{{term:internal:倉庫}}里什么也没放！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 486,
+      "id": "83:0075",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "在仓库还有别的事吗？",
+      "after": "在{{term:internal:倉庫}}还有别的事吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 487,
+      "id": "83:0076",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可是仓库里没有",
+      "after": "可是{{term:internal:倉庫}}里没有",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 491,
+      "id": "83:0078",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "请从仓库里选择要卖的东西。",
+      "after": "请从{{term:internal:倉庫}}里选择要卖的东西。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 498,
+      "id": "83:0081",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "把道具从仓库卖掉了！",
+      "after": "把道具从{{term:internal:倉庫}}卖掉了！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 513,
+      "id": "83:0088",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "要把那些道具存进仓库吗？",
+      "after": "要把那些道具存进{{term:internal:倉庫}}吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 514,
+      "id": "83:0089",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "存进仓库吗？",
+      "after": "存进{{term:internal:倉庫}}吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 515,
+      "id": "83:0090",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "要把那些道具从仓库取出来吗？",
+      "after": "要把那些道具从{{term:internal:倉庫}}取出来吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 516,
+      "id": "83:0091",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库取出来吗？",
+      "after": "从{{term:internal:倉庫}}取出来吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 517,
+      "id": "83:0092",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库",
+      "after": "从{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 519,
+      "id": "83:0093",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库取出了道具！",
+      "after": "从{{term:internal:倉庫}}取出了道具！",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 520,
+      "id": "83:0094",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "还有想从仓库取出来的东西吗？",
+      "after": "还有想从{{term:internal:倉庫}}取出来的东西吗？",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 542,
+      "id": "83:0107",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　扩建仓库得花点时间波，",
+      "after": "　　扩建{{term:internal:倉庫}}得花点时间波，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 545,
+      "id": "83:0108",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　我把仓库扩大波，",
+      "after": "　　我把{{term:internal:倉庫}}扩大波，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 553,
+      "id": "83:0111",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「嗯——可是仓库和{{term:internal:安眠所}}",
+      "after": "{{term:internal:カーぺー}}「嗯——可是{{term:internal:倉庫}}和{{term:internal:安眠所}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 558,
+      "id": "83:0113",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「要扩建仓库波。",
+      "after": "{{term:internal:カーぺー}}「要扩建{{term:internal:倉庫}}波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 563,
+      "id": "83:0114",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　等想再扩建仓库了",
+      "after": "　　等想再扩建{{term:internal:倉庫}}了",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 567,
+      "id": "83:0116",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "　　我把仓库扩建好波。",
+      "after": "　　我把{{term:internal:倉庫}}扩建好波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 577,
+      "id": "83:0120",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「哦，这次仓库就扩建到头了波。",
+      "after": "{{term:internal:カーぺー}}「哦，这次{{term:internal:倉庫}}就扩建到头了波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 589,
+      "id": "83:0127",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:カーぺー}}「嗯？仓库已经够大了波。",
+      "after": "{{term:internal:カーぺー}}「嗯？{{term:internal:倉庫}}已经够大了波。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 670,
+      "id": "83:0205",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 677,
+      "id": "83:0207",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:ポッピ}}「老爸盖了仓库，还挺",
+      "after": "{{term:internal:ポッピ}}「老爸盖了{{term:internal:倉庫}}，还挺",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 680,
+      "id": "83:0207",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 822,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 836,
+      "id": "7b:0014",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "关于仓库",
+      "after": "关于{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 837,
+      "id": "7b:0015",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "从仓库出售",
+      "after": "从{{term:internal:倉庫}}出售",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 850,
+      "id": "7b:0028",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "关于扩建仓库",
+      "after": "关于扩建{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 854,
+      "id": "7b:0032",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "关于扩建仓库",
+      "after": "关于扩建{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 876,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 878,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 891,
+      "id": "7c:0014",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以把冒险中得到的道具存进仓库，",
+      "after": "可以把冒险中得到的道具存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 893,
+      "id": "7c:0014",
+      "span": 2,
+      "source_term": "倉庫",
+      "before": "只要把道具存在仓库里，即使冒险",
+      "after": "只要把道具存在{{term:internal:倉庫}}里，即使冒险",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 897,
+      "id": "7c:0015",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "存在仓库里的道具不用取出来，",
+      "after": "存在{{term:internal:倉庫}}里的道具不用取出来，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 900,
+      "id": "7c:0016",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "存进仓库。",
+      "after": "存进{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 901,
+      "id": "7c:0017",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "使用这个指令，可以把存在仓库里的道具",
+      "after": "使用这个指令，可以把存在{{term:internal:倉庫}}里的道具",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 902,
+      "id": "7c:0017",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "从仓库取出来。",
+      "after": "从{{term:internal:倉庫}}取出来。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 903,
+      "id": "7c:0018",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "使用这个指令，可以把存在仓库里的道具",
+      "after": "使用这个指令，可以把存在{{term:internal:倉庫}}里的道具",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 905,
+      "id": "7c:0028",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以把仓库扩建，让仓库里",
+      "after": "可以把{{term:internal:倉庫}}扩建，让{{term:internal:倉庫}}里",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 909,
+      "id": "7c:0029",
+      "span": 1,
+      "source_term": "倉庫",
+      "before": "扩建仓库。",
+      "after": "扩建{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 914,
+      "id": "7c:0030",
+      "span": 4,
+      "source_term": "倉庫",
+      "before": "扩建仓库的时候，{{term:internal:カーペー}}要做",
+      "after": "扩建{{term:internal:倉庫}}的时候，{{term:internal:カーペー}}要做",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 918,
+      "id": "7c:0032",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "可以把仓库扩建，让仓库里",
+      "after": "可以把{{term:internal:倉庫}}扩建，让{{term:internal:倉庫}}里",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 923,
+      "id": "7c:0032",
+      "span": 5,
+      "source_term": "倉庫",
+      "before": "那边的工作，无法请他扩建仓库。",
+      "after": "那边的工作，无法请他扩建{{term:internal:倉庫}}。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 323,
+      "id": "83:0350",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 323,
+      "id": "83:0228",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 323,
+      "id": "83:0329",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 351,
+      "id": "83:0025",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 358,
+      "id": "83:0027",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:ポッピ}}「老爸盖了仓库，还挺",
+      "after": "{{term:internal:ポッピ}}「老爸盖了{{term:internal:倉庫}}，还挺",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 361,
+      "id": "83:0027",
+      "span": 3,
+      "source_term": "倉庫",
+      "before": "仓库",
+      "after": "{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 323,
+      "id": "83:0532",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 425,
+      "id": "7b:0005",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 323,
+      "id": "83:0232",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 323,
+      "id": "83:1132",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 996,
+      "id": "83:0431",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 323,
+      "id": "83:0907",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 932,
+      "id": "83:0206",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 323,
+      "id": "83:0911",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 932,
+      "id": "83:0210",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 323,
+      "id": "83:0912",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 932,
+      "id": "83:0211",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 323,
+      "id": "83:0923",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 553,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 567,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 569,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 933,
+      "id": "83:0222",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2366,
+      "id": "83:0168",
+      "span": 0,
+      "source_term": "地下配合所",
+      "before": "{{term:atlas:モリー}}的地下{{term:internal:配合所}}",
+      "after": "{{term:atlas:モリー}}的{{term:internal:地下配合所}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 323,
+      "id": "83:0907",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 932,
+      "id": "83:0206",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 323,
+      "id": "83:0901",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 932,
+      "id": "83:0200",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 323,
+      "id": "83:0909",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 932,
+      "id": "83:0208",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2329,
+      "id": "83:0156",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2355,
+      "id": "83:0163",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2360,
+      "id": "83:0166",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 323,
+      "id": "83:0910",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 932,
+      "id": "83:0209",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2344,
+      "id": "83:0167",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 323,
+      "id": "83:0918",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 932,
+      "id": "83:0217",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2349,
+      "id": "83:0160",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2357,
+      "id": "83:0169",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2367,
+      "id": "83:0172",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 323,
+      "id": "83:0910",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 932,
+      "id": "83:0209",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2335,
+      "id": "83:0158",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2343,
+      "id": "83:0164",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2353,
+      "id": "83:0167",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 323,
+      "id": "83:0926",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 553,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 567,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 569,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 933,
+      "id": "83:0225",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 323,
+      "id": "83:1021",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 932,
+      "id": "83:0320",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 323,
+      "id": "83:0912",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 932,
+      "id": "83:0211",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2336,
+      "id": "83:0157",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2342,
+      "id": "83:0164",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2350,
+      "id": "83:0169",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 323,
+      "id": "83:0908",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 932,
+      "id": "83:0207",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2334,
+      "id": "83:0155",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2340,
+      "id": "83:0161",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2348,
+      "id": "83:0165",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 323,
+      "id": "83:0914",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 932,
+      "id": "83:0213",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2344,
+      "id": "83:0168",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "＊「物品要放进仓库",
+      "after": "＊「物品要放进{{term:internal:倉庫}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 323,
+      "id": "83:0900",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 932,
+      "id": "83:0199",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 323,
+      "id": "83:0899",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 552,
+      "id": "7b:0000",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "关于{{term:internal:トルネコ}}的店",
+      "after": "关于{{term:internal:トルネコの店|0}}",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 566,
+      "id": "7c:0001",
+      "span": 2,
+      "source_term": "トルネコの店",
+      "before": "把正在畅销的商品卖给{{term:internal:トルネコ}}的店，",
+      "after": "把正在畅销的商品卖给{{term:internal:トルネコの店|0}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 568,
+      "id": "7c:0002",
+      "span": 0,
+      "source_term": "トルネコの店",
+      "before": "可以把冒险中赚到的钱存进{{term:internal:トルネコ}}店的金库，",
+      "after": "可以把冒险中赚到的钱存进{{term:internal:トルネコの店|1}}的金库，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 932,
+      "id": "83:0198",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 323,
+      "id": "83:0892",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 903,
+      "id": "83:0191",
+      "span": 1,
+      "source_term": "地下配合所",
+      "before": "地下{{term:internal:配合所}}了。",
+      "after": "{{term:internal:地下配合所}}了。",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 398,
+      "id": "83:0304",
+      "span": 0,
+      "source_term": "倉庫",
+      "before": "{{term:internal:トルネコ}}「把东西存进仓库，",
+      "after": "{{term:internal:トルネコ}}「把东西存进{{term:internal:倉庫}}，",
+      "reason": "同记录原文对应完整名称或设施；保留原有译法、动态数据及文本片段。"
+    }
+  ],
+  "unmatched": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "0c:0008",
+      "source_term": "倉庫",
+      "source": "倉庫の壷",
+      "translation": "{{term:internal:倉庫の壷}}",
+      "reason": "未出现可精确对应的字面用法；可能已在完整词条中、译文省略，或是普通词义。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "15:0001",
+      "source_term": "倉庫",
+      "source": "倉庫のカギ",
+      "translation": "{{term:internal:倉庫のカギ}}",
+      "reason": "未出现可精确对应的字面用法；可能已在完整词条中、译文省略，或是普通词义。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "eb:0012",
+      "source_term": "倉庫",
+      "source": "倉庫のカギ」などの　重要アイテムは使ったり　お店に売ったりすることは　できません。重要アイテムは　持っているだけで効果があります。持っている重要アイテムは　「さくせん」メニューから見ることができます。",
+      "translation": "{{term:internal:倉庫のカギ}}」等重要道具无法使用，也无法卖给商店。重要道具只要持有就有效果。持有的重要道具可以在「{{term:internal:「さくせん」}}」菜单中查看。",
+      "reason": "未出现可精确对应的字面用法；可能已在完整词条中、译文省略，或是普通词义。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0573",
+      "source_term": "倉庫",
+      "source": "ヤンガスは　倉庫のカギカーペーから　受け取った！",
+      "translation": "{{term:internal:カーペー}}交给{{term:atlas:ヤンガス}}{{term:internal:倉庫のカギ}}！",
+      "reason": "未出现可精确对应的字面用法；可能已在完整词条中、译文省略，或是普通词义。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0593",
+      "source_term": "倉庫",
+      "source": "ヤンガスは　倉庫のカギカーペーから　受け取った！",
+      "translation": "{{term:internal:カーペー}}交给{{term:atlas:ヤンガス}}{{term:internal:倉庫のカギ}}！",
+      "reason": "未出现可精确对应的字面用法；可能已在完整词条中、译文省略，或是普通词义。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0594",
+      "source_term": "倉庫",
+      "source": "倉庫のカギ　のような　だいじなものは『さくせん』　『だいじなもの』から説明をみることができるぞ！",
+      "translation": "{{term:internal:倉庫のカギ}}这样的{{term:internal:だいじなもの}}，『{{term:internal:『さくせん』}}』『{{term:internal:だいじなもの}}』中查看说明哦！",
+      "reason": "未出现可精确对应的字面用法；可能已在完整词条中、译文省略，或是普通词义。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0604",
+      "source_term": "倉庫",
+      "source": "ヤンガスは　倉庫のカギを使った！",
+      "translation": "{{term:atlas:ヤンガス}}使用了{{term:internal:倉庫のカギ}}！",
+      "reason": "未出现可精确对应的字面用法；可能已在完整词条中、译文省略，或是普通词义。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0244",
+      "source_term": "だいじなもの",
+      "source": "＊「家族ってのは　だいじなものポ。　　それと　はなれて暮らすっていうのは　　なかなか　できないポよ。",
+      "translation": "＊「家人可是很重要的波。　　要和家人分开生活　　可不容易做到波。",
+      "reason": "未出现可精确对应的字面用法；可能已在完整词条中、译文省略，或是普通词义。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0252",
+      "source_term": "だいじなもの",
+      "source": "＊「家族ってのは　だいじなものポ。　　それと　はなれて暮らすっていうのは　　なかなか　できないポよ。",
+      "translation": "＊「家人可是很重要的波。　　要和家人分开生活　　可不容易做到波。",
+      "reason": "未出现可精确对应的字面用法；可能已在完整词条中、译文省略，或是普通词义。"
+    }
+  ]
+}

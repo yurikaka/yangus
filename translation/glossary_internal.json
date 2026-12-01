@@ -1348,7 +1348,7 @@
     {
       "source": "倉庫のカギ",
       "translations": [
-        "仓库钥匙"
+        "{{term:internal:倉庫}}钥匙"
       ],
       "category": "重要物品",
       "status": "项目暂定",
@@ -4286,7 +4286,7 @@
     {
       "source": "倉庫の壷",
       "translations": [
-        "仓库之壶"
+        "{{term:internal:倉庫}}之壶"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -14387,6 +14387,77 @@
       "status": "游戏现用译名，待来源审查",
       "basis": "菜单 f3:0014",
       "notes": "曲目完整名称独立管理，默认递归引用混乱；不自动视为状态名称。"
+    },
+    {
+      "source": "倉庫",
+      "translations": [
+        "仓库"
+      ],
+      "category": "设施",
+      "status": "游戏现用译名，待来源及语义审查",
+      "basis": "原版名称表及相应场景、菜单",
+      "notes": "仓库界面、心得与剧情指同一保管设施；区分完整道具名称。"
+    },
+    {
+      "source": "トルネコの店",
+      "translations": [
+        "{{term:internal:トルネコ}}的店",
+        "{{term:internal:トルネコ}}店"
+      ],
+      "category": "设施",
+      "status": "游戏现用译名，待来源及语义审查",
+      "basis": "原版名称表及相应场景、菜单",
+      "notes": "完整商店名称；两种现用语序独立保留。"
+    },
+    {
+      "source": "地下配合所",
+      "translations": [
+        "地下{{term:internal:配合所}}"
+      ],
+      "category": "设施",
+      "status": "游戏现用译名，待来源及语义审查",
+      "basis": "原版名称表及相应场景、菜单",
+      "notes": "原文明确指定的地下设施，保留配合所组成词。"
+    },
+    {
+      "source": "モンスター配合所",
+      "translations": [
+        "{{term:internal:モンスター}}{{term:internal:配合所}}"
+      ],
+      "category": "设施",
+      "status": "游戏现用译名，待来源及语义审查",
+      "basis": "原版名称表及相应场景、菜单",
+      "notes": "原版场景标签的完整设施名称。"
+    },
+    {
+      "source": "兵士宿舎",
+      "translations": [
+        "士兵宿舍"
+      ],
+      "category": "地点",
+      "status": "游戏现用译名，待来源及语义审查",
+      "basis": "原版名称表及相应场景、菜单",
+      "notes": "场景标签及对白相同日文名称。"
+    },
+    {
+      "source": "乙女心クイズ",
+      "translations": [
+        "少女心问答"
+      ],
+      "category": "活动名称",
+      "status": "游戏现用译名，待来源及语义审查",
+      "basis": "原版名称表及相应场景、菜单",
+      "notes": "原版场景标签中明确的活动名称。"
+    },
+    {
+      "source": "だいじなもの",
+      "translations": [
+        "重要物品"
+      ],
+      "category": "菜单",
+      "status": "游戏现用译名，待来源及语义审查",
+      "basis": "原版名称表及相应场景、菜单",
+      "notes": "菜单和心得中的物品分类；不把家人等一般的“重要之物”强行绑定。"
     }
   ],
   "reference_policy": {
