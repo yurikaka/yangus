@@ -1,0 +1,278 @@
+{
+  "method": "逐条判断原文是否为专名；系列资料证明同名道具出现，不自动将普通词升级为专名。",
+  "entries": [
+    {
+      "snapshot": {
+        "source": "毒消し草",
+        "former_category": "道具",
+        "former_translations": [
+          "解毒草"
+        ],
+        "removal_report": "reports/名称表中普通药草及容器退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified-alt-spelling",
+            "url": "https://dragon-quest.org/wiki/Antidotal_herb"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "按解毒效果描述的药草通称。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "特やくそう",
+        "former_category": "道具",
+        "former_translations": [
+          "特级{{term:internal:やくそう}}"
+        ],
+        "removal_report": "reports/名称表中普通药草及容器退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified",
+            "url": "https://dragon-quest.org/wiki/Special_medicine"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "药草的普通等级描述。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "やくそう",
+        "former_category": "道具",
+        "former_translations": [
+          "药草"
+        ],
+        "removal_report": "reports/名称表中普通药草及容器退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified",
+            "url": "https://dragon-quest.org/wiki/Medicinal_herb"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "药草通称。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "上やくそう",
+        "former_category": "道具",
+        "former_translations": [
+          "上等{{term:internal:やくそう}}"
+        ],
+        "removal_report": "reports/名称表中普通药草及容器退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified",
+            "url": "https://dragon-quest.org/wiki/Strong_medicine"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "药草的普通等级描述。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "兵士の剣",
+        "former_category": "道具",
+        "former_translations": [
+          "士兵的剑"
+        ],
+        "removal_report": "reports/名称表中普通装备及器具退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified",
+            "url": "https://dragon-quest.org/wiki/Soldier%27s_sword"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "按使用者描述的普通剑。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "おおかなづち",
+        "former_category": "道具",
+        "former_translations": [
+          "大铁锤"
+        ],
+        "removal_report": "reports/名称表中普通装备及器具退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified",
+            "url": "https://dragon-quest.org/wiki/Sledgehammer"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "普通大型锤子。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "こうらの盾",
+        "former_category": "道具",
+        "former_translations": [
+          "甲壳盾"
+        ],
+        "removal_report": "reports/名称表中普通装备及器具退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified",
+            "url": "https://dragon-quest.org/wiki/Shell_shield"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "按材质描述的普通盾牌。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "ウォーハンマー",
+        "former_category": "道具",
+        "former_translations": [
+          "战锤"
+        ],
+        "removal_report": "reports/名称表中普通装备及器具退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified",
+            "url": "https://dragon-quest.org/wiki/War_hammer"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "战锤的普通器具名称。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "賢者の杖",
+        "former_category": "道具",
+        "former_translations": [
+          "贤者法杖"
+        ],
+        "removal_report": "reports/名称表中普通道具效果退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified-alt-spelling",
+            "url": "https://dragon-quest.org/wiki/Sage%27s_staff"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "按持有者身份描述的普通法杖，不含已收录的具体人物或咒文名称。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "こんぼう",
+        "former_category": "道具",
+        "former_translations": [
+          "棍棒"
+        ],
+        "removal_report": "reports/名称表中普通食品及器具退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified",
+            "url": "https://dragon-quest.org/wiki/Oaken_club"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "普通棍棒。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "どうのつるぎ",
+        "former_category": "道具",
+        "former_translations": [
+          "铜剑"
+        ],
+        "removal_report": "reports/名称表中普通食品及器具退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "verified",
+            "url": "https://dragon-quest.org/wiki/Copper_sword"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "按材质描述的普通剑。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "ほねつきにく",
+        "former_category": "食物",
+        "former_translations": [
+          "带骨肉"
+        ],
+        "removal_report": "reports/名称表中普通食品及器具退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "no-zh-anywhere",
+            "url": "https://dragonquest.fandom.com/wiki/Meaty_treat"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "带骨肉的普通食物描述。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    },
+    {
+      "snapshot": {
+        "source": "しもふりにく",
+        "former_category": "食物",
+        "former_translations": [
+          "霜降肉"
+        ],
+        "removal_report": "reports/名称表中普通食品及器具退出术语管理.json",
+        "references": [
+          {
+            "category": "item",
+            "status": "no-zh-anywhere",
+            "url": "https://dragonquest.fandom.com/wiki/Beastie_bites"
+          }
+        ],
+        "exact_atlas_match": false,
+        "currently_restored": false
+      },
+      "decision": "维持移出",
+      "reason": "霜降肉的普通食物描述。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。"
+    }
+  ]
+}

@@ -21,6 +21,16 @@ class RemovedScopeEvidenceTests(unittest.TestCase):
         self.assertTrue(entries[0]['currently_restored'])
         self.assertTrue(entries[1]['exact_atlas_match'])
         self.assertTrue(all(e['review_status'] == '待人工复核' for e in entries))
+        snapshot = {k: v for k, v in entries[1].items() if k not in ('review_status', 'reason', 'decision_stale')}
+        decision = {'snapshot': snapshot, 'decision': '维持移出', 'reason': '普通词'}
+        reviewed, _ = audit.audit(reports, references, registry, [decision])
+        self.assertEqual(reviewed[1]['review_status'], '人工确认维持移出')
+        registry['internal']['乙'] = ['二']
+        stale, _ = audit.audit(reports, references, registry, [decision])
+        self.assertTrue(stale[1]['decision_stale'])
+        self.assertEqual(stale[1]['review_status'], '待人工复核')
+        with self.assertRaises(ValueError):
+            audit.audit(reports, references, registry, [decision, decision])
         with self.assertRaises(ValueError):
             audit.audit(reports + reports, references, registry)
 

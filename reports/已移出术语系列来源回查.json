@@ -3,6 +3,7 @@
   "limitations": "仅覆盖文件名匹配且含removed_entries的报告；不能由系列资料自动证明普通词是专名，未命中不代表不属于系列专名。",
   "input_sha256": {
     "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
+    "reports/已移出同名系列资料逐项判断.json": "61e798bf40444f6222dda4bb81367316b4468af90b521ac4cf8246fa0439b0ad",
     "translation/glossary_internal.json": "e00d7b5711d30aa4517066b07baee3907b9082933d969e2fc1be39a06f7e4f0a",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
     "reports/名称表中普通剧情物品与类别退出术语管理.json": "c981cfa5b30d48890a98937d25ee8c1f31d9c7418fd088ea5d68aa8213ff9d14",
@@ -39,7 +40,10 @@
   "counts": {
     "reports": 30,
     "removed_records_scanned": 905,
-    "source_candidates": 13
+    "source_candidates": 13,
+    "decisions": {
+      "人工确认维持移出": 13
+    }
   },
   "entries": [
     {
@@ -58,7 +62,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "按解毒效果描述的药草通称。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "特やくそう",
@@ -76,7 +82,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "药草的普通等级描述。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "やくそう",
@@ -94,7 +102,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "药草通称。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "上やくそう",
@@ -112,7 +122,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "药草的普通等级描述。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "兵士の剣",
@@ -130,7 +142,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "按使用者描述的普通剑。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "おおかなづち",
@@ -148,7 +162,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "普通大型锤子。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "こうらの盾",
@@ -166,7 +182,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "按材质描述的普通盾牌。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "ウォーハンマー",
@@ -184,7 +202,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "战锤的普通器具名称。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "賢者の杖",
@@ -202,7 +222,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "按持有者身份描述的普通法杖，不含已收录的具体人物或咒文名称。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "こんぼう",
@@ -220,7 +242,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "普通棍棒。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "どうのつるぎ",
@@ -238,7 +262,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "按材质描述的普通剑。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "ほねつきにく",
@@ -256,7 +282,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "带骨肉的普通食物描述。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     },
     {
       "source": "しもふりにく",
@@ -274,7 +302,9 @@
       ],
       "exact_atlas_match": false,
       "currently_restored": false,
-      "review_status": "待人工复核"
+      "review_status": "人工确认维持移出",
+      "reason": "霜降肉的普通食物描述。 虽有DQ系列资料同名，名称本身并非本作或DQ专有名称。",
+      "decision_stale": false
     }
   ]
 }
