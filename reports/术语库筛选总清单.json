@@ -3,7 +3,7 @@
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
     "translation/part21_full_draft.json": "35699279da8cdf922b42519d2e29059df74b07b699eb035161f3bb16d1f79e5a",
-    "reports/术语库范围人工逐项判断.json": "b8b1db2312156524cdedd0a94b53192b9c01b8c384245ec45decd178ce6087c5",
+    "reports/术语库范围人工逐项判断.json": "5d6da9edb6c33cf287716cf5c5b4bbc5b5b94621189f1e5d9ebb00ae10f49d90",
     "translation/battle_messages_draft.json": "095e337838e14669cb319e5d5230c494591bdebbf59e04654fd7a38ae9b7eab3",
     "translation/opening_events_draft.json": "a33b86e50037d768ad4859a56fe8ddfc8e112392cc822434d2e8c0ccfc130c43",
     "translation/shared_scenes/slot-4742.json": "3cec97873b39db0f2980a67ee588a7f46bbbe958c99d34ec6c1bf5270b37011e",
@@ -16,14 +16,15 @@
     "translation/shared_scenes/slot-4745.json": "e7ff92b9da6fc93b38f419c3da67b11c5f0f443b66ec54aa5b5649c99332c8af",
     "translation/shared_scenes/slot-4752.json": "acab233178c2e2ffb66ec312e39f5ea220361e718e6bb60ef1bc1e56ac045832",
     "translation/shared_scenes/slot-4753.json": "f655c39e455c2d309513ea1ad186b7bdc040be35bf82876ebe853e2278048550",
+    "translation/shared_scenes/slot-4780.json": "9842ae3dc439d835f45e4a74e8b289cb1fabab4a10145a6021e825c0ed70cdb7",
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
     "translation/glossary_internal.json": "8405bdbcde13096141c195406ae03dacaadb1c388ff53dc8b6a2527a9ea8032a"
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 78,
+    "人工核对保留": 116,
     "名册依据": 1125,
-    "待人工核对": 90
+    "待人工核对": 52
   },
   "entries": [
     {
@@ -12509,8 +12510,16 @@
       "translations": [
         "不可思议的壶"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0007",
+        "entries": [
+          1715
+        ],
+        "source": "不思議の壷",
+        "tagged": "{{term:internal:不思議の壷}}"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12533,8 +12542,18 @@
       "translations": [
         "魔法原木"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "82:0073",
+        "entries": [
+          1747,
+          1748,
+          1749
+        ],
+        "source": "カーペー「この　まどわしの森で　魔法の原木を　　てにいれて　これに乗ろうとしたとこまでは　　おぼえているのポが……。",
+        "tagged": "{{term:internal:カーペー}}「俺在这座{{term:internal:まどわしの森}}里拿到了{{term:internal:魔法の原木}}，正要站到石头上，到这儿为止俺还记得波……"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12558,8 +12577,18 @@
         "魔法之水",
         "魔法水"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "79:0032",
+        "entries": [
+          1661,
+          1662,
+          1663
+        ],
+        "source": "すてきな水差しに　魔法の水を入れることでできた魔法の水差し。ポタの大樹を成長させることができる。",
+        "tagged": "在{{term:internal:すてきな水差し}}中注入{{term:internal:魔法の水|0}}而成的魔法水壶。可以让{{term:internal:ポタの大樹}}成长。"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12569,8 +12598,19 @@
       "translations": [
         "魔法矿石"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "79:0031",
+        "entries": [
+          1657,
+          1658,
+          1659,
+          1660
+        ],
+        "source": "大樹の水差しを作る過程でできた　水差し。不思議のハンマーで　魔法の鉱石をたたきのばしてつくる。だれもが見とれて立ち止まってしまうほどにすてきな水差し。",
+        "tagged": "制作{{term:internal:大樹の水差し}}过程中产生的水壶。用{{term:internal:不思議のハンマー}}把{{term:internal:魔法の鉱石}}敲打延展而成。漂亮得让任何人都看得出神而停下脚步。"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -13438,8 +13478,18 @@
       "translations": [
         "安眠之壶"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
+        "id": "83:0165",
+        "entries": [
+          323,
+          324,
+          325
+        ],
+        "source": "いろいろな色をした壷が　いくつも　おいてある。どうやら　モリーが　これらを　安眠の壷に改造したらしい……。",
+        "tagged": "这里放着好几个颜色各异的壶。看来{{term:atlas:モリー}}把这些壶改造成了{{term:internal:安眠の壷}}……"
+      },
       "documented_basis": "主文本4744审查及 translation/glossary_official.tsv 对照"
     },
     {
@@ -13464,8 +13514,16 @@
       "translations": [
         "高级{{term:internal:モリーの壷}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
+        "id": "83:0222",
+        "entries": [
+          394
+        ],
+        "source": "上モリーの壷を　みつけた！",
+        "tagged": "{{term:internal:上モリーの壷}}！"
+      },
       "documented_basis": "主文本4744审查及 translation/glossary_official.tsv 对照"
     },
     {
@@ -13651,8 +13709,16 @@
       "translations": [
         "不可思议的{{term:internal:パン}}果实"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "15:0000",
+        "entries": [
+          747
+        ],
+        "source": "不思議のパンの実",
+        "tagged": "{{term:internal:不思議のパンの実}}"
+      },
       "documented_basis": "共享文本 83:0362、0366、0367；全部术语及来源状态.tsv"
     },
     {
@@ -13711,8 +13777,16 @@
       "translations": [
         "{{term:internal:倉庫}}钥匙"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "15:0001",
+        "entries": [
+          748
+        ],
+        "source": "倉庫のカギ",
+        "tagged": "{{term:internal:倉庫のカギ}}"
+      },
       "documented_basis": "共享文本 83:0572、0573；全部术语及来源状态.tsv"
     },
     {
@@ -14103,8 +14177,16 @@
       "translations": [
         "旅之石板"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f2:0114",
+        "entries": [
+          112
+        ],
+        "source": "たびのせきばん",
+        "tagged": "{{term:internal:たびのせきばん}}"
+      },
       "documented_basis": "4788 菜单标签与 4787 游戏帮助对照"
     },
     {
@@ -14114,8 +14196,18 @@
       "translations": [
         "圣宝"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "79:0018",
+        "entries": [
+          1625,
+          1626,
+          1627
+        ],
+        "source": "カンダタの３つの聖なる宝から生まれた魔法のカギ。「盗賊王の大宮殿」や　そのほかの閉ざされたダンジョンへのトビラを開くことができる。",
+        "tagged": "由{{term:atlas:カンダタ}}的３件{{term:internal:聖なる宝}}诞生的魔法钥匙。可以打开「{{term:internal:盗賊王の大宮殿}}」以及其他被封闭的迷宫之门。"
+      },
       "documented_basis": "4788 菜单与 4787 重要道具说明及剧情对白对照"
     },
     {
@@ -14860,8 +14952,16 @@
       "translations": [
         "焦香{{term:internal:パン}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "08:0007",
+        "entries": [
+          194
+        ],
+        "source": "こげパン",
+        "tagged": "{{term:internal:こげパン}}"
+      },
       "documented_basis": "日文こげ及6c:0007的美味烤制说明；韩文道具名 탄 빵（烤焦的面包），说明同样说烤得美味。"
     },
     {
@@ -14871,8 +14971,16 @@
       "translations": [
         "{{term:internal:アストロン}}种子"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "09:0000",
+        "entries": [
+          232
+        ],
+        "source": "アストロンのたね",
+        "tagged": "{{term:internal:アストロンのたね}}"
+      },
       "documented_basis": "与项目采用的アストロン咒文名阿斯托罗恩一致。"
     },
     {
@@ -14938,8 +15046,20 @@
       "translations": [
         "淡雪之滴"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4742.json",
+        "id": "83:1655",
+        "entries": [
+          4833,
+          4834,
+          4835,
+          4836,
+          4837
+        ],
+        "source": "シュロ「淡雪のしずくを　さがすですポ？　　ふむ……それならば　魔法屋のマギーが　　くわしいことでしょうポ。",
+        "tagged": "{{term:internal:シュロ}}「你要找{{term:internal:淡雪のしずく}}吗波？　　唔……那{{term:internal:魔法屋|0}}的{{term:internal:マギー}}　　应该很了解波。"
+      },
       "documented_basis": "4753:83:0477–0478 与共享主线 4742 的对应提示；现有本地外部术语表未收录完整日文词条"
     },
     {
@@ -14949,8 +15069,16 @@
       "translations": [
         "盗贼王的证明"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "15:0022",
+        "entries": [
+          769
+        ],
+        "source": "盗賊王のあかし",
+        "tagged": "{{term:internal:盗賊王のあかし}}"
+      },
       "documented_basis": "现行结构化游戏文本及道具名册；详见本批图标审查记录。"
     },
     {
@@ -15640,8 +15768,17 @@
       "translations": [
         "{{term:internal:毒消し草}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4768.json",
+        "id": "83:0811",
+        "entries": [
+          2083,
+          2084
+        ],
+        "source": "やくそうどくけしそう",
+        "tagged": "{{term:internal:やくそう}}{{term:internal:どくけしそう}}"
+      },
       "documented_basis": "游戏结构化日文中与毒消し草同指解毒草的假名写法"
     },
     {
@@ -21107,8 +21244,21 @@
       "translations": [
         "熏肉"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f0:0012",
+        "entries": [
+          256,
+          257,
+          258,
+          259,
+          260,
+          261
+        ],
+        "source": "ぼくしゃあんみんじょおにく　くんせいにく　ほねつきにく　しもふりにく",
+        "tagged": "{{term:internal:ぼくしゃ}}{{term:internal:あんみんじょ}}肉{{term:internal:くんせいにく}}{{term:internal:ほねつきにく}}{{term:internal:しもふりにく}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21118,8 +21268,21 @@
       "translations": [
         "带骨肉"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f0:0012",
+        "entries": [
+          256,
+          257,
+          258,
+          259,
+          260,
+          261
+        ],
+        "source": "ぼくしゃあんみんじょおにく　くんせいにく　ほねつきにく　しもふりにく",
+        "tagged": "{{term:internal:ぼくしゃ}}{{term:internal:あんみんじょ}}肉{{term:internal:くんせいにく}}{{term:internal:ほねつきにく}}{{term:internal:しもふりにく}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21129,8 +21292,21 @@
       "translations": [
         "霜降肉"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f0:0012",
+        "entries": [
+          256,
+          257,
+          258,
+          259,
+          260,
+          261
+        ],
+        "source": "ぼくしゃあんみんじょおにく　くんせいにく　ほねつきにく　しもふりにく",
+        "tagged": "{{term:internal:ぼくしゃ}}{{term:internal:あんみんじょ}}肉{{term:internal:くんせいにく}}{{term:internal:ほねつきにく}}{{term:internal:しもふりにく}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21140,8 +21316,16 @@
       "translations": [
         "{{term:atlas:スライム}}之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "15:0002",
+        "entries": [
+          749
+        ],
+        "source": "スライムのこころ",
+        "tagged": "{{term:internal:スライムのこころ}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21151,8 +21335,16 @@
       "translations": [
         "物质之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "15:0010",
+        "entries": [
+          757
+        ],
+        "source": "物質のこころ",
+        "tagged": "{{term:internal:物質のこころ}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21162,8 +21354,16 @@
       "translations": [
         "恶魔之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "15:0011",
+        "entries": [
+          758
+        ],
+        "source": "悪魔のこころ",
+        "tagged": "{{term:internal:悪魔のこころ}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21173,8 +21373,16 @@
       "translations": [
         "{{term:atlas:カンダタ}}的面具"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "15:0019",
+        "entries": [
+          766
+        ],
+        "source": "カンダタのマスク",
+        "tagged": "{{term:internal:カンダタのマスク}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21184,8 +21392,16 @@
       "translations": [
         "{{term:atlas:カンダタ}}的披风"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "15:0020",
+        "entries": [
+          767
+        ],
+        "source": "カンダタのマント",
+        "tagged": "{{term:internal:カンダタのマント}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21195,8 +21411,16 @@
       "translations": [
         "{{term:atlas:カンダタ}}的内裤"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "15:0021",
+        "entries": [
+          768
+        ],
+        "source": "カンダタのパンツ",
+        "tagged": "{{term:internal:カンダタのパンツ}}"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21206,8 +21430,19 @@
       "translations": [
         "猫之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
+        "id": "83:0242",
+        "entries": [
+          536,
+          537,
+          538,
+          539
+        ],
+        "source": "なんと！畑の中に　ネコのこころうまっていた！",
+        "tagged": "竟然！在田地里埋着{{term:internal:ネコのこころ}}！"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21217,8 +21452,19 @@
       "translations": [
         "红日记钥匙"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
+        "id": "83:0234",
+        "entries": [
+          526,
+          527,
+          528,
+          529
+        ],
+        "source": "なんと！よろいの　すきまに赤い日記のカギが　はさまっていた！",
+        "tagged": "竟然！铠甲的缝隙里卡着一把{{term:internal:赤い日記のカギ}}！"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21228,8 +21474,19 @@
       "translations": [
         "蓝日记钥匙"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
+        "id": "83:0198",
+        "entries": [
+          494,
+          495,
+          496,
+          497
+        ],
+        "source": "なんと！戸だなの　おくに　青い日記のカギがあった！",
+        "tagged": "竟然！橱柜深处有一把{{term:internal:青い日記のカギ}}！"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -21239,8 +21496,19 @@
       "translations": [
         "黄日记钥匙"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
+        "id": "83:0226",
+        "entries": [
+          516,
+          517,
+          518,
+          519
+        ],
+        "source": "なんと！植木ばちの　スミっこに黄色い日記のカギが　おちていた！",
+        "tagged": "竟然！花盆角落里有一把{{term:internal:黄色い日記のカギ}}！"
+      },
       "documented_basis": "translation/part21_full_draft.json 游戏名称表"
     },
     {
@@ -22356,8 +22624,18 @@
       "translations": [
         "波塔菜"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4768.json",
+        "id": "83:0693",
+        "entries": [
+          1805,
+          1806,
+          1807
+        ],
+        "source": "ゲルダ「このあたりで採れるポッタ菜を　　バターで　いためたものなの。　　とっても　おいしかったんだ。",
+        "tagged": "{{term:atlas:ゲルダ}}「是把这附近采的{{term:internal:ポッタ菜}}　　用黄油炒的菜。　　非常好吃哦。"
+      },
       "documented_basis": "场景对话及选项对同一食材和菜名的说明"
     },
     {
@@ -22367,8 +22645,18 @@
       "translations": [
         "波塔贝"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4768.json",
+        "id": "83:0694",
+        "entries": [
+          1808,
+          1809,
+          1810
+        ],
+        "source": "ゲルダ「ポタル貝っていう　巻き貝を　　そのまま　焼いたものよ。　　ヤミツキになる味ね！",
+        "tagged": "{{term:atlas:ゲルダ}}「是把叫{{term:internal:ポタル貝}}的海螺　　直接烤出来的哦。　　是会上瘾的味道呢！"
+      },
       "documented_basis": "场景对话及选项对同一食材和菜名的说明"
     },
     {
@@ -22378,8 +22666,17 @@
       "translations": [
         "黄油炒{{term:internal:ポッタ菜}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4768.json",
+        "id": "83:0691",
+        "entries": [
+          1801,
+          1802
+        ],
+        "source": "ポッタ菜のソテーポタル貝の壷焼き",
+        "tagged": "{{term:internal:ポッタ菜のソテー}}{{term:internal:ポタル貝の壷焼き}}"
+      },
       "documented_basis": "场景对话及选项对同一食材和菜名的说明"
     },
     {
@@ -22389,8 +22686,17 @@
       "translations": [
         "壶烤{{term:internal:ポタル貝}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4768.json",
+        "id": "83:0691",
+        "entries": [
+          1801,
+          1802
+        ],
+        "source": "ポッタ菜のソテーポタル貝の壷焼き",
+        "tagged": "{{term:internal:ポッタ菜のソテー}}{{term:internal:ポタル貝の壷焼き}}"
+      },
       "documented_basis": "场景对话及选项对同一食材和菜名的说明"
     },
     {
@@ -28750,8 +29056,16 @@
       "translations": [
         "不可思议的面具"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0049",
+        "entries": [
+          1755
+        ],
+        "source": "不思議なマスク",
+        "tagged": "{{term:internal:不思議なマスク}}"
+      },
       "documented_basis": "原版154槽21段角色名称表及回忆选项"
     },
     {
@@ -28761,8 +29075,16 @@
       "translations": [
         "不可思议的披风"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0050",
+        "entries": [
+          1756
+        ],
+        "source": "不思議なマント",
+        "tagged": "{{term:internal:不思議なマント}}"
+      },
       "documented_basis": "原版154槽21段角色名称表及回忆选项"
     },
     {
@@ -28773,8 +29095,16 @@
         "不可思议的内裤",
         "不可思议的裤子"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0051",
+        "entries": [
+          1757
+        ],
+        "source": "不思議なパンツ",
+        "tagged": "{{term:internal:不思議なパンツ|0}}"
+      },
       "documented_basis": "原版154槽21段角色名称表及回忆选项"
     },
     {
@@ -28784,8 +29114,16 @@
       "translations": [
         "不可思议的钥匙"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0052",
+        "entries": [
+          1758
+        ],
+        "source": "不思議な鍵",
+        "tagged": "{{term:internal:不思議な鍵}}"
+      },
       "documented_basis": "原版154槽21段角色名称表及回忆选项"
     },
     {
@@ -29343,8 +29681,19 @@
       "translations": [
         "不可思议的水壶"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4780.json",
+        "id": "83:0246",
+        "entries": [
+          2581,
+          2582,
+          2583,
+          2584
+        ],
+        "source": "不思議なマント不思議なパンツ不思議の水差しピアス",
+        "tagged": "{{term:internal:不思議なマント}}{{term:internal:不思議なパンツ|1}}{{term:internal:不思議の水差し}}耳环"
+      },
       "documented_basis": "原版槽4780的83:0246名称列表"
     },
     {
@@ -29354,8 +29703,17 @@
       "translations": [
         "上锁日记"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "79:0024",
+        "entries": [
+          1639,
+          1640
+        ],
+        "source": "ポッタルランドで　はやっている「カギ日記」を読めちゃう　ひみつのカギ。",
+        "tagged": "可以阅读在{{term:internal:ポッタルランド}}流行的「{{term:internal:カギ日記}}」的秘密钥匙。"
+      },
       "documented_basis": "translation/part21_full_draft.json 79:0024–0026 的钥匙说明"
     },
     {
