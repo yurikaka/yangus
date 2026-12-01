@@ -1,0 +1,4177 @@
+{
+  "method": "逐项按文件、编号、位置、源词、原文、译文和标记匹配审查记录，变化即视为未判断。",
+  "limitations": "仅覆盖二字词条的异写候选；不覆盖单字、未入库名称及现译相同但未绑定的情况。",
+  "input_sha256": {
+    "reports/两字原文名称异写候选.json": "44327a2f10ad5569bb901e00849329765c8366e433bd7e1cd7fa52a2c256ee76",
+    "reports/两字候选子串与骑乘判断.json": "3cf3165c46b6afdf9766935998ab74c444ed009b56f6c7247ce21346f1569411"
+  },
+  "counts": {
+    "不绑定": 314,
+    "待术语整理": 2,
+    "待机制证据": 20,
+    "待语境证据": 1
+  },
+  "entries": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0144",
+      "entries": [
+        283,
+        284
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f2:0120",
+      "entries": [
+        204
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f2:0135",
+      "entries": [
+        209
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f2:0136",
+      "entries": [
+        210
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "09:0004",
+      "entries": [
+        77
+      ],
+      "domain": "internal",
+      "source_term": "踊り",
+      "decision": "不绑定",
+      "reason": "踊り草是独立道具名称；不能把名称内部片段绑定为舞蹈技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0000",
+      "entries": [
+        265
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0000",
+      "entries": [
+        266,
+        267,
+        268
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0001",
+      "entries": [
+        269
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0002",
+      "entries": [
+        273
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0003",
+      "entries": [
+        277
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0004",
+      "entries": [
+        281
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0080",
+      "entries": [
+        396
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "02:0015",
+      "entries": [
+        499
+      ],
+      "domain": "internal",
+      "source_term": "ワナ",
+      "decision": "不绑定",
+      "reason": "匹配出现在已绑定的避陷阱戒指或避陷阱护符完整名称中，不能单独替换其子串。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "03:0016",
+      "entries": [
+        526
+      ],
+      "domain": "internal",
+      "source_term": "ワナ",
+      "decision": "不绑定",
+      "reason": "匹配出现在已绑定的避陷阱戒指或避陷阱护符完整名称中，不能单独替换其子串。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0005",
+      "entries": [
+        574
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0006",
+      "entries": [
+        575
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0007",
+      "entries": [
+        576
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0008",
+      "entries": [
+        577
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0009",
+      "entries": [
+        578
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0010",
+      "entries": [
+        579
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0011",
+      "entries": [
+        580
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0012",
+      "entries": [
+        581
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0013",
+      "entries": [
+        582
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0014",
+      "entries": [
+        583
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "15:0021",
+      "entries": [
+        768
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0005",
+      "entries": [
+        1175,
+        1176
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0006",
+      "entries": [
+        1177,
+        1178
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0007",
+      "entries": [
+        1179,
+        1180
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0008",
+      "entries": [
+        1181,
+        1182
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0009",
+      "entries": [
+        1183,
+        1184
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0010",
+      "entries": [
+        1185,
+        1186
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0011",
+      "entries": [
+        1187,
+        1188
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0012",
+      "entries": [
+        1189,
+        1190
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0013",
+      "entries": [
+        1191,
+        1192
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0014",
+      "entries": [
+        1193,
+        1194
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0051",
+      "entries": [
+        1757
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0110",
+      "entries": [
+        1805
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0257",
+      "entries": [
+        1944
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0051",
+      "entries": [
+        2459
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0110",
+      "entries": [
+        2519
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0248",
+      "entries": [
+        2654
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0257",
+      "entries": [
+        2663
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0264",
+      "entries": [
+        2670
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0051",
+      "entries": [
+        2767
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0248",
+      "entries": [
+        2962
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0266",
+      "entries": [
+        2980
+      ],
+      "domain": "internal",
+      "source_term": "タホ",
+      "decision": "不绑定",
+      "reason": "タホラン是按编号管理的怪物预设昵称，与人物タホ不能仅凭子串合并。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0003",
+      "entries": [
+        3129
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0004",
+      "entries": [
+        3130
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0040",
+      "entries": [
+        3166
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0043",
+      "entries": [
+        3169
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "3c:0016",
+      "entries": [
+        3297
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "3c:0045",
+      "entries": [
+        3326
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "eb:0025",
+      "entries": [
+        3763,
+        3764,
+        3765,
+        3766,
+        3767,
+        3768,
+        3769,
+        3770,
+        3771
+      ],
+      "domain": "internal",
+      "source_term": "合体",
+      "decision": "待术语整理",
+      "reason": "中文对应内容已用完整的融合方式词条或描述性动词表达，未保留合体一词；应检查完整词条之间关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "eb:0027",
+      "entries": [
+        3781,
+        3782,
+        3783,
+        3784,
+        3785,
+        3786,
+        3787,
+        3788
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ee:0012",
+      "entries": [
+        3962
+      ],
+      "domain": "internal",
+      "source_term": "マヒ",
+      "decision": "不绑定",
+      "reason": "マヒャド及マヒャドぎり是独立冰系咒文或技能，不是麻痹状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ee:0041",
+      "entries": [
+        3991
+      ],
+      "domain": "internal",
+      "source_term": "マヒ",
+      "decision": "不绑定",
+      "reason": "マヒャド及マヒャドぎり是独立冰系咒文或技能，不是麻痹状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0016",
+      "entries": [
+        4148,
+        4149,
+        4150
+      ],
+      "domain": "internal",
+      "source_term": "睡眠",
+      "decision": "不绑定",
+      "reason": "完整睡眠状态已引用独立状态词条；该句需要的是动作变体，并非完整标签的字面形式。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0086",
+      "entries": [
+        4360,
+        4361
+      ],
+      "domain": "internal",
+      "source_term": "踊り",
+      "decision": "不绑定",
+      "reason": "完整舞蹈状态已引用状态词条，不应仅凭子串再绑定其他舞蹈词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0072",
+      "entries": [
+        1745,
+        1746
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "不绑定",
+      "reason": "此处是站到石头上，不是骑乘怪物的合体方式。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0075",
+      "entries": [
+        1753,
+        1754
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "不绑定",
+      "reason": "此处是站到石头上，不是骑乘怪物的合体方式。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0342",
+      "entries": [
+        2367,
+        2368,
+        2369
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0343",
+      "entries": [
+        2370,
+        2371
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0058",
+      "entries": [
+        4195,
+        4196,
+        4197
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0153",
+      "entries": [
+        4467,
+        4468,
+        4469
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0266",
+      "entries": [
+        4792,
+        4793,
+        4794
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "decision": "不绑定",
+      "reason": "中文把敌方魔物简化为“敌人”，没有保留魔物一词。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0556",
+      "entries": [
+        5503,
+        5504,
+        5505
+      ],
+      "domain": "internal",
+      "source_term": "好物",
+      "decision": "不绑定",
+      "reason": "此处为完整术语大好物，已有对应标记；不能把子串当独立的好物。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0562",
+      "entries": [
+        5520,
+        5521,
+        5522
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0593",
+      "entries": [
+        5610,
+        5611,
+        5612
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1033",
+      "entries": [
+        6867,
+        6868,
+        6869,
+        6870
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1890",
+      "entries": [
+        9168,
+        9169,
+        9170
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1902",
+      "entries": [
+        9204,
+        9205,
+        9206
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2018",
+      "entries": [
+        9539,
+        9540,
+        9541
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2025",
+      "entries": [
+        9559,
+        9560,
+        9561
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2026",
+      "entries": [
+        9562,
+        9563,
+        9564
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2194",
+      "entries": [
+        10002,
+        10003,
+        10004
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2356",
+      "entries": [
+        10458,
+        10459,
+        10460
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2407",
+      "entries": [
+        10605,
+        10606,
+        10607
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2454",
+      "entries": [
+        10693,
+        10694,
+        10695
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2462",
+      "entries": [
+        10716,
+        10717,
+        10718
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2598",
+      "entries": [
+        10948,
+        10949,
+        10950
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2606",
+      "entries": [
+        10970,
+        10971,
+        10972
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2902",
+      "entries": [
+        11747,
+        11748,
+        11749
+      ],
+      "domain": "internal",
+      "source_term": "好物",
+      "decision": "待语境证据",
+      "reason": "原文好物译为“爱吃”，可能是送礼系统中的喜好；需确认是否应绑定或属于普通爱好。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3130",
+      "entries": [
+        12381,
+        12382,
+        12383
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "decision": "不绑定",
+      "reason": "中文已用怪物名或代词承接，省略了“魔物”类别词。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3144",
+      "entries": [
+        12418,
+        12419,
+        12420
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3202",
+      "entries": [
+        12536,
+        12537,
+        12538
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3214",
+      "entries": [
+        12566,
+        12567,
+        12568
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3338",
+      "entries": [
+        12919,
+        12920,
+        12921
+      ],
+      "domain": "internal",
+      "source_term": "好物",
+      "decision": "不绑定",
+      "reason": "中文用“馋”等动词改写，没有保留好物这一名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3362",
+      "entries": [
+        12995,
+        12996,
+        12997,
+        12998
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3398",
+      "entries": [
+        13101,
+        13102,
+        13103
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3406",
+      "entries": [
+        13125,
+        13126,
+        13127
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3414",
+      "entries": [
+        13147,
+        13148,
+        13149
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3422",
+      "entries": [
+        13166,
+        13167,
+        13168
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3474",
+      "entries": [
+        13316,
+        13317,
+        13318
+      ],
+      "domain": "internal",
+      "source_term": "ワナ",
+      "decision": "不绑定",
+      "reason": "译文仅保留捕兽夹完整名称，原文陷阱一词被吸收进名称，没有独立译文可绑定。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3490",
+      "entries": [
+        13361,
+        13362,
+        13363
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3498",
+      "entries": [
+        13382,
+        13383,
+        13384
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3582",
+      "entries": [
+        13569,
+        13570,
+        13571
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "decision": "不绑定",
+      "reason": "中文已用怪物名或代词承接，省略了“魔物”类别词。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3629",
+      "entries": [
+        13707,
+        13708,
+        13709
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3716",
+      "entries": [
+        13899,
+        13900,
+        13901
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "decision": "不绑定",
+      "reason": "原文魔物在中文根据上下文译为“同类”，没有保留魔物名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:4026",
+      "entries": [
+        14373,
+        14374,
+        14375,
+        14376
+      ],
+      "domain": "internal",
+      "source_term": "踊り",
+      "decision": "不绑定",
+      "reason": "踊り草是独立道具名称；不能把名称内部片段绑定为舞蹈技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1795",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0994",
+      "entries": [
+        3056,
+        3057
+      ],
+      "domain": "internal",
+      "source_term": "踊り",
+      "decision": "不绑定",
+      "reason": "此处是舞蹈攻击的类别描述，并非特定舞蹈能力名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0994",
+      "entries": [
+        3056,
+        3057
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "decision": "不绑定",
+      "reason": "中文把敌方魔物简化为“敌人”，没有保留魔物一词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1022",
+      "entries": [
+        3131,
+        3132,
+        3133,
+        3134
+      ],
+      "domain": "internal",
+      "source_term": "水路",
+      "decision": "待术语整理",
+      "reason": "水路译成“水”，是对地点的语境简写；需要确认是否应建立简写变体。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1209",
+      "entries": [
+        3677,
+        3678,
+        3679
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "decision": "不绑定",
+      "reason": "中文已用怪物名或代词承接，省略了“魔物”类别词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0077",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0378",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0299",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0526",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0188",
+      "entries": [
+        1050,
+        1051,
+        1052
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0278",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0387",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0206",
+      "entries": [
+        894
+      ],
+      "domain": "internal",
+      "source_term": "好物",
+      "decision": "不绑定",
+      "reason": "此处为完整术语大好物，已有对应标记；不能把子串当独立的好物。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0348",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0192",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0572",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0198",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0076",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0177",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0380",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0080",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0980",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0148",
+      "entries": [
+        880
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0394",
+      "entries": [
+        901,
+        902,
+        903
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0655",
+      "entries": [
+        1710,
+        1711
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0656",
+      "entries": [
+        1712,
+        1713
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0657",
+      "entries": [
+        1714,
+        1715
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0659",
+      "entries": [
+        1719,
+        1720,
+        1721
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0683",
+      "entries": [
+        1780,
+        1781,
+        1782
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0764",
+      "entries": [
+        1976,
+        1977,
+        1978
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0764",
+      "entries": [
+        1976,
+        1977,
+        1978
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0828",
+      "entries": [
+        2125,
+        2126,
+        2127
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0755",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0169",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0430",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0431",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0432",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0434",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0458",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0539",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0539",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0603",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0759",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0173",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0434",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0435",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0436",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0438",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0462",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0543",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0543",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0607",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0760",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0174",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0435",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0436",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0437",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0439",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0463",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0544",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0544",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0608",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0771",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0148",
+      "entries": [
+        817
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0185",
+      "entries": [
+        838,
+        839,
+        840
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0446",
+      "entries": [
+        1647,
+        1648
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0447",
+      "entries": [
+        1649,
+        1650
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0448",
+      "entries": [
+        1651,
+        1652
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0450",
+      "entries": [
+        1656,
+        1657,
+        1658
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0474",
+      "entries": [
+        1717,
+        1718,
+        1719
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0555",
+      "entries": [
+        1913,
+        1914,
+        1915
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0555",
+      "entries": [
+        1913,
+        1914,
+        1915
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0619",
+      "entries": [
+        2062,
+        2063,
+        2064
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0755",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0169",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0430",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0431",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0432",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0434",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0458",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0539",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0539",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0603",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0749",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0163",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0424",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0425",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0426",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0428",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0452",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0533",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0533",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0597",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0757",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0171",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0432",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0433",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0434",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0436",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0460",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0541",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0541",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0605",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0758",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0172",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0433",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0434",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0435",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0437",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0461",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0542",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0542",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0606",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0766",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0180",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0441",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0442",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0443",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0445",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0469",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0550",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0550",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0614",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0758",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0172",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0433",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0434",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0435",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0437",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0461",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0542",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0542",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0606",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0774",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0148",
+      "entries": [
+        817
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0188",
+      "entries": [
+        838,
+        839,
+        840
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0449",
+      "entries": [
+        1647,
+        1648
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0450",
+      "entries": [
+        1649,
+        1650
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0451",
+      "entries": [
+        1651,
+        1652
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0453",
+      "entries": [
+        1656,
+        1657,
+        1658
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0477",
+      "entries": [
+        1717,
+        1718,
+        1719
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0558",
+      "entries": [
+        1913,
+        1914,
+        1915
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0558",
+      "entries": [
+        1913,
+        1914,
+        1915
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0622",
+      "entries": [
+        2062,
+        2063,
+        2064
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0869",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0283",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0544",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0545",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0546",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0548",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0572",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0653",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0653",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0717",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0169",
+      "entries": [
+        2351,
+        2352,
+        2353
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0202",
+      "entries": [
+        2450,
+        2451,
+        2452
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0240",
+      "entries": [
+        2562,
+        2563,
+        2564
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0246",
+      "entries": [
+        2581,
+        2582,
+        2583,
+        2584
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0267",
+      "entries": [
+        2651,
+        2652,
+        2653,
+        2654
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0760",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0174",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0435",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0436",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0437",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0439",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0463",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0544",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0544",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0608",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0756",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0170",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0431",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0432",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0433",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0435",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0459",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0540",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0540",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0604",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0762",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0176",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0437",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0438",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0439",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0441",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0465",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0546",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0546",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0610",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0748",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0162",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0423",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0424",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0425",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0427",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0451",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0532",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0532",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0596",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0747",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0161",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0422",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0423",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0424",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0426",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0450",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0531",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0531",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0595",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0740",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0148",
+      "entries": [
+        787
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0154",
+      "entries": [
+        808,
+        809,
+        810
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0415",
+      "entries": [
+        1617,
+        1618
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0416",
+      "entries": [
+        1619,
+        1620
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0417",
+      "entries": [
+        1621,
+        1622
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0419",
+      "entries": [
+        1626,
+        1627,
+        1628
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0443",
+      "entries": [
+        1687,
+        1688,
+        1689
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0524",
+      "entries": [
+        1883,
+        1884,
+        1885
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0524",
+      "entries": [
+        1883,
+        1884,
+        1885
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0588",
+      "entries": [
+        2032,
+        2033,
+        2034
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0152",
+      "entries": [
+        208,
+        209
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/mov00_prologue_draft.json",
+      "id": "#3",
+      "entries": [
+        3
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_09.json",
+      "id": "#6",
+      "entries": [
+        6
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "decision": "不绑定",
+      "reason": "此处是自称姓名的名乗る，并非骑乘。"
+    }
+  ]
+}

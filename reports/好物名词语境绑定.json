@@ -1,0 +1,104 @@
+{
+  "reason": "虫系魔物好物明确是送礼喜好，保留名词用法并作为同一词条语境变体；既有“最喜欢”组合显式指定原动词变体。",
+  "glossary_dependencies": [
+    {
+      "source": "大好物",
+      "variant": 1,
+      "before": "最{{term:internal:好物}}",
+      "after": "最{{term:internal:好物|0}}"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4320,
+      "id": "8c:0102",
+      "before": "{{term:internal:好物}}石头之类的东西。",
+      "after": "{{term:internal:好物|0}}石头之类的东西。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4653,
+      "id": "8c:0218",
+      "before": "「{{term:internal:虫系}}{{term:internal:魔物}}的好物，",
+      "after": "「{{term:internal:虫系}}{{term:internal:魔物}}的{{term:internal:好物|1}}，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6582,
+      "id": "8c:0934",
+      "before": "「{{term:internal:好物}}的食物里，",
+      "after": "「{{term:internal:好物|0}}的食物里，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6596,
+      "id": "8c:0938",
+      "before": "　　{{term:internal:魔物}}{{term:internal:好物}}的食物里，",
+      "after": "　　{{term:internal:魔物}}{{term:internal:好物|0}}的食物里，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8022,
+      "id": "8c:1494",
+      "before": "　　{{term:internal:魔物}}都{{term:internal:好物}}盾哦。",
+      "after": "　　{{term:internal:魔物}}都{{term:internal:好物|0}}盾哦。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8033,
+      "id": "8c:1498",
+      "before": "　　都{{term:internal:好物}}盾哦。记住啦。",
+      "after": "　　都{{term:internal:好物|0}}盾哦。记住啦。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8159,
+      "id": "8c:1542",
+      "before": "　　？？？系{{term:internal:魔物}}{{term:internal:好物}}护符。",
+      "after": "　　？？？系{{term:internal:魔物}}{{term:internal:好物|0}}护符。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8181,
+      "id": "8c:1550",
+      "before": "　　{{term:internal:好物}}护符一类的东西。",
+      "after": "　　{{term:internal:好物|0}}护符一类的东西。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11656,
+      "id": "8c:2870",
+      "before": "　　{{term:atlas:ドラゴン}}啊，都{{term:internal:好物}}武器。",
+      "after": "　　{{term:atlas:ドラゴン}}啊，都{{term:internal:好物|0}}武器。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12608,
+      "id": "8c:3230",
+      "before": "　　个个都特别{{term:internal:好物}}",
+      "after": "　　个个都特别{{term:internal:好物|0}}"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12909,
+      "id": "8c:3334",
+      "before": "　　{{term:internal:魔物}}都{{term:internal:好物}}松软热乎的",
+      "after": "　　{{term:internal:魔物}}都{{term:internal:好物|0}}松软热乎的"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13182,
+      "id": "8c:3426",
+      "before": "　　特别{{term:internal:好物}}戒指哔！",
+      "after": "　　特别{{term:internal:好物|0}}戒指哔！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2451,
+      "id": "83:0780",
+      "before": "　　各自都有{{term:internal:好物}}的东西波。",
+      "after": "　　各自都有{{term:internal:好物|0}}的东西波。"
+    }
+  ]
+}

@@ -1,0 +1,5193 @@
+{
+  "scope": "恰好两个日文字符候选中的ダイ、メラ、パン、イオ和乗る；各资源记录分别保留。；补充其他短词逐项语境判断。",
+  "decisions": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0144",
+      "entries": [
+        283,
+        284
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f2:0120",
+      "entries": [
+        204
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "カメラえんしゅつＯＮＯＦＦ",
+      "translation": "镜头演出　　　　　　开启　　　关闭　",
+      "tagged": "镜头演出　　　　　　开启　　　关闭　",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f2:0135",
+      "entries": [
+        209
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "カメラそうさ（上下）ノーマルリバース",
+      "translation": "镜头（上下）　　　　正常　　　反转　　",
+      "tagged": "镜头（上下）　　　　正常　　　反转　　",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f2:0136",
+      "entries": [
+        210
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "カメラそうさ（左右）ノーマルリバース",
+      "translation": "镜头（左右）　　　　正常　　　反转　　",
+      "tagged": "镜头（左右）　　　　正常　　　反转　　",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0000",
+      "entries": [
+        265
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "黄金のブーメラン",
+      "translation": "黄金回旋镖",
+      "tagged": "{{term:internal:黄金のブーメラン}}",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0000",
+      "entries": [
+        266,
+        267,
+        268
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "黄金シリーズの１つだ。遠くからモンスターを攻撃できるぞ。壊れないブーメランだぞ。",
+      "translation": "黄金系列道具之一。可以从远处攻击怪物。这把回旋镖不会损坏。",
+      "tagged": "黄金系列道具之一。可以从远处攻击{{term:internal:モンスター}}。这把回旋镖不会损坏。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0001",
+      "entries": [
+        269
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "木のブーメラン",
+      "translation": "木回旋镖",
+      "tagged": "{{term:internal:木のブーメラン}}",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0002",
+      "entries": [
+        273
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "銀のブーメラン",
+      "translation": "银回旋镖",
+      "tagged": "{{term:internal:銀のブーメラン}}",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0003",
+      "entries": [
+        277
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "鉄のブーメラン",
+      "translation": "铁回旋镖",
+      "tagged": "{{term:internal:鉄のブーメラン}}",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0004",
+      "entries": [
+        281
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "メダパニブーメラン",
+      "translation": "美达帕尼回旋镖",
+      "tagged": "{{term:internal:メダパニブーメラン}}",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0080",
+      "entries": [
+        396
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "キラーパンサー",
+      "translation": "杀人豹",
+      "tagged": "{{term:atlas:キラーパンサー}}",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0005",
+      "entries": [
+        574
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0006",
+      "entries": [
+        575
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0007",
+      "entries": [
+        576
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0008",
+      "entries": [
+        577
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0009",
+      "entries": [
+        578
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0010",
+      "entries": [
+        579
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0011",
+      "entries": [
+        580
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0012",
+      "entries": [
+        581
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0013",
+      "entries": [
+        582
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "07:0014",
+      "entries": [
+        583
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメラン",
+      "translation": "占位回旋镖",
+      "tagged": "占位回旋镖",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "15:0021",
+      "entries": [
+        768
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "カンダタのパンツ",
+      "translation": "犍陀多的内裤",
+      "tagged": "{{term:internal:カンダタのパンツ}}",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0005",
+      "entries": [
+        1175,
+        1176
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0006",
+      "entries": [
+        1177,
+        1178
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0007",
+      "entries": [
+        1179,
+        1180
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0008",
+      "entries": [
+        1181,
+        1182
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0009",
+      "entries": [
+        1183,
+        1184
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0010",
+      "entries": [
+        1185,
+        1186
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0011",
+      "entries": [
+        1187,
+        1188
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0012",
+      "entries": [
+        1189,
+        1190
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0013",
+      "entries": [
+        1191,
+        1192
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6b:0014",
+      "entries": [
+        1193,
+        1194
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ダミーのブーメランの説明メッセージ",
+      "translation": "占位回旋镖的说明消息",
+      "tagged": "占位回旋镖的说明消息",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0051",
+      "entries": [
+        1757
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "不思議なパンツ",
+      "translation": "不可思议的内裤",
+      "tagged": "{{term:internal:不思議なパンツ|0}}",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0110",
+      "entries": [
+        1805
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "パンドラボックス",
+      "translation": "潘多拉盒",
+      "tagged": "{{term:atlas:パンドラボックス}}",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0257",
+      "entries": [
+        1944
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "マーマンダイン",
+      "translation": "达因半鱼人",
+      "tagged": "{{term:atlas:マーマンダイン}}",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0051",
+      "entries": [
+        2459
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "不思議なパンツ",
+      "translation": "不可思议的内裤",
+      "tagged": "{{term:internal:不思議なパンツ|0}}",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0110",
+      "entries": [
+        2519
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "ドラパン",
+      "translation": "潘潘",
+      "tagged": "{{term:internal:怪物预设昵称:7d:0110}}",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0248",
+      "entries": [
+        2654
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "メラード",
+      "translation": "美蜥",
+      "tagged": "{{term:internal:怪物预设昵称:7d:0248}}",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0257",
+      "entries": [
+        2663
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "マダイン",
+      "translation": "达因",
+      "tagged": "{{term:internal:怪物预设昵称:7d:0257}}",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0264",
+      "entries": [
+        2670
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "メラキー",
+      "translation": "法多",
+      "tagged": "{{term:internal:怪物预设昵称:7d:0264}}",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0051",
+      "entries": [
+        2767
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "不思議なパンツ",
+      "translation": "不可思议的内裤",
+      "tagged": "{{term:internal:不思議なパンツ|0}}",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0248",
+      "entries": [
+        2962
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "メラーザ",
+      "translation": "小蜥",
+      "tagged": "{{term:internal:怪物预设昵称:7e:0248}}",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0003",
+      "entries": [
+        3129
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤモンドの指輪",
+      "translation": "钻石戒指",
+      "tagged": "{{term:internal:ダイヤモンドの指輪}}",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0004",
+      "entries": [
+        3130
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "エメラルドの指輪",
+      "translation": "祖母绿戒指",
+      "tagged": "{{term:internal:エメラルドの指輪}}",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0040",
+      "entries": [
+        3166
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ジェダイトの指輪",
+      "translation": "硬玉戒指",
+      "tagged": "{{term:internal:ジェダイトの指輪}}",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0043",
+      "entries": [
+        3169
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "source": "アイオライトの指輪",
+      "translation": "堇青石戒指",
+      "tagged": "{{term:internal:アイオライトの指輪}}",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "3c:0016",
+      "entries": [
+        3297
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "パンダの巻物",
+      "translation": "熊猫的卷轴",
+      "tagged": "{{term:internal:パンダの巻物}}",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "3c:0045",
+      "entries": [
+        3326
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "source": "ライオンの巻物",
+      "translation": "狮子的卷轴",
+      "tagged": "{{term:internal:ライオンの巻物}}",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "eb:0027",
+      "entries": [
+        3781,
+        3782,
+        3783,
+        3784,
+        3785,
+        3786,
+        3787,
+        3788
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "矢やブーメラン石などははなれたところにいる敵に攻撃することができます。「なげる」コマンドで投げるほか「そうび」すればＬ１ボタンを押すだけでブーメランや石を投げたり矢を撃ったりすることができます。飛び道具は仲間の魔物にも当たりますので気をつけましょう！",
+      "translation": "箭、回旋镖、石头等可以攻击远处的敌人。除了用「投掷」指令扔出去，「装备」之后只需按Ｌ１键即可投掷回旋镖、石头或射箭。飞行道具也会打到伙伴魔物，要多加小心！",
+      "tagged": "箭、回旋镖、石头等可以攻击远处的敌人。除了用「投掷」指令扔出去，「装备」之后只需按Ｌ１键即可投掷回旋镖、石头或射箭。{{term:internal:飛び道具|0}}也会打到{{term:internal:仲間の魔物}}，要多加小心！",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0072",
+      "entries": [
+        1745,
+        1746
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "カーペー「この石……リレミトストーンに乗ると地上に出られるポよ。",
+      "translation": "卡培「这块石头叫里雷米特石，站上去就能回到地面波。",
+      "tagged": "{{term:internal:カーペー}}「这块石头叫{{term:internal:リレミトストーン}}，站上去就能回到地面波。",
+      "decision": "不绑定",
+      "reason": "此处是站到石头上，不是骑乘怪物的合体方式。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0075",
+      "entries": [
+        1753,
+        1754
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "カーペー「ほらほらイガグリあたまのキミもこの石に乗るだポよ。",
+      "translation": "卡培「来，那个刺猬头的小子，你也站到这块石头上波。",
+      "tagged": "{{term:internal:カーペー}}「来，那个刺猬头的小子，你也站到这块石头上波。",
+      "decision": "不绑定",
+      "reason": "此处是站到石头上，不是骑乘怪物的合体方式。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0342",
+      "entries": [
+        2367,
+        2368,
+        2369
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "なんとアレは∝カンダタのパンツだった！",
+      "translation": "那竟然是∝犍陀多的内裤！",
+      "tagged": "那竟然是∝{{term:internal:カンダタのパンツ}}！",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0343",
+      "entries": [
+        2370,
+        2371
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "カンダタのパンツを手にいれた！",
+      "translation": "犍陀多的内裤！",
+      "tagged": "{{term:internal:カンダタのパンツ}}！",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0058",
+      "entries": [
+        4195,
+        4196,
+        4197
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "「メラメラもえるあたしのハートをあなたのクールさでひやしてほしいの。",
+      "translation": "「我的心烧得好旺，好想借你那股冷劲儿给它降降温啊。",
+      "tagged": "「我的心烧得好旺，好想借你那股冷劲儿给它降降温啊。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0153",
+      "entries": [
+        4467,
+        4468,
+        4469
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "「ダンジョンで戦うのはいいダイエットになると聞きますわ。きっとやせてみせますわよ。",
+      "translation": "「听说在迷宫里战斗是很好的减肥方式呢。我一定会瘦下来的哦。",
+      "tagged": "「听说在迷宫里战斗是很好的减肥方式呢。我一定会瘦下来的哦。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0562",
+      "entries": [
+        5520,
+        5521,
+        5522
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "と組んでるとなぐる相手にこまらない！！よりどりみどり！パラダイス！",
+      "translation": "，跟你组队，　　就不愁没东西揍！！　　任挑任选！天堂！　",
+      "tagged": "，跟你组队，　　就不愁没东西揍！！　　任挑任选！天堂！　",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0593",
+      "entries": [
+        5610,
+        5611,
+        5612
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「ボスのパンチはぼすっとボディに決まるんだぜ！ぐへへっ。",
+      "translation": "「头目的拳头，　　噗地一声正中身体！　　咕嘿嘿。",
+      "tagged": "「头目的拳头，　　噗地一声正中身体！　　咕嘿嘿。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1033",
+      "entries": [
+        6867,
+        6868,
+        6869,
+        6870
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "source": "「あらん。よく見るとってなかなかイイオトコね。",
+      "translation": "「哎呀。　　仔细一看，还挺　　耐看的帅哥呢。",
+      "tagged": "「哎呀。　　仔细一看，还挺　　耐看的帅哥呢。",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1890",
+      "entries": [
+        9168,
+        9169,
+        9170
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「マーマンの王様を血統にキラーパンサーを配合するとグレイトなマーマンが生まれるよ！",
+      "translation": "「以人鱼王为血统，　　配上杀人豹，　　就会生出大师人鱼怪哦！",
+      "tagged": "「以{{term:atlas:キングマーマン}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:atlas:キラーパンサー}}，　　就会生出{{term:internal:グレイトマーマン}}哦！",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1902",
+      "entries": [
+        9204,
+        9205,
+        9206
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「グレイトマーマンはキングマーマンとキラーパンサーから生まれるって聞いたことがあるよ！",
+      "translation": "「大师人鱼怪啊，　　听说是从人鱼王和杀人豹　　生出来的哦！",
+      "tagged": "「{{term:internal:グレイトマーマン}}啊，　　听说是从{{term:atlas:キングマーマン}}和{{term:atlas:キラーパンサー}}　　生出来的哦！",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2018",
+      "entries": [
+        9539,
+        9540,
+        9541
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「はりせんもぐらを血統にしてドラゴン系を配合するど。キラーパンサーが生まれるんだどー。",
+      "translation": "「以针鼹鼠为血统，　　再配上龙系魔物咧。　　就会生出杀人豹咧——。",
+      "tagged": "「以{{term:internal:はりせんもぐら}}为{{term:internal:血統}}，　　再{{term:internal:配合|1}}{{term:internal:ドラゴン系}}魔物咧。　　就会生出{{term:atlas:キラーパンサー}}咧——。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2025",
+      "entries": [
+        9559,
+        9560,
+        9561
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "「ひとあばれするとちょうどいいダイエットになるの。おなかひっこめたいのよね～。",
+      "translation": "「大闹一场　　正好能减肥。　　想把小肚子收一收呢～。",
+      "tagged": "「大闹一场　　正好能减肥。　　想把小肚子收一收呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2026",
+      "entries": [
+        9562,
+        9563,
+        9564
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「キラーパンサーを作りたいならはりせんもぐらにドラゴン系を配合してみるといいよ。",
+      "translation": "「想要杀人豹的话，　　就试试给针鼹鼠　　配上龙系魔物吧。",
+      "tagged": "「想要{{term:atlas:キラーパンサー}}的话，　　就试试给{{term:internal:はりせんもぐら}}　　{{term:internal:配合|1}}{{term:internal:ドラゴン系}}魔物吧。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2194",
+      "entries": [
+        10002,
+        10003,
+        10004
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "「オレに乗るときはせなかのトゲに気をつけろよ。シリに穴が開いちまうぞ。",
+      "translation": "「骑俺的时候，　　小心背上的刺哦。　　屁股会给你扎个洞的。",
+      "tagged": "「骑俺的时候，　　小心背上的刺哦。　　屁股会给你扎个洞的。",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2356",
+      "entries": [
+        10458,
+        10459,
+        10460
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「オー！ボーイ！！男はだまってパンチアンドキック！おしゃべりはきらわれるモジャー！？",
+      "translation": "「哦！小子！！　　男子汉就该少说话，多出拳脚！　　话多会被讨厌毛嘎——！？",
+      "tagged": "「哦！小子！！　　男子汉就该少说话，多出拳脚！　　话多会被讨厌毛嘎——！？",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2407",
+      "entries": [
+        10605,
+        10606,
+        10607
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「レベルも上がったしこれからはパンツのひもを引きしめていこう。",
+      "translation": "「等级也升了，　　接下来得把裤绳扎紧，　　打起精神好好干喽。",
+      "tagged": "「等级也升了，　　接下来得把裤绳扎紧，　　打起精神好好干喽。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2454",
+      "entries": [
+        10693,
+        10694,
+        10695
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「ブラックルーンを血統にパンドラボックスそしてあるモノをおくればすべてをすいこむ魔王が。",
+      "translation": "「以黑符文为血统，　　配上潘多拉盒，再送上一样东西，　　那吸尽一切的魔王就会……。",
+      "tagged": "「以{{term:internal:ブラックルーン}}为{{term:internal:血統}}，　　配上{{term:atlas:パンドラボックス}}，再送上一样东西，　　那吸尽一切的魔王就会……。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2462",
+      "entries": [
+        10716,
+        10717,
+        10718
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「すべてをすいこむ魔王はブラックルーンにパンドラボックスそしてある石をおくれば……。",
+      "translation": "「要让那吸尽一切的魔王现身，　　就给黑符文配上潘多拉盒，　　再送上一种石头……。",
+      "tagged": "「要让那吸尽一切的魔王现身，　　就给{{term:internal:ブラックルーン}}配上{{term:atlas:パンドラボックス}}，　　再送上一种石头……。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2598",
+      "entries": [
+        10948,
+        10949,
+        10950
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "「マーマンの王様はマーマンダインにスライムベホマズンを配合すると生まれるらしいっち！",
+      "translation": "「人鱼王啊，　　听说以达因半鱼人为血统，　　配上史莱姆贝霍玛曾就能生出来七！",
+      "tagged": "「{{term:atlas:キングマーマン}}啊，　　听说以{{term:atlas:マーマンダイン}}为血统，　　{{term:internal:配合|1}}{{term:atlas:スライムベホマズン}}就能生出来七！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2606",
+      "entries": [
+        10970,
+        10971,
+        10972
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "「マーマンダインにスライムベホマズンを配合するとキングマーマンが生まれるわー。",
+      "translation": "「给达因半鱼人　　配上史莱姆贝霍玛曾，　　就会生出人鱼王哇——。",
+      "tagged": "「给{{term:atlas:マーマンダイン}}　　{{term:internal:配合|1}}{{term:atlas:スライムベホマズン}}，　　就会生出{{term:atlas:キングマーマン}}哇——。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3144",
+      "entries": [
+        12418,
+        12419,
+        12420
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "「さいきん太ったからダイエットしてるの。あっそれぱたぱたぱた！",
+      "translation": "「最近长胖了，　　正在减肥呢。　　来，再扇几下，扑哒扑哒！",
+      "tagged": "「最近长胖了，　　正在减肥呢。　　来，再扇几下，扑哒扑哒！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3202",
+      "entries": [
+        12536,
+        12537,
+        12538
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「ミミックを血統にしてプラチナキングを配合するとマジでパンドラボックスが生まれるっす！",
+      "translation": "「以宝箱怪为血统，　　配上白金王，　　真的能生出潘多拉盒！",
+      "tagged": "「以{{term:atlas:ミミック}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:internal:プラチナキング}}，　　真的能生出{{term:atlas:パンドラボックス}}！",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3214",
+      "entries": [
+        12566,
+        12567,
+        12568
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「パンドラの箱はミミックにプラチナキングを配合すると開くってマジ？",
+      "translation": "「听说给宝箱怪配上白金王，　　潘多拉盒就会打开。　　真的假的？",
+      "tagged": "「听说给{{term:atlas:ミミック}}{{term:internal:配合|1}}{{term:internal:プラチナキング}}，　　{{term:atlas:パンドラボックス}}就会打开。　　真的假的？",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3362",
+      "entries": [
+        12995,
+        12996,
+        12997,
+        12998
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「んにゃっんにゃっ。にネコパンチニャーゴ。んにゃっんにゃっ。",
+      "translation": "「嗯喵，嗯喵。　，吃我一记猫猫拳喵咕。　　嗯喵，嗯喵。",
+      "tagged": "「嗯喵，嗯喵。　，吃我一记猫猫拳喵咕。　　嗯喵，嗯喵。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3398",
+      "entries": [
+        13101,
+        13102,
+        13103
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「キースドラゴンを血統にキラーパンサーを配合するとですね。テラノライナーが生まれるんですよ。",
+      "translation": "「以蓝龙为血统，　　再配上杀人豹，　　就能生出霸王龙哦。",
+      "tagged": "「以{{term:atlas:キースドラゴン}}为{{term:internal:血統}}，　　再{{term:internal:配合|1}}{{term:atlas:キラーパンサー}}，　　就能生出{{term:atlas:テラノライナー}}哦。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3406",
+      "entries": [
+        13125,
+        13126,
+        13127
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「テラノライナーってキースドラゴンにキラーパンサーを配合すると生まれるんですって！",
+      "translation": "「想配出霸王龙，　　听说只要给蓝龙配上杀人豹　　就行哦！",
+      "tagged": "「想{{term:internal:配合|2}}{{term:atlas:テラノライナー}}，　　听说只要给{{term:atlas:キースドラゴン}}{{term:internal:配合|1}}{{term:atlas:キラーパンサー}}　　就行哦！",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3414",
+      "entries": [
+        13147,
+        13148,
+        13149
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「ダースドラゴンを血統にキラーパンサーを配合するってえとヘルジュラシックが生まれるでー。",
+      "translation": "「以红龙为血统，　　配上杀人豹，　　就能生出地狱猛龙哦——。",
+      "tagged": "「以{{term:atlas:ダースドラゴン}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:atlas:キラーパンサー}}，　　就能生出{{term:internal:ヘルジュラシック}}哦——。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3422",
+      "entries": [
+        13166,
+        13167,
+        13168
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「血統をダースドラゴンにしておいてキラーパンサーを配合。するとヘルジュラシックがどーん！",
+      "translation": "「先选红龙作血统，　　配上杀人豹。　　咚！地狱猛龙就出来啦！",
+      "tagged": "「先选{{term:atlas:ダースドラゴン}}作{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:atlas:キラーパンサー}}。　　咚！{{term:internal:ヘルジュラシック}}就出来啦！",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3490",
+      "entries": [
+        13361,
+        13362,
+        13363
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「おどる宝石を生み出したいならパンドラボックスに笑いぶくろを配合してみなって。",
+      "translation": "「想配出舞动宝石，　　就给潘多拉盒　　配上笑面口袋试试。",
+      "tagged": "「想{{term:internal:配合|2}}{{term:internal:おどる宝石}}，　　就给{{term:atlas:パンドラボックス}}　　{{term:internal:配合|1}}{{term:internal:笑いぶくろ}}试试。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3498",
+      "entries": [
+        13382,
+        13383,
+        13384
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "「パンドラボックス血統で笑いぶくろを配合してみてください。おどる宝石が生まれますわ。",
+      "translation": "「以潘多拉盒为血统，　　试着配上笑面口袋，　　就能生出舞动宝石。",
+      "tagged": "「以{{term:atlas:パンドラボックス}}为{{term:internal:血統}}，　　试着{{term:internal:配合|1}}{{term:internal:笑いぶくろ}}，　　就能生出{{term:internal:おどる宝石}}。",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3629",
+      "entries": [
+        13707,
+        13708,
+        13709
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "source": "「ヤンぼうはきっとしょうらいイイオトコになるよ。おばさんの目にくるいはないさね。",
+      "translation": "「杨宝将来　　一定会成为好男人哦。　　阿姨的眼光不会错的。",
+      "tagged": "「杨宝将来　　一定会成为好男人哦。　　阿姨的眼光不会错的。",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1795",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0077",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0378",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0299",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0526",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0188",
+      "entries": [
+        1050,
+        1051,
+        1052
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "source": "ゲルダ「えっヤンパーって……あのヤングライオン団の？じゃあヤンガスも盗賊ってわけ？",
+      "translation": "歌尔达「诶，杨帕……　　是那个幼狮团的？　　那杨格斯也是盗贼喽？",
+      "tagged": "{{term:atlas:ゲルダ}}「诶，{{term:internal:ヤンパー}}……　　是那个{{term:internal:ヤングライオン団}}的？　　那{{term:atlas:ヤンガス}}也是盗贼喽？",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0278",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0387",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0348",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0192",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0572",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0198",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0076",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0177",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0380",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0080",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0980",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0148",
+      "entries": [
+        880
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0394",
+      "entries": [
+        901,
+        902,
+        903
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0655",
+      "entries": [
+        1710,
+        1711
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0656",
+      "entries": [
+        1712,
+        1713
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0657",
+      "entries": [
+        1714,
+        1715
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0659",
+      "entries": [
+        1719,
+        1720,
+        1721
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0683",
+      "entries": [
+        1780,
+        1781,
+        1782
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0764",
+      "entries": [
+        1976,
+        1977,
+        1978
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0764",
+      "entries": [
+        1976,
+        1977,
+        1978
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0828",
+      "entries": [
+        2125,
+        2126,
+        2127
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0755",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0169",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0430",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0431",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0432",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0434",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0458",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0539",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0539",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0603",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0759",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0173",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0434",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0435",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0436",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0438",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0462",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0543",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0543",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0607",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0760",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0174",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0435",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0436",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0437",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0439",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0463",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0544",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0544",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0608",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0771",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0148",
+      "entries": [
+        817
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0185",
+      "entries": [
+        838,
+        839,
+        840
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0446",
+      "entries": [
+        1647,
+        1648
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0447",
+      "entries": [
+        1649,
+        1650
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0448",
+      "entries": [
+        1651,
+        1652
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0450",
+      "entries": [
+        1656,
+        1657,
+        1658
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0474",
+      "entries": [
+        1717,
+        1718,
+        1719
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0555",
+      "entries": [
+        1913,
+        1914,
+        1915
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0555",
+      "entries": [
+        1913,
+        1914,
+        1915
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0619",
+      "entries": [
+        2062,
+        2063,
+        2064
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0755",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0169",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0430",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0431",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0432",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0434",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0458",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0539",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0539",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0603",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0749",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0163",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0424",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0425",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0426",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0428",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0452",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0533",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0533",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0597",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0757",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0171",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0432",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0433",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0434",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0436",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0460",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0541",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0541",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0605",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0758",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0172",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0433",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0434",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0435",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0437",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0461",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0542",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0542",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0606",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0766",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0180",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0441",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0442",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0443",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0445",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0469",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0550",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0550",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0614",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0758",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0172",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0433",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0434",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0435",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0437",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0461",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0542",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0542",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0606",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0774",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0148",
+      "entries": [
+        817
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0188",
+      "entries": [
+        838,
+        839,
+        840
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0449",
+      "entries": [
+        1647,
+        1648
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0450",
+      "entries": [
+        1649,
+        1650
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0451",
+      "entries": [
+        1651,
+        1652
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0453",
+      "entries": [
+        1656,
+        1657,
+        1658
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0477",
+      "entries": [
+        1717,
+        1718,
+        1719
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0558",
+      "entries": [
+        1913,
+        1914,
+        1915
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0558",
+      "entries": [
+        1913,
+        1914,
+        1915
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0622",
+      "entries": [
+        2062,
+        2063,
+        2064
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0869",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0283",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0544",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0545",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0546",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0548",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0572",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0653",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0653",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0717",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0169",
+      "entries": [
+        2351,
+        2352,
+        2353
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "source": "思い出０２「ヤングライオン団」を選んだ。",
+      "translation": "回忆02「幼狮团」　已选中。",
+      "tagged": "回忆02「{{term:internal:ヤングライオン団}}」　已选中。",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0202",
+      "entries": [
+        2450,
+        2451,
+        2452
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "source": "思い出０２「ヤングライオン団」を見ますか？",
+      "translation": "回忆02「幼狮团」　要观看吗？",
+      "tagged": "回忆02「{{term:internal:ヤングライオン団}}」　要观看吗？",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0240",
+      "entries": [
+        2562,
+        2563,
+        2564
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "カテゴリ：賢者の石カテゴリ：ブーメランカテゴリ：食料",
+      "translation": "类别：贤者之石类别：回旋镖类别：食物",
+      "tagged": "类别：{{term:internal:賢者の石}}类别：回旋镖类别：食物",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0246",
+      "entries": [
+        2581,
+        2582,
+        2583,
+        2584
+      ],
+      "domain": "internal",
+      "source_term": "パン",
+      "source": "不思議なマント不思議なパンツ不思議の水差しピアス",
+      "translation": "不可思议的披风不可思议的裤子不可思议的水壶耳环",
+      "tagged": "{{term:internal:不思議なマント}}{{term:internal:不思議なパンツ|1}}{{term:internal:不思議の水差し}}{{term:internal:ピアス}}",
+      "decision": "不绑定",
+      "reason": "パン位于黑豹、裤子、潘多拉、熊猫、拳头或昵称等完整词内，不是面包。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0267",
+      "entries": [
+        2651,
+        2652,
+        2653,
+        2654
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "装備中：ブーメラン非装備：保険武器非装備：保険",
+      "translation": "装备中：回旋镖未装备：保险武器未装备：保险",
+      "tagged": "装备中：回旋镖未装备：保险武器未装备：保险",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0760",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0174",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0435",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0436",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0437",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0439",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0463",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0544",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0544",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0608",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0756",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0170",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0431",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0432",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0433",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0435",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0459",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0540",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0540",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0604",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0762",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0176",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0437",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0438",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0439",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0441",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0465",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0546",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0546",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0610",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0748",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0162",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0423",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0424",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0425",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0427",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0451",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0532",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0532",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0596",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0747",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0148",
+      "entries": [
+        816
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0161",
+      "entries": [
+        837,
+        838,
+        839
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0422",
+      "entries": [
+        1646,
+        1647
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0423",
+      "entries": [
+        1648,
+        1649
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0424",
+      "entries": [
+        1650,
+        1651
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0426",
+      "entries": [
+        1655,
+        1656,
+        1657
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0450",
+      "entries": [
+        1716,
+        1717,
+        1718
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0531",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0531",
+      "entries": [
+        1912,
+        1913,
+        1914
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0595",
+      "entries": [
+        2061,
+        2062,
+        2063
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0740",
+      "entries": [
+        133,
+        134
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0148",
+      "entries": [
+        787
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+      "translation": "莫力「莫力·闪光·劲爆版！",
+      "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0154",
+      "entries": [
+        808,
+        809,
+        810
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "モリー「いやはやここはほんとうにモンスターのパラダイスだな。よりどりみどりといったところか。",
+      "translation": "莫力「哎呀，这里真是　　怪物的乐园啊。　　可以说是任挑任选了。",
+      "tagged": "{{term:atlas:モリー}}「哎呀，这里真是　　{{term:internal:モンスター}}的乐园啊。　　可以说是任挑任选了。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0415",
+      "entries": [
+        1617,
+        1618
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「今あたしがほしいものはルビーとダイヤどっちだと思う？",
+      "translation": "歌尔达「你猜我现在想要　　红宝石还是钻石？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在想要　　红宝石还是钻石？",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0416",
+      "entries": [
+        1619,
+        1620
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ルビーダイヤ",
+      "translation": "红宝石钻石",
+      "tagged": "红宝石钻石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0417",
+      "entries": [
+        1621,
+        1622
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ダイヤルビー",
+      "translation": "钻石红宝石",
+      "tagged": "钻石红宝石",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0419",
+      "entries": [
+        1626,
+        1627,
+        1628
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤは高く売れそうだからあたしの中ではいつでもほしい宝石ランクのトップなの。",
+      "translation": "歌尔达「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石好像能卖大价钱　　在我心里一直是　　想要的宝石排行榜第一名。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0443",
+      "entries": [
+        1687,
+        1688,
+        1689
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「そうなのよ。ちょっとこのごろ太ってきたような気がするの……。ダイエットしなきゃいけないかな～。",
+      "translation": "歌尔达「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "tagged": "{{term:atlas:ゲルダ}}「是啊。最近好像　　有点胖了……。　　是不是该减肥了呢～。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0524",
+      "entries": [
+        1883,
+        1884,
+        1885
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0524",
+      "entries": [
+        1883,
+        1884,
+        1885
+      ],
+      "domain": "internal",
+      "source_term": "メラ",
+      "source": "ゲルダ「ダイヤにルビーにエメラルド！トパーズパールにガーネット！！ああ……うっとり……。",
+      "translation": "歌尔达「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "tagged": "{{term:atlas:ゲルダ}}「钻石、红宝石，还有祖母绿！　　黄玉、珍珠，还有石榴石！！　　啊啊……陶醉……。",
+      "decision": "不绑定",
+      "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0588",
+      "entries": [
+        2032,
+        2033,
+        2034
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "ゲルダ「アタリ。モリーのおじさんも乗ってたけどドラゴンに乗るってとってもカッコよくない？",
+      "translation": "歌尔达「答对啦。莫力大叔　　也骑过，骑龙　　不是超级帅的吗？",
+      "tagged": "{{term:atlas:ゲルダ}}「答对啦。{{term:atlas:モリー}}大叔　　也骑过，骑{{term:atlas:ドラゴン}}　　不是超级帅的吗？",
+      "decision": "待机制证据",
+      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0152",
+      "entries": [
+        208,
+        209
+      ],
+      "domain": "atlas",
+      "source_term": "ダイ",
+      "source": "『甘いものはダイエットの敵ポ！ガマンするポよ！』",
+      "translation": "『甜食是减肥的大敌波！　要忍住波！』",
+      "tagged": "『甜食是减肥的大敌波！　要忍住波！』",
+      "decision": "不绑定",
+      "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
+    },
+    {
+      "path": "translation/mov00_prologue_draft.json",
+      "id": "#3",
+      "entries": [
+        3
+      ],
+      "domain": "internal",
+      "source_term": "イオ",
+      "source": "『ヤングライオン団』と呼ばれる盗賊団がかつやくしていました",
+      "translation": "有个号称「幼狮团」的\t盗贼团　活跃一时",
+      "tagged": "有个号称「{{term:internal:ヤングライオン団}}」的\t{{term:internal:盗賊団}}　活跃一时",
+      "decision": "不绑定",
+      "reason": "イオ是堇青石、狮子或イイオトコ的内部片段，不是伊欧咒文。"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_09.json",
+      "id": "#6",
+      "entries": [
+        6
+      ],
+      "domain": "internal",
+      "source_term": "乗る",
+      "source": "モリーと名乗るこの男も",
+      "translation": "这个自称莫力的男人",
+      "tagged": "这个自称{{term:atlas:モリー}}的男人",
+      "decision": "不绑定",
+      "reason": "此处是自称姓名的名乗る，并非骑乘。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "09:0004",
+      "entries": [
+        77
+      ],
+      "domain": "internal",
+      "source_term": "踊り",
+      "source": "踊り草",
+      "translation": "舞蹈草",
+      "tagged": "{{term:internal:踊り草}}",
+      "decision": "不绑定",
+      "reason": "踊り草是独立道具名称；不能把名称内部片段绑定为舞蹈技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "02:0015",
+      "entries": [
+        499
+      ],
+      "domain": "internal",
+      "source_term": "ワナ",
+      "source": "ワナよけの指輪",
+      "translation": "避阱之戒",
+      "tagged": "{{term:internal:ワナよけの指輪}}",
+      "decision": "不绑定",
+      "reason": "匹配出现在已绑定的避陷阱戒指或避陷阱护符完整名称中，不能单独替换其子串。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "03:0016",
+      "entries": [
+        526
+      ],
+      "domain": "internal",
+      "source_term": "ワナ",
+      "source": "ワナぬけのお守り",
+      "translation": "脱阱护符",
+      "tagged": "{{term:internal:ワナぬけのお守り}}",
+      "decision": "不绑定",
+      "reason": "匹配出现在已绑定的避陷阱戒指或避陷阱护符完整名称中，不能单独替换其子串。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0266",
+      "entries": [
+        2980
+      ],
+      "domain": "internal",
+      "source_term": "タホ",
+      "source": "タホラン",
+      "translation": "小塔",
+      "tagged": "{{term:internal:怪物预设昵称:7e:0266}}",
+      "decision": "不绑定",
+      "reason": "タホラン是按编号管理的怪物预设昵称，与人物タホ不能仅凭子串合并。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "eb:0025",
+      "entries": [
+        3763,
+        3764,
+        3765,
+        3766,
+        3767,
+        3768,
+        3769,
+        3770,
+        3771
+      ],
+      "domain": "internal",
+      "source_term": "合体",
+      "source": "おもに大きめなヒト型やガスやドロなど不定形な魔物との合体状態でヤンガスと魔物が一体化することができます。この合体状態ならば仲間の持つほとんどすべての「持っているだけで効果を発するのうりょく」の効果を発揮することができます。ただしこの合体状態では「のうりょくコマンド」でお願いするのうりょくは使うことができません。",
+      "translation": "「融合」主要适用于较大的人形魔物，或气体、泥浆等不定形魔物。杨格斯可以与魔物融为一体。融合时，伙伴几乎所有无需主动使用的能力都能生效。不过，无法通过「能力」菜单请伙伴施展需要主动使用的能力。",
+      "tagged": "「融合」主要适用于较大的人形{{term:internal:魔物}}，或气体、泥浆等不定形{{term:internal:魔物}}。{{term:atlas:ヤンガス}}可以与{{term:internal:魔物}}融为一体。融合时，伙伴几乎所有无需主动使用的能力都能生效。不过，无法通过「能力」菜单请伙伴施展需要主动使用的能力。",
+      "decision": "待术语整理",
+      "reason": "中文对应内容已用完整的融合方式词条或描述性动词表达，未保留合体一词；应检查完整词条之间关系。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ee:0012",
+      "entries": [
+        3962
+      ],
+      "domain": "internal",
+      "source_term": "マヒ",
+      "source": "マヒャドぎり",
+      "translation": "玛夏德斩",
+      "tagged": "{{term:internal:マヒャドぎり}}",
+      "decision": "不绑定",
+      "reason": "マヒャド及マヒャドぎり是独立冰系咒文或技能，不是麻痹状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ee:0041",
+      "entries": [
+        3991
+      ],
+      "domain": "internal",
+      "source_term": "マヒ",
+      "source": "マヒャド",
+      "translation": "玛夏德",
+      "tagged": "{{term:internal:マヒャド}}",
+      "decision": "不绑定",
+      "reason": "マヒャド及マヒャドぎり是独立冰系咒文或技能，不是麻痹状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0016",
+      "entries": [
+        4148,
+        4149,
+        4150
+      ],
+      "domain": "internal",
+      "source_term": "睡眠",
+      "source": "眠りをさそう攻撃でダメージを与えた上で睡眠状態にする。",
+      "translation": "用催眠的攻击造成伤害后使其入睡。",
+      "tagged": "用催眠的攻击造成伤害后使其{{term:internal:睡眠状態|1}}。",
+      "decision": "不绑定",
+      "reason": "完整睡眠状态已引用独立状态词条；该句需要的是动作变体，并非完整标签的字面形式。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0086",
+      "entries": [
+        4360,
+        4361
+      ],
+      "domain": "internal",
+      "source_term": "踊り",
+      "source": "さそうようなおどりで相手を踊り状態にする。",
+      "translation": "用诱惑的舞蹈，使对方起舞。",
+      "tagged": "用诱惑的舞蹈，使对方{{term:internal:踊り状態|1}}。",
+      "decision": "不绑定",
+      "reason": "完整舞蹈状态已引用状态词条，不应仅凭子串再绑定其他舞蹈词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0218",
+      "entries": [
+        4653,
+        4654,
+        4655
+      ],
+      "domain": "internal",
+      "source_term": "好物",
+      "source": "「虫系の魔物の好物はそりゃもう草しかないでしょ。言わなくてもわかるよね？",
+      "translation": "「虫系魔物的好物，那当然只有草啦。不说你也懂吧？",
+      "tagged": "「{{term:internal:虫系}}{{term:internal:魔物}}的好物，那当然只有草啦。不说你也懂吧？",
+      "decision": "待术语整理",
+      "reason": "原文好物保留作中文名词“好物”，但现有词条仅有动词“喜欢”；可考虑加入名词语境变体。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0266",
+      "entries": [
+        4792,
+        4793,
+        4794
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "source": "「敵の魔物にアイテムはじきを使うとモノを落とすかもしれないわよ！",
+      "translation": "「对敌人用弹飞道具，　　说不定能把东西　　打落下来哦！",
+      "tagged": "「对敌人用{{term:internal:アイテムはじき}}，　　说不定能把东西　　打落下来哦！",
+      "decision": "不绑定",
+      "reason": "中文把敌方魔物简化为“敌人”，没有保留魔物一词。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0556",
+      "entries": [
+        5503,
+        5504,
+        5505
+      ],
+      "domain": "internal",
+      "source_term": "好物",
+      "source": "「ダンスしてるとすごくおなかがすくのよね。ちなみに草が大好物よ。",
+      "translation": "「一跳起舞来，　　肚子就饿得厉害呢。　　顺便说，草是我的最爱哦。",
+      "tagged": "「一跳起舞来，　　肚子就饿得厉害呢。　　顺便说，草是我的{{term:internal:大好物|0}}哦。",
+      "decision": "不绑定",
+      "reason": "此处为完整术语大好物，已有对应标记；不能把子串当独立的好物。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2902",
+      "entries": [
+        11747,
+        11748,
+        11749
+      ],
+      "domain": "internal",
+      "source_term": "好物",
+      "source": "「植物系の魔物はな。やっぱり草系のモノが好物なんよ。とも食いってわけじゃないがな。",
+      "translation": "「植物系的魔物啊。　　就爱吃草类道具。　　这可不算同类相食啊。",
+      "tagged": "「{{term:internal:植物系}}的{{term:internal:魔物}}啊。　　就爱吃草类道具。　　这可不算同类相食啊。",
+      "decision": "待语境证据",
+      "reason": "原文好物译为“爱吃”，可能是送礼系统中的喜好；需确认是否应绑定或属于普通爱好。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3130",
+      "entries": [
+        12381,
+        12382,
+        12383
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "source": "「マタンゴって魔物はおばけキノコにダンスキャロットの組み合わせで生まれるんだって！",
+      "translation": "「听说给妖怪蘑菇　　配上跳舞胡萝卜，　　就能生出幻觉菇哦！",
+      "tagged": "「听说给{{term:atlas:おばけキノコ}}　　配上{{term:internal:ダンスキャロット}}，　　就能生出{{term:atlas:マタンゴ}}哦！",
+      "decision": "不绑定",
+      "reason": "中文已用怪物名或代词承接，省略了“魔物”类别词。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3338",
+      "entries": [
+        12919,
+        12920,
+        12921
+      ],
+      "domain": "internal",
+      "source_term": "好物",
+      "source": "「みゃおーん。好物のパンがコイしいのみゃ。獣系のさだめなのみゃっ。",
+      "translation": "「喵呜——。　　咱又馋面包了喵。　　这就是兽系的宿命喵。",
+      "tagged": "「喵呜——。　　咱又馋{{term:internal:パン}}了喵。　　这就是{{term:internal:獣系}}的宿命喵。",
+      "decision": "不绑定",
+      "reason": "中文用“馋”等动词改写，没有保留好物这一名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3474",
+      "entries": [
+        13316,
+        13317,
+        13318
+      ],
+      "domain": "internal",
+      "source_term": "ワナ",
+      "source": "「トラバサミのワナにつかまったら方向キーであばれりゃいつかはずれるぜ。",
+      "translation": "「要是被捕兽夹夹住，　　就用方向键挣扎，　　过一会儿夹子就松开了。",
+      "tagged": "「要是被{{term:internal:トラバサミ}}夹住，　　就用方向键挣扎，　　过一会儿夹子就松开了。",
+      "decision": "不绑定",
+      "reason": "译文仅保留捕兽夹完整名称，原文陷阱一词被吸收进名称，没有独立译文可绑定。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3582",
+      "entries": [
+        13569,
+        13570,
+        13571
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "source": "「ホロゴーストはあやしいカゲに闇の司祭を配合して生み出される魔物らしいわ……。",
+      "translation": "「听说给可疑之影　　配上暗之司祭，　　就能生出残暴鬼魂……。",
+      "tagged": "「听说给{{term:internal:あやしいカゲ}}　　{{term:internal:配合|1}}{{term:internal:闇の司祭}}，　　就能生出{{term:internal:ホロゴースト}}……。",
+      "decision": "不绑定",
+      "reason": "中文已用怪物名或代词承接，省略了“魔物”类别词。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3716",
+      "entries": [
+        13899,
+        13900,
+        13901
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "source": "「今までニンゲンにはいてた炎をおなじ魔物にはくのは気がひけるよなあ……。",
+      "translation": "「以前一直　　对人类喷的火，现在要对同类喷　　有点过意不去啊……。",
+      "tagged": "「以前一直　　对人类喷的火，现在要对同类喷　　有点过意不去啊……。",
+      "decision": "不绑定",
+      "reason": "原文魔物在中文根据上下文译为“同类”，没有保留魔物名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:4026",
+      "entries": [
+        14373,
+        14374,
+        14375,
+        14376
+      ],
+      "domain": "internal",
+      "source_term": "踊り",
+      "source": "「ブラックルーンとおどりをおどりし魔物そして『踊り草』からグリゴンダンスがみちびかれる……。",
+      "translation": "「给黑符文配上善舞的魔物，　　再送上『舞蹈草』，　　便能唤来格里贡舞者……。",
+      "tagged": "「给{{term:internal:ブラックルーン}}配上善舞的{{term:internal:魔物}}，　　再送上『{{term:internal:踊り草}}』，　　便能唤来{{term:internal:グリゴンダンス}}……。",
+      "decision": "不绑定",
+      "reason": "踊り草是独立道具名称；不能把名称内部片段绑定为舞蹈技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0994",
+      "entries": [
+        3056,
+        3057
+      ],
+      "domain": "internal",
+      "source_term": "踊り",
+      "source": "ランス「敵の魔物からの毒攻撃や踊り攻撃を無効化するなど……",
+      "translation": "兰斯「能把敌人的毒攻击　　和舞蹈攻击无效化等等……",
+      "tagged": "{{term:internal:ランス}}「能把敌人的毒攻击　　和舞蹈攻击无效化等等……",
+      "decision": "不绑定",
+      "reason": "此处是舞蹈攻击的类别描述，并非特定舞蹈能力名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0994",
+      "entries": [
+        3056,
+        3057
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "source": "ランス「敵の魔物からの毒攻撃や踊り攻撃を無効化するなど……",
+      "translation": "兰斯「能把敌人的毒攻击　　和舞蹈攻击无效化等等……",
+      "tagged": "{{term:internal:ランス}}「能把敌人的毒攻击　　和舞蹈攻击无效化等等……",
+      "decision": "不绑定",
+      "reason": "中文把敌方魔物简化为“敌人”，没有保留魔物一词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1022",
+      "entries": [
+        3131,
+        3132,
+        3133,
+        3134
+      ],
+      "domain": "internal",
+      "source_term": "水路",
+      "source": "ランス「水路にはいれるスカイフロッグやぐんたいガニなどと合体して乗れば……",
+      "translation": "兰斯「和能下水的天空蛙或军队蟹等合体后骑乘的话……",
+      "tagged": "{{term:internal:ランス}}「和能下水的{{term:internal:スカイフロッグ}}或{{term:atlas:ぐんたいガニ}}等{{term:internal:合体}}后骑乘的话……",
+      "decision": "待术语整理",
+      "reason": "水路译成“水”，是对地点的语境简写；需要确认是否应建立简写变体。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1209",
+      "entries": [
+        3677,
+        3678,
+        3679
+      ],
+      "domain": "internal",
+      "source_term": "魔物",
+      "source": "＊「なんだかおマヌケな魔物っポねえ。勇者様ならいっぱつでやっつけられそうポね。",
+      "translation": "＊「听着就傻乎乎的波。　　勇者大人出手的话，　　说不定一下就能打倒它波。",
+      "tagged": "＊「听着就傻乎乎的波。　　勇者大人出手的话，　　说不定一下就能打倒它波。",
+      "decision": "不绑定",
+      "reason": "中文已用怪物名或代词承接，省略了“魔物”类别词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0206",
+      "entries": [
+        894
+      ],
+      "domain": "internal",
+      "source_term": "好物",
+      "source": "キュリオ「おにくは魔物の大好物！！",
+      "translation": "库里奥「肉是魔物的最爱！！",
+      "tagged": "{{term:internal:キュリオ}}「肉是{{term:internal:魔物}}的{{term:internal:大好物|0}}！！",
+      "decision": "不绑定",
+      "reason": "此处为完整术语大好物，已有对应标记；不能把子串当独立的好物。"
+    }
+  ]
+}

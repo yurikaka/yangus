@@ -1,0 +1,12 @@
+{
+  "reason": "原版名称列表有独立的「不思議の水差し」，先建立独立词条并保持现译，不与其他水壶名称合并。",
+  "changes": [
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2583,
+      "id": "83:0246",
+      "before": "不可思议的水壶",
+      "after": "{{term:internal:不思議の水差し}}"
+    }
+  ]
+}

@@ -151,9 +151,19 @@ TENSION_TUTORIAL=json.loads((ROOT/'reports/斗志教程蓄力语境绑定.json')
 TENSION_TUTORIAL_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in TENSION_TUTORIAL}
 BREED_VERBS=json.loads((ROOT/'reports/怪物配方配合动词语境绑定.json').read_text(encoding='utf-8'))['changes']
 BREED_VERBS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in BREED_VERBS}
+MYSTERY_PITCHER=json.loads((ROOT/'reports/不可思议水壶名称绑定.json').read_text(encoding='utf-8'))['changes']
+MYSTERY_PITCHER_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MYSTERY_PITCHER}
+FAVORITE_NOUN=json.loads((ROOT/'reports/好物名词语境绑定.json').read_text(encoding='utf-8'))['changes']
+FAVORITE_NOUN_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in FAVORITE_NOUN}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in FAVORITE_NOUN_BEFORE:
+  before,after=FAVORITE_NOUN_BEFORE[key]
+  if value==after:value=before
+ if key in MYSTERY_PITCHER_BEFORE:
+  before,after=MYSTERY_PITCHER_BEFORE[key]
+  if value==after:value=before
  if key in BREED_VERBS_BEFORE:
   before,after=BREED_VERBS_BEFORE[key]
   if value==after:value=before

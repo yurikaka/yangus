@@ -35,12 +35,12 @@ def dependencies(text, registry):
     return result
 
 
-def scan():
+def scan(minimum_length=3):
     registry = term_tokens.load_registry()
     terms = collections.defaultdict(list)
     for domain, items in registry.items():
         for key, values in items.items():
-            if len(key) < 3 or ':' in key or (domain == 'internal' and key in registry['atlas']):
+            if len(key) < minimum_length or ':' in key or (domain == 'internal' and key in registry['atlas']):
                 continue
             terms[key].append((domain, [term_tokens.expand(v, registry) for v in values]))
     trie = audit_overlapping_literal_terms.build_trie(terms)
@@ -71,8 +71,8 @@ def scan():
                     rows.append({'path': rel, 'id': ident, 'entries': [i for i, _ in group],
                                  'source_term': key, 'domain': domain, 'variants': variants,
                                  'source': source, 'translation': translated, 'tagged': tagged})
-    return {'method': '逐记录拼接原文并移除空白，查找不少于三个字符的全部图鉴及内部词条；排除当前记录已引用该词或包含不少于两字的现译变体的情况。',
-            'limitations': '候选不等于遗漏：可能是普通词、代词、不同完整名称的子串或跨词重叠。未收录名称、短于三个字符的词、异体、动态字节、空白不同的译文以及恰好含现译但未绑定的情况可能漏检；不扫描含冒号的内部编号或虚拟词条。须逐项核实。',
+    return {'method': f'逐记录拼接原文并移除空白，查找不少于{minimum_length}个字符的全部图鉴及内部词条；排除当前记录已引用该词或包含不少于两字的现译变体的情况。',
+            'limitations': f'候选不等于遗漏：可能是普通词、代词、不同完整名称的子串或跨词重叠。未收录名称、短于{minimum_length}个字符的词、异体、动态字节、空白不同的译文以及恰好含现译但未绑定的情况可能漏检；不扫描含冒号的内部编号或虚拟词条。须逐项核实。',
             'input_sha256': hashes,
             'glossary_sha256': {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
                                 for p in (term_tokens.ATLAS, term_tokens.INTERNAL)},
@@ -82,8 +82,9 @@ def scan():
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--minimum-length', type=int, default=3, choices=(2, 3))
     args = parser.parse_args()
-    result = scan()
+    result = scan(args.minimum_length)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print('candidates', result['count'])
 

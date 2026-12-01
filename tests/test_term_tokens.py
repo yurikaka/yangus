@@ -131,10 +131,15 @@ class TermTokenTests(unittest.TestCase):
  def test_favorite_context_follows_base_and_complete_term(self):
   registry=term_tokens.load_registry();marker='{{term:internal:大好物|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'最喜欢')
-  registry['internal']['好物']=['喜爱']
+  registry['internal']['好物'][0]='喜爱'
   self.assertEqual(term_tokens.expand(marker,registry),'最喜爱')
   registry['internal']['大好物'][1]='最中意'
   self.assertEqual(term_tokens.expand(marker,registry),'最中意')
+ def test_favorite_noun_variant_is_editable(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:好物|1}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'好物')
+  registry['internal']['好物'][1]='喜爱之物'
+  self.assertEqual(term_tokens.expand(marker,registry),'喜爱之物')
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')
@@ -147,6 +152,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertIn('配上',term_tokens.expand(row['translation'],registry))
   registry['internal']['配合'][1]='融合上'
   self.assertIn('融合上',term_tokens.expand(row['translation'],registry))
+ def test_mysterious_pitcher_is_independent_from_tree_pitcher(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:不思議の水差し}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'不可思议的水壶')
+  registry['internal']['大樹の水差し']=['新大树水壶']
+  self.assertEqual(term_tokens.expand(marker,registry),'不可思议的水壶')
+  registry['internal']['不思議の水差し']=['新名称']
+  self.assertEqual(term_tokens.expand(marker,registry),'新名称')
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]
