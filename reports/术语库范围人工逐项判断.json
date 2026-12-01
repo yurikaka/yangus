@@ -964,6 +964,557 @@
         "tagged": "在名为{{term:internal:パルミド地方|1}}里\t某个地方",
         "kind": "text_dependency"
       }
+    },
+    {
+      "domain": "internal",
+      "source": "マホトーン",
+      "category": "咒文",
+      "translations": [
+        "玛霍托恩"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列正式咒文名称，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f1:0025",
+        "entries": [
+          155
+        ],
+        "source": "マホトーンされて魔法が使えない",
+        "tagged": "受到{{term:internal:マホトーン}}影响，无法使用魔法"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "スライム系",
+      "category": "怪物系别",
+      "translations": [
+        "史莱姆系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0007",
+        "entries": [
+          190
+        ],
+        "source": "スライム系",
+        "tagged": "{{term:internal:スライム系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "獣系",
+      "category": "怪物系别",
+      "translations": [
+        "兽系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0008",
+        "entries": [
+          191
+        ],
+        "source": "獣系",
+        "tagged": "{{term:internal:獣系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "鳥系",
+      "category": "怪物系别",
+      "translations": [
+        "鸟系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0009",
+        "entries": [
+          192
+        ],
+        "source": "鳥系",
+        "tagged": "{{term:internal:鳥系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "悪魔系",
+      "category": "怪物系别",
+      "translations": [
+        "恶魔系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0010",
+        "entries": [
+          193
+        ],
+        "source": "悪魔系",
+        "tagged": "{{term:internal:悪魔系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ドラゴン系",
+      "category": "怪物系别",
+      "translations": [
+        "龙系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0011",
+        "entries": [
+          194
+        ],
+        "source": "ドラゴン系",
+        "tagged": "{{term:internal:ドラゴン系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "植物系",
+      "category": "怪物系别",
+      "translations": [
+        "植物系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0012",
+        "entries": [
+          195
+        ],
+        "source": "植物系",
+        "tagged": "{{term:internal:植物系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "虫系",
+      "category": "怪物系别",
+      "translations": [
+        "虫系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0013",
+        "entries": [
+          196
+        ],
+        "source": "虫系",
+        "tagged": "{{term:internal:虫系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ゾンビ系",
+      "category": "怪物系别",
+      "translations": [
+        "僵尸系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0014",
+        "entries": [
+          197
+        ],
+        "source": "ゾンビ系",
+        "tagged": "{{term:internal:ゾンビ系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "水系",
+      "category": "怪物系别",
+      "translations": [
+        "水系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0015",
+        "entries": [
+          198
+        ],
+        "source": "水系",
+        "tagged": "{{term:internal:水系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "物質系",
+      "category": "怪物系别",
+      "translations": [
+        "物质系"
+      ],
+      "decision": "保留",
+      "reason": "游戏中正式的怪物系别名称，保留完整类别名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0016",
+        "entries": [
+          199
+        ],
+        "source": "物質系",
+        "tagged": "{{term:internal:物質系}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "少年ヤンガス",
+      "category": "作品名称组成",
+      "translations": [
+        "少年{{term:atlas:ヤンガス}}"
+      ],
+      "decision": "保留",
+      "reason": "本作作品名称的组成部分，供既有复合标题引用。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f3:0003",
+        "entries": [
+          412
+        ],
+        "source": "少年ヤンガスのテーマ",
+        "tagged": "{{term:internal:少年ヤンガス}}主题曲"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "大混乱のテーマ",
+      "category": "曲目名称",
+      "translations": [
+        "大混乱主题曲"
+      ],
+      "decision": "保留",
+      "reason": "游戏中具体曲目标题。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f3:0014",
+        "entries": [
+          423
+        ],
+        "source": "大混乱のテーマ",
+        "tagged": "{{term:internal:大混乱のテーマ}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ロトの盾",
+      "category": "装备",
+      "translations": [
+        "洛特之盾"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列具名装备，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "01:0019",
+        "entries": [
+          389
+        ],
+        "source": "ロトの盾",
+        "tagged": "{{term:internal:ロトの盾}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ロトの剣",
+      "category": "装备",
+      "translations": [
+        "洛特之剑"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列具名装备，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "00:0046",
+        "entries": [
+          463
+        ],
+        "source": "ロトの剣",
+        "tagged": "{{term:internal:ロトの剣}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "レミーラ",
+      "category": "咒文",
+      "translations": [
+        "雷米拉"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列正式咒文名称，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "6e:0027",
+        "entries": [
+          1339,
+          1340,
+          1341,
+          1342
+        ],
+        "source": "読むと今いるフロアの地形とモンスターやアイテムの位置が見える「レミーラ状態」になるぞ。",
+        "tagged": "阅读后可以看清当前楼层的地形以及怪物和道具的位置，进入「{{term:internal:レミーラ}}状态」。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "マージリンリン",
+      "category": "怪物名",
+      "translations": [
+        "法师{{term:internal:リンリン}}"
+      ],
+      "decision": "保留",
+      "reason": "本作具体怪物名称的既有写法，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0269",
+        "entries": [
+          1953
+        ],
+        "source": "マージリンリン",
+        "tagged": "{{term:internal:マージリンリン}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "マジックバリア",
+      "category": "咒文",
+      "translations": [
+        "魔法屏障"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列正式咒文名称，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "81:0259",
+        "entries": [
+          551
+        ],
+        "source": "マジックバリアの効果がきれた。",
+        "tagged": "{{term:internal:マジックバリア}}的效果消失了。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "少年ヤンガスと不思議のダンジョン",
+      "category": "作品名称",
+      "translations": [
+        "{{term:internal:少年ヤンガス}}与{{term:internal:不思議のダンジョン}}"
+      ],
+      "decision": "保留",
+      "reason": "本作完整作品名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "84:0008",
+        "entries": [
+          1345,
+          1346,
+          1347,
+          1348,
+          1349
+        ],
+        "source": "スロットのメモリーカードには少年ヤンガスと不思議のダンジョンのセーブデータがありません。",
+        "tagged": "卡槽的记忆卡中没有《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的存档数据。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "デロデロ　カイダーン",
+      "category": "剧情咒语",
+      "translations": [
+        "黏糊糊　阶梯—"
+      ],
+      "decision": "保留",
+      "reason": "本作剧情中的具名咒语，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "82:0086",
+        "entries": [
+          1783,
+          1784
+        ],
+        "source": "ヤンガスは　「デロデロ　カイダーン」ととなえてみた。",
+        "tagged": "{{term:atlas:ヤンガス}}试着念出了「{{term:internal:デロデロ　カイダーン}}」。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "まーじりんりん",
+      "category": "怪物名",
+      "translations": [
+        "{{term:internal:マージリンリン}}"
+      ],
+      "decision": "保留",
+      "reason": "本作具体怪物名称的既有写法，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:0294",
+        "entries": [
+          4873,
+          4874,
+          4875
+        ],
+        "source": "「ごーるどまんト　　めかにっくナ　トリノマモノデ　　まーじりんりんガ　ウマレマス。",
+        "tagged": "「{{term:internal:ごーるどまん}}与　　机械类的鸟魔物结合，　　就能培育出{{term:internal:まーじりんりん}}。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ごーるどまん",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ゴールドマン}}"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列或本作中的具体怪物名称，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:0294",
+        "entries": [
+          4873,
+          4874,
+          4875
+        ],
+        "source": "「ごーるどまんト　　めかにっくナ　トリノマモノデ　　まーじりんりんガ　ウマレマス。",
+        "tagged": "「{{term:internal:ごーるどまん}}与　　机械类的鸟魔物结合，　　就能培育出{{term:internal:まーじりんりん}}。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "トロール",
+      "category": "怪物",
+      "translations": [
+        "大食人魔"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列或本作中的具体怪物名称，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:0600",
+        "entries": [
+          5629,
+          5630,
+          5631
+        ],
+        "source": "「トロルと　トロールは　　いわば　分家と　本家。　　トロールが　えらいんざます。",
+        "tagged": "「{{term:atlas:トロル}}和{{term:internal:トロール}}，　　可以说是分家和本家。　　我们{{term:internal:トロール}}才了不起喳。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "メタルクィーン",
+      "category": "怪物",
+      "translations": [
+        "金属{{term:atlas:スライム}}女王"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列或本作中的具体怪物名称，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:1576",
+        "entries": [
+          8259,
+          8260,
+          8261,
+          8262
+        ],
+        "source": "「私は　メタルクィーンの　　よ。いいこと　　　私のことは　女王様と　お呼び！",
+        "tagged": "「我乃{{term:internal:メタルクィーン}}　哦。听好了，　　要叫我女王大人！"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "モリー・フラッシュ・スペシャル",
+      "category": "招式",
+      "translations": [
+        "{{term:internal:モリー・フラッシュ}}·特别版"
+      ],
+      "decision": "保留",
+      "reason": "莫力的具名招式，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4745.json",
+        "id": "83:0080",
+        "entries": [
+          620
+        ],
+        "source": "モリー「モリー・フラッシュ・スペシャルッ！",
+        "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・スペシャル}}！"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "モリー・フラッシュ",
+      "category": "招式",
+      "translations": [
+        "{{term:atlas:モリー}}·闪光"
+      ],
+      "decision": "保留",
+      "reason": "莫力的具名招式，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4752.json",
+        "id": "83:0052",
+        "entries": [
+          567
+        ],
+        "source": "モリー「そして　モリー・フラッシュ！！",
+        "tagged": "{{term:atlas:モリー}}「然后就是{{term:internal:モリー・フラッシュ}}！！"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ポポー日",
+      "category": "虚构日期",
+      "translations": [
+        "波波—日"
+      ],
+      "decision": "保留",
+      "reason": "本作世界中的虚构日期名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4753.json",
+        "id": "83:0487",
+        "entries": [
+          1745,
+          1746,
+          1747
+        ],
+        "source": "『ポタ月ポポー日　はれ　今日は　魔法屋に行ってきました。　やはり　茶のみ友だちは　いいものですポ。",
+        "tagged": "『波塔月{{term:internal:ポポー日}}，晴　今天去了{{term:internal:魔法屋|0}}。　果然，还是有个能一起喝茶的朋友好波。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "モリー・フラッシュ・ダイナマイト",
+      "category": "招式",
+      "translations": [
+        "{{term:internal:モリー・フラッシュ}}·劲爆版"
+      ],
+      "decision": "保留",
+      "reason": "莫力的具名招式，保留以统一名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4768.json",
+        "id": "83:0148",
+        "entries": [
+          880
+        ],
+        "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+        "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！"
+      }
     }
   ]
 }

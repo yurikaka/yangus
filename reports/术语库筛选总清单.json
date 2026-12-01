@@ -3,7 +3,7 @@
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
     "translation/part21_full_draft.json": "35699279da8cdf922b42519d2e29059df74b07b699eb035161f3bb16d1f79e5a",
-    "reports/术语库范围人工逐项判断.json": "6d10e56e6a4adce2832b7dfee96f6eea3e4418e17eb1728398b2cc281fa72e31",
+    "reports/术语库范围人工逐项判断.json": "b8b1db2312156524cdedd0a94b53192b9c01b8c384245ec45decd178ce6087c5",
     "translation/battle_messages_draft.json": "095e337838e14669cb319e5d5230c494591bdebbf59e04654fd7a38ae9b7eab3",
     "translation/opening_events_draft.json": "a33b86e50037d768ad4859a56fe8ddfc8e112392cc822434d2e8c0ccfc130c43",
     "translation/shared_scenes/slot-4742.json": "3cec97873b39db0f2980a67ee588a7f46bbbe958c99d34ec6c1bf5270b37011e",
@@ -13,14 +13,17 @@
     "translation/shared_scenes/slot-4758.json": "0d9798f6b600477c1c5be0c5e52d4e826f5747ebeafad999597ee29b51af567e",
     "translation/shared_scenes/slot-4768.json": "b66a4952365fd33c70efbecef12b35175df5bff54fd7f4e77fd497bbe21a9e61",
     "translation/mov00_prologue_draft.json": "7cd7d3c533dd20c2c26b506fef71336abe4756f0bfa3cb621a977f20a3da5a1d",
+    "translation/shared_scenes/slot-4745.json": "e7ff92b9da6fc93b38f419c3da67b11c5f0f443b66ec54aa5b5649c99332c8af",
+    "translation/shared_scenes/slot-4752.json": "acab233178c2e2ffb66ec312e39f5ea220361e718e6bb60ef1bc1e56ac045832",
+    "translation/shared_scenes/slot-4753.json": "f655c39e455c2d309513ea1ad186b7bdc040be35bf82876ebe853e2278048550",
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
     "translation/glossary_internal.json": "8405bdbcde13096141c195406ae03dacaadb1c388ff53dc8b6a2527a9ea8032a"
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 50,
+    "人工核对保留": 78,
     "名册依据": 1125,
-    "待人工核对": 118
+    "待人工核对": 90
   },
   "entries": [
     {
@@ -13561,8 +13564,18 @@
       "translations": [
         "大食人魔"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:0600",
+        "entries": [
+          5629,
+          5630,
+          5631
+        ],
+        "source": "「トロルと　トロールは　　いわば　分家と　本家。　　トロールが　えらいんざます。",
+        "tagged": "「{{term:atlas:トロル}}和{{term:internal:トロール}}，　　可以说是分家和本家。　　我们{{term:internal:トロール}}才了不起喳。"
+      },
       "documented_basis": "4767审查及 translation/glossary_official.tsv 对照"
     },
     {
@@ -13998,8 +14011,18 @@
       "translations": [
         "波波—日"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4753.json",
+        "id": "83:0487",
+        "entries": [
+          1745,
+          1746,
+          1747
+        ],
+        "source": "『ポタ月ポポー日　はれ　今日は　魔法屋に行ってきました。　やはり　茶のみ友だちは　いいものですポ。",
+        "tagged": "『波塔月{{term:internal:ポポー日}}，晴　今天去了{{term:internal:魔法屋|0}}。　果然，还是有个能一起喝茶的朋友好波。"
+      },
       "documented_basis": "slot-4753.json 83:0487，与公告和相邻日记的ポポ日／ポポポ日对照"
     },
     {
@@ -14291,8 +14314,16 @@
       "translations": [
         "法师{{term:internal:リンリン}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0269",
+        "entries": [
+          1953
+        ],
+        "source": "マージリンリン",
+        "tagged": "{{term:internal:マージリンリン}}"
+      },
       "documented_basis": "图鉴与伙伴配合提示"
     },
     {
@@ -14302,8 +14333,18 @@
       "translations": [
         "{{term:internal:マージリンリン}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:0294",
+        "entries": [
+          4873,
+          4874,
+          4875
+        ],
+        "source": "「ごーるどまんト　　めかにっくナ　トリノマモノデ　　まーじりんりんガ　ウマレマス。",
+        "tagged": "「{{term:internal:ごーるどまん}}与　　机械类的鸟魔物结合，　　就能培育出{{term:internal:まーじりんりん}}。"
+      },
       "documented_basis": "图鉴与伙伴配合提示"
     },
     {
@@ -14375,8 +14416,17 @@
       "translations": [
         "黏糊糊　阶梯—"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "82:0086",
+        "entries": [
+          1783,
+          1784
+        ],
+        "source": "ヤンガスは　「デロデロ　カイダーン」ととなえてみた。",
+        "tagged": "{{term:atlas:ヤンガス}}试着念出了「{{term:internal:デロデロ　カイダーン}}」。"
+      },
       "documented_basis": "共享场景 4757 槽 83:0094 和剧情战斗 82:0086"
     },
     {
@@ -14386,8 +14436,16 @@
       "translations": [
         "洛特之剑"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "00:0046",
+        "entries": [
+          463
+        ],
+        "source": "ロトの剣",
+        "tagged": "{{term:internal:ロトの剣}}"
+      },
       "documented_basis": "槽4787装备名及外部术语表对照"
     },
     {
@@ -14397,8 +14455,16 @@
       "translations": [
         "洛特之盾"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "01:0019",
+        "entries": [
+          389
+        ],
+        "source": "ロトの盾",
+        "tagged": "{{term:internal:ロトの盾}}"
+      },
       "documented_basis": "槽4787装备名及外部术语表对照"
     },
     {
@@ -14829,8 +14895,16 @@
       "translations": [
         "物质系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0016",
+        "entries": [
+          199
+        ],
+        "source": "物質系",
+        "tagged": "{{term:internal:物質系}}"
+      },
       "documented_basis": "4758:83:0148、菜单 menu_catalog_draft 与道具说明现用"
     },
     {
@@ -15144,8 +15218,19 @@
       "translations": [
         "金属{{term:atlas:スライム}}女王"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:1576",
+        "entries": [
+          8259,
+          8260,
+          8261,
+          8262
+        ],
+        "source": "「私は　メタルクィーンの　　よ。いいこと　　　私のことは　女王様と　お呼び！",
+        "tagged": "「我乃{{term:internal:メタルクィーン}}　哦。听好了，　　要叫我女王大人！"
+      },
       "documented_basis": "战斗伙伴对白 8c:1576 当前译文"
     },
     {
@@ -15179,8 +15264,18 @@
       "translations": [
         "{{term:atlas:ゴールドマン}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:0294",
+        "entries": [
+          4873,
+          4874,
+          4875
+        ],
+        "source": "「ごーるどまんト　　めかにっくナ　トリノマモノデ　　まーじりんりんガ　ウマレマス。",
+        "tagged": "「{{term:internal:ごーるどまん}}与　　机械类的鸟魔物结合，　　就能培育出{{term:internal:まーじりんりん}}。"
+      },
       "documented_basis": "当前结构化文本中的日文与既有术语逐项对应"
     },
     {
@@ -15448,8 +15543,16 @@
       "translations": [
         "玛霍托恩"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f1:0025",
+        "entries": [
+          155
+        ],
+        "source": "マホトーンされて魔法が使えない",
+        "tagged": "受到{{term:internal:マホトーン}}影响，无法使用魔法"
+      },
       "documented_basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Fizzle"
     },
     {
@@ -15886,8 +15989,16 @@
       "translations": [
         "魔法屏障"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "81:0259",
+        "entries": [
+          551
+        ],
+        "source": "マジックバリアの効果がきれた。",
+        "tagged": "{{term:internal:マジックバリア}}的效果消失了。"
+      },
       "documented_basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Magic_Barrier"
     },
     {
@@ -22289,8 +22400,16 @@
       "translations": [
         "{{term:atlas:モリー}}·闪光"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4752.json",
+        "id": "83:0052",
+        "entries": [
+          567
+        ],
+        "source": "モリー「そして　モリー・フラッシュ！！",
+        "tagged": "{{term:atlas:モリー}}「然后就是{{term:internal:モリー・フラッシュ}}！！"
+      },
       "documented_basis": "莫力的招式对白"
     },
     {
@@ -22300,8 +22419,16 @@
       "translations": [
         "{{term:internal:モリー・フラッシュ}}·特别版"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4745.json",
+        "id": "83:0080",
+        "entries": [
+          620
+        ],
+        "source": "モリー「モリー・フラッシュ・スペシャルッ！",
+        "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・スペシャル}}！"
+      },
       "documented_basis": "莫力的招式对白"
     },
     {
@@ -22311,8 +22438,16 @@
       "translations": [
         "{{term:internal:モリー・フラッシュ}}·劲爆版"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4768.json",
+        "id": "83:0148",
+        "entries": [
+          880
+        ],
+        "source": "モリー「モリー・フラッシュ・ダイナマイトッ！",
+        "tagged": "{{term:atlas:モリー}}「{{term:internal:モリー・フラッシュ・ダイナマイト}}！"
+      },
       "documented_basis": "莫力的招式对白"
     },
     {
@@ -22322,8 +22457,16 @@
       "translations": [
         "少年{{term:atlas:ヤンガス}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f3:0003",
+        "entries": [
+          412
+        ],
+        "source": "少年ヤンガスのテーマ",
+        "tagged": "{{term:internal:少年ヤンガス}}主题曲"
+      },
       "documented_basis": "游戏存档提示与乐曲名称中的作品标题"
     },
     {
@@ -22333,8 +22476,20 @@
       "translations": [
         "{{term:internal:少年ヤンガス}}与{{term:internal:不思議のダンジョン}}"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "84:0008",
+        "entries": [
+          1345,
+          1346,
+          1347,
+          1348,
+          1349
+        ],
+        "source": "スロットのメモリーカードには少年ヤンガスと不思議のダンジョンのセーブデータがありません。",
+        "tagged": "卡槽的记忆卡中没有《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的存档数据。"
+      },
       "documented_basis": "游戏存档提示与乐曲名称中的作品标题"
     },
     {
@@ -28780,8 +28935,19 @@
       "translations": [
         "雷米拉"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "6e:0027",
+        "entries": [
+          1339,
+          1340,
+          1341,
+          1342
+        ],
+        "source": "読むと今いるフロアの地形とモンスターやアイテムの位置が見える「レミーラ状態」になるぞ。",
+        "tagged": "阅读后可以看清当前楼层的地形以及怪物和道具的位置，进入「{{term:internal:レミーラ}}状态」。"
+      },
       "documented_basis": "レミーラの巻物与レミーラ状態的现用译文"
     },
     {
@@ -28802,8 +28968,16 @@
       "translations": [
         "大混乱主题曲"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f3:0014",
+        "entries": [
+          423
+        ],
+        "source": "大混乱のテーマ",
+        "tagged": "{{term:internal:大混乱のテーマ}}"
+      },
       "documented_basis": "菜单 f3:0014"
     },
     {
@@ -28998,8 +29172,16 @@
       "translations": [
         "史莱姆系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0007",
+        "entries": [
+          190
+        ],
+        "source": "スライム系",
+        "tagged": "{{term:internal:スライム系}}"
+      },
       "documented_basis": "原版 ed 系别表及道具、能力和怪物对话"
     },
     {
@@ -29009,8 +29191,16 @@
       "translations": [
         "龙系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0011",
+        "entries": [
+          194
+        ],
+        "source": "ドラゴン系",
+        "tagged": "{{term:internal:ドラゴン系}}"
+      },
       "documented_basis": "原版 ed 系别表及道具、能力和怪物对话"
     },
     {
@@ -29020,8 +29210,16 @@
       "translations": [
         "兽系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0008",
+        "entries": [
+          191
+        ],
+        "source": "獣系",
+        "tagged": "{{term:internal:獣系}}"
+      },
       "documented_basis": "原版 ed 系别表及道具、能力和怪物对话"
     },
     {
@@ -29031,8 +29229,16 @@
       "translations": [
         "鸟系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0009",
+        "entries": [
+          192
+        ],
+        "source": "鳥系",
+        "tagged": "{{term:internal:鳥系}}"
+      },
       "documented_basis": "原版 ed 系别表及道具、能力和怪物对话"
     },
     {
@@ -29042,8 +29248,16 @@
       "translations": [
         "植物系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0012",
+        "entries": [
+          195
+        ],
+        "source": "植物系",
+        "tagged": "{{term:internal:植物系}}"
+      },
       "documented_basis": "原版 ed 系别表及道具、能力和怪物对话"
     },
     {
@@ -29053,8 +29267,16 @@
       "translations": [
         "虫系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0013",
+        "entries": [
+          196
+        ],
+        "source": "虫系",
+        "tagged": "{{term:internal:虫系}}"
+      },
       "documented_basis": "原版 ed 系别表及道具、能力和怪物对话"
     },
     {
@@ -29064,8 +29286,16 @@
       "translations": [
         "恶魔系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0010",
+        "entries": [
+          193
+        ],
+        "source": "悪魔系",
+        "tagged": "{{term:internal:悪魔系}}"
+      },
       "documented_basis": "原版 ed 系别表及道具、能力和怪物对话"
     },
     {
@@ -29075,8 +29305,16 @@
       "translations": [
         "僵尸系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0014",
+        "entries": [
+          197
+        ],
+        "source": "ゾンビ系",
+        "tagged": "{{term:internal:ゾンビ系}}"
+      },
       "documented_basis": "原版 ed 系别表及道具、能力和怪物对话"
     },
     {
@@ -29086,8 +29324,16 @@
       "translations": [
         "水系"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "e6:0015",
+        "entries": [
+          198
+        ],
+        "source": "水系",
+        "tagged": "{{term:internal:水系}}"
+      },
       "documented_basis": "原版 ed 系别表及道具、能力和怪物对话"
     },
     {
