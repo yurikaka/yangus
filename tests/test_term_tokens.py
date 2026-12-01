@@ -6,8 +6,15 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_glossary_scope,audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_functions_cleanup(registry):
+def registry_before_mechanics_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/普通机制状态及身份退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ return old
+
+def registry_before_functions_cleanup(registry):
+ old=registry_before_mechanics_cleanup(registry)
  report=json.loads((ROOT/'reports/普通功能类别与操作退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -513,16 +520,9 @@ class TermTokenTests(unittest.TestCase):
    registry['internal'][key][index]='更新的完整称谓'
    self.assertIn('更新的完整称谓',term_tokens.expand(row['translation'],registry))
    registry['internal'][key][index]=previous
- def test_gift_breeding_complete_term_and_components(self):
-  registry=term_tokens.load_registry();marker='{{term:internal:おくりもの配合}}'
-  self.assertEqual(term_tokens.expand(marker,registry),'赠礼配合')
-  registry['internal']['おくりもの配合']=['功能新名称']
-  changes=json.loads((ROOT/'reports/完整赠礼配合与重复类别术语绑定.json').read_text(encoding='utf-8'))['changes']
-  bound=[c for c in changes if marker in c['after']]
-  self.assertEqual(len(bound),5)
-  for c in bound:
-   row=json.loads((ROOT/c['path']).read_text(encoding='utf-8'))[c['entry']]
-   self.assertIn('功能新名称',term_tokens.expand(row['translation'],registry))
+ def test_generic_breeding_label_is_literal(self):
+  registry=term_tokens.load_registry()
+  self.assertNotIn('おくりもの配合',registry['internal'])
  def test_ruins_name_updates_all_bound_text_and_compounds(self):
   registry=term_tokens.load_registry()
   marker='{{term:internal:カンダタ遺跡}}'
@@ -540,16 +540,9 @@ class TermTokenTests(unittest.TestCase):
   registry=term_tokens.load_registry();registry['internal']['パルミド']=['新地名']
   self.assertEqual(term_tokens.expand('{{term:internal:パルミド地方|0}}',registry),'新地名地区')
   self.assertEqual(term_tokens.expand('{{term:internal:パルミド地方|1}}',registry),'新地名的地区')
- def test_registration_badge_updates_all_bound_occurrences(self):
-  registry=term_tokens.load_registry();registry['internal']['とうろくバッジ']=['新徽章']
-  changes=json.loads((ROOT/'reports/登记徽章系统术语绑定.json').read_text(encoding='utf-8'))['changes']
-  self.assertEqual(len(changes),187)
-  files={}
-  for change in changes:
-   path=change['path']
-   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
-   row=files[path][change['entry']]
-   self.assertIn('新徽章',term_tokens.expand(row['translation'],registry))
+ def test_registration_badge_is_literal(self):
+  registry=term_tokens.load_registry()
+  self.assertNotIn('とうろくバッジ',registry['internal'])
  def test_stone_and_baby_terms_update_reviewed_text(self):
   registry=term_tokens.load_registry()
   self.assertEqual(term_tokens.expand('{{term:internal:リレミトストーン}}',registry),'里雷米特石')
@@ -660,7 +653,7 @@ class TermTokenTests(unittest.TestCase):
   registry['atlas']['モリー']=['新莫力']
   self.assertEqual(term_tokens.expand('{{term:internal:スーパーモリー合体}}',registry),'超级新莫力合体')
  def test_common_headings_and_titles_removed_preserving_names(self):
-  registry=term_tokens.load_registry();old=registry_before_heading_cleanup(registry)
+  current=term_tokens.load_registry();registry=registry_before_mechanics_cleanup(current);old=registry_before_heading_cleanup(current)
   report=json.loads((ROOT/'reports/普通说明标题与人名称谓退出术语管理.json').read_text(encoding='utf-8'))
   removed={e['source'] for e in report['removed_entries']}
   self.assertTrue(removed.isdisjoint(registry['internal']))
@@ -707,6 +700,12 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['atlas']['ゲルダ']=['新歌尔达']
   self.assertEqual(term_tokens.expand('{{term:internal:ゲルダのピアス}}',registry),'新歌尔达的耳环')
+ def test_generic_mechanics_removed_without_changing_output(self):
+  registry=term_tokens.load_registry();old=registry_before_mechanics_cleanup(registry)
+  report=json.loads((ROOT/'reports/普通机制状态及身份退出术语管理.json').read_text(encoding='utf-8'))
+  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']+report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
  def test_generic_functions_removed_without_changing_output(self):
   registry=term_tokens.load_registry();old=registry_before_functions_cleanup(registry)
   report=json.loads((ROOT/'reports/普通功能类别与操作退出术语管理.json').read_text(encoding='utf-8'))

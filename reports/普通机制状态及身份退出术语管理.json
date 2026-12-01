@@ -1,0 +1,2621 @@
+{
+  "reason": "本批排除普通机制、状态、身份及功能类别；本作地点、具名技能和具体角色继续保留。",
+  "reasons": {
+    "つかまる": "抓附为合体状态或动作类别，非具名技能。",
+    "モンスターハウス": "怪物屋是普通迷宫机制的描述名称。",
+    "冒険の書": "冒险之书是存档介质的通用称呼。",
+    "おくりもの配合": "赠礼配合是普通玩法功能描述。",
+    "とうろくバッジ": "登记徽章是功能物品的普通类别名称。",
+    "モンスターマスター": "怪物大师为职业或身份称谓，不是具体人物姓名。",
+    "大防御": "大防御是状态标签，非具体技能名称。"
+  },
+  "removed_entries": [
+    {
+      "source": "つかまる",
+      "translations": [
+        "抓附"
+      ],
+      "category": "怪物能力",
+      "status": "项目审查定稿",
+      "basis": "共享文本 83:1137、1138",
+      "notes": "菜单 e6:0019“［抓附系］”，道具／技能表 ea:0026“合体状态「抓附」”，与 83:1137／1138 一致；仅限定该能力义项。"
+    },
+    {
+      "source": "モンスターハウス",
+      "translations": [
+        "怪物屋"
+      ],
+      "category": "迷宫机制",
+      "status": "项目审查定稿",
+      "basis": "共享文本 83:1197、1262；既有术语对照",
+      "notes": "菜单 f3:0015 实际译名为“怪物屋”，与主文本一致；这是固定机制名，不因一般叙述使用“魔物”而强制改成魔物屋。"
+    },
+    {
+      "source": "冒険の書",
+      "translations": [
+        "冒险之书"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "4767 系统提示、4788 菜单及既有术语表对照",
+      "notes": "指游戏内存档槽对应的冒险之书。"
+    },
+    {
+      "source": "おくりもの配合",
+      "translations": [
+        "赠礼配合"
+      ],
+      "category": "系统名称",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "slot-4745 83:0140 莫力明确将该功能命名",
+      "notes": "完整功能名称；默认递归使用赠礼和配合词条，也可单独覆盖完整译名。"
+    },
+    {
+      "source": "とうろくバッジ",
+      "translations": [
+        "登记徽章"
+      ],
+      "category": "系统名称",
+      "status": "游戏现用译名，待语义与来源审查",
+      "basis": "slot-4768 7b:0017、7c:0017 及莫力继承说明",
+      "notes": "怪物登记与配合继承机制使用的徽章；保留现用译名，不据此认定为官方译名。"
+    },
+    {
+      "source": "モンスターマスター",
+      "translations": [
+        "怪物大师"
+      ],
+      "category": "角色称号",
+      "status": "游戏现用译名，待来源和语义审查",
+      "basis": "战斗对白 8c:1654，保留已有怪物用词依赖。",
+      "notes": "完整称谓可单独调整，默认沿用其组成术语。"
+    },
+    {
+      "source": "大防御",
+      "translations": [
+        "大防御"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    }
+  ],
+  "glossary_changes": [],
+  "changes": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 454,
+      "id": "83:0286",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 459,
+      "id": "83:0288",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 82,
+      "id": "f2:0084",
+      "before": "创建{{term:internal:冒険の書}}",
+      "after": "创建冒险之书"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 83,
+      "id": "f2:0085",
+      "before": "删除{{term:internal:冒険の書}}",
+      "after": "删除冒险之书"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 84,
+      "id": "f2:0086",
+      "before": "{{term:internal:冒険の書}}１",
+      "after": "冒险之书１"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 85,
+      "id": "f2:0087",
+      "before": "{{term:internal:冒険の書}}２",
+      "after": "冒险之书２"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 86,
+      "id": "f2:0088",
+      "before": "{{term:internal:冒険の書}}３",
+      "after": "冒险之书３"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 214,
+      "id": "e6:0019",
+      "before": "［{{term:internal:つかまる}}系］",
+      "after": "［抓附系］"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 319,
+      "id": "f0:0036",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 424,
+      "id": "f3:0015",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3447,
+      "id": "e9:0016",
+      "before": "{{term:internal:大防御}}",
+      "after": "大防御"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3556,
+      "id": "ea:0026",
+      "before": "合体状态「{{term:internal:つかまる}}」",
+      "after": "合体状态「抓附」"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3772,
+      "id": "eb:0026",
+      "before": "「{{term:internal:つかまる}}」主要适用于飞行魔物。",
+      "after": "「抓附」主要适用于飞行魔物。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 42,
+      "id": "81:0397",
+      "before": "是{{term:internal:モンスターハウス}}！！",
+      "after": "是怪物屋！！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 832,
+      "id": "81:0409",
+      "before": "保存到{{term:internal:冒険の書}}，",
+      "after": "保存到冒险之书，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 835,
+      "id": "81:0410",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 851,
+      "id": "81:0413",
+      "before": "找不到{{term:internal:冒険の書}}。",
+      "after": "找不到冒险之书。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1361,
+      "id": "84:0012",
+      "before": "正在将{{term:internal:冒険の書}}",
+      "after": "正在将冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1368,
+      "id": "84:0013",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1383,
+      "id": "84:0021",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1435,
+      "id": "84:0035",
+      "before": "的{{term:internal:冒険の書}}",
+      "after": "的冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1439,
+      "id": "84:0036",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1443,
+      "id": "84:0037",
+      "before": "读取{{term:internal:冒険の書}}",
+      "after": "读取冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1445,
+      "id": "84:0038",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1448,
+      "id": "84:0039",
+      "before": "这份{{term:internal:冒険の書}}的数据",
+      "after": "这份冒险之书的数据"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1452,
+      "id": "84:0040",
+      "before": "请为新建的{{term:internal:冒険の書}}",
+      "after": "请为新建的冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1456,
+      "id": "84:0041",
+      "before": "由于没有给{{term:internal:冒険の書}}",
+      "after": "由于没有给冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1458,
+      "id": "84:0041",
+      "before": "已取消创建{{term:internal:冒険の書}}。",
+      "after": "已取消创建冒险之书。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1461,
+      "id": "84:0044",
+      "before": "已有一本{{term:internal:冒険の書}}使用这个名字。",
+      "after": "已有一本冒险之书使用这个名字。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1463,
+      "id": "84:0045",
+      "before": "将作为新{{term:internal:冒険の書}}",
+      "after": "将作为新冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1468,
+      "id": "84:0046",
+      "before": "创建{{term:internal:冒険の書}}。",
+      "after": "创建冒险之书。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1469,
+      "id": "84:0047",
+      "before": "正在将{{term:internal:冒険の書}}",
+      "after": "正在将冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1474,
+      "id": "84:0048",
+      "before": "{{term:internal:冒険の書}}的设置失败。",
+      "after": "冒险之书的设置失败。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1476,
+      "id": "84:0049",
+      "before": "设置{{term:internal:冒険の書}}吗？",
+      "after": "设置冒险之书吗？"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1477,
+      "id": "84:0050",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1481,
+      "id": "84:0051",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1485,
+      "id": "84:0052",
+      "before": "的{{term:internal:冒険の書}}",
+      "after": "的冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1489,
+      "id": "84:0053",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1493,
+      "id": "84:0054",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1496,
+      "id": "84:0055",
+      "before": "{{term:internal:冒険の書}}",
+      "after": "冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1499,
+      "id": "84:0056",
+      "before": "要初始化的{{term:internal:冒険の書}}",
+      "after": "要初始化的冒险之书"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1514,
+      "id": "84:0059",
+      "before": "保存到{{term:internal:冒険の書}}，",
+      "after": "保存到冒险之书，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1583,
+      "id": "84:0079",
+      "before": "这次创建的{{term:internal:冒険の書}}。",
+      "after": "这次创建的冒险之书。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8479,
+      "id": "8c:1654",
+      "before": "　　想不想当{{term:internal:モンスターマスター}}？",
+      "after": "　　想不想当怪物大师？"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9828,
+      "id": "8c:2118",
+      "before": "「用『{{term:internal:つかまる}}』合体后飞起来，",
+      "after": "「用『抓附』合体后飞起来，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9850,
+      "id": "8c:2126",
+      "before": "「用『{{term:internal:つかまる}}』合体",
+      "after": "「用『抓附』合体"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 304,
+      "id": "83:1937",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 309,
+      "id": "83:1939",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3457,
+      "id": "83:1137",
+      "before": "＊「和正在飞的『{{term:internal:つかまる}}』系魔物",
+      "after": "＊「和正在飞的『抓附』系魔物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3460,
+      "id": "83:1138",
+      "before": "『{{term:internal:つかまる}}』",
+      "after": "『抓附』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3650,
+      "id": "83:1197",
+      "before": "　　有个地方叫{{term:internal:モンスターハウス}}，",
+      "after": "　　有个地方叫怪物屋，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3664,
+      "id": "83:1202",
+      "before": "　　有个地方叫{{term:internal:モンスターハウス}}，",
+      "after": "　　有个地方叫怪物屋，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3852,
+      "id": "83:1262",
+      "before": "＊「遇到过{{term:internal:モンスターハウス}}了吗波？",
+      "after": "＊「遇到过怪物屋了吗波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 304,
+      "id": "83:0219",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 309,
+      "id": "83:0221",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 304,
+      "id": "83:0520",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 309,
+      "id": "83:0522",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 444,
+      "id": "7c:0001",
+      "before": "会获得{{term:internal:とうろくバッジ}}，『伙伴名单』里",
+      "after": "会获得登记徽章，『伙伴名单』里"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1071,
+      "id": "83:0226",
+      "before": "{{term:internal:ポッピ}}「{{term:internal:おくりもの配合}}啊波。",
+      "after": "{{term:internal:ポッピ}}「赠礼配合啊波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 304,
+      "id": "83:0441",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 309,
+      "id": "83:0443",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 834,
+      "id": "83:0140",
+      "before": "{{term:atlas:モリー}}「{{term:internal:おくりもの配合}}……就先",
+      "after": "{{term:atlas:モリー}}「赠礼配合……就先"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 839,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「{{term:internal:おくりもの配合}}……就先",
+      "after": "{{term:atlas:モリー}}「赠礼配合……就先"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 884,
+      "id": "83:0158",
+      "before": "「{{term:internal:おくりもの配合}}」了！",
+      "after": "「赠礼配合」了！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 990,
+      "id": "83:0194",
+      "before": "「{{term:internal:おくりもの配合}}」了！",
+      "after": "「赠礼配合」了！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 304,
+      "id": "83:0668",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 309,
+      "id": "83:0670",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1009,
+      "id": "83:0172",
+      "before": "　　日记……『{{term:internal:冒険の書}}』",
+      "after": "　　日记……『冒险之书』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1011,
+      "id": "83:0173",
+      "before": "{{term:internal:トルネコ}}「调查{{term:internal:冒険の書}}，",
+      "after": "{{term:internal:トルネコ}}「调查冒险之书，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1616,
+      "id": "83:0448",
+      "before": "　勤快点在{{term:internal:冒険の書}}上记录",
+      "after": "　勤快点在冒险之书上记录"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 304,
+      "id": "83:0420",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 309,
+      "id": "83:0422",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 304,
+      "id": "83:0529",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 309,
+      "id": "83:0531",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 304,
+      "id": "83:0490",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 309,
+      "id": "83:0492",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 304,
+      "id": "83:0334",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 309,
+      "id": "83:0336",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 304,
+      "id": "83:0714",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 309,
+      "id": "83:0716",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 304,
+      "id": "83:0340",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 309,
+      "id": "83:0342",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 304,
+      "id": "83:0218",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 309,
+      "id": "83:0220",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 304,
+      "id": "83:0319",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 309,
+      "id": "83:0321",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 304,
+      "id": "83:0522",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 309,
+      "id": "83:0524",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 304,
+      "id": "83:0222",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 309,
+      "id": "83:0224",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 304,
+      "id": "83:1122",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 309,
+      "id": "83:1124",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 589,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 629,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 630,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 633,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 739,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 860,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 861,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 867,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 869,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 873,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2314,
+      "id": "83:0901",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2317,
+      "id": "83:0902",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2371,
+      "id": "83:0188",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 304,
+      "id": "83:0897",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 309,
+      "id": "83:0899",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2250,
+      "id": "83:0676",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2253,
+      "id": "83:0677",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 304,
+      "id": "83:0901",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 309,
+      "id": "83:0903",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2250,
+      "id": "83:0680",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2253,
+      "id": "83:0681",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 304,
+      "id": "83:0902",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 309,
+      "id": "83:0904",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2250,
+      "id": "83:0681",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2253,
+      "id": "83:0682",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2329,
+      "id": "83:0155",
+      "before": "　　不过和『{{term:internal:つかまる}}』系的魔物合体的话",
+      "after": "　　不过和『抓附』系的魔物合体的话"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2371,
+      "id": "83:0159",
+      "before": "　　不过和『{{term:internal:つかまる}}』系的魔物合体的话",
+      "after": "　　不过和『抓附』系的魔物合体的话"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 304,
+      "id": "83:0913",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 309,
+      "id": "83:0915",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 683,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 797,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 798,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 804,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 806,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 810,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2251,
+      "id": "83:0692",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2254,
+      "id": "83:0693",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2269,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2310,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2313,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2350,
+      "id": "83:0160",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2386,
+      "id": "83:0172",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 304,
+      "id": "83:0897",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 309,
+      "id": "83:0899",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2250,
+      "id": "83:0676",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2253,
+      "id": "83:0677",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 304,
+      "id": "83:0891",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 309,
+      "id": "83:0893",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2250,
+      "id": "83:0670",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2253,
+      "id": "83:0671",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2320,
+      "id": "83:0153",
+      "before": "　　全都是{{term:internal:モンスターハウス}}波。",
+      "after": "　　全都是怪物屋波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2334,
+      "id": "83:0156",
+      "before": "　　全都是{{term:internal:モンスターハウス}}波。",
+      "after": "　　全都是怪物屋波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 304,
+      "id": "83:0899",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 309,
+      "id": "83:0901",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2250,
+      "id": "83:0678",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2253,
+      "id": "83:0679",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 304,
+      "id": "83:0900",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 309,
+      "id": "83:0902",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2250,
+      "id": "83:0679",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2253,
+      "id": "83:0680",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 304,
+      "id": "83:0908",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 309,
+      "id": "83:0910",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2250,
+      "id": "83:0687",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2253,
+      "id": "83:0688",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 304,
+      "id": "83:0900",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 309,
+      "id": "83:0902",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2250,
+      "id": "83:0679",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2253,
+      "id": "83:0680",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 304,
+      "id": "83:0916",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 309,
+      "id": "83:0918",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 683,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 797,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 798,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 804,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 806,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 810,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2251,
+      "id": "83:0695",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2254,
+      "id": "83:0696",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2269,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2310,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2313,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 304,
+      "id": "83:1011",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 309,
+      "id": "83:1013",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2250,
+      "id": "83:0790",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2253,
+      "id": "83:0791",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2633,
+      "id": "83:0260",
+      "before": "特殊：{{term:internal:とうろくバッジ}}",
+      "after": "特殊：登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 304,
+      "id": "83:0902",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 309,
+      "id": "83:0904",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2250,
+      "id": "83:0681",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2253,
+      "id": "83:0682",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 304,
+      "id": "83:0898",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 309,
+      "id": "83:0900",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2250,
+      "id": "83:0677",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2253,
+      "id": "83:0678",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 304,
+      "id": "83:0904",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 309,
+      "id": "83:0906",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2250,
+      "id": "83:0683",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2253,
+      "id": "83:0684",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 304,
+      "id": "83:0890",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 309,
+      "id": "83:0892",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2250,
+      "id": "83:0669",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2253,
+      "id": "83:0670",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 304,
+      "id": "83:0889",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 309,
+      "id": "83:0891",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 682,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 796,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 797,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 803,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 805,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 809,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2250,
+      "id": "83:0668",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2253,
+      "id": "83:0669",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2268,
+      "id": "7b:0017",
+      "before": "{{term:internal:とうろくバッジ}}的继承",
+      "after": "登记徽章的继承"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2308,
+      "id": "7c:0017",
+      "before": "「{{term:internal:とうろくバッジ}}」。",
+      "after": "「登记徽章」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2309,
+      "id": "7c:0017",
+      "before": "配合所选的父母任一方持有{{term:internal:とうろくバッジ}}时　",
+      "after": "配合所选的父母任一方持有登记徽章时　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2312,
+      "id": "7c:0017",
+      "before": "继承了{{term:internal:とうろくバッジ}}的孩子怪物",
+      "after": "继承了登记徽章的孩子怪物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 304,
+      "id": "83:0882",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 309,
+      "id": "83:0884",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 653,
+      "id": "83:0099",
+      "before": "　　你不继承{{term:internal:とうろくバッジ}}吗！",
+      "after": "　　你不继承登记徽章吗！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 767,
+      "id": "83:0141",
+      "before": "　　好像没有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像没有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 768,
+      "id": "83:0142",
+      "before": "{{term:atlas:モリー}}「因为无法继承{{term:internal:とうろくバッジ}}",
+      "after": "{{term:atlas:モリー}}「因为无法继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 774,
+      "id": "83:0143",
+      "before": "　　好像持有{{term:internal:とうろくバッジ}}呢。",
+      "after": "　　好像持有登记徽章呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 776,
+      "id": "83:0144",
+      "before": "继承{{term:internal:とうろくバッジ}}",
+      "after": "继承登记徽章"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 780,
+      "id": "83:0145",
+      "before": "没有{{term:internal:とうろくバッジ}}，",
+      "after": "没有登记徽章，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2221,
+      "id": "83:0661",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2224,
+      "id": "83:0662",
+      "before": "{{term:internal:モンスターハウス}}",
+      "after": "怪物屋"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 379,
+      "id": "83:0294",
+      "before": "要把通关数据存入{{term:internal:冒険の書}}。",
+      "after": "要把通关数据存入冒险之书。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 384,
+      "id": "83:0296",
+      "before": "要将通关数据记录到{{term:internal:冒険の書}}吗？",
+      "after": "要将通关数据记录到冒险之书吗？"
+    }
+  ]
+}

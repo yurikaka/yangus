@@ -215,9 +215,14 @@ PLAIN_GROUPS=json.loads((ROOT/'reports/普通群体与剧情描述退出术语�
 PLAIN_GROUPS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_GROUPS}
 PLAIN_FUNCTIONS=json.loads((ROOT/'reports/普通功能类别与操作退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_FUNCTIONS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_FUNCTIONS}
+PLAIN_MECHANICS=json.loads((ROOT/'reports/普通机制状态及身份退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_MECHANICS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_MECHANICS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_MECHANICS_BEFORE:
+  before,after=PLAIN_MECHANICS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_FUNCTIONS_BEFORE:
   before,after=PLAIN_FUNCTIONS_BEFORE[key]
   if value==after:value=before

@@ -2,31 +2,31 @@
   "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
-    "translation/part21_full_draft.json": "dbbafee8189af41766068fb0b68bb5a39230170870b0cfb8d04dbf2f6c518dec",
+    "translation/part21_full_draft.json": "b8b4d038b14b0dee2ae24711c209669d3602694f7259a61402cf3ab4746d875c",
     "reports/术语库范围人工逐项判断.json": "18344e660ee6eccfbba4dbd2befb5d6446a19502d492c78fefbea0721c4719fd",
-    "translation/battle_messages_draft.json": "b2d0a6080a7b8951e3c36d7d53c91055dba9d88157065804db63fd2b88f62abe",
-    "translation/opening_events_draft.json": "2d6aa964c0c2670f04d21f3b6f98ad30931c3c55a814325087fc3e190a00d445",
-    "translation/shared_scenes/slot-4742.json": "c613e10cf7b8677afb142720ebc57f1c332bfe6735333795e6d647380c45ec93",
+    "translation/battle_messages_draft.json": "b47e15694025f32866b2841a7a721d9a1b3c7e6e7dccb56621f30fa3738abe3a",
+    "translation/opening_events_draft.json": "2bd53c712e7ac650b393284945bb8ed810408eaac27c3d1781ff18265ed7f6d3",
+    "translation/shared_scenes/slot-4742.json": "af3bc09d29d8464b547f10a9e8ba0e6482836443bc1b91e2dce9248b8c885925",
     "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
-    "translation/menu_settings_draft.json": "a1c7ff660d3b96a64abdb8b8500eca70327bb25274027d3341dbb777ac2f0b88",
-    "translation/shared_scenes/slot-4744.json": "844f33a98065a1a979c84802d52d68e680b95b68b7e4a1538a73f37a2d8ba7bc",
-    "translation/shared_scenes/slot-4758.json": "4cc4772d8644b16d3b8b66adf9567f1a808eb754011ad05d4e9deed8839aeb7f",
-    "translation/shared_scenes/slot-4768.json": "d5dd5531993eb1ef3ebb4f47211c54465eb4b3ddeb6b444fc212010588bb853c",
+    "translation/menu_settings_draft.json": "d404e2b5fe32e87c01972aff25d32b40d13e0e08da5414603a039131e9852ccd",
+    "translation/shared_scenes/slot-4744.json": "f512663e99e9ea400c67b8b373da6613066aeb9036902d98bead1a573dec6b0c",
+    "translation/shared_scenes/slot-4758.json": "ef736c41b9504c5fb0448959e0cfa9db77a5c1c6ca2977d7495fe3db150c8ae4",
+    "translation/shared_scenes/slot-4768.json": "cd05cac57e0d9f7385a8aa20bf9f81c9313be0cb7b25c07d01b04cade7b8a750",
     "translation/mov00_prologue_draft.json": "0cfdf78f33e34ffbd3f724531abc61eeb2ece8544269d7a32303226c4d4e6d5b",
-    "translation/shared_scenes/slot-4745.json": "33fe21924bf60ecbc4ccd19e4e9a2e3dbb45625e88431c3897438a1ac6a1eb29",
-    "translation/shared_scenes/slot-4752.json": "d08fe4ea0a274916902d0b5023a121e21e2f9208ab91e88c6ae6f16a4a7640c6",
-    "translation/shared_scenes/slot-4753.json": "1ada9dda3d1faa1bc0b6954764fc03b65401248e1eebf76acae249ce0b973d93",
-    "translation/shared_scenes/slot-4780.json": "51b697add7bf10ecaa4bbcede4d9813cb638bfbb13ec295b7529c32c524c77bc",
-    "translation/shared_scenes/slot-4746.json": "74806474c4ad6cd4d8e6b6f2af4c7a790afecbc406e6a2f9d9c715f2000444b6",
+    "translation/shared_scenes/slot-4745.json": "8149c67023c77664022c0633743641ac1955996881f82d2700d845df6033847a",
+    "translation/shared_scenes/slot-4752.json": "3540bb0ee5740a9d0a80c67f7dd8a237263a6221f8afb874e2118769d9d52400",
+    "translation/shared_scenes/slot-4753.json": "af9542bdd3d8cec4e8386f73007baece7f85babccecb696fba195cf3e25fe48d",
+    "translation/shared_scenes/slot-4780.json": "272dc63fd9b4def50ecc21814c5be68cffa0bc7f522eadabfc980fca5a4d7cee",
+    "translation/shared_scenes/slot-4746.json": "76a4a95e157f0064f074fab93506497d57fe63837a95ce19f1987af83d421334",
     "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "9a23ec2ce8f8e8582c91c4ebb818fbaa813fde08669b36ff44555fa0c398dc3a"
+    "translation/glossary_internal.json": "910f43a259a69557922e662dd7e1244b1830db56728330df2077f9cdbd050b91"
   },
   "counts": {
     "图鉴或用户依据": 1103,
     "人工核对保留": 142,
     "名册依据": 1125,
-    "待人工核对": 11
+    "待人工核对": 4
   },
   "entries": [
     {
@@ -13994,28 +13994,6 @@
     },
     {
       "domain": "internal",
-      "source": "つかまる",
-      "category": "怪物能力",
-      "translations": [
-        "抓附"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "共享文本 83:1137、1138"
-    },
-    {
-      "domain": "internal",
-      "source": "モンスターハウス",
-      "category": "迷宫机制",
-      "translations": [
-        "怪物屋"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "共享文本 83:1197、1262；既有术语对照"
-    },
-    {
-      "domain": "internal",
       "source": "ドラゴンのこころ",
       "category": "道具",
       "translations": [
@@ -14543,17 +14521,6 @@
         "f5:0005"
       ],
       "documented_basis": "战斗对白4767，8c:3010、8c:3018及陷阱表"
-    },
-    {
-      "domain": "internal",
-      "source": "冒険の書",
-      "category": "系统",
-      "translations": [
-        "冒险之书"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "4767 系统提示、4788 菜单及既有术语表对照"
     },
     {
       "domain": "internal",
@@ -29267,17 +29234,6 @@
     },
     {
       "domain": "internal",
-      "source": "おくりもの配合",
-      "category": "系统名称",
-      "translations": [
-        "赠礼配合"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "slot-4745 83:0140 莫力明确将该功能命名"
-    },
-    {
-      "domain": "internal",
       "source": "カンダタ遺跡",
       "category": "迷宫",
       "translations": [
@@ -29337,17 +29293,6 @@
     },
     {
       "domain": "internal",
-      "source": "とうろくバッジ",
-      "category": "系统名称",
-      "translations": [
-        "登记徽章"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "slot-4768 7b:0017、7c:0017 及莫力继承说明"
-    },
-    {
-      "domain": "internal",
       "source": "リレミトストーン",
       "category": "系统名称",
       "translations": [
@@ -29379,17 +29324,6 @@
         "ec:0018"
       ],
       "documented_basis": "菜单 f3:0123、名称表 ec:0018；仅绑定原文固定的杨格斯之家，不触碰玩家输入。"
-    },
-    {
-      "domain": "internal",
-      "source": "モンスターマスター",
-      "category": "角色称号",
-      "translations": [
-        "怪物大师"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "战斗对白 8c:1654，保留已有怪物用词依赖。"
     },
     {
       "domain": "internal",
@@ -29436,17 +29370,6 @@
         "tagged": "阅读后可以看清当前楼层的地形以及怪物和道具的位置，进入「{{term:internal:レミーラ}}状态」。"
       },
       "documented_basis": "レミーラの巻物与レミーラ状態的现用译文"
-    },
-    {
-      "domain": "internal",
-      "source": "大防御",
-      "category": "状态标签",
-      "translations": [
-        "大防御"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "原版154槽21段 e9 条件名称表"
     },
     {
       "domain": "internal",
