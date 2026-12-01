@@ -196,6 +196,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(''.join(term_tokens.expand(e['translation'],registry) for e in spans),'用冷场的故事木偶剧，')
   registry['internal']['冷めるストーリー']=['新剧情']
   self.assertEqual(''.join(term_tokens.expand(e['translation'],registry) for e in spans),'用新剧情木偶剧，')
+ def test_locked_diary_key_descriptions_follow_single_glossary_entry(self):
+  registry=term_tokens.load_registry()
+  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
+  targets=[e for e in rows if e.get('id') in ('79:0024','79:0025','79:0026') and '{{term:internal:カギ日記}}' in e.get('translation','')]
+  self.assertEqual(len(targets),3)
+  registry['internal']['カギ日記']=['新日记']
+  self.assertTrue(all('新日记' in term_tokens.expand(e['translation'],registry) for e in targets))
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

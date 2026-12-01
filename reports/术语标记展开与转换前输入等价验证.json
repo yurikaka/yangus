@@ -1,13 +1,13 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "fbc6bf5dc763d2276cb5769559f811eb2c425dfb8298db0933cb5352cc3a62e9",
+  "internal_sha256": "545cf55e45b7f6906a713b8d153014c84987213d1e7e34b46dcf8c05f7fe1d0a",
   "method": "从Git读取转换前结构化消息及登记字幕，展开术语后比较完整JSON；仅对明确列出的原始字节恒等编辑进行归一化，构建时核对源字节。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
     "files": 69,
     "rows": 87886,
-    "tagged_rows": 34630,
+    "tagged_rows": 34633,
     "mismatched_files": 0
   },
   "files": [
@@ -32,7 +32,7 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "0f7546809c9da87e6555becd4ab5045bfaf567b281f3defd9fb5f741a7159a55",
+      "tagged_sha256": "b639d36f055a4eea6d48c877676f105de868322b3ce49ebf165c45fc876b2313",
       "rows": 4888,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [
@@ -55,7 +55,7 @@
           "translation": "水"
         }
       ],
-      "tagged_rows": 2822
+      "tagged_rows": 2825
     },
     {
       "path": "translation/battle_messages_draft.json",

@@ -169,9 +169,14 @@ PARTNER_POISON=json.loads((ROOT/'reports/伙伴中毒麻痹教学绑定.json').r
 PARTNER_POISON_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PARTNER_POISON}
 ABILITY_DESCRIPTIONS=json.loads((ROOT/'reports/技能名称对应说明批量绑定.json').read_text(encoding='utf-8'))['changes']
 ABILITY_DESCRIPTIONS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_DESCRIPTIONS}
+LOCKED_DIARY=json.loads((ROOT/'reports/上锁日记名称绑定.json').read_text(encoding='utf-8'))['changes']
+LOCKED_DIARY_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in LOCKED_DIARY}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in LOCKED_DIARY_BEFORE:
+  before,after=LOCKED_DIARY_BEFORE[key]
+  if value==after:value=before
  if key in ABILITY_DESCRIPTIONS_BEFORE:
   before,after=ABILITY_DESCRIPTIONS_BEFORE[key]
   if value==after:value=before
