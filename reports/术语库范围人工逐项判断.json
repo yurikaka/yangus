@@ -2699,6 +2699,106 @@
         "tagged": "{{term:internal:ラリホー草}}",
         "kind": "text_dependency"
       }
+    },
+    {
+      "domain": "internal",
+      "source": "リレミトストーン",
+      "category": "系统名称",
+      "translations": [
+        "{{term:internal:リレミト}}石"
+      ],
+      "decision": "保留",
+      "reason": "以DQ咒文リレミト命名的本作特定设施，保留完整名称及对咒文的引用。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/menu_settings_draft.json",
+        "id": "f0:0033",
+        "entries": [
+          315,
+          316,
+          317
+        ],
+        "source": "リレミトストーンつかうそのまま",
+        "tagged": "{{term:internal:リレミトストーン}}使用保持原样"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ダンジョンじいさん",
+      "category": "角色称呼",
+      "translations": [
+        "迷宫老人"
+      ],
+      "decision": "保留",
+      "reason": "本作特定人物的名称表称呼，保留角色名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0094",
+        "entries": [
+          1792
+        ],
+        "source": "ダンジョンじいさん",
+        "tagged": "{{term:internal:ダンジョンじいさん}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "モンスターじいさん",
+      "category": "角色称谓",
+      "translations": [
+        "怪物老人"
+      ],
+      "decision": "保留",
+      "reason": "本作特定人物的名称表称呼，保留角色名称。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "80:0152",
+        "entries": [
+          1844
+        ],
+        "source": "モンスターじいさん",
+        "tagged": "{{term:internal:モンスターじいさん}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "かべこわし",
+      "category": "怪物能力",
+      "translations": [
+        "破坏墙壁"
+      ],
+      "decision": "保留",
+      "reason": "名称表中的具体怪物技能名称，保留技能专名。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/part21_full_draft.json",
+        "id": "ee:0095",
+        "entries": [
+          4045
+        ],
+        "source": "かべこわし",
+        "tagged": "{{term:internal:かべこわし}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "タホ",
+      "category": "怪物名词根",
+      "translations": [
+        "塔霍"
+      ],
+      "decision": "保留",
+      "reason": "怪物名タホドラキー的特定词根，在相关对白中作为名称的一部分单独被提及；保留以维持与怪物名的对应。",
+      "evidence": {
+        "path": "/home/yurikaka/dev/yangus/translation/battle_messages_draft.json",
+        "id": "8c:1746",
+        "entries": [
+          8745,
+          8746,
+          8747,
+          8748
+        ],
+        "source": "も　あたまに　　なんか　つけると　いいぜー。　　タホとか　よおー。",
+        "tagged": "啊，头上也该　　戴点什么才好。　　这样就能叫{{term:internal:タホ}}啦——。"
+      }
     }
   ]
 }
