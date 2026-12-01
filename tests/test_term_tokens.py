@@ -69,6 +69,12 @@ class TermTokenTests(unittest.TestCase):
   self.assertIn('飞龙族',term_tokens.expand(rows[11699]['translation'],registry))
   registry['atlas']['ドラゴン']=['飞龙']
   self.assertIn('一条飞龙',term_tokens.expand(rows[11592]['translation'],registry))
+ def test_location_variant_references_follow_glossary(self):
+  registry=term_tokens.load_registry()
+  for path,index,key,new in [('translation/shared_scenes/slot-4742.json',1665,'村長の家','村长住处'),('translation/mov_scripts/mov01_12.json',25,'盗賊アジト','盗贼巢穴')]:
+   registry['internal'][key]=[new]
+   row=json.loads((ROOT/path).read_text(encoding='utf-8'))[index]
+   self.assertIn(new,term_tokens.expand(row['translation'],registry))
  def test_paralysis_effect_follows_glossary(self):
   registry=term_tokens.load_registry();registry['internal']['マヒ']=['新状态']
   rows=json.loads((ROOT/'translation/shared_scenes/slot-4750.json').read_text(encoding='utf-8'))

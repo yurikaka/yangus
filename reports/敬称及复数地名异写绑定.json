@@ -1,0 +1,19 @@
+{
+  "reason": "村長様の家是村长家的敬称说法；盗賊たちのアジト指同一盗贼据点，たち表示盗贼复数。两处分别与既有地点名称对应，保留原有中文和控制字符。",
+  "changes": [
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1665,
+      "id": "83:0476",
+      "before": "村长的家在村子北边的",
+      "after": "{{term:internal:村長の家}}在村子北边的"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_12.json",
+      "entry": 25,
+      "id": null,
+      "before": "在有着{{term:internal:不思議の壷}}的\t盗贼据点里……",
+      "after": "在有着{{term:internal:不思議の壷}}的\t{{term:internal:盗賊アジト}}里……"
+    }
+  ]
+}

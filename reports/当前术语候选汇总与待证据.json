@@ -2,16 +2,16 @@
   "method": "按文件、编号、原文词条或中文候选与既有逐项判断对照，并单列四个新增同形候选；所有当前扫描候选均保留决定和原因。",
   "limitations": "只汇总这三类扫描的当前结果；不能覆盖未入库专名、未匹配简称、扫描误差或其他历史报告中的候选。暂不绑定表示当前缺证据，不是已证实对象无关。",
   "source_sha256": {
-    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形文本候选.json": "ec1109a3f32c2fb9d4cafde960d7d6c69f82e34d45e0ab494e4d28401d53a45b",
+    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形文本候选.json": "e4f4bd09d8435636fb40171f9bc2f23b6d7c934201e73366fb5a5eee451c45e2",
     "/home/yurikaka/dev/yangus/reports/术语标记剩余同形候选判断.json": "c4cbfb1e7f86817ec8fcaf296479768ef65112ed9fd0e513ef48215be7597160",
     "/home/yurikaka/dev/yangus/reports/能力术语剩余候选语境判断.json": "f1c7d064e43453ba5173c0197b86409d67859e8acb30b501d6361722911bff1a",
-    "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "72026731f98067a7e84ff35881b64ede1888d7531cca503084ebdd145187fd23",
+    "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "ffd6d2f743acb9381f51dbe616aa92bca566ecbc62727d566eba6cebbcfe1b9a",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选判断.json": "30831e8374f6c771e8adc5f6db4177e573b05df01e629c0d4b6008725f676de9",
     "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "75c55bd44e6ef39b123711487250c3ec68448079bcd821065778e28d4ab8b631",
-    "reports/当前术语原文匹配候选.json": "b7e7bea3c78327e9f45f6db1d24d81b7618a7743c5dd6bd4d39ef61a20835a27"
+    "reports/当前术语原文匹配候选.json": "2b0a87a22e12444765c8ac4eded9d76025d95d34bf465820e818842862ba86ca"
   },
   "counts": {
-    "不绑定": 281,
+    "不绑定": 282,
     "暂不绑定": 3,
     "待机制证据": 5,
     "未判断": 0
@@ -34,6 +34,15 @@
       "candidate": "面包",
       "status": "不绑定",
       "reason": "此处是「くさりきったパン」道具说明中对该道具的描述，不是普通「パン」的完整名称。"
+    },
+    {
+      "kind": "中文同形",
+      "file": "translation/part21_full_draft.json",
+      "id": "79:0032",
+      "entry": 1662,
+      "candidate": "魔法水",
+      "status": "不绑定",
+      "reason": "魔法水壶对应魔法の水差し，魔法修饰水壶；中文前缀不是独立道具魔法の水。前一片段的魔法之水已绑定。"
     },
     {
       "kind": "中文同形",
