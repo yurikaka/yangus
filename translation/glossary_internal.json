@@ -1141,12 +1141,15 @@
     {
       "source": "配合",
       "translations": [
-        "配合"
+        "配合",
+        "配上",
+        "配出",
+        "配"
       ],
       "category": "系统",
       "status": "项目暂定",
       "basis": "主文本4745审查；对照外部词表",
-      "notes": "怪物系统术语，结合界面与上下文；并非普通动词一律固定译法。"
+      "notes": "怪物系统术语，结合界面与上下文；并非普通动词一律固定译法。 怪物配方语境使用配上、配出或配，作为同一系统术语的语境变体，改名时需检查各变体。"
     },
     {
       "source": "血統",
@@ -1545,7 +1548,7 @@
     {
       "source": "配合所",
       "translations": [
-        "{{term:internal:配合}}所"
+        "{{term:internal:配合|0}}所"
       ],
       "category": "设施",
       "status": "项目暂定",
@@ -13792,7 +13795,7 @@
     {
       "source": "おくりもの配合",
       "translations": [
-        "{{term:internal:おくりもの|1}}{{term:internal:配合}}"
+        "{{term:internal:おくりもの|1}}{{term:internal:配合|0}}"
       ],
       "category": "系统名称",
       "status": "游戏现用译名，待语义审查",

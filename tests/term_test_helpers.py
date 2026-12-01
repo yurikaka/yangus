@@ -149,9 +149,14 @@ FAVORITE_CONTEXT=json.loads((ROOT/'reports/大好物语境完整绑定.json').re
 FAVORITE_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in FAVORITE_CONTEXT}
 TENSION_TUTORIAL=json.loads((ROOT/'reports/斗志教程蓄力语境绑定.json').read_text(encoding='utf-8'))['changes']
 TENSION_TUTORIAL_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in TENSION_TUTORIAL}
+BREED_VERBS=json.loads((ROOT/'reports/怪物配方配合动词语境绑定.json').read_text(encoding='utf-8'))['changes']
+BREED_VERBS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in BREED_VERBS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in BREED_VERBS_BEFORE:
+  before,after=BREED_VERBS_BEFORE[key]
+  if value==after:value=before
  if key in TENSION_TUTORIAL_BEFORE:
   before,after=TENSION_TUTORIAL_BEFORE[key]
   if value==after:value=before

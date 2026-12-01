@@ -287,9 +287,9 @@
       "source_term": "ダッシュ",
       "source": "「ダッシュラン血統に悪魔を配合する！ドラゴンが生まれるっ。",
       "translation": "「给冲锋龙血统配上恶魔！就能生出龙来。",
-      "tagged": "「给{{term:atlas:ダッシュラン}}{{term:internal:血統}}配上恶魔！就能生出{{term:atlas:ドラゴン}}来。",
+      "tagged": "「给{{term:atlas:ダッシュラン}}{{term:internal:血統}}{{term:internal:配合|1}}恶魔！就能生出{{term:atlas:ドラゴン}}来。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -303,9 +303,9 @@
       "source_term": "ダッシュ",
       "source": "「アイアンダッシュにカゲのような魔物を配合するとじごくのよろいが生まれるはずだ。",
       "translation": "「以钢铁犀为血统，　　配上影子般的魔物，　　应该就能诞下地狱甲胄。",
-      "tagged": "「以{{term:internal:アイアンダッシュ}}为血统，　　配上影子般的{{term:internal:魔物}}，　　应该就能诞下{{term:atlas:じごくのよろい}}。",
+      "tagged": "「以{{term:internal:アイアンダッシュ}}为血统，　　{{term:internal:配合|1}}影子般的{{term:internal:魔物}}，　　应该就能诞下{{term:atlas:じごくのよろい}}。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -319,9 +319,9 @@
       "source_term": "ダッシュ",
       "source": "「マクロベータってのはゾンビマスターを血統にしてアイアンダッシュとの配合で生まれる。",
       "translation": "「马克洛贝塔这家伙啊，　　以僵尸操纵者为血统，　　配上钢铁犀就会诞生。",
-      "tagged": "「{{term:internal:マクロベータ}}这家伙啊，　　以{{term:internal:ゾンビマスター}}为{{term:internal:血統}}，　　配上{{term:internal:アイアンダッシュ}}就会诞生。",
+      "tagged": "「{{term:internal:マクロベータ}}这家伙啊，　　以{{term:internal:ゾンビマスター}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:internal:アイアンダッシュ}}就会诞生。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -335,9 +335,9 @@
       "source_term": "ダッシュ",
       "source": "「ゾンビマスターを血統にアイアンダッシュを配合してみて。マクロベータが生まれるわよ～。",
       "translation": "「以僵尸操纵者为血统，　　配上钢铁犀试试。　　就会生出马克洛贝塔哦～。",
-      "tagged": "「以{{term:internal:ゾンビマスター}}为{{term:internal:血統}}，　　配上{{term:internal:アイアンダッシュ}}试试。　　就会生出{{term:internal:マクロベータ}}哦～。",
+      "tagged": "「以{{term:internal:ゾンビマスター}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:internal:アイアンダッシュ}}试试。　　就会生出{{term:internal:マクロベータ}}哦～。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -383,9 +383,9 @@
       "source_term": "ダッシュ",
       "source": "「アイアンダッシュはアーマービートルを血統にしてテラノライナーを配合すればいいよ。",
       "translation": "「钢铁犀啊，　　以铠甲甲虫为血统，　　配上霸王龙就行哦。",
-      "tagged": "「{{term:internal:アイアンダッシュ}}啊，　　以{{term:internal:アーマービートル}}为{{term:internal:血統}}，　　配上{{term:atlas:テラノライナー}}就行哦。",
+      "tagged": "「{{term:internal:アイアンダッシュ}}啊，　　以{{term:internal:アーマービートル}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:atlas:テラノライナー}}就行哦。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -399,9 +399,9 @@
       "source_term": "ダッシュ",
       "source": "「アーマービートル血統でテラノライナーを配合するとアイアンダッシュが生まれるわよ。",
       "translation": "「以铠甲甲虫为血统，　　配上霸王龙，　　就会生出钢铁犀哦。",
-      "tagged": "「以{{term:internal:アーマービートル}}为{{term:internal:血統}}，　　配上{{term:atlas:テラノライナー}}，　　就会生出{{term:internal:アイアンダッシュ}}哦。",
+      "tagged": "「以{{term:internal:アーマービートル}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:atlas:テラノライナー}}，　　就会生出{{term:internal:アイアンダッシュ}}哦。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -415,9 +415,9 @@
       "source_term": "ダッシュ",
       "source": "「アイアンダッシュ血統でカマキリ風な魔物を配合するとラリホーアントが生まれるぜ！",
       "translation": "「以钢铁犀为血统，　　配上长得像螳螂的魔物，　　就会生出拉里霍蚁哦！",
-      "tagged": "「以{{term:internal:アイアンダッシュ}}为{{term:internal:血統}}，　　配上长得像螳螂的{{term:internal:魔物}}，　　就会生出{{term:internal:ラリホーアント}}哦！",
+      "tagged": "「以{{term:internal:アイアンダッシュ}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}长得像螳螂的{{term:internal:魔物}}，　　就会生出{{term:internal:ラリホーアント}}哦！",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -447,9 +447,9 @@
       "source_term": "ダッシュ",
       "source": "「デンデン竜を血統に獣系虫系水系の魔物を配合じゃ。ダッシュランが生まれるというぞい！",
       "translation": "「以点点龙为血统，　　配上兽系、虫系或水系魔物，　　听说就能生出冲锋龙哦！",
-      "tagged": "「以{{term:atlas:デンデン竜}}为{{term:internal:血統}}，　　配上{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，　　听说就能生出{{term:atlas:ダッシュラン}}哦！",
+      "tagged": "「以{{term:atlas:デンデン竜}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，　　听说就能生出{{term:atlas:ダッシュラン}}哦！",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -463,9 +463,9 @@
       "source_term": "ダッシュ",
       "source": "「デンデン竜に獣系虫系水系の魔物を配合するとダッシュランが生まれるらしいね。",
       "translation": "「给点点龙　　配上兽系、虫系或水系魔物，　　好像就能生出冲锋龙呢。",
-      "tagged": "「给{{term:atlas:デンデン竜}}　　配上{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，　　好像就能生出{{term:atlas:ダッシュラン}}呢。",
+      "tagged": "「给{{term:atlas:デンデン竜}}　　{{term:internal:配合|1}}{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，　　好像就能生出{{term:atlas:ダッシュラン}}呢。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -2922,9 +2922,9 @@
       "source_term": "トロール",
       "source": "「アトラスを血統に牛の魔物を配合するとボストロールが生まれる……じじのマメちしきじゃ。",
       "translation": "「以阿特拉斯为血统，　　配上牛形的魔物，　　就能生出食人魔头目……老夫的一点小知识。",
-      "tagged": "「以{{term:atlas:アトラス}}为{{term:internal:血統}}，　　配上牛形的{{term:internal:魔物}}，　　就能生出{{term:atlas:ボストロール}}……老夫的一点小知识。",
+      "tagged": "「以{{term:atlas:アトラス}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}牛形的{{term:internal:魔物}}，　　就能生出{{term:atlas:ボストロール}}……老夫的一点小知识。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。"
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2938,9 +2938,9 @@
       "source_term": "トロール",
       "source": "「ボストロールってヤツはアトラスに牛のような悪魔を配合し生まれ出ると聞いたことがあるねえ。",
       "translation": "「食人魔头目那家伙，　　是阿特拉斯配上　　牛一样的恶魔生出来的，我听说过哦。",
-      "tagged": "「{{term:atlas:ボストロール}}那家伙，　　是{{term:atlas:アトラス}}配上　　牛一样的恶魔生出来的，我听说过哦。",
+      "tagged": "「{{term:atlas:ボストロール}}那家伙，　　是{{term:atlas:アトラス}}{{term:internal:配合|1}}　　牛一样的恶魔生出来的，我听说过哦。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。"
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2954,9 +2954,9 @@
       "source_term": "トロール",
       "source": "「ボストロールを血統にしデスストーカーを配合してみよ。トロルの王が生まれるであろう。",
       "translation": "「以食人魔头目为血统，　　配上死亡追踪者试试。　　应该会诞下食人魔大王吧。",
-      "tagged": "「以{{term:atlas:ボストロール}}为{{term:internal:血統}}，　　配上{{term:atlas:デスストーカー}}试试。　　应该会诞下{{term:atlas:トロル}}大王吧。",
+      "tagged": "「以{{term:atlas:ボストロール}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:atlas:デスストーカー}}试试。　　应该会诞下{{term:atlas:トロル}}大王吧。",
       "decision": "不绑定到所匹配词条",
-      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。"
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -3049,9 +3049,9 @@
       "source_term": "ドラゴン",
       "source": "「はりせんもぐらを血統にしてドラゴン系を配合するど。キラーパンサーが生まれるんだどー。",
       "translation": "「以针鼹鼠为血统，　　再配上龙系魔物咧。　　就会生出杀人豹咧——。",
-      "tagged": "「以{{term:internal:はりせんもぐら}}为{{term:internal:血統}}，　　再配上{{term:internal:ドラゴン系}}魔物咧。　　就会生出{{term:atlas:キラーパンサー}}咧——。",
+      "tagged": "「以{{term:internal:はりせんもぐら}}为{{term:internal:血統}}，　　再{{term:internal:配合|1}}{{term:internal:ドラゴン系}}魔物咧。　　就会生出{{term:atlas:キラーパンサー}}咧——。",
       "decision": "不绑定到所匹配词条",
-      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -3065,9 +3065,9 @@
       "source_term": "ドラゴン",
       "source": "「キラーパンサーを作りたいならはりせんもぐらにドラゴン系を配合してみるといいよ。",
       "translation": "「想要杀人豹的话，　　就试试给针鼹鼠　　配上龙系魔物吧。",
-      "tagged": "「想要{{term:atlas:キラーパンサー}}的话，　　就试试给{{term:internal:はりせんもぐら}}　　配上{{term:internal:ドラゴン系}}魔物吧。",
+      "tagged": "「想要{{term:atlas:キラーパンサー}}的话，　　就试试给{{term:internal:はりせんもぐら}}　　{{term:internal:配合|1}}{{term:internal:ドラゴン系}}魔物吧。",
       "decision": "不绑定到所匹配词条",
-      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。 配合动词已改成等价术语标记，名称判断不变。"
     },
     {
       "path": "translation/battle_messages_draft.json",

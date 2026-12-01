@@ -140,6 +140,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')
   registry['internal']['テンション'][1]='积蓄斗志'
   self.assertEqual(term_tokens.expand(marker,registry),'积蓄斗志')
+ def test_breeding_recipe_variant_follows_glossary(self):
+  registry=term_tokens.load_registry()
+  rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
+  row=next(e for e in rows if e.get('id')=='8c:0022' and '{{term:internal:配合|1}}' in e.get('translation',''))
+  self.assertIn('配上',term_tokens.expand(row['translation'],registry))
+  registry['internal']['配合'][1]='融合上'
+  self.assertIn('融合上',term_tokens.expand(row['translation'],registry))
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]
