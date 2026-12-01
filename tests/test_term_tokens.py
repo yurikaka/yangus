@@ -217,6 +217,13 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(marker,registry),expected)
    registry['internal'][kana]=['新分类']
    self.assertEqual(term_tokens.expand(marker,registry),'新分类')
+ def test_shop_and_guide_names_follow_glossary(self):
+  registry=term_tokens.load_registry()
+  for key,old in [('ぼうけんのこころえ','冒险心得'),('売れすじ商品','畅销商品')]:
+   marker='{{term:internal:'+key+'}}'
+   self.assertEqual(term_tokens.expand(marker,registry),old)
+   registry['internal'][key]=['新名称']
+   self.assertEqual(term_tokens.expand(marker,registry),'新名称')
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

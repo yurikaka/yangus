@@ -1,0 +1,660 @@
+{
+  "reason": "冒险心得为菜单和教学中的固定名称；畅销商品为店铺系统的栏目及商品分类。按整条记录核对原文，中文跨片段时保留现有位置和控制结构，统一引用对应词条。",
+  "counts": {
+    "ぼうけんのこころえ": 8,
+    "売れすじ商品": 85
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 107,
+      "id": "f2:0109",
+      "before": "冒险心得",
+      "after": "{{term:internal:ぼうけんのこころえ}}"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2639,
+      "id": "82:0444",
+      "before": "『冒险心得』复习。",
+      "after": "『{{term:internal:ぼうけんのこころえ}}』复习。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2641,
+      "id": "82:0445",
+      "before": "『冒险心得』时……",
+      "after": "『{{term:internal:ぼうけんのこころえ}}』时……"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 334,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 385,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 401,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 702,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 755,
+      "id": "83:0115",
+      "before": "　　冒险心得里，记得去看！",
+      "after": "　　{{term:internal:ぼうけんのこころえ}}里，记得去看！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 445,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 803,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 854,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 870,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 445,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 823,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 874,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 890,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1169,
+      "id": "83:0241",
+      "before": "　　就由我来传授冒险心得波。",
+      "after": "　　就由我来传授{{term:internal:ぼうけんのこころえ}}波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1170,
+      "id": "83:0242",
+      "before": "{{term:internal:シュロ}}「请把冒险心得时刻记在心中，",
+      "after": "{{term:internal:シュロ}}「请把{{term:internal:ぼうけんのこころえ}}时刻记在心中，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2339,
+      "id": "83:0158",
+      "before": "＊「好好读读新增的冒险心得",
+      "after": "＊「好好读读新增的{{term:internal:ぼうけんのこころえ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2371,
+      "id": "83:0163",
+      "before": "＊「好好读读新增的冒险心得",
+      "after": "＊「好好读读新增的{{term:internal:ぼうけんのこころえ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 554,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 565,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 581,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 554,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 565,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 581,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 553,
+      "id": "7b:0001",
+      "before": "畅销商品",
+      "after": "{{term:internal:売れすじ商品}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 564,
+      "id": "7c:0001",
+      "before": "道具有「畅销商品」一说，",
+      "after": "道具有「{{term:internal:売れすじ商品}}」一说，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 580,
+      "id": "7c:0006",
+      "before": "现在的畅销商品是什么。",
+      "after": "现在的{{term:internal:売れすじ商品}}是什么。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 443,
+      "id": "83:0051",
+      "before": "{{term:internal:トルネコ}}「现在的畅销商品？",
+      "after": "{{term:internal:トルネコ}}「现在的{{term:internal:売れすじ商品}}？"
+    }
+  ]
+}
