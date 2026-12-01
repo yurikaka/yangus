@@ -1,0 +1,12 @@
+{
+  "reason": "ee:0092 的技能名称为しびれムチ，ef:0092 是对应编号的技能说明，しびれるムチ译为同一技能的麻痹之鞭；使用完整技能名而非把内部麻痹绑定成状态。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4380,
+      "id": "ef:0092",
+      "before": "用麻痹之鞭攻击，",
+      "after": "用{{term:internal:しびれムチ}}攻击，"
+    }
+  ]
+}

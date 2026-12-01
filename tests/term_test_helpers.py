@@ -161,9 +161,14 @@ RIDE_DESCRIPTION=json.loads((ROOT/'reports/骑乘说明动词语境绑定.json')
 RIDE_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in RIDE_DESCRIPTION}
 ABILITY_RECOVERY=json.loads((ROOT/'reports/技能说明与疲劳恢复术语补绑.json').read_text(encoding='utf-8'))['changes']
 ABILITY_RECOVERY_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_RECOVERY}
+WHIP_DESCRIPTION=json.loads((ROOT/'reports/麻痹之鞭技能说明绑定.json').read_text(encoding='utf-8'))['changes']
+WHIP_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in WHIP_DESCRIPTION}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in WHIP_DESCRIPTION_BEFORE:
+  before,after=WHIP_DESCRIPTION_BEFORE[key]
+  if value==after:value=before
  if key in ABILITY_RECOVERY_BEFORE:
   before,after=ABILITY_RECOVERY_BEFORE[key]
   if value==after:value=before

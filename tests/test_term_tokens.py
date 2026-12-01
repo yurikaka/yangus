@@ -168,6 +168,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'眼瞳瞪视')
   registry['internal']['にらみつけ']=['凝视']
   self.assertEqual(term_tokens.expand(row['translation'],registry),'眼瞳凝视')
+ def test_whip_description_follows_full_ability(self):
+  registry=term_tokens.load_registry()
+  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
+  row=next(e for e in rows if e.get('id')=='ef:0092' and e.get('span')==0)
+  self.assertEqual(term_tokens.expand(row['translation'],registry),'用麻痹之鞭攻击，')
+  registry['internal']['しびれムチ']=['电鞭']
+  self.assertEqual(term_tokens.expand(row['translation'],registry),'用电鞭攻击，')
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')
