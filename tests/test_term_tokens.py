@@ -62,6 +62,10 @@ class TermTokenTests(unittest.TestCase):
   registry=term_tokens.load_registry();registry['internal']['マヒ']=['新状态']
   rows=json.loads((ROOT/'translation/shared_scenes/slot-4750.json').read_text(encoding='utf-8'))
   for i in (796,835):self.assertIn('新状态',term_tokens.expand(rows[i]['translation'],registry))
+ def test_kana_variant_scan_detects_overlapping_normalized_names(self):
+  trie=audit_overlapping_literal_terms.build_trie(['かげ','かげのきし'])
+  found=audit_kana_variants.matching_normalized_keys('カゲノキシ',trie)
+  self.assertEqual(found,{'かげ','かげのきし'})
  def test_kana_variant_normalization_preserves_identity(self):
   self.assertEqual(audit_kana_variants.normalize('ｶｵをアラウ'),audit_kana_variants.normalize('かおをあらう'))
   self.assertNotEqual(audit_kana_variants.normalize('ホイミ'),audit_kana_variants.normalize('ベホイミ'))
