@@ -241,9 +241,14 @@ PLAIN_ITEM_STATES=json.loads((ROOT/'reports/名称表中普通道具状态描述
 PLAIN_ITEM_STATES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_ITEM_STATES}
 PLAIN_SCROLLS=json.loads((ROOT/'reports/名称表中普通卷轴法杖退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_SCROLLS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_SCROLLS}
+PLAIN_SPELL_ITEMS=json.loads((ROOT/'reports/咒文技能与普通道具组合退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_SPELL_ITEMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_SPELL_ITEMS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_SPELL_ITEMS_BEFORE:
+  before,after=PLAIN_SPELL_ITEMS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_SCROLLS_BEFORE:
   before,after=PLAIN_SCROLLS_BEFORE[key]
   if value==after:value=before
