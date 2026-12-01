@@ -2,31 +2,31 @@
   "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
-    "translation/part21_full_draft.json": "3c87a36a4fe9b516d37ec4eae37ea793c000fac99702fdce25dbd13f8932062d",
+    "translation/part21_full_draft.json": "dbbafee8189af41766068fb0b68bb5a39230170870b0cfb8d04dbf2f6c518dec",
     "reports/术语库范围人工逐项判断.json": "0c213912c035f3c2e87b3ef54e984c0e45d8f47b5fd7afaaafecb62695a42489",
-    "translation/battle_messages_draft.json": "a11dbbbafea2c8d5f7937239db5a4f9ec7549fa6fdbe00200ec9511ff55bacb0",
-    "translation/opening_events_draft.json": "8b5b6021ec9f451c14f557600d3b5bc8638e5aa2621f463f1022e5c774090f00",
-    "translation/shared_scenes/slot-4742.json": "af1ad0c4d4ad4a02ad4539cfae22147dc16732f7da36f7be9d54109b06282452",
+    "translation/battle_messages_draft.json": "b2d0a6080a7b8951e3c36d7d53c91055dba9d88157065804db63fd2b88f62abe",
+    "translation/opening_events_draft.json": "2d6aa964c0c2670f04d21f3b6f98ad30931c3c55a814325087fc3e190a00d445",
+    "translation/shared_scenes/slot-4742.json": "c613e10cf7b8677afb142720ebc57f1c332bfe6735333795e6d647380c45ec93",
     "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
-    "translation/menu_settings_draft.json": "d040e8519ec26edc6704cf8f34eb42dd93eb9fc52b93c5e7fce8f53f3eeffd2f",
-    "translation/shared_scenes/slot-4744.json": "634aae6f030c3e6a0da0ce84982a3d37134b001ff1750b60ce61eb81fc023039",
-    "translation/shared_scenes/slot-4758.json": "7c6f9663845262f1af928a616fc7b15d5bd608c90af55a777f6053b316dd7407",
-    "translation/shared_scenes/slot-4768.json": "ceb1532a9cdda9cabb8f1cf4f19ffbd5a41b87cb480a741abb52ec226b7d3710",
+    "translation/menu_settings_draft.json": "a1c7ff660d3b96a64abdb8b8500eca70327bb25274027d3341dbb777ac2f0b88",
+    "translation/shared_scenes/slot-4744.json": "844f33a98065a1a979c84802d52d68e680b95b68b7e4a1538a73f37a2d8ba7bc",
+    "translation/shared_scenes/slot-4758.json": "4cc4772d8644b16d3b8b66adf9567f1a808eb754011ad05d4e9deed8839aeb7f",
+    "translation/shared_scenes/slot-4768.json": "d5dd5531993eb1ef3ebb4f47211c54465eb4b3ddeb6b444fc212010588bb853c",
     "translation/mov00_prologue_draft.json": "0cfdf78f33e34ffbd3f724531abc61eeb2ece8544269d7a32303226c4d4e6d5b",
-    "translation/shared_scenes/slot-4745.json": "e7ff92b9da6fc93b38f419c3da67b11c5f0f443b66ec54aa5b5649c99332c8af",
-    "translation/shared_scenes/slot-4752.json": "e736136bb60cf49d703fc5c2303d1d033ff1918c1d31c5113bda5e8e02ae6a24",
-    "translation/shared_scenes/slot-4753.json": "a12e7c579ab22f94e373bbe1239d43596aeb3111d0252c6ec912fa6400395ca0",
-    "translation/shared_scenes/slot-4780.json": "6e32479a0d6dd36b4a1c0af6aed006e5f010ec1425dc783557a2dc1f744965a6",
-    "translation/shared_scenes/slot-4746.json": "fca131c99332afec3fc4398108b413781cdb2959ece25852ac0e600ef6535369",
+    "translation/shared_scenes/slot-4745.json": "33fe21924bf60ecbc4ccd19e4e9a2e3dbb45625e88431c3897438a1ac6a1eb29",
+    "translation/shared_scenes/slot-4752.json": "d08fe4ea0a274916902d0b5023a121e21e2f9208ab91e88c6ae6f16a4a7640c6",
+    "translation/shared_scenes/slot-4753.json": "1ada9dda3d1faa1bc0b6954764fc03b65401248e1eebf76acae249ce0b973d93",
+    "translation/shared_scenes/slot-4780.json": "51b697add7bf10ecaa4bbcede4d9813cb638bfbb13ec295b7529c32c524c77bc",
+    "translation/shared_scenes/slot-4746.json": "74806474c4ad6cd4d8e6b6f2af4c7a790afecbc406e6a2f9d9c715f2000444b6",
     "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "0ae8083614aa6576eb7a66099cb95b821169e7c5ac26bd0997eb880731dc47ba"
+    "translation/glossary_internal.json": "9a23ec2ce8f8e8582c91c4ebb818fbaa813fde08669b36ff44555fa0c398dc3a"
   },
   "counts": {
     "图鉴或用户依据": 1103,
     "人工核对保留": 131,
     "名册依据": 1125,
-    "待人工核对": 31
+    "待人工核对": 22
   },
   "entries": [
     {
@@ -13496,17 +13496,6 @@
     },
     {
       "domain": "internal",
-      "source": "モンスターブック",
-      "category": "系统",
-      "translations": [
-        "怪物图鉴"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "主文本4744审查及 translation/glossary_official.tsv 对照"
-    },
-    {
-      "domain": "internal",
       "source": "ものしりの杖",
       "category": "道具",
       "translations": [
@@ -14095,17 +14084,6 @@
     },
     {
       "domain": "internal",
-      "source": "早食い大会",
-      "category": "活动名称",
-      "translations": [
-        "吃得快大赛"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "4755 83:0099、4766 83:0103 等构建主文本告示"
-    },
-    {
-      "domain": "internal",
       "source": "もっと不思議のダンジョン",
       "category": "迷宫名称",
       "translations": [
@@ -14143,17 +14121,6 @@
         "tagged": "{{term:atlas:モリー}}「啊啊，怎么会这样。　　{{term:internal:モンスター・バトルロード}}可是非常　　欢迎女性参加的啊。"
       },
       "documented_basis": "4745 83:0210／0211／0217／0219"
-    },
-    {
-      "domain": "internal",
-      "source": "モンスターのこころ",
-      "category": "道具类别",
-      "translations": [
-        "怪物之心"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "4787 eb:0021；4744 83:0105"
     },
     {
       "domain": "internal",
@@ -29438,17 +29405,6 @@
     },
     {
       "domain": "internal",
-      "source": "乙女心クイズ",
-      "category": "活动名称",
-      "translations": [
-        "少女心问答"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "原版名称表及相应场景、菜单"
-    },
-    {
-      "domain": "internal",
       "source": "地下牢",
       "category": "地点",
       "translations": [
@@ -29543,17 +29499,6 @@
         "tagged": "屋外·{{term:internal:トルネコ店}}"
       },
       "documented_basis": "原版心得或场景名称表及对应正文"
-    },
-    {
-      "domain": "internal",
-      "source": "戦闘勝利",
-      "category": "心得或曲目标题",
-      "translations": [
-        "战斗胜利"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "原版 ea 心得标题表、菜单曲目及相同原文正文"
     },
     {
       "domain": "internal",
@@ -29823,50 +29768,6 @@
         "source": "いのちをだいじに",
         "tagged": "{{term:internal:いのちをだいじに}}"
       },
-      "documented_basis": "菜单 f2:0052–0058 及伙伴教学"
-    },
-    {
-      "domain": "internal",
-      "source": "とにかくにげて",
-      "category": "伙伴战术指令",
-      "translations": [
-        "优先逃跑"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "菜单 f2:0052–0058 及伙伴教学"
-    },
-    {
-      "domain": "internal",
-      "source": "いっしょにいてね",
-      "category": "伙伴战术指令",
-      "translations": [
-        "跟着我"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "菜单 f2:0052–0058 及伙伴教学"
-    },
-    {
-      "domain": "internal",
-      "source": "のうりょくつかうな",
-      "category": "伙伴战术指令",
-      "translations": [
-        "禁用能力"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "菜单 f2:0052–0058 及伙伴教学"
-    },
-    {
-      "domain": "internal",
-      "source": "そこでまってて",
-      "category": "伙伴战术指令",
-      "translations": [
-        "原地等候"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
       "documented_basis": "菜单 f2:0052–0058 及伙伴教学"
     }
   ]

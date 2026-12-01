@@ -1,0 +1,767 @@
+{
+  "reason": "本批排除普通功能、类别及操作描述；具体专名、具名技能及道具继续保留。",
+  "reasons": {
+    "モンスターブック": "怪物图鉴是普通功能名称，而非专有名称。",
+    "モンスターのこころ": "怪物之心为道具类别通称；具体具名道具继续保留。",
+    "早食い大会": "吃得快比赛的描述性活动名称。",
+    "乙女心クイズ": "少女心问答为普通活动描述。",
+    "戦闘勝利": "战斗胜利是普通事件和标题描述。",
+    "とにかくにげて": "优先逃跑是普通操作指令，不是具名技能。",
+    "いっしょにいてね": "跟着我为普通操作指令。",
+    "のうりょくつかうな": "禁用能力为普通操作指令。",
+    "そこでまってて": "原地等候为普通操作指令。"
+  },
+  "removed_entries": [
+    {
+      "source": "モンスターブック",
+      "translations": [
+        "怪物图鉴"
+      ],
+      "category": "系统",
+      "status": "项目审查定稿",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "菜单 f2:0113 与玩法说明 eb:0036 使用怪物图鉴。原文普通行文中的「魔物」保留为魔物。"
+    },
+    {
+      "source": "モンスターのこころ",
+      "translations": [
+        "怪物之心"
+      ],
+      "category": "道具类别",
+      "status": "项目审查定稿",
+      "basis": "4787 eb:0021；4744 83:0105",
+      "notes": "玩法说明采用怪物之心，莫利对白沿用同一名称。各具体名称按道具表。",
+      "disallowed_variants": [
+        "魔物之心"
+      ]
+    },
+    {
+      "source": "早食い大会",
+      "translations": [
+        "吃得快大赛"
+      ],
+      "category": "活动名称",
+      "status": "项目审查定稿",
+      "basis": "4755 83:0099、4766 83:0103 等构建主文本告示",
+      "notes": "比赛看谁吃得快。保留告示的夺冠祝贺及村长署名。",
+      "disallowed_variants": [
+        "速食比赛",
+        "吃饭速度比赛"
+      ]
+    },
+    {
+      "source": "乙女心クイズ",
+      "translations": [
+        "少女心问答"
+      ],
+      "category": "活动名称",
+      "status": "游戏现用译名，待来源及语义审查",
+      "basis": "原版名称表及相应场景、菜单",
+      "notes": "原版场景标签中明确的活动名称。"
+    },
+    {
+      "source": "戦闘勝利",
+      "translations": [
+        "战斗胜利"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "とにかくにげて",
+      "translations": [
+        "优先逃跑"
+      ],
+      "category": "伙伴战术指令",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "菜单 f2:0052–0058 及伙伴教学",
+      "notes": "伙伴战术或命令的完整名称；普通动作同形词不自动合并。"
+    },
+    {
+      "source": "いっしょにいてね",
+      "translations": [
+        "跟着我"
+      ],
+      "category": "伙伴战术指令",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "菜单 f2:0052–0058 及伙伴教学",
+      "notes": "伙伴战术或命令的完整名称；普通动作同形词不自动合并。"
+    },
+    {
+      "source": "のうりょくつかうな",
+      "translations": [
+        "禁用能力"
+      ],
+      "category": "伙伴战术指令",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "菜单 f2:0052–0058 及伙伴教学",
+      "notes": "伙伴战术或命令的完整名称；普通动作同形词不自动合并。"
+    },
+    {
+      "source": "そこでまってて",
+      "translations": [
+        "原地等候"
+      ],
+      "category": "伙伴战术指令",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "菜单 f2:0052–0058 及伙伴教学",
+      "notes": "伙伴战术或命令的完整名称；普通动作同形词不自动合并。"
+    }
+  ],
+  "glossary_changes": [],
+  "changes": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 328,
+      "id": "83:0167",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 55,
+      "id": "f2:0055",
+      "before": "{{term:internal:とにかくにげて}}",
+      "after": "优先逃跑"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 56,
+      "id": "f2:0056",
+      "before": "{{term:internal:いっしょにいてね}}",
+      "after": "跟着我"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 57,
+      "id": "f2:0057",
+      "before": "{{term:internal:のうりょくつかうな}}",
+      "after": "禁用能力"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 58,
+      "id": "f2:0058",
+      "before": "{{term:internal:そこでまってて}}",
+      "after": "原地等候"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 111,
+      "id": "f2:0113",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 188,
+      "id": "e6:0005",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 454,
+      "id": "f3:0045",
+      "before": "{{term:internal:戦闘勝利}}",
+      "after": "战斗胜利"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 750,
+      "id": "15:0003",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1589,
+      "id": "79:0003",
+      "before": "「{{term:internal:モンスターブック}}」，可查看曾收为伙伴",
+      "after": "「怪物图鉴」，可查看曾收为伙伴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3566,
+      "id": "ea:0036",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3728,
+      "id": "eb:0021",
+      "before": "获得「{{term:internal:モンスターのこころ}}」后，",
+      "after": "获得「怪物之心」后，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3843,
+      "id": "eb:0036",
+      "before": "≪{{term:internal:モンスターブック}}中记载着",
+      "after": "≪怪物图鉴中记载着"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3847,
+      "id": "eb:0036",
+      "before": "{{term:internal:モンスターブック}}可以从",
+      "after": "怪物图鉴可以从"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3910,
+      "id": "ec:0012",
+      "before": "{{term:internal:乙女心クイズ}}",
+      "after": "少女心问答"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1099,
+      "id": "81:0503",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2067,
+      "id": "82:0207",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2070,
+      "id": "82:0208",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2073,
+      "id": "82:0209",
+      "before": "用『{{term:internal:モンスターブック}}』查看成为伙伴的怪物",
+      "after": "用『怪物图鉴』查看成为伙伴的怪物"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9908,
+      "id": "8c:2146",
+      "before": "「先让伙伴『{{term:internal:そこでまってて}}』，",
+      "after": "「先让伙伴『原地等候』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9930,
+      "id": "8c:2154",
+      "before": "「先让伙伴『{{term:internal:そこでまってて}}』，",
+      "after": "「先让伙伴『原地等候』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10407,
+      "id": "8c:2338",
+      "before": "「先让伙伴『{{term:internal:そこでまってて}}』，",
+      "after": "「先让伙伴『原地等候』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10441,
+      "id": "8c:2350",
+      "before": "「先让伙伴『{{term:internal:そこでまってて}}』，",
+      "after": "「先让伙伴『原地等候』，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11792,
+      "id": "8c:2918",
+      "before": "「照着{{term:internal:モンスターブック}}配合",
+      "after": "「照着怪物图鉴配合"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11813,
+      "id": "8c:2926",
+      "before": "「照着{{term:internal:モンスターブック}}配合",
+      "after": "「照着怪物图鉴配合"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 178,
+      "id": "83:1818",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2583,
+      "id": "83:0826",
+      "before": "「{{term:internal:そこでまってて}}」",
+      "after": "「原地等候」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2610,
+      "id": "83:0834",
+      "before": "「{{term:internal:そこでまってて}}」",
+      "after": "「原地等候」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3567,
+      "id": "83:1168",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3571,
+      "id": "83:1169",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3587,
+      "id": "83:1173",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3591,
+      "id": "83:1174",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 178,
+      "id": "83:0100",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 178,
+      "id": "83:0401",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 715,
+      "id": "83:0105",
+      "before": "『{{term:internal:モンスターのこころ}}』和足够的信赖",
+      "after": "『怪物之心』和足够的信赖"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 724,
+      "id": "83:0108",
+      "before": "{{term:atlas:モリー}}「再多找到些『{{term:internal:モンスターのこころ}}』，",
+      "after": "{{term:atlas:モリー}}「再多找到些『怪物之心』，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 868,
+      "id": "83:0156",
+      "before": "　　『{{term:internal:モンスターブック}}』的书吗波？",
+      "after": "　　『怪物图鉴』的书吗波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 881,
+      "id": "83:0160",
+      "before": "　　{{term:internal:モンスターブック}}里波。",
+      "after": "　　怪物图鉴里波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 178,
+      "id": "83:0322",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 705,
+      "id": "7c:0006",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 178,
+      "id": "83:0549",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 178,
+      "id": "83:0301",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 178,
+      "id": "83:0410",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 178,
+      "id": "83:0371",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 178,
+      "id": "83:0215",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 178,
+      "id": "83:0595",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 178,
+      "id": "83:0221",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 178,
+      "id": "83:0099",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 178,
+      "id": "83:0200",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 178,
+      "id": "83:0403",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 603,
+      "id": "83:0104",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 614,
+      "id": "83:0108",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 178,
+      "id": "83:0103",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 178,
+      "id": "83:1003",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 624,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2401,
+      "id": "83:0218",
+      "before": "{{term:internal:戦闘勝利}}",
+      "after": "战斗胜利"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 178,
+      "id": "83:0778",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 178,
+      "id": "83:0782",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 178,
+      "id": "83:0783",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 178,
+      "id": "83:0794",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2304,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 178,
+      "id": "83:0778",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 178,
+      "id": "83:0772",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 178,
+      "id": "83:0780",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 178,
+      "id": "83:0781",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 178,
+      "id": "83:0789",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 178,
+      "id": "83:0781",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 178,
+      "id": "83:0797",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2304,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 178,
+      "id": "83:0892",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2578,
+      "id": "83:0245",
+      "before": "{{term:internal:モンスターブック}}",
+      "after": "怪物图鉴"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 178,
+      "id": "83:0783",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 178,
+      "id": "83:0779",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 178,
+      "id": "83:0785",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 178,
+      "id": "83:0771",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 178,
+      "id": "83:0770",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2303,
+      "id": "7c:0016",
+      "before": "如果按照{{term:internal:モンスターブック}}的「基本配合」",
+      "after": "如果按照怪物图鉴的「基本配合」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 178,
+      "id": "83:0763",
+      "before": "『恭喜在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜在吃得快大赛中夺冠！"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 253,
+      "id": "83:0175",
+      "before": "『恭喜你在{{term:internal:早食い大会}}中夺冠！",
+      "after": "『恭喜你在吃得快大赛中夺冠！"
+    }
+  ]
+}

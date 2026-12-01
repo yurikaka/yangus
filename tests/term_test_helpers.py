@@ -213,9 +213,14 @@ PLAIN_HONORIFICS=json.loads((ROOT/'reports/普通敬称群体称呼与复活描�
 PLAIN_HONORIFICS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_HONORIFICS}
 PLAIN_GROUPS=json.loads((ROOT/'reports/普通群体与剧情描述退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_GROUPS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_GROUPS}
+PLAIN_FUNCTIONS=json.loads((ROOT/'reports/普通功能类别与操作退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_FUNCTIONS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_FUNCTIONS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_FUNCTIONS_BEFORE:
+  before,after=PLAIN_FUNCTIONS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_GROUPS_BEFORE:
   before,after=PLAIN_GROUPS_BEFORE[key]
   if value==after:value=before

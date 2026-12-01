@@ -6,8 +6,15 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_glossary_scope,audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_groups_cleanup(registry):
+def registry_before_functions_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/普通功能类别与操作退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ return old
+
+def registry_before_groups_cleanup(registry):
+ old=registry_before_functions_cleanup(registry)
  report=json.loads((ROOT/'reports/普通群体与剧情描述退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -295,12 +302,12 @@ class TermTokenTests(unittest.TestCase):
    for marker in term_tokens.MARKER.finditer(row['translation']):
     self.assertFalse(marker.group(1)=='internal' and marker.group(2) in report['removed'])
  def test_partner_tactic_menu_and_dialogue_follow_glossary(self):
-  registry=term_tokens.load_registry();registry['internal']['そこでまってて']=['待在原处']
-  for name in ('menu_settings_draft.json','battle_messages_draft.json'):
+  registry=term_tokens.load_registry();registry['internal']['ガンガンいこうぜ']=['新战术']
+  for name in ('menu_settings_draft.json',):
    rows=json.loads((ROOT/'translation'/name).read_text(encoding='utf-8'))
-   hits=[e['translation'] for e in rows if '{{term:internal:そこでまってて}}' in e.get('translation','')]
+   hits=[e['translation'] for e in rows if '{{term:internal:ガンガンいこうぜ}}' in e.get('translation','')]
    self.assertTrue(hits)
-   self.assertTrue(all('待在原处' in term_tokens.expand(t,registry) for t in hits))
+   self.assertTrue(all('新战术' in term_tokens.expand(t,registry) for t in hits))
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')
@@ -690,6 +697,12 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['atlas']['ゲルダ']=['新歌尔达']
   self.assertEqual(term_tokens.expand('{{term:internal:ゲルダのピアス}}',registry),'新歌尔达的耳环')
+ def test_generic_functions_removed_without_changing_output(self):
+  registry=term_tokens.load_registry();old=registry_before_functions_cleanup(registry)
+  report=json.loads((ROOT/'reports/普通功能类别与操作退出术语管理.json').read_text(encoding='utf-8'))
+  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']+report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
  def test_generic_group_descriptions_removed_without_changing_output(self):
   registry=term_tokens.load_registry();old=registry_before_groups_cleanup(registry)
   report=json.loads((ROOT/'reports/普通群体与剧情描述退出术语管理.json').read_text(encoding='utf-8'))
@@ -758,7 +771,7 @@ class TermTokenTests(unittest.TestCase):
     self.assertFalse(marker.group(1)=='internal' and marker.group(2) in removed)
  def test_topic_titles_update_full_names_and_components(self):
   registry=term_tokens.load_registry()
-  self.assertEqual(term_tokens.expand('{{term:internal:戦闘勝利}}',registry),'战斗胜利')
+  self.assertNotIn('戦闘勝利',registry['internal'])
   report=json.loads((ROOT/'reports/心得曲目完整标题术语绑定.json').read_text(encoding='utf-8'))
   self.assertEqual(len(report['changes']),18)
   files={}
