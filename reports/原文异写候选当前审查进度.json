@@ -2,13 +2,13 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "45a8d8170f780b6c57fc3bec6284c0f19b03a8cdb57a7e6396a2d6e7c0f7fb00",
+    "reports/原文含名称但译文异写候选.json": "ce52e4db16b13dedc286f446c66a111105a8e978c7896fa33a26882e3fa2a1d1",
     "reports/原文异写候选重复语境逐项判断.json": "fdef9a4c536bf1d255609894d126aaf7b95f09c5fc57aec97939139103bffe3d",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
-    "reports/原文异写候选称谓子串逐项判断.json": "5515e34c2d229323ac7b6faaba096f3aa384c01a68db3315b435006bc67a7399"
+    "reports/原文异写候选称谓子串逐项判断.json": "3cc8d1218851f2b2a9aaecfc09b7d4d3252f8cf5571f46f98af21a6c95b5ec47"
   },
   "count": {
-    "不绑定到所匹配词条": 508,
+    "不绑定到所匹配词条": 509,
     "不绑定": 36,
     "待机制证据": 11,
     "已独立绑定": 7,
@@ -1948,6 +1948,20 @@
       "source_term": "つかれ",
       "decision": "不绑定到所匹配词条",
       "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
+      "basis": "语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1817",
+      "entries": [
+        8953,
+        8954,
+        8955
+      ],
+      "domain": "internal",
+      "source_term": "とくせい",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处とくせい修饰死神挂件，译为“特制”，是同音普通词，不是能力分类“特性”。",
       "basis": "语境逐项判断"
     },
     {

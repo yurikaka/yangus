@@ -3327,6 +3327,22 @@
       "tagged": "{{term:internal:ポッピ}}「本来打算和人类女孩　　两个人一起　　救出{{term:internal:トルネコ}}先生波。",
       "decision": "不绑定到所匹配词条",
       "reason": "中文将计划译为“本来打算”，没有保留战术命令名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1817",
+      "entries": [
+        8953,
+        8954,
+        8955
+      ],
+      "domain": "internal",
+      "source_term": "とくせい",
+      "source": "「今死ぬとね……。とくせいしにがみストラップがもらえるのよー。",
+      "translation": "「现在死掉的话呢……。　　能拿到特制的　　死神挂件哦——。",
+      "tagged": "「现在死掉的话呢……。　　能拿到特制的　　{{term:atlas:しにがみ}}挂件哦——。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处とくせい修饰死神挂件，译为“特制”，是同音普通词，不是能力分类“特性”。"
     }
   ],
   "additional_candidate_report_sha256": "499a194010d10a932bb36fa0e44e35a3d814a3d65b1f023b0f092f4b2fe5e01a",

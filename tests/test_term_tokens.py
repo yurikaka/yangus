@@ -210,6 +210,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'基本结合')
   registry['internal']['基本配合']=['新栏目']
   self.assertEqual(term_tokens.expand(marker,registry),'新栏目')
+ def test_ability_category_kanji_alias_follows_kana_term(self):
+  registry=term_tokens.load_registry()
+  for kana,kanji,expected in [('とくぎ','特技','特技'),('とくせい','特性','特性')]:
+   marker='{{term:internal:'+kanji+'}}'
+   self.assertEqual(term_tokens.expand(marker,registry),expected)
+   registry['internal'][kana]=['新分类']
+   self.assertEqual(term_tokens.expand(marker,registry),'新分类')
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

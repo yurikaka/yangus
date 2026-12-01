@@ -173,9 +173,14 @@ LOCKED_DIARY=json.loads((ROOT/'reports/上锁日记名称绑定.json').read_text
 LOCKED_DIARY_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in LOCKED_DIARY}
 BASIC_BREEDING=json.loads((ROOT/'reports/基本配合栏目名称绑定.json').read_text(encoding='utf-8'))['changes']
 BASIC_BREEDING_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in BASIC_BREEDING}
+ABILITY_CATEGORIES=json.loads((ROOT/'reports/特技特性能力分类绑定.json').read_text(encoding='utf-8'))['changes']
+ABILITY_CATEGORIES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_CATEGORIES}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in ABILITY_CATEGORIES_BEFORE:
+  before,after=ABILITY_CATEGORIES_BEFORE[key]
+  if value==after:value=before
  if key in BASIC_BREEDING_BEFORE:
   before,after=BASIC_BREEDING_BEFORE[key]
   if value==after:value=before

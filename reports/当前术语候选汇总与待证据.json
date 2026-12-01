@@ -7,11 +7,11 @@
     "/home/yurikaka/dev/yangus/reports/能力术语剩余候选语境判断.json": "f1c7d064e43453ba5173c0197b86409d67859e8acb30b501d6361722911bff1a",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "93f562aca21aaea3cede8c3b291096dcd3635ba681764b67e406bd7c68a7b074",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选判断.json": "30831e8374f6c771e8adc5f6db4177e573b05df01e629c0d4b6008725f676de9",
-    "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "435f1ca8d0a526fab262789624c85e3cc1e3030a7c0d49f71e4bdebee368feca",
-    "reports/当前术语原文匹配候选.json": "c56c95b34224797ace2269419cd32389930b6fde23fb5e5bf20010dfc9429978"
+    "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "5ad6e7855146235fe8239e38c281ae078d8295a10ec4afb4b49485a0929422b2",
+    "reports/当前术语原文匹配候选.json": "869e783bba9765655ee0ad994112ac21ea7e70e0df3a61167645966936cee62f"
   },
   "counts": {
-    "不绑定": 98,
+    "不绑定": 99,
     "暂不绑定": 3,
     "待机制证据": 5,
     "未判断": 0
@@ -927,6 +927,14 @@
       "candidate": "ジャンプ",
       "status": "不绑定",
       "reason": "跳舞动作而非技能名称"
+    },
+    {
+      "kind": "原文精确匹配",
+      "file": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0178",
+      "candidate": "とくせい",
+      "status": "不绑定",
+      "reason": "此处说看清合体的特性，指合体方式的一般性质，不是怪物能力分类中的特性。"
     },
     {
       "kind": "原文精确匹配",

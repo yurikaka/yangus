@@ -1,0 +1,285 @@
+{
+  "reason": "怪物配合说明明确区分可传承特技与不可传承特性，名称列表也有同一组汉字标签。各自建立能力分类词条，汉字写法引用假名词条；同音“特制”等未合并。",
+  "changes": [
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 693,
+      "id": "7c:0003",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 695,
+      "id": "7c:0003",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 610,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 612,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2290,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2292,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2290,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2292,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2639,
+      "id": "83:0263",
+      "before": "特性",
+      "after": "{{term:internal:特性}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2640,
+      "id": "83:0263",
+      "before": "特技",
+      "after": "{{term:internal:特技}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2289,
+      "id": "7c:0013",
+      "before": "不过能力之中，「特技」可以",
+      "after": "不过能力之中，「{{term:internal:とくぎ}}」可以"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2291,
+      "id": "7c:0013",
+      "before": "固有的「特性」无法传承。",
+      "after": "固有的「{{term:internal:とくせい}}」无法传承。"
+    }
+  ]
+}
