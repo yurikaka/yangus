@@ -3,11 +3,10 @@
   "limitations": "仅覆盖二字词条的异写候选；不覆盖单字、未入库名称及现译相同但未绑定的情况。",
   "input_sha256": {
     "reports/两字原文名称异写候选.json": "d87aaf10a496491a740ec42b8d382f8aaad033e9f43d81dc390df9d669c5bb4c",
-    "reports/两字候选子串与骑乘判断.json": "e67814fbf55ca4d0fa20e215c8512507490733d579362ed318521da00f460571"
+    "reports/两字候选子串与骑乘判断.json": "306cbaa992d65c9c48bbaf00a10f808b16cb80d4ae9bd1278df394eafb1e7918"
   },
   "counts": {
-    "不绑定": 316,
-    "待机制证据": 20
+    "不绑定": 336
   },
   "entries": [
     {
@@ -895,8 +894,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "怪物提醒骑在自己背上时注意尖刺，“骑”是普通动作叙述，未以名称引用菜单指令；是否能实际触发合体不改变该词在句中的用法。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1588,8 +1587,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
@@ -1725,8 +1724,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
@@ -1862,8 +1861,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4771.json",
@@ -1999,8 +1998,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
@@ -2136,8 +2135,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
@@ -2273,8 +2272,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
@@ -2410,8 +2409,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
@@ -2547,8 +2546,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
@@ -2684,8 +2683,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
@@ -2821,8 +2820,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4778.json",
@@ -2958,8 +2957,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
@@ -3095,8 +3094,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -3232,8 +3231,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -3436,8 +3435,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
@@ -3573,8 +3572,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
@@ -3710,8 +3709,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
@@ -3847,8 +3846,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
@@ -3984,8 +3983,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
@@ -4121,8 +4120,8 @@
       ],
       "domain": "internal",
       "source_term": "乗る",
-      "decision": "待机制证据",
-      "reason": "角色谈骑龙或伙伴谈骑在自己背上，可能指骑乘合体，但尚不能仅靠普通动词确认机制。"
+      "decision": "不绑定",
+      "reason": "歌尔达日常谈论骑龙和莫力曾骑过龙，译文“骑”是句中动作，未以名称引用菜单指令；即使骑乘涉及系统机制，也不强制将普通动词与菜单标签联动。"
     },
     {
       "path": "translation/prison_dialogue_draft.json",
