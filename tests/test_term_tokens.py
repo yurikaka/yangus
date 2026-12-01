@@ -3,7 +3,7 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
+import audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
@@ -15,6 +15,11 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(verify_compound_name_reviews.verify(internal,{}, {'entries':[]})['unreviewed'],[('甲乙',0)])
    internal['entries'][0]['translations'][0]='新甲乙'
    self.assertEqual(verify_compound_name_reviews.verify(internal,{},review)['stale'],[('甲乙',0)])
+ def test_cross_span_name_scan_handles_space_and_marker_boundaries(self):
+  words={'杨':['杨格斯','杨格']}
+  self.assertEqual(audit_cross_span_proper_names.split_matches('你好杨　','　格斯',words),['杨格斯','杨格'])
+  self.assertEqual(audit_cross_span_proper_names.split_matches('杨{{term:atlas:スライム}}','格斯',words),[])
+  self.assertEqual(audit_cross_span_proper_names.split_matches('杨','{{term:atlas:スライム}}格斯',words),[])
  def test_name_table_review_detects_changed_or_unreviewed_record(self):
   record={'id':'ec:0001','status':'字面待审','translation':'旧'}
   review={'entries':[{'id':'ec:0001','snapshot':dict(record)}]}
