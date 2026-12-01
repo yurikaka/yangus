@@ -75,6 +75,12 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用诡异的舞蹈，')
   registry['internal']['あやしいおどり'][1]='神秘舞蹈'
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用神秘舞蹈，')
+ def test_weapon_shop_daughter_variants_follow_shared_shop_term(self):
+  registry=term_tokens.load_registry()
+  variants=['{{term:internal:武器屋の娘|0}}','{{term:internal:武器屋の娘|1}}']
+  self.assertEqual([term_tokens.expand(t,registry) for t in variants],['武器店老板的女儿','武器店的女儿'])
+  registry['internal']['武器屋'][0]='兵器铺'
+  self.assertEqual([term_tokens.expand(t,registry) for t in variants],['兵器铺老板的女儿','兵器铺的女儿'])
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]

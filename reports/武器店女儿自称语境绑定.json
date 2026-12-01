@@ -1,0 +1,40 @@
+{
+  "reason": "武器店内同一角色自称武器屋の娘，与角色名表的武器屋の娘对应。中文保留“武器店老板的女儿”和自称“武器店的女儿”两个现有写法，均递归引用武器店词条。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1741,
+      "id": "80:0033",
+      "before": "{{term:internal:武器屋の娘}}",
+      "after": "{{term:internal:武器屋の娘|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2443,
+      "id": "7d:0033",
+      "before": "{{term:internal:武器屋の娘}}",
+      "after": "{{term:internal:武器屋の娘|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2751,
+      "id": "7e:0033",
+      "before": "{{term:internal:武器屋の娘}}",
+      "after": "{{term:internal:武器屋の娘|0}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 753,
+      "id": "83:0170",
+      "before": "＊「这样波。作为{{term:internal:武器屋|0}}的女儿",
+      "after": "＊「这样波。作为{{term:internal:武器屋の娘|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 767,
+      "id": "83:0176",
+      "before": "＊「这样波。作为{{term:internal:武器屋|0}}的女儿",
+      "after": "＊「这样波。作为{{term:internal:武器屋の娘|1}}"
+    }
+  ]
+}
