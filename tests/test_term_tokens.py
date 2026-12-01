@@ -75,6 +75,12 @@ class TermTokenTests(unittest.TestCase):
    registry['internal'][key]=[new]
    row=json.loads((ROOT/path).read_text(encoding='utf-8'))[index]
    self.assertIn(new,term_tokens.expand(row['translation'],registry))
+ def test_monster_variant_names_follow_base_terms(self):
+  registry=term_tokens.load_registry()
+  registry['internal']['リンリン']=['测试铃']
+  registry['internal']['テンツク']=['测试蛞蝓']
+  for key,expected in [('マージリンリン','法师测试铃'),('ラストテンツク','终极测试蛞蝓'),('スーパーテンツク','超级测试蛞蝓')]:
+   self.assertEqual(term_tokens.expand('{{term:internal:'+key+'}}',registry),expected)
  def test_paralysis_effect_follows_glossary(self):
   registry=term_tokens.load_registry();registry['internal']['マヒ']=['新状态']
   rows=json.loads((ROOT/'translation/shared_scenes/slot-4750.json').read_text(encoding='utf-8'))
