@@ -25,6 +25,21 @@ class CharacterMonsterScopeTests(unittest.TestCase):
             evidence['local_cache'] = '../outside.json'
             self.assertFalse(audit_character_monster_scope.evidence_current('怪物', evidence, root))
 
+    def test_game_roster_extract_requires_exact_entry_and_source_hash(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / 'extract.json'
+            payload = {'source': 'https://example.test', 'sha256': 'abc',
+                       'entries': [{'source': '怪物', 'excerpt': '前 怪物 后'}]}
+            path.write_text(json.dumps(payload, ensure_ascii=False), encoding='utf-8')
+            evidence = {'kind': 'game_roster_extract', 'url': 'https://example.test',
+                        'sha256': 'abc', 'extract_path': 'extract.json'}
+            self.assertTrue(audit_character_monster_scope.evidence_current('怪物', evidence, root))
+            self.assertFalse(audit_character_monster_scope.evidence_current('怪', evidence, root))
+            payload['sha256'] = 'changed'
+            path.write_text(json.dumps(payload, ensure_ascii=False), encoding='utf-8')
+            self.assertFalse(audit_character_monster_scope.evidence_current('怪物', evidence, root))
+
     def test_atlas_identity_requires_matching_hashed_source_review(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

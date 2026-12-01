@@ -20,6 +20,17 @@ CATEGORIES = {'怪物', '角色或怪物', '角色', '角色名', '人名'}
 def evidence_current(source, evidence, root=ROOT):
     if not evidence.get('url') or not evidence.get('sha256'):
         return False
+    if evidence.get('kind') == 'game_roster_extract':
+        path = (root / evidence.get('extract_path', '')).resolve()
+        if not path.is_relative_to(root.resolve()) or not path.is_file():
+            return False
+        try:
+            extract = json.loads(path.read_text(encoding='utf-8'))
+            rows = [entry for entry in extract['entries'] if entry.get('source') == source]
+            return (extract.get('source') == evidence['url'] and extract.get('sha256') == evidence['sha256']
+                    and len(rows) == 1 and source in rows[0].get('excerpt', ''))
+        except (ValueError, OSError, TypeError, KeyError):
+            return False
     if evidence.get('kind') == 'atlas_identity':
         path = (root / evidence.get('atlas_path', '')).resolve()
         identity_path = (root / evidence.get('identity_report', '')).resolve()
