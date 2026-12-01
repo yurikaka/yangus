@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "0cea6e3d48058d35f9cd4480fac4b61e084939295ca9a6a8431891d59601b211",
+  "structured_input_sha256": "108386b9ac8f1256e08a9786294fa7655fb6ff60a75d4092eda6d59cea464821",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "a90f9c5b1c720f840f41c55da897c2911ff24751887f1047d7acefb357042f89"
+    "translation/glossary_internal.json": "ab198b3eba77dc467c2ce0fb843ff2e415d633a812476a25fb4b78015ef4237d"
   },
   "summary": {
     "00": {
@@ -140,9 +140,9 @@
     },
     "e9": {
       "占位或非名称": 74,
-      "原始编码完整术语引用": 1,
       "字面待审": 20,
-      "完整术语引用": 4
+      "完整术语引用": 4,
+      "特殊结构待审": 1
     },
     "ea": {
       "占位或非名称": 14,
@@ -18753,10 +18753,9 @@
     {
       "id": "e9:0015",
       "source_spans": [],
+      "edit_count": 1,
       "raw_hex": "e6af920a",
-      "translation": "{{term:internal:毒}}",
-      "expanded_translation": "毒",
-      "status": "原始编码完整术语引用"
+      "status": "特殊结构待审"
     },
     {
       "id": "e9:0016",

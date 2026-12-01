@@ -230,13 +230,11 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用麻痹之鞭攻击，')
   registry['internal']['しびれムチ']=['电鞭']
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用电鞭攻击，')
- def test_poison_recovery_follows_base_status(self):
-  registry=term_tokens.load_registry()
+ def test_plain_poison_is_literal(self):
+  registry=term_tokens.load_registry();self.assertNotIn('毒',registry['internal'])
   rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
   row=next(e for e in rows if e.get('id')=='81:0554' and e.get('span')==1)
   self.assertEqual(term_tokens.expand(row['translation'],registry),'解除了中毒状态。')
-  registry['internal']['毒']=['剧毒']
-  self.assertEqual(term_tokens.expand(row['translation'],registry),'解除了中剧毒状态。')
  def test_ability_description_split_follows_replacement(self):
   registry=term_tokens.load_registry()
   rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
@@ -619,16 +617,18 @@ class TermTokenTests(unittest.TestCase):
    marker=next(m for m in term_tokens.MARKER.finditer(row['translation']) if m.group(2) in ('ハイテンション','スーパーハイテンション'))
    self.assertIn(registry['internal'][marker.group(2)][int(marker.group(3))],term_tokens.expand(row['translation'],registry))
  def test_common_states_removed_without_changing_output_or_names(self):
-  registry=term_tokens.load_registry();old=copy.deepcopy(registry)
+  registry=term_tokens.load_registry();prior=copy.deepcopy(registry)
+  poison=json.loads((ROOT/'reports/普通毒字退出术语管理.json').read_text(encoding='utf-8'))['removed_entry']
+  prior['internal'][poison['source']]=poison['translations'];old=copy.deepcopy(prior)
   report=json.loads((ROOT/'reports/普通战斗状态退出术语管理.json').read_text(encoding='utf-8'))
   removed={e['source'] for e in report['removed_entries']}
   self.assertTrue(removed.isdisjoint(registry['internal']))
   for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
   for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
   for e in report['glossary_changes']:
-   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],prior))
   for e in report['changes']:
-   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],prior))
   registry['internal']['レミーラ']=['新咒文']
   affected=[e for e in report['changes'] if 'レミーラ状態' in e['before']]
   self.assertTrue(affected)
