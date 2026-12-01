@@ -2,14 +2,12 @@
   "method": "逐项按文件、编号、位置、源词、原文、译文和标记匹配审查记录，变化即视为未判断。",
   "limitations": "仅覆盖二字词条的异写候选；不覆盖单字、未入库名称及现译相同但未绑定的情况。",
   "input_sha256": {
-    "reports/两字原文名称异写候选.json": "a81b6f9a08b0893a6461dbb6c7df0735191878fe46d5614f7a078016a07a751f",
-    "reports/两字候选子串与骑乘判断.json": "56c6504d3a2d2d994766655ac567deb2333e458693e5e1b1eb90ad26e83109e0"
+    "reports/两字原文名称异写候选.json": "755138511cb31c124acbc8863f93d2e71444ad8ed77dd2cca943a87e9e6175c7",
+    "reports/两字候选子串与骑乘判断.json": "e67814fbf55ca4d0fa20e215c8512507490733d579362ed318521da00f460571"
   },
   "counts": {
-    "不绑定": 315,
-    "待机制证据": 20,
-    "待语境证据": 1,
-    "待术语整理": 1
+    "不绑定": 316,
+    "待机制证据": 20
   },
   "entries": [
     {
@@ -980,19 +978,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:2902",
-      "entries": [
-        11747,
-        11748,
-        11749
-      ],
-      "domain": "internal",
-      "source_term": "好物",
-      "decision": "待语境证据",
-      "reason": "原文好物译为“爱吃”，可能是送礼系统中的喜好；需确认是否应绑定或属于普通爱好。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:3130",
       "entries": [
         12381,
@@ -1261,8 +1246,8 @@
       ],
       "domain": "internal",
       "source_term": "水路",
-      "decision": "待术语整理",
-      "reason": "水路译成“水”，是对地点的语境简写；需要确认是否应建立简写变体。"
+      "decision": "不绑定",
+      "reason": "此处中文“下水”是进入水中的动作，并非对水路地形名称的简称。"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",

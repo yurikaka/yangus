@@ -36,6 +36,10 @@ class TermTokenTests(unittest.TestCase):
  def test_overlapping_source_terms_are_all_found(self):
   trie=audit_overlapping_literal_terms.build_trie(['マヒ','マヒのたね','たね'])
   self.assertEqual(audit_overlapping_literal_terms.find_keys('マヒのたねを使う',trie),{'マヒ','マヒのたね','たね'})
+ def test_favorite_food_context_follows_its_glossary_variant(self):
+  registry=term_tokens.load_registry(); registry['internal']['好物'][2]='爱食'
+  rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
+  self.assertIn('爱食草类道具',term_tokens.expand(rows[11748]['translation'],registry))
  def test_paralysis_effect_follows_glossary(self):
   registry=term_tokens.load_registry();registry['internal']['マヒ']=['新状态']
   rows=json.loads((ROOT/'translation/shared_scenes/slot-4750.json').read_text(encoding='utf-8'))

@@ -1,0 +1,22 @@
+{
+  "reason": "逐项核对原文语境。植物系魔物喜欢草类道具与送礼喜好词条同义，加入口语变体；水路句的“水”指下水这一自然动作，不能以“水路”名称的简称推断，避免未来更名产生不通顺语句。",
+  "changes": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11748,
+      "id": "8c:2902",
+      "before": "　　就爱吃草类道具。",
+      "after": "　　就{{term:internal:好物|2}}草类道具。"
+    }
+  ],
+  "decisions": [
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1022",
+      "source": "水路にはいれる",
+      "translation": "能下水",
+      "decision": "不绑定",
+      "reason": "此处中文“下水”是进入水中的动作，并非对水路地形名称的简称。"
+    }
+  ]
+}
