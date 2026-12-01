@@ -18,6 +18,10 @@ class AtlasIdentityTests(unittest.TestCase):
         self.assertEqual(audit.audit(atlas, sources)[0]['status'], '来源待核对')
         atlas[0]['basis'] = '用户明确指定'
         self.assertEqual(audit.audit(atlas, sources)[0]['status'], '其他依据待核对')
+        sources['DQM4'][0]['ja'] = '怪物'
+        result = audit.audit(atlas, sources)[0]
+        self.assertEqual(result['status'], '其他依据待核对')
+        self.assertEqual(result['corroborating_name_sources'], ['DQM4'])
 
     def test_dqm3_compares_number(self):
         atlas = [{'source': '怪物', 'basis': 'DQM3', 'references': {'DQM3': [{'zh': '怪兽', 'number': 1}]}}]

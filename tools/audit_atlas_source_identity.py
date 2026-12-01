@@ -25,7 +25,17 @@ def audit(atlas, sources):
         basis = entry.get('basis')
         name = 'DQTACT' if basis == 'DQTACT（与当前译名一致）' else basis
         if name not in indexes:
-            results.append({'source': entry['source'], 'basis': basis, 'status': '其他依据待核对'})
+            corroborated = []
+            for candidate, index in indexes.items():
+                refs = entry.get('references', {}).get(candidate, [])
+                rows = index.get(entry['source'], [])
+                if any(a.get('zh') == b.get('zh') and bool(a.get('zh'))
+                       and (a.get('number') == b.get('number') if candidate == 'DQM3' else a.get('url') == b.get('url') and bool(a.get('url')))
+                       and (candidate != 'DQM4' or a.get('has_chinese') is True)
+                       for a in rows for b in refs):
+                    corroborated.append(candidate)
+            results.append({'source': entry['source'], 'basis': basis, 'status': '其他依据待核对',
+                            'corroborating_name_sources': corroborated})
             continue
         refs = entry.get('references', {}).get(name, [])
         rows = indexes[name].get(entry['source'], [])
