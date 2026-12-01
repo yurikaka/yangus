@@ -128,6 +128,13 @@ class TermTokenTests(unittest.TestCase):
    key='つかれ' if original=='累' else 'おびえ'
    registry['internal'][key][1]=replacement
    self.assertEqual(term_tokens.expand(marker,registry),replacement)
+ def test_favorite_context_follows_base_and_complete_term(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:大好物|1}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'最喜欢')
+  registry['internal']['好物']=['喜爱']
+  self.assertEqual(term_tokens.expand(marker,registry),'最喜爱')
+  registry['internal']['大好物'][1]='最中意'
+  self.assertEqual(term_tokens.expand(marker,registry),'最中意')
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]

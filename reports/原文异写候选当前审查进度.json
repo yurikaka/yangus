@@ -2,16 +2,15 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "7429f4f5610935d8966225dfc87bdcd2316a93d191d6cc4a336e3136bbf160ba",
+    "reports/原文含名称但译文异写候选.json": "836197243301722fb7baced856a40155c475050cffd9ef64ef209469adc719e9",
     "reports/原文异写候选重复语境逐项判断.json": "e56c3a7fce3380dc6b45c2b0646c409bd2b893a643794aa1531058c13cd6c166",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
-    "reports/原文异写候选称谓子串逐项判断.json": "1ec62428f3c2a9c18554088c6b3f890d79b9fc882921f52bb4d54416d445269c"
+    "reports/原文异写候选称谓子串逐项判断.json": "a141f66ad470247abbfa322cc032b522d6e0aafdd500fe2b4a1ad71898e72d12"
   },
   "count": {
-    "不绑定到所匹配词条": 456,
-    "未判断": 60,
+    "不绑定到所匹配词条": 508,
     "不绑定": 36,
-    "待机制证据": 5,
+    "待机制证据": 12,
     "已独立绑定": 7,
     "待语境证据": 1
   },
@@ -40,9 +39,9 @@
       ],
       "domain": "internal",
       "source_term": "ヤンパー",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "人名在译文改作敬称代词“您”，没有保留姓名。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/opening_events_draft.json",
@@ -105,9 +104,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/menu_settings_draft.json",
@@ -156,9 +155,9 @@
       ],
       "domain": "internal",
       "source_term": "ぬれたパン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "描述彻底腐烂且湿的面包，不能仅凭包含ぬれたパン认定为独立的湿面包道具。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -168,9 +167,9 @@
       ],
       "domain": "internal",
       "source_term": "こげパン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "黒こげパン是独立道具焦黑面包，不能把部分日文绑定为焦香面包。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -180,9 +179,9 @@
       ],
       "domain": "internal",
       "source_term": "つるはし",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文说黄金镐或其说明，中文指黄金镐或泛称镐，不是普通道具铁镐。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -218,9 +217,9 @@
       ],
       "domain": "internal",
       "source_term": "つるはし",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文说黄金镐或其说明，中文指黄金镐或泛称镐，不是普通道具铁镐。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -232,9 +231,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -275,9 +274,9 @@
       ],
       "domain": "internal",
       "source_term": "ジャンプ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文指通过旅之门跳转到迷宫，是地图传送行为，并非确认的跳跃技能。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -288,9 +287,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -303,9 +302,9 @@
       ],
       "domain": "internal",
       "source_term": "すてきな水差し",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "同一物品说明末句描述水壶漂亮的程度，译文把形容词融入句子，没有保留完整名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -327,9 +326,9 @@
       ],
       "domain": "internal",
       "source_term": "トロール",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -425,9 +424,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -605,9 +604,9 @@
       ],
       "domain": "internal",
       "source_term": "ホイミ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是霍伊米咒文。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -629,9 +628,9 @@
       ],
       "domain": "internal",
       "source_term": "ベホマ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是贝霍玛咒文。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -653,9 +652,9 @@
       ],
       "domain": "internal",
       "source_term": "ベホマ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是贝霍玛咒文。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -665,9 +664,9 @@
       ],
       "domain": "internal",
       "source_term": "ホイミ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是霍伊米咒文。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -677,9 +676,9 @@
       ],
       "domain": "internal",
       "source_term": "ベホマ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是贝霍玛咒文。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -713,9 +712,9 @@
       ],
       "domain": "internal",
       "source_term": "やすそうな武器",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自なげやすそうな武器中的字符片段，是容易投掷的武器，不是便宜的武器。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -725,9 +724,9 @@
       ],
       "domain": "internal",
       "source_term": "パールの指輪",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于オパールの指輪，即欧泊戒指，而非珍珠戒指。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -749,9 +748,9 @@
       ],
       "domain": "internal",
       "source_term": "イオラ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于アイオライト，即堇青石，并非伊欧拉咒文。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -761,9 +760,9 @@
       ],
       "domain": "internal",
       "source_term": "アリのお守り",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于シロアリのお守り，即白蚁护符，并非蚂蚁护符。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -773,9 +772,9 @@
       ],
       "domain": "internal",
       "source_term": "シカの巻物",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于アシカの巻物，即海狮卷轴，并非鹿卷轴。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -815,9 +814,9 @@
       ],
       "domain": "internal",
       "source_term": "仲間のレベル",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文将原文改写为“伙伴升级”，未保留“伙伴的等级”名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -839,9 +838,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -875,9 +874,9 @@
       ],
       "domain": "internal",
       "source_term": "くびわなげ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "银项圈投掷与普通项圈投掷是独立技能名称，二者是否应建立词条组成关系尚需机制或术语证据。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -889,9 +888,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -928,9 +927,9 @@
       ],
       "domain": "internal",
       "source_term": "ゆうばく",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "战斗提示“被引爆”可能是对应技能或一般诱爆机制，需要确认触发来源。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -940,9 +939,9 @@
       ],
       "domain": "internal",
       "source_term": "にらみつけ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "战斗提示“瞪了过去”可能对应同名技能，也可能是普通动作，需要确认触发来源。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -952,9 +951,9 @@
       ],
       "domain": "internal",
       "source_term": "みみうち",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "战斗提示悄悄说出楼层情报，可能对应同名技能，需要确认触发来源。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1026,9 +1025,9 @@
       ],
       "domain": "internal",
       "source_term": "からぶり",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "教程描述主动挥空攻击以引敌的动作，不能自动等同状态词条。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1413,9 +1412,9 @@
       ],
       "domain": "internal",
       "source_term": "からぶり",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "教程描述主动挥空攻击以引敌的动作，不能自动等同状态词条。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1458,20 +1457,6 @@
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
       "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:0046",
-      "entries": [
-        4166,
-        4167,
-        4168
-      ],
-      "domain": "internal",
-      "source_term": "大好物",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1596,9 +1581,9 @@
       ],
       "domain": "internal",
       "source_term": "こんぼう",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "这句把武器名融入“一棍”的动作表述，没有保留棍棒道具名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1666,9 +1651,9 @@
       ],
       "domain": "internal",
       "source_term": "仲間のレベル",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文将原文改写为“伙伴升级”，未保留“伙伴的等级”名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1680,9 +1665,9 @@
       ],
       "domain": "internal",
       "source_term": "トロール",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1694,9 +1679,9 @@
       ],
       "domain": "internal",
       "source_term": "トロール",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1778,9 +1763,9 @@
       ],
       "domain": "internal",
       "source_term": "トロール",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1792,9 +1777,9 @@
       ],
       "domain": "internal",
       "source_term": "トロール",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1820,9 +1805,9 @@
       ],
       "domain": "internal",
       "source_term": "ジャンプ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "怪物说以跳跃躲攻击或自夸跳跃，可能与同名能力相关，需核对其能力配置。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1833,9 +1818,9 @@
       ],
       "domain": "internal",
       "source_term": "ジャンプ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "怪物说以跳跃躲攻击或自夸跳跃，可能与同名能力相关，需核对其能力配置。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1875,9 +1860,9 @@
       ],
       "domain": "internal",
       "source_term": "すてる",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "对话中捡了垃圾又扔掉是普通动作，不是菜单指令名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1889,9 +1874,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "对话中的“龙中之龙”或“龙族”是类别和普通称呼，并非明确指向单只怪物ドラゴン。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2056,9 +2041,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2070,9 +2055,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2085,9 +2070,9 @@
       ],
       "domain": "internal",
       "source_term": "ぶんれつ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "黄金之壶使物品一分为二，原文在此作普通动作描述；不能仅凭同形绑定怪物能力名。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2171,9 +2156,9 @@
       ],
       "domain": "internal",
       "source_term": "ぬれた巻物",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "句子说卷轴一旦沾湿会发生的效果，中文采用动词描述，未保留独立道具名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2185,9 +2170,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "对话中的“龙中之龙”或“龙族”是类别和普通称呼，并非明确指向单只怪物ドラゴン。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2297,9 +2282,9 @@
       ],
       "domain": "internal",
       "source_term": "リンリン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处是铃声拟声词，不是人物铃铃。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2339,9 +2324,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2409,9 +2394,9 @@
       ],
       "domain": "internal",
       "source_term": "はりつけ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "待机制证据",
+      "reason": "对话中建议先把怪物定住，可能涉及定身状态，但尚不能仅凭动词确认具体状态。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2562,9 +2547,9 @@
       ],
       "domain": "internal",
       "source_term": "ジャンプ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "人物描述跳过水路，是普通跳跃动作，不是确认的技能名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -3408,9 +3393,9 @@
       ],
       "domain": "internal",
       "source_term": "だいじなもの",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "说家人很重要，是普通形容，并非“重要物品”分类。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",
@@ -3422,9 +3407,9 @@
       ],
       "domain": "internal",
       "source_term": "だいじなもの",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "说家人很重要，是普通形容，并非“重要物品”分类。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
@@ -3603,9 +3588,9 @@
       ],
       "domain": "internal",
       "source_term": "不思議の壷",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文将名称改指“那只壶”，没有保留完整名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4753.json",
@@ -3806,9 +3791,9 @@
       ],
       "domain": "internal",
       "source_term": "つかまる",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "句子描述抓住飞行魔物的动作，没有使用合体命令名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4757.json",
@@ -3952,9 +3937,9 @@
       ],
       "domain": "internal",
       "source_term": "呪われたアイテム",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文改写成解除所有随身道具上的诅咒，没有保留完整名称。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4766.json",
@@ -6161,9 +6146,9 @@
       ],
       "domain": "internal",
       "source_term": "ランス",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自バランス（平衡）的内部片段，并非人名兰斯。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
@@ -6349,9 +6334,9 @@
       ],
       "domain": "internal",
       "source_term": "ジャンプ",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文指通过旅之门跳转到迷宫，是地图传送行为，并非确认的跳跃技能。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -6537,9 +6522,9 @@
       ],
       "domain": "atlas",
       "source_term": "ドラゴン",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。",
+      "basis": "语境逐项判断"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -7676,9 +7661,9 @@
       ],
       "domain": "internal",
       "source_term": "さくせん",
-      "decision": "未判断",
-      "reason": "",
-      "basis": ""
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文将计划译为“本来打算”，没有保留战术命令名称。",
+      "basis": "语境逐项判断"
     }
   ]
 }

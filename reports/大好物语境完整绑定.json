@@ -1,0 +1,40 @@
+{
+  "reason": "大好物在此译为“最喜欢”，原文对应完整术语；保留现译并作为词条语境变体引用好物，不影响送礼相关表述。",
+  "changes": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4167,
+      "id": "8c:0046",
+      "before": "最{{term:internal:好物}}卷轴了！",
+      "after": "{{term:internal:大好物|1}}卷轴了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5505,
+      "id": "8c:0556",
+      "before": "　　顺便说，草是我的{{term:internal:大好物}}哦。",
+      "after": "　　顺便说，草是我的{{term:internal:大好物|0}}哦。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6583,
+      "id": "8c:0934",
+      "before": "　　只有一种是{{term:internal:大好物}}哦！",
+      "after": "　　只有一种是{{term:internal:大好物|0}}哦！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6597,
+      "id": "8c:0938",
+      "before": "　　只有一种是它{{term:internal:大好物}}吃的！",
+      "after": "　　只有一种是它{{term:internal:大好物|0}}吃的！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 894,
+      "id": "83:0206",
+      "before": "{{term:internal:キュリオ}}「肉是{{term:internal:魔物}}的{{term:internal:大好物}}！！",
+      "after": "{{term:internal:キュリオ}}「肉是{{term:internal:魔物}}的{{term:internal:大好物|0}}！！"
+    }
+  ]
+}

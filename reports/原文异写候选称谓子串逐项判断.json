@@ -1,5 +1,5 @@
 {
-  "method": "逐项核对职业指代、怪物全名和灼热技能的重叠匹配。 补充逐项审查疲劳、恐惧和斗志的普通语境。",
+  "method": "逐项核对职业指代、怪物全名和灼热技能的重叠匹配。 补充逐项审查疲劳、恐惧和斗志的普通语境。 补充短译名及同形技能候选逐项审查。",
   "limitations": "待机制证据不视为排除；只判断该匹配，不证明整句其他名称已覆盖。",
   "candidate_report_sha256": "98dbf57995068815decaaa4614d9ec3aa667a75a78979c7c3e757574a93e4ffe",
   "decisions": [
@@ -2408,7 +2408,927 @@
       "tagged": "　　　　辛苦了。　　请关闭电源。",
       "decision": "不绑定到所匹配词条",
       "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0027",
+      "entries": [
+        58,
+        59,
+        60
+      ],
+      "domain": "internal",
+      "source_term": "ヤンパー",
+      "source": "＊「ヤンパー様の血を引くヤンガスのこと。どこかでくたばってるなんてことはないと思いますがね。",
+      "translation": "＊「杨格斯毕竟流着您的血。　　我想他不至于　　死在什么地方吧。",
+      "tagged": "＊「{{term:atlas:ヤンガス}}毕竟流着您的血。　　我想他不至于　　死在什么地方吧。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "人名在译文改作敬称代词“您”，没有保留姓名。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0011",
+      "entries": [
+        194
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "ドラゴン系",
+      "translation": "龙系",
+      "tagged": "{{term:internal:ドラゴン系}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6c:0004",
+      "entries": [
+        183,
+        184,
+        185,
+        186
+      ],
+      "domain": "internal",
+      "source_term": "ぬれたパン",
+      "source": "くさりきってべちょべちょにぬれたパン。食べるとちょっとだけおなかがふくれるがかなりの間「毒状態」になってしまうぞ。",
+      "translation": "彻底腐烂、湿得黏糊糊的面包。吃了以后只能稍微填饱肚子，还会长时间陷入「中毒状态」。",
+      "tagged": "彻底腐烂、湿得黏糊糊的面包。吃了以后只能稍微填饱肚子，还会长时间陷入「{{term:internal:毒状態|0}}」。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "描述彻底腐烂且湿的面包，不能仅凭包含ぬれたパン认定为独立的湿面包道具。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "08:0005",
+      "entries": [
+        187
+      ],
+      "domain": "internal",
+      "source_term": "こげパン",
+      "source": "黒こげパン",
+      "translation": "焦黑面包",
+      "tagged": "{{term:internal:黒こげパン}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "黒こげパン是独立道具焦黑面包，不能把部分日文绑定为焦香面包。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "00:0005",
+      "entries": [
+        422
+      ],
+      "domain": "internal",
+      "source_term": "つるはし",
+      "source": "黄金のつるはし",
+      "translation": "黄金镐",
+      "tagged": "{{term:internal:黄金のつるはし}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文说黄金镐或其说明，中文指黄金镐或泛称镐，不是普通道具铁镐。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0005",
+      "entries": [
+        832,
+        833,
+        834
+      ],
+      "domain": "internal",
+      "source_term": "つるはし",
+      "source": "黄金シリーズの１つだ。この剣はサビないぞ。装備すると攻撃力が上がるぞ。カベを掘っても壊れないつるはしだぞ。",
+      "translation": "黄金系列之一，不会生锈。装备后攻击力提高。用这把镐挖墙也不会损坏。",
+      "tagged": "黄金系列之一，不会生锈。装备后攻击力提高。用这把镐挖墙也不会损坏。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文说黄金镐或其说明，中文指黄金镐或泛称镐，不是普通道具铁镐。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0025",
+      "entries": [
+        890,
+        891,
+        892
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "装備すると攻撃力が上がるぞ。ドラゴン系のモンスターにより大きなダメージを与えるぞ。",
+      "translation": "装备后攻击力提高。对龙系怪物造成更大的伤害。",
+      "tagged": "装备后攻击力提高。对{{term:internal:ドラゴン系}}{{term:internal:モンスター}}造成更大的伤害。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0005",
+      "entries": [
+        1593,
+        1594,
+        1595,
+        1596,
+        1597,
+        1598,
+        1599,
+        1600
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "source": "いちど行ったことのあるダンジョンのつながりや現在自分がどのダンジョンにいるかを確認することができる。またいちど分岐階段のある部屋に入ると分岐階段の位置が記録され確認することができる。さらにいちど行ったことのあるダンジョンにジャンプできる「旅のトビラ」を使えるようになる。",
+      "translation": "可以查看去过的迷宫之间如何相连，也能确认自己目前在哪座迷宫。此外，进入过分支楼梯所在的房间后，分支楼梯的位置会被记录下来，可供查看。还可以使用「旅之门」，直接前往曾经进入过的迷宫。",
+      "tagged": "可以查看去过的迷宫之间如何相连，也能确认自己目前在哪座迷宫。此外，进入过分支楼梯所在的房间后，分支楼梯的位置会被记录下来，可供查看。还可以使用「{{term:internal:旅のトビラ}}」，直接前往曾经进入过的迷宫。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文指通过旅之门跳转到迷宫，是地图传送行为，并非确认的跳跃技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0015",
+      "entries": [
+        1619,
+        1620
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "ドラゴン系のモンスターに「がったいしようぜ」の命令ができるようになる。",
+      "translation": "可以对龙系怪物下达「合体」的指令。",
+      "tagged": "可以对{{term:internal:ドラゴン系}}{{term:internal:モンスター}}下达「{{term:internal:がったい}}」的指令。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0031",
+      "entries": [
+        1657,
+        1658,
+        1659,
+        1660
+      ],
+      "domain": "internal",
+      "source_term": "すてきな水差し",
+      "source": "大樹の水差しを作る過程でできた水差し。不思議のハンマーで魔法の鉱石をたたきのばしてつくる。だれもが見とれて立ち止まってしまうほどにすてきな水差し。",
+      "translation": "制作大树的水壶过程中产生的水壶。用不可思议之锤把魔法矿石敲打延展而成。漂亮得让任何人都看得出神而停下脚步。",
+      "tagged": "制作{{term:internal:大樹の水差し}}过程中产生的水壶。用{{term:internal:不思議のハンマー}}把{{term:internal:魔法の鉱石}}敲打延展而成。漂亮得让任何人都看得出神而停下脚步。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "同一物品说明末句描述水壶漂亮的程度，译文把形容词融入句子，没有保留完整名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0106",
+      "entries": [
+        1802
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "source": "ボストロール",
+      "translation": "食人魔头目",
+      "tagged": "{{term:atlas:ボストロール}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0014",
+      "entries": [
+        2057,
+        2058,
+        2059
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "＜竜殺しの印＞ドラゴン系のモンスターにより大きなダメージを与える。",
+      "translation": "＜屠龙之印＞对龙系怪物造成更大的伤害。",
+      "tagged": "＜{{term:internal:竜殺しの印}}＞对{{term:internal:ドラゴン系}}{{term:internal:モンスター}}造成更大的伤害。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0201",
+      "entries": [
+        2610
+      ],
+      "domain": "internal",
+      "source_term": "ホイミ",
+      "source": "ホイミン",
+      "translation": "霍霍",
+      "tagged": "{{term:internal:怪物预设昵称:7d:0201}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是霍伊米咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0204",
+      "entries": [
+        2613
+      ],
+      "domain": "internal",
+      "source_term": "ベホマ",
+      "source": "ベホマン",
+      "translation": "贝玛",
+      "tagged": "{{term:internal:怪物预设昵称:7d:0204}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是贝霍玛咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0166",
+      "entries": [
+        2883
+      ],
+      "domain": "internal",
+      "source_term": "ベホマ",
+      "source": "ベホマン",
+      "translation": "小曾",
+      "tagged": "{{term:internal:怪物预设昵称:7e:0166}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是贝霍玛咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0201",
+      "entries": [
+        2918
+      ],
+      "domain": "internal",
+      "source_term": "ホイミ",
+      "source": "ホイミィ",
+      "translation": "伊米",
+      "tagged": "{{term:internal:怪物预设昵称:7e:0201}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是霍伊米咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0204",
+      "entries": [
+        2921
+      ],
+      "domain": "internal",
+      "source_term": "ベホマ",
+      "source": "ベホマス",
+      "translation": "小玛",
+      "tagged": "{{term:internal:怪物预设昵称:7e:0204}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "属于按编号独立管理的怪物预设昵称，不是贝霍玛咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "32:0046",
+      "entries": [
+        3072
+      ],
+      "domain": "internal",
+      "source_term": "やすそうな武器",
+      "source": "なげやすそうな武器",
+      "translation": "看起来很好投掷的武器",
+      "tagged": "{{term:internal:なげやすそうな武器}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自なげやすそうな武器中的字符片段，是容易投掷的武器，不是便宜的武器。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0011",
+      "entries": [
+        3137
+      ],
+      "domain": "internal",
+      "source_term": "パールの指輪",
+      "source": "オパールの指輪",
+      "translation": "欧泊戒指",
+      "tagged": "{{term:internal:オパールの指輪}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于オパールの指輪，即欧泊戒指，而非珍珠戒指。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0043",
+      "entries": [
+        3169
+      ],
+      "domain": "internal",
+      "source_term": "イオラ",
+      "source": "アイオライトの指輪",
+      "translation": "堇青石戒指",
+      "tagged": "{{term:internal:アイオライトの指輪}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于アイオライト，即堇青石，并非伊欧拉咒文。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "35:0042",
+      "entries": [
+        3218
+      ],
+      "domain": "internal",
+      "source_term": "アリのお守り",
+      "source": "シロアリのお守り",
+      "translation": "白蚁护符",
+      "tagged": "{{term:internal:シロアリのお守り}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于シロアリのお守り，即白蚁护符，并非蚂蚁护符。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "3c:0036",
+      "entries": [
+        3317
+      ],
+      "domain": "internal",
+      "source_term": "シカの巻物",
+      "source": "アシカの巻物",
+      "translation": "海狮的卷轴",
+      "tagged": "{{term:internal:アシカの巻物}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于アシカの巻物，即海狮卷轴，并非鹿卷轴。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "eb:0017",
+      "entries": [
+        3696,
+        3697,
+        3698,
+        3699,
+        3700,
+        3701,
+        3702
+      ],
+      "domain": "internal",
+      "source_term": "仲間のレベル",
+      "source": "仲間の魔物には「信頼度」というパラメーターがあります。この信頼度は仲間のレベルを上げたりアイテムをあげたりするとアップします。信頼度が低いうちは壷から出てくれませんが逆に信頼度が高ければ与えられる命令がふえたりその仲間のパラメーターがアップしたりします。",
+      "translation": "伙伴魔物有名为「信赖度」的参数。信赖度会在伙伴升级或赠送道具时提升。信赖度低的时候，魔物不愿从壶里出来；相反，信赖度高的话，可以下达的指令会增加，伙伴的参数也会提升。",
+      "tagged": "{{term:internal:仲間の魔物}}有名为「{{term:internal:信頼度}}」的{{term:internal:パラメーター|0}}。{{term:internal:信頼度}}会在伙伴升级或赠送道具时提升。{{term:internal:信頼度}}低的时候，{{term:internal:魔物}}不愿从壶里出来；相反，{{term:internal:信頼度}}高的话，可以下达的指令会增加，伙伴的{{term:internal:パラメーター|0}}也会提升。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文将原文改写为“伙伴升级”，未保留“伙伴的等级”名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ed:0001",
+      "entries": [
+        3943
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "ドラゴン",
+      "translation": "龙",
+      "tagged": "{{term:internal:怪物系别:ドラゴン}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ee:0055",
+      "entries": [
+        4005
+      ],
+      "domain": "internal",
+      "source_term": "くびわなげ",
+      "source": "銀のくびわなげ",
+      "translation": "掷银项圈",
+      "tagged": "{{term:internal:銀のくびわなげ}}",
+      "decision": "待机制证据",
+      "reason": "银项圈投掷与普通项圈投掷是独立技能名称，二者是否应建立词条组成关系尚需机制或术语证据。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0010",
+      "entries": [
+        4134,
+        4135,
+        4136
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "ドラゴン系に大ダメージを与える攻撃。",
+      "translation": "对龙系造成巨大伤害的攻击。",
+      "tagged": "对{{term:internal:ドラゴン系}}造成{{term:internal:大ダメージ}}的攻击。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0028",
+      "entries": [
+        108
+      ],
+      "domain": "internal",
+      "source_term": "ゆうばく",
+      "source": "ゆうばくした！",
+      "translation": "被引爆了！",
+      "tagged": "被引爆了！",
+      "decision": "待机制证据",
+      "reason": "战斗提示“被引爆”可能是对应技能或一般诱爆机制，需要确认触发来源。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0308",
+      "entries": [
+        613
+      ],
+      "domain": "internal",
+      "source_term": "にらみつけ",
+      "source": "にらみつけた！",
+      "translation": "瞪了过去！",
+      "tagged": "瞪了过去！",
+      "decision": "待机制证据",
+      "reason": "战斗提示“瞪了过去”可能对应同名技能，也可能是普通动作，需要确认触发来源。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0376",
+      "entries": [
+        753
+      ],
+      "domain": "internal",
+      "source_term": "みみうち",
+      "source": "このフロアの情報をみみうちした！",
+      "translation": "悄悄说了这一层的情报！",
+      "tagged": "悄悄说了这一层的情报！",
+      "decision": "待机制证据",
+      "reason": "战斗提示悄悄说出楼层情报，可能对应同名技能，需要确认触发来源。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0484",
+      "entries": [
+        1033,
+        1034,
+        1035
+      ],
+      "domain": "internal",
+      "source_term": "からぶり",
+      "source": "トルネコ「相手が少しとおくにいるときは攻撃をからぶりしてひきつけてから先制攻撃だ！",
+      "translation": "特鲁尼克「对手稍远的时候先故意挥空，等它靠近，再抢先攻击！",
+      "tagged": "{{term:internal:トルネコ}}「对手稍远的时候先故意挥空，等它靠近，再抢先攻击！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "教程描述主动挥空攻击以引敌的动作，不能自动等同状态词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0424",
+      "entries": [
+        2577,
+        2578,
+        2579,
+        2580
+      ],
+      "domain": "internal",
+      "source_term": "からぶり",
+      "source": "トルネコ「わざと●ボタン攻撃をからぶりしてひきつけてから先制攻撃するといいぞ！",
+      "translation": "特鲁尼克「按●键故意挥空一次，把对手引过来，就能抢先出手！",
+      "tagged": "{{term:internal:トルネコ}}「按●键故意挥空一次，把对手引过来，就能抢先出手！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "教程描述主动挥空攻击以引敌的动作，不能自动等同状态词条。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0581",
+      "entries": [
+        5574,
+        5575,
+        5576
+      ],
+      "domain": "internal",
+      "source_term": "こんぼう",
+      "source": "「オレのこんぼうのいちげきでみんなふっ飛ばしてやるから安心しな！",
+      "translation": "「看我一棍　　把那些家伙全打飞，　　你就放心吧！",
+      "tagged": "「看我一棍　　把那些家伙全打飞，　　你就放心吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "这句把武器名融入“一棍”的动作表述，没有保留棍棒道具名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0671",
+      "entries": [
+        5830,
+        5831,
+        5832
+      ],
+      "domain": "internal",
+      "source_term": "仲間のレベル",
+      "source": "「仲間のレベルアップはさんもじまんでしょう。",
+      "translation": "「伙伴升级，　　也很骄傲吧。",
+      "tagged": "「伙伴升级，　　也很骄傲吧。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文将原文改写为“伙伴升级”，未保留“伙伴的等级”名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0770",
+      "entries": [
+        6114,
+        6115,
+        6116
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "source": "「アトラスを血統に牛の魔物を配合するとボストロールが生まれる……じじのマメちしきじゃ。",
+      "translation": "「以阿特拉斯为血统，　　配上牛形的魔物，　　就能生出食人魔头目……老夫的一点小知识。",
+      "tagged": "「以{{term:atlas:アトラス}}为{{term:internal:血統}}，　　配上牛形的{{term:internal:魔物}}，　　就能生出{{term:atlas:ボストロール}}……老夫的一点小知识。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0778",
+      "entries": [
+        6138,
+        6139,
+        6140
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "source": "「ボストロールってヤツはアトラスに牛のような悪魔を配合し生まれ出ると聞いたことがあるねえ。",
+      "translation": "「食人魔头目那家伙，　　是阿特拉斯配上　　牛一样的恶魔生出来的，我听说过哦。",
+      "tagged": "「{{term:atlas:ボストロール}}那家伙，　　是{{term:atlas:アトラス}}配上　　牛一样的恶魔生出来的，我听说过哦。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1090",
+      "entries": [
+        7026,
+        7027,
+        7028
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "source": "「ボストロールを血統にしデスストーカーを配合してみよ。トロルの王が生まれるであろう。",
+      "translation": "「以食人魔头目为血统，　　配上死亡追踪者试试。　　应该会诞下食人魔大王吧。",
+      "tagged": "「以{{term:atlas:ボストロール}}为{{term:internal:血統}}，　　配上{{term:atlas:デスストーカー}}试试。　　应该会诞下{{term:atlas:トロル}}大王吧。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1102",
+      "entries": [
+        7061,
+        7062,
+        7063
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "source": "「トロルキングはボストロールとデスストーカーのコドモだというウワサだ……。",
+      "translation": "「听说食人魔大王　　是食人魔头目和死亡追踪者的　　孩子……。",
+      "tagged": "「听说{{term:atlas:トロルキング}}　　是{{term:atlas:ボストロール}}和{{term:atlas:デスストーカー}}的　　孩子……。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1121",
+      "entries": [
+        7112,
+        7113,
+        7114
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "source": "「かれいなジャンプで敵のこうげきをヒラリとかわしてみせる！",
+      "translation": "「看我漂亮地一跳，　　轻轻松松　　躲开敌人的攻击！",
+      "tagged": "「看我漂亮地一跳，　　轻轻松松　　躲开敌人的攻击！",
+      "decision": "待机制证据",
+      "reason": "怪物说以跳跃躲攻击或自夸跳跃，可能与同名能力相关，需核对其能力配置。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1124",
+      "entries": [
+        7122,
+        7123
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "source": "「オイラのじまんはこのジャンプさ！",
+      "translation": "「咱最自豪的　　就是这一跳！",
+      "tagged": "「咱最自豪的　　就是这一跳！",
+      "decision": "待机制证据",
+      "reason": "怪物说以跳跃躲攻击或自夸跳跃，可能与同名能力相关，需核对其能力配置。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1249",
+      "entries": [
+        7474,
+        7475,
+        7476
+      ],
+      "domain": "internal",
+      "source_term": "すてる",
+      "source": "「おれのシュミはゴミひろいだ。ひろってすぐにまたすてるけどな。",
+      "translation": "「我的兴趣　　是捡垃圾。捡了又　　马上扔掉啦。",
+      "tagged": "「我的兴趣　　是捡垃圾。捡了又　　马上扔掉啦。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "对话中捡了垃圾又扔掉是普通动作，不是菜单指令名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1314",
+      "entries": [
+        7633,
+        7634,
+        7635
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "「ドラゴンの中のドラゴンたるこの私にすべてまかせておきたまえ。",
+      "translation": "「我可是龙中之龙。　　所有的事，　　都放心交给我吧。",
+      "tagged": "「我可是龙中之龙。　　所有的事，　　都放心交给我吧。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "对话中的“龙中之龙”或“龙族”是类别和普通称呼，并非明确指向单只怪物ドラゴン。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2018",
+      "entries": [
+        9539,
+        9540,
+        9541
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "「はりせんもぐらを血統にしてドラゴン系を配合するど。キラーパンサーが生まれるんだどー。",
+      "translation": "「以针鼹鼠为血统，　　再配上龙系魔物咧。　　就会生出杀人豹咧——。",
+      "tagged": "「以{{term:internal:はりせんもぐら}}为{{term:internal:血統}}，　　再配上{{term:internal:ドラゴン系}}魔物咧。　　就会生出{{term:atlas:キラーパンサー}}咧——。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2026",
+      "entries": [
+        9562,
+        9563,
+        9564
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "「キラーパンサーを作りたいならはりせんもぐらにドラゴン系を配合してみるといいよ。",
+      "translation": "「想要杀人豹的话，　　就试试给针鼹鼠　　配上龙系魔物吧。",
+      "tagged": "「想要{{term:atlas:キラーパンサー}}的话，　　就试试给{{term:internal:はりせんもぐら}}　　配上{{term:internal:ドラゴン系}}魔物吧。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2050",
+      "entries": [
+        9628,
+        9629,
+        9630,
+        9631
+      ],
+      "domain": "internal",
+      "source_term": "ぶんれつ",
+      "source": "「『黄金の壷』というものが世の中にはあるという。入れたモノをぶんれつさせるんじゃ。",
+      "translation": "「听说世上有种叫『黄金之壶』的东西，　　只要把东西放进去，　　就能让那东西一分为二。",
+      "tagged": "「听说世上有种叫『{{term:internal:黄金の壷}}』的东西，　　只要把东西放进去，　　就能让那东西一分为二。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "黄金之壶使物品一分为二，原文在此作普通动作描述；不能仅凭同形绑定怪物能力名。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2766",
+      "entries": [
+        11366,
+        11367,
+        11368,
+        11369
+      ],
+      "domain": "internal",
+      "source_term": "ぬれた巻物",
+      "source": "「ぬれた巻物からは祝福と呪いがとれちゃうの～。おぼえておいて～。",
+      "translation": "「卷轴一沾湿～　　上面的祝福和诅咒就会消失哦～。　　记住哦，～。",
+      "tagged": "「卷轴一沾湿～　　上面的祝福和诅咒就会消失哦～。　　记住哦，～。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "句子说卷轴一旦沾湿会发生的效果，中文采用动词描述，未保留独立道具名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2884",
+      "entries": [
+        11697,
+        11698,
+        11699
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "「フンだ。オイラだってドラゴン族のはしくれなんだい！",
+      "translation": "「哼。　　俺也算是　　龙族的一员呢！",
+      "tagged": "「哼。　　俺也算是　　龙族的一员呢！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "对话中的“龙中之龙”或“龙族”是类别和普通称呼，并非明确指向单只怪物ドラゴン。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3185",
+      "entries": [
+        12491,
+        12492,
+        12493
+      ],
+      "domain": "internal",
+      "source_term": "リンリン",
+      "source": "「うごくとどうしてもリンリンなっちゃうんでしのび足はできないアルよ。",
+      "translation": "「咱一动　　铃就会响个不停，　　想悄悄走路都不行阿鲁。",
+      "tagged": "「咱一动　　铃就会响个不停，　　想悄悄走路都不行阿鲁。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处是铃声拟声词，不是人物铃铃。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3254",
+      "entries": [
+        12682,
+        12683,
+        12684
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "「ふふふオレたちドラゴン系の魔物はクリスタルの階段は見のがさないぜ！",
+      "translation": "「嘿嘿，我们龙系魔物　　眼睛可尖了，　　绝不会错过水晶楼梯！",
+      "tagged": "「嘿嘿，我们{{term:internal:ドラゴン系}}{{term:internal:魔物}}　　眼睛可尖了，　　绝不会错过{{term:internal:クリスタルの階段}}！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3698",
+      "entries": [
+        13851,
+        13852,
+        13853
+      ],
+      "domain": "internal",
+      "source_term": "はりつけ",
+      "source": "「はぐれメタルはなあなんとかしてはりつけちまわないとつかまえることはできねえぜ！",
+      "translation": "「想抓流浪金属史莱姆，　　就得想办法　　先把它定住！",
+      "tagged": "「想抓{{term:atlas:はぐれメタル}}，　　就得想办法　　先把它定住！",
+      "decision": "待机制证据",
+      "reason": "对话中建议先把怪物定住，可能涉及定身状态，但尚不能仅凭动词确认具体状态。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1023",
+      "entries": [
+        3135,
+        3136,
+        3137
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "source": "ゲルダ「フン！そんな水路なんてあたしの足ならジャンプいっぱつでこえられるわね。",
+      "translation": "歌尔达「哼！那种水路　　凭我的脚力一跳就　　能跨过去。",
+      "tagged": "{{term:atlas:ゲルダ}}「哼！那种{{term:internal:水路}}　　凭我的脚力一跳就　　能跨过去。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "人物描述跳过水路，是普通跳跃动作，不是确认的技能名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0244",
+      "entries": [
+        981,
+        982,
+        983
+      ],
+      "domain": "internal",
+      "source_term": "だいじなもの",
+      "source": "＊「家族ってのはだいじなものポ。それとはなれて暮らすっていうのはなかなかできないポよ。",
+      "translation": "＊「家人可是很重要的波。　　要和家人分开生活　　可不容易做到波。",
+      "tagged": "＊「家人可是很重要的波。　　要和家人分开生活　　可不容易做到波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "说家人很重要，是普通形容，并非“重要物品”分类。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0252",
+      "entries": [
+        996,
+        997,
+        998
+      ],
+      "domain": "internal",
+      "source_term": "だいじなもの",
+      "source": "＊「家族ってのはだいじなものポ。それとはなれて暮らすっていうのはなかなかできないポよ。",
+      "translation": "＊「家人可是很重要的波。　　要和家人分开生活　　可不容易做到波。",
+      "tagged": "＊「家人可是很重要的波。　　要和家人分开生活　　可不容易做到波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "说家人很重要，是普通形容，并非“重要物品”分类。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0317",
+      "entries": [
+        1315,
+        1316
+      ],
+      "domain": "internal",
+      "source_term": "不思議の壷",
+      "source": "シュロ「ランスのいう不思議の壷の自我というのが気になりますポ。",
+      "translation": "修罗「兰斯所说的，那只壶的　　自我意识，真让人在意波。",
+      "tagged": "{{term:internal:シュロ}}「{{term:internal:ランス}}所说的，那只壶的　　自我意识，真让人在意波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文将名称改指“那只壶”，没有保留完整名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0055",
+      "entries": [
+        577,
+        578,
+        579
+      ],
+      "domain": "internal",
+      "source_term": "つかまる",
+      "source": "＊「そこをこえるにはおそらく空を飛べるトリのような魔物につかまるしか方法はないポ。",
+      "translation": "＊「要越过那里，恐怕　　只能抓住会飞的　　鸟一样的魔物波。",
+      "tagged": "＊「要越过那里，恐怕　　只能抓住会飞的　　鸟一样的{{term:internal:魔物}}波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "句子描述抓住飞行魔物的动作，没有使用合体命令名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "7c:0003",
+      "entries": [
+        1137,
+        1138,
+        1139,
+        1140,
+        1141
+      ],
+      "domain": "internal",
+      "source_term": "呪われたアイテム",
+      "source": "マギーの魔法のチカラで手持ちのアイテムにかかっている呪いをといてもらえます。１回Ｇですべての呪われたアイテムの呪いをといてくれます。",
+      "translation": "麦基可以用魔法解除随身道具上的诅咒。每次支付金币，就能一次解除所有随身道具上的诅咒。",
+      "tagged": "{{term:internal:マギー}}可以用魔法解除随身道具上的诅咒。每次支付金币，就能一次解除所有随身道具上的诅咒。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文改写成解除所有随身道具上的诅咒，没有保留完整名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0155",
+      "entries": [
+        2323,
+        2324,
+        2325
+      ],
+      "domain": "internal",
+      "source_term": "ランス",
+      "source": "＊「いわばおなかのへりとレベル上げのぜつみょ～なバランスがとわれるちきんれ～すダンジョンじゃポ！",
+      "translation": "＊「可以说，这是考验你在饥饿和　　练级之间拿捏分寸、　　挑战极限的迷宫波！",
+      "tagged": "＊「可以说，这是考验你在饥饿和　　练级之间拿捏分寸、　　挑战极限的迷宫波！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自バランス（平衡）的内部片段，并非人名兰斯。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0165",
+      "entries": [
+        2346,
+        2347,
+        2348
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "source": "地上の『旅のトビラ』からいつでも行ったことのあるダンジョンにジャンプできるようになりました！",
+      "translation": "可以随时从地上的『旅之门』　　跳转到去过的迷宫了！",
+      "tagged": "可以随时从地上的『{{term:internal:旅のトビラ}}』　　跳转到去过的迷宫了！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文指通过旅之门跳转到迷宫，是地图传送行为，并非确认的跳跃技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0248",
+      "entries": [
+        2588,
+        2589,
+        2590
+      ],
+      "domain": "atlas",
+      "source_term": "ドラゴン",
+      "source": "モンスター：悪魔系モンスター：ドラゴン系モンスター：植物系",
+      "translation": "怪物：恶魔系怪物：龙系怪物：植物系",
+      "tagged": "{{term:internal:モンスター}}：{{term:internal:悪魔系}}{{term:internal:モンスター}}：{{term:internal:ドラゴン系}}{{term:internal:モンスター}}：{{term:internal:植物系}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文为龙系类别或系别标签，已独立绑定系别词条，不能与单只怪物ドラゴン合并。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0056",
+      "entries": [
+        438,
+        439,
+        440
+      ],
+      "domain": "internal",
+      "source_term": "さくせん",
+      "source": "ポッピ「ほんとはニンゲンの女の子とふたりでトルネコさんを助け出すさくせんだったのポ。",
+      "translation": "波比「本来打算和人类女孩　　两个人一起　　救出特鲁尼克先生波。",
+      "tagged": "{{term:internal:ポッピ}}「本来打算和人类女孩　　两个人一起　　救出{{term:internal:トルネコ}}先生波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "中文将计划译为“本来打算”，没有保留战术命令名称。"
     }
   ],
-  "additional_candidate_report_sha256": "499a194010d10a932bb36fa0e44e35a3d814a3d65b1f023b0f092f4b2fe5e01a"
+  "additional_candidate_report_sha256": "499a194010d10a932bb36fa0e44e35a3d814a3d65b1f023b0f092f4b2fe5e01a",
+  "latest_candidate_report_sha256": "7429f4f5610935d8966225dfc87bdcd2316a93d191d6cc4a336e3136bbf160ba"
 }
