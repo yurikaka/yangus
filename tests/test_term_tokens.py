@@ -400,6 +400,17 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_merge_family_variants_follow_components_and_full_name(self):
+  registry=term_tokens.load_registry();registry['internal']['乗る']=['新骑乘']
+  self.assertEqual(term_tokens.expand('{{term:internal:乗る系|0}}',registry),'新骑乘系')
+  self.assertEqual(term_tokens.expand('{{term:internal:乗る系|1}}',registry),'『新骑乘』系')
+  changes=json.loads((ROOT/'reports/合体方式分组术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),11);files={}
+  for change in changes:
+   path=change['path']
+   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
+   key=change['terms'][0];previous=registry['internal'][key];registry['internal'][key]=['新分组','新分组']
+   self.assertIn('新分组',term_tokens.expand(files[path][change['entry']]['translation'],registry));registry['internal'][key]=previous
  def test_monster_family_labels_are_independent_of_monster_names(self):
   registry=term_tokens.load_registry();registry['atlas']['スライム']=['新怪物名']
   self.assertEqual(term_tokens.expand('{{term:internal:スライム系}}',registry),'史莱姆系')

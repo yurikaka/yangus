@@ -1,0 +1,143 @@
+{
+  "scope": "图鉴及对白中四种伙伴合体方式分组，与生物系别独立。",
+  "counts": {
+    "乗る系": 3,
+    "つかまる系": 4,
+    "乗せる系": 1,
+    "融合系": 3
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 213,
+      "id": "e6:0018",
+      "span": 0,
+      "before": "　　［{{term:internal:乗る}}系］",
+      "after": "　　［{{term:internal:乗る系|0}}］",
+      "terms": [
+        "乗る系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 214,
+      "id": "e6:0019",
+      "span": 0,
+      "before": "［{{term:internal:つかまる}}系］",
+      "after": "［{{term:internal:つかまる系|0}}］",
+      "terms": [
+        "つかまる系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 215,
+      "id": "e6:0020",
+      "span": 0,
+      "before": "　［{{term:internal:乗せる}}系］",
+      "after": "　［{{term:internal:乗せる系|0}}］",
+      "terms": [
+        "乗せる系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 216,
+      "id": "e6:0021",
+      "span": 0,
+      "before": "　　［{{term:internal:融合}}系］",
+      "after": "　　［{{term:internal:融合系|0}}］",
+      "terms": [
+        "融合系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3457,
+      "id": "83:1137",
+      "span": 0,
+      "before": "＊「和正在飞的『{{term:internal:つかまる}}』系{{term:internal:魔物}}",
+      "after": "＊「和正在飞的{{term:internal:つかまる系|1}}{{term:internal:魔物}}",
+      "terms": [
+        "つかまる系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2323,
+      "id": "83:0154",
+      "span": 1,
+      "before": "　　通过{{term:internal:配合}}教给『{{term:internal:融合}}』系的{{term:internal:魔物}}再{{term:internal:合体}}",
+      "after": "　　通过{{term:internal:配合}}教给{{term:internal:融合系|1}}的{{term:internal:魔物}}再{{term:internal:合体}}",
+      "terms": [
+        "融合系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2352,
+      "id": "83:0159",
+      "span": 1,
+      "before": "　　通过{{term:internal:配合}}教给『{{term:internal:融合}}』系的{{term:internal:魔物}}再{{term:internal:合体}}",
+      "after": "　　通过{{term:internal:配合}}教给{{term:internal:融合系|1}}的{{term:internal:魔物}}再{{term:internal:合体}}",
+      "terms": [
+        "融合系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2332,
+      "id": "83:0155",
+      "span": 1,
+      "before": "　　波，不过和『{{term:internal:乗る}}』系的{{term:internal:魔物}}{{term:internal:合体}}",
+      "after": "　　波，不过和{{term:internal:乗る系|1}}的{{term:internal:魔物}}{{term:internal:合体}}",
+      "terms": [
+        "乗る系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2364,
+      "id": "83:0160",
+      "span": 1,
+      "before": "　　波，不过和『{{term:internal:乗る}}』系的{{term:internal:魔物}}{{term:internal:合体}}",
+      "after": "　　波，不过和{{term:internal:乗る系|1}}的{{term:internal:魔物}}{{term:internal:合体}}",
+      "terms": [
+        "乗る系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2329,
+      "id": "83:0155",
+      "span": 1,
+      "before": "　　不过和『{{term:internal:つかまる}}』系的{{term:internal:魔物}}{{term:internal:合体}}的话",
+      "after": "　　不过和{{term:internal:つかまる系|1}}的{{term:internal:魔物}}{{term:internal:合体}}的话",
+      "terms": [
+        "つかまる系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2371,
+      "id": "83:0159",
+      "span": 1,
+      "before": "　　不过和『{{term:internal:つかまる}}』系的{{term:internal:魔物}}{{term:internal:合体}}的话",
+      "after": "　　不过和{{term:internal:つかまる系|1}}的{{term:internal:魔物}}{{term:internal:合体}}的话",
+      "terms": [
+        "つかまる系"
+      ],
+      "reason": "原文为按伙伴合体方式划分的完整分组，保留原有引号与组成词依赖。"
+    }
+  ]
+}
