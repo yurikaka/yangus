@@ -175,6 +175,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用麻痹之鞭攻击，')
   registry['internal']['しびれムチ']=['电鞭']
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用电鞭攻击，')
+ def test_poison_recovery_follows_base_status(self):
+  registry=term_tokens.load_registry()
+  rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
+  row=next(e for e in rows if e.get('id')=='81:0554' and e.get('span')==1)
+  self.assertEqual(term_tokens.expand(row['translation'],registry),'解除了中毒状态。')
+  registry['internal']['毒']=['剧毒']
+  self.assertEqual(term_tokens.expand(row['translation'],registry),'解除了中剧毒状态。')
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

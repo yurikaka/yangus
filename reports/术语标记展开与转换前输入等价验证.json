@@ -7,7 +7,7 @@
   "count": {
     "files": 69,
     "rows": 87886,
-    "tagged_rows": 34606,
+    "tagged_rows": 34613,
     "mismatched_files": 0
   },
   "files": [
@@ -23,16 +23,16 @@
     {
       "path": "translation/menu_settings_draft.json",
       "baseline_sha256": "e8b8f77630715f25ab78bc9b03e4de38faf918650f058526605e1eb846650a27",
-      "tagged_sha256": "5df82fc65eeded84e95149df6ba44f2a6bdea86628789aaa71a2bac349301822",
+      "tagged_sha256": "9063c8ff0593c238f5de32327f27edbdbbffd9872bc7cacf516cc6808dbb9b2a",
       "rows": 573,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 96
+      "tagged_rows": 97
     },
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "05609cc4109bc95eef3b6bc7bee761712f7089942d50848e83612777322f673e",
+      "tagged_sha256": "fe21db8e2b9de7b391aee9e1fe0452ec7aa20e4a45499abe2bf0b1ebd88902c5",
       "rows": 4888,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [
@@ -55,16 +55,16 @@
           "translation": "水"
         }
       ],
-      "tagged_rows": 2802
+      "tagged_rows": 2805
     },
     {
       "path": "translation/battle_messages_draft.json",
       "baseline_sha256": "ae71e05da288e5237695e3f980681a9ac9dece5cffd70a9a189d60902c9b5dc1",
-      "tagged_sha256": "2ba950067fe038a9797f0b034eade4dca7f822e5a8aa24228049b7ef468da88e",
+      "tagged_sha256": "09327b8d5e9162c6606b6dfdcd850fbd7ce52b4e75bd49e1dd938e4c03e5fec4",
       "rows": 14889,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 2484
+      "tagged_rows": 2487
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",

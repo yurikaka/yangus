@@ -1,0 +1,54 @@
+{
+  "reason": "状态说明、解毒道具、免疫说明和战斗状态反馈均明确指中毒或从中毒恢复；按现有毒及毒状態词条引用，保留原译及控制结构。毒物、毒攻击及修辞不因同字自动绑定。",
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 174,
+      "id": "f1:0046",
+      "before": "中毒使ＨＰ逐渐减少",
+      "after": "{{term:internal:毒状態|1}}使ＨＰ逐渐减少"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 104,
+      "id": "6d:0018",
+      "before": "可以解毒。",
+      "after": "可以解{{term:internal:毒}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 344,
+      "id": "65:0005",
+      "before": "不会中毒。",
+      "after": "不会{{term:internal:毒状態|1}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1045,
+      "id": "67:0006",
+      "before": "不会中毒。",
+      "after": "不会{{term:internal:毒状態|1}}。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 509,
+      "id": "81:0237",
+      "before": "中毒了！",
+      "after": "{{term:internal:毒状態|1}}了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 511,
+      "id": "81:0238",
+      "before": "从毒中恢复了。",
+      "after": "从{{term:internal:毒}}中恢复了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1235,
+      "id": "81:0554",
+      "before": "解除了中毒状态。",
+      "after": "解除了{{term:internal:毒状態|0}}。"
+    }
+  ]
+}

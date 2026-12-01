@@ -163,9 +163,14 @@ ABILITY_RECOVERY=json.loads((ROOT/'reports/技能说明与疲劳恢复术语补�
 ABILITY_RECOVERY_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_RECOVERY}
 WHIP_DESCRIPTION=json.loads((ROOT/'reports/麻痹之鞭技能说明绑定.json').read_text(encoding='utf-8'))['changes']
 WHIP_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in WHIP_DESCRIPTION}
+POISON_FEEDBACK=json.loads((ROOT/'reports/中毒状态说明与反馈绑定.json').read_text(encoding='utf-8'))['changes']
+POISON_FEEDBACK_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in POISON_FEEDBACK}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in POISON_FEEDBACK_BEFORE:
+  before,after=POISON_FEEDBACK_BEFORE[key]
+  if value==after:value=before
  if key in WHIP_DESCRIPTION_BEFORE:
   before,after=WHIP_DESCRIPTION_BEFORE[key]
   if value==after:value=before
