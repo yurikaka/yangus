@@ -147,6 +147,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertIn('融合时',term_tokens.expand(row['translation'],registry))
   registry['internal']['融合']=['新名称']
   self.assertIn('新名称时',term_tokens.expand(row['translation'],registry))
+ def test_ride_description_follows_verb_variant(self):
+  registry=term_tokens.load_registry()
+  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
+  row=next(e for e in rows if e.get('id')=='eb:0024' and e.get('span')==1)
+  self.assertIn('骑在',term_tokens.expand(row['translation'],registry))
+  registry['internal']['乗る'][1]='坐'
+  self.assertIn('坐在',term_tokens.expand(row['translation'],registry))
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

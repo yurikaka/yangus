@@ -1,7 +1,7 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "a4ae6c74c8980a0ae02e3f61bd1516ecd52d57fd81b2c6a92b84c60f43d45b0a",
+  "internal_sha256": "fbc6bf5dc763d2276cb5769559f811eb2c425dfb8298db0933cb5352cc3a62e9",
   "method": "从Git读取转换前结构化消息及登记字幕，展开术语后比较完整JSON；仅对明确列出的原始字节恒等编辑进行归一化，构建时核对源字节。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
@@ -23,7 +23,7 @@
     {
       "path": "translation/menu_settings_draft.json",
       "baseline_sha256": "e8b8f77630715f25ab78bc9b03e4de38faf918650f058526605e1eb846650a27",
-      "tagged_sha256": "4569bdb8334a02f1bfb7e4b3660868146cead3824f9661a6b359c03201573e32",
+      "tagged_sha256": "5df82fc65eeded84e95149df6ba44f2a6bdea86628789aaa71a2bac349301822",
       "rows": 573,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
@@ -32,7 +32,7 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "1b7297929e4349de4e3fc17e66436a8d8814fb2fe231eb6c3ee43aebc11bdad1",
+      "tagged_sha256": "e42202be3ccba8ae505569e989174adc604c6c2598a37da28e11206aa7c52597",
       "rows": 4888,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [
@@ -69,7 +69,7 @@
     {
       "path": "translation/shared_scenes/slot-4742.json",
       "baseline_sha256": "5e3c3b1c98e57c7c5035a000064b2f2a247febc263baeafb987b29f4ddde60c0",
-      "tagged_sha256": "2a043b5ae41f27b70ba8dcfd514988e6aa10169757c3015c6f5be29e3cd762fa",
+      "tagged_sha256": "8002953c39549bcde3f7fe6a543a5e1c9ef3844f19daca8a176ba8672d0325f2",
       "rows": 5126,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],

@@ -157,9 +157,14 @@ FAVORITE_NOUN=json.loads((ROOT/'reports/好物名词语境绑定.json').read_tex
 FAVORITE_NOUN_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in FAVORITE_NOUN}
 MERGE_DESCRIPTION=json.loads((ROOT/'reports/合体方式说明名称绑定.json').read_text(encoding='utf-8'))['changes']
 MERGE_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MERGE_DESCRIPTION}
+RIDE_DESCRIPTION=json.loads((ROOT/'reports/骑乘说明动词语境绑定.json').read_text(encoding='utf-8'))['changes']
+RIDE_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in RIDE_DESCRIPTION}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in RIDE_DESCRIPTION_BEFORE:
+  before,after=RIDE_DESCRIPTION_BEFORE[key]
+  if value==after:value=before
  if key in MERGE_DESCRIPTION_BEFORE:
   before,after=MERGE_DESCRIPTION_BEFORE[key]
   if value==after:value=before

@@ -1,0 +1,88 @@
+{
+  "reason": "eb:0024 是骑乘合体方式说明，乗る在两处指此方式的骑乘动作，保留单字语境变体；同形的普通站立或骑行动作不自动绑定。",
+  "glossary_dependencies": [
+    {
+      "source": "がったい状態「乗る」",
+      "variant": 0,
+      "before": "{{term:internal:がったい}}状态「{{term:internal:乗る}}」",
+      "after": "{{term:internal:がったい}}状态「{{term:internal:乗る|0}}」"
+    },
+    {
+      "source": "乗る系",
+      "variant": 0,
+      "before": "{{term:internal:乗る}}系",
+      "after": "{{term:internal:乗る|0}}系"
+    },
+    {
+      "source": "乗る系",
+      "variant": 1,
+      "before": "『{{term:internal:乗る}}』系",
+      "after": "『{{term:internal:乗る|0}}』系"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 560,
+      "id": "f3:0161",
+      "before": "{{term:internal:乗る}}",
+      "after": "{{term:internal:乗る|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3754,
+      "id": "eb:0024",
+      "before": "「{{term:internal:乗る}}」主要适用于四足{{term:internal:魔物}}。",
+      "after": "「{{term:internal:乗る|0}}」主要适用于四足{{term:internal:魔物}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3755,
+      "id": "eb:0024",
+      "before": "{{term:internal:合体}}后，{{term:atlas:ヤンガス}}可以骑在{{term:internal:魔物}}背上。",
+      "after": "{{term:internal:合体}}后，{{term:atlas:ヤンガス}}可以{{term:internal:乗る|1}}在{{term:internal:魔物}}背上。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3758,
+      "id": "eb:0024",
+      "before": "根据所骑{{term:internal:魔物}}的能力，",
+      "after": "根据所{{term:internal:乗る|1}}{{term:internal:魔物}}的能力，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4492,
+      "id": "ef:0125",
+      "before": "「{{term:internal:乗る}}」",
+      "after": "「{{term:internal:乗る|0}}」"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4605,
+      "id": "ef:0144",
+      "before": "「{{term:internal:乗る}}」",
+      "after": "「{{term:internal:乗る|0}}」"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4614,
+      "id": "ef:0145",
+      "before": "「{{term:internal:乗る}}」",
+      "after": "「{{term:internal:乗る|0}}」"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4628,
+      "id": "ef:0147",
+      "before": "「{{term:internal:乗る}}」",
+      "after": "「{{term:internal:乗る|0}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3052,
+      "id": "83:0992",
+      "before": "{{term:internal:ランス}}「『{{term:internal:融合}}』不像『{{term:internal:乗る}}』或『{{term:internal:乗せる}}』",
+      "after": "{{term:internal:ランス}}「『{{term:internal:融合}}』不像『{{term:internal:乗る|0}}』或『{{term:internal:乗せる}}』"
+    }
+  ]
+}

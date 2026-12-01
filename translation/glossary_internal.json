@@ -1577,10 +1577,11 @@
       "category": "合体系统",
       "basis": "menu_settings_draft.json；part21_full_draft.json",
       "translations": [
-        "骑乘"
+        "骑乘",
+        "骑"
       ],
       "status": "项目审查定稿",
-      "notes": "杨格斯骑在魔物身上。菜单 f3:0161 与合体状态 ea:0024 已一致。"
+      "notes": "杨格斯骑在魔物身上。菜单 f3:0161 与合体状态 ea:0024 已一致。 合体方式说明中的动词用法使用“骑”语境变体。"
     },
     {
       "source": "乗せる",
@@ -14807,7 +14808,7 @@
     {
       "source": "がったい状態「乗る」",
       "translations": [
-        "{{term:internal:がったい}}状态「{{term:internal:乗る}}」"
+        "{{term:internal:がったい}}状态「{{term:internal:乗る|0}}」"
       ],
       "category": "心得或曲目标题",
       "status": "游戏现用译名，待语义及来源审查",
@@ -19037,8 +19038,8 @@
     {
       "source": "乗る系",
       "translations": [
-        "{{term:internal:乗る}}系",
-        "『{{term:internal:乗る}}』系"
+        "{{term:internal:乗る|0}}系",
+        "『{{term:internal:乗る|0}}』系"
       ],
       "category": "合体方式分组",
       "status": "游戏现用译名，待语义与来源审查",
