@@ -1,0 +1,78 @@
+{
+  "source_sha256": "89ba5dfebdeee392d6e0e7e49681784753b67a7c45f6ed6f46167ef0e8f36626",
+  "scope": "覆盖重叠扫描当前候选；沿用已有逐项语境判断，不代表所有未收录或异体名称已覆盖。",
+  "entries": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6c:0004",
+      "source_term": "パン",
+      "translation": "面包",
+      "decision": "不绑定",
+      "reason": "腐烂面包描述中的普通面包，不是普通パン道具名。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0022",
+      "source_term": "ジャンプ",
+      "translation": "跳跃",
+      "decision": "不绑定",
+      "reason": "技能描述中的普通跳跃动作，不证明每次动作都指招式名。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0091",
+      "source_term": "にらみつけ",
+      "translation": "瞪视",
+      "decision": "不绑定",
+      "reason": "描述瞪视动作，不单独使用招式名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0092",
+      "source_term": "マヒ",
+      "translation": "麻痹",
+      "decision": "待确认",
+      "reason": "麻痹之鞭出现在招式しびれムチ说明；原文しびれるムチ可能是描述武器而非复述招式名，需判断是否共享完整名称。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0130",
+      "source_term": "ぶんれつ",
+      "translation": "分裂",
+      "decision": "不绑定",
+      "reason": "说明中的普通分裂动作，完整技能名已在名称表管理。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0312",
+      "source_term": "ぶんれつ",
+      "translation": "分裂",
+      "decision": "待机制证据",
+      "reason": "战斗消息分裂动作是否属于ぶんれつ技能尚待证据。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0072",
+      "source_term": "すてる",
+      "translation": "丢弃",
+      "decision": "不绑定",
+      "reason": "前句丢弃是普通动词，后句すてる菜单命令已绑定。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0125",
+      "source_term": "つきとばし",
+      "translation": "撞飞",
+      "decision": "不绑定",
+      "reason": "普通撞飞动作，非明确招式名。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1720",
+      "source_term": "ジャンプ",
+      "translation": "跳跃",
+      "decision": "不绑定",
+      "reason": "舞蹈动作，不是招式名称。"
+    }
+  ]
+}

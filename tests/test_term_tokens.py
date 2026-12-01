@@ -3,10 +3,17 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import audit_kana_variants,audit_texture_glossary,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso
+import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
+ def test_overlapping_source_terms_are_all_found(self):
+  trie=audit_overlapping_literal_terms.build_trie(['マヒ','マヒのたね','たね'])
+  self.assertEqual(audit_overlapping_literal_terms.find_keys('マヒのたねを使う',trie),{'マヒ','マヒのたね','たね'})
+ def test_paralysis_effect_follows_glossary(self):
+  registry=term_tokens.load_registry();registry['internal']['マヒ']=['新状态']
+  rows=json.loads((ROOT/'translation/shared_scenes/slot-4750.json').read_text(encoding='utf-8'))
+  for i in (796,835):self.assertIn('新状态',term_tokens.expand(rows[i]['translation'],registry))
  def test_kana_variant_normalization_preserves_identity(self):
   self.assertEqual(audit_kana_variants.normalize('ｶｵをアラウ'),audit_kana_variants.normalize('かおをあらう'))
   self.assertNotEqual(audit_kana_variants.normalize('ホイミ'),audit_kana_variants.normalize('ベホイミ'))

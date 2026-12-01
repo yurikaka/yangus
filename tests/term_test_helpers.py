@@ -101,11 +101,16 @@ STATUS_FORMS=json.loads((ROOT/'reports/状态译法及异体术语绑定.json').
 STATUS_FORMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in STATUS_FORMS}
 GREAT_CONFUSION=json.loads((ROOT/'reports/大混乱状态简称术语绑定.json').read_text(encoding='utf-8'))['changes']
 GREAT_CONFUSION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in GREAT_CONFUSION}
+PARALYSIS_EFFECT=json.loads((ROOT/'reports/麻痹种子效果术语绑定.json').read_text(encoding='utf-8'))['changes']
+PARALYSIS_EFFECT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PARALYSIS_EFFECT}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PARALYSIS_EFFECT_BEFORE:
+  before,after=PARALYSIS_EFFECT_BEFORE[key]
+  if value==after:value=before
  if key in GREAT_CONFUSION_BEFORE:
   before,after=GREAT_CONFUSION_BEFORE[key]
   if value==after:value=before

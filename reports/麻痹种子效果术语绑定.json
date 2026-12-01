@@ -1,0 +1,23 @@
+{
+  "scope": "麻痹种子说明中独立出现的麻痹效果；不将所有日文シビレ机械归类。",
+  "changes": [
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 796,
+      "id": "83:0174",
+      "span": 5,
+      "before": "让它哔哔地麻痹",
+      "after": "让它哔哔地{{term:internal:マヒ}}",
+      "reason": "同记录明确用麻痹种子使怪物麻痹，原文シビレ为对应状态效果；只绑定效果词，保留完整道具独立词条。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 835,
+      "id": "83:0185",
+      "span": 2,
+      "before": "让它麻痹",
+      "after": "让它{{term:internal:マヒ}}",
+      "reason": "同记录明确用麻痹种子使怪物麻痹，原文シビレ为对应状态效果；只绑定效果词，保留完整道具独立词条。"
+    }
+  ]
+}

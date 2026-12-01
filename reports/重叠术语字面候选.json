@@ -1,0 +1,223 @@
+{
+  "method": "在同一记录中按所有起点和长度查找词库日文，并在移除标记后的中文中寻找现译；词条相互重叠时均检查。",
+  "limitations": "只生成语境候选，不证明同一实体；未收录名称、异体、动态数据、跨标记的字面内容仍可能漏检。",
+  "input_sha256": {
+    "translation/opening_events_draft.json": "f0b8f4d3cbe52d646711a5f3eeee36e802c4793bbb977b34590272387dc02129",
+    "translation/menu_settings_draft.json": "c0de547f7d43e34364a9600d2c03aba28aee2915d494703560a13b4897cd126e",
+    "translation/part21_full_draft.json": "66db6f6be22e7db2f4cb04a43cf71f6bf963199c8116ab592aaee4824f8a16b4",
+    "translation/battle_messages_draft.json": "1bbc3a51da127049215ae1facd7b9f02710f04f97c75c33d3a38375b57fb9c70",
+    "translation/shared_scenes/slot-4742.json": "f246d62feed3612ed8eb751d9281ac9112529da184a9f7874946c179c4f31c61",
+    "translation/shared_scenes/slot-4743.json": "08d7c6206dd5e7a1af228adc7dbeff37d835ace0ead171501fd74790276762e6",
+    "translation/shared_scenes/slot-4744.json": "20cb3a522aab9fea9d9085b17b06b8b9e1582da5975f8fcafa6e7229afd6c08d",
+    "translation/shared_scenes/slot-4745.json": "6340c4cf3f4c3920ae1ef5f0a45048af45e9585c6ecb0d357e5463386d5b397e",
+    "translation/shared_scenes/slot-4746.json": "a7b3fc89f2cb58f27bb6fb74188a8fb0d0f96e92bae83541a1f984da15dbae55",
+    "translation/shared_scenes/slot-4747.json": "2d43d56a97f1c39e84885c69ef69a67e8360e2adc090816a1bf4fd8eb6bd512c",
+    "translation/shared_scenes/slot-4750.json": "4acdb9cc9bdbc5c85ff12dc20add2020ebeebe2fd916094e07398be75b8ec74b",
+    "translation/shared_scenes/slot-4751.json": "bbceb27f8b1c9f98f95e2a51c04f4d11e7dfe0cf7a47180a07f58aa95ed7f059",
+    "translation/shared_scenes/slot-4752.json": "09359045389da85674193ffd5511de3ae18e5d5ba670cec734df649605d61ea8",
+    "translation/shared_scenes/slot-4753.json": "6be92e9ef463545234b41d22f669532ca464d14337ee16a4c0faeecf31e72e25",
+    "translation/shared_scenes/slot-4754.json": "02395e7c7e4c1b5b5ca93dc13cc50e105c05f0d72a40e46eb12cf2bf01751009",
+    "translation/shared_scenes/slot-4755.json": "d11c92557afa08a78755fa9011fc1be35a4ca901a89b4255ca34cada6db01469",
+    "translation/shared_scenes/slot-4757.json": "b182503608fbd57c3897c1d7a0a587a2d357fc8f4b1092d4cb156bfcd61d13e8",
+    "translation/shared_scenes/slot-4758.json": "e6b17d8331445450a348020b47ef417ecf15b29cd2ac2435f41fe1d94a700057",
+    "translation/shared_scenes/slot-4766.json": "c71eb73fa7f1261969e806d4d712d44993e085e37225cc8b5424bc819d6e74ee",
+    "translation/shared_scenes/slot-4768.json": "d58df9142f0f370d6951673f93e86b15b5a4b7f403141db6a124f9ced33a6258",
+    "translation/shared_scenes/slot-4769.json": "b9de062f71e28ec3f19ebc91a4ce3d90f232a4f315d29ecc4b1d3e99449ba184",
+    "translation/shared_scenes/slot-4770.json": "6cc8f7fb89cce1edbc22c2598b187cbf069295b49eca8f917183fbec3778bc7f",
+    "translation/shared_scenes/slot-4771.json": "fa048e51700473d770fa6f2943d8f1d2f935ae276fd46c30c30334fa24a05a78",
+    "translation/shared_scenes/slot-4772.json": "8b20d9f48a37b16e06a8d96fa64e35c85af4af014982d96fa920a6eaccdc235b",
+    "translation/shared_scenes/slot-4773.json": "574acc86be87df0da3292b8061a788ebf1a26826d46d074edda6c064598f4f82",
+    "translation/shared_scenes/slot-4774.json": "77d24c1a2c7974c8e09f136823063b0f5dbb0dcd484e0a967916e81ac4dc5f9e",
+    "translation/shared_scenes/slot-4775.json": "eb97efb31d3d7d1bcb59103015b756b1eba814bfb620fb50ab4eed8d227b8bcc",
+    "translation/shared_scenes/slot-4776.json": "075b9f8b1f81d070bce7c2cc5b2bae04f841eb7360b979c4482f813f695772d1",
+    "translation/shared_scenes/slot-4777.json": "20755d6275943cc5d7f44b10ac045c69d90ff2eb8dd18fe30574936ff925bfd6",
+    "translation/shared_scenes/slot-4778.json": "164b4a76ae80a6361d10e9227483dedfea9b287dccbe53698cff31adb4010824",
+    "translation/shared_scenes/slot-4779.json": "e82b663362dae22566a990e70e2cb4d9f9d9c7de6f587b7258828ccec46c31f4",
+    "translation/shared_scenes/slot-4780.json": "5ffa03ec753d952559019b1594144bde2e86de8051d8198085911b83cbb3e29f",
+    "translation/shared_scenes/slot-4781.json": "d7d0ba680350d31ca39a331852172fc5f3fa83e319389aea2335e4b1794a8d8c",
+    "translation/shared_scenes/slot-4782.json": "95764c0785a242521a9b2fa6893086627cd591aae826eb4e0ff3ffcfd5eb594b",
+    "translation/shared_scenes/slot-4783.json": "34c0fc1c5dde1df37ea2660a949c92b22114e315f351f916ed793d0a7b64de43",
+    "translation/shared_scenes/slot-4784.json": "0e43fcd782a4184353d4c72b0ad88ba9b8706f307c13b18b5c76f49bfaae3a84",
+    "translation/shared_scenes/slot-4785.json": "55fade88c591f3141635f959c19bbbdb34c0cafb0b7bc082556af0a79dcfdeaa",
+    "translation/shared_scenes/slot-4786.json": "31ec73c72a2968d7cbc7fe9b6148df004f1aaa8b2fc70ab8dcacb58b08bbafdb",
+    "translation/prison_dialogue_draft.json": "b3c14a75b690bb54368dcab97842f1536e103769bd51d40920b6c4bc4601749c",
+    "translation/mov00_prologue_draft.json": "7cd7d3c533dd20c2c26b506fef71336abe4756f0bfa3cb621a977f20a3da5a1d",
+    "translation/mov_scripts/mov00_01.json": "189c91fbf917aac8303aded5f191d743b5ecd6a913e36d9f42f9e8a721addf03",
+    "translation/mov_scripts/mov00_02.json": "3bbf5cc97fd39452db19c2057373b3096b60f57bc1fd43552b1db9c6d28e254a",
+    "translation/mov_scripts/mov00_03.json": "57a58db622dc19f48776ed490f36b7b22e5df6a09c8fff50f979565043e101f0",
+    "translation/mov_scripts/mov00_04.json": "de8513bf0da0f8a244b3fdd6286ed9767fab2f0106259bab1632033539b89faa",
+    "translation/mov_scripts/mov00_05.json": "d12047e8ba2e93335b2e6dcc8fe61d305aa3c5b230363a2293f6bae6de3eda4d",
+    "translation/mov_scripts/mov00_06.json": "e19f31914fd8a4933ac44ae6a50c9a4f781c45e64c7cf9976198ccecbe5f06d5",
+    "translation/mov_scripts/mov00_07.json": "411c25940ee895a51a92b8fde96fb31dbebf5b9ffe746de30d931895d8c7beea",
+    "translation/mov_scripts/mov00_08.json": "7908525fbfa34668a1e0c9c5f872bbeb44f6e049453f7b8d4a76612e42bc893b",
+    "translation/mov_scripts/mov00_09.json": "ff4b2a68ace86181b9891a6dbf6e751a6de8f6d1a5b43fba8023bd4baedc73bf",
+    "translation/mov_scripts/mov00_10.json": "f0fd4aec568d47bf83016c8f47681d19d4221ea5130019aaa39e721aec5ff2ce",
+    "translation/mov_scripts/mov00_11.json": "8946cf7e20f0e1b8d4cbf73fea3053c74b6765ed20f313c5741c62c3065403e4",
+    "translation/mov_scripts/mov00_12.json": "0b80cad2ae5d23bb6a345bf2e5dce6f38bbd81fe6fcf16ba7c5cb76f02460c0e",
+    "translation/mov_scripts/mov01_00.json": "979abb68fffdf71212f14bb9c8a70f089762fcc005b42be2eafe86da0bd70001",
+    "translation/mov_scripts/mov01_01.json": "f986281f2588c98b59311ed86154add4ebc6188b169c719978f6e24be27a21ca",
+    "translation/mov_scripts/mov01_02.json": "42a51c73f507f1713b1e5c6ae83589e6236303569a56bd1be8a2259ca2e317fc",
+    "translation/mov_scripts/mov01_03.json": "29c458f2c3562989257a862900b8e8890f40119bca7841026b2935cc5ba33154",
+    "translation/mov_scripts/mov01_04.json": "6c26843278b4a6f336767f81944ad5d38d9d11888366b1a1d966233b82136e18",
+    "translation/mov_scripts/mov01_05.json": "784ebe48994d8203c94a0e985d9889aa5ff3013d2f29c01b1ef925685d669640",
+    "translation/mov_scripts/mov01_06.json": "ddcf9c3a4a8f13b35933ab35d20c0fbf3b12ec535aa54cd6002c1ee4c28b042e",
+    "translation/mov_scripts/mov01_07.json": "e2df4fbda38a9de7bdeafddf29712555ee35c131b4687073c970f9aba95348b8",
+    "translation/mov_scripts/mov01_08.json": "da01bae60f9b556489670fc1eb99e3291f0f8ea0cc0ccc6843ce78b845759040",
+    "translation/mov_scripts/mov01_09.json": "7ec1ba46063fef4e00d024234aa1b0dfa0f8d6d2878ba6cb753221ebc56ba342",
+    "translation/mov_scripts/mov01_10.json": "7f7a74be0691deb7a89d7884fb4f4ffe234de26164a516262c9b69fddfa9c463",
+    "translation/mov_scripts/mov01_11.json": "ce27c6e2daba87903ec802f8c6aaca0a77beea7f629ff88e7e91e9cc2d9c75d6",
+    "translation/mov_scripts/mov01_12.json": "21787992eb5a48dd8566ef913d3b526a5f7ab434919f1e2abca771a87efa881f",
+    "translation/mov_scripts/mov01_13.json": "b50245fc4400323113194df1e541127aa5ac351b4ff90687647b618619d48104",
+    "translation/mov_scripts/mov01_14.json": "48f74a7744783f2f51c2ce4ac24e523a06f31fc25a760990bcab74bbdb3ffdfe",
+    "translation/mov_scripts/mov01_15.json": "a2b04804303d51192ac8f07bcd7c09fbf1ae019452b0ad0302f74d654dba89dd",
+    "translation/mov_scripts/mov02_00.json": "939ab932376e07169024fec175a190c5fab45b6cd302cd0cf4a77d64aefdb650"
+  },
+  "glossary_sha256": {
+    "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
+    "translation/glossary_internal.json": "22b59a8a32acb069a9e69a9b651e3a31f1f8b8f2581ba6333bd3d7109de5c11e"
+  },
+  "count": 9,
+  "candidates": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6c:0004",
+      "source_term": "パン",
+      "translation": "面包",
+      "domain": "internal",
+      "variant": 0,
+      "source": "くさりきって　べちょべちょにぬれたパン。食べるとちょっとだけおなかがふくれるがかなりの間「毒状態」になってしまうぞ。",
+      "literal": "彻底腐烂、湿得黏糊糊的面包。吃了以后只能稍微填饱肚子，还会长时间陷入「」。",
+      "entries": [
+        183,
+        184,
+        185,
+        186
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0022",
+      "source_term": "ジャンプ",
+      "translation": "跳跃",
+      "domain": "internal",
+      "variant": 0,
+      "source": "ジャンプをして攻撃しその反動で遠くへ着地する。",
+      "literal": "跳跃攻击，借助反作用力落到远处。",
+      "entries": [
+        4165,
+        4166
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0091",
+      "source_term": "にらみつけ",
+      "translation": "瞪视",
+      "domain": "internal",
+      "variant": 0,
+      "source": "部屋内の敵を魔力のこもった瞳でにらみつけて一時的に混乱状態にする。",
+      "literal": "用充满魔力的眼瞳瞪视房间内的敌人，使其暂时陷入。",
+      "entries": [
+        4375,
+        4376,
+        4377,
+        4378,
+        4379
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0092",
+      "source_term": "マヒ",
+      "translation": "麻痹",
+      "domain": "internal",
+      "variant": 0,
+      "source": "しびれるムチで攻撃し相手をマヒ状態にする。",
+      "literal": "用麻痹之鞭攻击，使对方。",
+      "entries": [
+        4380,
+        4381
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0130",
+      "source_term": "ぶんれつ",
+      "translation": "分裂",
+      "domain": "internal",
+      "variant": 0,
+      "source": "ダメージを受けるとぶんれつをして匹に増える。◆この能力は持っているだけで効果がある。◆この能力は合体中は効果がない。",
+      "literal": "受到伤害时分裂，数量增加到只。◆此能力只要持有就有效。◆此能力在合体状态下无效。",
+      "entries": [
+        4518,
+        4519,
+        4520,
+        4521,
+        4522,
+        4523,
+        4524
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0312",
+      "source_term": "ぶんれつ",
+      "translation": "分裂",
+      "domain": "internal",
+      "variant": 0,
+      "source": "なんとぶんれつした！",
+      "literal": "竟然！分裂了！",
+      "entries": [
+        620,
+        621
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0072",
+      "source_term": "すてる",
+      "translation": "丢弃",
+      "domain": "internal",
+      "variant": 0,
+      "source": "仲間の入った壷はすてられない！仲間を牧舎にあずけてくるか壷から出してから「すてる」を選んでください。",
+      "literal": "不能丢弃装有伙伴的壶！请先把伙伴寄放到，或把伙伴从壶里放出来，再选择「」。",
+      "entries": [
+        1557,
+        1558,
+        1559,
+        1560
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0125",
+      "source_term": "つきとばし",
+      "translation": "撞飞",
+      "domain": "internal",
+      "variant": 0,
+      "source": "「おっと　あぶない。仲間のを　つきとばしちゃうところだったわ。",
+      "literal": "「哎呀，危险。差点把伙伴给撞飞了呢。",
+      "entries": [
+        4387,
+        4388,
+        4389,
+        4390
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1720",
+      "source_term": "ジャンプ",
+      "translation": "跳跃",
+      "domain": "internal",
+      "variant": 0,
+      "source": "「ターン！　ジャンプ！ダンスに生き　ダンスに死すそれが　あたしの　生きかた！",
+      "literal": "「转圈！跳跃！为舞而生，为舞而死，这就是人家的活法！",
+      "entries": [
+        8666,
+        8667,
+        8668
+      ]
+    }
+  ]
+}
