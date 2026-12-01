@@ -135,6 +135,11 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'最喜爱')
   registry['internal']['大好物'][1]='最中意'
   self.assertEqual(term_tokens.expand(marker,registry),'最中意')
+ def test_tension_tutorial_follows_tension_variant(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'蓄力')
+  registry['internal']['テンション'][1]='积蓄斗志'
+  self.assertEqual(term_tokens.expand(marker,registry),'积蓄斗志')
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]

@@ -147,9 +147,14 @@ STATUS_VERBS=json.loads((ROOT/'reports/疲劳恐惧状态动词语境绑定.json
 STATUS_VERBS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in STATUS_VERBS}
 FAVORITE_CONTEXT=json.loads((ROOT/'reports/大好物语境完整绑定.json').read_text(encoding='utf-8'))['changes']
 FAVORITE_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in FAVORITE_CONTEXT}
+TENSION_TUTORIAL=json.loads((ROOT/'reports/斗志教程蓄力语境绑定.json').read_text(encoding='utf-8'))['changes']
+TENSION_TUTORIAL_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in TENSION_TUTORIAL}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in TENSION_TUTORIAL_BEFORE:
+  before,after=TENSION_TUTORIAL_BEFORE[key]
+  if value==after:value=before
  if key in FAVORITE_CONTEXT_BEFORE:
   before,after=FAVORITE_CONTEXT_BEFORE[key]
   if value==after:value=before

@@ -1,0 +1,360 @@
+{
+  "reason": "82:0023–0032 的斗志教程先连续提升斗志并进入高斗志，台词之后攻击，再恢复斗志；82:0030 的“蓄力后”明确指该斗志状态，保留为词条的语境变体。",
+  "glossary_dependencies": [
+    {
+      "source": "ハイテンション",
+      "variant": 0,
+      "before": "高{{term:internal:テンション}}",
+      "after": "高{{term:internal:テンション|0}}"
+    },
+    {
+      "source": "ハイテンション",
+      "variant": 1,
+      "before": "{{term:internal:テンション}}高昂",
+      "after": "{{term:internal:テンション|0}}高昂"
+    },
+    {
+      "source": "スーパーハイテンション",
+      "variant": 0,
+      "before": "超高{{term:internal:テンション}}",
+      "after": "超高{{term:internal:テンション|0}}"
+    },
+    {
+      "source": "スーパーハイテンション",
+      "variant": 1,
+      "before": "超级{{term:internal:テンション}}高昂",
+      "after": "超级{{term:internal:テンション|0}}高昂"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1061,
+      "id": "67:0014",
+      "before": "积蓄{{term:internal:テンション}}时",
+      "after": "积蓄{{term:internal:テンション|0}}时"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3439,
+      "id": "e9:0007",
+      "before": "{{term:internal:テンション}}",
+      "after": "{{term:internal:テンション|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3538,
+      "id": "ea:0008",
+      "before": "{{term:internal:テンション}}",
+      "after": "{{term:internal:テンション|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3625,
+      "id": "eb:0008",
+      "before": "使{{term:internal:テンション}}提升１个阶段。",
+      "after": "使{{term:internal:テンション|0}}提升１个阶段。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3626,
+      "id": "eb:0008",
+      "before": "{{term:internal:テンション}}提升后攻击力会上升，",
+      "after": "{{term:internal:テンション|0}}提升后攻击力会上升，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3628,
+      "id": "eb:0008",
+      "before": "{{term:internal:テンション}}共有４个阶段，第４阶段",
+      "after": "{{term:internal:テンション|0}}共有４个阶段，第４阶段"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3630,
+      "id": "eb:0008",
+      "before": "{{term:internal:テンション}}提升时如果移动，",
+      "after": "{{term:internal:テンション|0}}提升时如果移动，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3631,
+      "id": "eb:0008",
+      "before": "提升的{{term:internal:テンション}}就会复原。",
+      "after": "提升的{{term:internal:テンション|0}}就会复原。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4177,
+      "id": "ef:0025",
+      "before": "提升{{term:internal:テンション}}。",
+      "after": "提升{{term:internal:テンション|0}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4347,
+      "id": "ef:0080",
+      "before": "{{term:internal:テンション}}提升。",
+      "after": "{{term:internal:テンション|0}}提升。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4351,
+      "id": "ef:0081",
+      "before": "{{term:internal:テンション}}下降。",
+      "after": "{{term:internal:テンション|0}}下降。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 719,
+      "id": "81:0360",
+      "before": "的{{term:internal:テンション}}提升至",
+      "after": "的{{term:internal:テンション|0}}提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 721,
+      "id": "81:0361",
+      "before": "的{{term:internal:テンション}}提升至",
+      "after": "的{{term:internal:テンション|0}}提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 723,
+      "id": "81:0362",
+      "before": "的{{term:internal:テンション}}提升至",
+      "after": "的{{term:internal:テンション|0}}提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 727,
+      "id": "81:0363",
+      "before": "的{{term:internal:テンション}}提升至",
+      "after": "的{{term:internal:テンション|0}}提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 732,
+      "id": "81:0364",
+      "before": "{{term:internal:テンション}}没能提上去！",
+      "after": "{{term:internal:テンション|0}}没能提上去！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 733,
+      "id": "81:0365",
+      "before": "的{{term:internal:テンション}}",
+      "after": "的{{term:internal:テンション|0}}"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 770,
+      "id": "81:0381",
+      "before": "的{{term:internal:テンション}}",
+      "after": "的{{term:internal:テンション|0}}"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1044,
+      "id": "81:0487",
+      "before": "　　可以积蓄{{term:internal:テンション}}！",
+      "after": "　　可以积蓄{{term:internal:テンション|0}}！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1079,
+      "id": "81:0498",
+      "before": "{{term:internal:テンション}}提得越高，",
+      "after": "{{term:internal:テンション|0}}提得越高，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1083,
+      "id": "81:0499",
+      "before": "{{term:internal:テンション}}降得越低，",
+      "after": "{{term:internal:テンション|0}}降得越低，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1173,
+      "id": "81:0534",
+      "before": "{{term:internal:テンション}}",
+      "after": "{{term:internal:テンション|0}}"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1635,
+      "id": "82:0022",
+      "before": "{{term:internal:トルネコ}}「接下来就该积蓄{{term:internal:テンション}}了！",
+      "after": "{{term:internal:トルネコ}}「接下来就该积蓄{{term:internal:テンション|0}}了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1639,
+      "id": "82:0024",
+      "before": "{{term:internal:トルネコ}}的{{term:internal:テンション}}提升至",
+      "after": "{{term:internal:トルネコ}}的{{term:internal:テンション|0}}提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1643,
+      "id": "82:0026",
+      "before": "{{term:internal:トルネコ}}的{{term:internal:テンション}}提升至",
+      "after": "{{term:internal:トルネコ}}的{{term:internal:テンション|0}}提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1647,
+      "id": "82:0028",
+      "before": "{{term:internal:トルネコ}}的{{term:internal:テンション}}提升至",
+      "after": "{{term:internal:トルネコ}}的{{term:internal:テンション|0}}提升至"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1651,
+      "id": "82:0030",
+      "before": "{{term:internal:トルネコ}}「尝尝我蓄力后的一击，",
+      "after": "{{term:internal:トルネコ}}「尝尝我{{term:internal:テンション|1}}后的一击，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1656,
+      "id": "82:0032",
+      "before": "{{term:internal:トルネコ}}的{{term:internal:テンション}}",
+      "after": "{{term:internal:トルネコ}}的{{term:internal:テンション|0}}"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1775,
+      "id": "82:0084",
+      "before": "{{term:internal:トルネコ}}「要积蓄{{term:internal:テンション}}。",
+      "after": "{{term:internal:トルネコ}}「要积蓄{{term:internal:テンション|0}}。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2604,
+      "id": "82:0433",
+      "before": "提升{{term:internal:テンション}}",
+      "after": "提升{{term:internal:テンション|0}}"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2609,
+      "id": "82:0434",
+      "before": "{{term:internal:テンション}}就能提升",
+      "after": "{{term:internal:テンション|0}}就能提升"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2611,
+      "id": "82:0435",
+      "before": "{{term:internal:トルネコ}}「提升{{term:internal:テンション}}后，",
+      "after": "{{term:internal:トルネコ}}「提升{{term:internal:テンション|0}}后，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2614,
+      "id": "82:0436",
+      "before": "{{term:internal:トルネコ}}「这里就把{{term:internal:テンション}}提升2段",
+      "after": "{{term:internal:トルネコ}}「这里就把{{term:internal:テンション|0}}提升2段"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2625,
+      "id": "82:0440",
+      "before": "就能让{{term:internal:テンション}}",
+      "after": "就能让{{term:internal:テンション|0}}"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2629,
+      "id": "82:0441",
+      "before": "使用{{term:internal:テンション}}会让肚子饿，",
+      "after": "使用{{term:internal:テンション|0}}会让肚子饿，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4524,
+      "id": "8c:0172",
+      "before": "「等我提起{{term:internal:テンション}}，",
+      "after": "「等我提起{{term:internal:テンション|0}}，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5249,
+      "id": "8c:0466",
+      "before": "　　积蓄{{term:internal:テンション}}哦，大哥！",
+      "after": "　　积蓄{{term:internal:テンション|0}}哦，大哥！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5259,
+      "id": "8c:0470",
+      "before": "「积蓄{{term:internal:テンション}}，",
+      "after": "「积蓄{{term:internal:テンション|0}}，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5283,
+      "id": "8c:0478",
+      "before": "　　拉开距离，积蓄{{term:internal:テンション}}，",
+      "after": "　　拉开距离，积蓄{{term:internal:テンション|0}}，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9517,
+      "id": "8c:2009",
+      "before": "　　就在于{{term:internal:テンション}}！",
+      "after": "　　就在于{{term:internal:テンション|0}}！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9518,
+      "id": "8c:2009",
+      "before": "　　使劲把{{term:internal:テンション}}提起来！",
+      "after": "　　使劲把{{term:internal:テンション|0}}提起来！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1295,
+      "id": "83:0327",
+      "before": "　　还有{{term:internal:テンション}}。",
+      "after": "　　还有{{term:internal:テンション|0}}。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1400,
+      "id": "83:0369",
+      "before": "　　还有{{term:internal:テンション}}。",
+      "after": "　　还有{{term:internal:テンション|0}}。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1480,
+      "id": "83:0401",
+      "before": "　　还有{{term:internal:テンション}}。",
+      "after": "　　还有{{term:internal:テンション|0}}。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1517,
+      "id": "83:0414",
+      "before": "　　还有{{term:internal:テンション}}。",
+      "after": "　　还有{{term:internal:テンション|0}}。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1559,
+      "id": "83:0430",
+      "before": "　　还有{{term:internal:テンション}}。",
+      "after": "　　还有{{term:internal:テンション|0}}。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1583,
+      "id": "83:0439",
+      "before": "　　还有{{term:internal:テンション}}。",
+      "after": "　　还有{{term:internal:テンション|0}}。"
+    }
+  ]
+}

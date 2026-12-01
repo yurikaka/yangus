@@ -2,15 +2,15 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "836197243301722fb7baced856a40155c475050cffd9ef64ef209469adc719e9",
-    "reports/原文异写候选重复语境逐项判断.json": "e56c3a7fce3380dc6b45c2b0646c409bd2b893a643794aa1531058c13cd6c166",
+    "reports/原文含名称但译文异写候选.json": "40240a8b5b0b10db090ac8ae9141b97347ea109ae251db7992a36d11d3c8fedc",
+    "reports/原文异写候选重复语境逐项判断.json": "fdef9a4c536bf1d255609894d126aaf7b95f09c5fc57aec97939139103bffe3d",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
     "reports/原文异写候选称谓子串逐项判断.json": "a141f66ad470247abbfa322cc032b522d6e0aafdd500fe2b4a1ad71898e72d12"
   },
   "count": {
     "不绑定到所匹配词条": 508,
     "不绑定": 36,
-    "待机制证据": 12,
+    "待机制证据": 11,
     "已独立绑定": 7,
     "待语境证据": 1
   },
@@ -1375,19 +1375,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "82:0030",
-      "entries": [
-        1651,
-        1652
-      ],
-      "domain": "internal",
-      "source_term": "テンション",
-      "decision": "待机制证据",
-      "reason": "特鲁尼克的战斗教程可能指向游戏斗志机制，但“蓄力后”能否与该状态直接绑定还需核对。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "82:0084",
       "entries": [
         1775,
@@ -1398,7 +1385,7 @@
       "domain": "internal",
       "source_term": "ためる",
       "decision": "不绑定到所匹配词条",
-      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。 斗志标记仅显式指定原有变体，展开译文未改变。",
       "basis": "语境逐项判断"
     },
     {

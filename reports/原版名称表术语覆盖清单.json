@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "e4dc7c6a064b75b996ea5a042b0c9291295108d9241963f39496d3838b7a74b3",
+  "structured_input_sha256": "859ead787cba114bca48b4bb7a34e8fe273e00f735245e3e3e84330bc6ce168b",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "05ef1bca3fe2205d0ef6297ef6f8dd34165f7760acc2bf33b00028e5bddbe7a0"
+    "translation/glossary_internal.json": "5bc011b66968e8d276b23536e43839320e7ac44008ad17b0181bcb580150aaee"
   },
   "summary": {
     "00": {
@@ -18682,7 +18682,7 @@
       "source_spans": [
         "テンション"
       ],
-      "translation": "{{term:internal:テンション}}",
+      "translation": "{{term:internal:テンション|0}}",
       "expanded_translation": "斗志",
       "status": "完整术语引用"
     },
@@ -19581,7 +19581,7 @@
       "source_spans": [
         "テンション"
       ],
-      "translation": "{{term:internal:テンション}}",
+      "translation": "{{term:internal:テンション|0}}",
       "expanded_translation": "斗志",
       "status": "完整术语引用"
     },
