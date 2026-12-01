@@ -4,13 +4,12 @@
   "input_sha256": {
     "translation/glossary_internal.json": "101d38c68c6f832c7847e82636942d4b11602b69098c6ea63f1e1ea943cfa72e",
     "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
-    "reports/道具术语范围逐项决定.json": "d4f40b8dc05527ddd7ba80d391a0ef7696084e1a7c73530517c682de3b11a779",
+    "reports/道具术语范围逐项决定.json": "a65135484780c077bb965a30ce5406bf9818584464acbe019b61c1acaf25d1ad",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8"
   },
   "count": 68,
   "decisions": {
-    "人工确认保留": 66,
-    "待逐项判断": 2
+    "人工确认保留": 68
   },
   "entries": [
     {
@@ -901,8 +900,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
+      "scope_decision": "人工确认保留",
+      "reason": "本作武器表中的特定装备名称，具有专属“半”印记；普通“剑”和普通伤害描述不在术语库中。已有本作攻略逐项记录该日文名，保留本作具名装备。 证据见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
@@ -1306,8 +1305,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
+      "scope_decision": "人工确认保留",
+      "reason": "本作具名法杖，DQ系列辞典单独记载其在少年杨格斯中的固定效果，区别于其他普通法杖；保留现有本作装备名称。 证据见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
