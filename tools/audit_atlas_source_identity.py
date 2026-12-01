@@ -7,9 +7,7 @@ from pathlib import Path
 import term_tokens
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCES = {'DQM4': ROOT / 'reports/DQM4怪物日中图鉴.json',
-           'DQM3': ROOT / 'reports/DQM3编号日中对照.json',
-           'DQTACT': ROOT / 'reports/dqtact图鉴名称提取.json'}
+SOURCE_SNAPSHOT = ROOT / 'tests/fixtures/atlas_scope_source_extract.json'
 OUTPUT = ROOT / 'reports/怪物图鉴范围来源身份复核.json'
 
 
@@ -50,14 +48,15 @@ def audit(atlas, sources):
 
 def main():
     atlas = term_tokens.ATLAS.read_bytes()
-    source_bytes = {name: path.read_bytes() for name, path in SOURCES.items()}
-    sources = {name: json.loads(raw)['entries'] for name, raw in source_bytes.items()}
+    source_raw = SOURCE_SNAPSHOT.read_bytes()
+    snapshot = json.loads(source_raw)
+    sources = {name: source['entries'] for name, source in snapshot['sources'].items()}
     entries = audit(json.loads(atlas)['entries'], sources)
     counts = dict(collections.Counter(e['status'] for e in entries))
     report = {'method': '按图鉴日文名精确关联；DQM3核对编号和中文，DQM4及DQTACT核对链接和中文；DQM4还要求来源确有中文。',
-              'limitations': '只验证现有摘录与词条来源记录的身份一致，不验证来源抓取过程、译名是否官方或当前译文是否准确；其他依据单独列出。',
+              'limitations': '只验证已提交的来源摘录与词条来源记录的身份一致，不验证来源抓取过程、译名是否官方或当前译文是否准确；其他依据单独列出。',
               'input_sha256': {str(term_tokens.ATLAS.relative_to(ROOT)): hashlib.sha256(atlas).hexdigest(),
-                               **{str(SOURCES[n].relative_to(ROOT)): hashlib.sha256(b).hexdigest() for n, b in source_bytes.items()}},
+                               str(SOURCE_SNAPSHOT.relative_to(ROOT)): hashlib.sha256(source_raw).hexdigest()},
               'counts': counts, 'entries': entries}
     OUTPUT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(counts, ensure_ascii=False))
