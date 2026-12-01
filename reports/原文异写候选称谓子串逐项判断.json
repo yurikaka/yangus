@@ -1,0 +1,1039 @@
+{
+  "method": "逐项核对职业指代、怪物全名和灼热技能的重叠匹配。",
+  "limitations": "待机制证据不视为排除；只判断该匹配，不证明整句其他名称已覆盖。",
+  "candidate_report_sha256": "98dbf57995068815decaaa4614d9ec3aa667a75a78979c7c3e757574a93e4ffe",
+  "decisions": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f3:0008",
+      "entries": [
+        417
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつのほら穴（いにしえの闘技場）",
+      "translation": "灼热洞穴（古代斗技场）",
+      "tagged": "{{term:internal:しゃくねつのほら穴}}（{{term:internal:いにしえの闘技場}}）",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "0b:0017",
+      "entries": [
+        658
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつの杖",
+      "translation": "灼热之杖",
+      "tagged": "{{term:internal:しゃくねつの杖}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6f:0017",
+      "entries": [
+        1391
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつのいきを出す杖だぞ。",
+      "translation": "能喷出灼热气息的杖。",
+      "tagged": "能喷出灼热气息的杖。",
+      "decision": "待机制证据",
+      "reason": "杖说明称可放出灼热气息，尚缺游戏效果证据判断是否是技能しゃくねつ；暂不绑定。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0076",
+      "entries": [
+        1779
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "ダッシュラン",
+      "translation": "冲锋龙",
+      "tagged": "{{term:atlas:ダッシュラン}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0288",
+      "entries": [
+        1971
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "アイアンダッシュ",
+      "translation": "钢铁犀",
+      "tagged": "{{term:internal:アイアンダッシュ}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0012",
+      "entries": [
+        2302
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつのほら穴",
+      "translation": "灼热洞穴",
+      "tagged": "{{term:internal:しゃくねつのほら穴}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0028",
+      "entries": [
+        2318
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつの大洞くつ",
+      "translation": "灼热大洞窟",
+      "tagged": "{{term:internal:しゃくねつの大洞くつ}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0043",
+      "entries": [
+        2333
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつのほら穴",
+      "translation": "灼热洞穴",
+      "tagged": "{{term:internal:しゃくねつのほら穴}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0049",
+      "entries": [
+        2339
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつの大洞くつ",
+      "translation": "灼热大洞窟",
+      "tagged": "{{term:internal:しゃくねつの大洞くつ}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0062",
+      "entries": [
+        2352
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつのほら穴",
+      "translation": "灼热洞穴",
+      "tagged": "{{term:internal:しゃくねつのほら穴}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0068",
+      "entries": [
+        2358
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつの大洞くつ",
+      "translation": "灼热大洞窟",
+      "tagged": "{{term:internal:しゃくねつの大洞くつ}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0081",
+      "entries": [
+        2371
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつのほら穴",
+      "translation": "灼热洞穴",
+      "tagged": "{{term:internal:しゃくねつのほら穴}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0087",
+      "entries": [
+        2377
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつの大洞くつ",
+      "translation": "灼热大洞窟",
+      "tagged": "{{term:internal:しゃくねつの大洞くつ}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0100",
+      "entries": [
+        2390
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつのほら穴",
+      "translation": "灼热洞穴",
+      "tagged": "{{term:internal:しゃくねつのほら穴}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0106",
+      "entries": [
+        2396
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつの大洞くつ",
+      "translation": "灼热大洞窟",
+      "tagged": "{{term:internal:しゃくねつの大洞くつ}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0076",
+      "entries": [
+        2485
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "ダッシュ",
+      "translation": "冲冲",
+      "tagged": "{{term:internal:怪物预设昵称:7d:0076}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ee:0029",
+      "entries": [
+        3979
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつキッス",
+      "translation": "灼热之吻",
+      "tagged": "{{term:internal:しゃくねつキッス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0029",
+      "entries": [
+        4191,
+        4192,
+        4193,
+        4194
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつのようなキスでかなりの間防御力ダウン状態にする。",
+      "translation": "用灼热般的吻，在很长时间内使对方防御力降低。",
+      "tagged": "用灼热般的吻，在很长时间内使对方{{term:internal:防御力ダウン状態|1}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "しゃくねつ是形容吻灼热的普通词；本记录描述独立技能しゃくねつキッス。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0112",
+      "entries": [
+        4347,
+        4348,
+        4349,
+        4350
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「ガオオォォォ！ダッシュランは急に止まれない！！もジャマ！！！",
+      "translation": "「嗷呜呜呜！冲锋龙可是刹不住车的！！　　也别挡路！！！",
+      "tagged": "「嗷呜呜呜！{{term:atlas:ダッシュラン}}可是刹不住车的！！　　也别挡路！！！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0118",
+      "entries": [
+        4367,
+        4368,
+        4369
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「ダッシュラン血統に悪魔を配合する！ドラゴンが生まれるっ。",
+      "translation": "「给冲锋龙血统配上恶魔！就能生出龙来。",
+      "tagged": "「给{{term:atlas:ダッシュラン}}{{term:internal:血統}}配上恶魔！就能生出{{term:atlas:ドラゴン}}来。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1022",
+      "entries": [
+        6837,
+        6838,
+        6839
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「アイアンダッシュにカゲのような魔物を配合するとじごくのよろいが生まれるはずだ。",
+      "translation": "「以钢铁犀为血统，　　配上影子般的魔物，　　应该就能诞下地狱甲胄。",
+      "tagged": "「以{{term:internal:アイアンダッシュ}}为血统，　　配上影子般的{{term:internal:魔物}}，　　应该就能诞下{{term:atlas:じごくのよろい}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1234",
+      "entries": [
+        7436,
+        7437,
+        7438
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「マクロベータってのはゾンビマスターを血統にしてアイアンダッシュとの配合で生まれる。",
+      "translation": "「马克洛贝塔这家伙啊，　　以僵尸操纵者为血统，　　配上钢铁犀就会诞生。",
+      "tagged": "「{{term:internal:マクロベータ}}这家伙啊，　　以{{term:internal:ゾンビマスター}}为{{term:internal:血統}}，　　配上{{term:internal:アイアンダッシュ}}就会诞生。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1246",
+      "entries": [
+        7467,
+        7468,
+        7469
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「ゾンビマスターを血統にアイアンダッシュを配合してみて。マクロベータが生まれるわよ～。",
+      "translation": "「以僵尸操纵者为血统，　　配上钢铁犀试试。　　就会生出马克洛贝塔哦～。",
+      "tagged": "「以{{term:internal:ゾンビマスター}}为{{term:internal:血統}}，　　配上{{term:internal:アイアンダッシュ}}试试。　　就会生出{{term:internal:マクロベータ}}哦～。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1378",
+      "entries": [
+        7683,
+        7684,
+        7685
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「ボク知ってるのよね。ダッシュランは『だいせつだん』をおぼえるのね。",
+      "translation": "「咱知道哦。　　冲锋龙　　会习得『大切断』的呢。",
+      "tagged": "「咱知道哦。　　{{term:atlas:ダッシュラン}}　　会习得『{{term:internal:だいせつだん}}』的呢。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1390",
+      "entries": [
+        7717,
+        7718,
+        7719
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「『だいせつだん』をダッシュランがおぼえるのですってゲスガスさん。",
+      "translation": "「冲锋龙　　会习得『大切断』的哟，　　格斯盖斯先生。",
+      "tagged": "「{{term:atlas:ダッシュラン}}　　会习得『{{term:internal:だいせつだん}}』的哟，　　格斯盖斯先生。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1718",
+      "entries": [
+        8660,
+        8661,
+        8662
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「アイアンダッシュはアーマービートルを血統にしてテラノライナーを配合すればいいよ。",
+      "translation": "「钢铁犀啊，　　以铠甲甲虫为血统，　　配上霸王龙就行哦。",
+      "tagged": "「{{term:internal:アイアンダッシュ}}啊，　　以{{term:internal:アーマービートル}}为{{term:internal:血統}}，　　配上{{term:atlas:テラノライナー}}就行哦。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1722",
+      "entries": [
+        8672,
+        8673,
+        8674
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「アーマービートル血統でテラノライナーを配合するとアイアンダッシュが生まれるわよ。",
+      "translation": "「以铠甲甲虫为血统，　　配上霸王龙，　　就会生出钢铁犀哦。",
+      "tagged": "「以{{term:internal:アーマービートル}}为{{term:internal:血統}}，　　配上{{term:atlas:テラノライナー}}，　　就会生出{{term:internal:アイアンダッシュ}}哦。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2982",
+      "entries": [
+        11969,
+        11970,
+        11971
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「アイアンダッシュ血統でカマキリ風な魔物を配合するとラリホーアントが生まれるぜ！",
+      "translation": "「以钢铁犀为血统，　　配上长得像螳螂的魔物，　　就会生出拉里霍蚁哦！",
+      "tagged": "「以{{term:internal:アイアンダッシュ}}为{{term:internal:血統}}，　　配上长得像螳螂的{{term:internal:魔物}}，　　就会生出{{term:internal:ラリホーアント}}哦！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2990",
+      "entries": [
+        11991,
+        11992,
+        11993
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「ラリホーアントはアイアンダッシュとカマキリの魔物のコドモだってウワサよ！",
+      "translation": "「听说拉里霍蚁　　是钢铁犀和长得像螳螂的魔物　　生下的孩子哦！",
+      "tagged": "「听说{{term:internal:ラリホーアント}}　　是{{term:internal:アイアンダッシュ}}和长得像螳螂的{{term:internal:魔物}}　　生下的孩子哦！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3234",
+      "entries": [
+        12621,
+        12622,
+        12623
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「デンデン竜を血統に獣系虫系水系の魔物を配合じゃ。ダッシュランが生まれるというぞい！",
+      "translation": "「以点点龙为血统，　　配上兽系、虫系或水系魔物，　　听说就能生出冲锋龙哦！",
+      "tagged": "「以{{term:atlas:デンデン竜}}为{{term:internal:血統}}，　　配上{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，　　听说就能生出{{term:atlas:ダッシュラン}}哦！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3246",
+      "entries": [
+        12659,
+        12660,
+        12661
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "source": "「デンデン竜に獣系虫系水系の魔物を配合するとダッシュランが生まれるらしいね。",
+      "translation": "「给点点龙　　配上兽系、虫系或水系魔物，　　好像就能生出冲锋龙呢。",
+      "tagged": "「给{{term:atlas:デンデン竜}}　　配上{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，　　好像就能生出{{term:atlas:ダッシュラン}}呢。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1131",
+      "entries": [
+        3436,
+        3437,
+        3438,
+        3439,
+        3440,
+        3441,
+        3442
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「……しゃくねつのほら穴に行くには空を飛ぶ魔物につかまっていけばいいらしいんだポ。",
+      "translation": "＊「……听说要去灼热洞穴　　只要抓着飞行魔物过去就行波。",
+      "tagged": "＊「……听说要去{{term:internal:しゃくねつのほら穴}}　　只要抓着飞行{{term:internal:魔物}}过去就行波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1133",
+      "entries": [
+        3444,
+        3445,
+        3446
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "source": "ヤンガスはゾンビのこころ魔法屋の息子からもらった！",
+      "translation": "麦基的儿子给了杨格斯僵尸之心。",
+      "tagged": "{{term:internal:魔法屋の息子|2}}给了{{term:atlas:ヤンガス}}{{term:internal:ゾンビのこころ}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处原文的职业称谓在中文具体指向麦基或其儿子，译文已绑定实际人物或其称谓；没有保留魔法店字面名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1136",
+      "entries": [
+        3453,
+        3454,
+        3455
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "source": "ヤンガスは鳥のこころ魔法屋の息子からもらった！",
+      "translation": "麦基的儿子给了杨格斯鸟之心。",
+      "tagged": "{{term:internal:魔法屋の息子|2}}给了{{term:atlas:ヤンガス}}{{term:internal:鳥のこころ}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处原文的职业称谓在中文具体指向麦基或其儿子，译文已绑定实际人物或其称谓；没有保留魔法店字面名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1162",
+      "entries": [
+        3542,
+        3543,
+        3544,
+        3545,
+        3546
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「なんと六職人さいごのひとりはしゃくねつのほら穴へ行ったというのですポか。",
+      "translation": "＊「什么，六职人中最后一位　　去了灼热洞穴波？",
+      "tagged": "＊「什么，{{term:internal:六職人}}中最后一位　　去了{{term:internal:しゃくねつのほら穴}}波？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1163",
+      "entries": [
+        3547,
+        3548,
+        3549,
+        3550
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「みなさんのはなしをとーごーするにしゃくねつのほら穴へは……",
+      "translation": "＊「照大家说的，　　要去灼热洞穴的话……",
+      "tagged": "＊「照大家说的，　　要去{{term:internal:しゃくねつのほら穴}}的话……",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1254",
+      "entries": [
+        3835,
+        3836
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "source": "トルネコ「そうか……魔法屋がダメだと言うんじゃしかたないな。",
+      "translation": "特鲁尼克「这样啊……既然麦基　　都说不行，那也没办法。",
+      "tagged": "{{term:internal:トルネコ}}「这样啊……既然{{term:internal:マギー}}　　都说不行，那也没办法。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处原文的职业称谓在中文具体指向麦基或其儿子，译文已绑定实际人物或其称谓；没有保留魔法店字面名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1336",
+      "entries": [
+        4049,
+        4050,
+        4051
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "source": "＊「勇者様！村長と魔法屋さんがインヘーラーについてなにか見つけたらしいですポ！",
+      "translation": "＊「勇者大人！听说村长和麦基女士　　查到了　　关于因海勒的线索波！",
+      "tagged": "＊「勇者大人！听说村长和{{term:internal:マギー}}女士　　查到了　　关于{{term:internal:インヘーラー}}的线索波！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处原文的职业称谓在中文具体指向麦基或其儿子，译文已绑定实际人物或其称谓；没有保留魔法店字面名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1338",
+      "entries": [
+        4055,
+        4056,
+        4057
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "source": "＊「勇者様！村長と魔法屋さんがインヘーラーについてなにか見つけたらしいですポ！",
+      "translation": "＊「勇者大人！听说村长和麦基女士　　查到了　　关于因海勒的线索波！",
+      "tagged": "＊「勇者大人！听说村长和{{term:internal:マギー}}女士　　查到了　　关于{{term:internal:インヘーラー}}的线索波！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处原文的职业称谓在中文具体指向麦基或其儿子，译文已绑定实际人物或其称谓；没有保留魔法店字面名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1345",
+      "entries": [
+        4078,
+        4079,
+        4080
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "source": "＊「勇者様！村長と魔法屋さんが盗賊王の迷宮の入口をついに見つけたらしいですポ！",
+      "translation": "＊「勇者大人！听说村长和麦基女士　　终于找到了　　盗贼王的迷宫入口波！",
+      "tagged": "＊「勇者大人！听说村长和{{term:internal:マギー}}女士　　终于找到了　　{{term:internal:盗賊王の迷宮}}入口波！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处原文的职业称谓在中文具体指向麦基或其儿子，译文已绑定实际人物或其称谓；没有保留魔法店字面名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1347",
+      "entries": [
+        4084,
+        4085,
+        4086
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "source": "＊「勇者様！村長と魔法屋さんが盗賊王の迷宮の入口をついに見つけたらしいですポ！",
+      "translation": "＊「勇者大人！听说村长和麦基女士　　终于找到了　　盗贼王的迷宫入口波！",
+      "tagged": "＊「勇者大人！听说村长和{{term:internal:マギー}}女士　　终于找到了　　{{term:internal:盗賊王の迷宮}}入口波！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "此处原文的职业称谓在中文具体指向麦基或其儿子，译文已绑定实际人物或其称谓；没有保留魔法店字面名称。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0189",
+      "entries": [
+        959,
+        960,
+        961,
+        962,
+        963,
+        964,
+        965
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "モリー「血統となるメラリザードというモンスターはしゃくねつのほら穴の５階に……",
+      "translation": "莫力「作为血统的　　美拉蜥蜴　这只怪物在　　灼热洞穴的５层……",
+      "tagged": "{{term:atlas:モリー}}「作为{{term:internal:血統}}的　　{{term:internal:メラリザード}}　这只{{term:internal:モンスター}}在　　{{term:internal:しゃくねつのほら穴}}的５层……",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0197",
+      "entries": [
+        996,
+        997,
+        998,
+        999,
+        1000,
+        1001,
+        1002
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "モリー「血統となるメラリザードというモンスターはしゃくねつのほら穴の５階に……",
+      "translation": "莫力「作为血统的　　美拉蜥蜴　这只怪物在　　灼热洞穴的５层……",
+      "tagged": "{{term:atlas:モリー}}「作为{{term:internal:血統}}的　　{{term:internal:メラリザード}}　这只{{term:internal:モンスター}}在　　{{term:internal:しゃくねつのほら穴}}的５层……",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0268",
+      "entries": [
+        1235,
+        1236,
+        1237
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "ゲルダ「ふ～ん。ならくの洞くつのガケにかこまれた階段から行けるしゃくねつのほら穴ね……。",
+      "translation": "歌尔达「哼～。从奈落洞窟的　　悬崖包围的阶梯能去的　　灼热洞穴啊……。",
+      "tagged": "{{term:atlas:ゲルダ}}「哼～。从{{term:internal:ならくの洞くつ}}的　　悬崖包围的阶梯能去的　　{{term:internal:しゃくねつのほら穴}}啊……。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0302",
+      "entries": [
+        1321,
+        1322,
+        1323
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "ポッピ「ヤンガスがしゃくねつのほら穴で助けたマギーばあさんがその魔法屋さんだポ。",
+      "translation": "波比「就是杨格斯在灼热洞穴　　救下的麦基婆婆　　开的那家魔法店波。",
+      "tagged": "{{term:internal:ポッピ}}「就是{{term:atlas:ヤンガス}}在{{term:internal:しゃくねつのほら穴}}　　救下的{{term:internal:マギー}}婆婆　　开的那家{{term:internal:魔法屋|0}}波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0128",
+      "entries": [
+        686,
+        687,
+        688,
+        689,
+        690
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "ブラミ「六職人のさいごのひとりマギーは魔法の水の素を取りにしゃくねつのほら穴へ行ったはずポ。",
+      "translation": "布拉米「六职人中的最后一位　　麦基为了取魔法水的原料，　应该是去了灼热洞穴波。",
+      "tagged": "{{term:internal:ブラミ}}「{{term:internal:六職人}}中的最后一位　　{{term:internal:マギー}}为了取{{term:internal:魔法の水|1}}的原料，　应该是去了{{term:internal:しゃくねつのほら穴}}波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0129",
+      "entries": [
+        691,
+        692,
+        693,
+        694,
+        695
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "ブラミ「でもしゃくねつのほら穴へ行くにはならくの洞くつのガケにかこまれた階段から行くしかないポよ。",
+      "translation": "布拉米「可是，要去灼热洞穴，只能从奈落洞窟悬崖包围的　　阶梯那边走波。",
+      "tagged": "{{term:internal:ブラミ}}「可是，要去{{term:internal:しゃくねつのほら穴}}，只能从{{term:internal:ならくの洞くつ}}悬崖包围的　　阶梯那边走波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0147",
+      "entries": [
+        752,
+        753,
+        754
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「しゃくねつのほら穴に行く方法がわかったのですポか？それはよかったですポ。",
+      "translation": "＊「去灼热洞穴的办法　　已经知道了吗波？　　那太好了波。",
+      "tagged": "＊「去{{term:internal:しゃくねつのほら穴}}的办法　　已经知道了吗波？　　那太好了波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0066",
+      "entries": [
+        611,
+        612,
+        613,
+        614
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「かえんムカデはしゃくねつのほら穴の７階から下にたくさんいるらしいですポよ。",
+      "translation": "＊「听说火焰蜈蚣在灼热洞穴　　从第７层往下有很多波。",
+      "tagged": "＊「听说{{term:atlas:かえんムカデ}}在{{term:internal:しゃくねつのほら穴}}　　从第７层往下有很多波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0153",
+      "entries": [
+        498,
+        499,
+        500,
+        501
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "マギー「かえんムカデはしゃくねつのほら穴の７階より下にたくさんいるポ。",
+      "translation": "麦基「火焰蜈蚣在灼热洞穴的　　第7层之下有很多波。",
+      "tagged": "{{term:internal:マギー}}「{{term:atlas:かえんムカデ}}在{{term:internal:しゃくねつのほら穴}}的　　第7层之下有很多波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0145",
+      "entries": [
+        714,
+        715,
+        716,
+        717
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "マギー「かえんムカデはワシがつかまっていたしゃくねつのほら穴の７階より下にたくさんいるポ。",
+      "translation": "麦基「火焰蜈蚣在我被抓时待过的　　灼热洞穴的第7层之下　　有很多波。",
+      "tagged": "{{term:internal:マギー}}「{{term:atlas:かえんムカデ}}在我被抓时待过的　　{{term:internal:しゃくねつのほら穴}}的第7层之下　　有很多波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0149",
+      "entries": [
+        728,
+        729,
+        730,
+        731,
+        732
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "マギー「まずはしゃくねつのほら穴に行っておびえの杖をつかってかえんムカデつかまえるのじゃポ。がんばるのじゃポよ。",
+      "translation": "麦基「先去灼热洞穴　　用恐惧之杖抓火焰蜈蚣　　加油波。",
+      "tagged": "{{term:internal:マギー}}「先去{{term:internal:しゃくねつのほら穴}}　　用{{term:internal:おびえの杖}}抓{{term:atlas:かえんムカデ}}　　加油波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0247",
+      "entries": [
+        994,
+        995,
+        996,
+        997,
+        998
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "マギー「ひとつ思い出したポがワシのとらわれていたしゃくねつのほら穴なんじゃポが……",
+      "translation": "麦基「想起一件事波　　就是我被关过的　　灼热洞穴波……",
+      "tagged": "{{term:internal:マギー}}「想起一件事波　　就是我被关过的　　{{term:internal:しゃくねつのほら穴}}波……",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0224",
+      "entries": [
+        2412,
+        2413
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "ダンジョンＧ（しゃくねつの洞穴）のボスフロアに進みますか？",
+      "translation": "要前往迷宫Ｇ（灼热洞穴）的头目层吗？",
+      "tagged": "要前往迷宫Ｇ（{{term:internal:しゃくねつの洞穴}}）的头目层吗？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0232",
+      "entries": [
+        2428,
+        2429
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "ダンジョンＰ（しゃくねつの大洞くつ）のボスフロアに進みますか？",
+      "translation": "要前往迷宫Ｐ（灼热大洞窟）的头目层吗？",
+      "tagged": "要前往迷宫Ｐ（{{term:internal:しゃくねつの大洞くつ}}）的头目层吗？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0242",
+      "entries": [
+        2448,
+        2449
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "ダンジョンＧ（しゃくねつの洞穴）のボスフロアに設定します",
+      "translation": "设置为迷宫Ｇ（灼热洞穴）的头目层",
+      "tagged": "设置为迷宫Ｇ（{{term:internal:しゃくねつの洞穴}}）的头目层",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0250",
+      "entries": [
+        2464,
+        2465
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "ダンジョンＰ（しゃくねつの大洞くつ）のボスフロアに設定します",
+      "translation": "设置为迷宫Ｐ（灼热大洞窟）的头目层",
+      "tagged": "设置为迷宫Ｐ（{{term:internal:しゃくねつの大洞くつ}}）的头目层",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0164",
+      "entries": [
+        2342,
+        2343
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「ふむ……。しゃくねつのほら穴へ向かうと見えるポのう。",
+      "translation": "＊「唔……。看来你是要　　前往灼热洞穴波。",
+      "tagged": "＊「唔……。看来你是要　　前往{{term:internal:しゃくねつのほら穴}}波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0165",
+      "entries": [
+        2344,
+        2345,
+        2346
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「このならくの洞くつ６階……。そこにしゃくねつのほら穴への階段があるポ。",
+      "translation": "＊「这座奈落洞窟的６层……。　　那里就有通往　　灼热洞穴的楼梯波。",
+      "tagged": "＊「这座{{term:internal:ならくの洞くつ}}的６层……。　　那里就有通往　　{{term:internal:しゃくねつのほら穴}}的楼梯波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0152",
+      "entries": [
+        2317,
+        2318,
+        2319
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「せっかくなのでおまえさんにしゃくねつのほら穴のダンジョンじょうほうを教えてしんぜようポ。",
+      "translation": "＊「难得来了，我就告诉你　　灼热洞穴的迷宫　　情报吧波。",
+      "tagged": "＊「难得来了，我就告诉你　　{{term:internal:しゃくねつのほら穴}}的迷宫　　情报吧波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0163",
+      "entries": [
+        2337,
+        2338,
+        2339
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「しゃくねつのほら穴はアツい。ゆえに炎を好み炎の息を吐く魔物が住んでおるポじゃあ。",
+      "translation": "＊「灼热洞穴很热。　　所以住着喜欢火焰　　会吐火息的魔物波。",
+      "tagged": "＊「{{term:internal:しゃくねつのほら穴}}很热。　　所以住着喜欢火焰　　会吐火息的{{term:internal:魔物}}波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0167",
+      "entries": [
+        2346,
+        2347,
+        2348,
+        2349,
+        2350,
+        2351,
+        2352
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「ほうほうメラリザードとな？そいつはたしかここしゃくねつのほら穴の５階にいるじゃポよ。",
+      "translation": "＊「吼吼　美拉蜥蜴吗？　　那家伙应该就在　　这灼热洞穴的５层波。",
+      "tagged": "＊「吼吼　{{term:internal:メラリザード}}吗？　　那家伙应该就在　　这{{term:internal:しゃくねつのほら穴}}的５层波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0162",
+      "entries": [
+        2376,
+        2377,
+        2378
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "＊「せっかくなのでおまえさんにしゃくねつのほら穴のダンジョンじょうほうを教えてしんぜようポ。",
+      "translation": "＊「难得来了，我就告诉你　　灼热洞穴的迷宫　　情报吧波。",
+      "tagged": "＊「难得来了，我就告诉你　　{{term:internal:しゃくねつのほら穴}}的迷宫　　情报吧波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0274",
+      "entries": [
+        2678,
+        2679,
+        2680
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "しゃくねつのほら穴まぼろし雪の迷宮盗賊王の迷宮",
+      "translation": "灼热洞穴幻雪迷宫盗贼王的迷宫",
+      "tagged": "{{term:internal:しゃくねつのほら穴}}{{term:internal:まぼろし雪の迷宮}}{{term:internal:盗賊王の迷宮}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0275",
+      "entries": [
+        2681,
+        2682,
+        2683
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "source": "おそろしの大水道しゃくねつの大洞くつまぼろしの大雪道",
+      "translation": "恐怖的大水道灼热大洞窟幻之大雪道",
+      "tagged": "{{term:internal:おそろしの大水道|1}}{{term:internal:しゃくねつの大洞くつ}}{{term:internal:まぼろしの大雪道}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "reason": "ee:0033 技能しゃくねつ和 ef:0033 对应说明描述同一灼热火焰，保留现译作为同一词条的叙述变体。しゃくねつの杖是否与该技能完全等同尚待机制证据。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3983,
+      "id": "ee:0033",
+      "before": "{{term:internal:しゃくねつ}}",
+      "after": "{{term:internal:しゃくねつ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4204,
+      "id": "ef:0033",
+      "before": "吐出灼热的火焰，",
+      "after": "吐出{{term:internal:しゃくねつ|1}}，"
+    }
+  ]
+}

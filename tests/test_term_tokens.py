@@ -111,6 +111,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'道具商新名')
   registry['internal']['道具屋キュリオ'][1]='店主新名'
   self.assertEqual(term_tokens.expand(marker,registry),'店主新名')
+ def test_scorching_description_follows_ability_variant(self):
+  registry=term_tokens.load_registry()
+  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
+  row=next(e for e in rows if e.get('id')=='ef:0033' and 'しゃくねつのほのお' in e.get('source',''))
+  self.assertEqual(term_tokens.expand(row['translation'],registry),'吐出灼热的火焰，')
+  registry['internal']['しゃくねつ'][1]='新的火焰'
+  self.assertEqual(term_tokens.expand(row['translation'],registry),'吐出新的火焰，')
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]
