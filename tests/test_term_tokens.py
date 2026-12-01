@@ -87,6 +87,16 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual([term_tokens.expand(t,registry) for t in variants],['武器店老板的女儿','武器店的女儿'])
   registry['internal']['武器屋'][0]='兵器铺'
   self.assertEqual([term_tokens.expand(t,registry) for t in variants],['兵器铺老板的女儿','兵器铺的女儿'])
+ def test_maggie_son_variant_follows_maggie(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:魔法屋の息子|2}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'麦基的儿子')
+  registry['internal']['マギー']=['新名字']
+  self.assertEqual(term_tokens.expand(marker,registry),'新名字的儿子')
+ def test_ritual_context_variant_updates_from_glossary(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:復活の儀|1}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'复活的仪式')
+  registry['internal']['復活の儀'][1]='新的仪式'
+  self.assertEqual(term_tokens.expand(marker,registry),'新的仪式')
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]

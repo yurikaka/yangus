@@ -137,9 +137,14 @@ ABILITY_DESCRIPTION=json.loads((ROOT/'reports/技能说明语境变体绑定.jso
 ABILITY_DESCRIPTION_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_DESCRIPTION}
 WEAPON_DAUGHTER=json.loads((ROOT/'reports/武器店女儿自称语境绑定.json').read_text(encoding='utf-8'))['changes']
 WEAPON_DAUGHTER_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in WEAPON_DAUGHTER}
+MAGGIE_RITUAL=json.loads((ROOT/'reports/麦基之子与复活仪式语境绑定.json').read_text(encoding='utf-8'))['changes']
+MAGGIE_RITUAL_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MAGGIE_RITUAL}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in MAGGIE_RITUAL_BEFORE:
+  before,after=MAGGIE_RITUAL_BEFORE[key]
+  if value==after:value=before
  if key in WEAPON_DAUGHTER_BEFORE:
   before,after=WEAPON_DAUGHTER_BEFORE[key]
   if value==after:value=before

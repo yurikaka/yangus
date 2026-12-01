@@ -1,0 +1,110 @@
+{
+  "reason": "魔法屋の息子的两条提示明确以麦基的儿子称呼同一角色；ポタの大樹復活の儀式明确指大树复活仪式。两组均保留原有中文语境变体，角色变体递归引用麦基。",
+  "changes": [
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3444,
+      "id": "83:1133",
+      "before": "{{term:internal:マギー}}的儿子给了{{term:atlas:ヤンガス}}",
+      "after": "{{term:internal:魔法屋の息子|2}}给了{{term:atlas:ヤンガス}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3453,
+      "id": "83:1136",
+      "before": "{{term:internal:マギー}}的儿子给了{{term:atlas:ヤンガス}}",
+      "after": "{{term:internal:魔法屋の息子|2}}给了{{term:atlas:ヤンガス}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3936,
+      "id": "83:1293",
+      "before": "　　{{term:internal:ポタの大樹}}复活的仪式波。",
+      "after": "　　{{term:internal:ポタの大樹}}{{term:internal:復活の儀|1}}波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3940,
+      "id": "83:1295",
+      "before": "＊「{{term:internal:ポタの大樹}}复活的仪式要在",
+      "after": "＊「{{term:internal:ポタの大樹}}{{term:internal:復活の儀|1}}要在"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3974,
+      "id": "83:1309",
+      "before": "　　{{term:internal:復活の儀}}也没有出错……",
+      "after": "　　{{term:internal:復活の儀|0}}也没有出错……"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4025,
+      "id": "83:1328",
+      "before": "　　{{term:internal:ポタの大樹}}的{{term:internal:復活の儀}}",
+      "after": "　　{{term:internal:ポタの大樹}}的{{term:internal:復活の儀|0}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4155,
+      "id": "83:1373",
+      "before": "{{term:internal:カーペー}}「{{term:internal:復活の儀}}失败什么的",
+      "after": "{{term:internal:カーペー}}「{{term:internal:復活の儀|0}}失败什么的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1501,
+      "id": "83:0383",
+      "before": "　　开始{{term:internal:ポタの大樹}}的{{term:internal:復活の儀}}波。",
+      "after": "　　开始{{term:internal:ポタの大樹}}的{{term:internal:復活の儀|0}}波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1514,
+      "id": "83:0389",
+      "before": "　　这样一来，{{term:internal:ポタの大樹}}的{{term:internal:復活の儀}}",
+      "after": "　　这样一来，{{term:internal:ポタの大樹}}的{{term:internal:復活の儀|0}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1563,
+      "id": "83:0410",
+      "before": "　　开始{{term:internal:ポタの大樹}}的{{term:internal:復活の儀}}波。",
+      "after": "　　开始{{term:internal:ポタの大樹}}的{{term:internal:復活の儀|0}}波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1572,
+      "id": "83:0413",
+      "before": "　　开始{{term:internal:ポタの大樹}}的{{term:internal:復活の儀}}波。",
+      "after": "　　开始{{term:internal:ポタの大樹}}的{{term:internal:復活の儀|0}}波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2415,
+      "id": "83:0190",
+      "before": "「大树{{term:internal:復活の儀}}」",
+      "after": "「大树{{term:internal:復活の儀|0}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2514,
+      "id": "83:0223",
+      "before": "「大树{{term:internal:復活の儀}}」",
+      "after": "「大树{{term:internal:復活の儀|0}}」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_08.json",
+      "entry": 1,
+      "id": "",
+      "before": "「{{term:internal:ポタの大樹}}　{{term:internal:復活の儀}}\t正式开始波！！」",
+      "after": "「{{term:internal:ポタの大樹}}　{{term:internal:復活の儀|0}}\t正式开始波！！」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_12.json",
+      "entry": 1,
+      "id": "",
+      "before": "「{{term:internal:ポタの大樹}}　{{term:internal:復活の儀}}\t正式开始波！！」",
+      "after": "「{{term:internal:ポタの大樹}}　{{term:internal:復活の儀|0}}\t正式开始波！！」"
+    }
+  ]
+}

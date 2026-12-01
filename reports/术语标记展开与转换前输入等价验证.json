@@ -1,7 +1,7 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-  "internal_sha256": "bf0355144c1ff20ed209f2305ab2badb147556d4a4fa595de49f043f7a6d41dd",
+  "internal_sha256": "1c731bf47b3be33b0c3debeae5d3dbadca4192ff3ff5947e31ea535c1ff32e41",
   "method": "从Git读取转换前结构化消息及登记字幕，展开术语后比较完整JSON；仅对明确列出的原始字节恒等编辑进行归一化，构建时核对源字节。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
@@ -69,7 +69,7 @@
     {
       "path": "translation/shared_scenes/slot-4742.json",
       "baseline_sha256": "5e3c3b1c98e57c7c5035a000064b2f2a247febc263baeafb987b29f4ddde60c0",
-      "tagged_sha256": "9bd1f5ef10b4dd2138cf1070ca429b418db65194a102294037aac0a67e986c3a",
+      "tagged_sha256": "c65a056eaa6fbbbbc4fe5cf22398cf6b7aea2f35ecc95f5ecb62997a14c08113",
       "rows": 5126,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
@@ -150,7 +150,7 @@
     {
       "path": "translation/shared_scenes/slot-4753.json",
       "baseline_sha256": "16bf0ee8f2a1681d6d70f5871dfd15d98797687f81d442766c29009d7670cd7c",
-      "tagged_sha256": "c1005508c181ec660cc6c5100e5bcc1cc2f8fc8fc1efb3ffe7e245e09fc66956",
+      "tagged_sha256": "cce65df5dac0445aa62ccb17f877d0b46e756cf9647c1a46b95de2db51c5dcbc",
       "rows": 1841,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
@@ -312,7 +312,7 @@
     {
       "path": "translation/shared_scenes/slot-4780.json",
       "baseline_sha256": "7cf6d51cb826ba03c3ce565fc4bdff2dd85c998b81ea0108382f31862b570d6b",
-      "tagged_sha256": "e9b8442d7647acf69de6ae42bdbae371bbe1c2b434dbc3feaed8100a1a281488",
+      "tagged_sha256": "a9f113a024cdb1db2521648f876eccfeda0a51afc4d4d53e3e37126f654dacc4",
       "rows": 2759,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
@@ -573,7 +573,7 @@
     {
       "path": "translation/mov_scripts/mov01_08.json",
       "baseline_sha256": "de6a3535c5f53c7ee28cef9ed93a3656679ca4f30d4e506714d471fb47111622",
-      "tagged_sha256": "da01bae60f9b556489670fc1eb99e3291f0f8ea0cc0ccc6843ce78b845759040",
+      "tagged_sha256": "dca2db72bddb5f1b739733bb90e198a2f3d99a8dfecbc36264626e316ca09dd1",
       "rows": 28,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
@@ -609,7 +609,7 @@
     {
       "path": "translation/mov_scripts/mov01_12.json",
       "baseline_sha256": "badf00af325960f223faf087083dc961a6fedcb1b842adc3a026d2dc9e3afc02",
-      "tagged_sha256": "21787992eb5a48dd8566ef913d3b526a5f7ab434919f1e2abca771a87efa881f",
+      "tagged_sha256": "daf31f702b2ad2ba17f0c5feaa2c6b79171440804b567d547cadb332e91537cd",
       "rows": 26,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
