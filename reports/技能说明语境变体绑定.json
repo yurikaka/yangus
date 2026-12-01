@@ -1,0 +1,151 @@
+{
+  "reason": "技能说明和对应对话明确使用相同日文技能名，中文采用叙述形式。保留原句，以同一技能词条的显式变体绑定；普通动作、其他词语子串未自动转换。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1398,
+      "id": "6f:0021",
+      "before": "能喷出{{term:internal:つめたいいき}}的杖。",
+      "after": "能喷出{{term:internal:つめたいいき|0}}的杖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1402,
+      "id": "6f:0024",
+      "before": "能喷出{{term:internal:はげしいほのお}}的杖。",
+      "after": "能喷出{{term:internal:はげしいほのお|0}}的杖。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3982,
+      "id": "ee:0032",
+      "before": "{{term:internal:はげしいほのお}}",
+      "after": "{{term:internal:はげしいほのお|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3984,
+      "id": "ee:0034",
+      "before": "{{term:internal:つめたいいき}}",
+      "after": "{{term:internal:つめたいいき|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4035,
+      "id": "ee:0085",
+      "before": "{{term:internal:あやしいおどり}}",
+      "after": "{{term:internal:あやしいおどり|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4037,
+      "id": "ee:0087",
+      "before": "{{term:internal:ふしぎなおどり}}",
+      "after": "{{term:internal:ふしぎなおどり|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4039,
+      "id": "ee:0089",
+      "before": "{{term:internal:あやしいひかり}}",
+      "after": "{{term:internal:あやしいひかり|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4040,
+      "id": "ee:0090",
+      "before": "{{term:internal:まぶしいひかり}}",
+      "after": "{{term:internal:まぶしいひかり|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4046,
+      "id": "ee:0096",
+      "before": "{{term:internal:くさったえき}}",
+      "after": "{{term:internal:くさったえき|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4201,
+      "id": "ef:0032",
+      "before": "吐出猛烈的火焰，",
+      "after": "吐出{{term:internal:はげしいほのお|1}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4207,
+      "id": "ef:0034",
+      "before": "吐出冰冷的气息，",
+      "after": "吐出{{term:internal:つめたいいき|1}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4358,
+      "id": "ef:0085",
+      "before": "用诡异的舞蹈，",
+      "after": "用{{term:internal:あやしいおどり|1}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4362,
+      "id": "ef:0087",
+      "before": "用不可思议的舞蹈，",
+      "after": "用{{term:internal:ふしぎなおどり|1}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4368,
+      "id": "ef:0089",
+      "before": "放出诡异的光，",
+      "after": "放出{{term:internal:あやしいひかり|1}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4372,
+      "id": "ef:0090",
+      "before": "放出耀眼的光，",
+      "after": "放出{{term:internal:まぶしいひかり|1}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4389,
+      "id": "ef:0096",
+      "before": "将腐液泼向对方，",
+      "after": "将{{term:internal:くさったえき|1}}泼向对方，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 659,
+      "id": "81:0331",
+      "before": "喷出了腐臭的液体。",
+      "after": "喷出了{{term:internal:くさったえき|2}}。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6246,
+      "id": "8c:0816",
+      "before": "　　诡异的舞蹈吗？",
+      "after": "　　{{term:internal:あやしいおどり|1}}吗？"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8897,
+      "id": "8c:1797",
+      "before": "　　跳出{{term:internal:ふしぎなおどり}}，",
+      "after": "　　跳出{{term:internal:ふしぎなおどり|0}}，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10387,
+      "id": "8c:2330",
+      "before": "　　『{{term:internal:ふしぎなおどり}}』，你喜欢吗？",
+      "after": "　　『{{term:internal:ふしぎなおどり|0}}』，你喜欢吗？"
+    }
+  ],
+  "glossary_dependency": {
+    "source": "つめたいいきの杖",
+    "before": "{{term:internal:つめたいいき}}之杖",
+    "after": "{{term:internal:つめたいいき|0}}之杖",
+    "reason": "技能词条新增变体后，明确保留杖名称所用的原有第一种译法。"
+  }
+}

@@ -8391,7 +8391,7 @@
     "id": "6f:0021",
     "span": 0,
     "source": "つめたいいきを　出す杖だぞ。",
-    "translation": "能喷出{{term:internal:つめたいいき}}的杖。"
+    "translation": "能喷出{{term:internal:つめたいいき|0}}的杖。"
   },
   {
     "id": "6f:0022",
@@ -8415,7 +8415,7 @@
     "id": "6f:0024",
     "span": 0,
     "source": "はげしいほのおを　出す杖だぞ。",
-    "translation": "能喷出{{term:internal:はげしいほのお}}的杖。"
+    "translation": "能喷出{{term:internal:はげしいほのお|0}}的杖。"
   },
   {
     "id": "6f:0025",
@@ -23895,7 +23895,7 @@
     "id": "ee:0032",
     "span": 0,
     "source": "はげしいほのお",
-    "translation": "{{term:internal:はげしいほのお}}"
+    "translation": "{{term:internal:はげしいほのお|0}}"
   },
   {
     "id": "ee:0033",
@@ -23907,7 +23907,7 @@
     "id": "ee:0034",
     "span": 0,
     "source": "つめたいいき",
-    "translation": "{{term:internal:つめたいいき}}"
+    "translation": "{{term:internal:つめたいいき|0}}"
   },
   {
     "id": "ee:0035",
@@ -24213,7 +24213,7 @@
     "id": "ee:0085",
     "span": 0,
     "source": "あやしいおどり",
-    "translation": "{{term:internal:あやしいおどり}}"
+    "translation": "{{term:internal:あやしいおどり|0}}"
   },
   {
     "id": "ee:0086",
@@ -24225,7 +24225,7 @@
     "id": "ee:0087",
     "span": 0,
     "source": "ふしぎなおどり",
-    "translation": "{{term:internal:ふしぎなおどり}}"
+    "translation": "{{term:internal:ふしぎなおどり|0}}"
   },
   {
     "id": "ee:0088",
@@ -24237,13 +24237,13 @@
     "id": "ee:0089",
     "span": 0,
     "source": "あやしいひかり",
-    "translation": "{{term:internal:あやしいひかり}}"
+    "translation": "{{term:internal:あやしいひかり|0}}"
   },
   {
     "id": "ee:0090",
     "span": 0,
     "source": "まぶしいひかり",
-    "translation": "{{term:internal:まぶしいひかり}}"
+    "translation": "{{term:internal:まぶしいひかり|0}}"
   },
   {
     "id": "ee:0091",
@@ -24279,7 +24279,7 @@
     "id": "ee:0096",
     "span": 0,
     "source": "くさったえき",
-    "translation": "{{term:internal:くさったえき}}"
+    "translation": "{{term:internal:くさったえき|0}}"
   },
   {
     "id": "ee:0097",
@@ -25209,7 +25209,7 @@
     "id": "ef:0032",
     "span": 0,
     "source": "はげしいほのおをはいて",
-    "translation": "吐出猛烈的火焰，"
+    "translation": "吐出{{term:internal:はげしいほのお|1}}，"
   },
   {
     "id": "ef:0032",
@@ -25245,7 +25245,7 @@
     "id": "ef:0034",
     "span": 0,
     "source": "つめたいいきをはいて",
-    "translation": "吐出冰冷的气息，"
+    "translation": "吐出{{term:internal:つめたいいき|1}}，"
   },
   {
     "id": "ef:0034",
@@ -26151,7 +26151,7 @@
     "id": "ef:0085",
     "span": 0,
     "source": "あやしいおどりで",
-    "translation": "用诡异的舞蹈，"
+    "translation": "用{{term:internal:あやしいおどり|1}}，"
   },
   {
     "id": "ef:0085",
@@ -26175,7 +26175,7 @@
     "id": "ef:0087",
     "span": 0,
     "source": "ふしぎなおどりで",
-    "translation": "用不可思议的舞蹈，"
+    "translation": "用{{term:internal:ふしぎなおどり|1}}，"
   },
   {
     "id": "ef:0087",
@@ -26211,7 +26211,7 @@
     "id": "ef:0089",
     "span": 0,
     "source": "あやしいひかりをはなって",
-    "translation": "放出诡异的光，"
+    "translation": "放出{{term:internal:あやしいひかり|1}}，"
   },
   {
     "id": "ef:0089",
@@ -26235,7 +26235,7 @@
     "id": "ef:0090",
     "span": 0,
     "source": "まぶしいひかりをはなって",
-    "translation": "放出耀眼的光，"
+    "translation": "放出{{term:internal:まぶしいひかり|1}}，"
   },
   {
     "id": "ef:0090",
@@ -26337,7 +26337,7 @@
     "id": "ef:0096",
     "span": 0,
     "source": "くさったえきを相手にあびせて",
-    "translation": "将腐液泼向对方，"
+    "translation": "将{{term:internal:くさったえき|1}}泼向对方，"
   },
   {
     "id": "ef:0096",

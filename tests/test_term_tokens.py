@@ -68,6 +68,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'魔法水')
   registry['internal']['魔法の水'][1]='新魔水'
   self.assertEqual(term_tokens.expand(marker,registry),'新魔水')
+ def test_ability_description_variant_follows_glossary(self):
+  registry=term_tokens.load_registry()
+  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
+  row=next(e for e in rows if e.get('id')=='ef:0085' and 'あやしいおどり' in e.get('source',''))
+  self.assertEqual(term_tokens.expand(row['translation'],registry),'用诡异的舞蹈，')
+  registry['internal']['あやしいおどり'][1]='神秘舞蹈'
+  self.assertEqual(term_tokens.expand(row['translation'],registry),'用神秘舞蹈，')
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]
