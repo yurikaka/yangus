@@ -6,8 +6,16 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_glossary_scope,audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_seals_cleanup(registry):
+def registry_before_herbs_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/名称表中普通药草及容器退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ for e in report['atlas_changes']:old['atlas'][e['source']]=[e['before']]
+ return old
+
+def registry_before_seals_cleanup(registry):
+ old=registry_before_herbs_cleanup(registry)
  report=json.loads((ROOT/'reports/名称表中普通印记描述退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -412,12 +420,9 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(text,registry),'金属王盾')
   registry['internal']['メタルキングの盾']=['王者之盾']
   self.assertEqual(term_tokens.expand(text,registry),'王者之盾')
- def test_antidote_kana_alias_tracks_canonical_name(self):
+ def test_antidote_herb_is_literal(self):
   registry=term_tokens.load_registry()
-  marker='{{term:internal:どくけしそう}}'
-  self.assertEqual(term_tokens.expand(marker,registry),'解毒草')
-  registry['internal']['毒消し草']=['解毒药草']
-  self.assertEqual(term_tokens.expand(marker,registry),'解毒药草')
+  self.assertTrue({'どくけしそう','毒消し草'}.isdisjoint(registry['internal']))
  def test_item_names_and_composites_follow_glossary_updates(self):
   registry=term_tokens.load_registry()
   item='{{term:internal:ゲルダの焼き立てパン}}'
@@ -725,6 +730,15 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['atlas']['ゲルダ']=['新歌尔达']
   self.assertEqual(term_tokens.expand('{{term:internal:ゲルダのピアス}}',registry),'新歌尔达的耳环')
+ def test_generic_herb_descriptions_removed_and_location_kept(self):
+  registry=term_tokens.load_registry();old=registry_before_herbs_cleanup(registry)
+  report=json.loads((ROOT/'reports/名称表中普通药草及容器退出术语管理.json').read_text(encoding='utf-8'))
+  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']+report['atlas_changes']+report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  rows=[e['after'] for e in report['changes'] if '{{term:internal:倉庫}}' in e['after']]
+  self.assertTrue(rows);registry['internal']['倉庫']=['新仓库']
+  self.assertTrue(all('新仓库' in term_tokens.expand(t,registry) for t in rows))
  def test_generic_seal_descriptions_removed_and_monster_name_kept(self):
   registry=term_tokens.load_registry();old=registry_before_seals_cleanup(registry)
   report=json.loads((ROOT/'reports/名称表中普通印记描述退出术语管理.json').read_text(encoding='utf-8'))
@@ -914,7 +928,6 @@ class TermTokenTests(unittest.TestCase):
  def test_facility_names_and_compounds_follow_glossary(self):
   registry=term_tokens.load_registry();registry['internal']['倉庫']=['新仓库']
   self.assertEqual(term_tokens.expand('{{term:internal:倉庫のカギ}}',registry),'新仓库钥匙')
-  self.assertEqual(term_tokens.expand('{{term:internal:倉庫の壷}}',registry),'新仓库之壶')
   registry['internal']['トルネコ']=['新店主']
   self.assertEqual(term_tokens.expand('{{term:internal:トルネコの店|0}}',registry),'新店主的店')
   self.assertEqual(term_tokens.expand('{{term:internal:トルネコの店|1}}',registry),'新店主店')

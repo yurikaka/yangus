@@ -882,16 +882,6 @@
       "notes": "旧表日文有条目但无中文、来源状态 not-found；为本项目当前译法，不代表官方。"
     },
     {
-      "source": "やくそう",
-      "translations": [
-        "药草"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "共享文本 83:0327；全部术语及来源状态.tsv",
-      "notes": "旧表给出“药草”，来源为 Dragon Quest Wiki 社区条目；不据此宣称官方简体译名。"
-    },
-    {
       "source": "ポッタル",
       "translations": [
         "波塔鲁"
@@ -1217,19 +1207,6 @@
       "basis": "道具栏、剧情和战斗提示对照",
       "disallowed_variants": [
         "大宫殿的钥匙"
-      ]
-    },
-    {
-      "source": "黄金のつるはし",
-      "category": "道具",
-      "translations": [
-        "黄金镐"
-      ],
-      "status": "项目统一",
-      "basis": "道具栏、剧情和战斗提示对照",
-      "disallowed_variants": [
-        "黄金铁镐",
-        "黄金锄头"
       ]
     },
     {
@@ -1895,26 +1872,6 @@
       "notes": "当前道具表与4750对白一致；现有外部术语表对ホイミ列为霍伊米，但整件道具名未独立核实。 非官方名称确认；后续按已约定来源优先级核对。"
     },
     {
-      "source": "上やくそう",
-      "translations": [
-        "上等{{term:internal:やくそう}}"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "当前结构化道具名册及歌尔达奖励对白；详见本批复核。",
-      "notes": "外部既有术语表 glossary_official.tsv 记录 verified 及 Dragon Quest Wiki 来源；此标记不单独证明官方简中。 未声称官方译名，按既定来源优先级后续核对。"
-    },
-    {
-      "source": "特やくそう",
-      "translations": [
-        "特级{{term:internal:やくそう}}"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "当前结构化道具名册及歌尔达奖励对白；详见本批复核。",
-      "notes": "外部既有术语表 glossary_official.tsv 记录 verified 及 Dragon Quest Wiki 来源；此标记不单独证明官方简中。 未声称官方译名，按既定来源优先级后续核对。"
-    },
-    {
       "source": "イオの巻物",
       "translations": [
         "{{term:internal:イオ}}卷轴"
@@ -2003,26 +1960,6 @@
       "status": "项目暂定",
       "basis": "4787:0b:0000 名称表及 4767 配合提示，见 reports/烈火蛙等离子鼠配方图标与术语复核.json。",
       "notes": "当前项目用名；旧外部词表该日文未提供中文。未宣称官方；后续以已约定优先级和日文对应核对。"
-    },
-    {
-      "source": "踊り草",
-      "translations": [
-        "舞蹈草"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "4787:09:0004 名称表及 4767 对应配合提示，见 reports/舞蹈草与黄金草配合条件复核.json。",
-      "notes": "当前项目用名；现有外部词表未给出此日文的中文。未宣称官方，后续按来源优先级及日文对应核对。"
-    },
-    {
-      "source": "黄金の草",
-      "translations": [
-        "黄金草"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "4787:09:0003 名称表及 4767 对应配合提示，见 reports/舞蹈草与黄金草配合条件复核.json。",
-      "notes": "当前项目用名；现有外部词表未给出此日文的中文。未宣称官方，后续按来源优先级及日文对应核对。"
     },
     {
       "source": "ブラックルーン",
@@ -2323,26 +2260,6 @@
       "status": "既有外部来源，待语境核查",
       "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Seed_of_agility",
       "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
-    },
-    {
-      "source": "毒消し草",
-      "translations": [
-        "解毒草"
-      ],
-      "category": "道具",
-      "status": "既有外部来源，待语境核查",
-      "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Antidotal_herb",
-      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
-    },
-    {
-      "source": "どくけしそう",
-      "translations": [
-        "{{term:internal:毒消し草}}"
-      ],
-      "category": "道具",
-      "status": "原文异体，引用既有术语",
-      "basis": "游戏结构化日文中与毒消し草同指解毒草的假名写法",
-      "notes": "译名引用毒消し草，更新该词条可同步此异体。"
     },
     {
       "source": "賢者の杖",
@@ -2705,59 +2622,9 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "いやし草",
-      "translations": [
-        "治愈草"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "上いやし草",
-      "translations": [
-        "高级{{term:internal:いやし草}}"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "ラックのたね",
       "translations": [
         "幸运种子"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "火炎草",
-      "translations": [
-        "火焰草"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "しびれな草",
-      "translations": [
-        "抗麻草"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "ちんもく草",
-      "translations": [
-        "沉默草"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -2788,36 +2655,6 @@
       "source": "まいごのたね",
       "translations": [
         "迷路种子"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "まんぷく草",
-      "translations": [
-        "饱腹草"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "めぐすり草",
-      "translations": [
-        "明目草"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "めつぶし草",
-      "translations": [
-        "目盲草"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -2858,16 +2695,6 @@
       "source": "まじんの矢",
       "translations": [
         "魔神箭"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "黄金のパン",
-      "translations": [
-        "黄金面包"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -2945,36 +2772,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "回復の壷",
-      "translations": [
-        "恢复之壶"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "強化の壷",
-      "translations": [
-        "强化之壶"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "合成の壷",
-      "translations": [
-        "合成之壶"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "祝福の壷",
       "translations": [
         "祝福之壶"
@@ -2995,26 +2792,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "倉庫の壷",
-      "translations": [
-        "{{term:internal:倉庫}}之壶"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "呪いの壷",
-      "translations": [
-        "诅咒之壶"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "へんげの壷",
       "translations": [
         "变化之壶"
@@ -3028,16 +2805,6 @@
       "source": "まものの壷",
       "translations": [
         "魔物之壶"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "メッキの壷",
-      "translations": [
-        "镀层之壶"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",

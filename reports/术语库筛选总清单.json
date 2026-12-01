@@ -2,30 +2,30 @@
   "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
-    "translation/part21_full_draft.json": "1df9b369c10eaa1b319552826f07fc770064bf62dcf51fd90bc629b72acb2902",
-    "reports/术语库范围人工逐项判断.json": "7d9ddb819cd972191bb8f54efe59a75666b3b9c450c3f4b7c79978069ee0009b",
-    "translation/battle_messages_draft.json": "43965570097ed0cd37e68d8bf69113fe62800fad163bd38405843a1dd93e7feb",
-    "translation/opening_events_draft.json": "d067a059d98d9e495afd46a73b3b63149641f2f3aa93c18f8851ae8ff9705d6a",
-    "translation/shared_scenes/slot-4742.json": "aeacc165ef1f2ba167412c95602ca2c496091b64251b47e0d5273dc9022e876b",
+    "translation/part21_full_draft.json": "a0f99ffa1b058a79fc72ef467060eacee0da54280fc3e97b3fb7de2de1376604",
+    "reports/术语库范围人工逐项判断.json": "56884eba75a8e6b49cc4e09b0c7f7512bc2b683b398e161bbbfa7de23f214d3e",
+    "translation/battle_messages_draft.json": "aa35088f855167138f66d490c7f3af3d37e7dd867ed0a8673d8e24fdf02f5122",
+    "translation/opening_events_draft.json": "f1e0b3eab851e47ef8aab141c95bc5bb8f5cb18c83b0c398172cb1051aa7d27d",
+    "translation/shared_scenes/slot-4742.json": "55dcf5acc3b0cd3b9b61025f5e6deaec26634d63d979bbef7da47e935413abd0",
     "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
     "translation/menu_settings_draft.json": "94564a6880b4c45ef9cbfd08a9193eb5bbbfe316fa630b72621a7597e25113e2",
-    "translation/shared_scenes/slot-4744.json": "eb5fd5436e114e001e18e27628df0c787d8eca45268132d1147734f0a3f0d648",
-    "translation/shared_scenes/slot-4758.json": "5eae259aa9451d49dce84adc7ac40f2e6951a4250a7e9ceec6647a588122bf67",
-    "translation/shared_scenes/slot-4768.json": "e1ce85da16d8a06b809a1eef55ba573f2b0849219114a74f6d3f8fe424cdddf6",
+    "translation/shared_scenes/slot-4744.json": "d3f052393484666b13e99485628e1c9e5c69c253051fc3928bfa0bab816f1731",
+    "translation/shared_scenes/slot-4758.json": "48e2ed299da5e870ec75e4be17fea6bfadf9764898d9c7e2d924b2ec01689fe1",
+    "translation/shared_scenes/slot-4768.json": "3ebb1fc5f19b142feeca9fc910d4f2b8fab066f535776e65e0ac013e9b5727f7",
     "translation/mov00_prologue_draft.json": "0cfdf78f33e34ffbd3f724531abc61eeb2ece8544269d7a32303226c4d4e6d5b",
-    "translation/shared_scenes/slot-4745.json": "489753b9b7142a8abd8528064e85c667ec9cf0e5ebbb3dc891fa077eb7a290f9",
-    "translation/shared_scenes/slot-4752.json": "f5f9619f4dc8acf7cf7b9dee3bcd16cbac6afc9e6bd451f6f18f6132a295901d",
-    "translation/shared_scenes/slot-4753.json": "95c45183dedfb0ee4d81d39d99f7a43d85f24cd7d3da095758f8e3e101b70560",
-    "translation/shared_scenes/slot-4780.json": "e9cbe827ed03c18601cb06bfffbf4cbf084aa7d1c5da04411504d45857b49fa2",
-    "translation/shared_scenes/slot-4746.json": "2f2a9fbe63db9a8d565e3eaea585e418faef065fbf500bb607264f01f2553b42",
+    "translation/shared_scenes/slot-4745.json": "488f5eb14c10c37b418dd79d67d8715da5db1d6fba005aedc5a971ccf0c9e8e6",
+    "translation/shared_scenes/slot-4752.json": "a9ea500278ca6ee814d096db1475440b331ca005b066d219cbed54f3640dc283",
+    "translation/shared_scenes/slot-4753.json": "1268da4b9be11908235c17a8db520ff082eca72beec5d617e6d8a2123ae7cd79",
+    "translation/shared_scenes/slot-4780.json": "4220b2c79f51caf9412599808e43c67723518706bf629de84894a5c50b47bd73",
+    "translation/shared_scenes/slot-4746.json": "8ae7f2636ea80b4f03f0cf94d3f3a999ae864ca3e93259244d07fd675c5c08e4",
     "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
-    "translation/glossary_internal.json": "d81e2438ce47077d8f7da3e21354ca449819c7842d63d542794828fe578ab0ec"
+    "translation/glossary_internal.json": "7b8111fc1510bf269bbcbea5585a564a6163d7f9c484044d4d68915b5d3e0ef8"
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 136,
-    "名册依据": 999
+    "人工核对保留": 135,
+    "名册依据": 977
   },
   "entries": [
     {
@@ -13567,19 +13567,6 @@
     },
     {
       "domain": "internal",
-      "source": "やくそう",
-      "category": "道具",
-      "translations": [
-        "药草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0029"
-      ],
-      "documented_basis": "共享文本 83:0327；全部术语及来源状态.tsv"
-    },
-    {
-      "domain": "internal",
       "source": "ポッタル",
       "category": "族名和地名词根",
       "translations": [
@@ -14055,19 +14042,6 @@
       "status": "名册依据",
       "evidence": [
         "15:0018"
-      ],
-      "documented_basis": "道具栏、剧情和战斗提示对照"
-    },
-    {
-      "domain": "internal",
-      "source": "黄金のつるはし",
-      "category": "道具",
-      "translations": [
-        "黄金镐"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "00:0005"
       ],
       "documented_basis": "道具栏、剧情和战斗提示对照"
     },
@@ -14945,32 +14919,6 @@
     },
     {
       "domain": "internal",
-      "source": "上やくそう",
-      "category": "道具",
-      "translations": [
-        "上等{{term:internal:やくそう}}"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0012"
-      ],
-      "documented_basis": "当前结构化道具名册及歌尔达奖励对白；详见本批复核。"
-    },
-    {
-      "domain": "internal",
-      "source": "特やくそう",
-      "category": "道具",
-      "translations": [
-        "特级{{term:internal:やくそう}}"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0017"
-      ],
-      "documented_basis": "当前结构化道具名册及歌尔达奖励对白；详见本批复核。"
-    },
-    {
-      "domain": "internal",
       "source": "イオの巻物",
       "category": "道具",
       "translations": [
@@ -15085,32 +15033,6 @@
         "0b:0000"
       ],
       "documented_basis": "4787:0b:0000 名称表及 4767 配合提示，见 reports/烈火蛙等离子鼠配方图标与术语复核.json。"
-    },
-    {
-      "domain": "internal",
-      "source": "踊り草",
-      "category": "道具",
-      "translations": [
-        "舞蹈草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0004"
-      ],
-      "documented_basis": "4787:09:0004 名称表及 4767 对应配合提示，见 reports/舞蹈草与黄金草配合条件复核.json。"
-    },
-    {
-      "domain": "internal",
-      "source": "黄金の草",
-      "category": "道具",
-      "translations": [
-        "黄金草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0003"
-      ],
-      "documented_basis": "4787:09:0003 名称表及 4767 对应配合提示，见 reports/舞蹈草与黄金草配合条件复核.json。"
     },
     {
       "domain": "internal",
@@ -15616,39 +15538,6 @@
     },
     {
       "domain": "internal",
-      "source": "毒消し草",
-      "category": "道具",
-      "translations": [
-        "解毒草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0018"
-      ],
-      "documented_basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Antidotal_herb"
-    },
-    {
-      "domain": "internal",
-      "source": "どくけしそう",
-      "category": "道具",
-      "translations": [
-        "{{term:internal:毒消し草}}"
-      ],
-      "status": "人工核对保留",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4768.json",
-        "id": "83:0811",
-        "entries": [
-          2083,
-          2084
-        ],
-        "source": "やくそうどくけしそう",
-        "tagged": "{{term:internal:やくそう}}{{term:internal:どくけしそう}}"
-      },
-      "documented_basis": "游戏结构化日文中与毒消し草同指解毒草的假名写法"
-    },
-    {
-      "domain": "internal",
       "source": "賢者の杖",
       "category": "道具",
       "translations": [
@@ -16123,32 +16012,6 @@
     },
     {
       "domain": "internal",
-      "source": "いやし草",
-      "category": "道具",
-      "translations": [
-        "治愈草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0002"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "上いやし草",
-      "category": "道具",
-      "translations": [
-        "高级{{term:internal:いやし草}}"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0011"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "ラックのたね",
       "category": "道具",
       "translations": [
@@ -16157,45 +16020,6 @@
       "status": "名册依据",
       "evidence": [
         "09:0030"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "火炎草",
-      "category": "道具",
-      "translations": [
-        "火焰草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0005"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "しびれな草",
-      "category": "道具",
-      "translations": [
-        "抗麻草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0010"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "ちんもく草",
-      "category": "道具",
-      "translations": [
-        "沉默草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0016"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -16235,45 +16059,6 @@
       "status": "名册依据",
       "evidence": [
         "09:0022"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "まんぷく草",
-      "category": "道具",
-      "translations": [
-        "饱腹草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0025"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "めぐすり草",
-      "category": "道具",
-      "translations": [
-        "明目草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0026"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "めつぶし草",
-      "category": "道具",
-      "translations": [
-        "目盲草"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "09:0028"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -16326,19 +16111,6 @@
       "status": "名册依据",
       "evidence": [
         "04:0009"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "黄金のパン",
-      "category": "道具",
-      "translations": [
-        "黄金面包"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "08:0000"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },
@@ -16435,45 +16207,6 @@
     },
     {
       "domain": "internal",
-      "source": "回復の壷",
-      "category": "道具",
-      "translations": [
-        "恢复之壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0c:0002"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "強化の壷",
-      "category": "道具",
-      "translations": [
-        "强化之壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0c:0003"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "合成の壷",
-      "category": "道具",
-      "translations": [
-        "合成之壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0c:0004"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "祝福の壷",
       "category": "道具",
       "translations": [
@@ -16500,32 +16233,6 @@
     },
     {
       "domain": "internal",
-      "source": "倉庫の壷",
-      "category": "道具",
-      "translations": [
-        "{{term:internal:倉庫}}之壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0c:0008"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "呪いの壷",
-      "category": "道具",
-      "translations": [
-        "诅咒之壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0c:0010"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
       "source": "へんげの壷",
       "category": "道具",
       "translations": [
@@ -16547,19 +16254,6 @@
       "status": "名册依据",
       "evidence": [
         "0c:0013"
-      ],
-      "documented_basis": "translation/part21_full_draft.json 道具名称表"
-    },
-    {
-      "domain": "internal",
-      "source": "メッキの壷",
-      "category": "道具",
-      "translations": [
-        "镀层之壶"
-      ],
-      "status": "名册依据",
-      "evidence": [
-        "0c:0014"
       ],
       "documented_basis": "translation/part21_full_draft.json 道具名称表"
     },

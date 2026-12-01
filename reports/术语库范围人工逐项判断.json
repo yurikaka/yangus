@@ -2116,26 +2116,6 @@
     },
     {
       "domain": "internal",
-      "source": "どくけしそう",
-      "category": "道具",
-      "translations": [
-        "{{term:internal:毒消し草}}"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/shared_scenes/slot-4768.json",
-        "id": "83:0811",
-        "entries": [
-          2083,
-          2084
-        ],
-        "source": "やくそうどくけしそう",
-        "tagged": "{{term:internal:やくそう}}{{term:internal:どくけしそう}}"
-      }
-    },
-    {
-      "domain": "internal",
       "source": "不思議の水差し",
       "category": "道具",
       "translations": [

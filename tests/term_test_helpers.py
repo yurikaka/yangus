@@ -227,9 +227,14 @@ PLAIN_TRAPS=json.loads((ROOT/'reports/名称表中普通材料及陷阱退出术
 PLAIN_TRAPS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_TRAPS}
 PLAIN_SEALS=json.loads((ROOT/'reports/名称表中普通印记描述退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_SEALS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_SEALS}
+PLAIN_HERBS=json.loads((ROOT/'reports/名称表中普通药草及容器退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_HERBS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_HERBS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_HERBS_BEFORE:
+  before,after=PLAIN_HERBS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_SEALS_BEFORE:
   before,after=PLAIN_SEALS_BEFORE[key]
   if value==after:value=before
