@@ -1,0 +1,205 @@
+{
+  "scope": "人工核对范围判定；证据或词条发生变化时自动失效，不证明翻译正确。",
+  "entries": [
+    {
+      "domain": "internal",
+      "source": "アムズ",
+      "category": "人名",
+      "translations": [
+        "阿姆斯"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "80:0019",
+        "entries": [
+          1727
+        ],
+        "source": "武器屋アムズ",
+        "tagged": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "インへーラー",
+      "category": "人名",
+      "translations": [
+        "因海勒"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/battle_messages_draft.json",
+        "id": "82:0211",
+        "entries": [
+          2076,
+          2077,
+          2078
+        ],
+        "source": "＊「ほほほ……来おった　来おった。　　おぬしじゃな　我が　いだいなる　　インへーラー様に　さからう者は。",
+        "tagged": "＊「呵呵呵……来了，来了。就是你胆敢反抗伟大的{{term:internal:インへーラー}}大人吧？"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "カーペー",
+      "category": "人名",
+      "translations": [
+        "卡培"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "80:0017",
+        "entries": [
+          1725
+        ],
+        "source": "大工のカーペー",
+        "tagged": "木匠{{term:internal:カーペー}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "キュリオ",
+      "category": "人名",
+      "translations": [
+        "库里奥"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/opening_events_draft.json",
+        "id": "83:0138",
+        "entries": [
+          268,
+          269,
+          270
+        ],
+        "source": "箱がある。中には　キュリオの　ぼうしがたくさん入っていた。",
+        "tagged": "这里有个箱子。里面装着许多{{term:internal:キュリオ}}的帽子。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "シュロ",
+      "category": "人名",
+      "translations": [
+        "修罗"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/opening_events_draft.json",
+        "id": "83:0126",
+        "entries": [
+          244,
+          245
+        ],
+        "source": "チェストが　おいてある。中に　古びたシュロの似顔絵が　入っていた！",
+        "tagged": "这里放着一个柜子。里面有一幅陈旧的{{term:internal:シュロ}}肖像画！"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ブラミ",
+      "category": "人名",
+      "translations": [
+        "布拉米"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "80:0020",
+        "entries": [
+          1728
+        ],
+        "source": "鍛冶屋ブラミ",
+        "tagged": "铁匠{{term:internal:ブラミ}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "マギー",
+      "category": "人名",
+      "translations": [
+        "麦基"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/opening_events_draft.json",
+        "id": "83:0139",
+        "entries": [
+          271,
+          272
+        ],
+        "source": "箱が　おいてある。中に　マギーの若いころの　似顔絵が入っていた！",
+        "tagged": "这里放着一个箱子。里面有一幅{{term:internal:マギー}}年轻时的肖像画！"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ランス",
+      "category": "人名",
+      "translations": [
+        "兰斯"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "80:0024",
+        "entries": [
+          1732
+        ],
+        "source": "保険屋ランス",
+        "tagged": "保险店{{term:internal:ランス}}"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ネネ",
+      "category": "人名",
+      "translations": [
+        "妮妮"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4742.json",
+        "id": "83:1386",
+        "entries": [
+          4186,
+          4187,
+          4188
+        ],
+        "source": "トルネコ「そうだな。ポポロ　ネネ……。　　みんな　元気だろうか。　　私も家に　帰りたくなったよ。",
+        "tagged": "{{term:internal:トルネコ}}「是啊。{{term:internal:ポポロ}}、{{term:internal:ネネ}}……。　　大家都还好吗。　　我也想回家了。"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ポポロ",
+      "category": "人名",
+      "translations": [
+        "波波洛"
+      ],
+      "decision": "保留",
+      "reason": "日文原文中是具名人物，结构化译文对应同一人物名称；属于本作或DQ系列人名。",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4742.json",
+        "id": "83:0808",
+        "entries": [
+          2520,
+          2521,
+          2522
+        ],
+        "source": "トルネコ「君には　私の息子のポポロと　　同じチカラを　感じるんだ。　　そう　魔物と心を通わせるチカラだ。",
+        "tagged": "{{term:internal:トルネコ}}「我在你身上感觉到了　　和我儿子{{term:internal:ポポロ}}一样的力量。　　对，就是与魔物心灵相通的力量。"
+      }
+    }
+  ]
+}

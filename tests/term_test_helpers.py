@@ -209,9 +209,14 @@ PLAIN_FAMILY_ROOTS=json.loads((ROOT/'reports/怪物系别普通词根退出术�
 PLAIN_FAMILY_ROOTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_FAMILY_ROOTS}
 PLAIN_MATERIALS=json.loads((ROOT/'reports/普通材料与部件名称退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_MATERIALS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_MATERIALS}
+PLAIN_HONORIFICS=json.loads((ROOT/'reports/普通敬称群体称呼与复活描述退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_HONORIFICS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_HONORIFICS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_HONORIFICS_BEFORE:
+  before,after=PLAIN_HONORIFICS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_MATERIALS_BEFORE:
   before,after=PLAIN_MATERIALS_BEFORE[key]
   if value==after:value=before

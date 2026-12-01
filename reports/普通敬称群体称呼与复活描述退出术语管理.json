@@ -1,0 +1,887 @@
+{
+  "reason": "一行人与大人是普通群体称呼及敬称；复活魔法是描述性短语而非正式咒文名。展开普通表达，并保留杨格斯、犍陀多以及完整地名和正式咒文词条。",
+  "removed_entries": [
+    {
+      "source": "ヤンガスたち",
+      "translations": [
+        "{{term:atlas:ヤンガス}}一行人",
+        "{{term:atlas:ヤンガス}}一行"
+      ],
+      "category": "人名",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "两种译法“杨格斯一行人”“杨格斯一行”可依句子使用。地名ヤンガスたちのいえ单独登记为“杨格斯一行人的家”；与字幕中视语境使用“他们”不构成冲突。项目译法不宣称官方。"
+    },
+    {
+      "source": "復活の魔法",
+      "translations": [
+        "复活魔法"
+      ],
+      "category": "咒文",
+      "status": "项目暂定",
+      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
+      "notes": "4 份术语文件均无此日文。mov01_00:19 写作“復活魔法”（省 の），与“復活の魔法”同译。描述性短语，非ホイミ类正式咒文名，需裁定是否登记为术语。中文为项目内部现用译法，不宣称官方。"
+    },
+    {
+      "source": "カンダタ様",
+      "translations": [
+        "{{term:atlas:カンダタ}}大人"
+      ],
+      "category": "人物敬称",
+      "status": "项目审查定稿",
+      "basis": "slot-4744.json 83:0230／0269／0280；基础名沿用カンダタ既定译法",
+      "notes": "用于村民、波比等人物称呼犍陀多时的敬称，完整称号按各自原文处理。沿用本项目「勇者大人」等敬称形式。",
+      "disallowed_variants": [
+        "犍陀多大王"
+      ]
+    }
+  ],
+  "glossary_changes": [
+    {
+      "source": "ヤンガスたちのいえ",
+      "variant": 0,
+      "before": "{{term:internal:ヤンガスたち|0}}的家",
+      "after": "{{term:atlas:ヤンガス}}一行人的家"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 69,
+      "id": "83:0032",
+      "before": "{{term:internal:ヤンパー}}「我不知道{{term:internal:カンダタ様}}",
+      "after": "{{term:internal:ヤンパー}}「我不知道{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1963,
+      "id": "82:0163",
+      "before": "＊「可恶……{{term:internal:復活の魔法}}",
+      "after": "＊「可恶……复活魔法"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1986,
+      "id": "82:0172",
+      "before": "{{term:internal:ヤンガスたち|0}}救出了雕刻家{{term:internal:ランス}}！！",
+      "after": "{{term:atlas:ヤンガス}}一行人救出了雕刻家{{term:internal:ランス}}！！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2222,
+      "id": "82:0272",
+      "before": "{{term:internal:カンダタ様}}那大度的样子。",
+      "after": "{{term:atlas:カンダタ}}大人那大度的样子。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2244,
+      "id": "82:0283",
+      "before": "只要让我打个痛快，{{term:internal:カンダタ様}}的宝物",
+      "after": "只要让我打个痛快，{{term:atlas:カンダタ}}大人的宝物"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2256,
+      "id": "82:0289",
+      "before": "＊「如影子一般守护着{{term:internal:カンダタ様}}的宝物，",
+      "after": "＊「如影子一般守护着{{term:atlas:カンダタ}}大人的宝物，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2272,
+      "id": "82:0296",
+      "before": "我守，{{term:internal:カンダタ様}}的宝。",
+      "after": "我守，{{term:atlas:カンダタ}}大人的宝。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2276,
+      "id": "82:0298",
+      "before": "我守，{{term:internal:カンダタ様}}的宝。",
+      "after": "我守，{{term:atlas:カンダタ}}大人的宝。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2287,
+      "id": "82:0304",
+      "before": "＊「{{term:internal:カンダタ様}}赐给本喵的宝物，",
+      "after": "＊「{{term:atlas:カンダタ}}大人赐给本喵的宝物，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2300,
+      "id": "82:0310",
+      "before": "＊「桀桀桀桀桀。我奉{{term:internal:カンダタ様}}之命，",
+      "after": "＊「桀桀桀桀桀。我奉{{term:atlas:カンダタ}}大人之命，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2321,
+      "id": "82:0319",
+      "before": "＊「咕噜噜噜……{{term:internal:カンダタ様}}",
+      "after": "＊「咕噜噜噜……{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2325,
+      "id": "82:0321",
+      "before": "＊「咕噜噜噜……{{term:internal:カンダタ様}}",
+      "after": "＊「咕噜噜噜……{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2331,
+      "id": "82:0324",
+      "before": "没能守住{{term:internal:カンダタ様}}的宝物……",
+      "after": "没能守住{{term:atlas:カンダタ}}大人的宝物……"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2339,
+      "id": "82:0328",
+      "before": "＊「我乃受{{term:internal:カンダタ様}}之托，",
+      "after": "＊「我乃受{{term:atlas:カンダタ}}大人之托，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2341,
+      "id": "82:0329",
+      "before": "＊「此乃{{term:internal:カンダタ様}}钟爱之宝。",
+      "after": "＊「此乃{{term:atlas:カンダタ}}大人钟爱之宝。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2343,
+      "id": "82:0330",
+      "before": "＊「我乃受{{term:internal:カンダタ様}}之托，",
+      "after": "＊「我乃受{{term:atlas:カンダタ}}大人之托，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2350,
+      "id": "82:0333",
+      "before": "啊啊，{{term:internal:カンダタ様}}，请饶恕我！",
+      "after": "啊啊，{{term:atlas:カンダタ}}大人，请饶恕我！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2352,
+      "id": "82:0335",
+      "before": "＊「{{term:internal:カンダタ様}}将三件{{term:internal:聖なる宝}}中的一件托付给我，",
+      "after": "＊「{{term:atlas:カンダタ}}大人将三件{{term:internal:聖なる宝}}中的一件托付给我，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2356,
+      "id": "82:0337",
+      "before": "＊「{{term:internal:カンダタ様}}将三件{{term:internal:聖なる宝}}中的一件托付给我，",
+      "after": "＊「{{term:atlas:カンダタ}}大人将三件{{term:internal:聖なる宝}}中的一件托付给我，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8140,
+      "id": "8c:1536",
+      "before": "「我是{{term:internal:カンダタ様}}的",
+      "after": "「我是{{term:atlas:カンダタ}}大人的"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8145,
+      "id": "8c:1537",
+      "before": "　　跟{{term:internal:カンダタ様}}一样的感觉……。",
+      "after": "　　跟{{term:atlas:カンダタ}}大人一样的感觉……。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8147,
+      "id": "8c:1538",
+      "before": "　　你就是继承{{term:internal:カンダタ様}}",
+      "after": "　　你就是继承{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8167,
+      "id": "8c:1545",
+      "before": "　　{{term:internal:カンダタ様}}以外的人的小弟，",
+      "after": "　　{{term:atlas:カンダタ}}大人以外的人的小弟，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8175,
+      "id": "8c:1548",
+      "before": "「呐呐，{{term:internal:カンダタ様}}",
+      "after": "「呐呐，{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8179,
+      "id": "8c:1549",
+      "before": "　　像{{term:internal:カンダタ様}}呢。",
+      "after": "　　像{{term:atlas:カンダタ}}大人呢。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 8182,
+      "id": "8c:1550",
+      "before": "　　这可是{{term:internal:カンダタ様}}告诉我的哦！",
+      "after": "　　这可是{{term:atlas:カンダタ}}大人告诉我的哦！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4324,
+      "id": "83:1437",
+      "before": "＊「居然能被{{term:internal:カンダタ様}}看中",
+      "after": "＊「居然能被{{term:atlas:カンダタ}}大人看中"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4333,
+      "id": "83:1441",
+      "before": "＊「可不能让{{term:internal:カンダタ様}}久等。",
+      "after": "＊「可不能让{{term:atlas:カンダタ}}大人久等。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4336,
+      "id": "83:1442",
+      "before": "＊「{{term:internal:カンダタ様}}好像说，要勇者大人",
+      "after": "＊「{{term:atlas:カンダタ}}大人好像说，要勇者大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4340,
+      "id": "83:1444",
+      "before": "＊「{{term:internal:カンダタ様}}好像说，要勇者大人",
+      "after": "＊「{{term:atlas:カンダタ}}大人好像说，要勇者大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4346,
+      "id": "83:1446",
+      "before": "＊「{{term:internal:カンダタ様}}好像说，要勇者大人",
+      "after": "＊「{{term:atlas:カンダタ}}大人好像说，要勇者大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4437,
+      "id": "83:1483",
+      "before": "　　{{term:internal:カンダタ様}}的挑战……。",
+      "after": "　　{{term:atlas:カンダタ}}大人的挑战……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4438,
+      "id": "83:1484",
+      "before": "＊「看来{{term:internal:カンダタ様}}很看重",
+      "after": "＊「看来{{term:atlas:カンダタ}}大人很看重"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4443,
+      "id": "83:1487",
+      "before": "　　勇者大人接受了{{term:internal:カンダタ様}}的挑战波！",
+      "after": "　　勇者大人接受了{{term:atlas:カンダタ}}大人的挑战波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4445,
+      "id": "83:1488",
+      "before": "　　要接受{{term:internal:カンダタ様}}的挑战",
+      "after": "　　要接受{{term:atlas:カンダタ}}大人的挑战"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4447,
+      "id": "83:1489",
+      "before": "＊「居然能被{{term:internal:カンダタ様}}看中",
+      "after": "＊「居然能被{{term:atlas:カンダタ}}大人看中"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4457,
+      "id": "83:1492",
+      "before": "　　找到那里，超越{{term:internal:カンダタ様}}",
+      "after": "　　找到那里，超越{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4487,
+      "id": "83:1504",
+      "before": "　　是与{{term:internal:カンダタ様}}有关的３件{{term:internal:聖なる宝}}波！",
+      "after": "　　是与{{term:atlas:カンダタ}}大人有关的３件{{term:internal:聖なる宝}}波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4501,
+      "id": "83:1508",
+      "before": "＊「{{term:internal:カンダタ様}}所在的地方",
+      "after": "＊「{{term:atlas:カンダタ}}大人所在的地方"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4514,
+      "id": "83:1513",
+      "before": "　　{{term:internal:カンダタ様}}波！？",
+      "after": "　　{{term:atlas:カンダタ}}大人波！？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4516,
+      "id": "83:1515",
+      "before": "＊「唔——嗯，{{term:internal:カンダタ様}}的挑战也",
+      "after": "＊「唔——嗯，{{term:atlas:カンダタ}}大人的挑战也"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4522,
+      "id": "83:1519",
+      "before": "＊「勇者大人找到了与{{term:internal:カンダタ様}}有关的",
+      "after": "＊「勇者大人找到了与{{term:atlas:カンダタ}}大人有关的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4526,
+      "id": "83:1520",
+      "before": "　　与{{term:internal:カンダタ様}}有关的３件{{term:internal:聖なる宝}}",
+      "after": "　　与{{term:atlas:カンダタ}}大人有关的３件{{term:internal:聖なる宝}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4528,
+      "id": "83:1521",
+      "before": "＊「没想到能亲眼见到与{{term:internal:カンダタ様}}",
+      "after": "＊「没想到能亲眼见到与{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4533,
+      "id": "83:1522",
+      "before": "＊「终于要挑战{{term:internal:カンダタ様}}的居城",
+      "after": "＊「终于要挑战{{term:atlas:カンダタ}}大人的居城"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4541,
+      "id": "83:1524",
+      "before": "＊「我祈祷你能见到{{term:internal:カンダタ様}}",
+      "after": "＊「我祈祷你能见到{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4544,
+      "id": "83:1525",
+      "before": "　　超越{{term:internal:カンダタ様}}",
+      "after": "　　超越{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4552,
+      "id": "83:1529",
+      "before": "{{term:internal:ランス}}「{{term:internal:カンダタ様}}的挑战……。",
+      "after": "{{term:internal:ランス}}「{{term:atlas:カンダタ}}大人的挑战……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4573,
+      "id": "83:1538",
+      "before": "　　{{term:internal:カンダタ様}}波！！",
+      "after": "　　{{term:atlas:カンダタ}}大人波！！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4631,
+      "id": "83:1562",
+      "before": "＊「接受了{{term:internal:カンダタ様}}的挑战",
+      "after": "＊「接受了{{term:atlas:カンダタ}}大人的挑战"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4643,
+      "id": "83:1569",
+      "before": "　　勇者大人闯过了{{term:internal:カンダタ様}}的挑战波！",
+      "after": "　　勇者大人闯过了{{term:atlas:カンダタ}}大人的挑战波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4646,
+      "id": "83:1570",
+      "before": "　　{{term:internal:カンダタ様}}波？",
+      "after": "　　{{term:atlas:カンダタ}}大人波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4647,
+      "id": "83:1571",
+      "before": "＊「你打败了{{term:internal:カンダタ様}}，",
+      "after": "＊「你打败了{{term:atlas:カンダタ}}大人，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4657,
+      "id": "83:1575",
+      "before": "　　能超越{{term:internal:カンダタ様}}波。",
+      "after": "　　能超越{{term:atlas:カンダタ}}大人波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4731,
+      "id": "83:1609",
+      "before": "＊「你打败了{{term:internal:カンダタ様}}，",
+      "after": "＊「你打败了{{term:atlas:カンダタ}}大人，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4751,
+      "id": "83:1618",
+      "before": "＊「你打败了{{term:internal:カンダタ様}}，",
+      "after": "＊「你打败了{{term:atlas:カンダタ}}大人，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4757,
+      "id": "83:1620",
+      "before": "　　能超越{{term:internal:カンダタ様}}波。",
+      "after": "　　能超越{{term:atlas:カンダタ}}大人波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4778,
+      "id": "83:1630",
+      "before": "{{term:internal:シュロ}}「{{term:internal:カンダタ様}}给你",
+      "after": "{{term:internal:シュロ}}「{{term:atlas:カンダタ}}大人给你"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4807,
+      "id": "83:1643",
+      "before": "{{term:internal:シュロ}}「听了{{term:internal:カンダタ様}}的话，",
+      "after": "{{term:internal:シュロ}}「听了{{term:atlas:カンダタ}}大人的话，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1081,
+      "id": "83:0230",
+      "before": "　　{{term:internal:カンダタ様}}的人物波。",
+      "after": "　　{{term:atlas:カンダタ}}大人的人物波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1152,
+      "id": "83:0252",
+      "before": "　　{{term:internal:カンダタ様}}的人物",
+      "after": "　　{{term:atlas:カンダタ}}大人的人物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1164,
+      "id": "83:0256",
+      "before": "　　{{term:internal:カンダタ様}}的人物",
+      "after": "　　{{term:atlas:カンダタ}}大人的人物"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1181,
+      "id": "83:0263",
+      "before": "＊「连{{term:internal:カンダタ様}}都被",
+      "after": "＊「连{{term:atlas:カンダタ}}大人都被"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1183,
+      "id": "83:0264",
+      "before": "＊「连{{term:internal:カンダタ様}}那样的",
+      "after": "＊「连{{term:atlas:カンダタ}}大人那样的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1196,
+      "id": "83:0269",
+      "before": "＊「前阵子{{term:internal:カンダタ様}}",
+      "after": "＊「前阵子{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1211,
+      "id": "83:0274",
+      "before": "＊「{{term:internal:カンダタ様}}好像",
+      "after": "＊「{{term:atlas:カンダタ}}大人好像"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1220,
+      "id": "83:0278",
+      "before": "＊「{{term:internal:カンダタ様}}好像",
+      "after": "＊「{{term:atlas:カンダタ}}大人好像"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1227,
+      "id": "83:0280",
+      "before": "　　这么接近{{term:internal:カンダタ様}}了波！",
+      "after": "　　这么接近{{term:atlas:カンダタ}}大人了波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1231,
+      "id": "83:0282",
+      "before": "＊「就算成了{{term:internal:カンダタ様}}的继承者",
+      "after": "＊「就算成了{{term:atlas:カンダタ}}大人的继承者"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 1249,
+      "id": "83:0289",
+      "before": "＊「就算成了{{term:internal:カンダタ様}}的继承者",
+      "after": "＊「就算成了{{term:atlas:カンダタ}}大人的继承者"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1020,
+      "id": "83:0172",
+      "before": "　　{{term:internal:カンダタ様}}之托，",
+      "after": "　　{{term:atlas:カンダタ}}大人之托，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1117,
+      "id": "83:0218",
+      "before": "{{term:internal:シュロ}}「这都是{{term:internal:カンダタ様}}的指引波……。",
+      "after": "{{term:internal:シュロ}}「这都是{{term:atlas:カンダタ}}大人的指引波……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1129,
+      "id": "83:0225",
+      "before": "{{term:internal:シュロ}}「这真是{{term:internal:カンダタ様}}的指引波啊……。",
+      "after": "{{term:internal:シュロ}}「这真是{{term:atlas:カンダタ}}大人的指引波啊……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1156,
+      "id": "83:0236",
+      "before": "　　被{{term:internal:カンダタ様}}骂了",
+      "after": "　　被{{term:atlas:カンダタ}}大人骂了"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1161,
+      "id": "83:0238",
+      "before": "{{term:internal:シュロ}}「这也是{{term:internal:カンダタ様}}的",
+      "after": "{{term:internal:シュロ}}「这也是{{term:atlas:カンダタ}}大人的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1215,
+      "id": "83:0264",
+      "before": "{{term:internal:シュロ}}「{{term:internal:カンダタ様}}的指引在何方……。",
+      "after": "{{term:internal:シュロ}}「{{term:atlas:カンダタ}}大人的指引在何方……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1240,
+      "id": "83:0278",
+      "before": "{{term:internal:シュロ}}「以、以{{term:internal:カンダタ様}}起誓……。",
+      "after": "{{term:internal:シュロ}}「以、以{{term:atlas:カンダタ}}大人起誓……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1271,
+      "id": "83:0295",
+      "before": "{{term:internal:シュロ}}「{{term:internal:カンダタ様}}的指引在何方……。",
+      "after": "{{term:internal:シュロ}}「{{term:atlas:カンダタ}}大人的指引在何方……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1365,
+      "id": "83:0338",
+      "before": "{{term:internal:シュロ}}「哎呀～{{term:internal:カンダタ様}}……。",
+      "after": "{{term:internal:シュロ}}「哎呀～{{term:atlas:カンダタ}}大人……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1488,
+      "id": "83:0378",
+      "before": "　　我会向{{term:internal:カンダタ様}}祈祷的波。",
+      "after": "　　我会向{{term:atlas:カンダタ}}大人祈祷的波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1551,
+      "id": "83:0405",
+      "before": "　　毕竟孕育了{{term:internal:インヘーラー}}的{{term:internal:カンダタ様}}",
+      "after": "　　毕竟孕育了{{term:internal:インヘーラー}}的{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1576,
+      "id": "83:0415",
+      "before": "{{term:internal:シュロ}}「有{{term:internal:カンダタ様}}的口信波。",
+      "after": "{{term:internal:シュロ}}「有{{term:atlas:カンダタ}}大人的口信波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1581,
+      "id": "83:0416",
+      "before": "{{term:internal:シュロ}}「{{term:internal:カンダタ様}}要您不带伙伴魔物，",
+      "after": "{{term:internal:シュロ}}「{{term:atlas:カンダタ}}大人要您不带伙伴魔物，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1587,
+      "id": "83:0418",
+      "before": "{{term:internal:シュロ}}「竟能接受{{term:internal:カンダタ様}}的邀请，",
+      "after": "{{term:internal:シュロ}}「竟能接受{{term:atlas:カンダタ}}大人的邀请，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1592,
+      "id": "83:0419",
+      "before": "　　{{term:internal:カンダタ様}}波！",
+      "after": "　　{{term:atlas:カンダタ}}大人波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1593,
+      "id": "83:0420",
+      "before": "{{term:internal:シュロ}}「有{{term:internal:カンダタ様}}的口信波。",
+      "after": "{{term:internal:シュロ}}「有{{term:atlas:カンダタ}}大人的口信波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1597,
+      "id": "83:0421",
+      "before": "{{term:internal:シュロ}}「{{term:internal:カンダタ様}}要您不带伙伴魔物，",
+      "after": "{{term:internal:シュロ}}「{{term:atlas:カンダタ}}大人要您不带伙伴魔物，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1602,
+      "id": "83:0422",
+      "before": "　　接受了{{term:internal:カンダタ様}}的挑战波。",
+      "after": "　　接受了{{term:atlas:カンダタ}}大人的挑战波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1609,
+      "id": "83:0425",
+      "before": "{{term:internal:シュロ}}「{{term:internal:カンダタ様}}可是非常严厉的人。",
+      "after": "{{term:internal:シュロ}}「{{term:atlas:カンダタ}}大人可是非常严厉的人。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1625,
+      "id": "83:0433",
+      "before": "　　衣服，不就是{{term:internal:カンダタ様}}的",
+      "after": "　　衣服，不就是{{term:atlas:カンダタ}}大人的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1630,
+      "id": "83:0435",
+      "before": "　　那么，现在正是使用{{term:internal:カンダタ様}}",
+      "after": "　　那么，现在正是使用{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1650,
+      "id": "83:0444",
+      "before": "{{term:internal:シュロ}}「{{term:internal:カンダタ様}}！？",
+      "after": "{{term:internal:シュロ}}「{{term:atlas:カンダタ}}大人！？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1677,
+      "id": "83:0454",
+      "before": "　　超越{{term:internal:カンダタ様}}波。不",
+      "after": "　　超越{{term:atlas:カンダタ}}大人波。不"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1679,
+      "id": "83:0455",
+      "before": "{{term:internal:シュロ}}「{{term:atlas:ヤンガス}}阁下，{{term:internal:カンダタ様}}",
+      "after": "{{term:internal:シュロ}}「{{term:atlas:ヤンガス}}阁下，{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1690,
+      "id": "83:0457",
+      "before": "　　{{term:internal:カンダタ様}}波！",
+      "after": "　　{{term:atlas:カンダタ}}大人波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1691,
+      "id": "83:0458",
+      "before": "{{term:internal:シュロ}}「什么，{{term:internal:カンダタ様}}出现在梦里？",
+      "after": "{{term:internal:シュロ}}「什么，{{term:atlas:カンダタ}}大人出现在梦里？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1694,
+      "id": "83:0459",
+      "before": "　　还有３座{{term:internal:カンダタ様}}的",
+      "after": "　　还有３座{{term:atlas:カンダタ}}大人的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1700,
+      "id": "83:0461",
+      "before": "　　还有３座{{term:internal:カンダタ様}}的",
+      "after": "　　还有３座{{term:atlas:カンダタ}}大人的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1710,
+      "id": "83:0465",
+      "before": "{{term:internal:シュロ}}「正如{{term:internal:カンダタ様}}的",
+      "after": "{{term:internal:シュロ}}「正如{{term:atlas:カンダタ}}大人的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1756,
+      "id": "83:0491",
+      "before": "　由伟大的人物大盗贼{{term:internal:カンダタ様}}",
+      "after": "　由伟大的人物大盗贼{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1758,
+      "id": "83:0492",
+      "before": "『在这片土地的深处，{{term:internal:カンダタ様}}",
+      "after": "『在这片土地的深处，{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 647,
+      "id": "83:0082",
+      "before": "＊「哦哦，{{term:internal:カンダタ様}}的三件{{term:internal:聖なる宝}}，",
+      "after": "＊「哦哦，{{term:atlas:カンダタ}}大人的三件{{term:internal:聖なる宝}}，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 807,
+      "id": "83:0177",
+      "before": "{{term:internal:シュロ}}「所谓{{term:internal:インヘーラー}}，就是{{term:internal:カンダタ様}}",
+      "after": "{{term:internal:シュロ}}「所谓{{term:internal:インヘーラー}}，就是{{term:atlas:カンダタ}}大人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 898,
+      "id": "83:0210",
+      "before": "　　只有得到{{term:internal:カンダタ様}}认可的人",
+      "after": "　　只有得到{{term:atlas:カンダタ}}大人认可的人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 904,
+      "id": "83:0212",
+      "before": "　　{{term:internal:カンダタ様}}的认可波！",
+      "after": "　　{{term:atlas:カンダタ}}大人的认可波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 935,
+      "id": "83:0223",
+      "before": "　　只有得到{{term:internal:カンダタ様}}认可的人",
+      "after": "　　只有得到{{term:atlas:カンダタ}}大人认可的人"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 973,
+      "id": "83:0236",
+      "before": "　　{{term:internal:カンダタ様}}了波？",
+      "after": "　　{{term:atlas:カンダタ}}大人了波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 975,
+      "id": "83:0237",
+      "before": "　　也许能成为不输{{term:internal:カンダタ様}}的",
+      "after": "　　也许能成为不输{{term:atlas:カンダタ}}大人的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 993,
+      "id": "83:0246",
+      "before": "　　{{term:internal:カンダタ様}}的挑战波呢。",
+      "after": "　　{{term:atlas:カンダタ}}大人的挑战波呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 1004,
+      "id": "83:0249",
+      "before": "{{term:internal:マギー}}「{{term:internal:カンダタ様}}亲自",
+      "after": "{{term:internal:マギー}}「{{term:atlas:カンダタ}}大人亲自"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 1026,
+      "id": "83:0257",
+      "before": "{{term:internal:マギー}}「有本与{{term:internal:カンダタ様}}有关的书，",
+      "after": "{{term:internal:マギー}}「有本与{{term:atlas:カンダタ}}大人有关的书，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2430,
+      "id": "83:0195",
+      "before": "「归来的{{term:internal:ヤンガスたち|1}}」",
+      "after": "「归来的{{term:atlas:ヤンガス}}一行」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2529,
+      "id": "83:0228",
+      "before": "「归来的{{term:internal:ヤンガスたち|1}}」",
+      "after": "「归来的{{term:atlas:ヤンガス}}一行」"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_05.json",
+      "entry": 12,
+      "id": null,
+      "before": "{{term:internal:ヤンガスたち|0}}　没有被任何人发现",
+      "after": "{{term:atlas:ヤンガス}}一行人　没有被任何人发现"
+    },
+    {
+      "path": "translation/mov_scripts/mov00_08.json",
+      "entry": 1,
+      "id": null,
+      "before": "{{term:internal:カーペー}}　欢迎着{{term:internal:ヤンガスたち|1}}",
+      "after": "{{term:internal:カーペー}}　欢迎着{{term:atlas:ヤンガス}}一行"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_00.json",
+      "entry": 5,
+      "id": null,
+      "before": "「那家伙　早就给自己\t施加了{{term:internal:復活の魔法}}！」",
+      "after": "「那家伙　早就给自己\t施加了复活魔法！」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_00.json",
+      "entry": 10,
+      "id": null,
+      "before": "「也就是说　要赶在它\t再次施加{{term:internal:復活の魔法}}之前」",
+      "after": "「也就是说　要赶在它\t再次施加复活魔法之前」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_00.json",
+      "entry": 19,
+      "id": null,
+      "before": "「{{term:internal:復活の魔法}}　来不及了蟹！\t呜哇！！」",
+      "after": "「复活魔法　来不及了蟹！\t呜哇！！」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_13.json",
+      "entry": 5,
+      "id": null,
+      "before": "从壶里出来的\t正是{{term:internal:ヤンガスたち|1}}",
+      "after": "从壶里出来的\t正是{{term:atlas:ヤンガス}}一行"
+    }
+  ],
+  "reference_counts": {
+    "ヤンガスたち": 7,
+    "カンダタ様": 109,
+    "復活の魔法": 4
+  }
+}

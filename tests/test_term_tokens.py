@@ -6,8 +6,15 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_glossary_scope,audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_material_cleanup(registry):
+def registry_before_honorific_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/普通敬称群体称呼与复活描述退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ return old
+
+def registry_before_material_cleanup(registry):
+ old=registry_before_honorific_cleanup(registry)
  report=json.loads((ROOT/'reports/普通材料与部件名称退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -58,11 +65,23 @@ class TermTokenTests(unittest.TestCase):
  def test_glossary_scope_evidence_requires_matching_name_table_or_preset(self):
   item={'source':'薬草','category':'道具'}
   self.assertEqual(audit_glossary_scope.classify_internal(item,{'薬草':{'00:0001'}},{}),('名册依据',['00:0001']))
+  self.assertEqual(audit_glossary_scope.classify_internal(item,{'薬草':{'15:0001'}},{}),('名册依据',['15:0001']))
   self.assertEqual(audit_glossary_scope.classify_internal(item,{'薬草':{'83:0001'}},{}),('待人工核对',[]))
   nick={'source':'怪物预设昵称:7d:0069','category':'怪物预设昵称'}
   self.assertEqual(audit_glossary_scope.classify_internal(nick,{}, {'7d:0069':[{'translation':'普通文本'}]}),('待人工核对',[]))
   marker='{{term:internal:怪物预设昵称:7d:0069}}'
   self.assertEqual(audit_glossary_scope.classify_internal(nick,{}, {'7d:0069':[{'translation':marker}]}),('名册依据',['7d:0069']))
+ def test_manual_glossary_scope_review_expires_when_evidence_changes(self):
+  entry={'source':'人名','category':'人名','translations':['名字']}
+  marker='{{term:internal:人名}}'
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d);path=root/'rows.json';row={'id':'1','source':'人名来了','translation':marker+'来了'}
+   path.write_text(json.dumps([row],ensure_ascii=False),encoding='utf-8')
+   evidence={'path':'rows.json','id':'1','entries':[0],'source':row['source'],'tagged':row['translation']}
+   review={'source':'人名','category':'人名','translations':['名字'],'decision':'保留','reason':'人物名','evidence':evidence}
+   self.assertTrue(audit_glossary_scope.manual_is_current(entry,review,root))
+   row['translation']='别人来了';path.write_text(json.dumps([row],ensure_ascii=False),encoding='utf-8')
+   self.assertFalse(audit_glossary_scope.manual_is_current(entry,review,root))
  def test_name_table_review_detects_changed_or_unreviewed_record(self):
   record={'id':'ec:0001','status':'字面待审','translation':'旧'}
   review={'entries':[{'id':'ec:0001','snapshot':dict(record)}]}
@@ -425,6 +444,7 @@ class TermTokenTests(unittest.TestCase):
    # The dialogue can also contain unrelated markers; select the new one.
    marker=next(m for m in term_tokens.MARKER.finditer(change['after']) if m.group(0) not in change['before'])
    key=marker.group(2);before=term_tokens.expand(row['translation'],registry)
+   if key not in registry['internal']:continue
    saved=registry['internal'][key];registry['internal'][key]=['新术语']
    self.assertIn('新术语',term_tokens.expand(row['translation'],registry))
    self.assertNotEqual(before,term_tokens.expand(row['translation'],registry))
@@ -642,6 +662,20 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['atlas']['ゲルダ']=['新歌尔达']
   self.assertEqual(term_tokens.expand('{{term:internal:ゲルダのピアス}}',registry),'新歌尔达的耳环')
+ def test_generic_honorifics_removed_and_names_remain_dynamic(self):
+  registry=term_tokens.load_registry();old=registry_before_honorific_cleanup(registry)
+  report=json.loads((ROOT/'reports/普通敬称群体称呼与复活描述退出术语管理.json').read_text(encoding='utf-8'))
+  removed={e['source'] for e in report['removed_entries']}
+  self.assertTrue(removed.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  for e in report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  registry['atlas']['ヤンガス']=['新杨格斯']
+  self.assertIn('新杨格斯',term_tokens.expand('{{term:internal:ヤンガスたちのいえ}}',registry))
+  names=[e['after'] for e in report['changes'] if '{{term:atlas:カンダタ}}' in e['after']]
+  self.assertTrue(names);registry['atlas']['カンダタ']=['新犍陀多']
+  self.assertTrue(all('新犍陀多' in term_tokens.expand(t,registry) for t in names))
  def test_specific_compounds_follow_component_and_allow_override(self):
   registry=term_tokens.load_registry()
   changes=json.loads((ROOT/'reports/高级草魔石大型地雷术语依赖.json').read_text(encoding='utf-8'))['changes']

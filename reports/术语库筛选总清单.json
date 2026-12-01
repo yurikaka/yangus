@@ -1,15 +1,20 @@
 {
-  "method": "逐条列出当前两份词库；只有原版明确名称表记录或已登记DQ图鉴／用户来源的条目标为有初步依据，其余留待人工判断。",
+  "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
     "translation/part21_full_draft.json": "35699279da8cdf922b42519d2e29059df74b07b699eb035161f3bb16d1f79e5a",
+    "reports/术语库范围人工逐项判断.json": "c44d172b5fc1dc5724cdf2f988c13a0a47ae1363e140bf660e5c45df7dacb170",
+    "translation/battle_messages_draft.json": "095e337838e14669cb319e5d5230c494591bdebbf59e04654fd7a38ae9b7eab3",
+    "translation/opening_events_draft.json": "a33b86e50037d768ad4859a56fe8ddfc8e112392cc822434d2e8c0ccfc130c43",
+    "translation/shared_scenes/slot-4742.json": "3cec97873b39db0f2980a67ee588a7f46bbbe958c99d34ec6c1bf5270b37011e",
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "59f7ce9ba04452493fb18be9722ce4700552adebd1d71e82fffaa125f9297b5e"
+    "translation/glossary_internal.json": "8405bdbcde13096141c195406ae03dacaadb1c388ff53dc8b6a2527a9ea8032a"
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "待人工核对": 190,
-    "名册依据": 1106
+    "人工核对保留": 10,
+    "名册依据": 1125,
+    "待人工核对": 158
   },
   "entries": [
     {
@@ -12152,8 +12157,16 @@
       "translations": [
         "阿姆斯"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "80:0019",
+        "entries": [
+          1727
+        ],
+        "source": "武器屋アムズ",
+        "tagged": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12163,8 +12176,18 @@
       "translations": [
         "因海勒"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/battle_messages_draft.json",
+        "id": "82:0211",
+        "entries": [
+          2076,
+          2077,
+          2078
+        ],
+        "source": "＊「ほほほ……来おった　来おった。　　おぬしじゃな　我が　いだいなる　　インへーラー様に　さからう者は。",
+        "tagged": "＊「呵呵呵……来了，来了。就是你胆敢反抗伟大的{{term:internal:インへーラー}}大人吧？"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12189,8 +12212,16 @@
       "translations": [
         "卡培"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "80:0017",
+        "entries": [
+          1725
+        ],
+        "source": "大工のカーペー",
+        "tagged": "木匠{{term:internal:カーペー}}"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12200,8 +12231,18 @@
       "translations": [
         "库里奥"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/opening_events_draft.json",
+        "id": "83:0138",
+        "entries": [
+          268,
+          269,
+          270
+        ],
+        "source": "箱がある。中には　キュリオの　ぼうしがたくさん入っていた。",
+        "tagged": "这里有个箱子。里面装着许多{{term:internal:キュリオ}}的帽子。"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12211,8 +12252,17 @@
       "translations": [
         "修罗"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/opening_events_draft.json",
+        "id": "83:0126",
+        "entries": [
+          244,
+          245
+        ],
+        "source": "チェストが　おいてある。中に　古びたシュロの似顔絵が　入っていた！",
+        "tagged": "这里放着一个柜子。里面有一幅陈旧的{{term:internal:シュロ}}肖像画！"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12222,8 +12272,16 @@
       "translations": [
         "布拉米"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "80:0020",
+        "entries": [
+          1728
+        ],
+        "source": "鍛冶屋ブラミ",
+        "tagged": "铁匠{{term:internal:ブラミ}}"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12246,20 +12304,17 @@
       "translations": [
         "麦基"
       ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "ヤンガスたち",
-      "category": "人名",
-      "translations": [
-        "{{term:atlas:ヤンガス}}一行人",
-        "{{term:atlas:ヤンガス}}一行"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/opening_events_draft.json",
+        "id": "83:0139",
+        "entries": [
+          271,
+          272
+        ],
+        "source": "箱が　おいてある。中に　マギーの若いころの　似顔絵が入っていた！",
+        "tagged": "这里放着一个箱子。里面有一幅{{term:internal:マギー}}年轻时的肖像画！"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12282,8 +12337,16 @@
       "translations": [
         "兰斯"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "80:0024",
+        "entries": [
+          1732
+        ],
+        "source": "保険屋ランス",
+        "tagged": "保险店{{term:internal:ランス}}"
+      },
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12329,8 +12392,10 @@
       "translations": [
         "漂亮的锤子"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0029"
+      ],
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12340,8 +12405,10 @@
       "translations": [
         "漂亮的水壶"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0031"
+      ],
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12351,8 +12418,10 @@
       "translations": [
         "精美的锤柄"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0028"
+      ],
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12362,8 +12431,10 @@
       "translations": [
         "{{term:atlas:ゲルダ}}的耳环"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0033"
+      ],
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12373,8 +12444,10 @@
       "translations": [
         "帕德奇亚之根"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0013"
+      ],
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12397,8 +12470,10 @@
       "translations": [
         "不可思议之锤"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0030"
+      ],
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12419,8 +12494,10 @@
       "translations": [
         "大树的水壶"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0032"
+      ],
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12441,8 +12518,10 @@
       "translations": [
         "魔法木材"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0027"
+      ],
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12492,17 +12571,6 @@
       "evidence": [
         "ee:0111"
       ],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "復活の魔法",
-      "category": "咒文",
-      "translations": [
-        "复活魔法"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
       "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
     },
     {
@@ -12679,7 +12747,7 @@
       "source": "ヤンガスたちのいえ",
       "category": "地名",
       "translations": [
-        "{{term:internal:ヤンガスたち|0}}的家"
+        "{{term:atlas:ヤンガス}}一行人的家"
       ],
       "status": "待人工核对",
       "evidence": [],
@@ -13190,8 +13258,18 @@
       "translations": [
         "妮妮"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4742.json",
+        "id": "83:1386",
+        "entries": [
+          4186,
+          4187,
+          4188
+        ],
+        "source": "トルネコ「そうだな。ポポロ　ネネ……。　　みんな　元気だろうか。　　私も家に　帰りたくなったよ。",
+        "tagged": "{{term:internal:トルネコ}}「是啊。{{term:internal:ポポロ}}、{{term:internal:ネネ}}……。　　大家都还好吗。　　我也想回家了。"
+      },
       "documented_basis": "主文本4742／4743审查；对照既有外部词表"
     },
     {
@@ -13201,8 +13279,18 @@
       "translations": [
         "波波洛"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/shared_scenes/slot-4742.json",
+        "id": "83:0808",
+        "entries": [
+          2520,
+          2521,
+          2522
+        ],
+        "source": "トルネコ「君には　私の息子のポポロと　　同じチカラを　感じるんだ。　　そう　魔物と心を通わせるチカラだ。",
+        "tagged": "{{term:internal:トルネコ}}「我在你身上感觉到了　　和我儿子{{term:internal:ポポロ}}一样的力量。　　对，就是与魔物心灵相通的力量。"
+      },
       "documented_basis": "主文本4742／4743审查；对照既有外部词表"
     },
     {
@@ -13273,8 +13361,10 @@
       "translations": [
         "斯诺奇亚之根"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0014"
+      ],
       "documented_basis": "主文本4744审查及 translation/glossary_official.tsv 对照"
     },
     {
@@ -13525,8 +13615,10 @@
       "translations": [
         "旅之石板"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0005"
+      ],
       "documented_basis": "共享文本 83:0819；全部术语及来源状态.tsv"
     },
     {
@@ -13560,8 +13652,10 @@
       "translations": [
         "水之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0008"
+      ],
       "documented_basis": "共享文本 83:0989；全部术语及来源状态.tsv"
     },
     {
@@ -13571,8 +13665,10 @@
       "translations": [
         "植物之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0007"
+      ],
       "documented_basis": "共享文本 83:0989；全部术语及来源状态.tsv"
     },
     {
@@ -13608,8 +13704,10 @@
       "translations": [
         "僵尸之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0012"
+      ],
       "documented_basis": "共享文本 83:1133；全部术语及来源状态.tsv"
     },
     {
@@ -13619,8 +13717,10 @@
       "translations": [
         "鸟之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0009"
+      ],
       "documented_basis": "共享文本 83:1136；全部术语及来源状态.tsv"
     },
     {
@@ -13665,8 +13765,10 @@
       "translations": [
         "{{term:atlas:ドラゴン}}之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0015"
+      ],
       "documented_basis": "共享文本 83:1365、1366；全部术语及来源状态.tsv"
     },
     {
@@ -13718,17 +13820,6 @@
       "status": "待人工核对",
       "evidence": [],
       "documented_basis": "part21_full_draft.json 80:0266；battle_messages_draft.json 8c:1746／3152"
-    },
-    {
-      "domain": "internal",
-      "source": "カンダタ様",
-      "category": "人物敬称",
-      "translations": [
-        "{{term:atlas:カンダタ}}大人"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "slot-4744.json 83:0230／0269／0280；基础名沿用カンダタ既定译法"
     },
     {
       "domain": "internal",
@@ -13851,8 +13942,10 @@
       "translations": [
         "大宫殿钥匙"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0018"
+      ],
       "documented_basis": "道具栏、剧情和战斗提示对照"
     },
     {
@@ -13888,8 +13981,10 @@
       "translations": [
         "{{term:atlas:カンダタ}}的宝珠"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0017"
+      ],
       "documented_basis": "道具栏、剧情和战斗提示对照"
     },
     {
@@ -14597,8 +14692,10 @@
       "translations": [
         "虫之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0006"
+      ],
       "documented_basis": "现行结构化游戏文本及道具名册；详见本批图标审查记录。"
     },
     {
@@ -14608,8 +14705,10 @@
       "translations": [
         "兽之心"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "名册依据",
+      "evidence": [
+        "15:0004"
+      ],
       "documented_basis": "现行结构化游戏文本及道具名册；详见本批图标审查记录。"
     },
     {

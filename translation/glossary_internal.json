@@ -99,17 +99,6 @@
       ]
     },
     {
-      "source": "ヤンガスたち",
-      "translations": [
-        "{{term:atlas:ヤンガス}}一行人",
-        "{{term:atlas:ヤンガス}}一行"
-      ],
-      "category": "人名",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "两种译法“杨格斯一行人”“杨格斯一行”可依句子使用。地名ヤンガスたちのいえ单独登记为“杨格斯一行人的家”；与字幕中视语境使用“他们”不构成冲突。项目译法不宣称官方。"
-    },
-    {
       "source": "ヤンパー",
       "translations": [
         "杨帕"
@@ -339,16 +328,6 @@
       "notes": "全部术语及来源状态.tsv 有此日文（spell，状态 no-fandom-kanji-match），无中文；其余 3 份无此条。中文为项目内部现用译法，不宣称官方。需裁定：建议按鲁拉等咒文的核对方式核对官方简中名后定名；与道具条 リレミトの巻物 同步。"
     },
     {
-      "source": "復活の魔法",
-      "translations": [
-        "复活魔法"
-      ],
-      "category": "咒文",
-      "status": "项目暂定",
-      "basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv",
-      "notes": "4 份术语文件均无此日文。mov01_00:19 写作“復活魔法”（省 の），与“復活の魔法”同译。描述性短语，非ホイミ类正式咒文名，需裁定是否登记为术语。中文为项目内部现用译法，不宣称官方。"
-    },
-    {
       "source": "ヤングライオン団",
       "translations": [
         "幼狮团"
@@ -520,7 +499,7 @@
     {
       "source": "ヤンガスたちのいえ",
       "translations": [
-        "{{term:internal:ヤンガスたち|0}}的家"
+        "{{term:atlas:ヤンガス}}一行人的家"
       ],
       "category": "地名",
       "status": "项目暂定",
@@ -1349,19 +1328,6 @@
       "notes": "图鉴「塔霍多拉奇」使用该词根。对白 8c:3152 直接问它是什么意思，因此相关笑话保留音译。",
       "disallowed_variants": [
         "头巾"
-      ]
-    },
-    {
-      "source": "カンダタ様",
-      "translations": [
-        "{{term:atlas:カンダタ}}大人"
-      ],
-      "category": "人物敬称",
-      "status": "项目审查定稿",
-      "basis": "slot-4744.json 83:0230／0269／0280；基础名沿用カンダタ既定译法",
-      "notes": "用于村民、波比等人物称呼犍陀多时的敬称，完整称号按各自原文处理。沿用本项目「勇者大人」等敬称形式。",
-      "disallowed_variants": [
-        "犍陀多大王"
       ]
     },
     {

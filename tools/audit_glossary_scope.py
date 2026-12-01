@@ -9,9 +9,10 @@ import term_tokens
 ROOT = Path(__file__).resolve().parent.parent
 INPUT = ROOT / 'translation/part21_full_draft.json'
 OUTPUT = ROOT / 'reports/术语库筛选总清单.json'
+MANUAL = ROOT / 'reports/术语库范围人工逐项判断.json'
 # These groups are game name tables, not dialogue substring matches.
 GROUPS = {
-    '道具': set(f'{i:02x}' for i in range(16)),
+    '道具': set(f'{i:02x}' for i in range(16)) | {'15'},
     '能力或咒文': {'ee'}, '咒文': {'ee'}, '能力名': {'ee'}, '技能': {'ee'},
     '印记': {'8e'}, '怪物': {'80'}, '角色或怪物': {'80'},
     '角色': {'80'}, '角色名': {'80'}, '人名': {'80'},
@@ -38,6 +39,29 @@ def classify_internal(entry, names, ids):
     return '待人工核对', []
 
 
+def manual_is_current(entry, review, root=ROOT):
+    if (review.get('decision') != '保留' or not review.get('reason')
+            or review.get('source') != entry.get('source')
+            or review.get('category') != entry.get('category')
+            or review.get('translations') != entry.get('translations')):
+        return False
+    evidence = review.get('evidence', {})
+    path = (root / evidence.get('path', '')).resolve()
+    if not path.is_relative_to(root.resolve()) or not path.is_file():
+        return False
+    try:
+        rows = json.loads(path.read_text(encoding='utf-8'))
+        selected = [rows[i] for i in evidence['entries']]
+        source = ''.join(row['source'] for row in selected)
+        tagged = ''.join(row['translation'] for row in selected)
+    except (ValueError, IndexError, KeyError, TypeError):
+        return False
+    return (bool(selected) and all(row.get('id') == evidence.get('id') for row in selected)
+            and source == evidence.get('source') and tagged == evidence.get('tagged')
+            and entry['source'] in source
+            and '{{term:internal:' + entry['source'] + '}}' in tagged)
+
+
 def audit():
     table_bytes = INPUT.read_bytes()
     names = collections.defaultdict(set)
@@ -48,8 +72,17 @@ def audit():
         ids[row['id']].append(row)
         if isinstance(row.get('source'), str):
             names[row['source']].add(row['id'])
+    manual_bytes = MANUAL.read_bytes()
+    manual_entries = json.loads(manual_bytes)['entries']
+    manual = {(e['domain'], e['source']): e for e in manual_entries}
+    if len(manual) != len(manual_entries):
+        raise ValueError('duplicate manual glossary decision')
     result = []
-    hashes = {str(INPUT.relative_to(ROOT)): hashlib.sha256(table_bytes).hexdigest()}
+    hashes = {str(INPUT.relative_to(ROOT)): hashlib.sha256(table_bytes).hexdigest(),
+              str(MANUAL.relative_to(ROOT)): hashlib.sha256(manual_bytes).hexdigest()}
+    for review in manual_entries:
+        path = ROOT / review['evidence']['path']
+        hashes[str(path.relative_to(ROOT))] = hashlib.sha256(path.read_bytes()).hexdigest()
     for domain, path in [('atlas', term_tokens.ATLAS), ('internal', term_tokens.INTERNAL)]:
         raw = path.read_bytes(); hashes[str(path.relative_to(ROOT))] = hashlib.sha256(raw).hexdigest()
         for entry in json.loads(raw)['entries']:
@@ -62,10 +95,14 @@ def audit():
             else:
                 status, evidence = classify_internal(entry, names, ids)
                 values = entry.get('translations', [])
+                review = manual.get((domain, source))
+                if status == '待人工核对' and review and manual_is_current(entry, review):
+                    status = '人工核对保留'
+                    evidence = review['evidence']
             result.append({'domain': domain, 'source': source, 'category': entry.get('category', '图鉴'),
                            'translations': values, 'status': status, 'evidence': evidence,
                            'documented_basis': entry.get('basis', '')})
-    return {'method': '逐条列出当前两份词库；只有原版明确名称表记录或已登记DQ图鉴／用户来源的条目标为有初步依据，其余留待人工判断。',
+    return {'method': '逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。',
             'limitations': '初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。',
             'input_sha256': hashes,
             'counts': dict(collections.Counter(e['status'] for e in result)), 'entries': result}
