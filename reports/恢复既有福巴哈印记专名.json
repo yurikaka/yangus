@@ -1,0 +1,33 @@
+{
+  "reason": "フバーハ为DQ系列既有咒文名，之前将全部印记按普通描述清理时遗漏了这一专名；词库无单独フバーハ条目，遵照不新增术语的要求恢复原有完整词条及原有引用。",
+  "source_evidence": [
+    "translation/terms_seed.tsv:278",
+    "translation/glossary_official.tsv:279"
+  ],
+  "restored_entry": {
+    "source": "フバーハの印",
+    "translations": [
+      "福巴哈之印"
+    ],
+    "category": "印记",
+    "status": "游戏名称表现用译名，待语义和来源审查",
+    "basis": "translation/part21_full_draft.json 游戏名称表",
+    "notes": "继承现有译文及已确认的组合依赖，不据此认定为官方译名。"
+  },
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2177,
+      "id": "8d:0053",
+      "before": "＜福巴哈之印＞",
+      "after": "＜{{term:internal:フバーハの印}}＞"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2277,
+      "id": "8e:0053",
+      "before": "福巴哈之印",
+      "after": "{{term:internal:フバーハの印}}"
+    }
+  ]
+}

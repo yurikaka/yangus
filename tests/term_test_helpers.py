@@ -235,9 +235,14 @@ PLAIN_EFFECTS=json.loads((ROOT/'reports/名称表中普通道具效果退出术�
 PLAIN_EFFECTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_EFFECTS}
 PLAIN_STORY_ITEMS=json.loads((ROOT/'reports/名称表中普通剧情物品与类别退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_STORY_ITEMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_STORY_ITEMS}
+RESTORED_SPELL_SEAL=json.loads((ROOT/'reports/恢复既有福巴哈印记专名.json').read_text(encoding='utf-8'))['changes']
+RESTORED_SPELL_SEAL_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in RESTORED_SPELL_SEAL}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in RESTORED_SPELL_SEAL_BEFORE:
+  before,after=RESTORED_SPELL_SEAL_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_STORY_ITEMS_BEFORE:
   before,after=PLAIN_STORY_ITEMS_BEFORE[key]
   if value==after:value=before

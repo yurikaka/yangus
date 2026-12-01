@@ -754,7 +754,8 @@ class TermTokenTests(unittest.TestCase):
  def test_generic_story_items_removed_and_monster_names_kept(self):
   registry=term_tokens.load_registry();old=registry_before_story_items_cleanup(registry)
   report=json.loads((ROOT/'reports/名称表中普通剧情物品与类别退出术语管理.json').read_text(encoding='utf-8'))
-  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  removed={e['source'] for e in report['removed_entries']} - {'フバーハの印'}
+  self.assertTrue(removed.isdisjoint(registry['internal']))
   for e in report['glossary_changes']+report['atlas_changes']+report['changes']:
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   rows=[e['after'] for e in report['changes'] if '{{term:atlas:スライム}}' in e['after']]
@@ -785,10 +786,20 @@ class TermTokenTests(unittest.TestCase):
   rows=[e['after'] for e in report['changes'] if '{{term:internal:倉庫}}' in e['after']]
   self.assertTrue(rows);registry['internal']['倉庫']=['新仓库']
   self.assertTrue(all('新仓库' in term_tokens.expand(t,registry) for t in rows))
+ def test_existing_fubaha_spell_seal_is_restored(self):
+  registry=term_tokens.load_registry()
+  report=json.loads((ROOT/'reports/恢复既有福巴哈印记专名.json').read_text(encoding='utf-8'))
+  self.assertEqual(term_tokens.expand('{{term:internal:フバーハの印}}',registry),'福巴哈之印')
+  self.assertNotIn('フバーハ',registry['internal'])
+  for c in report['changes']:
+   row=json.loads((ROOT/c['path']).read_text(encoding='utf-8'))[c['entry']]
+   self.assertEqual(row['translation'],c['after'])
+   self.assertEqual(term_tokens.expand(c['after'],registry),c['before'])
  def test_generic_seal_descriptions_removed_and_monster_name_kept(self):
   registry=term_tokens.load_registry();old=registry_before_seals_cleanup(registry)
   report=json.loads((ROOT/'reports/名称表中普通印记描述退出术语管理.json').read_text(encoding='utf-8'))
-  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  removed={e['source'] for e in report['removed_entries']} - {'フバーハの印'}
+  self.assertTrue(removed.isdisjoint(registry['internal']))
   for e in report['glossary_changes']+report['atlas_changes']+report['changes']:
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   rows=[e['after'] for e in report['changes'] if '{{term:atlas:スライム}}' in e['after']]

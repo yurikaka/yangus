@@ -1,0 +1,49 @@
+{
+  "baseline_commit": "201b9bedaa3c90b9a7ab8f543ed9e19d2a41ff25",
+  "reason": "核对术语筛选没有新增词条；恢复的フバーハの印在清理前已存在。",
+  "registries": {
+    "translation/glossary_internal.json": {
+      "baseline_sha256": "7e313b90be1ddc152afad4718488509bcc3342fbc0f3bfb3d3ba6112971cc2ca",
+      "current_sha256": "2993d50b08752031b7ca31c468125416e4689ca3d4ba2dd1f4400eb43310f261",
+      "baseline_count": 1898,
+      "current_count": 1029,
+      "added": [],
+      "removed_count": 869
+    },
+    "translation/glossary_monster_atlas.json": {
+      "baseline_sha256": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
+      "current_sha256": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
+      "baseline_count": 1103,
+      "current_count": 1103,
+      "added": [],
+      "removed_count": 0
+    }
+  },
+  "removed_term_seed_matches": [
+    {
+      "report": "reports/名称表中普通印记描述退出术语管理.json",
+      "source": "フバーハの印",
+      "matched_seed_terms": [
+        "フバーハ"
+      ],
+      "decision": "已恢复原词条"
+    },
+    {
+      "report": "reports/普通斗志状态及描述称号退出术语管理.json",
+      "source": "ハイテンション",
+      "matched_seed_terms": [
+        "テンション"
+      ],
+      "decision": "普通战斗状态描述"
+    },
+    {
+      "report": "reports/普通斗志状态及描述称号退出术语管理.json",
+      "source": "スーパーハイテンション",
+      "matched_seed_terms": [
+        "テンション"
+      ],
+      "decision": "普通战斗状态描述"
+    }
+  ],
+  "limitations": "子串扫描只是回查线索；既有术语表未收录的专名不会被此检查发现，亦不能单凭名称表证明符合范围。"
+}
