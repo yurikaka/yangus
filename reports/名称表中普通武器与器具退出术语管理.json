@@ -1,0 +1,218 @@
+{
+  "reason": "名称表中的普通武器及器具用途效果描述退出术语管理；保留本作和DQ系列专名。",
+  "reasons": {
+    "ハンターソード": "普通武器的形状、用途、效果或使用者描述，现有来源未提供本作或DQ系列独有名称证据。",
+    "やいばの盾": "普通武器的形状、用途、效果或使用者描述，现有来源未提供本作或DQ系列独有名称证据。",
+    "封印剣": "普通武器的形状、用途、效果或使用者描述，现有来源未提供本作或DQ系列独有名称证据。",
+    "インセクトキラー": "普通武器的形状、用途、效果或使用者描述，现有来源未提供本作或DQ系列独有名称证据。",
+    "ものしりの杖": "普通武器的形状、用途、效果或使用者描述，现有来源未提供本作或DQ系列独有名称证据。",
+    "ベビーフォーク": "普通武器的形状、用途、效果或使用者描述，现有来源未提供本作或DQ系列独有名称证据。",
+    "ウィンドスピア": "普通武器的形状、用途、效果或使用者描述，现有来源未提供本作或DQ系列独有名称证据。",
+    "げんわくの剣": "普通武器的形状、用途、效果或使用者描述，现有来源未提供本作或DQ系列独有名称证据。"
+  },
+  "removed_entries": [
+    {
+      "source": "ハンターソード",
+      "translations": [
+        "猎人剑"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "やいばの盾",
+      "translations": [
+        "利刃之盾"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "封印剣",
+      "translations": [
+        "封印剑"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "インセクトキラー",
+      "translations": [
+        "杀虫剑"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ものしりの杖",
+      "translations": [
+        "博识之杖"
+      ],
+      "category": "道具",
+      "status": "项目暂定",
+      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
+      "notes": "外部术语表有日文但无中文；现用译法非官方认证。"
+    },
+    {
+      "source": "ベビーフォーク",
+      "translations": [
+        "宝贝叉"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "ウィンドスピア",
+      "translations": [
+        "风之矛"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    },
+    {
+      "source": "げんわくの剣",
+      "translations": [
+        "幻惑剑"
+      ],
+      "category": "道具",
+      "status": "游戏道具名称表现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具名称表",
+      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
+    }
+  ],
+  "glossary_changes": [],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 383,
+      "id": "01:0017",
+      "before": "{{term:internal:やいばの盾}}",
+      "after": "利刃之盾"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 419,
+      "id": "00:0002",
+      "before": "{{term:internal:インセクトキラー}}",
+      "after": "杀虫剑"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 420,
+      "id": "00:0003",
+      "before": "{{term:internal:ウィンドスピア}}",
+      "after": "风之矛"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 427,
+      "id": "00:0010",
+      "before": "{{term:internal:げんわくの剣}}",
+      "after": "幻惑剑"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 451,
+      "id": "00:0034",
+      "before": "{{term:internal:ハンターソード}}",
+      "after": "猎人剑"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 452,
+      "id": "00:0035",
+      "before": "{{term:internal:封印剣}}",
+      "after": "封印剑"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 455,
+      "id": "00:0038",
+      "before": "{{term:internal:ベビーフォーク}}",
+      "after": "宝贝叉"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 683,
+      "id": "0b:0043",
+      "before": "{{term:internal:ものしりの杖}}",
+      "after": "博识之杖"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3845,
+      "id": "eb:0036",
+      "before": "{{term:internal:ものしりの杖}}",
+      "after": "博识之杖"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1755,
+      "id": "82:0076",
+      "before": "{{term:internal:ベビーフォーク}}（临时）！",
+      "after": "宝贝叉（临时）！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2004,
+      "id": "82:0179",
+      "before": "{{term:internal:ウィンドスピア}}（临时？）",
+      "after": "风之矛（临时？）"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2075,
+      "id": "82:0210",
+      "before": "{{term:internal:インセクトキラー}}（临时）！",
+      "after": "杀虫剑（临时）！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3566,
+      "id": "83:1168",
+      "before": "{{term:internal:ものしりの杖}}把它登记到≪",
+      "after": "博识之杖把它登记到≪"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3586,
+      "id": "83:1173",
+      "before": "{{term:internal:ものしりの杖}}把它登记到≪",
+      "after": "博识之杖把它登记到≪"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 874,
+      "id": "83:0158",
+      "before": "{{term:internal:ものしりの杖}}",
+      "after": "博识之杖"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 602,
+      "id": "83:0104",
+      "before": "{{term:internal:ものしりの杖}}增加≪",
+      "after": "博识之杖增加≪"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 613,
+      "id": "83:0108",
+      "before": "{{term:internal:ものしりの杖}}增加≪",
+      "after": "博识之杖增加≪"
+    }
+  ],
+  "atlas_changes": []
+}

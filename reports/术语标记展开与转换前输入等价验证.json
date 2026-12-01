@@ -1,13 +1,13 @@
 {
   "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
   "atlas_sha256": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
-  "internal_sha256": "9a7b70a55dc495d552955fbd11f472c27c9866867d5505dabc20ea1c4fbfdcbb",
+  "internal_sha256": "af7cdf6d2fbe50b58035682dca1b4b2578bb896e02e0a65a292bef78345a925c",
   "method": "从Git读取转换前结构化消息及登记字幕，展开术语后比较完整JSON；仅对明确列出的原始字节恒等编辑进行归一化，构建时核对源字节。",
   "limitations": "仅证明当前术语库下数据等价，不保证后续更改译名的语义或画面；图片内容和未登记文本不在此检查中。",
   "count": {
     "files": 69,
     "rows": 87886,
-    "tagged_rows": 26284,
+    "tagged_rows": 26267,
     "mismatched_files": 0
   },
   "files": [
@@ -32,7 +32,7 @@
     {
       "path": "translation/part21_full_draft.json",
       "baseline_sha256": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
-      "tagged_sha256": "76cb03462abfc1341307cca5804830843d9e6b06e6e6f81aac12ec7129e2db63",
+      "tagged_sha256": "18494e46943e7623a3032ef13bf2b690e8d9dc196634d48a93f0d184d80bdea8",
       "rows": 4888,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [
@@ -55,25 +55,25 @@
           "translation": "水"
         }
       ],
-      "tagged_rows": 1468
+      "tagged_rows": 1459
     },
     {
       "path": "translation/battle_messages_draft.json",
       "baseline_sha256": "ae71e05da288e5237695e3f980681a9ac9dece5cffd70a9a189d60902c9b5dc1",
-      "tagged_sha256": "63e4b11f546bcf9d404414926978a54e219f7bf7a5aa6539020419c002a3a50b",
+      "tagged_sha256": "5ba0dc3c0b635ddbb00868c2c531109f6510bf95c3c3f89948fe43af98c17724",
       "rows": 14889,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 1925
+      "tagged_rows": 1922
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
       "baseline_sha256": "5e3c3b1c98e57c7c5035a000064b2f2a247febc263baeafb987b29f4ddde60c0",
-      "tagged_sha256": "35696d16971ab15bf743fecf1f62597db352a19bc35a58310f2db6dd10fbc6fd",
+      "tagged_sha256": "3f2cb77ec25e7fa49d769a48788f8fee41694249bc4ccf4208e0b4705f202827",
       "rows": 5126,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 1720
+      "tagged_rows": 1718
     },
     {
       "path": "translation/shared_scenes/slot-4743.json",
@@ -87,11 +87,11 @@
     {
       "path": "translation/shared_scenes/slot-4744.json",
       "baseline_sha256": "2eb5befeeb29e88a74fdc9780d956428ff97ba370ad8ae85fe47e993ca6d3804",
-      "tagged_sha256": "4e9e92e92977f35fedce41d4e74bb9b25e658fd1652db9fb39eadc5071d55121",
+      "tagged_sha256": "040143228d9d908dbc5925492ef1d50ad4c3ed0a52c3d0192c425dd8bc760a18",
       "rows": 1338,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 510
+      "tagged_rows": 509
     },
     {
       "path": "translation/shared_scenes/slot-4745.json",
@@ -186,11 +186,11 @@
     {
       "path": "translation/shared_scenes/slot-4758.json",
       "baseline_sha256": "16167c95d97d66e7c59ff50d1732d077e18a7d57bc672b9b39c294a7f0e597c9",
-      "tagged_sha256": "85eb9ff661db55ea021dac7675def7db9fdf6993bb77ab32e33b9bc348a5473c",
+      "tagged_sha256": "cd7decbf4b32bd693536885590fe8619090ac77a7d03c089108803ac954a3fae",
       "rows": 1208,
       "expanded_equals_baseline": true,
       "identity_raw_additions": [],
-      "tagged_rows": 366
+      "tagged_rows": 364
     },
     {
       "path": "translation/shared_scenes/slot-4766.json",
