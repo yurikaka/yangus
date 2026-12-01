@@ -2,11 +2,11 @@
   "method": "逐项按文件、编号、位置、源词、原文、译文和标记匹配审查记录，变化即视为未判断。",
   "limitations": "仅覆盖二字词条的异写候选；不覆盖单字、未入库名称及现译相同但未绑定的情况。",
   "input_sha256": {
-    "reports/两字原文名称异写候选.json": "d531181f97bc8c4dbf102326aeef4510c1ac8c59943b691966a02e563eb97c34",
+    "reports/两字原文名称异写候选.json": "ee9d1f247aee1587862f42b4ea3d65ef10c0d25cd0dc501485e5ad139e6827bd",
     "reports/两字候选子串与骑乘判断.json": "3bc41bbe916c11a0c1ca07d3a2b5ae94288ccd75c7e49e32890ed6dc8eeaf2cf"
   },
   "counts": {
-    "不绑定": 294
+    "不绑定": 292
   },
   "entries": [
     {
@@ -578,28 +578,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "ee:0012",
-      "entries": [
-        3962
-      ],
-      "domain": "internal",
-      "source_term": "マヒ",
-      "decision": "不绑定",
-      "reason": "マヒャド及マヒャドぎり是独立冰系咒文或技能，不是麻痹状态。"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "ee:0041",
-      "entries": [
-        3991
-      ],
-      "domain": "internal",
-      "source_term": "マヒ",
-      "decision": "不绑定",
-      "reason": "マヒャド及マヒャドぎり是独立冰系咒文或技能，不是麻痹状态。"
     },
     {
       "path": "translation/battle_messages_draft.json",

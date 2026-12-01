@@ -1,0 +1,4309 @@
+{
+  "reason": "职业或敬称加人名、普通教程标题、状态与物体通称并非专有名称；展开普通部分并保留嵌套人物、地点、技能、具名物品及作品标题标记。实际曲目标题“戦闘勝利”和特定角色称号“モンスターじいさん”继续保留。",
+  "removed_entries": [
+    {
+      "source": "銘",
+      "category": "系统机制",
+      "basis": "4746 雕刻家对话与 7c 说明；复活之铭为既定机制名",
+      "translations": [
+        "铭文"
+      ],
+      "status": "项目审查定稿",
+      "notes": "装备刻字、出售提示和雕刻服务说明统一用“铭文”。完整机制专名“復活の銘”固定为“复活之铭”。根据共享文本 7b:0039、7b:0040、7c:0040 和 4746 雕刻对话作项目编辑判断。"
+    },
+    {
+      "source": "ハウス",
+      "translations": [
+        "小屋"
+      ],
+      "category": "地点名称后缀",
+      "status": "项目审查定稿",
+      "basis": "原版 403000000000 动态前缀；4742 83:0506／1053／1667，4746 83:0421／0430，4753 83:0363",
+      "notes": "在这些地点相关记录中作为 403000000000 动态前缀之后的屋名后缀。保留前缀变量，其他复合名称另按完整词条处理。"
+    },
+    {
+      "source": "マヒ",
+      "translations": [
+        "麻痹"
+      ],
+      "category": "异常状态",
+      "status": "项目审查定稿",
+      "basis": "战斗对白 8c:2152／2210／2222；part21_full_draft.json 状态与道具表",
+      "notes": "简体写作「麻痹」，针和种子等复合名称沿用完整词条。",
+      "variant_replacements": {
+        "麻痺": "麻痹"
+      }
+    },
+    {
+      "source": "大工のカーペー",
+      "translations": [
+        "木匠{{term:internal:カーペー}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "道具屋キュリオ",
+      "translations": [
+        "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}",
+        "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+        "{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。 保留职业、店名及姓名之间不同语境写法，所有变体仍递归引用组成词。"
+    },
+    {
+      "source": "武器屋アムズ",
+      "translations": [
+        "{{term:internal:武器屋|0}}{{term:internal:アムズ}}",
+        "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。 保留职业、店名及姓名之间不同语境写法，所有变体仍递归引用组成词。"
+    },
+    {
+      "source": "鍛冶屋ブラミ",
+      "translations": [
+        "铁匠{{term:internal:ブラミ}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "村長シュロ",
+      "translations": [
+        "村长{{term:internal:シュロ}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "保険屋ランス",
+      "translations": [
+        "保险店{{term:internal:ランス}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+    },
+    {
+      "source": "魔法屋マギー",
+      "translations": [
+        "{{term:internal:魔法屋|0}}{{term:internal:マギー}}",
+        "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+        "{{term:internal:魔法屋|0}}的{{term:internal:マギー}}"
+      ],
+      "category": "角色称谓",
+      "status": "游戏角色表现用译名，待语义审查",
+      "basis": "part21_full_draft.json 角色名称表",
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。 保留职业、店名及姓名之间不同语境写法，所有变体仍递归引用组成词。"
+    },
+    {
+      "source": "ミスターキュリオ",
+      "translations": [
+        "{{term:internal:キュリオ}}先生"
+      ],
+      "category": "角色称谓",
+      "status": "游戏现用译名，待来源和语义审查",
+      "basis": "slot-4744 83:0123 与 83:0125；保留姓名依赖和现用敬称。",
+      "notes": "完整称谓可单独调整，默认沿用其组成术语。"
+    },
+    {
+      "source": "睡眠ガス",
+      "translations": [
+        "睡眠气体"
+      ],
+      "category": "战斗效果",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "战斗消息 81:0276",
+      "notes": "保留当前“睡眠气体”表述，默认沿用睡眠词条；完整名称可独立覆盖。"
+    },
+    {
+      "source": "ドクのワナ",
+      "translations": [
+        "中毒陷阱"
+      ],
+      "category": "陷阱描述",
+      "status": "游戏现用译名，具体陷阱身份待机制证据",
+      "basis": "歌尔达回忆对白 83:0703 及重复场景",
+      "notes": "原文明确指毒陷阱；独立管理完整描述，并递归引用陷阱通称。尚不能等同名称表中的毒箭陷阱。"
+    },
+    {
+      "source": "戦闘",
+      "translations": [
+        "战斗"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "方向転換",
+      "translations": [
+        "转换方向"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "ヤンガスのレベル",
+      "translations": [
+        "{{term:atlas:ヤンガス}}的等级"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "仲間の信頼度",
+      "translations": [
+        "伙伴的信赖度"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "仲間のめいれい",
+      "translations": [
+        "伙伴的指令"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "仲間のレベル",
+      "translations": [
+        "伙伴的等级"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "がったい状態「乗せる」",
+      "translations": [
+        "合体状态「头顶」"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "がったい状態「乗る」",
+      "translations": [
+        "合体状态「骑乘」"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "がったい状態「融合」",
+      "translations": [
+        "合体状态「融合」"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "がったい状態「つかまる」",
+      "translations": [
+        "合体状态「{{term:internal:つかまる}}」"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    },
+    {
+      "source": "隠し秘密の通路の見つけ方",
+      "translations": [
+        "隐藏{{term:internal:秘密の通路}}的寻找方法"
+      ],
+      "category": "心得或曲目标题",
+      "status": "游戏现用译名，待语义及来源审查",
+      "basis": "原版 ea 心得标题表、菜单曲目及相同原文正文",
+      "notes": "完整标题可独立更新；默认保持已有组成词依赖与当前译文。"
+    }
+  ],
+  "glossary_changes": [
+    {
+      "source": "マヒのたね",
+      "variant": 0,
+      "before": "{{term:internal:マヒ}}种子",
+      "after": "麻痹种子"
+    },
+    {
+      "source": "マヒの巻物",
+      "variant": 0,
+      "before": "{{term:internal:マヒ}}卷轴",
+      "after": "麻痹卷轴"
+    },
+    {
+      "source": "マヒの杖",
+      "variant": 0,
+      "before": "{{term:internal:マヒ}}之杖",
+      "after": "麻痹之杖"
+    },
+    {
+      "source": "マヒむこう",
+      "variant": 0,
+      "before": "{{term:internal:マヒ}}无效",
+      "after": "麻痹无效"
+    },
+    {
+      "source": "マヒの印",
+      "variant": 0,
+      "before": "{{term:internal:マヒ}}之印",
+      "after": "麻痹之印"
+    },
+    {
+      "source": "戦闘勝利",
+      "variant": 0,
+      "before": "{{term:internal:戦闘}}胜利",
+      "after": "战斗胜利"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 279,
+      "id": "83:0142",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 329,
+      "id": "83:0167",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 129,
+      "id": "f2:0140",
+      "before": "带回{{term:internal:仲間のレベル}}",
+      "after": "带回伙伴的等级"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 186,
+      "id": "f1:0059",
+      "before": "绝对不会{{term:internal:マヒ}}",
+      "after": "绝对不会麻痹"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 90,
+      "id": "6d:0010",
+      "before": "能够抵抗{{term:internal:マヒ}}攻击。",
+      "after": "能够抵抗麻痹攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 120,
+      "id": "6d:0023",
+      "before": "可使其暂时陷入「{{term:internal:マヒ}}状态」，",
+      "after": "可使其暂时陷入「麻痹状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 863,
+      "id": "64:0014",
+      "before": "陷入「{{term:internal:マヒ}}状态」。",
+      "after": "陷入「麻痹状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1043,
+      "id": "67:0004",
+      "before": "不会{{term:internal:マヒ}}。",
+      "after": "不会麻痹。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1330,
+      "id": "6e:0024",
+      "before": "让相邻的怪物陷入「{{term:internal:マヒ}}状态」，",
+      "after": "让相邻的怪物陷入「麻痹状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1382,
+      "id": "6f:0011",
+      "before": "让怪物陷入「{{term:internal:マヒ}}状态」，",
+      "after": "让怪物陷入「麻痹状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1427,
+      "id": "6f:0038",
+      "before": "目标暂时陷入「{{term:internal:マヒ}}状态」。",
+      "after": "目标暂时陷入「麻痹状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1725,
+      "id": "80:0017",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1726,
+      "id": "80:0018",
+      "before": "{{term:internal:道具屋キュリオ|0}}",
+      "after": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1727,
+      "id": "80:0019",
+      "before": "{{term:internal:武器屋アムズ|0}}",
+      "after": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1728,
+      "id": "80:0020",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1729,
+      "id": "80:0021",
+      "before": "{{term:internal:村長シュロ}}",
+      "after": "村长{{term:internal:シュロ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1732,
+      "id": "80:0024",
+      "before": "{{term:internal:保険屋ランス}}",
+      "after": "保险店{{term:internal:ランス}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1734,
+      "id": "80:0026",
+      "before": "{{term:internal:魔法屋マギー|0}}",
+      "after": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1766,
+      "id": "80:0060",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1767,
+      "id": "80:0061",
+      "before": "{{term:internal:道具屋キュリオ|0}}",
+      "after": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1768,
+      "id": "80:0062",
+      "before": "{{term:internal:武器屋アムズ|0}}",
+      "after": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1769,
+      "id": "80:0063",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1770,
+      "id": "80:0064",
+      "before": "{{term:internal:村長シュロ}}",
+      "after": "村长{{term:internal:シュロ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1771,
+      "id": "80:0065",
+      "before": "{{term:internal:保険屋ランス}}",
+      "after": "保险店{{term:internal:ランス}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2025,
+      "id": "8d:0005",
+      "before": "陷入「{{term:internal:マヒ}}状态」。",
+      "after": "陷入「麻痹状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2143,
+      "id": "8d:0041",
+      "before": "陷入「{{term:internal:マヒ}}状态」。",
+      "after": "陷入「麻痹状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2427,
+      "id": "7d:0017",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2428,
+      "id": "7d:0018",
+      "before": "{{term:internal:道具屋キュリオ|0}}",
+      "after": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2429,
+      "id": "7d:0019",
+      "before": "{{term:internal:武器屋アムズ|0}}",
+      "after": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2430,
+      "id": "7d:0020",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2431,
+      "id": "7d:0021",
+      "before": "{{term:internal:村長シュロ}}",
+      "after": "村长{{term:internal:シュロ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2434,
+      "id": "7d:0024",
+      "before": "{{term:internal:保険屋ランス}}",
+      "after": "保险店{{term:internal:ランス}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2436,
+      "id": "7d:0026",
+      "before": "{{term:internal:魔法屋マギー|0}}",
+      "after": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2468,
+      "id": "7d:0060",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2469,
+      "id": "7d:0061",
+      "before": "{{term:internal:道具屋キュリオ|0}}",
+      "after": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2470,
+      "id": "7d:0062",
+      "before": "{{term:internal:武器屋アムズ|0}}",
+      "after": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2471,
+      "id": "7d:0063",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2472,
+      "id": "7d:0064",
+      "before": "{{term:internal:村長シュロ}}",
+      "after": "村长{{term:internal:シュロ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2473,
+      "id": "7d:0065",
+      "before": "{{term:internal:保険屋ランス}}",
+      "after": "保险店{{term:internal:ランス}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2735,
+      "id": "7e:0017",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2736,
+      "id": "7e:0018",
+      "before": "{{term:internal:道具屋キュリオ|0}}",
+      "after": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2737,
+      "id": "7e:0019",
+      "before": "{{term:internal:武器屋アムズ|0}}",
+      "after": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2738,
+      "id": "7e:0020",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2739,
+      "id": "7e:0021",
+      "before": "{{term:internal:村長シュロ}}",
+      "after": "村长{{term:internal:シュロ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2742,
+      "id": "7e:0024",
+      "before": "{{term:internal:保険屋ランス}}",
+      "after": "保险店{{term:internal:ランス}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2744,
+      "id": "7e:0026",
+      "before": "{{term:internal:魔法屋マギー|0}}",
+      "after": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2776,
+      "id": "7e:0060",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2777,
+      "id": "7e:0061",
+      "before": "{{term:internal:道具屋キュリオ|0}}",
+      "after": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2778,
+      "id": "7e:0062",
+      "before": "{{term:internal:武器屋アムズ|0}}",
+      "after": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2779,
+      "id": "7e:0063",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2780,
+      "id": "7e:0064",
+      "before": "{{term:internal:村長シュロ}}",
+      "after": "村长{{term:internal:シュロ}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2781,
+      "id": "7e:0065",
+      "before": "{{term:internal:保険屋ランス}}",
+      "after": "保险店{{term:internal:ランス}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3435,
+      "id": "e9:0003",
+      "before": "{{term:internal:マヒ}}",
+      "after": "麻痹"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3535,
+      "id": "ea:0005",
+      "before": "{{term:internal:戦闘}}",
+      "after": "战斗"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3537,
+      "id": "ea:0007",
+      "before": "{{term:internal:方向転換}}",
+      "after": "转换方向"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3541,
+      "id": "ea:0011",
+      "before": "{{term:internal:ヤンガスのレベル}}",
+      "after": "{{term:atlas:ヤンガス}}的等级"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3547,
+      "id": "ea:0017",
+      "before": "{{term:internal:仲間の信頼度}}",
+      "after": "伙伴的信赖度"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3548,
+      "id": "ea:0018",
+      "before": "{{term:internal:仲間のめいれい}}",
+      "after": "伙伴的指令"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3549,
+      "id": "ea:0019",
+      "before": "{{term:internal:仲間のレベル}}",
+      "after": "伙伴的等级"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3553,
+      "id": "ea:0023",
+      "before": "{{term:internal:がったい状態「乗せる」}}",
+      "after": "合体状态「头顶」"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3554,
+      "id": "ea:0024",
+      "before": "{{term:internal:がったい状態「乗る」}}",
+      "after": "合体状态「骑乘」"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3555,
+      "id": "ea:0025",
+      "before": "{{term:internal:がったい状態「融合」}}",
+      "after": "合体状态「融合」"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3556,
+      "id": "ea:0026",
+      "before": "{{term:internal:がったい状態「つかまる」}}",
+      "after": "合体状态「{{term:internal:つかまる}}」"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3565,
+      "id": "ea:0035",
+      "before": "{{term:internal:隠し秘密の通路の見つけ方}}",
+      "after": "隐藏{{term:internal:秘密の通路}}的寻找方法"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3836,
+      "id": "eb:0035",
+      "before": "{{term:internal:仲間の信頼度}}高的话，",
+      "after": "伙伴的信赖度高的话，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4322,
+      "id": "ef:0070",
+      "before": "治疗伙伴的{{term:internal:マヒ}}状态。",
+      "after": "治疗伙伴的麻痹状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4381,
+      "id": "ef:0092",
+      "before": "使对方{{term:internal:マヒ}}。",
+      "after": "使对方麻痹。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4475,
+      "id": "ef:0121",
+      "before": "不会陷入{{term:internal:マヒ}}状态。",
+      "after": "不会陷入麻痹状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 29,
+      "id": "81:0276",
+      "before": "{{term:internal:睡眠ガス}}出现了！",
+      "after": "睡眠气体出现了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 533,
+      "id": "81:0250",
+      "before": "对{{term:internal:マヒ}}有抗性了。",
+      "after": "对麻痹有抗性了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 535,
+      "id": "81:0251",
+      "before": "{{term:internal:マヒ}}抗性恢复原状了。",
+      "after": "麻痹抗性恢复原状了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1241,
+      "id": "81:0556",
+      "before": "{{term:internal:マヒ}}抗性消失了。",
+      "after": "麻痹抗性消失了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1744,
+      "id": "82:0071",
+      "before": "{{term:atlas:ヤンガス}}救出了{{term:internal:大工のカーペー}}！！",
+      "after": "{{term:atlas:ヤンガス}}救出了木匠{{term:internal:カーペー}}！！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1979,
+      "id": "82:0169",
+      "before": "我其实是刻『{{term:internal:銘}}』的专家波！",
+      "after": "我其实是刻『铭文』的专家波！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2001,
+      "id": "82:0178",
+      "before": "{{term:atlas:ゲルダ}}「话说回来，「{{term:internal:銘}}」到底是什么呢。",
+      "after": "{{term:atlas:ゲルダ}}「话说回来，「铭文」到底是什么呢。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2784,
+      "id": "82:0494",
+      "before": "{{term:atlas:モリー}}「这样{{term:internal:仲間の信頼度}}",
+      "after": "{{term:atlas:モリー}}「这样伙伴的信赖度"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2863,
+      "id": "82:0525",
+      "before": "看来{{term:internal:仲間のレベル}}提升了！",
+      "after": "看来伙伴的等级提升了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9925,
+      "id": "8c:2152",
+      "before": "　　尖端带着{{term:internal:マヒ}}针哦……。",
+      "after": "　　尖端带着麻痹针哦……。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10048,
+      "id": "8c:2210",
+      "before": "「中毒或{{term:internal:マヒ}}了的伙伴，",
+      "after": "「中毒或麻痹了的伙伴，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10082,
+      "id": "8c:2222",
+      "before": "「伙伴要是中毒或{{term:internal:マヒ}}了，",
+      "after": "「伙伴要是中毒或麻痹了，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 129,
+      "id": "83:1793",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 179,
+      "id": "83:1818",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 372,
+      "id": "7b:0039",
+      "before": "刻了「{{term:internal:銘}}」的物品",
+      "after": "刻了「铭文」的物品"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 373,
+      "id": "7b:0040",
+      "before": "出售刻了「{{term:internal:銘}}」的物品",
+      "after": "出售刻了「铭文」的物品"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 437,
+      "id": "7c:0038",
+      "before": "刻上「{{term:internal:銘}}」。",
+      "after": "刻上「铭文」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 438,
+      "id": "7c:0038",
+      "before": "即使把刻了「{{term:internal:銘}}」的装备品弄丢了，",
+      "after": "即使把刻了「铭文」的装备品弄丢了，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 439,
+      "id": "7c:0038",
+      "before": "只要找雕刻家{{term:internal:ランス}}搭话，就能靠「{{term:internal:銘}}」的力量",
+      "after": "只要找雕刻家{{term:internal:ランス}}搭话，就能靠「铭文」的力量"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 442,
+      "id": "7c:0038",
+      "before": "「{{term:internal:銘}}」就会消失。",
+      "after": "「铭文」就会消失。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 443,
+      "id": "7c:0039",
+      "before": "刻了「{{term:internal:銘}}」的装备品，在道具窗口中的",
+      "after": "刻了「铭文」的装备品，在道具窗口中的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 447,
+      "id": "7c:0039",
+      "before": "加上代表「{{term:internal:銘}}」的标记",
+      "after": "加上代表「铭文」的标记"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 449,
+      "id": "7c:0039",
+      "before": "如果把刻了「{{term:internal:銘}}」的东西送给伙伴，",
+      "after": "如果把刻了「铭文」的东西送给伙伴，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 453,
+      "id": "7c:0040",
+      "before": "如果把刻了「{{term:internal:銘}}」的装备品卖掉，",
+      "after": "如果把刻了「铭文」的装备品卖掉，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 454,
+      "id": "7c:0040",
+      "before": "「{{term:internal:銘}}」的效果就会失效，请注意。",
+      "after": "「铭文」的效果就会失效，请注意。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 634,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 638,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 641,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 759,
+      "id": "83:0084",
+      "before": "刻有{{term:internal:銘}}。",
+      "after": "刻有铭文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 762,
+      "id": "83:0085",
+      "before": "装着刻有{{term:internal:銘}}的东西。",
+      "after": "装着刻有铭文的东西。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 765,
+      "id": "83:0086",
+      "before": "有刻着{{term:internal:銘}}的。",
+      "after": "有刻着铭文的。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 768,
+      "id": "83:0087",
+      "before": "刻有{{term:internal:銘}}。",
+      "after": "刻有铭文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 856,
+      "id": "83:0130",
+      "before": "　　关于「{{term:internal:銘}}」的事波？",
+      "after": "　　关于「铭文」的事波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 858,
+      "id": "83:0131",
+      "before": "　　靠「{{term:internal:銘}}」的力量复活了波。",
+      "after": "　　靠「铭文」的力量复活了波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 860,
+      "id": "83:0132",
+      "before": "{{term:internal:ランス}}「那么，要刻「{{term:internal:銘}}」波？",
+      "after": "{{term:internal:ランス}}「那么，要刻「铭文」波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 869,
+      "id": "83:0138",
+      "before": "{{term:internal:ランス}}「给这些装备刻{{term:internal:銘}}，",
+      "after": "{{term:internal:ランス}}「给这些装备刻铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 875,
+      "id": "83:0139",
+      "before": "　　刻着{{term:internal:銘}}波。",
+      "after": "　　刻着铭文波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 878,
+      "id": "83:0140",
+      "before": "　　等「{{term:internal:銘}}」消失了请再来波。",
+      "after": "　　等「铭文」消失了请再来波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 882,
+      "id": "83:0142",
+      "before": "　　没带什么能刻「{{term:internal:銘}}」的东西波呢。",
+      "after": "　　没带什么能刻「铭文」的东西波呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 883,
+      "id": "83:0143",
+      "before": "{{term:internal:ランス}}「要给哪件装备品刻「{{term:internal:銘}}」波？",
+      "after": "{{term:internal:ランス}}「要给哪件装备品刻「铭文」波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 888,
+      "id": "83:0146",
+      "before": "　　刻{{term:internal:銘}}要花",
+      "after": "　　刻铭文要花"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 894,
+      "id": "83:0148",
+      "before": "　　那我就给您刻「{{term:internal:銘}}」波哟。",
+      "after": "　　那我就给您刻「铭文」波哟。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 896,
+      "id": "83:0150",
+      "before": "{{term:internal:ランス}}「「{{term:internal:銘}}」只有在冒险期间",
+      "after": "{{term:internal:ランス}}「「铭文」只有在冒险期间"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 899,
+      "id": "83:0151",
+      "before": "　　一个「{{term:internal:銘}}」也没刻波。",
+      "after": "　　一个「铭文」也没刻波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 900,
+      "id": "83:0152",
+      "before": "{{term:internal:ランス}}「好，确实刻好「{{term:internal:銘}}」了波哟！",
+      "after": "{{term:internal:ランス}}「好，确实刻好「铭文」了波哟！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 905,
+      "id": "83:0155",
+      "before": "{{term:internal:ランス}}「来刻「{{term:internal:銘}}」吧，咔嚓咔嚓～！",
+      "after": "{{term:internal:ランス}}「来刻「铭文」吧，咔嚓咔嚓～！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1648,
+      "id": "83:0470",
+      "before": "　　{{term:internal:大工のカーペー}}先生吗波！？",
+      "after": "　　木匠{{term:internal:カーペー}}先生吗波！？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1683,
+      "id": "83:0481",
+      "before": "＊「{{term:internal:大工のカーペー}}先生都回来了，",
+      "after": "＊「木匠{{term:internal:カーペー}}先生都回来了，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1701,
+      "id": "83:0487",
+      "before": "　　{{term:internal:大工のカーペー}}波……。",
+      "after": "　　木匠{{term:internal:カーペー}}波……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1718,
+      "id": "83:0495",
+      "before": "　　就一直没消息的{{term:internal:大工のカーペー}}",
+      "after": "　　就一直没消息的木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1748,
+      "id": "83:0506",
+      "before": "{{term:internal:ハウス}}的",
+      "after": "小屋的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1754,
+      "id": "83:0508",
+      "before": "＊「{{term:internal:大工のカーペー}}先生都回来了，",
+      "after": "＊「木匠{{term:internal:カーペー}}先生都回来了，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2056,
+      "id": "83:0621",
+      "before": "＊「听说是{{term:internal:大工のカーペー}}为了你们",
+      "after": "＊「听说是木匠{{term:internal:カーペー}}为了你们"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2941,
+      "id": "83:0954",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2948,
+      "id": "83:0956",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2959,
+      "id": "83:0959",
+      "before": "＊「说到底『{{term:internal:銘}}』是什么波？",
+      "after": "＊「说到底『铭文』是什么波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3068,
+      "id": "83:0998",
+      "before": "{{term:internal:ランス}}「只要给你的装备刻上『{{term:internal:銘}}』",
+      "after": "{{term:internal:ランス}}「只要给你的装备刻上『铭文』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3075,
+      "id": "83:1000",
+      "before": "　　刻{{term:internal:銘}}波。",
+      "after": "　　刻铭文波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3157,
+      "id": "83:1029",
+      "before": "　　有我的『{{term:internal:銘}}』，人生就是玫瑰色。",
+      "after": "　　有我的『铭文』，人生就是玫瑰色。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3227,
+      "id": "83:1053",
+      "before": "{{term:internal:ハウス}}，",
+      "after": "小屋，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3360,
+      "id": "83:1100",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3367,
+      "id": "83:1102",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3416,
+      "id": "83:1122",
+      "before": "　　刻{{term:internal:銘}}了波！",
+      "after": "　　刻铭文了波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4383,
+      "id": "83:1461",
+      "before": "　　想念我的{{term:internal:銘}}了波。",
+      "after": "　　想念我的铭文了波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4864,
+      "id": "83:1667",
+      "before": "{{term:internal:ハウス}}！」",
+      "after": "小屋！」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4874,
+      "id": "83:1671",
+      "before": "「{{term:internal:大工のカーペー}}」。",
+      "after": "「木匠{{term:internal:カーペー}}」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 129,
+      "id": "83:0075",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 179,
+      "id": "83:0100",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 129,
+      "id": "83:0376",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 179,
+      "id": "83:0401",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 473,
+      "id": "7c:0009",
+      "before": "提升{{term:internal:仲間の信頼度}}。",
+      "after": "提升伙伴的信赖度。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 781,
+      "id": "83:0123",
+      "before": "　　就去向{{term:internal:ミスターキュリオ}}购买吧！",
+      "after": "　　就去向{{term:internal:キュリオ}}先生购买吧！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 787,
+      "id": "83:0125",
+      "before": "　　就去向{{term:internal:ミスターキュリオ}}购买吧！",
+      "after": "　　就去向{{term:internal:キュリオ}}先生购买吧！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 129,
+      "id": "83:0297",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 179,
+      "id": "83:0322",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 129,
+      "id": "83:0524",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 179,
+      "id": "83:0549",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 377,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 381,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 384,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 502,
+      "id": "83:0084",
+      "before": "刻有{{term:internal:銘}}。",
+      "after": "刻有铭文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 505,
+      "id": "83:0085",
+      "before": "装着刻有{{term:internal:銘}}的东西。",
+      "after": "装着刻有铭文的东西。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 508,
+      "id": "83:0086",
+      "before": "有刻着{{term:internal:銘}}的。",
+      "after": "有刻着铭文的。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 511,
+      "id": "83:0087",
+      "before": "刻有{{term:internal:銘}}。",
+      "after": "刻有铭文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 597,
+      "id": "83:0130",
+      "before": "　　关于「{{term:internal:銘}}」的事波？",
+      "after": "　　关于「铭文」的事波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 599,
+      "id": "83:0131",
+      "before": "　　靠「{{term:internal:銘}}」的力量复活了波。",
+      "after": "　　靠「铭文」的力量复活了波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 601,
+      "id": "83:0132",
+      "before": "{{term:internal:ランス}}「那么，要刻「{{term:internal:銘}}」波？",
+      "after": "{{term:internal:ランス}}「那么，要刻「铭文」波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 610,
+      "id": "83:0138",
+      "before": "{{term:internal:ランス}}「给这些装备刻{{term:internal:銘}}，",
+      "after": "{{term:internal:ランス}}「给这些装备刻铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 616,
+      "id": "83:0139",
+      "before": "　　刻着{{term:internal:銘}}波。",
+      "after": "　　刻着铭文波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 619,
+      "id": "83:0140",
+      "before": "　　等「{{term:internal:銘}}」消失了请再来波。",
+      "after": "　　等「铭文」消失了请再来波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 623,
+      "id": "83:0142",
+      "before": "　　没带什么能刻「{{term:internal:銘}}」的东西波呢。",
+      "after": "　　没带什么能刻「铭文」的东西波呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 624,
+      "id": "83:0143",
+      "before": "{{term:internal:ランス}}「要给哪件装备品刻「{{term:internal:銘}}」波？",
+      "after": "{{term:internal:ランス}}「要给哪件装备品刻「铭文」波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 629,
+      "id": "83:0146",
+      "before": "　　刻{{term:internal:銘}}要花",
+      "after": "　　刻铭文要花"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 635,
+      "id": "83:0148",
+      "before": "　　那我就给您刻「{{term:internal:銘}}」波哟。",
+      "after": "　　那我就给您刻「铭文」波哟。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 637,
+      "id": "83:0150",
+      "before": "{{term:internal:ランス}}「「{{term:internal:銘}}」只有在冒险期间",
+      "after": "{{term:internal:ランス}}「「铭文」只有在冒险期间"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 640,
+      "id": "83:0151",
+      "before": "　　一个「{{term:internal:銘}}」也没刻波。",
+      "after": "　　一个「铭文」也没刻波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 641,
+      "id": "83:0152",
+      "before": "{{term:internal:ランス}}「好，确实刻好「{{term:internal:銘}}」了波哟！",
+      "after": "{{term:internal:ランス}}「好，确实刻好「铭文」了波哟！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 646,
+      "id": "83:0155",
+      "before": "{{term:internal:ランス}}「来刻「{{term:internal:銘}}」吧，咔嚓咔嚓～！",
+      "after": "{{term:internal:ランス}}「来刻「铭文」吧，咔嚓咔嚓～！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 658,
+      "id": "83:0164",
+      "before": "{{term:internal:ハウス}}的",
+      "after": "小屋的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 841,
+      "id": "7b:0039",
+      "before": "刻了「{{term:internal:銘}}」的物品",
+      "after": "刻了「铭文」的物品"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 842,
+      "id": "7b:0040",
+      "before": "出售刻了「{{term:internal:銘}}」的物品",
+      "after": "出售刻了「铭文」的物品"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 906,
+      "id": "7c:0038",
+      "before": "刻上「{{term:internal:銘}}」。",
+      "after": "刻上「铭文」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 907,
+      "id": "7c:0038",
+      "before": "即使把刻了「{{term:internal:銘}}」的装备品弄丢了，",
+      "after": "即使把刻了「铭文」的装备品弄丢了，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 908,
+      "id": "7c:0038",
+      "before": "只要找雕刻家{{term:internal:ランス}}搭话，就能靠「{{term:internal:銘}}」的力量",
+      "after": "只要找雕刻家{{term:internal:ランス}}搭话，就能靠「铭文」的力量"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 911,
+      "id": "7c:0038",
+      "before": "「{{term:internal:銘}}」就会消失。",
+      "after": "「铭文」就会消失。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 912,
+      "id": "7c:0039",
+      "before": "刻了「{{term:internal:銘}}」的装备品，在道具窗口中的",
+      "after": "刻了「铭文」的装备品，在道具窗口中的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 916,
+      "id": "7c:0039",
+      "before": "加上代表「{{term:internal:銘}}」的标记",
+      "after": "加上代表「铭文」的标记"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 918,
+      "id": "7c:0039",
+      "before": "如果把刻了「{{term:internal:銘}}」的东西送给伙伴，",
+      "after": "如果把刻了「铭文」的东西送给伙伴，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 922,
+      "id": "7c:0040",
+      "before": "如果把刻了「{{term:internal:銘}}」的装备品卖掉，",
+      "after": "如果把刻了「铭文」的装备品卖掉，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 923,
+      "id": "7c:0040",
+      "before": "「{{term:internal:銘}}」的效果就会失效，请注意。",
+      "after": "「铭文」的效果就会失效，请注意。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 974,
+      "id": "83:0421",
+      "before": "{{term:internal:ハウス}}",
+      "after": "小屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 976,
+      "id": "83:0430",
+      "before": "{{term:internal:ハウス}}",
+      "after": "小屋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1003,
+      "id": "83:0169",
+      "before": "{{term:internal:ハウス}}吧。",
+      "after": "小屋吧。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 129,
+      "id": "83:0276",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 179,
+      "id": "83:0301",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 562,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 566,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 569,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 129,
+      "id": "83:0385",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 179,
+      "id": "83:0410",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 558,
+      "id": "83:0024",
+      "before": "　　刻着{{term:internal:銘}}呢",
+      "after": "　　刻着铭文呢"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 562,
+      "id": "83:0025",
+      "before": "　　装着刻了{{term:internal:銘}}的东西",
+      "after": "　　装着刻了铭文的东西"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 565,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的",
+      "after": "　　有刻着铭文的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 619,
+      "id": "83:0054",
+      "before": "　　刻着{{term:internal:銘}}呢",
+      "after": "　　刻着铭文呢"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 623,
+      "id": "83:0055",
+      "before": "　　装着刻了{{term:internal:銘}}的东西",
+      "after": "　　装着刻了铭文的东西"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 626,
+      "id": "83:0056",
+      "before": "　　有刻着{{term:internal:銘}}的",
+      "after": "　　有刻着铭文的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 796,
+      "id": "83:0174",
+      "before": "让它哔哔地{{term:internal:マヒ}}",
+      "after": "让它哔哔地麻痹"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 835,
+      "id": "83:0185",
+      "before": "让它{{term:internal:マヒ}}",
+      "after": "让它麻痹"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 129,
+      "id": "83:0346",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 179,
+      "id": "83:0371",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 696,
+      "id": "83:0130",
+      "before": "{{term:internal:ブラミ}}「{{term:internal:魔法屋マギー|2}}大概是",
+      "after": "{{term:internal:ブラミ}}「{{term:internal:魔法屋|0}}的{{term:internal:マギー}}大概是"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 1036,
+      "id": "7b:0006",
+      "before": "带{{term:internal:銘}}道具的合成",
+      "after": "带铭文道具的合成"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 1066,
+      "id": "7c:0006",
+      "before": "合成带{{term:internal:銘}}的道具后，",
+      "after": "合成带铭文的道具后，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 1067,
+      "id": "7c:0006",
+      "before": "{{term:internal:銘}}会转移到底子道具上。",
+      "after": "铭文会转移到底子道具上。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 1068,
+      "id": "7c:0006",
+      "before": "另外带{{term:internal:銘}}的道具互相合成，",
+      "after": "另外带铭文的道具互相合成，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 1069,
+      "id": "7c:0006",
+      "before": "{{term:internal:銘}}会合而为一。",
+      "after": "铭文会合而为一。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 1071,
+      "id": "7c:0006",
+      "before": "因为{{term:internal:銘}}的效果会失效，不会返还。",
+      "after": "因为铭文的效果会失效，不会返还。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 129,
+      "id": "83:0190",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 179,
+      "id": "83:0215",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 345,
+      "id": "83:0008",
+      "before": "{{term:internal:ハウス}}的",
+      "after": "小屋的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 545,
+      "id": "83:0043",
+      "before": "{{term:internal:ハウス}}等你。回见。",
+      "after": "小屋等你。回见。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 129,
+      "id": "83:0570",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 179,
+      "id": "83:0595",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 377,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 381,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 384,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 502,
+      "id": "83:0084",
+      "before": "刻有{{term:internal:銘}}。",
+      "after": "刻有铭文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 505,
+      "id": "83:0085",
+      "before": "装着刻有{{term:internal:銘}}的东西。",
+      "after": "装着刻有铭文的东西。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 508,
+      "id": "83:0086",
+      "before": "有刻着{{term:internal:銘}}的。",
+      "after": "有刻着铭文的。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 511,
+      "id": "83:0087",
+      "before": "刻有{{term:internal:銘}}。",
+      "after": "刻有铭文。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 597,
+      "id": "83:0130",
+      "before": "　　关于「{{term:internal:銘}}」的事波？",
+      "after": "　　关于「铭文」的事波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 599,
+      "id": "83:0131",
+      "before": "　　靠「{{term:internal:銘}}」的力量复活了波。",
+      "after": "　　靠「铭文」的力量复活了波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 601,
+      "id": "83:0132",
+      "before": "{{term:internal:ランス}}「那么，要刻「{{term:internal:銘}}」波？",
+      "after": "{{term:internal:ランス}}「那么，要刻「铭文」波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 610,
+      "id": "83:0138",
+      "before": "{{term:internal:ランス}}「给这些装备刻{{term:internal:銘}}，",
+      "after": "{{term:internal:ランス}}「给这些装备刻铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 616,
+      "id": "83:0139",
+      "before": "　　刻着{{term:internal:銘}}波。",
+      "after": "　　刻着铭文波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 619,
+      "id": "83:0140",
+      "before": "　　等「{{term:internal:銘}}」消失了请再来波。",
+      "after": "　　等「铭文」消失了请再来波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 623,
+      "id": "83:0142",
+      "before": "　　没带什么能刻「{{term:internal:銘}}」的东西波呢。",
+      "after": "　　没带什么能刻「铭文」的东西波呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 624,
+      "id": "83:0143",
+      "before": "{{term:internal:ランス}}「要给哪件装备品刻「{{term:internal:銘}}」波？",
+      "after": "{{term:internal:ランス}}「要给哪件装备品刻「铭文」波？"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 629,
+      "id": "83:0146",
+      "before": "　　刻{{term:internal:銘}}要花",
+      "after": "　　刻铭文要花"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 635,
+      "id": "83:0148",
+      "before": "　　那我就给您刻「{{term:internal:銘}}」波哟。",
+      "after": "　　那我就给您刻「铭文」波哟。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 637,
+      "id": "83:0150",
+      "before": "{{term:internal:ランス}}「「{{term:internal:銘}}」只有在冒险期间",
+      "after": "{{term:internal:ランス}}「「铭文」只有在冒险期间"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 640,
+      "id": "83:0151",
+      "before": "　　一个「{{term:internal:銘}}」也没刻波。",
+      "after": "　　一个「铭文」也没刻波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 641,
+      "id": "83:0152",
+      "before": "{{term:internal:ランス}}「好，确实刻好「{{term:internal:銘}}」了波哟！",
+      "after": "{{term:internal:ランス}}「好，确实刻好「铭文」了波哟！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 646,
+      "id": "83:0155",
+      "before": "{{term:internal:ランス}}「来刻「{{term:internal:銘}}」吧，咔嚓咔嚓～！",
+      "after": "{{term:internal:ランス}}「来刻「铭文」吧，咔嚓咔嚓～！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 664,
+      "id": "83:0199",
+      "before": "{{term:internal:ハウス}}的",
+      "after": "小屋的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 861,
+      "id": "7b:0039",
+      "before": "刻了「{{term:internal:銘}}」的物品",
+      "after": "刻了「铭文」的物品"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 862,
+      "id": "7b:0040",
+      "before": "出售刻了「{{term:internal:銘}}」的物品",
+      "after": "出售刻了「铭文」的物品"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 926,
+      "id": "7c:0038",
+      "before": "刻上「{{term:internal:銘}}」。",
+      "after": "刻上「铭文」。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 927,
+      "id": "7c:0038",
+      "before": "即使把刻了「{{term:internal:銘}}」的装备品弄丢了，",
+      "after": "即使把刻了「铭文」的装备品弄丢了，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 928,
+      "id": "7c:0038",
+      "before": "只要找雕刻家{{term:internal:ランス}}搭话，就能靠「{{term:internal:銘}}」的力量",
+      "after": "只要找雕刻家{{term:internal:ランス}}搭话，就能靠「铭文」的力量"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 931,
+      "id": "7c:0038",
+      "before": "「{{term:internal:銘}}」就会消失。",
+      "after": "「铭文」就会消失。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 932,
+      "id": "7c:0039",
+      "before": "刻了「{{term:internal:銘}}」的装备品，在道具窗口中的",
+      "after": "刻了「铭文」的装备品，在道具窗口中的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 936,
+      "id": "7c:0039",
+      "before": "加上代表「{{term:internal:銘}}」的标记",
+      "after": "加上代表「铭文」的标记"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 938,
+      "id": "7c:0039",
+      "before": "如果把刻了「{{term:internal:銘}}」的东西送给伙伴，",
+      "after": "如果把刻了「铭文」的东西送给伙伴，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 942,
+      "id": "7c:0040",
+      "before": "如果把刻了「{{term:internal:銘}}」的装备品卖掉，",
+      "after": "如果把刻了「铭文」的装备品卖掉，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 943,
+      "id": "7c:0040",
+      "before": "「{{term:internal:銘}}」的效果就会失效，请注意。",
+      "after": "「铭文」的效果就会失效，请注意。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1082,
+      "id": "83:0201",
+      "before": "{{term:internal:シュロ}}「承蒙相救的{{term:internal:大工のカーペー}}，",
+      "after": "{{term:internal:シュロ}}「承蒙相救的木匠{{term:internal:カーペー}}，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1432,
+      "id": "83:0363",
+      "before": "{{term:internal:ハウス}}，",
+      "after": "小屋，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 129,
+      "id": "83:0196",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 179,
+      "id": "83:0221",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 129,
+      "id": "83:0074",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 179,
+      "id": "83:0099",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 129,
+      "id": "83:0175",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 179,
+      "id": "83:0200",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 345,
+      "id": "83:0018",
+      "before": "{{term:internal:ハウス}}的",
+      "after": "小屋的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 587,
+      "id": "83:0058",
+      "before": "　　会飞的魔物，让它{{term:internal:マヒ}}",
+      "after": "　　会飞的魔物，让它麻痹"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 129,
+      "id": "83:0378",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 179,
+      "id": "83:0403",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 566,
+      "id": "83:0024",
+      "before": "　　好像刻着{{term:internal:銘}}波呢。",
+      "after": "　　好像刻着铭文波呢。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 570,
+      "id": "83:0025",
+      "before": "　　混着刻了{{term:internal:銘}}的东西波",
+      "after": "　　混着刻了铭文的东西波"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 573,
+      "id": "83:0026",
+      "before": "　　好像有刻着{{term:internal:銘}}的波",
+      "after": "　　好像有刻着铭文的波"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 129,
+      "id": "83:0078",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 179,
+      "id": "83:0103",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 129,
+      "id": "83:0978",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 179,
+      "id": "83:1003",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1750,
+      "id": "83:0671",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1751,
+      "id": "83:0671",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1752,
+      "id": "83:0672",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1753,
+      "id": "83:0672",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1789,
+      "id": "83:0686",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1790,
+      "id": "83:0686",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1791,
+      "id": "83:0687",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1792,
+      "id": "83:0687",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2091,
+      "id": "83:0814",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2224,
+      "id": "83:0866",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2225,
+      "id": "83:0867",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 129,
+      "id": "83:0753",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 179,
+      "id": "83:0778",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1686,
+      "id": "83:0446",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1687,
+      "id": "83:0446",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1688,
+      "id": "83:0447",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1689,
+      "id": "83:0447",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1725,
+      "id": "83:0461",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1726,
+      "id": "83:0461",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1727,
+      "id": "83:0462",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1728,
+      "id": "83:0462",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2027,
+      "id": "83:0589",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2160,
+      "id": "83:0641",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2161,
+      "id": "83:0642",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 129,
+      "id": "83:0757",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 179,
+      "id": "83:0782",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1686,
+      "id": "83:0450",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1687,
+      "id": "83:0450",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1688,
+      "id": "83:0451",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1689,
+      "id": "83:0451",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1725,
+      "id": "83:0465",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1726,
+      "id": "83:0465",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1727,
+      "id": "83:0466",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1728,
+      "id": "83:0466",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2027,
+      "id": "83:0593",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2160,
+      "id": "83:0645",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2161,
+      "id": "83:0646",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 129,
+      "id": "83:0758",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 179,
+      "id": "83:0783",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1686,
+      "id": "83:0451",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1687,
+      "id": "83:0451",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1688,
+      "id": "83:0452",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1689,
+      "id": "83:0452",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1725,
+      "id": "83:0466",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1726,
+      "id": "83:0466",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1727,
+      "id": "83:0467",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1728,
+      "id": "83:0467",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2027,
+      "id": "83:0594",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2160,
+      "id": "83:0646",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2161,
+      "id": "83:0647",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 129,
+      "id": "83:0769",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 179,
+      "id": "83:0794",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1687,
+      "id": "83:0462",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1688,
+      "id": "83:0462",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1689,
+      "id": "83:0463",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1690,
+      "id": "83:0463",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1726,
+      "id": "83:0477",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1727,
+      "id": "83:0477",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1728,
+      "id": "83:0478",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1729,
+      "id": "83:0478",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2028,
+      "id": "83:0605",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2161,
+      "id": "83:0657",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2162,
+      "id": "83:0658",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 129,
+      "id": "83:0753",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 179,
+      "id": "83:0778",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1686,
+      "id": "83:0446",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1687,
+      "id": "83:0446",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1688,
+      "id": "83:0447",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1689,
+      "id": "83:0447",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1725,
+      "id": "83:0461",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1726,
+      "id": "83:0461",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1727,
+      "id": "83:0462",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1728,
+      "id": "83:0462",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2027,
+      "id": "83:0589",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2160,
+      "id": "83:0641",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2161,
+      "id": "83:0642",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 129,
+      "id": "83:0747",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 179,
+      "id": "83:0772",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1686,
+      "id": "83:0440",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1687,
+      "id": "83:0440",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1688,
+      "id": "83:0441",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1689,
+      "id": "83:0441",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1725,
+      "id": "83:0455",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1726,
+      "id": "83:0455",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1727,
+      "id": "83:0456",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1728,
+      "id": "83:0456",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2027,
+      "id": "83:0583",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2160,
+      "id": "83:0635",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2161,
+      "id": "83:0636",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 129,
+      "id": "83:0755",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 179,
+      "id": "83:0780",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1686,
+      "id": "83:0448",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1687,
+      "id": "83:0448",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1688,
+      "id": "83:0449",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1689,
+      "id": "83:0449",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1725,
+      "id": "83:0463",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1726,
+      "id": "83:0463",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1727,
+      "id": "83:0464",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1728,
+      "id": "83:0464",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2027,
+      "id": "83:0591",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2160,
+      "id": "83:0643",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2161,
+      "id": "83:0644",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 129,
+      "id": "83:0756",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 179,
+      "id": "83:0781",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1686,
+      "id": "83:0449",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1687,
+      "id": "83:0449",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1688,
+      "id": "83:0450",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1689,
+      "id": "83:0450",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1725,
+      "id": "83:0464",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1726,
+      "id": "83:0464",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1727,
+      "id": "83:0465",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1728,
+      "id": "83:0465",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2027,
+      "id": "83:0592",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2160,
+      "id": "83:0644",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2161,
+      "id": "83:0645",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 129,
+      "id": "83:0764",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 179,
+      "id": "83:0789",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1686,
+      "id": "83:0457",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1687,
+      "id": "83:0457",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1688,
+      "id": "83:0458",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1689,
+      "id": "83:0458",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1725,
+      "id": "83:0472",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1726,
+      "id": "83:0472",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1727,
+      "id": "83:0473",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1728,
+      "id": "83:0473",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2027,
+      "id": "83:0600",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2160,
+      "id": "83:0652",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2161,
+      "id": "83:0653",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 129,
+      "id": "83:0756",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 179,
+      "id": "83:0781",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1686,
+      "id": "83:0449",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1687,
+      "id": "83:0449",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1688,
+      "id": "83:0450",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1689,
+      "id": "83:0450",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1725,
+      "id": "83:0464",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1726,
+      "id": "83:0464",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1727,
+      "id": "83:0465",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1728,
+      "id": "83:0465",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2027,
+      "id": "83:0592",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2160,
+      "id": "83:0644",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2161,
+      "id": "83:0645",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 129,
+      "id": "83:0772",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 179,
+      "id": "83:0797",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1687,
+      "id": "83:0465",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1688,
+      "id": "83:0465",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1689,
+      "id": "83:0466",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1690,
+      "id": "83:0466",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1726,
+      "id": "83:0480",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1727,
+      "id": "83:0480",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1728,
+      "id": "83:0481",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1729,
+      "id": "83:0481",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2028,
+      "id": "83:0608",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2161,
+      "id": "83:0660",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2162,
+      "id": "83:0661",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 129,
+      "id": "83:0867",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 179,
+      "id": "83:0892",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1686,
+      "id": "83:0560",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1687,
+      "id": "83:0560",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1688,
+      "id": "83:0561",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1689,
+      "id": "83:0561",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1725,
+      "id": "83:0575",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1726,
+      "id": "83:0575",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1727,
+      "id": "83:0576",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1728,
+      "id": "83:0576",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2027,
+      "id": "83:0703",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2160,
+      "id": "83:0755",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2161,
+      "id": "83:0756",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 129,
+      "id": "83:0758",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 179,
+      "id": "83:0783",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1686,
+      "id": "83:0451",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1687,
+      "id": "83:0451",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1688,
+      "id": "83:0452",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1689,
+      "id": "83:0452",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1725,
+      "id": "83:0466",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1726,
+      "id": "83:0466",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1727,
+      "id": "83:0467",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1728,
+      "id": "83:0467",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2027,
+      "id": "83:0594",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2160,
+      "id": "83:0646",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2161,
+      "id": "83:0647",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 129,
+      "id": "83:0754",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 179,
+      "id": "83:0779",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1686,
+      "id": "83:0447",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1687,
+      "id": "83:0447",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1688,
+      "id": "83:0448",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1689,
+      "id": "83:0448",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1725,
+      "id": "83:0462",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1726,
+      "id": "83:0462",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1727,
+      "id": "83:0463",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1728,
+      "id": "83:0463",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2027,
+      "id": "83:0590",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2160,
+      "id": "83:0642",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2161,
+      "id": "83:0643",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 129,
+      "id": "83:0760",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 179,
+      "id": "83:0785",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1686,
+      "id": "83:0453",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1687,
+      "id": "83:0453",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1688,
+      "id": "83:0454",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1689,
+      "id": "83:0454",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1725,
+      "id": "83:0468",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1726,
+      "id": "83:0468",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1727,
+      "id": "83:0469",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1728,
+      "id": "83:0469",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2027,
+      "id": "83:0596",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2160,
+      "id": "83:0648",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2161,
+      "id": "83:0649",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 129,
+      "id": "83:0746",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 179,
+      "id": "83:0771",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1686,
+      "id": "83:0439",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1687,
+      "id": "83:0439",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1688,
+      "id": "83:0440",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1689,
+      "id": "83:0440",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1725,
+      "id": "83:0454",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1726,
+      "id": "83:0454",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1727,
+      "id": "83:0455",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1728,
+      "id": "83:0455",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2027,
+      "id": "83:0582",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2160,
+      "id": "83:0634",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2161,
+      "id": "83:0635",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 129,
+      "id": "83:0745",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 179,
+      "id": "83:0770",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1686,
+      "id": "83:0438",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1687,
+      "id": "83:0438",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1688,
+      "id": "83:0439",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1689,
+      "id": "83:0439",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1725,
+      "id": "83:0453",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1726,
+      "id": "83:0453",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1727,
+      "id": "83:0454",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1728,
+      "id": "83:0454",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2027,
+      "id": "83:0581",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2160,
+      "id": "83:0633",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2161,
+      "id": "83:0634",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 129,
+      "id": "83:0738",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 179,
+      "id": "83:0763",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 375,
+      "id": "83:0024",
+      "before": "　　好像刻有{{term:internal:銘}}，",
+      "after": "　　好像刻有铭文，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 379,
+      "id": "83:0025",
+      "before": "　　装着刻有{{term:internal:銘}}的东西，",
+      "after": "　　装着刻有铭文的东西，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 382,
+      "id": "83:0026",
+      "before": "　　有刻着{{term:internal:銘}}的，",
+      "after": "　　有刻着铭文的，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1657,
+      "id": "83:0431",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1658,
+      "id": "83:0431",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1659,
+      "id": "83:0432",
+      "before": "{{term:internal:道具屋キュリオ|1}}",
+      "after": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1660,
+      "id": "83:0432",
+      "before": "{{term:internal:大工のカーペー}}",
+      "after": "木匠{{term:internal:カーペー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1696,
+      "id": "83:0446",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1697,
+      "id": "83:0446",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1698,
+      "id": "83:0447",
+      "before": "{{term:internal:武器屋アムズ|1}}",
+      "after": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1699,
+      "id": "83:0447",
+      "before": "{{term:internal:鍛冶屋ブラミ}}",
+      "after": "铁匠{{term:internal:ブラミ}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1998,
+      "id": "83:0574",
+      "before": "　　居然会踩{{term:internal:ドクのワナ}}",
+      "after": "　　居然会踩中毒陷阱"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2131,
+      "id": "83:0626",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2132,
+      "id": "83:0627",
+      "before": "{{term:internal:魔法屋マギー|1}}",
+      "after": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 204,
+      "id": "83:0150",
+      "before": "　　{{term:internal:道具屋キュリオ|2}}小店』",
+      "after": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 254,
+      "id": "83:0175",
+      "before": "　　　　{{term:internal:村長シュロ}}敬上』",
+      "after": "　　　　村长{{term:internal:シュロ}}敬上』"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_01.json",
+      "entry": 11,
+      "id": null,
+      "before": "「千万别弄碎了　快把{{term:internal:銘}}刻上～」",
+      "after": "「千万别弄碎了　快把铭文刻上～」"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 0,
+      "id": null,
+      "before": "在{{term:internal:村長シュロ}}的召集下",
+      "after": "在村长{{term:internal:シュロ}}的召集下"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_06.json",
+      "entry": 16,
+      "id": null,
+      "before": "「千万别弄碎了　快把{{term:internal:銘}}刻上～」",
+      "after": "「千万别弄碎了　快把铭文刻上～」"
+    }
+  ],
+  "reference_counts": {
+    "マヒ": 28,
+    "戦闘": 2,
+    "道具屋キュリオ": 80,
+    "村長シュロ": 43,
+    "仲間のレベル": 3,
+    "大工のカーペー": 57,
+    "武器屋アムズ": 44,
+    "鍛冶屋ブラミ": 44,
+    "保険屋ランス": 6,
+    "魔法屋マギー": 42,
+    "方向転換": 1,
+    "ヤンガスのレベル": 1,
+    "仲間の信頼度": 4,
+    "仲間のめいれい": 1,
+    "がったい状態「乗せる」": 1,
+    "がったい状態「乗る」": 1,
+    "がったい状態「融合」": 1,
+    "がったい状態「つかまる」": 1,
+    "隠し秘密の通路の見つけ方": 1,
+    "睡眠ガス": 1,
+    "銘": 181,
+    "ハウス": 12,
+    "ミスターキュリオ": 2,
+    "ドクのワナ": 19
+  }
+}

@@ -777,7 +777,7 @@
     "id": "83:0570",
     "span": 2,
     "source": "　　　　　　　　　　　道具屋　キュリオの店』",
-    "translation": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    "translation": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
   },
   {
     "id": "83:0571",
@@ -1077,7 +1077,7 @@
     "id": "83:0595",
     "span": 1,
     "source": "　　　　　　　　　　　　　　村長シュロより』",
-    "translation": "　　　　{{term:internal:村長シュロ}}敬上』"
+    "translation": "　　　　村长{{term:internal:シュロ}}敬上』"
   },
   {
     "id": "83:0596",
@@ -2265,7 +2265,7 @@
     "id": "83:0024",
     "span": 2,
     "source": "　　銘がついているようだが",
-    "translation": "　　好像刻有{{term:internal:銘}}，"
+    "translation": "　　好像刻有铭文，"
   },
   {
     "id": "83:0024",
@@ -2289,7 +2289,7 @@
     "id": "83:0025",
     "span": 2,
     "source": "　　銘がついているものが　入っているが",
-    "translation": "　　装着刻有{{term:internal:銘}}的东西，"
+    "translation": "　　装着刻有铭文的东西，"
   },
   {
     "id": "83:0025",
@@ -2307,7 +2307,7 @@
     "id": "83:0026",
     "span": 1,
     "source": "　　銘がついているものがあるが",
-    "translation": "　　有刻着{{term:internal:銘}}的，"
+    "translation": "　　有刻着铭文的，"
   },
   {
     "id": "83:0026",
@@ -3015,7 +3015,7 @@
     "id": "83:0084",
     "span": 1,
     "source": "銘がついています。",
-    "translation": "刻有{{term:internal:銘}}。"
+    "translation": "刻有铭文。"
   },
   {
     "id": "83:0084",
@@ -3033,7 +3033,7 @@
     "id": "83:0085",
     "span": 1,
     "source": "銘がついているものが　入っています。",
-    "translation": "装着刻有{{term:internal:銘}}的东西。"
+    "translation": "装着刻有铭文的东西。"
   },
   {
     "id": "83:0085",
@@ -3051,7 +3051,7 @@
     "id": "83:0086",
     "span": 1,
     "source": "銘がついているものが　あります。",
-    "translation": "有刻着{{term:internal:銘}}的。"
+    "translation": "有刻着铭文的。"
   },
   {
     "id": "83:0086",
@@ -3069,7 +3069,7 @@
     "id": "83:0087",
     "span": 1,
     "source": "銘がついています。",
-    "translation": "刻有{{term:internal:銘}}。"
+    "translation": "刻有铭文。"
   },
   {
     "id": "83:0087",
@@ -3585,7 +3585,7 @@
     "id": "83:0130",
     "span": 2,
     "source": "　　しておきましょうポか？",
-    "translation": "　　关于「{{term:internal:銘}}」的事波？"
+    "translation": "　　关于「铭文」的事波？"
   },
   {
     "id": "83:0131",
@@ -3597,7 +3597,7 @@
     "id": "83:0131",
     "span": 1,
     "source": "　　銘のチカラで復活しましたポ。",
-    "translation": "　　靠「{{term:internal:銘}}」的力量复活了波。"
+    "translation": "　　靠「铭文」的力量复活了波。"
   },
   {
     "id": "83:0131",
@@ -3609,7 +3609,7 @@
     "id": "83:0132",
     "span": 0,
     "source": "ランス「さて　銘をほりますポか？",
-    "translation": "{{term:internal:ランス}}「那么，要刻「{{term:internal:銘}}」波？"
+    "translation": "{{term:internal:ランス}}「那么，要刻「铭文」波？"
   },
   {
     "id": "83:0133",
@@ -3663,7 +3663,7 @@
     "id": "83:0138",
     "span": 0,
     "source": "ランス「それらの装備品に　銘をほりますと",
-    "translation": "{{term:internal:ランス}}「给这些装备刻{{term:internal:銘}}，"
+    "translation": "{{term:internal:ランス}}「给这些装备刻铭文，"
   },
   {
     "id": "83:0138",
@@ -3699,7 +3699,7 @@
     "id": "83:0139",
     "span": 2,
     "source": "　　銘がついていますポ。",
-    "translation": "　　刻着{{term:internal:銘}}波。"
+    "translation": "　　刻着铭文波。"
   },
   {
     "id": "83:0140",
@@ -3717,7 +3717,7 @@
     "id": "83:0140",
     "span": 2,
     "source": "　　銘が消えたら　またいらしてくださいですポ。",
-    "translation": "　　等「{{term:internal:銘}}」消失了请再来波。"
+    "translation": "　　等「铭文」消失了请再来波。"
   },
   {
     "id": "83:0141",
@@ -3741,13 +3741,13 @@
     "id": "83:0142",
     "span": 1,
     "source": "　　ものを　お持ちでないようですポね。",
-    "translation": "　　没带什么能刻「{{term:internal:銘}}」的东西波呢。"
+    "translation": "　　没带什么能刻「铭文」的东西波呢。"
   },
   {
     "id": "83:0143",
     "span": 0,
     "source": "ランス「どの装備品に　銘をほりますポか？",
-    "translation": "{{term:internal:ランス}}「要给哪件装备品刻「{{term:internal:銘}}」波？"
+    "translation": "{{term:internal:ランス}}「要给哪件装备品刻「铭文」波？"
   },
   {
     "id": "83:0144",
@@ -3777,7 +3777,7 @@
     "id": "83:0146",
     "span": 2,
     "source": "　　それに銘をほりますと　",
-    "translation": "　　刻{{term:internal:銘}}要花"
+    "translation": "　　刻铭文要花"
   },
   {
     "id": "83:0146",
@@ -3813,7 +3813,7 @@
     "id": "83:0148",
     "span": 1,
     "source": "　　では銘をほらさせていただきますポよ。",
-    "translation": "　　那我就给您刻「{{term:internal:銘}}」波哟。"
+    "translation": "　　那我就给您刻「铭文」波哟。"
   },
   {
     "id": "83:0149",
@@ -3825,7 +3825,7 @@
     "id": "83:0150",
     "span": 0,
     "source": "ランス「銘は　冒険に行っている間だけ",
-    "translation": "{{term:internal:ランス}}「「{{term:internal:銘}}」只有在冒险期间"
+    "translation": "{{term:internal:ランス}}「「铭文」只有在冒险期间"
   },
   {
     "id": "83:0150",
@@ -3843,13 +3843,13 @@
     "id": "83:0151",
     "span": 1,
     "source": "　　ひとつも銘がついていませんポ。",
-    "translation": "　　一个「{{term:internal:銘}}」也没刻波。"
+    "translation": "　　一个「铭文」也没刻波。"
   },
   {
     "id": "83:0152",
     "span": 0,
     "source": "ランス「はい　たしかに銘をほりましたポよ！",
-    "translation": "{{term:internal:ランス}}「好，确实刻好「{{term:internal:銘}}」了波哟！"
+    "translation": "{{term:internal:ランス}}「好，确实刻好「铭文」了波哟！"
   },
   {
     "id": "83:0153",
@@ -3879,7 +3879,7 @@
     "id": "83:0155",
     "span": 0,
     "source": "ランス「銘をほりましょ　カリカリカ～リ！",
-    "translation": "{{term:internal:ランス}}「来刻「{{term:internal:銘}}」吧，咔嚓咔嚓～！"
+    "translation": "{{term:internal:ランス}}「来刻「铭文」吧，咔嚓咔嚓～！"
   },
   {
     "id": "83:0156",
@@ -3987,7 +3987,7 @@
     "id": "83:0199",
     "span": 1,
     "source": "ハウスの",
-    "translation": "{{term:internal:ハウス}}的"
+    "translation": "小屋的"
   },
   {
     "id": "83:0199",
@@ -5169,13 +5169,13 @@
     "id": "7b:0039",
     "span": 0,
     "source": "銘をほったもの",
-    "translation": "刻了「{{term:internal:銘}}」的物品"
+    "translation": "刻了「铭文」的物品"
   },
   {
     "id": "7b:0040",
     "span": 0,
     "source": "銘をほったものを売る",
-    "translation": "出售刻了「{{term:internal:銘}}」的物品"
+    "translation": "出售刻了「铭文」的物品"
   },
   {
     "id": "7b:0041",
@@ -5559,19 +5559,19 @@
     "id": "7c:0038",
     "span": 2,
     "source": "ことができます。",
-    "translation": "刻上「{{term:internal:銘}}」。"
+    "translation": "刻上「铭文」。"
   },
   {
     "id": "7c:0038",
     "span": 3,
     "source": "銘をほった装備品を　なくしてしまっても",
-    "translation": "即使把刻了「{{term:internal:銘}}」的装备品弄丢了，"
+    "translation": "即使把刻了「铭文」的装备品弄丢了，"
   },
   {
     "id": "7c:0038",
     "span": 4,
     "source": "彫刻家のランスに話しかけると　銘のチカラで",
-    "translation": "只要找雕刻家{{term:internal:ランス}}搭话，就能靠「{{term:internal:銘}}」的力量"
+    "translation": "只要找雕刻家{{term:internal:ランス}}搭话，就能靠「铭文」的力量"
   },
   {
     "id": "7c:0038",
@@ -5589,13 +5589,13 @@
     "id": "7c:0038",
     "span": 7,
     "source": "戻ってくると　消えてしまいます。",
-    "translation": "「{{term:internal:銘}}」就会消失。"
+    "translation": "「铭文」就会消失。"
   },
   {
     "id": "7c:0039",
     "span": 0,
     "source": "銘をほった装備品は　どうぐウィンドウの",
-    "translation": "刻了「{{term:internal:銘}}」的装备品，在道具窗口中的"
+    "translation": "刻了「铭文」的装备品，在道具窗口中的"
   },
   {
     "id": "7c:0039",
@@ -5619,7 +5619,7 @@
     "id": "7c:0039",
     "span": 4,
     "source": "銘のマークである　",
-    "translation": "加上代表「{{term:internal:銘}}」的标记"
+    "translation": "加上代表「铭文」的标记"
   },
   {
     "id": "7c:0039",
@@ -5631,7 +5631,7 @@
     "id": "7c:0039",
     "span": 6,
     "source": "銘をほったものを　仲間にあげたり",
-    "translation": "如果把刻了「{{term:internal:銘}}」的东西送给伙伴，"
+    "translation": "如果把刻了「铭文」的东西送给伙伴，"
   },
   {
     "id": "7c:0039",
@@ -5655,13 +5655,13 @@
     "id": "7c:0040",
     "span": 0,
     "source": "銘をほった装備品を売ってしまうと",
-    "translation": "如果把刻了「{{term:internal:銘}}」的装备品卖掉，"
+    "translation": "如果把刻了「铭文」的装备品卖掉，"
   },
   {
     "id": "7c:0040",
     "span": 1,
     "source": "銘の効果は切れてしまうので注意しましょう。",
-    "translation": "「{{term:internal:銘}}」的效果就会失效，请注意。"
+    "translation": "「铭文」的效果就会失效，请注意。"
   },
   {
     "id": "7c:0048",
@@ -6495,7 +6495,7 @@
     "id": "83:0201",
     "span": 0,
     "source": "シュロ「助けていただいた　大工のカーペーは",
-    "translation": "{{term:internal:シュロ}}「承蒙相救的{{term:internal:大工のカーペー}}，"
+    "translation": "{{term:internal:シュロ}}「承蒙相救的木匠{{term:internal:カーペー}}，"
   },
   {
     "id": "83:0201",
@@ -8595,7 +8595,7 @@
     "id": "83:0363",
     "span": 2,
     "source": "ハウス　に戻って",
-    "translation": "{{term:internal:ハウス}}，"
+    "translation": "小屋，"
   },
   {
     "id": "83:0363",

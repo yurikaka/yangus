@@ -543,7 +543,7 @@
     "id": "6d:0010",
     "span": 1,
     "source": "マヒ攻撃に　たえることができるようになるぞ。",
-    "translation": "能够抵抗{{term:internal:マヒ}}攻击。"
+    "translation": "能够抵抗麻痹攻击。"
   },
   {
     "id": "09:0012",
@@ -723,7 +723,7 @@
     "id": "6d:0023",
     "span": 1,
     "source": "しばらく「マヒ状態」にして",
-    "translation": "可使其暂时陷入「{{term:internal:マヒ}}状态」，"
+    "translation": "可使其暂时陷入「麻痹状态」，"
   },
   {
     "id": "6d:0023",
@@ -5181,7 +5181,7 @@
     "id": "64:0014",
     "span": 3,
     "source": "「マヒ状態」にすることがあるぞ。",
-    "translation": "陷入「{{term:internal:マヒ}}状态」。"
+    "translation": "陷入「麻痹状态」。"
   },
   {
     "id": "64:0015",
@@ -6261,7 +6261,7 @@
     "id": "67:0004",
     "span": 0,
     "source": "マヒすることがなくなるぞ。",
-    "translation": "不会{{term:internal:マヒ}}。"
+    "translation": "不会麻痹。"
   },
   {
     "id": "67:0005",
@@ -7983,7 +7983,7 @@
     "id": "6e:0024",
     "span": 1,
     "source": "となりにいるモンスターを「マヒ状態」に",
-    "translation": "让相邻的怪物陷入「{{term:internal:マヒ}}状态」，"
+    "translation": "让相邻的怪物陷入「麻痹状态」，"
   },
   {
     "id": "6e:0024",
@@ -8295,7 +8295,7 @@
     "id": "6f:0011",
     "span": 0,
     "source": "モンスターを「マヒ状態」にして",
-    "translation": "让怪物陷入「{{term:internal:マヒ}}状态」，"
+    "translation": "让怪物陷入「麻痹状态」，"
   },
   {
     "id": "6f:0011",
@@ -8565,7 +8565,7 @@
     "id": "6f:0038",
     "span": 1,
     "source": "「マヒ状態」にすることができるぞ。",
-    "translation": "目标暂时陷入「{{term:internal:マヒ}}状态」。"
+    "translation": "目标暂时陷入「麻痹状态」。"
   },
   {
     "id": "6f:0039",
@@ -10353,31 +10353,31 @@
     "id": "80:0017",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "{{term:internal:大工のカーペー}}"
+    "translation": "木匠{{term:internal:カーペー}}"
   },
   {
     "id": "80:0018",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "{{term:internal:道具屋キュリオ|0}}"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "80:0019",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "{{term:internal:武器屋アムズ|0}}"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "80:0020",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "{{term:internal:鍛冶屋ブラミ}}"
+    "translation": "铁匠{{term:internal:ブラミ}}"
   },
   {
     "id": "80:0021",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "{{term:internal:村長シュロ}}"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "80:0022",
@@ -10395,7 +10395,7 @@
     "id": "80:0024",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "{{term:internal:保険屋ランス}}"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "80:0025",
@@ -10407,7 +10407,7 @@
     "id": "80:0026",
     "span": 0,
     "source": "魔法屋マギー",
-    "translation": "{{term:internal:魔法屋マギー|0}}"
+    "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
   },
   {
     "id": "80:0027",
@@ -10599,37 +10599,37 @@
     "id": "80:0060",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "{{term:internal:大工のカーペー}}"
+    "translation": "木匠{{term:internal:カーペー}}"
   },
   {
     "id": "80:0061",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "{{term:internal:道具屋キュリオ|0}}"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "80:0062",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "{{term:internal:武器屋アムズ|0}}"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "80:0063",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "{{term:internal:鍛冶屋ブラミ}}"
+    "translation": "铁匠{{term:internal:ブラミ}}"
   },
   {
     "id": "80:0064",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "{{term:internal:村長シュロ}}"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "80:0065",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "{{term:internal:保険屋ランス}}"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "80:0066",
@@ -12153,7 +12153,7 @@
     "id": "8d:0005",
     "span": 3,
     "source": "「マヒ状態」にすることがある。",
-    "translation": "陷入「{{term:internal:マヒ}}状态」。"
+    "translation": "陷入「麻痹状态」。"
   },
   {
     "id": "8d:0006",
@@ -12861,7 +12861,7 @@
     "id": "8d:0041",
     "span": 2,
     "source": "「マヒ状態」にすることがある。",
-    "translation": "陷入「{{term:internal:マヒ}}状态」。"
+    "translation": "陷入「麻痹状态」。"
   },
   {
     "id": "8d:0042",
@@ -14565,31 +14565,31 @@
     "id": "7d:0017",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "{{term:internal:大工のカーペー}}"
+    "translation": "木匠{{term:internal:カーペー}}"
   },
   {
     "id": "7d:0018",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "{{term:internal:道具屋キュリオ|0}}"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "7d:0019",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "{{term:internal:武器屋アムズ|0}}"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "7d:0020",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "{{term:internal:鍛冶屋ブラミ}}"
+    "translation": "铁匠{{term:internal:ブラミ}}"
   },
   {
     "id": "7d:0021",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "{{term:internal:村長シュロ}}"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "7d:0022",
@@ -14607,7 +14607,7 @@
     "id": "7d:0024",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "{{term:internal:保険屋ランス}}"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "7d:0025",
@@ -14619,7 +14619,7 @@
     "id": "7d:0026",
     "span": 0,
     "source": "魔法屋マギー",
-    "translation": "{{term:internal:魔法屋マギー|0}}"
+    "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
   },
   {
     "id": "7d:0027",
@@ -14811,37 +14811,37 @@
     "id": "7d:0060",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "{{term:internal:大工のカーペー}}"
+    "translation": "木匠{{term:internal:カーペー}}"
   },
   {
     "id": "7d:0061",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "{{term:internal:道具屋キュリオ|0}}"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "7d:0062",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "{{term:internal:武器屋アムズ|0}}"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "7d:0063",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "{{term:internal:鍛冶屋ブラミ}}"
+    "translation": "铁匠{{term:internal:ブラミ}}"
   },
   {
     "id": "7d:0064",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "{{term:internal:村長シュロ}}"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "7d:0065",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "{{term:internal:保険屋ランス}}"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "7d:0066",
@@ -16413,31 +16413,31 @@
     "id": "7e:0017",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "{{term:internal:大工のカーペー}}"
+    "translation": "木匠{{term:internal:カーペー}}"
   },
   {
     "id": "7e:0018",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "{{term:internal:道具屋キュリオ|0}}"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "7e:0019",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "{{term:internal:武器屋アムズ|0}}"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "7e:0020",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "{{term:internal:鍛冶屋ブラミ}}"
+    "translation": "铁匠{{term:internal:ブラミ}}"
   },
   {
     "id": "7e:0021",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "{{term:internal:村長シュロ}}"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "7e:0022",
@@ -16455,7 +16455,7 @@
     "id": "7e:0024",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "{{term:internal:保険屋ランス}}"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "7e:0025",
@@ -16467,7 +16467,7 @@
     "id": "7e:0026",
     "span": 0,
     "source": "魔法屋マギー",
-    "translation": "{{term:internal:魔法屋マギー|0}}"
+    "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
   },
   {
     "id": "7e:0027",
@@ -16659,37 +16659,37 @@
     "id": "7e:0060",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "{{term:internal:大工のカーペー}}"
+    "translation": "木匠{{term:internal:カーペー}}"
   },
   {
     "id": "7e:0061",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "{{term:internal:道具屋キュリオ|0}}"
+    "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
   },
   {
     "id": "7e:0062",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "{{term:internal:武器屋アムズ|0}}"
+    "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
   },
   {
     "id": "7e:0063",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "{{term:internal:鍛冶屋ブラミ}}"
+    "translation": "铁匠{{term:internal:ブラミ}}"
   },
   {
     "id": "7e:0064",
     "span": 0,
     "source": "村長シュロ",
-    "translation": "{{term:internal:村長シュロ}}"
+    "translation": "村长{{term:internal:シュロ}}"
   },
   {
     "id": "7e:0065",
     "span": 0,
     "source": "保険屋ランス",
-    "translation": "{{term:internal:保険屋ランス}}"
+    "translation": "保险店{{term:internal:ランス}}"
   },
   {
     "id": "7e:0066",
@@ -20613,7 +20613,7 @@
     "id": "e9:0003",
     "span": 0,
     "source": "マヒ",
-    "translation": "{{term:internal:マヒ}}"
+    "translation": "麻痹"
   },
   {
     "id": "e9:0004",
@@ -21213,7 +21213,7 @@
     "id": "ea:0005",
     "span": 0,
     "source": "戦闘",
-    "translation": "{{term:internal:戦闘}}"
+    "translation": "战斗"
   },
   {
     "id": "ea:0006",
@@ -21225,7 +21225,7 @@
     "id": "ea:0007",
     "span": 0,
     "source": "方向転換",
-    "translation": "{{term:internal:方向転換}}"
+    "translation": "转换方向"
   },
   {
     "id": "ea:0008",
@@ -21249,7 +21249,7 @@
     "id": "ea:0011",
     "span": 0,
     "source": "ヤンガスのレベル",
-    "translation": "{{term:internal:ヤンガスのレベル}}"
+    "translation": "{{term:atlas:ヤンガス}}的等级"
   },
   {
     "id": "ea:0012",
@@ -21285,19 +21285,19 @@
     "id": "ea:0017",
     "span": 0,
     "source": "仲間の信頼度",
-    "translation": "{{term:internal:仲間の信頼度}}"
+    "translation": "伙伴的信赖度"
   },
   {
     "id": "ea:0018",
     "span": 0,
     "source": "仲間のめいれい",
-    "translation": "{{term:internal:仲間のめいれい}}"
+    "translation": "伙伴的指令"
   },
   {
     "id": "ea:0019",
     "span": 0,
     "source": "仲間のレベル",
-    "translation": "{{term:internal:仲間のレベル}}"
+    "translation": "伙伴的等级"
   },
   {
     "id": "ea:0020",
@@ -21321,25 +21321,25 @@
     "id": "ea:0023",
     "span": 0,
     "source": "がったい状態「乗せる」",
-    "translation": "{{term:internal:がったい状態「乗せる」}}"
+    "translation": "合体状态「头顶」"
   },
   {
     "id": "ea:0024",
     "span": 0,
     "source": "がったい状態「乗る」",
-    "translation": "{{term:internal:がったい状態「乗る」}}"
+    "translation": "合体状态「骑乘」"
   },
   {
     "id": "ea:0025",
     "span": 0,
     "source": "がったい状態「融合」",
-    "translation": "{{term:internal:がったい状態「融合」}}"
+    "translation": "合体状态「融合」"
   },
   {
     "id": "ea:0026",
     "span": 0,
     "source": "がったい状態「つかまる」",
-    "translation": "{{term:internal:がったい状態「つかまる」}}"
+    "translation": "合体状态「{{term:internal:つかまる}}」"
   },
   {
     "id": "ea:0027",
@@ -21393,7 +21393,7 @@
     "id": "ea:0035",
     "span": 0,
     "source": "隠し秘密の通路の見つけ方",
-    "translation": "{{term:internal:隠し秘密の通路の見つけ方}}"
+    "translation": "隐藏{{term:internal:秘密の通路}}的寻找方法"
   },
   {
     "id": "ea:0036",
@@ -23019,7 +23019,7 @@
     "id": "eb:0035",
     "span": 3,
     "source": "隠し階段の材質のニオイをかぎつけて　教えて",
-    "translation": "{{term:internal:仲間の信頼度}}高的话，"
+    "translation": "伙伴的信赖度高的话，"
   },
   {
     "id": "eb:0035",
@@ -25935,7 +25935,7 @@
     "id": "ef:0070",
     "span": 0,
     "source": "仲間のマヒ状態を治す。",
-    "translation": "治疗伙伴的{{term:internal:マヒ}}状态。"
+    "translation": "治疗伙伴的麻痹状态。"
   },
   {
     "id": "ef:0071",
@@ -26289,7 +26289,7 @@
     "id": "ef:0092",
     "span": 1,
     "source": "相手をマヒ状態にする。",
-    "translation": "使对方{{term:internal:マヒ}}。"
+    "translation": "使对方麻痹。"
   },
   {
     "id": "ef:0093",
@@ -26853,7 +26853,7 @@
     "id": "ef:0121",
     "span": 0,
     "source": "マヒ状態にならなくなる。",
-    "translation": "不会陷入{{term:internal:マヒ}}状态。"
+    "translation": "不会陷入麻痹状态。"
   },
   {
     "id": "ef:0121",

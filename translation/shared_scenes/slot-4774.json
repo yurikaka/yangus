@@ -777,7 +777,7 @@
     "id": "83:0747",
     "span": 2,
     "source": "　　　　　　　　　　　道具屋　キュリオの店』",
-    "translation": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    "translation": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
   },
   {
     "id": "83:0748",
@@ -1077,7 +1077,7 @@
     "id": "83:0772",
     "span": 1,
     "source": "　　　　　　　　　　　　　　村長シュロより』",
-    "translation": "　　　　{{term:internal:村長シュロ}}敬上』"
+    "translation": "　　　　村长{{term:internal:シュロ}}敬上』"
   },
   {
     "id": "83:0773",
@@ -2253,7 +2253,7 @@
     "id": "83:0024",
     "span": 2,
     "source": "　　銘がついているようだが",
-    "translation": "　　好像刻有{{term:internal:銘}}，"
+    "translation": "　　好像刻有铭文，"
   },
   {
     "id": "83:0024",
@@ -2277,7 +2277,7 @@
     "id": "83:0025",
     "span": 2,
     "source": "　　銘がついているものが　入っているが",
-    "translation": "　　装着刻有{{term:internal:銘}}的东西，"
+    "translation": "　　装着刻有铭文的东西，"
   },
   {
     "id": "83:0025",
@@ -2295,7 +2295,7 @@
     "id": "83:0026",
     "span": 1,
     "source": "　　銘がついているものがあるが",
-    "translation": "　　有刻着{{term:internal:銘}}的，"
+    "translation": "　　有刻着铭文的，"
   },
   {
     "id": "83:0026",
@@ -10119,25 +10119,25 @@
     "id": "83:0440",
     "span": 0,
     "source": "大工のカーペー",
-    "translation": "{{term:internal:大工のカーペー}}"
+    "translation": "木匠{{term:internal:カーペー}}"
   },
   {
     "id": "83:0440",
     "span": 1,
     "source": "道具屋キュリオ",
-    "translation": "{{term:internal:道具屋キュリオ|1}}"
+    "translation": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
   },
   {
     "id": "83:0441",
     "span": 0,
     "source": "道具屋キュリオ",
-    "translation": "{{term:internal:道具屋キュリオ|1}}"
+    "translation": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
   },
   {
     "id": "83:0441",
     "span": 1,
     "source": "大工のカーペー",
-    "translation": "{{term:internal:大工のカーペー}}"
+    "translation": "木匠{{term:internal:カーペー}}"
   },
   {
     "id": "83:0442",
@@ -10353,25 +10353,25 @@
     "id": "83:0455",
     "span": 0,
     "source": "鍛冶屋ブラミ",
-    "translation": "{{term:internal:鍛冶屋ブラミ}}"
+    "translation": "铁匠{{term:internal:ブラミ}}"
   },
   {
     "id": "83:0455",
     "span": 1,
     "source": "武器屋アムズ",
-    "translation": "{{term:internal:武器屋アムズ|1}}"
+    "translation": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
   },
   {
     "id": "83:0456",
     "span": 0,
     "source": "武器屋アムズ",
-    "translation": "{{term:internal:武器屋アムズ|1}}"
+    "translation": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
   },
   {
     "id": "83:0456",
     "span": 1,
     "source": "鍛冶屋ブラミ",
-    "translation": "{{term:internal:鍛冶屋ブラミ}}"
+    "translation": "铁匠{{term:internal:ブラミ}}"
   },
   {
     "id": "83:0457",
@@ -12165,7 +12165,7 @@
     "id": "83:0583",
     "span": 1,
     "source": "　　あろうものが　ドクのワナを",
-    "translation": "　　居然会踩{{term:internal:ドクのワナ}}"
+    "translation": "　　居然会踩中毒陷阱"
   },
   {
     "id": "83:0583",
@@ -12963,13 +12963,13 @@
     "id": "83:0635",
     "span": 1,
     "source": "魔法屋マギー",
-    "translation": "{{term:internal:魔法屋マギー|1}}"
+    "translation": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
   },
   {
     "id": "83:0636",
     "span": 0,
     "source": "魔法屋マギー",
-    "translation": "{{term:internal:魔法屋マギー|1}}"
+    "translation": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
   },
   {
     "id": "83:0636",

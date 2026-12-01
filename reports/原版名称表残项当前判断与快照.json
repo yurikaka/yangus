@@ -2,7 +2,7 @@
   "scope": "原版154槽21段指定名称组中，当前分类为字面、部分引用或特殊结构的全部记录。完整标记不证明身份或语义正确；不覆盖其他资源。",
   "method": "逐项核对现有审查记录的原文、可用译文及当前扫描，保留当前完整扫描快照；四条泛称补充逐项判断。三处场景标签身份未明，不作为排除。",
   "inputs_sha256": {
-    "reports/原版名称表术语覆盖清单.json": "87ebcf13d8cef79820f156dbab8974d92833a06ca8aae158fc38a0545f2b1297",
+    "reports/原版名称表术语覆盖清单.json": "9a9543f6922007fef15e6d76a8aed4d96b24c7f5c22fe8c71e46e6f9b53ef24a",
     "reports/名称表剩余条目审查.json": "c9a716dfa0143a637d132cfa8ec2b37758365bf35e0971d7db2d7504b366c47f",
     "reports/心得及场景名称表待审清单.json": "fd91903f9b832ac4e2b10eae2e4c341e671648d1759408540913c4e4f6b2740d"
   },
@@ -10,8 +10,8 @@
     "普通名词，暂不作为专名": 1,
     "暂不绑定完整条目": 21,
     "普通类别标签，暂不作为专名": 6,
-    "名称片段已绑定，其他数据保留": 3,
-    "非专名": 521,
+    "名称片段已绑定，其他数据保留": 45,
+    "非专名": 530,
     "保留描述": 18,
     "已绑定名称，保留结构": 3,
     "身份待证据": 3
@@ -8646,6 +8646,771 @@
       "decision": "非专名",
       "reason": "普通系统动作、物体类别或场景描述，不是本作地名或DQ系列命名技能；原中文保持不变。",
       "basis": "reports/普通系统机制与物体退出术语管理.json"
+    },
+    {
+      "id": "7d:0017",
+      "snapshot": {
+        "id": "7d:0017",
+        "source_spans": [
+          "大工のカーペー"
+        ],
+        "translation": "木匠{{term:internal:カーペー}}",
+        "expanded_translation": "木匠卡培",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0018",
+      "snapshot": {
+        "id": "7d:0018",
+        "source_spans": [
+          "道具屋キュリオ"
+        ],
+        "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}",
+        "expanded_translation": "道具店库里奥",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0019",
+      "snapshot": {
+        "id": "7d:0019",
+        "source_spans": [
+          "武器屋アムズ"
+        ],
+        "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}",
+        "expanded_translation": "武器店阿姆斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0020",
+      "snapshot": {
+        "id": "7d:0020",
+        "source_spans": [
+          "鍛冶屋ブラミ"
+        ],
+        "translation": "铁匠{{term:internal:ブラミ}}",
+        "expanded_translation": "铁匠布拉米",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0021",
+      "snapshot": {
+        "id": "7d:0021",
+        "source_spans": [
+          "村長シュロ"
+        ],
+        "translation": "村长{{term:internal:シュロ}}",
+        "expanded_translation": "村长修罗",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0024",
+      "snapshot": {
+        "id": "7d:0024",
+        "source_spans": [
+          "保険屋ランス"
+        ],
+        "translation": "保险店{{term:internal:ランス}}",
+        "expanded_translation": "保险店兰斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0026",
+      "snapshot": {
+        "id": "7d:0026",
+        "source_spans": [
+          "魔法屋マギー"
+        ],
+        "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}",
+        "expanded_translation": "魔法店麦基",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0060",
+      "snapshot": {
+        "id": "7d:0060",
+        "source_spans": [
+          "大工のカーペー"
+        ],
+        "translation": "木匠{{term:internal:カーペー}}",
+        "expanded_translation": "木匠卡培",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0061",
+      "snapshot": {
+        "id": "7d:0061",
+        "source_spans": [
+          "道具屋キュリオ"
+        ],
+        "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}",
+        "expanded_translation": "道具店库里奥",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0062",
+      "snapshot": {
+        "id": "7d:0062",
+        "source_spans": [
+          "武器屋アムズ"
+        ],
+        "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}",
+        "expanded_translation": "武器店阿姆斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0063",
+      "snapshot": {
+        "id": "7d:0063",
+        "source_spans": [
+          "鍛冶屋ブラミ"
+        ],
+        "translation": "铁匠{{term:internal:ブラミ}}",
+        "expanded_translation": "铁匠布拉米",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0064",
+      "snapshot": {
+        "id": "7d:0064",
+        "source_spans": [
+          "村長シュロ"
+        ],
+        "translation": "村长{{term:internal:シュロ}}",
+        "expanded_translation": "村长修罗",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7d:0065",
+      "snapshot": {
+        "id": "7d:0065",
+        "source_spans": [
+          "保険屋ランス"
+        ],
+        "translation": "保险店{{term:internal:ランス}}",
+        "expanded_translation": "保险店兰斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0017",
+      "snapshot": {
+        "id": "7e:0017",
+        "source_spans": [
+          "大工のカーペー"
+        ],
+        "translation": "木匠{{term:internal:カーペー}}",
+        "expanded_translation": "木匠卡培",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0018",
+      "snapshot": {
+        "id": "7e:0018",
+        "source_spans": [
+          "道具屋キュリオ"
+        ],
+        "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}",
+        "expanded_translation": "道具店库里奥",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0019",
+      "snapshot": {
+        "id": "7e:0019",
+        "source_spans": [
+          "武器屋アムズ"
+        ],
+        "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}",
+        "expanded_translation": "武器店阿姆斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0020",
+      "snapshot": {
+        "id": "7e:0020",
+        "source_spans": [
+          "鍛冶屋ブラミ"
+        ],
+        "translation": "铁匠{{term:internal:ブラミ}}",
+        "expanded_translation": "铁匠布拉米",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0021",
+      "snapshot": {
+        "id": "7e:0021",
+        "source_spans": [
+          "村長シュロ"
+        ],
+        "translation": "村长{{term:internal:シュロ}}",
+        "expanded_translation": "村长修罗",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0024",
+      "snapshot": {
+        "id": "7e:0024",
+        "source_spans": [
+          "保険屋ランス"
+        ],
+        "translation": "保险店{{term:internal:ランス}}",
+        "expanded_translation": "保险店兰斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0026",
+      "snapshot": {
+        "id": "7e:0026",
+        "source_spans": [
+          "魔法屋マギー"
+        ],
+        "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}",
+        "expanded_translation": "魔法店麦基",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0060",
+      "snapshot": {
+        "id": "7e:0060",
+        "source_spans": [
+          "大工のカーペー"
+        ],
+        "translation": "木匠{{term:internal:カーペー}}",
+        "expanded_translation": "木匠卡培",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0061",
+      "snapshot": {
+        "id": "7e:0061",
+        "source_spans": [
+          "道具屋キュリオ"
+        ],
+        "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}",
+        "expanded_translation": "道具店库里奥",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0062",
+      "snapshot": {
+        "id": "7e:0062",
+        "source_spans": [
+          "武器屋アムズ"
+        ],
+        "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}",
+        "expanded_translation": "武器店阿姆斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0063",
+      "snapshot": {
+        "id": "7e:0063",
+        "source_spans": [
+          "鍛冶屋ブラミ"
+        ],
+        "translation": "铁匠{{term:internal:ブラミ}}",
+        "expanded_translation": "铁匠布拉米",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0064",
+      "snapshot": {
+        "id": "7e:0064",
+        "source_spans": [
+          "村長シュロ"
+        ],
+        "translation": "村长{{term:internal:シュロ}}",
+        "expanded_translation": "村长修罗",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "7e:0065",
+      "snapshot": {
+        "id": "7e:0065",
+        "source_spans": [
+          "保険屋ランス"
+        ],
+        "translation": "保险店{{term:internal:ランス}}",
+        "expanded_translation": "保险店兰斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0017",
+      "snapshot": {
+        "id": "80:0017",
+        "source_spans": [
+          "大工のカーペー"
+        ],
+        "translation": "木匠{{term:internal:カーペー}}",
+        "expanded_translation": "木匠卡培",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0018",
+      "snapshot": {
+        "id": "80:0018",
+        "source_spans": [
+          "道具屋キュリオ"
+        ],
+        "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}",
+        "expanded_translation": "道具店库里奥",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0019",
+      "snapshot": {
+        "id": "80:0019",
+        "source_spans": [
+          "武器屋アムズ"
+        ],
+        "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}",
+        "expanded_translation": "武器店阿姆斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0020",
+      "snapshot": {
+        "id": "80:0020",
+        "source_spans": [
+          "鍛冶屋ブラミ"
+        ],
+        "translation": "铁匠{{term:internal:ブラミ}}",
+        "expanded_translation": "铁匠布拉米",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0021",
+      "snapshot": {
+        "id": "80:0021",
+        "source_spans": [
+          "村長シュロ"
+        ],
+        "translation": "村长{{term:internal:シュロ}}",
+        "expanded_translation": "村长修罗",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0024",
+      "snapshot": {
+        "id": "80:0024",
+        "source_spans": [
+          "保険屋ランス"
+        ],
+        "translation": "保险店{{term:internal:ランス}}",
+        "expanded_translation": "保险店兰斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0026",
+      "snapshot": {
+        "id": "80:0026",
+        "source_spans": [
+          "魔法屋マギー"
+        ],
+        "translation": "{{term:internal:魔法屋|0}}{{term:internal:マギー}}",
+        "expanded_translation": "魔法店麦基",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0060",
+      "snapshot": {
+        "id": "80:0060",
+        "source_spans": [
+          "大工のカーペー"
+        ],
+        "translation": "木匠{{term:internal:カーペー}}",
+        "expanded_translation": "木匠卡培",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0061",
+      "snapshot": {
+        "id": "80:0061",
+        "source_spans": [
+          "道具屋キュリオ"
+        ],
+        "translation": "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}",
+        "expanded_translation": "道具店库里奥",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0062",
+      "snapshot": {
+        "id": "80:0062",
+        "source_spans": [
+          "武器屋アムズ"
+        ],
+        "translation": "{{term:internal:武器屋|0}}{{term:internal:アムズ}}",
+        "expanded_translation": "武器店阿姆斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0063",
+      "snapshot": {
+        "id": "80:0063",
+        "source_spans": [
+          "鍛冶屋ブラミ"
+        ],
+        "translation": "铁匠{{term:internal:ブラミ}}",
+        "expanded_translation": "铁匠布拉米",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0064",
+      "snapshot": {
+        "id": "80:0064",
+        "source_spans": [
+          "村長シュロ"
+        ],
+        "translation": "村长{{term:internal:シュロ}}",
+        "expanded_translation": "村长修罗",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "80:0065",
+      "snapshot": {
+        "id": "80:0065",
+        "source_spans": [
+          "保険屋ランス"
+        ],
+        "translation": "保险店{{term:internal:ランス}}",
+        "expanded_translation": "保险店兰斯",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "e9:0003",
+      "snapshot": {
+        "id": "e9:0003",
+        "source_spans": [
+          "マヒ"
+        ],
+        "translation": "麻痹",
+        "expanded_translation": "麻痹",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0005",
+      "snapshot": {
+        "id": "ea:0005",
+        "source_spans": [
+          "戦闘"
+        ],
+        "translation": "战斗",
+        "expanded_translation": "战斗",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0007",
+      "snapshot": {
+        "id": "ea:0007",
+        "source_spans": [
+          "方向転換"
+        ],
+        "translation": "转换方向",
+        "expanded_translation": "转换方向",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0011",
+      "snapshot": {
+        "id": "ea:0011",
+        "source_spans": [
+          "ヤンガスのレベル"
+        ],
+        "translation": "{{term:atlas:ヤンガス}}的等级",
+        "expanded_translation": "杨格斯的等级",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0017",
+      "snapshot": {
+        "id": "ea:0017",
+        "source_spans": [
+          "仲間の信頼度"
+        ],
+        "translation": "伙伴的信赖度",
+        "expanded_translation": "伙伴的信赖度",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0018",
+      "snapshot": {
+        "id": "ea:0018",
+        "source_spans": [
+          "仲間のめいれい"
+        ],
+        "translation": "伙伴的指令",
+        "expanded_translation": "伙伴的指令",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0019",
+      "snapshot": {
+        "id": "ea:0019",
+        "source_spans": [
+          "仲間のレベル"
+        ],
+        "translation": "伙伴的等级",
+        "expanded_translation": "伙伴的等级",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0023",
+      "snapshot": {
+        "id": "ea:0023",
+        "source_spans": [
+          "がったい状態「乗せる」"
+        ],
+        "translation": "合体状态「头顶」",
+        "expanded_translation": "合体状态「头顶」",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0024",
+      "snapshot": {
+        "id": "ea:0024",
+        "source_spans": [
+          "がったい状態「乗る」"
+        ],
+        "translation": "合体状态「骑乘」",
+        "expanded_translation": "合体状态「骑乘」",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0025",
+      "snapshot": {
+        "id": "ea:0025",
+        "source_spans": [
+          "がったい状態「融合」"
+        ],
+        "translation": "合体状态「融合」",
+        "expanded_translation": "合体状态「融合」",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0026",
+      "snapshot": {
+        "id": "ea:0026",
+        "source_spans": [
+          "がったい状態「つかまる」"
+        ],
+        "translation": "合体状态「{{term:internal:つかまる}}」",
+        "expanded_translation": "合体状态「抓附」",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
+    },
+    {
+      "id": "ea:0035",
+      "snapshot": {
+        "id": "ea:0035",
+        "source_spans": [
+          "隠し秘密の通路の見つけ方"
+        ],
+        "translation": "隐藏{{term:internal:秘密の通路}}的寻找方法",
+        "expanded_translation": "隐藏秘密通道的寻找方法",
+        "status": "部分术语引用待审"
+      },
+      "decision": "名称片段已绑定，其他数据保留",
+      "reason": "普通教程标题、状态或职业敬称；包含人物或技能专名的片段已保留标记，原译文不变。",
+      "basis": "reports/普通说明标题与人名称谓退出术语管理.json"
     }
   ]
 }

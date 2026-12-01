@@ -2,13 +2,13 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "c6f9ffba9f01c4cf0c0ce0dc4ae7be782fb864e99f62c9196b294cbe2ec27b93",
+    "reports/原文含名称但译文异写候选.json": "73c07a554b2f9046450e1fecee7da36244ed7a65907546903d5aacc78e2f02be",
     "reports/原文异写候选重复语境逐项判断.json": "13256a7240ce82d359e4d67be682c66beff216387804c5920b0b73fb5c2a9f4b",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
     "reports/原文异写候选称谓子串逐项判断.json": "3659229f7a8418df8cf2368abd13d42f9bad1177e03b54a425da9d5ed54f5515"
   },
   "count": {
-    "不绑定到所匹配词条": 210,
+    "不绑定到所匹配词条": 158,
     "不绑定": 62,
     "已独立绑定": 7,
     "待语境证据": 1
@@ -63,30 +63,6 @@
       "source_term": "しゃくねつ",
       "decision": "不绑定到所匹配词条",
       "reason": "匹配属于另一地点、道具或技能的完整名称，已有对应完整名称标记；不能按子串绑定灼热之焰技能。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/menu_settings_draft.json",
-      "id": "f3:0015",
-      "entries": [
-        424
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/menu_settings_draft.json",
-      "id": "f3:0123",
-      "entries": [
-        532
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -663,36 +639,6 @@
     },
     {
       "path": "translation/part21_full_draft.json",
-      "id": "eb:0017",
-      "entries": [
-        3696,
-        3697,
-        3698,
-        3699,
-        3700,
-        3701,
-        3702
-      ],
-      "domain": "internal",
-      "source_term": "仲間のレベル",
-      "decision": "不绑定到所匹配词条",
-      "reason": "中文将原文改写为“伙伴升级”，未保留“伙伴的等级”名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "ec:0018",
-      "entries": [
-        3916
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
       "id": "ed:0001",
       "entries": [
         3943
@@ -766,18 +712,6 @@
       "source_term": "しゃくねつ",
       "decision": "不绑定到所匹配词条",
       "reason": "しゃくねつ是形容吻灼热的普通词；本记录描述独立技能しゃくねつキッス。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0397",
-      "entries": [
-        42
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -1331,20 +1265,6 @@
       "decision": "不绑定",
       "reason": "该片段属于プリンス（王子）或カップリング（配对），并非人名プリン。",
       "basis": "图鉴异写逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:0671",
-      "entries": [
-        5830,
-        5831,
-        5832
-      ],
-      "domain": "internal",
-      "source_term": "仲間のレベル",
-      "decision": "不绑定到所匹配词条",
-      "reason": "中文将原文改写为“伙伴升级”，未保留“伙伴的等级”名称。",
-      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1929,34 +1849,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1197",
-      "entries": [
-        3649,
-        3650,
-        3651
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1202",
-      "entries": [
-        3663,
-        3664,
-        3665
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:1254",
       "entries": [
         3835,
@@ -1966,20 +1858,6 @@
       "source_term": "魔法屋",
       "decision": "不绑定到所匹配词条",
       "reason": "此处原文的职业称谓在中文具体指向麦基或其儿子，译文已绑定实际人物或其称谓；没有保留魔法店字面名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1262",
-      "entries": [
-        3852,
-        3853,
-        3854
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -2531,44 +2409,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0901",
-      "entries": [
-        2314,
-        2315
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0902",
-      "entries": [
-        2316,
-        2317
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0188",
-      "entries": [
-        2371
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
       "id": "83:0224",
       "entries": [
         2412,
@@ -2648,32 +2488,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0676",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0677",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0164",
       "entries": [
         2342,
@@ -2727,32 +2541,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0680",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0681",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4771.json",
       "id": "83:0709",
       "entries": [
@@ -2777,32 +2565,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0681",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0682",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -2893,67 +2655,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0692",
-      "entries": [
-        2251,
-        2252
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0693",
-      "entries": [
-        2253,
-        2254
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0160",
-      "entries": [
-        2348,
-        2349,
-        2350,
-        2351,
-        2352
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0172",
-      "entries": [
-        2380,
-        2381,
-        2382,
-        2383,
-        2384,
-        2385,
-        2386,
-        2387
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0704",
       "entries": [
@@ -2978,32 +2679,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0676",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0677",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -3034,60 +2709,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0670",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0671",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0153",
-      "entries": [
-        2319,
-        2320,
-        2321
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0156",
-      "entries": [
-        2333,
-        2334,
-        2335
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0706",
       "entries": [
@@ -3115,32 +2736,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0678",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0679",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4776.json",
       "id": "83:0707",
       "entries": [
@@ -3165,32 +2760,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0679",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0680",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -3221,32 +2790,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0687",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0688",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4778.json",
       "id": "83:0707",
       "entries": [
@@ -3271,32 +2814,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0679",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0680",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -3356,32 +2873,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0695",
-      "entries": [
-        2251,
-        2252
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0696",
-      "entries": [
-        2253,
-        2254
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0165",
       "entries": [
         2346,
@@ -3419,32 +2910,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0790",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0791",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -3517,32 +2982,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0681",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0682",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4782.json",
       "id": "83:0705",
       "entries": [
@@ -3567,32 +3006,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0677",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0678",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -3623,32 +3036,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0683",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0684",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4784.json",
       "id": "83:0697",
       "entries": [
@@ -3673,32 +3060,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0669",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0670",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {
@@ -3729,32 +3090,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0668",
-      "entries": [
-        2250,
-        2251
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0669",
-      "entries": [
-        2252,
-        2253
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4786.json",
       "id": "83:0689",
       "entries": [
@@ -3779,32 +3114,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0661",
-      "entries": [
-        2221,
-        2222
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0662",
-      "entries": [
-        2223,
-        2224
-      ],
-      "domain": "internal",
-      "source_term": "ハウス",
-      "decision": "不绑定到所匹配词条",
-      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
       "basis": "语境逐项判断"
     },
     {

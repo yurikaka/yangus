@@ -777,7 +777,7 @@
     "id": "83:0346",
     "span": 2,
     "source": "　　　　　　　　　　　道具屋　キュリオの店』",
-    "translation": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    "translation": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
   },
   {
     "id": "83:0347",
@@ -1077,7 +1077,7 @@
     "id": "83:0371",
     "span": 1,
     "source": "　　　　　　　　　　　　　　村長シュロより』",
-    "translation": "　　　　{{term:internal:村長シュロ}}敬上』"
+    "translation": "　　　　村长{{term:internal:シュロ}}敬上』"
   },
   {
     "id": "83:0372",
@@ -4179,7 +4179,7 @@
     "id": "83:0130",
     "span": 0,
     "source": "ブラミ「魔法屋マギーは　おそらく　魔法で",
-    "translation": "{{term:internal:ブラミ}}「{{term:internal:魔法屋マギー|2}}大概是"
+    "translation": "{{term:internal:ブラミ}}「{{term:internal:魔法屋|0}}的{{term:internal:マギー}}大概是"
   },
   {
     "id": "83:0130",
@@ -6219,7 +6219,7 @@
     "id": "7b:0006",
     "span": 0,
     "source": "銘がついたアイテムの合成",
-    "translation": "带{{term:internal:銘}}道具的合成"
+    "translation": "带铭文道具的合成"
   },
   {
     "id": "7b:0007",
@@ -6399,25 +6399,25 @@
     "id": "7c:0006",
     "span": 1,
     "source": "銘がついたアイテムを合成すると",
-    "translation": "合成带{{term:internal:銘}}的道具后，"
+    "translation": "合成带铭文的道具后，"
   },
   {
     "id": "7c:0006",
     "span": 2,
     "source": "銘がベースのアイテムに移ります。",
-    "translation": "{{term:internal:銘}}会转移到底子道具上。"
+    "translation": "铭文会转移到底子道具上。"
   },
   {
     "id": "7c:0006",
     "span": 3,
     "source": "また　銘がついたもの同士を　合成すると",
-    "translation": "另外带{{term:internal:銘}}的道具互相合成，"
+    "translation": "另外带铭文的道具互相合成，"
   },
   {
     "id": "7c:0006",
     "span": 4,
     "source": "銘が　ひとつにまとまります。",
-    "translation": "{{term:internal:銘}}会合而为一。"
+    "translation": "铭文会合而为一。"
   },
   {
     "id": "7c:0006",
@@ -6429,7 +6429,7 @@
     "id": "7c:0006",
     "span": 6,
     "source": "銘の効果が切れてしまうので　戻ってきません。",
-    "translation": "因为{{term:internal:銘}}的效果会失效，不会返还。"
+    "translation": "因为铭文的效果会失效，不会返还。"
   },
   {
     "id": "7c:0007",
