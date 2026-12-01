@@ -629,4 +629,8 @@ def historic(path,index,row):
      and row.get('id')=='83:0942' and row.get('span')==1
      and value=='　　{{term:atlas:ヤンガス}}肯定也'):
   value='　　杨格斯肯定也'
+ if (key[0]=='translation/shared_scenes/slot-4742.json'
+     and row.get('id')=='83:1148' and row.get('span')==1
+     and value=='麻痹种子已经在{{term:internal:道具屋|0}}开卖了波？！'):
+  value='麻痹种子已经在道具店开卖了波？！'
  return value
