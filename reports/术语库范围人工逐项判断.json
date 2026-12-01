@@ -2599,6 +2599,106 @@
         "source": "「スーパーモリー合体！！」",
         "tagged": "「{{term:internal:スーパーモリー合体}}！！」"
       }
+    },
+    {
+      "domain": "internal",
+      "source": "メアリー",
+      "category": "角色名",
+      "translations": [
+        "梅娅丽"
+      ],
+      "decision": "保留",
+      "reason": "本作怪物预设昵称，原始名称表与对应预设昵称递归引用一致。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "7e:0145",
+        "entries": [
+          2862
+        ],
+        "source": "メアリー",
+        "tagged": "{{term:internal:怪物预设昵称:7e:0145}}",
+        "kind": "text_dependency"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "アンアン",
+      "category": "怪物昵称",
+      "translations": [
+        "铁蚁"
+      ],
+      "decision": "保留",
+      "reason": "本作怪物预设昵称，原始名称表与对应预设昵称递归引用一致。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "7e:0172",
+        "entries": [
+          2889
+        ],
+        "source": "アンアン",
+        "tagged": "{{term:internal:怪物预设昵称:7e:0172}}",
+        "kind": "text_dependency"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "メルもん",
+      "category": "怪物名称",
+      "translations": [
+        "梅尔蒙"
+      ],
+      "decision": "保留",
+      "reason": "本作怪物预设昵称，原始名称表与对应预设昵称递归引用一致。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "7e:0217",
+        "entries": [
+          2934
+        ],
+        "source": "メルもん",
+        "tagged": "{{term:internal:怪物预设昵称:7e:0217}}",
+        "kind": "text_dependency"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ザメハ",
+      "category": "咒文",
+      "translations": [
+        "扎美哈"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列具名咒文；现有道具扎美哈草的名称递归引用该咒文。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "09:0008",
+        "entries": [
+          240
+        ],
+        "source": "ザメハ草",
+        "tagged": "{{term:internal:ザメハ草}}",
+        "kind": "text_dependency"
+      }
+    },
+    {
+      "domain": "internal",
+      "source": "ラリホー",
+      "category": "咒文",
+      "translations": [
+        "拉里霍"
+      ],
+      "decision": "保留",
+      "reason": "DQ系列具名咒文；现有道具拉里霍草的名称递归引用该咒文。",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "09:0031",
+        "entries": [
+          249
+        ],
+        "source": "ラリホー草",
+        "tagged": "{{term:internal:ラリホー草}}",
+        "kind": "text_dependency"
+      }
     }
   ]
 }

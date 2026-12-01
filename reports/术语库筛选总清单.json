@@ -3,7 +3,7 @@
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
     "translation/part21_full_draft.json": "dbbafee8189af41766068fb0b68bb5a39230170870b0cfb8d04dbf2f6c518dec",
-    "reports/术语库范围人工逐项判断.json": "0c213912c035f3c2e87b3ef54e984c0e45d8f47b5fd7afaaafecb62695a42489",
+    "reports/术语库范围人工逐项判断.json": "465c868a3fb578ff2a50af2c314f80f5ef65dc30e458df3a8adbc76e75c052ac",
     "translation/battle_messages_draft.json": "b2d0a6080a7b8951e3c36d7d53c91055dba9d88157065804db63fd2b88f62abe",
     "translation/opening_events_draft.json": "2d6aa964c0c2670f04d21f3b6f98ad30931c3c55a814325087fc3e190a00d445",
     "translation/shared_scenes/slot-4742.json": "c613e10cf7b8677afb142720ebc57f1c332bfe6735333795e6d647380c45ec93",
@@ -24,9 +24,9 @@
   },
   "counts": {
     "图鉴或用户依据": 1103,
-    "人工核对保留": 131,
+    "人工核对保留": 136,
     "名册依据": 1125,
-    "待人工核对": 22
+    "待人工核对": 17
   },
   "entries": [
     {
@@ -14342,8 +14342,17 @@
       "translations": [
         "梅尔蒙"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "7e:0217",
+        "entries": [
+          2934
+        ],
+        "source": "メルもん",
+        "tagged": "{{term:internal:怪物预设昵称:7e:0217}}",
+        "kind": "text_dependency"
+      },
       "documented_basis": "4787 7e:0217 为名字，区别于 80:0200 的怪物种族名"
     },
     {
@@ -14366,8 +14375,17 @@
       "translations": [
         "梅娅丽"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "7e:0145",
+        "entries": [
+          2862
+        ],
+        "source": "メアリー",
+        "tagged": "{{term:internal:怪物预设昵称:7e:0145}}",
+        "kind": "text_dependency"
+      },
       "documented_basis": "4787 7e:0145"
     },
     {
@@ -15494,8 +15512,17 @@
       "translations": [
         "铁蚁"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "7e:0172",
+        "entries": [
+          2889
+        ],
+        "source": "アンアン",
+        "tagged": "{{term:internal:怪物预设昵称:7e:0172}}",
+        "kind": "text_dependency"
+      },
       "documented_basis": "4787 7e:0172 怪物默认昵称，与怪物本名分开管理。"
     },
     {
@@ -15629,8 +15656,17 @@
       "translations": [
         "拉里霍"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "09:0031",
+        "entries": [
+          249
+        ],
+        "source": "ラリホー草",
+        "tagged": "{{term:internal:ラリホー草}}",
+        "kind": "text_dependency"
+      },
       "documented_basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Snooze"
     },
     {
@@ -15653,8 +15689,17 @@
       "translations": [
         "扎美哈"
       ],
-      "status": "待人工核对",
-      "evidence": [],
+      "status": "人工核对保留",
+      "evidence": {
+        "path": "translation/part21_full_draft.json",
+        "id": "09:0008",
+        "entries": [
+          240
+        ],
+        "source": "ザメハ草",
+        "tagged": "{{term:internal:ザメハ草}}",
+        "kind": "text_dependency"
+      },
       "documented_basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Cock-a-doodle-doo"
     },
     {
