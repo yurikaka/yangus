@@ -1727,6 +1727,158 @@
         "atlas_path": "translation/glossary_monster_atlas.json",
         "identity_report": "reports/怪物图鉴范围来源身份复核.json"
       }
+    },
+    {
+      "source": "ベビーニュート",
+      "category": "怪物",
+      "translations": [
+        "幼崽龙"
+      ],
+      "ids": [
+        "80:0247"
+      ],
+      "decision": "保留",
+      "reason": "DQ Wiki缓存的日文名称字段与本作怪物表完全一致；资料标记为繁体中文来源，作为怪物身份依据，不采用其译名。",
+      "evidence": {
+        "source": "ベビーニュート",
+        "url": "https://dragon-quest.org/wiki/Sizzard",
+        "sha256": "74e79169e0b4b73e171e76994d103649e8a30eb515187abbd4f4d0fd7334daa7",
+        "local_cache": "references/dqwiki_cache/Sizzard.json",
+        "page": "Sizzard"
+      }
+    },
+    {
+      "source": "メラリザード",
+      "category": "怪物",
+      "translations": [
+        "美拉蜥蜴"
+      ],
+      "ids": [
+        "80:0248"
+      ],
+      "decision": "保留",
+      "reason": "DQ Wiki缓存的日文名称字段与本作怪物表完全一致；资料标记为繁体中文来源，作为怪物身份依据，不采用其译名。",
+      "evidence": {
+        "source": "メラリザード",
+        "url": "https://dragon-quest.org/wiki/Frizzard",
+        "sha256": "a1facea438c0372d34d0268bcb0fb631511384149c0b2c94d456633f55bbca5e",
+        "local_cache": "references/dqwiki_cache/Frizzard.json",
+        "page": "Frizzard"
+      }
+    },
+    {
+      "source": "グレイトマーマン",
+      "category": "怪物",
+      "translations": [
+        "大师人鱼怪"
+      ],
+      "ids": [
+        "80:0259"
+      ],
+      "decision": "保留",
+      "reason": "DQ Wiki缓存的日文名称字段与本作怪物表完全一致；资料标记为繁体中文来源，作为怪物身份依据，不采用其译名。",
+      "evidence": {
+        "source": "グレイトマーマン",
+        "url": "https://dragon-quest.org/wiki/Merderer",
+        "sha256": "ea0227daad7623008e6324f3715983bef7f8a8d607a29b5e3b710d2303b8ca83",
+        "local_cache": "references/dqwiki_cache/Merderer.json",
+        "page": "Merderer"
+      }
+    },
+    {
+      "source": "アイスビックル",
+      "category": "怪物",
+      "translations": [
+        "冰雪钩爪"
+      ],
+      "ids": [
+        "80:0280"
+      ],
+      "decision": "保留",
+      "reason": "DQ Wiki缓存的日文名称字段与本作怪物表完全一致；资料标记为繁体中文来源，作为怪物身份依据，不采用其译名。",
+      "evidence": {
+        "source": "アイスビックル",
+        "url": "https://dragon-quest.org/wiki/Icikiller",
+        "sha256": "b1eb39074a0543fc514454b3f99196a177bc71066d153a9682a167f804490b38",
+        "local_cache": "references/dqwiki_cache/Icikiller.json",
+        "page": "Icikiller"
+      }
+    },
+    {
+      "source": "クローハンズ",
+      "category": "怪物",
+      "translations": [
+        "钩爪手"
+      ],
+      "ids": [
+        "80:0281"
+      ],
+      "decision": "保留",
+      "reason": "DQ Wiki缓存的日文名称字段与本作怪物表完全一致；资料标记为繁体中文来源，作为怪物身份依据，不采用其译名。",
+      "evidence": {
+        "source": "クローハンズ",
+        "url": "https://dragon-quest.org/wiki/Claws_(monster)",
+        "sha256": "e36959263e01aa837b97c47f742b4b4638880e07479e13889895de169639fcca",
+        "local_cache": "references/dqwiki_cache/Claws%20%28monster%29.json",
+        "page": "Claws (monster)"
+      }
+    },
+    {
+      "source": "オーシャンクロー",
+      "category": "怪物",
+      "translations": [
+        "海洋钩爪"
+      ],
+      "ids": [
+        "80:0282"
+      ],
+      "decision": "保留",
+      "reason": "DQ Wiki缓存的日文名称字段与本作怪物表完全一致；资料标记为繁体中文来源，作为怪物身份依据，不采用其译名。",
+      "evidence": {
+        "source": "オーシャンクロー",
+        "url": "https://dragon-quest.org/wiki/Riptide",
+        "sha256": "6966b7f90b91f527823e898b1a402e1061b200413e2384280bf801bc570fbd24",
+        "local_cache": "references/dqwiki_cache/Riptide.json",
+        "page": "Riptide"
+      }
+    },
+    {
+      "source": "ダークナイト",
+      "category": "怪物",
+      "translations": [
+        "暗黑骑士"
+      ],
+      "ids": [
+        "80:0292"
+      ],
+      "decision": "保留",
+      "reason": "DQ Wiki缓存的日文名称字段与本作怪物表完全一致；资料标记为繁体中文来源，作为怪物身份依据，不采用其译名。",
+      "evidence": {
+        "source": "ダークナイト",
+        "url": "https://dragon-quest.org/wiki/Dark_slime_knight",
+        "sha256": "316dcee5575386083c0a5a0ea8ce7de3c0a72d76d076574d1f2de9978accdd86",
+        "local_cache": "references/dqwiki_cache/Dark%20slime%20knight.json",
+        "page": "Dark slime knight"
+      }
+    },
+    {
+      "source": "デスカイザー",
+      "category": "怪物",
+      "translations": [
+        "死亡凯撒"
+      ],
+      "ids": [
+        "80:0297"
+      ],
+      "decision": "保留",
+      "reason": "DQ Wiki缓存的日文名称字段与本作怪物表完全一致；资料标记为繁体中文来源，作为怪物身份依据，不采用其译名。",
+      "evidence": {
+        "source": "デスカイザー",
+        "url": "https://dragon-quest.org/wiki/Master_moosifer",
+        "sha256": "bead4d029ed6bf6eda861ea81c396b2a62cdd9856130bcc9a02faebc540fec95",
+        "local_cache": "references/dqwiki_cache/Master%20moosifer.json",
+        "page": "Master moosifer"
+      }
     }
   ]
 }
