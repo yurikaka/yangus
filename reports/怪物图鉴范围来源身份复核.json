@@ -1,0 +1,5531 @@
+{
+  "method": "按图鉴日文名精确关联；DQM3核对编号和中文，DQM4及DQTACT核对链接和中文；DQM4还要求来源确有中文。",
+  "limitations": "只验证现有摘录与词条来源记录的身份一致，不验证来源抓取过程、译名是否官方或当前译文是否准确；其他依据单独列出。",
+  "input_sha256": {
+    "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
+    "reports/DQM4怪物日中图鉴.json": "cdb2934c16018f269476306f9e72d30312ada0923895066aa330b2e289471d3c",
+    "reports/DQM3编号日中对照.json": "1b6a8998038158c5ded42a3e218adbd6395f3040491414d38fe1fe86cadb13ac",
+    "reports/dqtact图鉴名称提取.json": "a5a944ea9a39176596bad8b3071d7d680babb91b009dc4a46d1317ab75bedfec"
+  },
+  "counts": {
+    "来源日文及中文记录匹配": 1093,
+    "其他依据待核对": 10
+  },
+  "entries": [
+    {
+      "source": "JOKER",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "Sキラーマシン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あおバチ騎兵",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あくましんかん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あくまのきし",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あくまのツボ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あくま神官",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あばれうしどり",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あばれこまいぬ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あやしいかげ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あらくれチャッピー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "あんこくまじん",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "いたずらもぐら",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "いっかくうさぎ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "いっかくウサギ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "いっかく竜",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "いどまじん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "いばらドラゴン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "うごくせきぞう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "うごくひょうぞう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "うずしおキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "うらぎりこぞう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おおがらす",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おおきづち",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おおさそり",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おおにわとり",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おおねずみ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おおめだま",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おおドラキー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おどるほうせき",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おにこぞう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おにこんぼう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おばけうみうし",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おばけきのこ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おばけこぞう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おばけキノコ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おばけキャンドル",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おばけヒトデ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おばけプレート",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おばけロトキャンドル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "おむつっこり",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "かいぞくウーパー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "かえんムカデ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "かくとうパンサー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "かげのきし",
+      "basis": "用户明确指定",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "かまいたち",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "かみさま",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "からくりだいみょう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "からくりエッグ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "がいこつ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "がいこつけんし",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "きつねび",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "きめんどうし",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "きりかぶおばけ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "きりさきピエロ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぎゃるっ子サンディ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "くさった死体",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "くしざしツインズ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "くびかりぞく",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "くびながイタチ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "くみひもこぞう",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "くものきょじん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "くもの大王",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "くらやみハーピー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぐんたいガニ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "げんじゅつし",
+      "basis": "既有来源或用户指定保留",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "こんぺいとう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ごくらくちょう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ごろつき",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "さくらこぞう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "さくらんじゅ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "さそりアーマー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "さまようたましい",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "さまようよろい",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "さまようロトのよろい",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "さんぞくウルフ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しにがみ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しにがみきぞく",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しにがみのきし",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しのさそり",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しのどれい",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しびれくらげ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しびれだんびら",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しましまキャット",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しりょう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しりょうのきし",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "しんりゅう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "じげんりゅう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "じごくのきし",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "じごくのたまねぎ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "じごくのつかい",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "じごくのもんばん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "じごくのよろい",
+      "basis": "用户明确指定",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "じごくのハサミ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "じめじめバブル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "じゃしんぞう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "じんめんじゅ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ずしおうまる",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "せつげんりゅう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "たけやりへい",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "たつのこナイト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "たまねぎスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "だいおうイカ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "だいおうガマ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "だいおうキッズ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "だいおうクジラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "だいまどう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "だんごスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ちゅうまじゅう",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "つかいま",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "つちわらし",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "つむりんママ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "つららスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "てっきゅうまじん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "てっこうまじん",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "てつのさそり",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "てんのもんばん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "とうだいタイガー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "とげこんぼう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "とげぼうず",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "とげジョボー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "とさかへび",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "とつげきうお",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ともしびこぞう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "とらおとこ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "どくどくゾンビ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "どくやずきん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "どくろクラゲ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "どくイモムシ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "どろにんぎょう",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "どんぐりベビー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "なげきのぼうれい",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "なげきの亡霊",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "なげきムーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "にじくじゃく",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぬかどこスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぬしさま",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぬすっとウサギ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ねこまどう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "のろいの岩",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "はぐれメタル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "はさみくわがた",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "はじけドーラ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "はなまきドラゴ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "はなカワセミ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "はねスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "はりつきあくま",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ばくだんいわ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ばくだん岩",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ひかりの番人",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ひくいどり",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ひぐれバット",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ひとくいそう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ひとくいばこ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ひとくいサーベル",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ひとつめピエロ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ひのでりゅう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ひょうがまじん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "びっくりサタン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぴぴぼう",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ふうらいスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ふくぶくろ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ふゆうじゅ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぶちスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぶちスライムベス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぶちベホマラー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ほうおう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ほねリーダー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ほのおのせんし",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ぼうれい剣士",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "まおうのかげ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "まおうのつかい",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "まかいじゅう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ましょううお",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ましょうぐも",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "まじゅつし",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "まだらイチョウ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "まどうし",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "まほうつかい",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "まもの使い（女）",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "みみとびねずみ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "むくろカサゴ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "もみじこぞう",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ももいろキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ももんじゃ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "もりもりスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "もりもりベス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "やつざきアニマル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "やまたのおろち",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "やみしばり",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゆきのじょおう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゆめにゅうどう",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ようがんまじん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "よるのていおう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "よろいのきし",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "りゅうおう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "りゅうき兵",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "りゅうせんし",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "りゅう兵士",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "れんごくちょう",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "れんごく天馬",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "わかめ王子",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "わたぼう",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "わらいぶくろ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アイアンクック",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アイアンタートル",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アイスゴーレム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アイラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アカイライ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アカツキショウグン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アカリリス",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アクアスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アクバー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アスバル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アズーロマ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アックスドラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アトラス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アニマルゾンビ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アバランチャー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アビスソルジャー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アラウネ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アリーナ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アルケミストン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アルゴングレート",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アルミラージ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アローインプ",
+      "basis": "既有来源或用户指定保留",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "アンクルホーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アンズー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アンデッドマン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アントベア",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アンドレアル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アークデーモン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アークバッファロー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アークマージ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "アームライオン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "イエティ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "イフリート",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "イブール",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "イルカちょうちん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "イルーシャ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "インプ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ウィッシュドラゴ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ウィングスネーク",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ウィングデビル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ウイングタイガー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ウドラー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ウパソルジャー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ウパパロン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ウルフドラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エアリス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エスターク",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エステラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エビルアングラー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エビルスピリッツ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エビルドライブ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エビルハムスター",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エビルプラント",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エビルプリースト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エビルホーク",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エムシーわかめ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エリミネーター",
+      "basis": "既有来源或用户指定保留",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "エルギオス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エルダーフレイム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エルフの少女ロザリー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エルルー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エレジア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エレメングリーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エンゼルスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "エンタシスマン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オクトリーチ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オックスベア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オニオーン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オベルジーヌ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オメガ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オルゴデミーラ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オルゴ・デミーラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オルテガ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オーガー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オーク",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オークィーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オークキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オーシャンナーガ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "オーロラウンダー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "カイザードラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "カイザーマムー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "カバシラー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "カミュ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "カメレオンマン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "カレーモーモン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "カロン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "カンダタ",
+      "basis": "用户明确指定",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "カンダタこぶん",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "カースゴーレム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガチャコッコ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガップリン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガニラス",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガボ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガマキャノン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガメゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガメゴンロード",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガルマッゾ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガルーダ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ガーゴイル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キマイラロード",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キメラ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キャタピラー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キャットフライ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キャットリベリオ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キャプテンももんじゃ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キャロル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キュートスライム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キョンシーゴースト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーアンブレラ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーアーマー",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラークラブ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーコーン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーシャドー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラージャック",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラースコップ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラータイガー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーデーモン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラートーチ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーパンサー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラービー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーピッケル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーマシン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーマシン2",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーマシンライト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーマシン２",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーマシン３",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーマジンガ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーモス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キラーリカント",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キルバーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キングエメラルド",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キングジョーカー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キングスペーディオ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キングスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キングヒドラ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キングマーマン",
+      "basis": "既有来源或用户指定保留",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "キングリザード",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キングレオ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キースドラゴン",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "キーファ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギガデーモン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギガハンド",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギガンテス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギガントドラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギガントヒルズ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギズモ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギャオース",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギャスモン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギュメイ将軍",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギュメイ將軍",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギンギーラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ギーリス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クインガルハート",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クイーンスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ククール",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クラウド",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クラーゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クリオネオン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クリスタルスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クリフト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クレイジーボーナス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クレセンス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クレリア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クロコダイン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クロコマーチ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "クームヤーガ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グラコス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グラコス5世",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グラブゾンジャック",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グランスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グランドラゴーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グリズリー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グリーンドラゴン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グルゴーマ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グレイトドラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グレイトボンバー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グレイナル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グレネード",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グレムリン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グレンデル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グレートドラキー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "グール",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ケセランパセラン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ケミカルゼリー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ケンタラウス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゲノミー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゲマ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゲリュオン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゲルダ",
+      "basis": "用户明确指定",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "ゲルニック将軍",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゲレゲレ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "コアトル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "コガラッサ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "コサックシープ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "コドラ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "コロネホワイト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "コンジャラー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴッドライダー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴレオン将軍",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴンズ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴースト",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴールデンコーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴールデンゴーレム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴールデンスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴールデンタイタス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴールデントーテム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴールデンパペット",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴールドエンゼル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴールドオーク",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴールドマン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゴーレム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サイおとこ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サイクロプス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サイレス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サタンフーラー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サタンメイル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サブナック",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サボテンゴールド",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サボテンダー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サボテンボール",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サラマンダー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サンタアリーナ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サンタリーズレット",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サンダタ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サンダーシャウト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サンダーバード",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サンダーフロッグ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サンディ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サージタウス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "サーベルきつね",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ザバン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ザボエラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シドー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シャイニング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シャドウパンサー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シャドウベビー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シャドラン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シャドー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シャドーサタン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シャンタク",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シュバルツシュルト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シュプリンガー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ショウカク",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シルエト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シルバーデビル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シルバーナーガ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シルバーマント",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シルビア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シヴァ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シーゴーレム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シードラゴンズ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シーホース",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シーメーダ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シーライオン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シールドこぞう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "シールドオーガ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ジェノライダー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ジェリーマン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ジャガーメイジ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ジャミ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ジャミラス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ジャングラー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ジャンボドラキー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ジラフマスター",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スイーツまじん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スイーツトロル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スウィートバッグ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スカイシーカー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スカイドラゴン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スカルガルー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スカルゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スカルライダー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スキッパー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スターキメラ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ストーンスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ストーンビースト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ストーンマン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スノーグリフォン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スノードラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スノーホムンクルス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スノーム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スノーモン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スピンスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スペクテット",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スペディオ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スマイルリザード",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スマイルロック",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スモーク",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スモールグール",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライダーガール",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライダークロボ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライダーヒーロー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムつむり",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムエンペラー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムカルゴ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムコロネ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムゴールド",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムジェネラル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムジョーカー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムスノー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムタワー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムタール",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムダーク",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムツリー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムナイト",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムファング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムフェアリー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムブレス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムプディング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムベス",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムベホマズン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムボーグ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スライムマデュラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スロットマジーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "スーパーキラーマシン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ズイカク",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ズッキーニャ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "セティア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "セフィロス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "セラフィ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "セルゲイナス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "セージももんじゃ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "セーニャ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゼシカ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ソイソルジャー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ソルジャーブル",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ソードイド",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ソードドラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ソードファントム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ソードフライヤー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ゾーマ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "タイガークロー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "タイムマスター",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "タコメット",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "タタリ御前",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "タップペンギー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "タバサ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "タホドラキー",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "タマゴロン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "タールキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダイ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダイヤモンドスライム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダックスビル",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダッシュラン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダンジョンえび",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダンスニードル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダンビラムーチョ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダークキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダークスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダークドリアード",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダークドレアム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダークパンサー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダークファンタズマ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダークペルシャ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダークポックル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダークマター",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダースギズモ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダースドラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ダースリカント",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "チェリースライム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "チャモロ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "チョコゴーレム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "チョコタワー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "チョコホイップ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "チョコボ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "チョコリンガル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "チョメ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "チンチロむし",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ツリースロース",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ツンドラキー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ティファ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ティリア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "テツスライム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "テラノライナー",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "テラードランゴ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "テリー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "テンタクルス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "テールイーター",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ディアノーグエース",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デザートゴースト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デザートデーモン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デザートランナー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスゴーゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスストーカー",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスソーサー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスタムーア",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスニャーゴ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスピサロ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスファレーナ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスフラッター",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスプリースト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスペクテル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスホール",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスマエストロ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスマドモアゼル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デスレイブン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デッドペッカー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デビルアーマー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デビルスノー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デビルドラキー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デビルパイン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デビルパピヨン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デビルプラント",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デビルプリンス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デビルロード",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デボラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デモンスペーディオ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デュラハンナイト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デュラハーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デュラン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デュランダル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デンタザウルス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デンダ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デンデン竜",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "デーモンバウム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トドマン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トマホーガー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トラップボックス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トリックグレイツェル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トルトリーナ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トロピカキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トロピカルスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トロル",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トロルキング",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トロルボンバー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トンヌラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "トンブレロ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラキー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラキーマ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴメタル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴンアビス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴンキッズ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴンコープス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴンソルジャー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴンゾンビ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴンバゲージ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴンポップ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴンマッド",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラゴンライダー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドラムゴート",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドランゴ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドルイド",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドルマゲス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドルマージュ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドロザラー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドロヌーバ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドロル",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドロルメイジ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドンモグーラ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドン・グオーン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ドーク",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ナイトウイプス",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ナイトウォーカー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ナイトキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ナイトリッチ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ナジーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ナスビナーラ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ナレッチ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ニャゴス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ニードルフィン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ネクロバルサ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ネンガル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハッサン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハデスナイト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハニーイーター",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハヌマーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハロウィンキング",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハロウィンベロニカ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハロウィンメルトア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハーゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハーゴンの騎士",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ハートナイト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バアラック",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バイキングソウル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バザックス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バズズ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バッファロン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バトルレックス",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バハムート",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バブルキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バブルスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バブーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バラモス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バラモスエビル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バラモスゾンビ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バラモスブロス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バラン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バルザック",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バルザックビースト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バルボロス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バルンバ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バロンナイト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バーガースライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バーガーミミック",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "バーバラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "パティシエナイト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "パパス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "パペットこぞう",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "パペットマン",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "パンドラボックス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "パーシヴァル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "パールスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヒドラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヒババンゴ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヒム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヒュンケル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヒューザ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヒートギズモ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ビアンカ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ビックアイ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ビッグももんじゃ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ビッグスロース",
+      "basis": "既有来源或用户指定保留",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "ビッグハット",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ビッグファング",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ビッグフェイス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ビッグモアイ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ビーンファイター",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ピクシー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ピクシードラゴン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ピサロのてさき",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ピサロナイト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ピッキー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ピンクボンボン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ファイアボール",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ファンキーバード",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ファーラット",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フェアリードラゴン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フェイスボール",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フェニックス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フォレストドラゴ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フォンデュ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フラッペリン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フラワーゾンビ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フランケンゴーレム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フルーリーサタン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フレイザード",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フレイム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フレイムドック",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フロストギズモ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フロッガー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フローラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フーセンドラゴン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "フールフール",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブチュチュンパ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブライ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブラウニー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブラックチャック",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブラックドラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブラックベジター",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブラッドオックス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブラッドハンド",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブラッドマミー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブラッドメイジ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブラバニクイーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブランマトック",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブリザード",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブリザードマン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブルデビル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブルベリーノ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブルホーク",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ブルーイーター",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "プオーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "プチアーノン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "プチターク",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "プテラノドン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "プリズニャン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "プリン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "プリンセスライム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "プロトキラー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルカッチャ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルクラウダー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルクラッシャー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルコンドル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルゴラゴ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルゴースト",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルシーサー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルズクロウ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルダイバー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルバトラー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルビースト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルボックル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヘルミラージュ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベスキング",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベノムフィンガー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベビル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベビークラウド",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベビーサタン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベビーサラマンダ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベビータイガー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベビーパンサー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベビーマジシャン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベホイミスライム",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベホイムスライム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベホマスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベリアル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベルカッチャ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベレス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベロニカ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベロニャーゴ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベロベロ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベロリンマン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベンガル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ベンガルクーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ホイップゴースト",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ホイミスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ホイミン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ホエールマージ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ホエールロード",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ホラービースト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ホワイトビート",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ホークブリザード",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ホークマン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ボスガルム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ボストロール",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ボックススライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ボボンガー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ボム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ボルカギガース",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ボーンナイト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ボーンファイター",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ボーンプリズナー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ポイズンゾンビ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ポイズンリザード",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ポップ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ポムポムボム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ポンコツ兵",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ポンポコだぬき",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マァム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マイユ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マカロン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マガシドー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マグマスライム",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マジカルハット",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マジックフライ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マジックリップス",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マスタースライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マスタードラゴン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マタンゴ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マチルダ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マッシュスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マッスルアニマル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マッドスミス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マッドファルコン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マッドルーパー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マドハンド",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マネマネ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マポレーナ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マミー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マムー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マリベル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マリンスライム",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マルティナ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マンドラ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マンドリル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マンドレイク",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マージマタンゴ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マーニャ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マーブルン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マーマン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "マーマンダイン",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミイラおとこ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミケまどう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミステリドール",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミストバーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミニデーモン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミネア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミノーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミミック",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミリエラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミルドラース",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ミレーユ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ムドー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ムーンキメラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ムーンフェイス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メイジももんじゃ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メイジキメラ",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メイジドラキー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メイデンドール",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メカバーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メガザルロック",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メソコボルト",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタッピー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルカイザー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルクラッシャー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルゴッデス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルサボテンダー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルスコーピオン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルスライム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルドラゴン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルハンター",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルハンド",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メタルライダー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メトロゴースト",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メドーサボール",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メラゴースト",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メランザーナ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メルトア",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メルビン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メーダ",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メーダクイン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "メーダロード",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "モコフル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "モコモコじゅう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "モテモテ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "モナンハンター",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "モヒカント",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "モリー",
+      "basis": "用户明确指定",
+      "status": "其他依据待核对"
+    },
+    {
+      "source": "モーグリ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "モーモン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヤタイゴースト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ヤンガス",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ユシュカ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ユニコーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ライアン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ライオネック",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ライオンヘッド",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ライノソルジャー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ライバーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ライムスライム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ラプソーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ラルゴ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ランタンこぞう",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ランディオル大帝",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ランドアーマー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ランドセーラー",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ランプのまおう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ランプのまじん",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ラーハルト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ラーミア",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リィン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リオニス王モント",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リカント",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リカントマムル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リザードマン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リソル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リッカ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リップス",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リビングスタチュー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リビングデッド",
+      "basis": "DQTACT（与当前译名一致）",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リュノ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リリパット",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リンベリィ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "リーズレット",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ルバンカ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ルミキシラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レオナ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レオヴァン隊長",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レジェンドホーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レックス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レッドアーチャー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レッドイーター",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レッドシャモ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レッドスコーピオン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レッドドラゴン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レドクリム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レノ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レモンスライム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "レヴナント",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ロイヤルブルーム",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ロックちょう",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ロトの勇者",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ロトの勇者（女）",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ロトの血を引く者",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ローズバトラー",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ローソンキラーマシン２",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ローラ姫",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ローレシアの王子",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ローレット",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ワイトキング",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ワイバーンドッグ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ワニバーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ワルぼう",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "ワンワンダック",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "不死の剣士テリー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "亡者のひとだま",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "伝説のまもの使い",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "冥獣王ネルゲル",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "冥王ネルゲル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "創世の巫女イルーシャ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "創造神マデサゴーラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "勇者イレブン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "勇者エイト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "勇者ソロ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "勇者レック",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "勇者姫アンルシア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "勇車スラリンガル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "勤勉もぐきち",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "呪われしマルティナ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "堕天使エルギオス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "夏宵の祭華デボラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "大勇者アバン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "大魔王",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "大魔王ウルノーガ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "大魔王デスタムーア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "大魔王バーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "大魔王マデサゴーラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "大魔王ミルドラース",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "天地雷鳴士マリベル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "天雷の勇者アンルシア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "妖剣士オーレン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "妖魔ゲモン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "妖魔ジュリアンテ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "妖魔軍王ブギー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "孤島の旅人",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "守り人ナイン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "守護者ラズバーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "少女マヤ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "少女ミレーユ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "少年カミュ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "少年セフィロス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "少年テリー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "岩とびあくま",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "幽幻の舞姬マーニャ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "心眼たぬき",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "悪鬼丸",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "星の王女タバサ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "星夜の守護者バーバラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "暗黒皇帝ガナサダイ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "暗黒神ラプソーン",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "月の王子レックス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "枯れころがし",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "桜虎丸",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "武神クニクズシ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "武闘家マァム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "死神スライダーク",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "毒つぼドラゴン",
+      "basis": "DQM4",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "浜辺の天使セラフィ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "海賊スライム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "海賊トドマン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "海辺の陽光ビアンカ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "渚の妖精ロザリー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "潮風の蒼花フローラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "炎天の魔公子ピサロ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "王のはかもり",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "目隠しおおきづち",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "真·大魔王バーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "真夏の女神ゼシカ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "石炭つむり",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "破壊神フォロボス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "神さま",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "神馬アルシオン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "神鳥レティス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "祭魔ジュリアンテ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "究極エビルプリースト",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "竜の騎士ダイ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "竜王",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "竜王のひまご",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "竜王のひ孫",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "竜神王",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "竜魔人ダイ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "竜魔人バラン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "精霊ルビス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "絶海の女帝マルティナ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "老王デスタムーア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "聖樹の導き手セーニャ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "聖獣ブオーン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "荒野シュリンプ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "蒼天の大海賊カミュ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "賢者（女）",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "超魔生物ハドラー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "軍神トガミヒメ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "邪神の子",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "邪神ダビヤガ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "邪神ニズゼルファ",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "邪神官ハーゴン",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "邪竜軍王ガリンガ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "金獅子",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "鉄鬼軍王キラゴルド",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "銀ももんじゃ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "銀髪鬼ヒム",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "鎧の魔槍ヒュンケル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "闇の大魔王ゾーマ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "闇の覇者りゅうおう",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "闇竜バルボロス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "雪夜の守り手キャロル",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔人兵士",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔剣士ピサロ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔勇者アンルシア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔性の道化ドルマゲス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔戦士ヴェーラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔法使いポップ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔犬レオパルド",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔王ウルノーガ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔王オルゴ・デミーラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔王ガルゲオス",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔王ヴァレリア",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔界の王子ピサロ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔竜ネドラ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔軍司令ハドラー",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔軍司令ホメロス",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "魔道士ウルノーガ",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "黄泉のほのお",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "黄金兵",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "黄金兵長",
+      "basis": "DQTACT",
+      "status": "来源日文及中文记录匹配"
+    },
+    {
+      "source": "黒竜丸",
+      "basis": "DQM3",
+      "status": "来源日文及中文记录匹配"
+    }
+  ]
+}
