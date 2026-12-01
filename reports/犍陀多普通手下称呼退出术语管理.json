@@ -1,0 +1,50 @@
+{
+  "reason": "普通群体称呼退出术语管理，犍陀多本人名称的图鉴引用继续保留。",
+  "reasons": {
+    "カンダタ子分": "对犍陀多手下的普通群体称呼；展开后保留DQ人物犍陀多的图鉴术语引用。"
+  },
+  "removed_entries": [
+    {
+      "source": "カンダタ子分",
+      "translations": [
+        "{{term:atlas:カンダタ}}手下"
+      ],
+      "category": "角色或怪物",
+      "status": "游戏名称表现用译名，待语义和来源审查",
+      "basis": "translation/part21_full_draft.json 80 名称表",
+      "notes": "继承现用译文，不据此认定为官方译名；保留已有术语依赖。"
+    }
+  ],
+  "glossary_changes": [],
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1857,
+      "id": "80:0165",
+      "before": "{{term:internal:カンダタ子分}}",
+      "after": "{{term:atlas:カンダタ}}手下"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10551,
+      "id": "8c:2386",
+      "before": "「{{term:internal:カンダタ子分}}啊……。",
+      "after": "「{{term:atlas:カンダタ}}手下啊……。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10649,
+      "id": "8c:2422",
+      "before": "「以{{term:internal:カンダタ子分}}为血统，",
+      "after": "「以{{term:atlas:カンダタ}}手下为血统，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10672,
+      "id": "8c:2430",
+      "before": "「给{{term:internal:カンダタ子分}}",
+      "after": "「给{{term:atlas:カンダタ}}手下"
+    }
+  ],
+  "atlas_changes": []
+}

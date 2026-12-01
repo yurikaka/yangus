@@ -245,9 +245,14 @@ PLAIN_SPELL_ITEMS=json.loads((ROOT/'reports/咒文技能与普通道具组合退
 PLAIN_SPELL_ITEMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_SPELL_ITEMS}
 PLAIN_WEAPONS=json.loads((ROOT/'reports/名称表中普通武器与器具退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_WEAPONS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_WEAPONS}
+PLAIN_MINIONS=json.loads((ROOT/'reports/犍陀多普通手下称呼退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_MINIONS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_MINIONS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_MINIONS_BEFORE:
+  before,after=PLAIN_MINIONS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_WEAPONS_BEFORE:
   before,after=PLAIN_WEAPONS_BEFORE[key]
   if value==after:value=before
