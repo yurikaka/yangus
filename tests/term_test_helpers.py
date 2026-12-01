@@ -211,9 +211,14 @@ PLAIN_MATERIALS=json.loads((ROOT/'reports/普通材料与部件名称退出术�
 PLAIN_MATERIALS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_MATERIALS}
 PLAIN_HONORIFICS=json.loads((ROOT/'reports/普通敬称群体称呼与复活描述退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_HONORIFICS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_HONORIFICS}
+PLAIN_GROUPS=json.loads((ROOT/'reports/普通群体与剧情描述退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_GROUPS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_GROUPS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_GROUPS_BEFORE:
+  before,after=PLAIN_GROUPS_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_HONORIFICS_BEFORE:
   before,after=PLAIN_HONORIFICS_BEFORE[key]
   if value==after:value=before

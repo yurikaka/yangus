@@ -6,8 +6,15 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_glossary_scope,audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_honorific_cleanup(registry):
+def registry_before_groups_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/普通群体与剧情描述退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ return old
+
+def registry_before_honorific_cleanup(registry):
+ old=registry_before_groups_cleanup(registry)
  report=json.loads((ROOT/'reports/普通敬称群体称呼与复活描述退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -235,11 +242,10 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用诡异的舞蹈，')
   registry['internal']['あやしいおどり'][1]='神秘舞蹈'
   self.assertEqual(term_tokens.expand(row['translation'],registry),'用神秘舞蹈，')
- def test_ritual_context_variant_updates_from_glossary(self):
-  registry=term_tokens.load_registry();marker='{{term:internal:復活の儀|1}}'
-  self.assertEqual(term_tokens.expand(marker,registry),'复活的仪式')
-  registry['internal']['復活の儀'][1]='新的仪式'
-  self.assertEqual(term_tokens.expand(marker,registry),'新的仪式')
+ def test_ordinary_ritual_description_is_not_a_term(self):
+  registry=term_tokens.load_registry()
+  self.assertNotIn('復活の儀',registry['internal'])
+  self.assertEqual(term_tokens.expand('复活的仪式',registry),'复活的仪式')
  def test_scorching_description_follows_ability_variant(self):
   registry=term_tokens.load_registry()
   rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
@@ -684,6 +690,13 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['atlas']['ゲルダ']=['新歌尔达']
   self.assertEqual(term_tokens.expand('{{term:internal:ゲルダのピアス}}',registry),'新歌尔达的耳环')
+ def test_generic_group_descriptions_removed_without_changing_output(self):
+  registry=term_tokens.load_registry();old=registry_before_groups_cleanup(registry)
+  report=json.loads((ROOT/'reports/普通群体与剧情描述退出术语管理.json').read_text(encoding='utf-8'))
+  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']+report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  self.assertIn('ヤングライオン団',registry['internal'])
  def test_generic_honorifics_removed_and_names_remain_dynamic(self):
   registry=term_tokens.load_registry();old=registry_before_honorific_cleanup(registry)
   report=json.loads((ROOT/'reports/普通敬称群体称呼与复活描述退出术语管理.json').read_text(encoding='utf-8'))

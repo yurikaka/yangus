@@ -2,31 +2,31 @@
   "method": "逐条列出当前两份词库；原版名称表或已登记DQ图鉴／用户来源标为初步依据；人工判断须与词条、原文及标记快照一致。",
   "limitations": "初步依据证明来源类型，不能单凭分类断言翻译正确或所有通用词已排除；未匹配不代表应删除。",
   "input_sha256": {
-    "translation/part21_full_draft.json": "35699279da8cdf922b42519d2e29059df74b07b699eb035161f3bb16d1f79e5a",
+    "translation/part21_full_draft.json": "3c87a36a4fe9b516d37ec4eae37ea793c000fac99702fdce25dbd13f8932062d",
     "reports/术语库范围人工逐项判断.json": "0c213912c035f3c2e87b3ef54e984c0e45d8f47b5fd7afaaafecb62695a42489",
-    "translation/battle_messages_draft.json": "095e337838e14669cb319e5d5230c494591bdebbf59e04654fd7a38ae9b7eab3",
-    "translation/opening_events_draft.json": "a33b86e50037d768ad4859a56fe8ddfc8e112392cc822434d2e8c0ccfc130c43",
-    "translation/shared_scenes/slot-4742.json": "3cec97873b39db0f2980a67ee588a7f46bbbe958c99d34ec6c1bf5270b37011e",
+    "translation/battle_messages_draft.json": "a11dbbbafea2c8d5f7937239db5a4f9ec7549fa6fdbe00200ec9511ff55bacb0",
+    "translation/opening_events_draft.json": "8b5b6021ec9f451c14f557600d3b5bc8638e5aa2621f463f1022e5c774090f00",
+    "translation/shared_scenes/slot-4742.json": "af1ad0c4d4ad4a02ad4539cfae22147dc16732f7da36f7be9d54109b06282452",
     "translation/banners.json": "1842e8cec9e8130ca52a102c7c4906f79b374a1b538396ec4a5203e3b247cbf1",
-    "translation/menu_settings_draft.json": "1127485beaf751b3d141277d4d38fd452b294f2b55b703d84bdac5c83c720570",
-    "translation/shared_scenes/slot-4744.json": "56499390d54344a7b18e81c98643433cf9b4f7abe9f3ede5807a58c254b22fb4",
-    "translation/shared_scenes/slot-4758.json": "0d9798f6b600477c1c5be0c5e52d4e826f5747ebeafad999597ee29b51af567e",
-    "translation/shared_scenes/slot-4768.json": "b66a4952365fd33c70efbecef12b35175df5bff54fd7f4e77fd497bbe21a9e61",
-    "translation/mov00_prologue_draft.json": "7cd7d3c533dd20c2c26b506fef71336abe4756f0bfa3cb621a977f20a3da5a1d",
+    "translation/menu_settings_draft.json": "d040e8519ec26edc6704cf8f34eb42dd93eb9fc52b93c5e7fce8f53f3eeffd2f",
+    "translation/shared_scenes/slot-4744.json": "634aae6f030c3e6a0da0ce84982a3d37134b001ff1750b60ce61eb81fc023039",
+    "translation/shared_scenes/slot-4758.json": "7c6f9663845262f1af928a616fc7b15d5bd608c90af55a777f6053b316dd7407",
+    "translation/shared_scenes/slot-4768.json": "ceb1532a9cdda9cabb8f1cf4f19ffbd5a41b87cb480a741abb52ec226b7d3710",
+    "translation/mov00_prologue_draft.json": "0cfdf78f33e34ffbd3f724531abc61eeb2ece8544269d7a32303226c4d4e6d5b",
     "translation/shared_scenes/slot-4745.json": "e7ff92b9da6fc93b38f419c3da67b11c5f0f443b66ec54aa5b5649c99332c8af",
-    "translation/shared_scenes/slot-4752.json": "acab233178c2e2ffb66ec312e39f5ea220361e718e6bb60ef1bc1e56ac045832",
-    "translation/shared_scenes/slot-4753.json": "f655c39e455c2d309513ea1ad186b7bdc040be35bf82876ebe853e2278048550",
-    "translation/shared_scenes/slot-4780.json": "9842ae3dc439d835f45e4a74e8b289cb1fabab4a10145a6021e825c0ed70cdb7",
-    "translation/shared_scenes/slot-4746.json": "a4cc11c63da85648ab0a7870a6d9a6afb7b0eed7857dffe3a39fabb20c67dd9c",
+    "translation/shared_scenes/slot-4752.json": "e736136bb60cf49d703fc5c2303d1d033ff1918c1d31c5113bda5e8e02ae6a24",
+    "translation/shared_scenes/slot-4753.json": "a12e7c579ab22f94e373bbe1239d43596aeb3111d0252c6ec912fa6400395ca0",
+    "translation/shared_scenes/slot-4780.json": "6e32479a0d6dd36b4a1c0af6aed006e5f010ec1425dc783557a2dc1f744965a6",
+    "translation/shared_scenes/slot-4746.json": "fca131c99332afec3fc4398108b413781cdb2959ece25852ac0e600ef6535369",
     "translation/mov_scripts/mov00_09.json": "98291f04e5b141c60896fd3ab01cf6b8bf45d33515fe65b14d37ead4b6e85010",
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "8405bdbcde13096141c195406ae03dacaadb1c388ff53dc8b6a2527a9ea8032a"
+    "translation/glossary_internal.json": "0ae8083614aa6576eb7a66099cb95b821169e7c5ac26bd0997eb880731dc47ba"
   },
   "counts": {
     "图鉴或用户依据": 1103,
     "人工核对保留": 131,
     "名册依据": 1125,
-    "待人工核对": 37
+    "待人工核对": 31
   },
   "entries": [
     {
@@ -12664,28 +12664,6 @@
     },
     {
       "domain": "internal",
-      "source": "六職人",
-      "category": "组织",
-      "translations": [
-        "六职人"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "盗賊団",
-      "category": "组织",
-      "translations": [
-        "盗贼团"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
       "source": "スーパーモリー合体",
       "category": "其他",
       "translations": [
@@ -12728,52 +12706,6 @@
       "category": "其他",
       "translations": [
         "{{term:internal:不思議のダンジョン}}大师"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "伝説の大盗賊",
-      "category": "其他",
-      "translations": [
-        "传说的大盗贼",
-        "传说中的大盗贼"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "伝説の盗賊王",
-      "category": "其他",
-      "translations": [
-        "传说盗贼王"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "復活の儀",
-      "category": "其他",
-      "translations": [
-        "复活仪式",
-        "复活的仪式"
-      ],
-      "status": "待人工核对",
-      "evidence": [],
-      "documented_basis": "字幕现用译名；review_report/internal_glossary_subtitle.tsv"
-    },
-    {
-      "domain": "internal",
-      "source": "復活の銘",
-      "category": "其他",
-      "translations": [
-        "复活之铭"
       ],
       "status": "待人工核对",
       "evidence": [],
