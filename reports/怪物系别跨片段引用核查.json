@@ -1,0 +1,2275 @@
+{
+  "method": "按单个记录拼接日文片段并移除空白，统计10个系别名称、直接标记及同形中文字面。",
+  "limitations": "仅覆盖已登记消息和字幕中10个完整日文名称；别名、日文省略、动态字节、跨记录引用、不同译法及标记内部依赖可能漏检或误报。须人工判断候选。",
+  "input_sha256": {
+    "translation/opening_events_draft.json": "ca0ddbf914d649d48eec3632cf0bf015b84b1c21e0b24bd9720cd897365f89ee",
+    "translation/menu_settings_draft.json": "339ce425220705923a7bc39627b0efabe59622907be4109420539e82d7003f21",
+    "translation/part21_full_draft.json": "a0fd1f853d9d179fbd8ce4c0201634558c70ec66bc4e16d1f2221891c21ee51d",
+    "translation/battle_messages_draft.json": "d1a9f6b31ee7ac7c8eafaa3607b77e2c2966f0f91d0c5830fe29185261afdc9b",
+    "translation/shared_scenes/slot-4742.json": "9bd1f5ef10b4dd2138cf1070ca429b418db65194a102294037aac0a67e986c3a",
+    "translation/shared_scenes/slot-4743.json": "6e171a4f87dc179b1d7b0a50ee0371db65c7acfa3783d983ecab5ae1bdb7d3f9",
+    "translation/shared_scenes/slot-4744.json": "c4501e548159ea77cf4a6349181f78b6ae593ba41c1746ce01914da4975e370f",
+    "translation/shared_scenes/slot-4745.json": "aca23101f761b90b8793d714a86e2bd9f7ae66400fb506975925ca6f561dcde1",
+    "translation/shared_scenes/slot-4746.json": "eedc013e049231f958dc9bd33ce5b19585f78714e8c54b7c63ff768922ba9bca",
+    "translation/shared_scenes/slot-4747.json": "7f622f9ae290110876da2698e4681fcfc753d1951d9acd2de96ce9f932ef3825",
+    "translation/shared_scenes/slot-4750.json": "f0453f7cc2e9ca45018496a56ef47a9bcdb6494be0c51bcd735c7711d702af8c",
+    "translation/shared_scenes/slot-4751.json": "3871765440c45eb081c7862ab0d8ccbbe2008d0462b9d972e4a4163e7da17413",
+    "translation/shared_scenes/slot-4752.json": "7c92d2a67cf902258aa606b7dce54a1be859470f5b42d056c487cb304816bf9d",
+    "translation/shared_scenes/slot-4753.json": "c1005508c181ec660cc6c5100e5bcc1cc2f8fc8fc1efb3ffe7e245e09fc66956",
+    "translation/shared_scenes/slot-4754.json": "3ef022b6a41258c1002fbf93c3fc23d42c2f70e12ec9e5d28da01905b7c7369d",
+    "translation/shared_scenes/slot-4755.json": "0bab31d8b1ec56b2d5a16c788e7dbe6fe8a37bd0c92f005ee11f49c556ae22fb",
+    "translation/shared_scenes/slot-4757.json": "1b0263ea9366e4136dbe7f0c51025807c89c1911e6b7e522a1c1a2a8657c88c3",
+    "translation/shared_scenes/slot-4758.json": "a152695cce09cd4b90cf3547ca44c3f705d99d3683fbaa8ff2d8687178c5ba86",
+    "translation/shared_scenes/slot-4766.json": "00a85747584a0d53a12647f4ab0497a61b0aea803263ffd0b2a6716546a104d6",
+    "translation/shared_scenes/slot-4768.json": "d024fbd0ed1cfe4e891c888101e7994ce2eea02f16bc7b013a7eadd6e2df1b95",
+    "translation/shared_scenes/slot-4769.json": "fd8f798c5a3499f37cccb6b1d1011eedbf690b04d8643ed91fda0008aae71bd2",
+    "translation/shared_scenes/slot-4770.json": "5aa3761b1ed48ea11a75594c8cfb23db1ee6cc778894f50f29c411317bd6ef7f",
+    "translation/shared_scenes/slot-4771.json": "6dad8253e15fe8d0a98577e27061b6a58f65ab12ecf7a985eec37e289079828f",
+    "translation/shared_scenes/slot-4772.json": "1d29490a3ac5f76bde50fc637338aa0c10413d912806ae2f7840045a188b268e",
+    "translation/shared_scenes/slot-4773.json": "fa6aed66330bec8b58525719d7c6078f74c7dba523f67fc02fbd94795effb652",
+    "translation/shared_scenes/slot-4774.json": "22c6e42e7e462699d482cd485b4b3869cfdbbb50559f7b57f503d4c35bffedf4",
+    "translation/shared_scenes/slot-4775.json": "76ae11068476036ade924846ae76e05d95b89b1aa52ce5e0455c7a46f4f97599",
+    "translation/shared_scenes/slot-4776.json": "ea008ee6e4d53944f2d4028a0f554a24c152913098533f5654e58f8648cdf305",
+    "translation/shared_scenes/slot-4777.json": "5908a3af9f3994b1e7def926f85e8e71c6fe72b05ac8871998c3e9df5aee45ec",
+    "translation/shared_scenes/slot-4778.json": "436d16f23cf427416f39bf20f3f27157c627def4c9aba155b03f8ead3f104142",
+    "translation/shared_scenes/slot-4779.json": "6da7031370856c18a1dbd5d8956484cef704093999d72a5f88df07fc2c4262dd",
+    "translation/shared_scenes/slot-4780.json": "f08fd0b8bf7f1c61ebee6eac4d8b646b6ebbbe48f6a55301eb7ea21c32971067",
+    "translation/shared_scenes/slot-4781.json": "5f544addd634406c34feace072db6910dbd72c415a0ddd47c47754873ba993c8",
+    "translation/shared_scenes/slot-4782.json": "1b45aba91093f847c7134a49f228a705b562b16af050a637f8a06178d8d453ad",
+    "translation/shared_scenes/slot-4783.json": "a4f56709854fb100f299e58847a0978a73e1caa80bce4c9902b8045d8cd42eb2",
+    "translation/shared_scenes/slot-4784.json": "2eba9a33f68857d233ced9641736fdc78666642e749f1f45598cb1d89745b3d3",
+    "translation/shared_scenes/slot-4785.json": "8e6489eca19d4319487dd813139342561a8e80031df7c1773eabc493948ea787",
+    "translation/shared_scenes/slot-4786.json": "2a6bafd9c43ae546630fa9dd1f261d2fee697b0a1e273f2a29f726ce908c3c19",
+    "translation/prison_dialogue_draft.json": "3e82a8f753ce48d26944360400f8dcf33ec5df41193a17358fbcab037f3279d2",
+    "translation/mov00_prologue_draft.json": "7cd7d3c533dd20c2c26b506fef71336abe4756f0bfa3cb621a977f20a3da5a1d",
+    "translation/mov_scripts/mov00_01.json": "189c91fbf917aac8303aded5f191d743b5ecd6a913e36d9f42f9e8a721addf03",
+    "translation/mov_scripts/mov00_02.json": "3bbf5cc97fd39452db19c2057373b3096b60f57bc1fd43552b1db9c6d28e254a",
+    "translation/mov_scripts/mov00_03.json": "57a58db622dc19f48776ed490f36b7b22e5df6a09c8fff50f979565043e101f0",
+    "translation/mov_scripts/mov00_04.json": "de8513bf0da0f8a244b3fdd6286ed9767fab2f0106259bab1632033539b89faa",
+    "translation/mov_scripts/mov00_05.json": "04d869544a81728d6d17e0106e2bd81fe8f5df8f97075895408c3b310dddfdfa",
+    "translation/mov_scripts/mov00_06.json": "e19f31914fd8a4933ac44ae6a50c9a4f781c45e64c7cf9976198ccecbe5f06d5",
+    "translation/mov_scripts/mov00_07.json": "411c25940ee895a51a92b8fde96fb31dbebf5b9ffe746de30d931895d8c7beea",
+    "translation/mov_scripts/mov00_08.json": "7908525fbfa34668a1e0c9c5f872bbeb44f6e049453f7b8d4a76612e42bc893b",
+    "translation/mov_scripts/mov00_09.json": "8b7447fcaf86cfe28a1cdd2a7f40d09a488d94d250cb90edc77ede49a2fdae3b",
+    "translation/mov_scripts/mov00_10.json": "f0fd4aec568d47bf83016c8f47681d19d4221ea5130019aaa39e721aec5ff2ce",
+    "translation/mov_scripts/mov00_11.json": "8946cf7e20f0e1b8d4cbf73fea3053c74b6765ed20f313c5741c62c3065403e4",
+    "translation/mov_scripts/mov00_12.json": "0b80cad2ae5d23bb6a345bf2e5dce6f38bbd81fe6fcf16ba7c5cb76f02460c0e",
+    "translation/mov_scripts/mov01_00.json": "979abb68fffdf71212f14bb9c8a70f089762fcc005b42be2eafe86da0bd70001",
+    "translation/mov_scripts/mov01_01.json": "f986281f2588c98b59311ed86154add4ebc6188b169c719978f6e24be27a21ca",
+    "translation/mov_scripts/mov01_02.json": "42a51c73f507f1713b1e5c6ae83589e6236303569a56bd1be8a2259ca2e317fc",
+    "translation/mov_scripts/mov01_03.json": "29c458f2c3562989257a862900b8e8890f40119bca7841026b2935cc5ba33154",
+    "translation/mov_scripts/mov01_04.json": "6c26843278b4a6f336767f81944ad5d38d9d11888366b1a1d966233b82136e18",
+    "translation/mov_scripts/mov01_05.json": "784ebe48994d8203c94a0e985d9889aa5ff3013d2f29c01b1ef925685d669640",
+    "translation/mov_scripts/mov01_06.json": "ddcf9c3a4a8f13b35933ab35d20c0fbf3b12ec535aa54cd6002c1ee4c28b042e",
+    "translation/mov_scripts/mov01_07.json": "e2df4fbda38a9de7bdeafddf29712555ee35c131b4687073c970f9aba95348b8",
+    "translation/mov_scripts/mov01_08.json": "da01bae60f9b556489670fc1eb99e3291f0f8ea0cc0ccc6843ce78b845759040",
+    "translation/mov_scripts/mov01_09.json": "7ec1ba46063fef4e00d024234aa1b0dfa0f8d6d2878ba6cb753221ebc56ba342",
+    "translation/mov_scripts/mov01_10.json": "7f7a74be0691deb7a89d7884fb4f4ffe234de26164a516262c9b69fddfa9c463",
+    "translation/mov_scripts/mov01_11.json": "ce27c6e2daba87903ec802f8c6aaca0a77beea7f629ff88e7e91e9cc2d9c75d6",
+    "translation/mov_scripts/mov01_12.json": "21787992eb5a48dd8566ef913d3b526a5f7ab434919f1e2abca771a87efa881f",
+    "translation/mov_scripts/mov01_13.json": "b50245fc4400323113194df1e541127aa5ac351b4ff90687647b618619d48104",
+    "translation/mov_scripts/mov01_14.json": "48f74a7744783f2f51c2ce4ac24e523a06f31fc25a760990bcab74bbdb3ffdfe",
+    "translation/mov_scripts/mov01_15.json": "a2b04804303d51192ac8f07bcd7c09fbf1ae019452b0ad0302f74d654dba89dd",
+    "translation/mov_scripts/mov02_00.json": "939ab932376e07169024fec175a190c5fab45b6cd302cd0cf4a77d64aefdb650"
+  },
+  "glossary_sha256": {
+    "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
+    "translation/glossary_internal.json": "d17f545e706a102dbc404e376462be84649dfe8cf8ce1bea74e45889911da1bd"
+  },
+  "counts": {
+    "已直接引用": 159
+  },
+  "records": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0007",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        190
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0008",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        191
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0009",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        192
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0010",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        193
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0011",
+      "family": "ドラゴン系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        194
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0012",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        195
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0013",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        196
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0014",
+      "family": "ゾンビ系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        197
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0015",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        198
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "e6:0016",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        199
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0001",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        820,
+        821,
+        822
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0002",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        823,
+        824,
+        825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0003",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        826,
+        827,
+        828
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0004",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        829,
+        830,
+        831
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0011",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        850,
+        851,
+        852,
+        853
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0015",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        864,
+        865,
+        866
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0017",
+      "family": "ゾンビ系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        871,
+        872,
+        873
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0021",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        880,
+        881,
+        882
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0025",
+      "family": "ドラゴン系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        890,
+        891,
+        892
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0026",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        893,
+        894
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0034",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        913,
+        914,
+        915
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0039",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        930,
+        931,
+        932
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0002",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1586,
+        1587
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0004",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1591,
+        1592
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0006",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1601,
+        1602
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0007",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1603,
+        1604
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0008",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1605,
+        1606
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0009",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1607,
+        1608
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0010",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1609,
+        1610
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0011",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1611,
+        1612
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0012",
+      "family": "ゾンビ系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1613,
+        1614
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0015",
+      "family": "ドラゴン系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1619,
+        1620
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0014",
+      "family": "ドラゴン系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2057,
+        2058,
+        2059
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0015",
+      "family": "ゾンビ系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2060,
+        2061,
+        2062
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0016",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2063,
+        2064,
+        2065
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0017",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2066,
+        2067,
+        2068,
+        2069
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0018",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2070,
+        2071,
+        2072
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0019",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2073,
+        2074,
+        2075
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0020",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2076,
+        2077,
+        2078,
+        2079
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0021",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2080,
+        2081,
+        2082
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0023",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2086,
+        2087,
+        2088
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0024",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2089,
+        2090,
+        2091
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0025",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2092,
+        2093,
+        2094
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8d:0056",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2187,
+        2188,
+        2189
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0001",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4115,
+        4116
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0002",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4117,
+        4118
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0003",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4119,
+        4120
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0004",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4121,
+        4122
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0005",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4123,
+        4124
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0006",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4125,
+        4126,
+        4127
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0007",
+      "family": "ゾンビ系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4128,
+        4129
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0008",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4130,
+        4131
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0009",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4132,
+        4133
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0010",
+      "family": "ドラゴン系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4134,
+        4135,
+        4136
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0102",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4319,
+        4320,
+        4321
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0106",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4331,
+        4332,
+        4333
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0126",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4391,
+        4392,
+        4393
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0166",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4506,
+        4507,
+        4508
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0218",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4653,
+        4654,
+        4655
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0230",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4683,
+        4684,
+        4685
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0238",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        4706,
+        4707,
+        4708
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0342",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        5004,
+        5005
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0346",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        5012,
+        5013,
+        5014
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0438",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        5168,
+        5169,
+        5170
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0438",
+      "family": "ゾンビ系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        5168,
+        5169,
+        5170
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0438",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        5168,
+        5169,
+        5170
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0442",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        5179,
+        5180,
+        5181
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0818",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        6251,
+        6252,
+        6253
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0826",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        6276,
+        6277,
+        6278
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1078",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        6992,
+        6993,
+        6994
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1110",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        7083,
+        7084,
+        7085
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1114",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        7094,
+        7095,
+        7096
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1430",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        7839,
+        7840,
+        7841
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1438",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        7860,
+        7861,
+        7862
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1438",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        7860,
+        7861,
+        7862
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1622",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        8392,
+        8393,
+        8394
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1622",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        8392,
+        8393,
+        8394
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1630",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        8412,
+        8413,
+        8414
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1630",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        8412,
+        8413,
+        8414
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1910",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        9227,
+        9228,
+        9229
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1914",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        9238,
+        9239,
+        9240
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2018",
+      "family": "ドラゴン系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        9539,
+        9540,
+        9541
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2026",
+      "family": "ドラゴン系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        9562,
+        9563,
+        9564
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2078",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        9712,
+        9713,
+        9714
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2198",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        10013,
+        10014,
+        10015
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2198",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        10013,
+        10014,
+        10015
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2202",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        10024,
+        10025,
+        10026
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2202",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        10024,
+        10025,
+        10026
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2230",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        10106,
+        10107,
+        10108
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2238",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        10128,
+        10129,
+        10130
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2246",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        10150,
+        10151,
+        10152
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2258",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        10183,
+        10184,
+        10185
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2266",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        10206,
+        10207,
+        10208
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2690",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        11200,
+        11201,
+        11202
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2698",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        11222,
+        11223,
+        11224
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2746",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        11311,
+        11312,
+        11313
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2790",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        11430,
+        11431,
+        11432
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2798",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        11452,
+        11453,
+        11454
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2902",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        11747,
+        11748,
+        11749
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2910",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        11770,
+        11771,
+        11772
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2998",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12012,
+        12013,
+        12014
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3006",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12035,
+        12036,
+        12037
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3110",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12325,
+        12326,
+        12327
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3114",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12336,
+        12337,
+        12338
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3234",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12621,
+        12622,
+        12623
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3234",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12621,
+        12622,
+        12623
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3234",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12621,
+        12622,
+        12623
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3246",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12659,
+        12660,
+        12661
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3246",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12659,
+        12660,
+        12661
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3246",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12659,
+        12660,
+        12661
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3254",
+      "family": "ドラゴン系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12682,
+        12683,
+        12684
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3286",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12772,
+        12773,
+        12774
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3290",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12782,
+        12783,
+        12784
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3334",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12908,
+        12909,
+        12910
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3338",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        12919,
+        12920,
+        12921
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3426",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        13180,
+        13181,
+        13182
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3438",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        13214,
+        13215,
+        13216,
+        13217
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3466",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        13292,
+        13293,
+        13294
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3558",
+      "family": "ゾンビ系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        13506,
+        13507,
+        13508
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3566",
+      "family": "ゾンビ系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        13527,
+        13528,
+        13529
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3594",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        13606,
+        13607,
+        13608
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3682",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        13810,
+        13811,
+        13812
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3694",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        13841,
+        13842,
+        13843
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3938",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        14120,
+        14121
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3950",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        14148,
+        14149,
+        14150
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0773",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2433,
+        2434,
+        2435
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0990",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        3046,
+        3047,
+        3048
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0990",
+      "family": "水系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        3046,
+        3047,
+        3048
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0109",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        594,
+        595,
+        596
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0109",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        594,
+        595,
+        596
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0148",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        724,
+        725,
+        726,
+        727
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0725",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1887,
+        1888,
+        1889
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0500",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0504",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0505",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0516",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1824,
+        1825,
+        1826
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0500",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0494",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0502",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0503",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0511",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0503",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0519",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1824,
+        1825,
+        1826
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0614",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0247",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2585,
+        2586,
+        2587
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0247",
+      "family": "獣系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2585,
+        2586,
+        2587
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0247",
+      "family": "鳥系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2585,
+        2586,
+        2587
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0248",
+      "family": "ドラゴン系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2588,
+        2589,
+        2590
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0248",
+      "family": "植物系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2588,
+        2589,
+        2590
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0248",
+      "family": "悪魔系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2588,
+        2589,
+        2590
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0249",
+      "family": "虫系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2591,
+        2592,
+        2593
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0249",
+      "family": "ゾンビ系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2591,
+        2592,
+        2593
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0250",
+      "family": "物質系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        2594,
+        2595,
+        2596,
+        2597
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0505",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0501",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0507",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0493",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0492",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1823,
+        1824,
+        1825
+      ],
+      "status": "已直接引用"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0485",
+      "family": "スライム系",
+      "source_count": 1,
+      "direct_references": 1,
+      "literal_count": 0,
+      "entries": [
+        1794,
+        1795,
+        1796
+      ],
+      "status": "已直接引用"
+    }
+  ]
+}

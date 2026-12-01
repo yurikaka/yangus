@@ -3,10 +3,13 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
+import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
+ def test_family_scan_joins_spans_and_ignores_japanese_spacing(self):
+  source=audit_monster_family_fragments.joined_source([{'source':'スラ'}, {'source':'イム　'}, {'source':'系の'}])
+  self.assertIn('スライム系',source)
  def test_overlapping_source_terms_are_all_found(self):
   trie=audit_overlapping_literal_terms.build_trie(['マヒ','マヒのたね','たね'])
   self.assertEqual(audit_overlapping_literal_terms.find_keys('マヒのたねを使う',trie),{'マヒ','マヒのたね','たね'})
