@@ -224,6 +224,14 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(marker,registry),old)
    registry['internal'][key]=['新名称']
    self.assertEqual(term_tokens.expand(marker,registry),'新名称')
+ def test_warehouse_command_variants_follow_shared_location(self):
+  registry=term_tokens.load_registry()
+  markers=['{{term:internal:そうこからうる|0}}','{{term:internal:そうこからうる|1}}']
+  self.assertEqual([term_tokens.expand(t,registry) for t in markers],['出售仓库物品','从仓库出售'])
+  registry['internal']['倉庫']=['储藏室']
+  self.assertEqual([term_tokens.expand(t,registry) for t in markers],['出售储藏室物品','从储藏室出售'])
+  registry['internal']['そうこからうる'][0]='卖出'
+  self.assertEqual(term_tokens.expand(markers[0],registry),'卖出')
  def test_tension_tutorial_follows_tension_variant(self):
   registry=term_tokens.load_registry();marker='{{term:internal:テンション|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'蓄力')

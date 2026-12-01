@@ -177,9 +177,14 @@ ABILITY_CATEGORIES=json.loads((ROOT/'reports/特技特性能力分类绑定.json
 ABILITY_CATEGORIES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ABILITY_CATEGORIES}
 SHOP_GUIDE=json.loads((ROOT/'reports/冒险心得与畅销商品名称绑定.json').read_text(encoding='utf-8'))['changes']
 SHOP_GUIDE_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in SHOP_GUIDE}
+WAREHOUSE_COMMANDS=json.loads((ROOT/'reports/仓库指令名称绑定.json').read_text(encoding='utf-8'))['changes']
+WAREHOUSE_COMMANDS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in WAREHOUSE_COMMANDS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in WAREHOUSE_COMMANDS_BEFORE:
+  before,after=WAREHOUSE_COMMANDS_BEFORE[key]
+  if value==after:value=before
  if key in SHOP_GUIDE_BEFORE:
   before,after=SHOP_GUIDE_BEFORE[key]
   if value==after:value=before

@@ -1,0 +1,130 @@
+{
+  "reason": "菜单和店铺帮助明确列出四种仓库指令。出售指令现有两种中文写法，作为语境变体保留，均递归引用仓库；普通文字不凭相同中文自动替换。",
+  "counts": {
+    "そうこにあずける": 4,
+    "そうこからだす": 4,
+    "そうこからうる": 5,
+    "そうこかくちょう": 4
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 100,
+      "id": "f2:0102",
+      "before": "存入仓库",
+      "after": "{{term:internal:そうこにあずける}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 101,
+      "id": "f2:0103",
+      "before": "从仓库取出",
+      "after": "{{term:internal:そうこからだす}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 102,
+      "id": "f2:0104",
+      "before": "出售仓库物品",
+      "after": "{{term:internal:そうこからうる|0}}"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 103,
+      "id": "f2:0105",
+      "before": "扩建仓库",
+      "after": "{{term:internal:そうこかくちょう}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 349,
+      "id": "7b:0016",
+      "before": "「存入仓库」",
+      "after": "「{{term:internal:そうこにあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 350,
+      "id": "7b:0017",
+      "before": "「从仓库取出」",
+      "after": "「{{term:internal:そうこからだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 351,
+      "id": "7b:0018",
+      "before": "「从仓库出售」",
+      "after": "「{{term:internal:そうこからうる|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 362,
+      "id": "7b:0029",
+      "before": "「扩建仓库」",
+      "after": "「{{term:internal:そうこかくちょう}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1990,
+      "id": "83:0599",
+      "before": "　　『放入』『取出』『出售{{term:internal:倉庫}}物品』的时候……",
+      "after": "　　『放入』『取出』『{{term:internal:そうこからうる|0}}』的时候……"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 818,
+      "id": "7b:0016",
+      "before": "「存入仓库」",
+      "after": "「{{term:internal:そうこにあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 819,
+      "id": "7b:0017",
+      "before": "「从仓库取出」",
+      "after": "「{{term:internal:そうこからだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 820,
+      "id": "7b:0018",
+      "before": "「从仓库出售」",
+      "after": "「{{term:internal:そうこからうる|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 831,
+      "id": "7b:0029",
+      "before": "「扩建仓库」",
+      "after": "「{{term:internal:そうこかくちょう}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 838,
+      "id": "7b:0016",
+      "before": "「存入仓库」",
+      "after": "「{{term:internal:そうこにあずける}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 839,
+      "id": "7b:0017",
+      "before": "「从仓库取出」",
+      "after": "「{{term:internal:そうこからだす}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 840,
+      "id": "7b:0018",
+      "before": "「从仓库出售」",
+      "after": "「{{term:internal:そうこからうる|1}}」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 851,
+      "id": "7b:0029",
+      "before": "「扩建仓库」",
+      "after": "「{{term:internal:そうこかくちょう}}」"
+    }
+  ]
+}
