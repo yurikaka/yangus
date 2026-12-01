@@ -1,0 +1,5296 @@
+{
+  "method": "逐条按预设昵称表编号匹配转换前与当前日文名称和当前术语引用。",
+  "limitations": "验证名称身份及来源，不验证中文译名是否恰当；不涉及玩家输入。",
+  "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
+  "input_sha256": {
+    "current_table": "ada4052f1a8b13613107305a04fb519eb9e235f7bec95017aa9072d58593cfb7",
+    "baseline_table": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
+    "internal_glossary": "e00d7b5711d30aa4517066b07baee3907b9082933d969e2fc1be39a06f7e4f0a"
+  },
+  "counts": {
+    "entries": 480,
+    "issues": 0
+  },
+  "entries": [
+    {
+      "source": "怪物预设昵称:7d:0069",
+      "id": "7d:0069",
+      "japanese_name": "シャアマ",
+      "translations": [
+        "小萨"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0070",
+      "id": "7d:0070",
+      "japanese_name": "ゴレムス",
+      "translations": [
+        "小巨"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0071",
+      "id": "7d:0071",
+      "japanese_name": "スラリン",
+      "translations": [
+        "小史"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0072",
+      "id": "7d:0072",
+      "japanese_name": "ファイヤ",
+      "translations": [
+        "小烈"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0073",
+      "id": "7d:0073",
+      "japanese_name": "ギズモン",
+      "translations": [
+        "小云"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0074",
+      "id": "7d:0074",
+      "japanese_name": "バブルス",
+      "translations": [
+        "泡泡"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0075",
+      "id": "7d:0075",
+      "japanese_name": "サマロー",
+      "translations": [
+        "小徨"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0076",
+      "id": "7d:0076",
+      "japanese_name": "ダッシュ",
+      "translations": [
+        "冲冲"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0077",
+      "id": "7d:0077",
+      "japanese_name": "ひくっぴ",
+      "translations": [
+        "火火"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0078",
+      "id": "7d:0078",
+      "japanese_name": "キングス",
+      "translations": [
+        "小王"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0079",
+      "id": "7d:0079",
+      "japanese_name": "アデュー",
+      "translations": [
+        "上上"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0080",
+      "id": "7d:0080",
+      "japanese_name": "ゲレゲレ",
+      "translations": [
+        "豹豹"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0081",
+      "id": "7d:0081",
+      "japanese_name": "シードン",
+      "translations": [
+        "小西"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0082",
+      "id": "7d:0082",
+      "japanese_name": "ナメック",
+      "translations": [
+        "大蛞"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0083",
+      "id": "7d:0083",
+      "japanese_name": "フロッガ",
+      "translations": [
+        "天蛙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0084",
+      "id": "7d:0084",
+      "japanese_name": "かまきち",
+      "translations": [
+        "蝎蝎"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0085",
+      "id": "7d:0085",
+      "japanese_name": "ボーンズ",
+      "translations": [
+        "骨骨"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0086",
+      "id": "7d:0086",
+      "japanese_name": "ジョージ",
+      "translations": [
+        "乔治"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0087",
+      "id": "7d:0087",
+      "japanese_name": "キラーマ",
+      "translations": [
+        "杀杀"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0088",
+      "id": "7d:0088",
+      "japanese_name": "マドーン",
+      "translations": [
+        "泥泥"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0089",
+      "id": "7d:0089",
+      "japanese_name": "エンペル",
+      "translations": [
+        "帝帝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0090",
+      "id": "7d:0090",
+      "japanese_name": "レックス",
+      "translations": [
+        "雷克斯"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0091",
+      "id": "7d:0091",
+      "japanese_name": "バクガン",
+      "translations": [
+        "爆爆"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0092",
+      "id": "7d:0092",
+      "japanese_name": "ぐんたー",
+      "translations": [
+        "军军"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0093",
+      "id": "7d:0093",
+      "japanese_name": "ルドラス",
+      "translations": [
+        "小米"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0094",
+      "id": "7d:0094",
+      "japanese_name": "モンじい",
+      "translations": [
+        "迷爷爷"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0095",
+      "id": "7d:0095",
+      "japanese_name": "ガゴイル",
+      "translations": [
+        "石石"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0096",
+      "id": "7d:0096",
+      "japanese_name": "ラキーメ",
+      "translations": [
+        "奇奇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0097",
+      "id": "7d:0097",
+      "japanese_name": "ミックン",
+      "translations": [
+        "小宝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0098",
+      "id": "7d:0098",
+      "japanese_name": "ジャック",
+      "translations": [
+        "杰克"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0099",
+      "id": "7d:0099",
+      "japanese_name": "ミニモン",
+      "translations": [
+        "恶恶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0100",
+      "id": "7d:0100",
+      "japanese_name": "キンドー",
+      "translations": [
+        "鬼鬼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0101",
+      "id": "7d:0101",
+      "japanese_name": "パットン",
+      "translations": [
+        "莉莉"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0102",
+      "id": "7d:0102",
+      "japanese_name": "スノーマ",
+      "translations": [
+        "雪雪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0103",
+      "id": "7d:0103",
+      "japanese_name": "テンテン",
+      "translations": [
+        "打打"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0104",
+      "id": "7d:0104",
+      "japanese_name": "バーカス",
+      "translations": [
+        "狂狂"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0105",
+      "id": "7d:0105",
+      "japanese_name": "ボンバス",
+      "translations": [
+        "暴暴"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0106",
+      "id": "7d:0106",
+      "japanese_name": "ボスロー",
+      "translations": [
+        "头头"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0107",
+      "id": "7d:0107",
+      "japanese_name": "トルキン",
+      "translations": [
+        "大王"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0108",
+      "id": "7d:0108",
+      "japanese_name": "トテツク",
+      "translations": [
+        "终终"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0109",
+      "id": "7d:0109",
+      "japanese_name": "ボクセル",
+      "translations": [
+        "箱箱"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0110",
+      "id": "7d:0110",
+      "japanese_name": "ドラパン",
+      "translations": [
+        "潘潘"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0111",
+      "id": "7d:0111",
+      "japanese_name": "アローン",
+      "translations": [
+        "箭箭"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0112",
+      "id": "7d:0112",
+      "japanese_name": "どっくん",
+      "translations": [
+        "毒毒"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0113",
+      "id": "7d:0113",
+      "japanese_name": "くびぞう",
+      "translations": [
+        "猎猎"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0114",
+      "id": "7d:0114",
+      "japanese_name": "デザーゴ",
+      "translations": [
+        "沙沙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0115",
+      "id": "7d:0115",
+      "japanese_name": "ビッグス",
+      "translations": [
+        "诞诞"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0116",
+      "id": "7d:0116",
+      "japanese_name": "ドルルン",
+      "translations": [
+        "德德"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0117",
+      "id": "7d:0117",
+      "japanese_name": "ゲンツィ",
+      "translations": [
+        "幻幻"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0118",
+      "id": "7d:0118",
+      "japanese_name": "フラット",
+      "translations": [
+        "野野"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0119",
+      "id": "7d:0119",
+      "japanese_name": "オニオン",
+      "translations": [
+        "葱葱"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0120",
+      "id": "7d:0120",
+      "japanese_name": "どろすけ",
+      "translations": [
+        "泥偶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0121",
+      "id": "7d:0121",
+      "japanese_name": "ジュエル",
+      "translations": [
+        "舞舞"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0122",
+      "id": "7d:0122",
+      "japanese_name": "ゾンダス",
+      "translations": [
+        "僵僵"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0123",
+      "id": "7d:0123",
+      "japanese_name": "マクべえ",
+      "translations": [
+        "马克"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0124",
+      "id": "7d:0124",
+      "japanese_name": "ゴルドン",
+      "translations": [
+        "金金"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0125",
+      "id": "7d:0125",
+      "japanese_name": "ストーン",
+      "translations": [
+        "石头"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0126",
+      "id": "7d:0126",
+      "japanese_name": "ゴーガー",
+      "translations": [
+        "超巨"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0127",
+      "id": "7d:0127",
+      "japanese_name": "ベスター",
+      "translations": [
+        "贝贝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0128",
+      "id": "7d:0128",
+      "japanese_name": "スラトン",
+      "translations": [
+        "史史"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0129",
+      "id": "7d:0129",
+      "japanese_name": "メタラン",
+      "translations": [
+        "金史"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0130",
+      "id": "7d:0130",
+      "japanese_name": "ブリザド",
+      "translations": [
+        "小雪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0131",
+      "id": "7d:0131",
+      "japanese_name": "ヘルマー",
+      "translations": [
+        "狱狱"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0132",
+      "id": "7d:0132",
+      "japanese_name": "アーマン",
+      "translations": [
+        "杀铠"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0133",
+      "id": "7d:0133",
+      "japanese_name": "ティラン",
+      "translations": [
+        "霸霸"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0134",
+      "id": "7d:0134",
+      "japanese_name": "ヘルック",
+      "translations": [
+        "猛猛"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0135",
+      "id": "7d:0135",
+      "japanese_name": "ブリード",
+      "translations": [
+        "雪鹰"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0136",
+      "id": "7d:0136",
+      "japanese_name": "ゴクチョ",
+      "translations": [
+        "炼炼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0137",
+      "id": "7d:0137",
+      "japanese_name": "アベリル",
+      "translations": [
+        "贝利"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0138",
+      "id": "7d:0138",
+      "japanese_name": "ウミウミ",
+      "translations": [
+        "海蛞"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0139",
+      "id": "7d:0139",
+      "japanese_name": "ファロケ",
+      "translations": [
+        "烈烈"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0140",
+      "id": "7d:0140",
+      "japanese_name": "ディード",
+      "translations": [
+        "蟾蟾"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0141",
+      "id": "7d:0141",
+      "japanese_name": "ティース",
+      "translations": [
+        "螳螳"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0142",
+      "id": "7d:0142",
+      "japanese_name": "パニック",
+      "translations": [
+        "镰镰"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0143",
+      "id": "7d:0143",
+      "japanese_name": "かげまさ",
+      "translations": [
+        "影影"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0144",
+      "id": "7d:0144",
+      "japanese_name": "リョウキ",
+      "translations": [
+        "灵灵"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0145",
+      "id": "7d:0145",
+      "japanese_name": "キートン",
+      "translations": [
+        "基顿"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0146",
+      "id": "7d:0146",
+      "japanese_name": "ダグラス",
+      "translations": [
+        "道格拉斯"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0147",
+      "id": "7d:0147",
+      "japanese_name": "ヘンリー",
+      "translations": [
+        "亨利"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0148",
+      "id": "7d:0148",
+      "japanese_name": "メルター",
+      "translations": [
+        "金猎"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0149",
+      "id": "7d:0149",
+      "japanese_name": "ブラッド",
+      "translations": [
+        "血血"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0150",
+      "id": "7d:0150",
+      "japanese_name": "キランゴ",
+      "translations": [
+        "蓝蓝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0151",
+      "id": "7d:0151",
+      "japanese_name": "ダランゴ",
+      "translations": [
+        "红红"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0152",
+      "id": "7d:0152",
+      "japanese_name": "モンスターじいさん",
+      "translations": [
+        "{{term:internal:モンスターじいさん}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0153",
+      "id": "7d:0153",
+      "japanese_name": "モンスターじいさん",
+      "translations": [
+        "{{term:internal:モンスターじいさん}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0154",
+      "id": "7d:0154",
+      "japanese_name": "モンスターじいさん",
+      "translations": [
+        "{{term:internal:モンスターじいさん}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0155",
+      "id": "7d:0155",
+      "japanese_name": "もこたん",
+      "translations": [
+        "蓬蓬"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0156",
+      "id": "7d:0156",
+      "japanese_name": "モコモン",
+      "translations": [
+        "兽兽"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0157",
+      "id": "7d:0157",
+      "japanese_name": "マイケル",
+      "translations": [
+        "迈克尔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0158",
+      "id": "7d:0158",
+      "japanese_name": "ジェイド",
+      "translations": [
+        "杰德"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0159",
+      "id": "7d:0159",
+      "japanese_name": "かげすけ",
+      "translations": [
+        "疑疑"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0160",
+      "id": "7d:0160",
+      "japanese_name": "ロゴスホ",
+      "translations": [
+        "虚虚"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0161",
+      "id": "7d:0161",
+      "japanese_name": "かげおう",
+      "translations": [
+        "魔影"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0162",
+      "id": "7d:0162",
+      "japanese_name": "モーグル",
+      "translations": [
+        "小尸"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0163",
+      "id": "7d:0163",
+      "japanese_name": "グルンガ",
+      "translations": [
+        "蟹蟹"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0164",
+      "id": "7d:0164",
+      "japanese_name": "ハグレー",
+      "translations": [
+        "浪浪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0165",
+      "id": "7d:0165",
+      "japanese_name": "シタッパ",
+      "translations": [
+        "手下"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0166",
+      "id": "7d:0166",
+      "japanese_name": "ベホズン",
+      "translations": [
+        "贝曾"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0167",
+      "id": "7d:0167",
+      "japanese_name": "メタキン",
+      "translations": [
+        "金王"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0168",
+      "id": "7d:0168",
+      "japanese_name": "ゴルドン",
+      "translations": [
+        "黄金"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0169",
+      "id": "7d:0169",
+      "japanese_name": "プラチン",
+      "translations": [
+        "白金"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0170",
+      "id": "7d:0170",
+      "japanese_name": "スマイル",
+      "translations": [
+        "笑笑"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0171",
+      "id": "7d:0171",
+      "japanese_name": "ガルロン",
+      "translations": [
+        "美加"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0172",
+      "id": "7d:0172",
+      "japanese_name": "アントン",
+      "translations": [
+        "钢钢"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0173",
+      "id": "7d:0173",
+      "japanese_name": "ラリアン",
+      "translations": [
+        "拉里"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0174",
+      "id": "7d:0174",
+      "japanese_name": "マイマイ",
+      "translations": [
+        "使使"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0175",
+      "id": "7d:0175",
+      "japanese_name": "ビータン",
+      "translations": [
+        "宝宝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0176",
+      "id": "7d:0176",
+      "japanese_name": "スッテン",
+      "translations": [
+        "超打"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0177",
+      "id": "7d:0177",
+      "japanese_name": "ホークン",
+      "translations": [
+        "鹰鹰"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0178",
+      "id": "7d:0178",
+      "japanese_name": "メイキー",
+      "translations": [
+        "法奇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0179",
+      "id": "7d:0179",
+      "japanese_name": "スタッキ",
+      "translations": [
+        "星星"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0180",
+      "id": "7d:0180",
+      "japanese_name": "ゲラゲラ",
+      "translations": [
+        "哈哈"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0181",
+      "id": "7d:0181",
+      "japanese_name": "ペットン",
+      "translations": [
+        "木木"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0182",
+      "id": "7d:0182",
+      "japanese_name": "シナスー",
+      "translations": [
+        "死死"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0183",
+      "id": "7d:0183",
+      "japanese_name": "たまきち",
+      "translations": [
+        "洋仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0184",
+      "id": "7d:0184",
+      "japanese_name": "ヘルたま",
+      "translations": [
+        "狱葱"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0185",
+      "id": "7d:0185",
+      "japanese_name": "ベロベエ",
+      "translations": [
+        "舌舌"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0186",
+      "id": "7d:0186",
+      "japanese_name": "ハッサム",
+      "translations": [
+        "剪剪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0187",
+      "id": "7d:0187",
+      "japanese_name": "ガーラス",
+      "translations": [
+        "拉蟹"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0188",
+      "id": "7d:0188",
+      "japanese_name": "ストリコ",
+      "translations": [
+        "祭祭"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0189",
+      "id": "7d:0189",
+      "japanese_name": "プチすけ",
+      "translations": [
+        "迷祭"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0190",
+      "id": "7d:0190",
+      "japanese_name": "バーデル",
+      "translations": [
+        "银银"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0191",
+      "id": "7d:0191",
+      "japanese_name": "デビッド",
+      "translations": [
+        "领领"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0192",
+      "id": "7d:0192",
+      "japanese_name": "バズーン",
+      "translations": [
+        "帕帕"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0193",
+      "id": "7d:0193",
+      "japanese_name": "きづちん",
+      "translations": [
+        "木锤"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0194",
+      "id": "7d:0194",
+      "japanese_name": "ブラウン",
+      "translations": [
+        "锤锤"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0195",
+      "id": "7d:0195",
+      "japanese_name": "でんすけ",
+      "translations": [
+        "点点"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0196",
+      "id": "7d:0196",
+      "japanese_name": "バーゲン",
+      "translations": [
+        "包包"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0197",
+      "id": "7d:0197",
+      "japanese_name": "ボボンゴ",
+      "translations": [
+        "罐罐"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0198",
+      "id": "7d:0198",
+      "japanese_name": "ヒコロー",
+      "translations": [
+        "英英"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0199",
+      "id": "7d:0199",
+      "japanese_name": "ファイト",
+      "translations": [
+        "战战"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0200",
+      "id": "7d:0200",
+      "japanese_name": "マルコス",
+      "translations": [
+        "法法"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0201",
+      "id": "7d:0201",
+      "japanese_name": "ホイミン",
+      "translations": [
+        "霍霍"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0202",
+      "id": "7d:0202",
+      "japanese_name": "ベホミン",
+      "translations": [
+        "贝伊"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0203",
+      "id": "7d:0203",
+      "japanese_name": "シビルン",
+      "translations": [
+        "麻麻"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0204",
+      "id": "7d:0204",
+      "japanese_name": "ベホマン",
+      "translations": [
+        "贝玛"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0205",
+      "id": "7d:0205",
+      "japanese_name": "おおきめ",
+      "translations": [
+        "大鬼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0206",
+      "id": "7d:0206",
+      "japanese_name": "アントル",
+      "translations": [
+        "钢龟"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0207",
+      "id": "7d:0207",
+      "japanese_name": "スラむり",
+      "translations": [
+        "贝壳"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0208",
+      "id": "7d:0208",
+      "japanese_name": "オーメン",
+      "translations": [
+        "眼眼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0209",
+      "id": "7d:0209",
+      "japanese_name": "サンドラ",
+      "translations": [
+        "电鼠"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0210",
+      "id": "7d:0210",
+      "japanese_name": "マッシュ",
+      "translations": [
+        "妖妖"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0211",
+      "id": "7d:0211",
+      "japanese_name": "マタゴン",
+      "translations": [
+        "幻菇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0212",
+      "id": "7d:0212",
+      "japanese_name": "マジゴン",
+      "translations": [
+        "菇术"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0213",
+      "id": "7d:0213",
+      "japanese_name": "アローン",
+      "translations": [
+        "弓弓"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0214",
+      "id": "7d:0214",
+      "japanese_name": "ナイパー",
+      "translations": [
+        "狙狙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0215",
+      "id": "7d:0215",
+      "japanese_name": "モンジャ",
+      "translations": [
+        "绒绒"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0216",
+      "id": "7d:0216",
+      "japanese_name": "ダックル",
+      "translations": [
+        "鸭鸭"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0217",
+      "id": "7d:0217",
+      "japanese_name": "メジもん",
+      "translations": [
+        "法绒"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0218",
+      "id": "7d:0218",
+      "japanese_name": "トーマス",
+      "translations": [
+        "托马斯"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0219",
+      "id": "7d:0219",
+      "japanese_name": "ネーター",
+      "translations": [
+        "内特"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0220",
+      "id": "7d:0220",
+      "japanese_name": "デスタン",
+      "translations": [
+        "德斯"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0221",
+      "id": "7d:0221",
+      "japanese_name": "カンカン",
+      "translations": [
+        "犍犍"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0222",
+      "id": "7d:0222",
+      "japanese_name": "おるおる",
+      "translations": [
+        "欧欧"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0223",
+      "id": "7d:0223",
+      "japanese_name": "ナゾカン",
+      "translations": [
+        "神神"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0224",
+      "id": "7d:0224",
+      "japanese_name": "ヤーサン",
+      "translations": [
+        "暗暗"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0225",
+      "id": "7d:0225",
+      "japanese_name": "ブラック",
+      "translations": [
+        "黑黑"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0226",
+      "id": "7d:0226",
+      "japanese_name": "エスター",
+      "translations": [
+        "艾艾"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0227",
+      "id": "7d:0227",
+      "japanese_name": "フロズモ",
+      "translations": [
+        "霜霜"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0228",
+      "id": "7d:0228",
+      "japanese_name": "ヒートン",
+      "translations": [
+        "热热"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0231",
+      "id": "7d:0231",
+      "japanese_name": "マリンム",
+      "translations": [
+        "海生"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0232",
+      "id": "7d:0232",
+      "japanese_name": "プチよし",
+      "translations": [
+        "迷英"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0233",
+      "id": "7d:0233",
+      "japanese_name": "プチろう",
+      "translations": [
+        "迷法"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0234",
+      "id": "7d:0234",
+      "japanese_name": "ディーパ",
+      "translations": [
+        "深深"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0235",
+      "id": "7d:0235",
+      "japanese_name": "ランドル",
+      "translations": [
+        "陆陆"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0236",
+      "id": "7d:0236",
+      "japanese_name": "スペック",
+      "translations": [
+        "幽幽"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0237",
+      "id": "7d:0237",
+      "japanese_name": "ハリモグ",
+      "translations": [
+        "针针"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0238",
+      "id": "7d:0238",
+      "japanese_name": "プラーマ",
+      "translations": [
+        "等等"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0240",
+      "id": "7d:0240",
+      "japanese_name": "ノートン",
+      "translations": [
+        "诺顿"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0241",
+      "id": "7d:0241",
+      "japanese_name": "メゴスト",
+      "translations": [
+        "恶作"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0242",
+      "id": "7d:0242",
+      "japanese_name": "ヘルトス",
+      "translations": [
+        "狱鬼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0243",
+      "id": "7d:0243",
+      "japanese_name": "イズモン",
+      "translations": [
+        "淘淘"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0244",
+      "id": "7d:0244",
+      "japanese_name": "スコール",
+      "translations": [
+        "锹锹"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0245",
+      "id": "7d:0245",
+      "japanese_name": "メタゴン",
+      "translations": [
+        "金龙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0246",
+      "id": "7d:0246",
+      "japanese_name": "メカバン",
+      "translations": [
+        "机机"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0247",
+      "id": "7d:0247",
+      "japanese_name": "ビートン",
+      "translations": [
+        "幼幼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0248",
+      "id": "7d:0248",
+      "japanese_name": "メラード",
+      "translations": [
+        "美蜥"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0249",
+      "id": "7d:0249",
+      "japanese_name": "ラキッズ",
+      "translations": [
+        "迷龙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0250",
+      "id": "7d:0250",
+      "japanese_name": "マドラス",
+      "translations": [
+        "曼曼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0251",
+      "id": "7d:0251",
+      "japanese_name": "キャロス",
+      "translations": [
+        "舞萝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0252",
+      "id": "7d:0252",
+      "japanese_name": "キャロポ",
+      "translations": [
+        "毒萝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0253",
+      "id": "7d:0253",
+      "japanese_name": "リップン",
+      "translations": [
+        "厚厚"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0254",
+      "id": "7d:0254",
+      "japanese_name": "ブッチュ",
+      "translations": [
+        "波波"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0255",
+      "id": "7d:0255",
+      "japanese_name": "マジップ",
+      "translations": [
+        "魔唇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0256",
+      "id": "7d:0256",
+      "japanese_name": "マッチョ",
+      "translations": [
+        "半半"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0257",
+      "id": "7d:0257",
+      "japanese_name": "マダイン",
+      "translations": [
+        "达因"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0258",
+      "id": "7d:0258",
+      "japanese_name": "マーキン",
+      "translations": [
+        "鱼王"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0259",
+      "id": "7d:0259",
+      "japanese_name": "レイマン",
+      "translations": [
+        "大鱼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0260",
+      "id": "7d:0260",
+      "japanese_name": "サイプス",
+      "translations": [
+        "独眼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0261",
+      "id": "7d:0261",
+      "japanese_name": "ギガトン",
+      "translations": [
+        "癸癸"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0262",
+      "id": "7d:0262",
+      "japanese_name": "アトムン",
+      "translations": [
+        "阿特"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0263",
+      "id": "7d:0263",
+      "japanese_name": "ドラきち",
+      "translations": [
+        "小多"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0264",
+      "id": "7d:0264",
+      "japanese_name": "メラキー",
+      "translations": [
+        "法多"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0265",
+      "id": "7d:0265",
+      "japanese_name": "ラキマド",
+      "translations": [
+        "奇玛"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0266",
+      "id": "7d:0266",
+      "japanese_name": "タッポル",
+      "translations": [
+        "塔霍"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0267",
+      "id": "7d:0267",
+      "japanese_name": "いんへら",
+      "translations": [
+        "因因"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0268",
+      "id": "7d:0268",
+      "japanese_name": "スズリン",
+      "translations": [
+        "铃铃"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0269",
+      "id": "7d:0269",
+      "japanese_name": "ジリリン",
+      "translations": [
+        "法铃"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0270",
+      "id": "7d:0270",
+      "japanese_name": "チャララ",
+      "translations": [
+        "冰儿"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0271",
+      "id": "7d:0271",
+      "japanese_name": "イバラン",
+      "translations": [
+        "荆荆"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0272",
+      "id": "7d:0272",
+      "japanese_name": "リュウジ",
+      "translations": [
+        "树冰"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0273",
+      "id": "7d:0273",
+      "japanese_name": "ドラブン",
+      "translations": [
+        "草草"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0274",
+      "id": "7d:0274",
+      "japanese_name": "ワンダル",
+      "translations": [
+        "神犬"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0275",
+      "id": "7d:0275",
+      "japanese_name": "マッドス",
+      "translations": [
+        "疯疯"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0276",
+      "id": "7d:0276",
+      "japanese_name": "デイブス",
+      "translations": [
+        "黑犬"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0277",
+      "id": "7d:0277",
+      "japanese_name": "トラすけ",
+      "translations": [
+        "条条"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0278",
+      "id": "7d:0278",
+      "japanese_name": "ミャーケ",
+      "translations": [
+        "喵喵"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0279",
+      "id": "7d:0279",
+      "japanese_name": "タマっち",
+      "translations": [
+        "甜喵"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0280",
+      "id": "7d:0280",
+      "japanese_name": "アスビル",
+      "translations": [
+        "冰爪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0281",
+      "id": "7d:0281",
+      "japanese_name": "クローズ",
+      "translations": [
+        "钩钩"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0282",
+      "id": "7d:0282",
+      "japanese_name": "シャンク",
+      "translations": [
+        "海爪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0283",
+      "id": "7d:0283",
+      "japanese_name": "ピーチク",
+      "translations": [
+        "叽叽"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0284",
+      "id": "7d:0284",
+      "japanese_name": "コッコ",
+      "translations": [
+        "咯咯"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0285",
+      "id": "7d:0285",
+      "japanese_name": "クックン",
+      "translations": [
+        "钢鸟"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0286",
+      "id": "7d:0286",
+      "japanese_name": "かぶたん",
+      "translations": [
+        "角角"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0287",
+      "id": "7d:0287",
+      "japanese_name": "ビートン",
+      "translations": [
+        "铠虫"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0288",
+      "id": "7d:0288",
+      "japanese_name": "アッシュ",
+      "translations": [
+        "犀犀"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0290",
+      "id": "7d:0290",
+      "japanese_name": "クラーク",
+      "translations": [
+        "克拉克"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0291",
+      "id": "7d:0291",
+      "japanese_name": "ファーダ",
+      "translations": [
+        "索法"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0292",
+      "id": "7d:0292",
+      "japanese_name": "ナイトン",
+      "translations": [
+        "黑骑"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0293",
+      "id": "7d:0293",
+      "japanese_name": "プチノン",
+      "translations": [
+        "乌乌"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0294",
+      "id": "7d:0294",
+      "japanese_name": "だいきん",
+      "translations": [
+        "幼乌"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0295",
+      "id": "7d:0295",
+      "japanese_name": "クルンボ",
+      "translations": [
+        "巨角"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0296",
+      "id": "7d:0296",
+      "japanese_name": "バトラー",
+      "translations": [
+        "斗斗"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0297",
+      "id": "7d:0297",
+      "japanese_name": "スカイザ",
+      "translations": [
+        "凯撒"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0298",
+      "id": "7d:0298",
+      "japanese_name": "ポットス",
+      "translations": [
+        "壶壶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0299",
+      "id": "7d:0299",
+      "japanese_name": "キャタン",
+      "translations": [
+        "毛毛"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0300",
+      "id": "7d:0300",
+      "japanese_name": "イモゴン",
+      "translations": [
+        "青青"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0301",
+      "id": "7d:0301",
+      "japanese_name": "ムカドン",
+      "translations": [
+        "蜈蜈"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0302",
+      "id": "7d:0302",
+      "japanese_name": "プチった",
+      "translations": [
+        "迷战"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0304",
+      "id": "7d:0304",
+      "japanese_name": "ルドラス",
+      "translations": [
+        "小米"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0310",
+      "id": "7d:0310",
+      "japanese_name": "エスター",
+      "translations": [
+        "艾艾"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0313",
+      "id": "7d:0313",
+      "japanese_name": "ポットス",
+      "translations": [
+        "壶壶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0315",
+      "id": "7d:0315",
+      "japanese_name": "ビックル",
+      "translations": [
+        "吓吓"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0316",
+      "id": "7d:0316",
+      "japanese_name": "タッドル",
+      "translations": [
+        "跳跳"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0317",
+      "id": "7d:0317",
+      "japanese_name": "グリゴス",
+      "translations": [
+        "格格"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0318",
+      "id": "7d:0318",
+      "japanese_name": "パペッた",
+      "translations": [
+        "木仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0319",
+      "id": "7d:0319",
+      "japanese_name": "マペッた",
+      "translations": [
+        "提提"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0320",
+      "id": "7d:0320",
+      "japanese_name": "マスター",
+      "translations": [
+        "玩玩"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7d:0321",
+      "id": "7d:0321",
+      "japanese_name": "ディーズ",
+      "translations": [
+        "迪兹"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0069",
+      "id": "7e:0069",
+      "japanese_name": "シャナン",
+      "translations": [
+        "萨南"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0070",
+      "id": "7e:0070",
+      "japanese_name": "ゴレみん",
+      "translations": [
+        "巨仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0071",
+      "id": "7e:0071",
+      "japanese_name": "スラミー",
+      "translations": [
+        "姆姆"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0072",
+      "id": "7e:0072",
+      "japanese_name": "フレイン",
+      "translations": [
+        "焰焰"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0073",
+      "id": "7e:0073",
+      "japanese_name": "ギズミン",
+      "translations": [
+        "雾雾"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0074",
+      "id": "7e:0074",
+      "japanese_name": "バブリィ",
+      "translations": [
+        "泡仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0075",
+      "id": "7e:0075",
+      "japanese_name": "さまーよ",
+      "translations": [
+        "冑冑"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0076",
+      "id": "7e:0076",
+      "japanese_name": "ランラン",
+      "translations": [
+        "锋仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0077",
+      "id": "7e:0077",
+      "japanese_name": "どりーん",
+      "translations": [
+        "鸟仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0078",
+      "id": "7e:0078",
+      "japanese_name": "クイーン",
+      "translations": [
+        "皇皇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0079",
+      "id": "7e:0079",
+      "japanese_name": "アーデー",
+      "translations": [
+        "小恶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0080",
+      "id": "7e:0080",
+      "japanese_name": "チロルン",
+      "translations": [
+        "小杀"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0081",
+      "id": "7e:0081",
+      "japanese_name": "ドーシー",
+      "translations": [
+        "多多"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0082",
+      "id": "7e:0082",
+      "japanese_name": "ナメール",
+      "translations": [
+        "蛞仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0083",
+      "id": "7e:0083",
+      "japanese_name": "フローレ",
+      "translations": [
+        "蛙蛙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0084",
+      "id": "7e:0084",
+      "japanese_name": "かまりん",
+      "translations": [
+        "小螳"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0085",
+      "id": "7e:0085",
+      "japanese_name": "ボーネリ",
+      "translations": [
+        "小骷"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0086",
+      "id": "7e:0086",
+      "japanese_name": "スーザン",
+      "translations": [
+        "苏珊"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0087",
+      "id": "7e:0087",
+      "japanese_name": "ロビンヌ",
+      "translations": [
+        "小机"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0088",
+      "id": "7e:0088",
+      "japanese_name": "マドンナ",
+      "translations": [
+        "手仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0089",
+      "id": "7e:0089",
+      "japanese_name": "エンペラ",
+      "translations": [
+        "小帝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0090",
+      "id": "7e:0090",
+      "japanese_name": "ドラーテ",
+      "translations": [
+        "小龙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0091",
+      "id": "7e:0091",
+      "japanese_name": "バンバン",
+      "translations": [
+        "小岩"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0092",
+      "id": "7e:0092",
+      "japanese_name": "ありっさ",
+      "translations": [
+        "蚁仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0093",
+      "id": "7e:0093",
+      "japanese_name": "ミラーラ",
+      "translations": [
+        "拉拉"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0094",
+      "id": "7e:0094",
+      "japanese_name": "モンばあ",
+      "translations": [
+        "迷奶奶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0095",
+      "id": "7e:0095",
+      "japanese_name": "ガイーラ",
+      "translations": [
+        "小像"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0096",
+      "id": "7e:0096",
+      "japanese_name": "キーメス",
+      "translations": [
+        "美拉"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0097",
+      "id": "7e:0097",
+      "japanese_name": "クミミー",
+      "translations": [
+        "箱仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0098",
+      "id": "7e:0098",
+      "japanese_name": "ジェシー",
+      "translations": [
+        "杰西"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0099",
+      "id": "7e:0099",
+      "japanese_name": "ミニミニ",
+      "translations": [
+        "迷你"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0100",
+      "id": "7e:0100",
+      "japanese_name": "メンドー",
+      "translations": [
+        "面面"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0101",
+      "id": "7e:0101",
+      "japanese_name": "リプリー",
+      "translations": [
+        "帕特"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0102",
+      "id": "7e:0102",
+      "japanese_name": "イエッタ",
+      "translations": [
+        "怪怪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0103",
+      "id": "7e:0103",
+      "japanese_name": "ツクテン",
+      "translations": [
+        "击击"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0104",
+      "id": "7e:0104",
+      "japanese_name": "バーシャ",
+      "translations": [
+        "小战"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0105",
+      "id": "7e:0105",
+      "japanese_name": "ボンバー",
+      "translations": [
+        "风风"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0106",
+      "id": "7e:0106",
+      "japanese_name": "ボスール",
+      "translations": [
+        "目目"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0107",
+      "id": "7e:0107",
+      "japanese_name": "ロルキン",
+      "translations": [
+        "小霸"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0108",
+      "id": "7e:0108",
+      "japanese_name": "ラステン",
+      "translations": [
+        "极极"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0109",
+      "id": "7e:0109",
+      "japanese_name": "バックル",
+      "translations": [
+        "小食"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0110",
+      "id": "7e:0110",
+      "japanese_name": "ボクシー",
+      "translations": [
+        "多拉"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0111",
+      "id": "7e:0111",
+      "japanese_name": "アローネ",
+      "translations": [
+        "小射"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0112",
+      "id": "7e:0112",
+      "japanese_name": "どっきん",
+      "translations": [
+        "鼠仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0113",
+      "id": "7e:0113",
+      "japanese_name": "くびくび",
+      "translations": [
+        "头仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0114",
+      "id": "7e:0114",
+      "japanese_name": "デイジー",
+      "translations": [
+        "小漠"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0115",
+      "id": "7e:0115",
+      "japanese_name": "ビロース",
+      "translations": [
+        "大脚"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0116",
+      "id": "7e:0116",
+      "japanese_name": "ドルリン",
+      "translations": [
+        "鲁伊"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0117",
+      "id": "7e:0117",
+      "japanese_name": "ゲージュ",
+      "translations": [
+        "术术"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0118",
+      "id": "7e:0118",
+      "japanese_name": "ファラン",
+      "translations": [
+        "鼠鼠"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0119",
+      "id": "7e:0119",
+      "japanese_name": "オニーニ",
+      "translations": [
+        "小洋"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0120",
+      "id": "7e:0120",
+      "japanese_name": "どろんこ",
+      "translations": [
+        "小偶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0121",
+      "id": "7e:0121",
+      "japanese_name": "ジュリー",
+      "translations": [
+        "宝石仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0122",
+      "id": "7e:0122",
+      "japanese_name": "ビスータ",
+      "translations": [
+        "操仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0123",
+      "id": "7e:0123",
+      "japanese_name": "マクロン",
+      "translations": [
+        "洛贝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0124",
+      "id": "7e:0124",
+      "japanese_name": "ゴレディ",
+      "translations": [
+        "人人"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0125",
+      "id": "7e:0125",
+      "japanese_name": "ストーマ",
+      "translations": [
+        "小石"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0126",
+      "id": "7e:0126",
+      "japanese_name": "ムーガ",
+      "translations": [
+        "巨巨"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0127",
+      "id": "7e:0127",
+      "japanese_name": "ベッシー",
+      "translations": [
+        "斯斯"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0128",
+      "id": "7e:0128",
+      "japanese_name": "スラタン",
+      "translations": [
+        "莱莱"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0129",
+      "id": "7e:0129",
+      "japanese_name": "メタリン",
+      "translations": [
+        "属属"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0130",
+      "id": "7e:0130",
+      "japanese_name": "フリーズ",
+      "translations": [
+        "暴仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0131",
+      "id": "7e:0131",
+      "japanese_name": "ヘルミル",
+      "translations": [
+        "小铠"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0132",
+      "id": "7e:0132",
+      "japanese_name": "ラーラー",
+      "translations": [
+        "甲甲"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0133",
+      "id": "7e:0133",
+      "japanese_name": "ティーナ",
+      "translations": [
+        "王龙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0134",
+      "id": "7e:0134",
+      "japanese_name": "ジュラン",
+      "translations": [
+        "狱龙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0135",
+      "id": "7e:0135",
+      "japanese_name": "ホブリー",
+      "translations": [
+        "小鹰"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0136",
+      "id": "7e:0136",
+      "japanese_name": "ちょうこ",
+      "translations": [
+        "狱鸟"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0137",
+      "id": "7e:0137",
+      "japanese_name": "ベリーア",
+      "translations": [
+        "亚尔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0138",
+      "id": "7e:0138",
+      "japanese_name": "ウーミー",
+      "translations": [
+        "小蛞"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0139",
+      "id": "7e:0139",
+      "japanese_name": "フレアー",
+      "translations": [
+        "火蛙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0140",
+      "id": "7e:0140",
+      "japanese_name": "ティモン",
+      "translations": [
+        "小蜍"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0141",
+      "id": "7e:0141",
+      "japanese_name": "ラティス",
+      "translations": [
+        "小螂"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0142",
+      "id": "7e:0142",
+      "japanese_name": "パニクル",
+      "translations": [
+        "小帕"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0143",
+      "id": "7e:0143",
+      "japanese_name": "かげんこ",
+      "translations": [
+        "小骑"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0144",
+      "id": "7e:0144",
+      "japanese_name": "リョウコ",
+      "translations": [
+        "小死"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0145",
+      "id": "7e:0145",
+      "japanese_name": "メアリー",
+      "translations": [
+        "{{term:internal:メアリー}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0146",
+      "id": "7e:0146",
+      "japanese_name": "ヨハンナ",
+      "translations": [
+        "约翰娜"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0147",
+      "id": "7e:0147",
+      "japanese_name": "ルーシー",
+      "translations": [
+        "露西"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0148",
+      "id": "7e:0148",
+      "japanese_name": "メルタン",
+      "translations": [
+        "猎仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0149",
+      "id": "7e:0149",
+      "japanese_name": "ブレンダ",
+      "translations": [
+        "小手"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0150",
+      "id": "7e:0150",
+      "japanese_name": "キーラン",
+      "translations": [
+        "小蓝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0151",
+      "id": "7e:0151",
+      "japanese_name": "ダーラン",
+      "translations": [
+        "小红"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0152",
+      "id": "7e:0152",
+      "japanese_name": "モンスターじいさん",
+      "translations": [
+        "{{term:internal:モンスターじいさん}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0153",
+      "id": "7e:0153",
+      "japanese_name": "モンスターじいさん",
+      "translations": [
+        "{{term:internal:モンスターじいさん}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0154",
+      "id": "7e:0154",
+      "japanese_name": "モンスターじいさん",
+      "translations": [
+        "{{term:internal:モンスターじいさん}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0155",
+      "id": "7e:0155",
+      "japanese_name": "もこりん",
+      "translations": [
+        "松松"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0156",
+      "id": "7e:0156",
+      "japanese_name": "モコミン",
+      "translations": [
+        "小猛"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0157",
+      "id": "7e:0157",
+      "japanese_name": "レイミー",
+      "translations": [
+        "雷米"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0158",
+      "id": "7e:0158",
+      "japanese_name": "シャディ",
+      "translations": [
+        "沙迪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0159",
+      "id": "7e:0159",
+      "japanese_name": "あやかん",
+      "translations": [
+        "小影"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0160",
+      "id": "7e:0160",
+      "japanese_name": "ホロロー",
+      "translations": [
+        "幻仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0161",
+      "id": "7e:0161",
+      "japanese_name": "まどかん",
+      "translations": [
+        "小魔王"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0162",
+      "id": "7e:0162",
+      "japanese_name": "ルールー",
+      "translations": [
+        "尸仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0163",
+      "id": "7e:0163",
+      "japanese_name": "ガーニン",
+      "translations": [
+        "小军"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0164",
+      "id": "7e:0164",
+      "japanese_name": "ハグリン",
+      "translations": [
+        "小金"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0165",
+      "id": "7e:0165",
+      "japanese_name": "ハイカー",
+      "translations": [
+        "小跟"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0166",
+      "id": "7e:0166",
+      "japanese_name": "ベホマン",
+      "translations": [
+        "小曾"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0167",
+      "id": "7e:0167",
+      "japanese_name": "キラリン",
+      "translations": [
+        "铁仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0168",
+      "id": "7e:0168",
+      "japanese_name": "ゴールド",
+      "translations": [
+        "金仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0169",
+      "id": "7e:0169",
+      "japanese_name": "プラチナ",
+      "translations": [
+        "小铂"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0170",
+      "id": "7e:0170",
+      "japanese_name": "スマイリ",
+      "translations": [
+        "岩仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0171",
+      "id": "7e:0171",
+      "japanese_name": "メガーザ",
+      "translations": [
+        "扎尔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0172",
+      "id": "7e:0172",
+      "japanese_name": "アンアン",
+      "translations": [
+        "{{term:internal:アンアン}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0173",
+      "id": "7e:0173",
+      "japanese_name": "ラリーア",
+      "translations": [
+        "霍蚁"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0174",
+      "id": "7e:0174",
+      "japanese_name": "ミリアン",
+      "translations": [
+        "小魔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0175",
+      "id": "7e:0175",
+      "japanese_name": "ベビッサ",
+      "translations": [
+        "小魔宝"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0176",
+      "id": "7e:0176",
+      "japanese_name": "パーテン",
+      "translations": [
+        "超级"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0177",
+      "id": "7e:0177",
+      "japanese_name": "ホーたん",
+      "translations": [
+        "小人"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0178",
+      "id": "7e:0178",
+      "japanese_name": "メキラン",
+      "translations": [
+        "美美"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0179",
+      "id": "7e:0179",
+      "japanese_name": "スターラ",
+      "translations": [
+        "小奇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0180",
+      "id": "7e:0180",
+      "japanese_name": "クスクス",
+      "translations": [
+        "袋袋"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0181",
+      "id": "7e:0181",
+      "japanese_name": "ぺティマ",
+      "translations": [
+        "偶仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0182",
+      "id": "7e:0182",
+      "japanese_name": "シンディ",
+      "translations": [
+        "小神"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0183",
+      "id": "7e:0183",
+      "japanese_name": "ねぎっこ",
+      "translations": [
+        "小侠"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0184",
+      "id": "7e:0184",
+      "japanese_name": "ヘルオン",
+      "translations": [
+        "地葱"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0185",
+      "id": "7e:0185",
+      "japanese_name": "ベロミン",
+      "translations": [
+        "舔舔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0186",
+      "id": "7e:0186",
+      "japanese_name": "ハサミン",
+      "translations": [
+        "小剪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0187",
+      "id": "7e:0187",
+      "japanese_name": "ガニーラ",
+      "translations": [
+        "小蟹"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0188",
+      "id": "7e:0188",
+      "japanese_name": "プリッス",
+      "translations": [
+        "小司"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0189",
+      "id": "7e:0189",
+      "japanese_name": "プリリン",
+      "translations": [
+        "迷司"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0190",
+      "id": "7e:0190",
+      "japanese_name": "シルビィ",
+      "translations": [
+        "小银"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0191",
+      "id": "7e:0191",
+      "japanese_name": "ビロード",
+      "translations": [
+        "小主"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0192",
+      "id": "7e:0192",
+      "japanese_name": "バーズー",
+      "translations": [
+        "小祖"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0193",
+      "id": "7e:0193",
+      "japanese_name": "きづっち",
+      "translations": [
+        "锤仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0194",
+      "id": "7e:0194",
+      "japanese_name": "ブラーニ",
+      "translations": [
+        "小锤"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0195",
+      "id": "7e:0195",
+      "japanese_name": "ででんこ",
+      "translations": [
+        "电仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0196",
+      "id": "7e:0196",
+      "japanese_name": "ゲージィ",
+      "translations": [
+        "小袋"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0197",
+      "id": "7e:0197",
+      "japanese_name": "ボンガラ",
+      "translations": [
+        "小罐"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0198",
+      "id": "7e:0198",
+      "japanese_name": "ヒロリン",
+      "translations": [
+        "小雄"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0199",
+      "id": "7e:0199",
+      "japanese_name": "ファルコ",
+      "translations": [
+        "小士"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0200",
+      "id": "7e:0200",
+      "japanese_name": "マージー",
+      "translations": [
+        "小师"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0201",
+      "id": "7e:0201",
+      "japanese_name": "ホイミィ",
+      "translations": [
+        "伊米"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0202",
+      "id": "7e:0202",
+      "japanese_name": "ベホミィ",
+      "translations": [
+        "小霍"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0203",
+      "id": "7e:0203",
+      "japanese_name": "ビリリア",
+      "translations": [
+        "水母仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0204",
+      "id": "7e:0204",
+      "japanese_name": "ベホマス",
+      "translations": [
+        "小玛"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0205",
+      "id": "7e:0205",
+      "japanese_name": "めんどう",
+      "translations": [
+        "大面"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0206",
+      "id": "7e:0206",
+      "japanese_name": "アータル",
+      "translations": [
+        "小龟"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0207",
+      "id": "7e:0207",
+      "japanese_name": "スラーリ",
+      "translations": [
+        "小蜗"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0208",
+      "id": "7e:0208",
+      "japanese_name": "めだっこ",
+      "translations": [
+        "小珠"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0209",
+      "id": "7e:0209",
+      "japanese_name": "サンディ",
+      "translations": [
+        "小雷"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0210",
+      "id": "7e:0210",
+      "japanese_name": "ノッコー",
+      "translations": [
+        "蘑菇仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0211",
+      "id": "7e:0211",
+      "japanese_name": "マコタン",
+      "translations": [
+        "小菇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0212",
+      "id": "7e:0212",
+      "japanese_name": "マジタン",
+      "translations": [
+        "小术士"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0213",
+      "id": "7e:0213",
+      "japanese_name": "ドッギー",
+      "translations": [
+        "小狗"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0214",
+      "id": "7e:0214",
+      "japanese_name": "パーニー",
+      "translations": [
+        "小击"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0215",
+      "id": "7e:0215",
+      "japanese_name": "モジャナ",
+      "translations": [
+        "小鸭"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0216",
+      "id": "7e:0216",
+      "japanese_name": "ダッキー",
+      "translations": [
+        "小嘴"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0217",
+      "id": "7e:0217",
+      "japanese_name": "メルもん",
+      "translations": [
+        "{{term:internal:メルもん}}"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0218",
+      "id": "7e:0218",
+      "japanese_name": "シンディ",
+      "translations": [
+        "辛迪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0219",
+      "id": "7e:0219",
+      "japanese_name": "エミリー",
+      "translations": [
+        "艾米莉"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0220",
+      "id": "7e:0220",
+      "japanese_name": "デスティ",
+      "translations": [
+        "小追"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0221",
+      "id": "7e:0221",
+      "japanese_name": "ダンダン",
+      "translations": [
+        "小犍"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0222",
+      "id": "7e:0222",
+      "japanese_name": "てかてか",
+      "translations": [
+        "特加"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0223",
+      "id": "7e:0223",
+      "japanese_name": "ゾノシー",
+      "translations": [
+        "小官"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0224",
+      "id": "7e:0224",
+      "japanese_name": "ミノーサ",
+      "translations": [
+        "司仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0225",
+      "id": "7e:0225",
+      "japanese_name": "クルーン",
+      "translations": [
+        "小符"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0226",
+      "id": "7e:0226",
+      "japanese_name": "エスティ",
+      "translations": [
+        "小艾"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0227",
+      "id": "7e:0227",
+      "japanese_name": "フローズ",
+      "translations": [
+        "小霜"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0228",
+      "id": "7e:0228",
+      "japanese_name": "ヒーギス",
+      "translations": [
+        "小热"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0231",
+      "id": "7e:0231",
+      "japanese_name": "マリリン",
+      "translations": [
+        "小海"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0232",
+      "id": "7e:0232",
+      "japanese_name": "プチみん",
+      "translations": [
+        "小勇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0233",
+      "id": "7e:0233",
+      "japanese_name": "プッチン",
+      "translations": [
+        "小咒"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0234",
+      "id": "7e:0234",
+      "japanese_name": "ディータ",
+      "translations": [
+        "小咬"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0235",
+      "id": "7e:0235",
+      "japanese_name": "ラーマ",
+      "translations": [
+        "陆仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0236",
+      "id": "7e:0236",
+      "japanese_name": "スペッタ",
+      "translations": [
+        "小灵"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0237",
+      "id": "7e:0237",
+      "japanese_name": "ハリーン",
+      "translations": [
+        "小鼹"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0238",
+      "id": "7e:0238",
+      "japanese_name": "プラウス",
+      "translations": [
+        "离子仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0240",
+      "id": "7e:0240",
+      "japanese_name": "アレーナ",
+      "translations": [
+        "艾琳娜"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0241",
+      "id": "7e:0241",
+      "japanese_name": "メーロウ",
+      "translations": [
+        "小剧"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0242",
+      "id": "7e:0242",
+      "japanese_name": "ヘーラー",
+      "translations": [
+        "小狱"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0243",
+      "id": "7e:0243",
+      "japanese_name": "モグラン",
+      "translations": [
+        "鼹仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0244",
+      "id": "7e:0244",
+      "japanese_name": "スコッピ",
+      "translations": [
+        "小铲"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0245",
+      "id": "7e:0245",
+      "japanese_name": "メタール",
+      "translations": [
+        "小铁"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0246",
+      "id": "7e:0246",
+      "japanese_name": "メカビィ",
+      "translations": [
+        "小暴龙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0247",
+      "id": "7e:0247",
+      "japanese_name": "ビーニャ",
+      "translations": [
+        "小崽"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0248",
+      "id": "7e:0248",
+      "japanese_name": "メラーザ",
+      "translations": [
+        "小蜥"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0249",
+      "id": "7e:0249",
+      "japanese_name": "コドラン",
+      "translations": [
+        "小小龙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0250",
+      "id": "7e:0250",
+      "japanese_name": "マドラン",
+      "translations": [
+        "小草"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0251",
+      "id": "7e:0251",
+      "japanese_name": "キャロン",
+      "translations": [
+        "小卜"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0252",
+      "id": "7e:0252",
+      "japanese_name": "ポイジィ",
+      "translations": [
+        "小毒"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0253",
+      "id": "7e:0253",
+      "japanese_name": "リッピー",
+      "translations": [
+        "小唇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0254",
+      "id": "7e:0254",
+      "japanese_name": "チュッパ",
+      "translations": [
+        "亲仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0255",
+      "id": "7e:0255",
+      "japanese_name": "マジッピ",
+      "translations": [
+        "小厚"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0256",
+      "id": "7e:0256",
+      "japanese_name": "ママンマ",
+      "translations": [
+        "小鱼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0257",
+      "id": "7e:0257",
+      "japanese_name": "マーダマ",
+      "translations": [
+        "达仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0258",
+      "id": "7e:0258",
+      "japanese_name": "マミィレ",
+      "translations": [
+        "人鱼仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0259",
+      "id": "7e:0259",
+      "japanese_name": "グランマ",
+      "translations": [
+        "鱼大师"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0260",
+      "id": "7e:0260",
+      "japanese_name": "サイピー",
+      "translations": [
+        "眼仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0261",
+      "id": "7e:0261",
+      "japanese_name": "ギガーテ",
+      "translations": [
+        "小忒"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0262",
+      "id": "7e:0262",
+      "japanese_name": "アントラ",
+      "translations": [
+        "特拉"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0263",
+      "id": "7e:0263",
+      "japanese_name": "ラッキー",
+      "translations": [
+        "拉奇"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0264",
+      "id": "7e:0264",
+      "japanese_name": "ラキーメ",
+      "translations": [
+        "小多拉"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0265",
+      "id": "7e:0265",
+      "japanese_name": "マーキラ",
+      "translations": [
+        "玛仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0266",
+      "id": "7e:0266",
+      "japanese_name": "タホラン",
+      "translations": [
+        "小塔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0267",
+      "id": "7e:0267",
+      "japanese_name": "いんへろ",
+      "translations": [
+        "小因"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0268",
+      "id": "7e:0268",
+      "japanese_name": "リリンダ",
+      "translations": [
+        "小铃"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0269",
+      "id": "7e:0269",
+      "japanese_name": "ジリーン",
+      "translations": [
+        "小玲"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0270",
+      "id": "7e:0270",
+      "japanese_name": "チャリン",
+      "translations": [
+        "小冰"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0271",
+      "id": "7e:0271",
+      "japanese_name": "ローズン",
+      "translations": [
+        "小棘"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0272",
+      "id": "7e:0272",
+      "japanese_name": "ジュジュ",
+      "translations": [
+        "冰龙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0273",
+      "id": "7e:0273",
+      "japanese_name": "ラッシュ",
+      "translations": [
+        "草仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0274",
+      "id": "7e:0274",
+      "japanese_name": "ワッフー",
+      "translations": [
+        "小愚"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0275",
+      "id": "7e:0275",
+      "japanese_name": "マンディ",
+      "translations": [
+        "狗仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0276",
+      "id": "7e:0276",
+      "japanese_name": "デブリィ",
+      "translations": [
+        "魔犬仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0277",
+      "id": "7e:0277",
+      "japanese_name": "トラにゃ",
+      "translations": [
+        "小纹"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0278",
+      "id": "7e:0278",
+      "japanese_name": "ミャンコ",
+      "translations": [
+        "小喵"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0279",
+      "id": "7e:0279",
+      "japanese_name": "チコっぴ",
+      "translations": [
+        "小舔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0280",
+      "id": "7e:0280",
+      "japanese_name": "アイシィ",
+      "translations": [
+        "小雪豹"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0281",
+      "id": "7e:0281",
+      "japanese_name": "クロン",
+      "translations": [
+        "小爪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0282",
+      "id": "7e:0282",
+      "japanese_name": "シャーロ",
+      "translations": [
+        "洋爪"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0283",
+      "id": "7e:0283",
+      "japanese_name": "パーチク",
+      "translations": [
+        "机仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0284",
+      "id": "7e:0284",
+      "japanese_name": "ガチャコ",
+      "translations": [
+        "鹰仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0285",
+      "id": "7e:0285",
+      "japanese_name": "クッキー",
+      "translations": [
+        "小钢"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0286",
+      "id": "7e:0286",
+      "japanese_name": "かぶかぶ",
+      "translations": [
+        "小仙"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0287",
+      "id": "7e:0287",
+      "japanese_name": "ビーティ",
+      "translations": [
+        "小甲"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0288",
+      "id": "7e:0288",
+      "japanese_name": "アイーダ",
+      "translations": [
+        "小犀"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0290",
+      "id": "7e:0290",
+      "japanese_name": "メリッサ",
+      "translations": [
+        "梅丽莎"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0291",
+      "id": "7e:0291",
+      "japanese_name": "ソファミ",
+      "translations": [
+        "小剑"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0292",
+      "id": "7e:0292",
+      "japanese_name": "ダクネス",
+      "translations": [
+        "小暗"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0293",
+      "id": "7e:0293",
+      "japanese_name": "アノーレ",
+      "translations": [
+        "小贼"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0294",
+      "id": "7e:0294",
+      "japanese_name": "キッシー",
+      "translations": [
+        "大王乌"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0295",
+      "id": "7e:0295",
+      "japanese_name": "クルルン",
+      "translations": [
+        "小兽"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0296",
+      "id": "7e:0296",
+      "japanese_name": "ヘルバル",
+      "translations": [
+        "小斗"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0297",
+      "id": "7e:0297",
+      "japanese_name": "イザベル",
+      "translations": [
+        "小凯"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0298",
+      "id": "7e:0298",
+      "japanese_name": "ポッティ",
+      "translations": [
+        "小壶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0299",
+      "id": "7e:0299",
+      "japanese_name": "キャピラ",
+      "translations": [
+        "小虫"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0300",
+      "id": "7e:0300",
+      "japanese_name": "イモリン",
+      "translations": [
+        "毒仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0301",
+      "id": "7e:0301",
+      "japanese_name": "ムカディ",
+      "translations": [
+        "小蚣"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0302",
+      "id": "7e:0302",
+      "japanese_name": "プチるん",
+      "translations": [
+        "小迷"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0304",
+      "id": "7e:0304",
+      "japanese_name": "ミラーラ",
+      "translations": [
+        "拉拉"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0310",
+      "id": "7e:0310",
+      "japanese_name": "エスティ",
+      "translations": [
+        "小艾"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0313",
+      "id": "7e:0313",
+      "japanese_name": "ポッティ",
+      "translations": [
+        "小壶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0315",
+      "id": "7e:0315",
+      "japanese_name": "サティン",
+      "translations": [
+        "小吓"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0316",
+      "id": "7e:0316",
+      "japanese_name": "タッピー",
+      "translations": [
+        "小舞"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0317",
+      "id": "7e:0317",
+      "japanese_name": "グリーガ",
+      "translations": [
+        "舞仔"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0318",
+      "id": "7e:0318",
+      "japanese_name": "パティこ",
+      "translations": [
+        "小木偶"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0319",
+      "id": "7e:0319",
+      "japanese_name": "マッピー",
+      "translations": [
+        "小线"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0320",
+      "id": "7e:0320",
+      "japanese_name": "ドールー",
+      "translations": [
+        "偶大师"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    },
+    {
+      "source": "怪物预设昵称:7e:0321",
+      "id": "7e:0321",
+      "japanese_name": "ピサーラ",
+      "translations": [
+        "小皮"
+      ],
+      "decision": "保留",
+      "reason": "游戏提供的怪物预设昵称；名称表编号与转换前日文一致，玩家输入不在此表述范围。",
+      "issues": []
+    }
+  ]
+}
