@@ -1,0 +1,7670 @@
+{
+  "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
+  "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
+  "input_sha256": {
+    "reports/原文含名称但译文异写候选.json": "98dbf57995068815decaaa4614d9ec3aa667a75a78979c7c3e757574a93e4ffe",
+    "reports/原文异写候选重复语境逐项判断.json": "e56c3a7fce3380dc6b45c2b0646c409bd2b893a643794aa1531058c13cd6c166",
+    "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2"
+  },
+  "count": {
+    "未判断": 212,
+    "不绑定到所匹配词条": 309,
+    "不绑定": 36,
+    "已独立绑定": 7,
+    "待语境证据": 1
+  },
+  "entries": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0000",
+      "entries": [
+        0,
+        1,
+        2
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0027",
+      "entries": [
+        58,
+        59,
+        60
+      ],
+      "domain": "internal",
+      "source_term": "ヤンパー",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0093",
+      "entries": [
+        185,
+        186
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0113",
+      "entries": [
+        222,
+        223
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0290",
+      "entries": [
+        462,
+        463
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0293",
+      "entries": [
+        466,
+        467,
+        468
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f1:0021",
+      "entries": [
+        151
+      ],
+      "domain": "internal",
+      "source_term": "おびえ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f3:0008",
+      "entries": [
+        417
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f3:0015",
+      "entries": [
+        424
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f3:0123",
+      "entries": [
+        532
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6c:0004",
+      "entries": [
+        183,
+        184,
+        185,
+        186
+      ],
+      "domain": "internal",
+      "source_term": "ぬれたパン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "08:0005",
+      "entries": [
+        187
+      ],
+      "domain": "internal",
+      "source_term": "こげパン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "00:0005",
+      "entries": [
+        422
+      ],
+      "domain": "internal",
+      "source_term": "つるはし",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "0b:0017",
+      "entries": [
+        658
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "0b:0040",
+      "entries": [
+        680
+      ],
+      "domain": "atlas",
+      "source_term": "ゾーマ",
+      "decision": "不绑定",
+      "reason": "ゾーマ属于咒文メラゾーマ的名称，不是魔王ゾーマ；完整咒文由独立术语管理。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "64:0005",
+      "entries": [
+        832,
+        833,
+        834
+      ],
+      "domain": "internal",
+      "source_term": "つるはし",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6f:0017",
+      "entries": [
+        1391
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "6f:0040",
+      "entries": [
+        1430
+      ],
+      "domain": "atlas",
+      "source_term": "ゾーマ",
+      "decision": "不绑定",
+      "reason": "ゾーマ属于咒文メラゾーマ的名称，不是魔王ゾーマ；完整咒文由独立术语管理。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0005",
+      "entries": [
+        1593,
+        1594,
+        1595,
+        1596,
+        1597,
+        1598,
+        1599,
+        1600
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "79:0031",
+      "entries": [
+        1657,
+        1658,
+        1659,
+        1660
+      ],
+      "domain": "internal",
+      "source_term": "すてきな水差し",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0076",
+      "entries": [
+        1779
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0106",
+      "entries": [
+        1802
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0114",
+      "entries": [
+        1809
+      ],
+      "domain": "atlas",
+      "source_term": "ゴースト",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0135",
+      "entries": [
+        1827
+      ],
+      "domain": "atlas",
+      "source_term": "ブリザード",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0227",
+      "entries": [
+        1915
+      ],
+      "domain": "atlas",
+      "source_term": "ギズモ",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0228",
+      "entries": [
+        1916
+      ],
+      "domain": "atlas",
+      "source_term": "ギズモ",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0258",
+      "entries": [
+        1945
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0259",
+      "entries": [
+        1946
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "80:0288",
+      "entries": [
+        1971
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0012",
+      "entries": [
+        2302
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0028",
+      "entries": [
+        2318
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0043",
+      "entries": [
+        2333
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0049",
+      "entries": [
+        2339
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0062",
+      "entries": [
+        2352
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0068",
+      "entries": [
+        2358
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0081",
+      "entries": [
+        2371
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0087",
+      "entries": [
+        2377
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0100",
+      "entries": [
+        2390
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "8f:0106",
+      "entries": [
+        2396
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0073",
+      "entries": [
+        2482
+      ],
+      "domain": "atlas",
+      "source_term": "ギズモ",
+      "decision": "已独立绑定",
+      "reason": "该记录是按资源编号管理的怪物预设昵称，已有独立词条；不能因日文重合或包含而绑定图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0076",
+      "entries": [
+        2485
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0080",
+      "entries": [
+        2489
+      ],
+      "domain": "atlas",
+      "source_term": "ゲレゲレ",
+      "decision": "已独立绑定",
+      "reason": "该记录是按资源编号管理的怪物预设昵称，已有独立词条；不能因日文重合或包含而绑定图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0090",
+      "entries": [
+        2499
+      ],
+      "domain": "atlas",
+      "source_term": "レックス",
+      "decision": "已独立绑定",
+      "reason": "该记录是按资源编号管理的怪物预设昵称，已有独立词条；不能因日文重合或包含而绑定图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0201",
+      "entries": [
+        2610
+      ],
+      "domain": "internal",
+      "source_term": "ホイミ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0201",
+      "entries": [
+        2610
+      ],
+      "domain": "atlas",
+      "source_term": "ホイミン",
+      "decision": "已独立绑定",
+      "reason": "该记录是按资源编号管理的怪物预设昵称，已有独立词条；不能因日文重合或包含而绑定图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0204",
+      "entries": [
+        2613
+      ],
+      "domain": "internal",
+      "source_term": "ベホマ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7d:0271",
+      "entries": [
+        2677
+      ],
+      "domain": "atlas",
+      "source_term": "バラン",
+      "decision": "已独立绑定",
+      "reason": "该记录是按资源编号管理的怪物预设昵称，已有独立词条；不能因日文重合或包含而绑定图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0166",
+      "entries": [
+        2883
+      ],
+      "domain": "internal",
+      "source_term": "ベホマ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0201",
+      "entries": [
+        2918
+      ],
+      "domain": "internal",
+      "source_term": "ホイミ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0204",
+      "entries": [
+        2921
+      ],
+      "domain": "internal",
+      "source_term": "ベホマ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0209",
+      "entries": [
+        2926
+      ],
+      "domain": "atlas",
+      "source_term": "サンディ",
+      "decision": "已独立绑定",
+      "reason": "该记录是按资源编号管理的怪物预设昵称，已有独立词条；不能因日文重合或包含而绑定图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "7e:0249",
+      "entries": [
+        2963
+      ],
+      "domain": "atlas",
+      "source_term": "コドラ",
+      "decision": "已独立绑定",
+      "reason": "该记录是按资源编号管理的怪物预设昵称，已有独立词条；不能因日文重合或包含而绑定图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "32:0046",
+      "entries": [
+        3072
+      ],
+      "domain": "internal",
+      "source_term": "やすそうな武器",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0011",
+      "entries": [
+        3137
+      ],
+      "domain": "internal",
+      "source_term": "パールの指輪",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0033",
+      "entries": [
+        3159
+      ],
+      "domain": "atlas",
+      "source_term": "フローラ",
+      "decision": "不绑定",
+      "reason": "フローラ是フローライト（萤石）的一部分，并非人物フローラ。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "34:0043",
+      "entries": [
+        3169
+      ],
+      "domain": "internal",
+      "source_term": "イオラ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "35:0042",
+      "entries": [
+        3218
+      ],
+      "domain": "internal",
+      "source_term": "アリのお守り",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "3c:0036",
+      "entries": [
+        3317
+      ],
+      "domain": "internal",
+      "source_term": "シカの巻物",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "3d:0034",
+      "entries": [
+        3365
+      ],
+      "domain": "atlas",
+      "source_term": "オーク",
+      "decision": "不绑定",
+      "reason": "オーク在此指橡木材质，并非同名怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "3d:0048",
+      "entries": [
+        3379
+      ],
+      "domain": "atlas",
+      "source_term": "オーク",
+      "decision": "不绑定",
+      "reason": "オーク在此指橡木材质，并非同名怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "eb:0017",
+      "entries": [
+        3696,
+        3697,
+        3698,
+        3699,
+        3700,
+        3701,
+        3702
+      ],
+      "domain": "internal",
+      "source_term": "仲間のレベル",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ec:0018",
+      "entries": [
+        3916
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ee:0029",
+      "entries": [
+        3979
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ee:0044",
+      "entries": [
+        3994
+      ],
+      "domain": "atlas",
+      "source_term": "ゾーマ",
+      "decision": "不绑定",
+      "reason": "ゾーマ属于咒文メラゾーマ的名称，不是魔王ゾーマ；完整咒文由独立术语管理。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ee:0055",
+      "entries": [
+        4005
+      ],
+      "domain": "internal",
+      "source_term": "くびわなげ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0029",
+      "entries": [
+        4191,
+        4192,
+        4193,
+        4194
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ef:0033",
+      "entries": [
+        4204,
+        4205,
+        4206
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0397",
+      "entries": [
+        42
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0028",
+      "entries": [
+        108
+      ],
+      "domain": "internal",
+      "source_term": "ゆうばく",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0128",
+      "entries": [
+        309
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0201",
+      "entries": [
+        439
+      ],
+      "domain": "internal",
+      "source_term": "おびえ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0308",
+      "entries": [
+        613
+      ],
+      "domain": "internal",
+      "source_term": "にらみつけ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0376",
+      "entries": [
+        753
+      ],
+      "domain": "internal",
+      "source_term": "みみうち",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0382",
+      "entries": [
+        772
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0383",
+      "entries": [
+        774
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0384",
+      "entries": [
+        776
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0385",
+      "entries": [
+        778
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0386",
+      "entries": [
+        780,
+        781,
+        782
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0388",
+      "entries": [
+        788,
+        789
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0410",
+      "entries": [
+        835,
+        836,
+        837,
+        838,
+        839,
+        840
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0411",
+      "entries": [
+        843,
+        844,
+        845,
+        846
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0412",
+      "entries": [
+        847,
+        848,
+        849
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0413",
+      "entries": [
+        851,
+        852,
+        853
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0439",
+      "entries": [
+        925,
+        926
+      ],
+      "domain": "internal",
+      "source_term": "おびえ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0484",
+      "entries": [
+        1033,
+        1034,
+        1035
+      ],
+      "domain": "internal",
+      "source_term": "からぶり",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0000",
+      "entries": [
+        1314,
+        1315,
+        1316,
+        1317,
+        1318
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0001",
+      "entries": [
+        1320,
+        1321,
+        1322
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0002",
+      "entries": [
+        1324,
+        1325,
+        1326
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0003",
+      "entries": [
+        1328,
+        1329,
+        1330,
+        1331
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0004",
+      "entries": [
+        1333,
+        1334,
+        1335
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0005",
+      "entries": [
+        1337,
+        1338,
+        1339,
+        1340,
+        1341
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0008",
+      "entries": [
+        1345,
+        1346,
+        1347,
+        1348,
+        1349
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0009",
+      "entries": [
+        1350,
+        1351,
+        1352
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0010",
+      "entries": [
+        1354,
+        1355,
+        1356,
+        1357
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0012",
+      "entries": [
+        1361,
+        1362,
+        1363,
+        1364,
+        1365,
+        1366
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0015",
+      "entries": [
+        1372,
+        1373
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0022",
+      "entries": [
+        1386,
+        1387,
+        1388
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0023",
+      "entries": [
+        1389,
+        1390,
+        1391
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0024",
+      "entries": [
+        1393,
+        1394,
+        1395,
+        1396,
+        1397
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0025",
+      "entries": [
+        1398,
+        1399,
+        1400,
+        1401
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0026",
+      "entries": [
+        1403,
+        1404,
+        1405,
+        1406
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0027",
+      "entries": [
+        1408,
+        1409,
+        1410
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0029",
+      "entries": [
+        1415,
+        1416,
+        1417
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0030",
+      "entries": [
+        1419,
+        1420,
+        1421,
+        1422,
+        1423
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0034",
+      "entries": [
+        1431,
+        1432,
+        1433
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0035",
+      "entries": [
+        1434,
+        1435,
+        1436,
+        1437,
+        1438
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0047",
+      "entries": [
+        1469,
+        1470,
+        1471,
+        1472,
+        1473
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0052",
+      "entries": [
+        1484,
+        1485,
+        1486,
+        1487,
+        1488
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0030",
+      "entries": [
+        1651,
+        1652
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0084",
+      "entries": [
+        1775,
+        1776,
+        1777,
+        1778
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0424",
+      "entries": [
+        2577,
+        2578,
+        2579,
+        2580
+      ],
+      "domain": "internal",
+      "source_term": "からぶり",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0512",
+      "entries": [
+        2835,
+        2836,
+        2837
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0530",
+      "entries": [
+        2875,
+        2876,
+        2877
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0541",
+      "entries": [
+        2909,
+        2910,
+        2911
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0046",
+      "entries": [
+        4166,
+        4167,
+        4168
+      ],
+      "domain": "internal",
+      "source_term": "大好物",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0054",
+      "entries": [
+        4185,
+        4186,
+        4187
+      ],
+      "domain": "atlas",
+      "source_term": "ギズモ",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0062",
+      "entries": [
+        4206,
+        4207,
+        4208
+      ],
+      "domain": "atlas",
+      "source_term": "ギズモ",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0112",
+      "entries": [
+        4347,
+        4348,
+        4349,
+        4350
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0118",
+      "entries": [
+        4367,
+        4368,
+        4369
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0130",
+      "entries": [
+        4402,
+        4403,
+        4404
+      ],
+      "domain": "atlas",
+      "source_term": "ブリザード",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0142",
+      "entries": [
+        4437,
+        4438,
+        4439
+      ],
+      "domain": "atlas",
+      "source_term": "ブリザード",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0438",
+      "entries": [
+        5168,
+        5169,
+        5170
+      ],
+      "domain": "atlas",
+      "source_term": "ブリザード",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0442",
+      "entries": [
+        5179,
+        5180,
+        5181
+      ],
+      "domain": "atlas",
+      "source_term": "ブリザード",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0581",
+      "entries": [
+        5574,
+        5575,
+        5576
+      ],
+      "domain": "internal",
+      "source_term": "こんぼう",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0582",
+      "entries": [
+        5577,
+        5578,
+        5579
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0590",
+      "entries": [
+        5601,
+        5602,
+        5603
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0613",
+      "entries": [
+        5667,
+        5668,
+        5669
+      ],
+      "domain": "atlas",
+      "source_term": "プリン",
+      "decision": "不绑定",
+      "reason": "该片段属于プリンス（王子）或カップリング（配对），并非人名プリン。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0621",
+      "entries": [
+        5691,
+        5692,
+        5693
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0671",
+      "entries": [
+        5830,
+        5831,
+        5832
+      ],
+      "domain": "internal",
+      "source_term": "仲間のレベル",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0770",
+      "entries": [
+        6114,
+        6115,
+        6116
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0778",
+      "entries": [
+        6138,
+        6139,
+        6140
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0893",
+      "entries": [
+        6468,
+        6469,
+        6470
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0925",
+      "entries": [
+        6555,
+        6556,
+        6557
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0988",
+      "entries": [
+        6743,
+        6744
+      ],
+      "domain": "internal",
+      "source_term": "おびえ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1022",
+      "entries": [
+        6837,
+        6838,
+        6839
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1050",
+      "entries": [
+        6913,
+        6914,
+        6915
+      ],
+      "domain": "atlas",
+      "source_term": "プリン",
+      "decision": "不绑定",
+      "reason": "该片段属于プリンス（王子）或カップリング（配对），并非人名プリン。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1064",
+      "entries": [
+        6954,
+        6955,
+        6956
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1090",
+      "entries": [
+        7026,
+        7027,
+        7028
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1102",
+      "entries": [
+        7061,
+        7062,
+        7063
+      ],
+      "domain": "internal",
+      "source_term": "トロール",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1112",
+      "entries": [
+        7089,
+        7090,
+        7091
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1121",
+      "entries": [
+        7112,
+        7113,
+        7114
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1124",
+      "entries": [
+        7122,
+        7123
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1234",
+      "entries": [
+        7436,
+        7437,
+        7438
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1246",
+      "entries": [
+        7467,
+        7468,
+        7469
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1249",
+      "entries": [
+        7474,
+        7475,
+        7476
+      ],
+      "domain": "internal",
+      "source_term": "すてる",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1378",
+      "entries": [
+        7683,
+        7684,
+        7685
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1390",
+      "entries": [
+        7717,
+        7718,
+        7719
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1498",
+      "entries": [
+        8031,
+        8032,
+        8033
+      ],
+      "domain": "atlas",
+      "source_term": "がいこつ",
+      "decision": "待语境证据",
+      "reason": "描述骷髅类魔物的好物，尚不能确认是在说具体怪物がいこつ还是骷髅类的统称。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1718",
+      "entries": [
+        8660,
+        8661,
+        8662
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1722",
+      "entries": [
+        8672,
+        8673,
+        8674
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1798",
+      "entries": [
+        8899,
+        8900,
+        8901,
+        8902
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1890",
+      "entries": [
+        9168,
+        9169,
+        9170
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1902",
+      "entries": [
+        9204,
+        9205,
+        9206
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1997",
+      "entries": [
+        9481,
+        9482
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2012",
+      "entries": [
+        9524,
+        9525
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2014",
+      "entries": [
+        9528,
+        9529,
+        9530
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2050",
+      "entries": [
+        9628,
+        9629,
+        9630,
+        9631
+      ],
+      "domain": "internal",
+      "source_term": "ぶんれつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2118",
+      "entries": [
+        9828,
+        9829,
+        9830
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2126",
+      "entries": [
+        9850,
+        9851,
+        9852,
+        9853
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2534",
+      "entries": [
+        10860,
+        10861,
+        10862
+      ],
+      "domain": "atlas",
+      "source_term": "ギズモ",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2693",
+      "entries": [
+        11208,
+        11209,
+        11210
+      ],
+      "domain": "atlas",
+      "source_term": "モテモテ",
+      "decision": "不绑定",
+      "reason": "原文モテモテ作为受欢迎的普通词，并非怪物名称。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2700",
+      "entries": [
+        11227,
+        11228,
+        11229
+      ],
+      "domain": "atlas",
+      "source_term": "モテモテ",
+      "decision": "不绑定",
+      "reason": "原文モテモテ作为受欢迎的普通词，并非怪物名称。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2766",
+      "entries": [
+        11366,
+        11367,
+        11368,
+        11369
+      ],
+      "domain": "internal",
+      "source_term": "ぬれた巻物",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2924",
+      "entries": [
+        11808,
+        11809,
+        11810
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2982",
+      "entries": [
+        11969,
+        11970,
+        11971
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:2990",
+      "entries": [
+        11991,
+        11992,
+        11993
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3046",
+      "entries": [
+        12141,
+        12142,
+        12143
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3054",
+      "entries": [
+        12164,
+        12165,
+        12166
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3094",
+      "entries": [
+        12277,
+        12278,
+        12279
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3102",
+      "entries": [
+        12300,
+        12301,
+        12302
+      ],
+      "domain": "atlas",
+      "source_term": "マーマン",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3185",
+      "entries": [
+        12491,
+        12492,
+        12493
+      ],
+      "domain": "internal",
+      "source_term": "リンリン",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3234",
+      "entries": [
+        12621,
+        12622,
+        12623
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3246",
+      "entries": [
+        12659,
+        12660,
+        12661
+      ],
+      "domain": "internal",
+      "source_term": "ダッシュ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3277",
+      "entries": [
+        12749,
+        12750,
+        12751
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3286",
+      "entries": [
+        12772,
+        12773,
+        12774
+      ],
+      "domain": "atlas",
+      "source_term": "ゴースト",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3290",
+      "entries": [
+        12782,
+        12783,
+        12784
+      ],
+      "domain": "atlas",
+      "source_term": "ゴースト",
+      "decision": "不绑定",
+      "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3625",
+      "entries": [
+        13695,
+        13696,
+        13697
+      ],
+      "domain": "internal",
+      "source_term": "テンション",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:3698",
+      "entries": [
+        13851,
+        13852,
+        13853
+      ],
+      "domain": "internal",
+      "source_term": "はりつけ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:4014",
+      "entries": [
+        14339,
+        14340,
+        14341
+      ],
+      "domain": "atlas",
+      "source_term": "ライムスライム",
+      "decision": "不绑定",
+      "reason": "匹配跨越前后两个怪物名スライム和スライムベス的连接处，原文并无此怪物名。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1744",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1764",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1941",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1944",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0250",
+      "entries": [
+        1114,
+        1115,
+        1116
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0502",
+      "entries": [
+        1733,
+        1734,
+        1735,
+        1736,
+        1737
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0751",
+      "entries": [
+        2368,
+        2369
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0969",
+      "entries": [
+        2985,
+        2986,
+        2987,
+        2988,
+        2989
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0980",
+      "entries": [
+        3016,
+        3017
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1023",
+      "entries": [
+        3135,
+        3136,
+        3137
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1131",
+      "entries": [
+        3436,
+        3437,
+        3438,
+        3439,
+        3440,
+        3441,
+        3442
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1133",
+      "entries": [
+        3444,
+        3445,
+        3446
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1136",
+      "entries": [
+        3453,
+        3454,
+        3455
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1162",
+      "entries": [
+        3542,
+        3543,
+        3544,
+        3545,
+        3546
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1163",
+      "entries": [
+        3547,
+        3548,
+        3549,
+        3550
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1197",
+      "entries": [
+        3649,
+        3650,
+        3651
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1202",
+      "entries": [
+        3663,
+        3664,
+        3665
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1254",
+      "entries": [
+        3835,
+        3836
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1262",
+      "entries": [
+        3852,
+        3853,
+        3854
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1336",
+      "entries": [
+        4049,
+        4050,
+        4051
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1338",
+      "entries": [
+        4055,
+        4056,
+        4057
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1345",
+      "entries": [
+        4078,
+        4079,
+        4080
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1347",
+      "entries": [
+        4084,
+        4085,
+        4086
+      ],
+      "domain": "internal",
+      "source_term": "魔法屋",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1397",
+      "entries": [
+        4214,
+        4215,
+        4216,
+        4217
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1399",
+      "entries": [
+        4221,
+        4222,
+        4223
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1588",
+      "entries": [
+        4684,
+        4685
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1589",
+      "entries": [
+        4686,
+        4687,
+        4688
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1649",
+      "entries": [
+        4819,
+        4820
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1658",
+      "entries": [
+        4845
+      ],
+      "domain": "atlas",
+      "source_term": "つかいま",
+      "decision": "不绑定",
+      "reason": "つかいま是动词つかいますか的一部分，不是怪物つかいま。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0026",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0046",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0223",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0226",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0327",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0347",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0524",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0527",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0248",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0268",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0445",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0448",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0189",
+      "entries": [
+        959,
+        960,
+        961,
+        962,
+        963,
+        964,
+        965
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0197",
+      "entries": [
+        996,
+        997,
+        998,
+        999,
+        1000,
+        1001,
+        1002
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0475",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0495",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0672",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0675",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0268",
+      "entries": [
+        1235,
+        1236,
+        1237
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0302",
+      "entries": [
+        1321,
+        1322,
+        1323
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0338",
+      "entries": [
+        1391,
+        1392,
+        1393
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0350",
+      "entries": [
+        1418,
+        1419,
+        1420
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0367",
+      "entries": [
+        1456,
+        1457
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0369",
+      "entries": [
+        1461,
+        1462,
+        1463
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0227",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0247",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0424",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0427",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0106",
+      "entries": [
+        586,
+        587
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0336",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0356",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0533",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0536",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0188",
+      "entries": [
+        844,
+        845,
+        846
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0297",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0317",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0494",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0497",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0128",
+      "entries": [
+        686,
+        687,
+        688,
+        689,
+        690
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0129",
+      "entries": [
+        691,
+        692,
+        693,
+        694,
+        695
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0147",
+      "entries": [
+        752,
+        753,
+        754
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0244",
+      "entries": [
+        981,
+        982,
+        983
+      ],
+      "domain": "internal",
+      "source_term": "だいじなもの",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0252",
+      "entries": [
+        996,
+        997,
+        998
+      ],
+      "domain": "internal",
+      "source_term": "だいじなもの",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0141",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0161",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0338",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0341",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0004",
+      "entries": [
+        333,
+        334,
+        335,
+        336,
+        337
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0064",
+      "entries": [
+        601,
+        602,
+        603,
+        604
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0067",
+      "entries": [
+        612,
+        613,
+        614,
+        615
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0521",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0541",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0718",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0721",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0195",
+      "entries": [
+        652,
+        653,
+        654,
+        655,
+        656
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0317",
+      "entries": [
+        1315,
+        1316
+      ],
+      "domain": "internal",
+      "source_term": "不思議の壷",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0484",
+      "entries": [
+        1738,
+        1739,
+        1740
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0147",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0167",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0344",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0347",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0025",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0045",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0222",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0225",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0126",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0146",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0323",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0326",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0014",
+      "entries": [
+        333,
+        334,
+        335,
+        336,
+        337
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0055",
+      "entries": [
+        577,
+        578,
+        579
+      ],
+      "domain": "internal",
+      "source_term": "つかまる",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0066",
+      "entries": [
+        611,
+        612,
+        613,
+        614
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0329",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0349",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0526",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0529",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0153",
+      "entries": [
+        498,
+        499,
+        500,
+        501
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0145",
+      "entries": [
+        714,
+        715,
+        716,
+        717
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0149",
+      "entries": [
+        728,
+        729,
+        730,
+        731,
+        732
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0247",
+      "entries": [
+        994,
+        995,
+        996,
+        997,
+        998
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "7c:0003",
+      "entries": [
+        1137,
+        1138,
+        1139,
+        1140,
+        1141
+      ],
+      "domain": "internal",
+      "source_term": "呪われたアイテム",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0029",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0049",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0226",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0229",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0929",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0949",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:1126",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:1129",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0069",
+      "entries": [
+        659,
+        660,
+        661
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0070",
+      "entries": [
+        662,
+        663,
+        664
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0402",
+      "entries": [
+        923,
+        924
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0413",
+      "entries": [
+        952,
+        953
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0434",
+      "entries": [
+        1003,
+        1004
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0699",
+      "entries": [
+        1821,
+        1822,
+        1823
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0710",
+      "entries": [
+        1848,
+        1849,
+        1850
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0901",
+      "entries": [
+        2314,
+        2315
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0902",
+      "entries": [
+        2316,
+        2317
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0188",
+      "entries": [
+        2371
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0224",
+      "entries": [
+        2412,
+        2413
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0232",
+      "entries": [
+        2428,
+        2429
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0242",
+      "entries": [
+        2448,
+        2449
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0250",
+      "entries": [
+        2464,
+        2465
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0704",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0724",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0901",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0904",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0177",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0188",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0209",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0474",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0485",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0676",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0677",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0164",
+      "entries": [
+        2342,
+        2343
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0165",
+      "entries": [
+        2344,
+        2345,
+        2346
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0708",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0728",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0905",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0908",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0181",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0192",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0213",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0478",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0489",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0680",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0681",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0709",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0729",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0906",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0909",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0182",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0193",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0214",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0479",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0490",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0681",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0682",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0152",
+      "entries": [
+        2317,
+        2318,
+        2319
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0163",
+      "entries": [
+        2337,
+        2338,
+        2339
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0167",
+      "entries": [
+        2346,
+        2347,
+        2348,
+        2349,
+        2350,
+        2351,
+        2352
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0162",
+      "entries": [
+        2376,
+        2377,
+        2378
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0720",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0740",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0917",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0920",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0069",
+      "entries": [
+        606,
+        607,
+        608
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0070",
+      "entries": [
+        609,
+        610,
+        611
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0193",
+      "entries": [
+        860,
+        861
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0204",
+      "entries": [
+        889,
+        890
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0225",
+      "entries": [
+        940,
+        941
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0490",
+      "entries": [
+        1758,
+        1759,
+        1760
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0501",
+      "entries": [
+        1785,
+        1786,
+        1787
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0692",
+      "entries": [
+        2251,
+        2252
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0693",
+      "entries": [
+        2253,
+        2254
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0160",
+      "entries": [
+        2348,
+        2349,
+        2350,
+        2351,
+        2352
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0172",
+      "entries": [
+        2380,
+        2381,
+        2382,
+        2383,
+        2384,
+        2385,
+        2386,
+        2387
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0704",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0724",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0901",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0904",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0177",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0188",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0209",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0474",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0485",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0676",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0677",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0698",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0718",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0895",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0898",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0171",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0182",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0203",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0468",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0479",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0670",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0671",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0153",
+      "entries": [
+        2319,
+        2320,
+        2321
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0156",
+      "entries": [
+        2333,
+        2334,
+        2335
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0706",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0726",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0903",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0906",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0179",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0190",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0211",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0476",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0487",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0678",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0679",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0707",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0727",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0904",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0907",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0180",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0191",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0212",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0477",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0488",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0679",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0680",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0715",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0735",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0912",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0915",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0188",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0199",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0220",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0485",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0496",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0687",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0688",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0707",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0727",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0904",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0907",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0180",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0191",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0212",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0477",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0488",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0679",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0680",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0155",
+      "entries": [
+        2323,
+        2324,
+        2325
+      ],
+      "domain": "atlas",
+      "source_term": "バラン",
+      "decision": "不绑定",
+      "reason": "バラン是バランス（平衡）的一部分，并非人物バラン。",
+      "basis": "图鉴异写逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0155",
+      "entries": [
+        2323,
+        2324,
+        2325
+      ],
+      "domain": "internal",
+      "source_term": "ランス",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0723",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0743",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0920",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0923",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0069",
+      "entries": [
+        606,
+        607,
+        608
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0070",
+      "entries": [
+        609,
+        610,
+        611
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0196",
+      "entries": [
+        860,
+        861
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0207",
+      "entries": [
+        889,
+        890
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0228",
+      "entries": [
+        940,
+        941
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0493",
+      "entries": [
+        1758,
+        1759,
+        1760
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0504",
+      "entries": [
+        1785,
+        1786,
+        1787
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0695",
+      "entries": [
+        2251,
+        2252
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0696",
+      "entries": [
+        2253,
+        2254
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0165",
+      "entries": [
+        2346,
+        2347,
+        2348
+      ],
+      "domain": "internal",
+      "source_term": "ジャンプ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0818",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0838",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:1015",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:1018",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0291",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0302",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0323",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0588",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0599",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0790",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0791",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0274",
+      "entries": [
+        2678,
+        2679,
+        2680
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0275",
+      "entries": [
+        2681,
+        2682,
+        2683
+      ],
+      "domain": "internal",
+      "source_term": "しゃくねつ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0709",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0729",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0906",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0909",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0182",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0193",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0214",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0479",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0490",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0681",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0682",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0705",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0725",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0902",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0905",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0178",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0189",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0210",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0475",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0486",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0677",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0678",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0711",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0731",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0908",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0911",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0184",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0195",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0216",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0481",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0492",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0683",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0684",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0697",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0717",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0894",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0897",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0170",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0181",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0202",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0467",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0478",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0669",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0670",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0696",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0716",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0893",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0896",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0169",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0180",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0201",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0466",
+      "entries": [
+        1757,
+        1758,
+        1759
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0477",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0668",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0669",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0689",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0709",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0886",
+      "entries": [
+        312,
+        313
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0889",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0069",
+      "entries": [
+        576,
+        577,
+        578
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0070",
+      "entries": [
+        579,
+        580,
+        581
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0162",
+      "entries": [
+        830,
+        831
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0173",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0194",
+      "entries": [
+        910,
+        911
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0459",
+      "entries": [
+        1728,
+        1729,
+        1730
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0470",
+      "entries": [
+        1755,
+        1756,
+        1757
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0661",
+      "entries": [
+        2221,
+        2222
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0662",
+      "entries": [
+        2223,
+        2224
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0101",
+      "entries": [
+        110,
+        111
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0121",
+      "entries": [
+        147,
+        148
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0298",
+      "entries": [
+        387,
+        388
+      ],
+      "domain": "internal",
+      "source_term": "つかれ",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0301",
+      "entries": [
+        391,
+        392,
+        393
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。",
+      "basis": "重复语境逐项判断"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0056",
+      "entries": [
+        438,
+        439,
+        440
+      ],
+      "domain": "internal",
+      "source_term": "さくせん",
+      "decision": "未判断",
+      "reason": "",
+      "basis": ""
+    }
+  ]
+}

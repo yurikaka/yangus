@@ -1,0 +1,4812 @@
+{
+  "method": "对当前异写扫描结果中七类重复候选逐项核对原文与整条译文；同一内容在不同资源位置分别保留记录。",
+  "limitations": "本报告只判断所匹配词条是否应在该处绑定；不证明这些记录其他术语均无遗漏。",
+  "candidate_report_sha256": "98dbf57995068815decaaa4614d9ec3aa667a75a78979c7c3e757574a93e4ffe",
+  "count": 309,
+  "decisions": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0093",
+      "entries": [
+        185,
+        186
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0113",
+      "entries": [
+        222,
+        223
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0293",
+      "entries": [
+        466,
+        467,
+        468
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f3:0015",
+      "entries": [
+        424
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス",
+      "translation": "怪物屋",
+      "tagged": "{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "id": "f3:0123",
+      "entries": [
+        532
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "ヤンガスハウス",
+      "translation": "杨格斯之家",
+      "tagged": "{{term:internal:ヤンガスハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "id": "ec:0018",
+      "entries": [
+        3916
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "ヤンガスハウス",
+      "translation": "杨格斯之家",
+      "tagged": "{{term:internal:ヤンガスハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0397",
+      "entries": [
+        42
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウスだ！！",
+      "translation": "是怪物屋！！",
+      "tagged": "是{{term:internal:モンスターハウス}}！！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0410",
+      "entries": [
+        835,
+        836,
+        837,
+        838,
+        839,
+        840
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "冒険の書メモリーカード差込口メモリーカードに書き込んでいます。メモリーカードを抜かないで下さい。",
+      "translation": "冒险之书记忆卡插槽记忆卡正在写入。记忆卡请勿拔出。",
+      "tagged": "{{term:internal:冒険の書}}{{term:internal:メモリーカード}}插槽{{term:internal:メモリーカード}}正在写入。{{term:internal:メモリーカード}}请勿拔出。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0412",
+      "entries": [
+        847,
+        848,
+        849
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "メモリーカード差込口メモリーカードがささっていません。",
+      "translation": "记忆卡插槽没有插记忆卡。",
+      "tagged": "{{term:internal:メモリーカード}}插槽没有插{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0413",
+      "entries": [
+        851,
+        852,
+        853
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "冒険の書が見つかりませんでした。冒険を始めた時のメモリーカードメモリーカード差込口にさしてください。",
+      "translation": "找不到冒险之书。请把开始冒险时的记忆卡插入记忆卡插槽。",
+      "tagged": "找不到{{term:internal:冒険の書}}。请把开始冒险时的{{term:internal:メモリーカード}}插入{{term:internal:メモリーカード}}插槽。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0000",
+      "entries": [
+        1314,
+        1315,
+        1316,
+        1317,
+        1318
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカードチェックしています。メモリーカードを抜かないでください。",
+      "translation": "正在检查卡槽的记忆卡，请稍候。请勿拔出记忆卡。",
+      "tagged": "正在检查卡槽的{{term:internal:メモリーカード}}，请稍候。请勿拔出{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0001",
+      "entries": [
+        1320,
+        1321,
+        1322
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットにメモリーカード正しく差し込まれていません。",
+      "translation": "卡槽中的记忆卡未正确插入。",
+      "tagged": "卡槽中的{{term:internal:メモリーカード}}未正确插入。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0002",
+      "entries": [
+        1324,
+        1325,
+        1326
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカードフォーマットされていません。",
+      "translation": "卡槽的记忆卡尚未格式化。",
+      "tagged": "卡槽的{{term:internal:メモリーカード}}尚未格式化。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0003",
+      "entries": [
+        1328,
+        1329,
+        1330,
+        1331
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "フォーマットされているメモリーカードスロットに差し込んでから●ボタンを押してください。",
+      "translation": "请将已格式化的记忆卡插入卡槽后，请按●键。",
+      "tagged": "请将已格式化的{{term:internal:メモリーカード}}插入卡槽后，请按●键。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0004",
+      "entries": [
+        1333,
+        1334,
+        1335
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカードすでにフォーマットされています。",
+      "translation": "卡槽的记忆卡已经格式化过了。",
+      "tagged": "卡槽的{{term:internal:メモリーカード}}已经格式化过了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0005",
+      "entries": [
+        1337,
+        1338,
+        1339,
+        1340,
+        1341
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカードフォーマットしています。メモリーカードを抜かないでください。",
+      "translation": "正在格式化卡槽的记忆卡，请稍候。请勿拔出记忆卡。",
+      "tagged": "正在格式化卡槽的{{term:internal:メモリーカード}}，请稍候。请勿拔出{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0008",
+      "entries": [
+        1345,
+        1346,
+        1347,
+        1348,
+        1349
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカードには少年ヤンガスと不思議のダンジョンのセーブデータがありません。",
+      "translation": "卡槽的记忆卡中没有《少年杨格斯与不可思议的迷宫》的存档数据。",
+      "tagged": "卡槽的{{term:internal:メモリーカード}}中没有《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的存档数据。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0009",
+      "entries": [
+        1350,
+        1351,
+        1352
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカードセーブデータは壊れている可能性があります。",
+      "translation": "卡槽的记忆卡存档数据可能已损坏。",
+      "tagged": "卡槽的{{term:internal:メモリーカード}}存档数据可能已损坏。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0010",
+      "entries": [
+        1354,
+        1355,
+        1356,
+        1357
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカード正しい少年ヤンガスと不思議のダンジョンのセーブデータがありません。",
+      "translation": "卡槽的记忆卡未找到《少年杨格斯与不可思议的迷宫》的有效存档数据。",
+      "tagged": "卡槽的{{term:internal:メモリーカード}}未找到《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的有效存档数据。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0012",
+      "entries": [
+        1361,
+        1362,
+        1363,
+        1364,
+        1365,
+        1366
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "冒険の書をスロットメモリーカードに書き込んでいます。メモリーカードを抜かないでください。",
+      "translation": "正在将冒险之书写入卡槽的记忆卡，请稍候。请勿拔出记忆卡。",
+      "tagged": "正在将{{term:internal:冒険の書}}写入卡槽的{{term:internal:メモリーカード}}，请稍候。请勿拔出{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0022",
+      "entries": [
+        1386,
+        1387,
+        1388
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "メモリーカードなしでこのままゲームを開始しますか？",
+      "translation": "未插入记忆卡，要直接开始游戏吗？",
+      "tagged": "未插入{{term:internal:メモリーカード}}，要直接开始游戏吗？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0023",
+      "entries": [
+        1389,
+        1390,
+        1391
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカード空き容量が不足しています。",
+      "translation": "卡槽的记忆卡剩余容量不足。",
+      "tagged": "卡槽的{{term:internal:メモリーカード}}剩余容量不足。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0024",
+      "entries": [
+        1393,
+        1394,
+        1395,
+        1396,
+        1397
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "少年ヤンガスと不思議のダンジョンを遊ぶためには空き容量が以上あるメモリーカードが必要です。",
+      "translation": "要玩《少年杨格斯与不可思议的迷宫》，请准备至少有可用空间的记忆卡。",
+      "tagged": "要玩《{{term:internal:少年ヤンガスと不思議のダンジョン}}》，请准备至少有可用空间的{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0025",
+      "entries": [
+        1398,
+        1399,
+        1400,
+        1401
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットにメモリーカード差し込んで●ボタンを押してください。",
+      "translation": "请在卡槽中插入记忆卡然后按●键。",
+      "tagged": "请在卡槽中插入{{term:internal:メモリーカード}}然后按●键。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0026",
+      "entries": [
+        1403,
+        1404,
+        1405,
+        1406
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカード少年ヤンガスと不思議のダンジョンのセーブデータを作成します。よろしいですか？",
+      "translation": "在卡槽的记忆卡将创建《少年杨格斯与不可思议的迷宫》的存档数据。可以吗？",
+      "tagged": "在卡槽的{{term:internal:メモリーカード}}将创建《{{term:internal:少年ヤンガスと不思議のダンジョン}}》的存档数据。可以吗？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0027",
+      "entries": [
+        1408,
+        1409,
+        1410
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "少年ヤンガスと不思議のダンジョンを遊ぶためにはセーブデータをメモリーカード作成する必要があります。",
+      "translation": "要玩《少年杨格斯与不可思议的迷宫》，需要在记忆卡中创建存档数据。",
+      "tagged": "要玩《{{term:internal:少年ヤンガスと不思議のダンジョン}}》，需要在{{term:internal:メモリーカード}}中创建存档数据。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0029",
+      "entries": [
+        1415,
+        1416,
+        1417
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカードフォーマットしますか？",
+      "translation": "卡槽的记忆卡要格式化这张卡吗？",
+      "tagged": "卡槽的{{term:internal:メモリーカード}}要格式化这张卡吗？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0030",
+      "entries": [
+        1419,
+        1420,
+        1421,
+        1422,
+        1423
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットのメモリーカードセーブデータを作成しています。メモリーカードを抜かないでください。",
+      "translation": "正在卡槽的记忆卡上创建存档数据。请勿拔出记忆卡。",
+      "tagged": "正在卡槽的{{term:internal:メモリーカード}}上创建存档数据。请勿拔出{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0034",
+      "entries": [
+        1431,
+        1432,
+        1433
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "少年ヤンガスと不思議のダンジョンを遊ぶためにはメモリーカードが必要です。",
+      "translation": "要玩《少年杨格斯与不可思议的迷宫》，需要记忆卡。",
+      "tagged": "要玩《{{term:internal:少年ヤンガスと不思議のダンジョン}}》，需要{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0035",
+      "entries": [
+        1434,
+        1435,
+        1436,
+        1437,
+        1438
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットの冒険の書を読み込んでいます。メモリーカードを抜かないでください。",
+      "translation": "正在读取卡槽的冒险之书，请稍候。请勿拔出记忆卡。",
+      "tagged": "正在读取卡槽的{{term:internal:冒険の書}}，请稍候。请勿拔出{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0047",
+      "entries": [
+        1469,
+        1470,
+        1471,
+        1472,
+        1473
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "冒険の書を「はじめから」の状態で設定しています。メモリーカードを抜かないでください。",
+      "translation": "正在将冒险之书设为「从头开始」的状态。请勿拔出记忆卡。",
+      "tagged": "正在将{{term:internal:冒険の書}}设为「从头开始」的状态。请勿拔出{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "84:0052",
+      "entries": [
+        1484,
+        1485,
+        1486,
+        1487,
+        1488
+      ],
+      "domain": "atlas",
+      "source_term": "モリー",
+      "source": "スロットの冒険の書を初期化しています。メモリーカードを抜かないでください。",
+      "translation": "正在初始化卡槽的冒险之书，请稍候。请勿拔出记忆卡。",
+      "tagged": "正在初始化卡槽的{{term:internal:冒険の書}}，请稍候。请勿拔出{{term:internal:メモリーカード}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0084",
+      "entries": [
+        1775,
+        1776,
+        1777,
+        1778
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「テンションをためるんだ。そうすれば大きなダメージを魔物にあたえることが……。",
+      "translation": "特鲁尼克「要积蓄斗志。那样的话就能对魔物造成巨大伤害……　　",
+      "tagged": "{{term:internal:トルネコ}}「要积蓄{{term:internal:テンション}}。那样的话就能对{{term:internal:魔物}}造成巨大伤害……　　",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0512",
+      "entries": [
+        2835,
+        2836,
+        2837
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「それはもうホントにとってもスバラシイ命令なのだが今のキッドではつかえない。ざんねん！",
+      "translation": "莫力「那可是真的非常棒的指令，不过现在的你还用不了。遗憾！",
+      "tagged": "{{term:atlas:モリー}}「那可是真的非常棒的指令，不过现在的你还用不了。遗憾！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0541",
+      "entries": [
+        2909,
+        2910,
+        2911
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「ポッタルランドにもどったらわたしのもとへ来なさい。キッドにプレゼントがあるぞ。",
+      "translation": "莫力「回到波塔鲁之地以后，到我这里来一趟。有礼物要给你哦。",
+      "tagged": "{{term:atlas:モリー}}「回到{{term:internal:ポッタルランド}}以后，到我这里来一趟。有礼物要给你哦。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1744",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1764",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1944",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0250",
+      "entries": [
+        1114,
+        1115,
+        1116
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ポッピ「ヤンガスの前にやってきたニンゲンはポタの大樹の中の地下牢につかまってるのポ。",
+      "translation": "波比「比你先来的人类　　被关在波塔大树里面的　　地下牢里波。",
+      "tagged": "{{term:internal:ポッピ}}「比你先来的人类　　被关在{{term:internal:ポタの大樹}}里面的　　{{term:internal:地下牢|0}}里波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0969",
+      "entries": [
+        2985,
+        2986,
+        2987,
+        2988,
+        2989
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "カーペー「そういやさっき保険屋のランスのヤツがヤンガスのことをさがしていたっポよ。",
+      "translation": "卡培「说起来，刚才保险店的兰斯　　那家伙在找你波。",
+      "tagged": "{{term:internal:カーペー}}「说起来，刚才{{term:internal:保険屋}}的{{term:internal:ランス}}　　那家伙在找你波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:0980",
+      "entries": [
+        3016,
+        3017
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "「彫刻家ランスのアトリエ近日開店予定！じゅんびのためるすにしてますポ。」",
+      "translation": "「雕刻家兰斯的工作室近日开张！　正在准备，暂时不在波。」",
+      "tagged": "「{{term:internal:彫刻家}}{{term:internal:ランス}}的工作室近日开张！　正在准备，暂时不在波。」",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1197",
+      "entries": [
+        3649,
+        3650,
+        3651
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "＊「不思議のダンジョンにはモンスターハウスというそりゃもうおっかないところがあるんじゃポ。",
+      "translation": "＊「不可思议的迷宫里　　有个地方叫怪物屋，　　那地方可吓人了波。",
+      "tagged": "＊「{{term:internal:不思議のダンジョン}}里　　有个地方叫{{term:internal:モンスターハウス}}，　　那地方可吓人了波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1202",
+      "entries": [
+        3663,
+        3664,
+        3665
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "＊「不思議のダンジョンにはモンスターハウスというそりゃもうおっかないところがあるんじゃポ。",
+      "translation": "＊「不可思议的迷宫里　　有个地方叫怪物屋，　　那地方可吓人了波。",
+      "tagged": "＊「{{term:internal:不思議のダンジョン}}里　　有个地方叫{{term:internal:モンスターハウス}}，　　那地方可吓人了波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1262",
+      "entries": [
+        3852,
+        3853,
+        3854
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "＊「モンスターハウスには出会ったポか？もし出会ってぶじじゃったというのなら……",
+      "translation": "＊「遇到过怪物屋了吗波？　　要是遇到了还平安无事　　的话……",
+      "tagged": "＊「遇到过{{term:internal:モンスターハウス}}了吗波？　　要是遇到了还平安无事　　的话……",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1589",
+      "entries": [
+        4686,
+        4687,
+        4688
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「そしたらあたしがヤンガスに代わってダンジョンでお宝集めてくるからさ。",
+      "translation": "歌尔达「到时候我替你　　去迷宫里收集宝物　　回来。",
+      "tagged": "{{term:atlas:ゲルダ}}「到时候我替你　　去迷宫里收集宝物　　回来。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0026",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0046",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0226",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0327",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0347",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0527",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0248",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0268",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0448",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0475",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0495",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0675",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0338",
+      "entries": [
+        1391,
+        1392,
+        1393
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「でしょ？だからあたしカンダタさんに会いたいんだ。ヤンガスには負けないよ！",
+      "translation": "歌尔达「对吧？所以我　　好想见犍陀多先生一面。　　我可不会输给你哦！",
+      "tagged": "{{term:atlas:ゲルダ}}「对吧？所以我　　好想见{{term:atlas:カンダタ}}先生一面。　　我可不会输给你哦！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0350",
+      "entries": [
+        1418,
+        1419,
+        1420
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「でしょ？だからあたしカンダタさんに会いたいんだ。ヤンガスには負けないよ！",
+      "translation": "歌尔达「对吧？所以我　　好想见犍陀多先生一面。　　我可不会输给你哦！",
+      "tagged": "{{term:atlas:ゲルダ}}「对吧？所以我　　好想见{{term:atlas:カンダタ}}先生一面。　　我可不会输给你哦！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0227",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0247",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0427",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0336",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0356",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0536",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0188",
+      "entries": [
+        844,
+        845,
+        846
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "キュリオ「おにくを牧舎の仲間の魔物にあげればすぐにヤンガスになついてくれるポよ。",
+      "translation": "库里奥「把肉喂给牧舍的　　伙伴魔物，它们马上　　就会亲近你波。",
+      "tagged": "{{term:internal:キュリオ}}「把肉喂给{{term:internal:牧舎}}的　　{{term:internal:仲間の魔物}}，它们马上　　就会亲近你波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0297",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0317",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0497",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0141",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0161",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0341",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0064",
+      "entries": [
+        601,
+        602,
+        603,
+        604
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしの壷をなくしたのか。しかたない……この新しいモリーの壷をキッドにあげよう。",
+      "translation": "莫力「把我的壶弄丢了啊。　　没办法……这个新的　　莫力之壶就给你吧。",
+      "tagged": "{{term:atlas:モリー}}「把我的壶弄丢了啊。　　没办法……这个新的　　{{term:internal:モリーの壷}}就给你吧。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0067",
+      "entries": [
+        612,
+        613,
+        614,
+        615
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしの壷をなくしたのか。しかたない……この新しいモリーの壷をキッドにあげよう。",
+      "translation": "莫力「把我的壶弄丢了啊。　　没办法……这个新的　　莫力之壶就给你吧。",
+      "tagged": "{{term:atlas:モリー}}「把我的壶弄丢了啊。　　没办法……这个新的　　{{term:internal:モリーの壷}}就给你吧。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0521",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0541",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0721",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0147",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0167",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0347",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0025",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0045",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0225",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0126",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0146",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0326",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0329",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0349",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0529",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0029",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0049",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0229",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0929",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0949",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:1129",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0069",
+      "entries": [
+        659,
+        660,
+        661
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0070",
+      "entries": [
+        662,
+        663,
+        664
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0402",
+      "entries": [
+        923,
+        924
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0413",
+      "entries": [
+        952,
+        953
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0434",
+      "entries": [
+        1003,
+        1004
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0710",
+      "entries": [
+        1848,
+        1849,
+        1850
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0901",
+      "entries": [
+        2314,
+        2315
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0902",
+      "entries": [
+        2316,
+        2317
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0188",
+      "entries": [
+        2371
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス",
+      "translation": "怪物屋",
+      "tagged": "{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0704",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0724",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0904",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0177",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0188",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0209",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0485",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0676",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0677",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0708",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0728",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0908",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0181",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0192",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0213",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0489",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0680",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0681",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0709",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0729",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0909",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0182",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0193",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0214",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0490",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0681",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0682",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0720",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0740",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0920",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0069",
+      "entries": [
+        606,
+        607,
+        608
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0070",
+      "entries": [
+        609,
+        610,
+        611
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0193",
+      "entries": [
+        860,
+        861
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0204",
+      "entries": [
+        889,
+        890
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0225",
+      "entries": [
+        940,
+        941
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0501",
+      "entries": [
+        1785,
+        1786,
+        1787
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0692",
+      "entries": [
+        2251,
+        2252
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0693",
+      "entries": [
+        2253,
+        2254
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0160",
+      "entries": [
+        2348,
+        2349,
+        2350,
+        2351,
+        2352
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "＊「さらにモンスターだらけワナだらけの部屋『モンスターハウス』もあるポじゃ！もし入ってしまったら無理せず逃げるのじゃポ！",
+      "translation": "＊「而且还有满是怪物满是陷阱的房间　　『怪物屋』波！要是　　闯进去了，别硬撑快逃吧波！",
+      "tagged": "＊「而且还有满是{{term:internal:モンスター}}满是{{term:internal:ワナ}}的房间　　『{{term:internal:モンスターハウス}}』波！要是　　闯进去了，别硬撑快逃吧波！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0172",
+      "entries": [
+        2380,
+        2381,
+        2382,
+        2383,
+        2384,
+        2385,
+        2386,
+        2387
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "＊「さらに！ここにはクリスタルの秘密の階段ツルツルすべる床そしてモンスターハウスなどがあるポじゃ。",
+      "translation": "＊「而且！这里有水晶的秘密楼梯　　光溜溜打滑的地板　还有　　怪物屋　等等波。",
+      "tagged": "＊「而且！这里有{{term:internal:クリスタル|1}}的秘密楼梯　　光溜溜打滑的地板　还有　　{{term:internal:モンスターハウス}}　等等波。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0704",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0724",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0904",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0177",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0188",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0209",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0485",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0676",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0677",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0698",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0718",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0898",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0171",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0182",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0203",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0479",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0670",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0671",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0153",
+      "entries": [
+        2319,
+        2320,
+        2321
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "＊「つまり……行く先々がすべてモンスターハウスになっとるポじゃ。これはきついぞい。",
+      "translation": "＊「也就是说……所到之处　　全都是怪物屋波。　　这可不好对付哦。",
+      "tagged": "＊「也就是说……所到之处　　全都是{{term:internal:モンスターハウス}}波。　　这可不好对付哦。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0156",
+      "entries": [
+        2333,
+        2334,
+        2335
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "＊「つまり……行く先々がすべてモンスターハウスになっとるポじゃ。これはきついぞい。",
+      "translation": "＊「也就是说……所到之处　　全都是怪物屋波。　　这可不好对付哦。",
+      "tagged": "＊「也就是说……所到之处　　全都是{{term:internal:モンスターハウス}}波。　　这可不好对付哦。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0706",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0726",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0906",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0179",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0190",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0211",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0487",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0678",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0679",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0707",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0727",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0907",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0180",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0191",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0212",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0488",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0679",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0680",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0715",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0735",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0915",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0188",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0199",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0220",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0496",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0687",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0688",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0707",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0727",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0907",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0180",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0191",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0212",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0488",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0679",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0680",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0723",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0743",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0923",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0069",
+      "entries": [
+        606,
+        607,
+        608
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0070",
+      "entries": [
+        609,
+        610,
+        611
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0196",
+      "entries": [
+        860,
+        861
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0207",
+      "entries": [
+        889,
+        890
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0228",
+      "entries": [
+        940,
+        941
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0504",
+      "entries": [
+        1785,
+        1786,
+        1787
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0695",
+      "entries": [
+        2251,
+        2252
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0696",
+      "entries": [
+        2253,
+        2254
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0818",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0838",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:1018",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0291",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0302",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0323",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0599",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0790",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0791",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0709",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0729",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0909",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0182",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0193",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0214",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0490",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0681",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0682",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0705",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0725",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0905",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0178",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0189",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0210",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0486",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0677",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0678",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0711",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0731",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0911",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0184",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0195",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0216",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0492",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0683",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0684",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0697",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0717",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0897",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0170",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0181",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0202",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0478",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0669",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0670",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0696",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0716",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0896",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0069",
+      "entries": [
+        605,
+        606,
+        607
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0070",
+      "entries": [
+        608,
+        609,
+        610
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0169",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0180",
+      "entries": [
+        888,
+        889
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0201",
+      "entries": [
+        939,
+        940
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0477",
+      "entries": [
+        1784,
+        1785,
+        1786
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0668",
+      "entries": [
+        2250,
+        2251
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0669",
+      "entries": [
+        2252,
+        2253
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0689",
+      "entries": [
+        35,
+        36
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0709",
+      "entries": [
+        72,
+        73
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0889",
+      "entries": [
+        316,
+        317,
+        318
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0069",
+      "entries": [
+        576,
+        577,
+        578
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「よしっ。では血統となるモンスターを今キッドが連れている仲間の中から選んでくれ！",
+      "translation": "莫力「好。那就从你现在　　带着的伙伴中　　选出作为血统的怪物吧！",
+      "tagged": "{{term:atlas:モリー}}「好。那就从你现在　　带着的伙伴中　　选出作为{{term:internal:血統}}的{{term:internal:モンスター}}吧！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0070",
+      "entries": [
+        579,
+        580,
+        581
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「つぎは相手となるモンスターを今キッドが連れている仲間の中から選んでほしい。",
+      "translation": "莫力「接着请从你现在　　带着的伙伴中　　选出作为配合对象的怪物。",
+      "tagged": "{{term:atlas:モリー}}「接着请从你现在　　带着的伙伴中　　选出作为配合对象的{{term:internal:モンスター}}。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0162",
+      "entries": [
+        830,
+        831
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「わたしはこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「我就在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「我就在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0173",
+      "entries": [
+        859,
+        860
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0194",
+      "entries": [
+        910,
+        911
+      ],
+      "domain": "internal",
+      "source_term": "キッド",
+      "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
+      "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
+      "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！",
+      "decision": "不绑定到所匹配词条",
+      "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0470",
+      "entries": [
+        1755,
+        1756,
+        1757
+      ],
+      "domain": "atlas",
+      "source_term": "ヤンガス",
+      "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
+      "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
+      "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？",
+      "decision": "不绑定到所匹配词条",
+      "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0661",
+      "entries": [
+        2221,
+        2222
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "モンスターハウス大風",
+      "translation": "怪物屋大风",
+      "tagged": "{{term:internal:モンスターハウス}}大风",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0662",
+      "entries": [
+        2223,
+        2224
+      ],
+      "domain": "internal",
+      "source_term": "ハウス",
+      "source": "大風モンスターハウス",
+      "translation": "大风怪物屋",
+      "tagged": "大风{{term:internal:モンスターハウス}}",
+      "decision": "不绑定到所匹配词条",
+      "reason": "ハウス属于怪物屋或杨格斯之屋的完整名称，已有完整词条；并非动态名称后接的小屋后缀。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0101",
+      "entries": [
+        110,
+        111
+      ],
+      "domain": "internal",
+      "source_term": "ほし草",
+      "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
+      "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0121",
+      "entries": [
+        147,
+        148
+      ],
+      "domain": "internal",
+      "source_term": "ほそい壷",
+      "source": "壷がおいてある。クチのほそい壷だ。",
+      "translation": "这里放着一个壶。这是一个细口的壶。",
+      "tagged": "这里放着一个壶。这是一个细口的壶。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "场景描述壶口细的装饰壶，不是确认获得或显示未鉴定道具“细长的壶”。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0301",
+      "entries": [
+        391,
+        392,
+        393
+      ],
+      "domain": "internal",
+      "source_term": "ためる",
+      "source": "トルネコ「すごいじゃないかヤンガス。金庫にあずかりきれないほどのお金をためるなんて。",
+      "translation": "特鲁尼克「真了不起，杨格斯。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "tagged": "{{term:internal:トルネコ}}「真了不起，{{term:atlas:ヤンガス}}。　　你居然攒了这么多钱，　　连金库都装不下了。",
+      "decision": "不绑定到所匹配词条",
+      "reason": "日文分别是攒钱、积蓄斗志的动作或跨越“ため／るす”的字符片段，不是菜单命令“蓄力”；词库也明确允许动作使用积蓄斗志。"
+    }
+  ]
+}

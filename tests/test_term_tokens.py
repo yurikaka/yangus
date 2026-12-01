@@ -3,10 +3,17 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
+import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
+ def test_source_candidate_review_expires_when_translation_changes(self):
+  row={'path':'x','id':'1','source_term':'名前','entries':[0],'domain':'internal','source':'名前','translation':'你','tagged':'你'}
+  review={**row,'decision':'不绑定','reason':'代词'}
+  args=({'candidates':[row]},{'decisions':[review]},{'候选':[]})
+  self.assertEqual(summarize_source_name_reviews.summarize(*args)[0]['decision'],'不绑定')
+  row['translation']='名字'
+  self.assertEqual(summarize_source_name_reviews.summarize(*args)[0]['decision'],'未判断')
  def test_source_name_scan_tracks_recursive_variants_and_styling(self):
   registry={'atlas':{'人物':['姓名']},'internal':{'称呼':['{{term:atlas:人物}}之友','{{term:atlas:人物@dots}}']}}
   deps=audit_source_names_different_translation.dependencies('{{term:internal:称呼|1}}',registry)
