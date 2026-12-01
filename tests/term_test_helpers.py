@@ -193,9 +193,14 @@ LOCATION_VARIANTS=json.loads((ROOT/'reports/敬称及复数地名异写绑定.js
 LOCATION_VARIANTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in LOCATION_VARIANTS}
 PLAIN_WORDS=json.loads((ROOT/'reports/普通称呼描述操作退出术语管理.json').read_text(encoding='utf-8'))['changes']
 PLAIN_WORDS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_WORDS}
+PLAIN_STATES=json.loads((ROOT/'reports/普通战斗状态退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_STATES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_STATES}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_STATES_BEFORE:
+  before,after=PLAIN_STATES_BEFORE[key]
+  if value==after:value=before
  if key in PLAIN_WORDS_BEFORE:
   before,after=PLAIN_WORDS_BEFORE[key]
   if value==after:value=before

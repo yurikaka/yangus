@@ -1837,30 +1837,6 @@
       "notes": "82:0117、0125 与道具说明均采用“圣宝”；剧情指集齐三件后开启通路。"
     },
     {
-      "source": "からぶり状態",
-      "translations": [
-        "{{term:internal:からぶり}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "项目统一",
-      "basis": "4787 状态名称、道具与能力说明",
-      "disallowed_variants": [
-        "落空状态"
-      ]
-    },
-    {
-      "source": "めつぶし状態",
-      "translations": [
-        "{{term:internal:めつぶし}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "项目统一",
-      "basis": "4787 状态名称、道具与能力说明",
-      "disallowed_variants": [
-        "失明状态"
-      ]
-    },
-    {
       "source": "魔法の石",
       "category": "道具",
       "translations": [
@@ -2640,7 +2616,7 @@
     {
       "source": "おびえの杖",
       "translations": [
-        "{{term:internal:おびえ|0}}之杖"
+        "恐惧之杖"
       ],
       "category": "道具",
       "status": "项目暂定",
@@ -2830,7 +2806,7 @@
     {
       "source": "じばくの杖",
       "translations": [
-        "{{term:internal:じばく}}之杖"
+        "自爆之杖"
       ],
       "category": "道具",
       "status": "项目暂定",
@@ -2916,17 +2892,6 @@
       "status": "项目暂定",
       "basis": "4787:eb:0017–0019；伙伴信赖度说明。",
       "notes": "项目当前结构化译文采用此称呼，不宣称官方；文本与控制符可能跨片段，不能仅凭单片段是否含术语判定。"
-    },
-    {
-      "source": "大混乱状態",
-      "translations": [
-        "大{{term:internal:混乱状態|0}}",
-        "{{term:internal:混乱}}"
-      ],
-      "category": "伙伴状态",
-      "status": "项目暂定",
-      "basis": "4787:eb:0020、0022；壶外伙伴及疲劳说明。",
-      "notes": "项目当前结构化译文采用此称呼，不宣称官方；文本与控制符可能跨片段，不能仅凭单片段是否含术语判定。 第二变体仅用于原文大混乱而中文在伙伴描述中省略“大”和“状态”的现有语境。"
     },
     {
       "source": "やんがす",
@@ -3781,7 +3746,7 @@
     {
       "source": "めつぶし草",
       "translations": [
-        "{{term:internal:めつぶし}}草"
+        "目盲草"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -4521,7 +4486,7 @@
     {
       "source": "封印剣",
       "translations": [
-        "{{term:internal:封印}}剑"
+        "封印剑"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -4981,7 +4946,7 @@
     {
       "source": "うしろむきの巻物",
       "translations": [
-        "{{term:internal:うしろむき}}卷轴"
+        "背向卷轴"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -5031,7 +4996,7 @@
     {
       "source": "はりつけの巻物",
       "translations": [
-        "{{term:internal:はりつけ}}卷轴"
+        "定身卷轴"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -5041,7 +5006,7 @@
     {
       "source": "封印の巻物",
       "translations": [
-        "{{term:internal:封印}}卷轴"
+        "封印卷轴"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -5351,7 +5316,7 @@
     {
       "source": "封印の杖",
       "translations": [
-        "{{term:internal:封印}}之杖"
+        "封印之杖"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -7271,7 +7236,7 @@
     {
       "source": "じばくのかまえ",
       "translations": [
-        "{{term:internal:じばく}}架势"
+        "自爆架势"
       ],
       "category": "能力或咒文",
       "status": "游戏能力名称表现用译名，待语义和来源审查",
@@ -7571,7 +7536,7 @@
     {
       "source": "封印の印",
       "translations": [
-        "{{term:internal:封印}}之印"
+        "封印之印"
       ],
       "category": "印记",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7621,7 +7586,7 @@
     {
       "source": "おびえの印",
       "translations": [
-        "{{term:internal:おびえ|0}}之印"
+        "恐惧之印"
       ],
       "category": "印记",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7681,7 +7646,7 @@
     {
       "source": "からぶりの印",
       "translations": [
-        "{{term:internal:からぶり}}之印"
+        "打空之印"
       ],
       "category": "印记",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -7951,7 +7916,7 @@
     {
       "source": "鉄化の印",
       "translations": [
-        "{{term:internal:鉄化}}之印"
+        "铁化之印"
       ],
       "category": "印记",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -13774,448 +13739,9 @@
       "notes": "不宣称官方译名；用于卷轴与同名状态的递归组合。"
     },
     {
-      "source": "封印状態",
-      "translations": [
-        "{{term:internal:封印}}状态",
-        "{{term:internal:封印}}"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
-    },
-    {
-      "source": "混乱状態",
-      "translations": [
-        "{{term:internal:混乱}}状态",
-        "{{term:internal:混乱}}"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
-    },
-    {
-      "source": "睡眠状態",
-      "translations": [
-        "{{term:internal:睡眠}}状态",
-        "入睡"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
-    },
-    {
-      "source": "おびえ状態",
-      "translations": [
-        "{{term:internal:おびえ|0}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "鈍足状態",
-      "translations": [
-        "减速状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "はりつけ状態",
-      "translations": [
-        "{{term:internal:はりつけ}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "氷結状態",
-      "translations": [
-        "{{term:internal:氷結}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "鉄化状態",
-      "translations": [
-        "{{term:internal:鉄化}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "倍速状態",
-      "translations": [
-        "{{term:internal:倍速|0}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "踊り状態",
-      "translations": [
-        "{{term:internal:踊り}}状态",
-        "起舞"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
-    },
-    {
-      "source": "ゲキド状態",
-      "translations": [
-        "激怒状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "じばく状態",
-      "translations": [
-        "{{term:internal:じばく}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "防御力ダウン状態",
-      "translations": [
-        "防御力下降状态",
-        "防御力降低"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
-    },
-    {
-      "source": "しびれず状態",
-      "translations": [
-        "防麻状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "よくみえ状態",
-      "translations": [
-        "看清状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "目覚まし状態",
-      "translations": [
-        "清醒状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "うしろむき状態",
-      "translations": [
-        "{{term:internal:うしろむき}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "レミーラ状態",
-      "translations": [
-        "{{term:internal:レミーラ}}状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具和能力说明",
-      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
-    },
-    {
-      "source": "毒状態",
-      "translations": [
-        "中{{term:internal:毒}}状态",
-        "中{{term:internal:毒}}"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译法，待语义审查",
-      "basis": "translation/part21_full_draft.json 的状态或能力说明",
-      "notes": "状态名和动词化表达；保留既有文字与片段边界。"
-    },
-    {
-      "source": "みかわし状態",
-      "translations": [
-        "闪避状态"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译法，待语义审查",
-      "basis": "translation/part21_full_draft.json 的状态或能力说明",
-      "notes": "能力说明 ef:0063；保留既有文字与片段边界。"
-    },
-    {
-      "source": "目つぶし状態",
-      "translations": [
-        "{{term:internal:めつぶし状態}}"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译法，待语义审查",
-      "basis": "translation/part21_full_draft.json 的状态或能力说明",
-      "notes": "目盲状态的日文汉字写法；保留既有文字与片段边界。"
-    },
-    {
-      "source": "防御力アップ状態",
-      "translations": [
-        "防御力上升状态",
-        "防御力提升"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译法，待语义审查",
-      "basis": "translation/part21_full_draft.json 的状态或能力说明",
-      "notes": "道具说明与能力说明的不同句式；保留既有文字与片段边界。"
-    },
-    {
-      "source": "攻撃力アップ状態",
-      "translations": [
-        "{{term:internal:攻撃力アップ}}"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译法，待语义审查",
-      "basis": "translation/part21_full_draft.json 的状态或能力说明",
-      "notes": "能力说明 ef:0071；保留既有文字与片段边界。"
-    },
-    {
-      "source": "攻撃力ダウン状態",
-      "translations": [
-        "攻击力降低"
-      ],
-      "category": "战斗状态",
-      "status": "游戏现用译法，待语义审查",
-      "basis": "translation/part21_full_draft.json 的状态或能力说明",
-      "notes": "能力说明 ef:0099；保留既有文字与片段边界。"
-    },
-    {
-      "source": "睡眠",
-      "translations": [
-        "睡眠"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "混乱",
-      "translations": [
-        "混乱"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "封印",
-      "translations": [
-        "封印"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "めつぶし",
-      "translations": [
-        "目盲"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "鉄化",
-      "translations": [
-        "铁化"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "氷結",
-      "translations": [
-        "冰冻"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "踊り",
-      "translations": [
-        "跳舞"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "おびえ",
-      "translations": [
-        "恐惧",
-        "害怕"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。 系统状态提示保留动词式语境变体；一般日常对话不自动绑定。"
-    },
-    {
-      "source": "うしろむき",
-      "translations": [
-        "背向"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "からぶり",
-      "translations": [
-        "打空"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "はりつけ",
-      "translations": [
-        "定身"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "じばく",
-      "translations": [
-        "自爆"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
       "source": "大防御",
       "translations": [
         "大防御"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "攻撃力アップ",
-      "translations": [
-        "攻击力提升"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "倍速",
-      "translations": [
-        "倍速",
-        "双倍速度"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。 另保留状态描述中的双倍速度语法变体。"
-    },
-    {
-      "source": "透明",
-      "translations": [
-        "透明"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "逃走中",
-      "translations": [
-        "逃跑中"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "杖所持",
-      "translations": [
-        "持有杖"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "ＨＰ減",
-      "translations": [
-        "ＨＰ减少"
-      ],
-      "category": "状态标签",
-      "status": "游戏现用译名，待来源审查",
-      "basis": "原版154槽21段 e9 条件名称表",
-      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
-    },
-    {
-      "source": "平常時",
-      "translations": [
-        "平常"
       ],
       "category": "状态标签",
       "status": "游戏现用译名，待来源审查",
@@ -14235,7 +13761,7 @@
     {
       "source": "睡眠ガス",
       "translations": [
-        "{{term:internal:睡眠}}气体"
+        "睡眠气体"
       ],
       "category": "战斗效果",
       "status": "游戏现用译名，待语义审查",
@@ -14245,7 +13771,7 @@
     {
       "source": "大混乱のテーマ",
       "translations": [
-        "大{{term:internal:混乱}}主题曲"
+        "大混乱主题曲"
       ],
       "category": "曲目名称",
       "status": "游戏现用译名，待来源审查",
@@ -14352,17 +13878,6 @@
       "status": "游戏现用译名，待语义与来源审查",
       "basis": "原版心得或场景名称表及对应正文",
       "notes": "四种伙伴合体方式之一，独立于普通叙述中其他融合。"
-    },
-    {
-      "source": "つかれ",
-      "translations": [
-        "疲劳",
-        "累"
-      ],
-      "category": "伙伴状态",
-      "status": "游戏现用译名，待语义与来源审查",
-      "basis": "原版心得或场景名称表及对应正文",
-      "notes": "伙伴的疲劳参数；一般疲倦和寒暄不绑定。 系统状态提示保留动词式语境变体；一般日常对话不自动绑定。"
     },
     {
       "source": "地下牢",

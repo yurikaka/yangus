@@ -1,0 +1,1858 @@
+{
+  "reason": "睡眠、混乱、封印等为通用状态描述；游戏或DQ的命名技能、特殊状态及人物、地名仍保留。递归展开移除的普通词，同时保留其中及相关道具名中的专名引用。",
+  "removed_entries": [
+    {
+      "source": "からぶり状態",
+      "translations": [
+        "{{term:internal:からぶり}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "项目统一",
+      "basis": "4787 状态名称、道具与能力说明",
+      "disallowed_variants": [
+        "落空状态"
+      ]
+    },
+    {
+      "source": "めつぶし状態",
+      "translations": [
+        "{{term:internal:めつぶし}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "项目统一",
+      "basis": "4787 状态名称、道具与能力说明",
+      "disallowed_variants": [
+        "失明状态"
+      ]
+    },
+    {
+      "source": "大混乱状態",
+      "translations": [
+        "大{{term:internal:混乱状態|0}}",
+        "{{term:internal:混乱}}"
+      ],
+      "category": "伙伴状态",
+      "status": "项目暂定",
+      "basis": "4787:eb:0020、0022；壶外伙伴及疲劳说明。",
+      "notes": "项目当前结构化译文采用此称呼，不宣称官方；文本与控制符可能跨片段，不能仅凭单片段是否含术语判定。 第二变体仅用于原文大混乱而中文在伙伴描述中省略“大”和“状态”的现有语境。"
+    },
+    {
+      "source": "封印状態",
+      "translations": [
+        "{{term:internal:封印}}状态",
+        "{{term:internal:封印}}"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
+    },
+    {
+      "source": "混乱状態",
+      "translations": [
+        "{{term:internal:混乱}}状态",
+        "{{term:internal:混乱}}"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
+    },
+    {
+      "source": "睡眠状態",
+      "translations": [
+        "{{term:internal:睡眠}}状态",
+        "入睡"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
+    },
+    {
+      "source": "おびえ状態",
+      "translations": [
+        "{{term:internal:おびえ|0}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "鈍足状態",
+      "translations": [
+        "减速状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "はりつけ状態",
+      "translations": [
+        "{{term:internal:はりつけ}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "氷結状態",
+      "translations": [
+        "{{term:internal:氷結}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "鉄化状態",
+      "translations": [
+        "{{term:internal:鉄化}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "倍速状態",
+      "translations": [
+        "{{term:internal:倍速|0}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "踊り状態",
+      "translations": [
+        "{{term:internal:踊り}}状态",
+        "起舞"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
+    },
+    {
+      "source": "ゲキド状態",
+      "translations": [
+        "激怒状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "じばく状態",
+      "translations": [
+        "{{term:internal:じばく}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "防御力ダウン状態",
+      "translations": [
+        "防御力下降状态",
+        "防御力降低"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。 第二变体为现有动词或短语译法，按语境保留。"
+    },
+    {
+      "source": "しびれず状態",
+      "translations": [
+        "防麻状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "よくみえ状態",
+      "translations": [
+        "看清状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "目覚まし状態",
+      "translations": [
+        "清醒状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "うしろむき状態",
+      "translations": [
+        "{{term:internal:うしろむき}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "レミーラ状態",
+      "translations": [
+        "{{term:internal:レミーラ}}状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译名，待语义审查",
+      "basis": "translation/part21_full_draft.json 道具和能力说明",
+      "notes": "保留现有显示；缩略、动词化或跨片段译法另行判断。"
+    },
+    {
+      "source": "毒状態",
+      "translations": [
+        "中{{term:internal:毒}}状态",
+        "中{{term:internal:毒}}"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "状态名和动词化表达；保留既有文字与片段边界。"
+    },
+    {
+      "source": "みかわし状態",
+      "translations": [
+        "闪避状态"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "能力说明 ef:0063；保留既有文字与片段边界。"
+    },
+    {
+      "source": "目つぶし状態",
+      "translations": [
+        "{{term:internal:めつぶし状態}}"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "目盲状态的日文汉字写法；保留既有文字与片段边界。"
+    },
+    {
+      "source": "防御力アップ状態",
+      "translations": [
+        "防御力上升状态",
+        "防御力提升"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "道具说明与能力说明的不同句式；保留既有文字与片段边界。"
+    },
+    {
+      "source": "攻撃力アップ状態",
+      "translations": [
+        "{{term:internal:攻撃力アップ}}"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "能力说明 ef:0071；保留既有文字与片段边界。"
+    },
+    {
+      "source": "攻撃力ダウン状態",
+      "translations": [
+        "攻击力降低"
+      ],
+      "category": "战斗状态",
+      "status": "游戏现用译法，待语义审查",
+      "basis": "translation/part21_full_draft.json 的状态或能力说明",
+      "notes": "能力说明 ef:0099；保留既有文字与片段边界。"
+    },
+    {
+      "source": "睡眠",
+      "translations": [
+        "睡眠"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "混乱",
+      "translations": [
+        "混乱"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "封印",
+      "translations": [
+        "封印"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "めつぶし",
+      "translations": [
+        "目盲"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "鉄化",
+      "translations": [
+        "铁化"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "氷結",
+      "translations": [
+        "冰冻"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "踊り",
+      "translations": [
+        "跳舞"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "おびえ",
+      "translations": [
+        "恐惧",
+        "害怕"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。 系统状态提示保留动词式语境变体；一般日常对话不自动绑定。"
+    },
+    {
+      "source": "うしろむき",
+      "translations": [
+        "背向"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "からぶり",
+      "translations": [
+        "打空"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "はりつけ",
+      "translations": [
+        "定身"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "じばく",
+      "translations": [
+        "自爆"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "攻撃力アップ",
+      "translations": [
+        "攻击力提升"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "倍速",
+      "translations": [
+        "倍速",
+        "双倍速度"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。 另保留状态描述中的双倍速度语法变体。"
+    },
+    {
+      "source": "透明",
+      "translations": [
+        "透明"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "逃走中",
+      "translations": [
+        "逃跑中"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "杖所持",
+      "translations": [
+        "持有杖"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "ＨＰ減",
+      "translations": [
+        "ＨＰ减少"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "平常時",
+      "translations": [
+        "平常"
+      ],
+      "category": "状态标签",
+      "status": "游戏现用译名，待来源审查",
+      "basis": "原版154槽21段 e9 条件名称表",
+      "notes": "保留现有标签；完整状态名称按语义递归引用，部分动词化表达保留独立变体。"
+    },
+    {
+      "source": "つかれ",
+      "translations": [
+        "疲劳",
+        "累"
+      ],
+      "category": "伙伴状态",
+      "status": "游戏现用译名，待语义与来源审查",
+      "basis": "原版心得或场景名称表及对应正文",
+      "notes": "伙伴的疲劳参数；一般疲倦和寒暄不绑定。 系统状态提示保留动词式语境变体；一般日常对话不自动绑定。"
+    }
+  ],
+  "glossary_changes": [
+    {
+      "source": "おびえの杖",
+      "variant": 0,
+      "before": "{{term:internal:おびえ|0}}之杖",
+      "after": "恐惧之杖"
+    },
+    {
+      "source": "じばくの杖",
+      "variant": 0,
+      "before": "{{term:internal:じばく}}之杖",
+      "after": "自爆之杖"
+    },
+    {
+      "source": "めつぶし草",
+      "variant": 0,
+      "before": "{{term:internal:めつぶし}}草",
+      "after": "目盲草"
+    },
+    {
+      "source": "封印剣",
+      "variant": 0,
+      "before": "{{term:internal:封印}}剑",
+      "after": "封印剑"
+    },
+    {
+      "source": "うしろむきの巻物",
+      "variant": 0,
+      "before": "{{term:internal:うしろむき}}卷轴",
+      "after": "背向卷轴"
+    },
+    {
+      "source": "はりつけの巻物",
+      "variant": 0,
+      "before": "{{term:internal:はりつけ}}卷轴",
+      "after": "定身卷轴"
+    },
+    {
+      "source": "封印の巻物",
+      "variant": 0,
+      "before": "{{term:internal:封印}}卷轴",
+      "after": "封印卷轴"
+    },
+    {
+      "source": "封印の杖",
+      "variant": 0,
+      "before": "{{term:internal:封印}}之杖",
+      "after": "封印之杖"
+    },
+    {
+      "source": "じばくのかまえ",
+      "variant": 0,
+      "before": "{{term:internal:じばく}}架势",
+      "after": "自爆架势"
+    },
+    {
+      "source": "封印の印",
+      "variant": 0,
+      "before": "{{term:internal:封印}}之印",
+      "after": "封印之印"
+    },
+    {
+      "source": "おびえの印",
+      "variant": 0,
+      "before": "{{term:internal:おびえ|0}}之印",
+      "after": "恐惧之印"
+    },
+    {
+      "source": "からぶりの印",
+      "variant": 0,
+      "before": "{{term:internal:からぶり}}之印",
+      "after": "打空之印"
+    },
+    {
+      "source": "鉄化の印",
+      "variant": 0,
+      "before": "{{term:internal:鉄化}}之印",
+      "after": "铁化之印"
+    },
+    {
+      "source": "睡眠ガス",
+      "variant": 0,
+      "before": "{{term:internal:睡眠}}气体",
+      "after": "睡眠气体"
+    },
+    {
+      "source": "大混乱のテーマ",
+      "variant": 0,
+      "before": "大{{term:internal:混乱}}主题曲",
+      "after": "大混乱主题曲"
+    }
+  ],
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 144,
+      "id": "f1:0014",
+      "before": "以{{term:internal:倍速|1}}行动并攻击两次",
+      "after": "以双倍速度行动并攻击两次"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 147,
+      "id": "f1:0017",
+      "before": "陷入{{term:internal:混乱}}",
+      "after": "陷入混乱"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 151,
+      "id": "f1:0021",
+      "before": "感到{{term:internal:おびえ|1}}",
+      "after": "感到害怕"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 156,
+      "id": "f1:0026",
+      "before": "变成{{term:internal:透明}}",
+      "after": "变成透明"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 160,
+      "id": "f1:0030",
+      "before": "被{{term:internal:はりつけ}}了",
+      "after": "被定身了"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 174,
+      "id": "f1:0046",
+      "before": "{{term:internal:毒状態|1}}使ＨＰ逐渐减少",
+      "after": "中{{term:internal:毒}}使ＨＰ逐渐减少"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 28,
+      "id": "6d:0002",
+      "before": "扔向{{term:internal:仲間モンスター}}可略微消除{{term:internal:つかれ|0}}。",
+      "after": "扔向{{term:internal:仲間モンスター}}可略微消除疲劳。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 34,
+      "id": "6d:0011",
+      "before": "扔向{{term:internal:仲間モンスター}}可完全消除{{term:internal:つかれ|0}}。",
+      "after": "扔向{{term:internal:仲間モンスター}}可完全消除疲劳。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 38,
+      "id": "6d:0013",
+      "before": "进入「{{term:internal:倍速状態}}」。",
+      "after": "进入「倍速状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 79,
+      "id": "6d:0004",
+      "before": "可使其陷入「{{term:internal:踊り状態|0}}」，",
+      "after": "可使其陷入「跳舞状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 89,
+      "id": "6d:0010",
+      "before": "服用后会暂时进入「{{term:internal:しびれず状態}}」，",
+      "after": "服用后会暂时进入「防麻状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 96,
+      "id": "6d:0016",
+      "before": "服用后会暂时陷入「{{term:internal:封印状態|0}}」，",
+      "after": "服用后会暂时陷入「封印状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 107,
+      "id": "6d:0019",
+      "before": "可使其陷入「{{term:internal:毒状態|0}}」。",
+      "after": "可使其陷入「中{{term:internal:毒}}状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 129,
+      "id": "6d:0026",
+      "before": "进入「{{term:internal:よくみえ状態}}」，",
+      "after": "进入「看清状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 133,
+      "id": "6d:0028",
+      "before": "可使其陷入「{{term:internal:めつぶし状態}}」，",
+      "after": "可使其陷入「目盲状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 145,
+      "id": "68:0003",
+      "before": "命中后使{{term:internal:モンスター}}陷入「{{term:internal:はりつけ状態}}」。",
+      "after": "命中后使{{term:internal:モンスター}}陷入「定身状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 156,
+      "id": "68:0007",
+      "before": "命中后使{{term:internal:モンスター}}陷入「{{term:internal:毒状態|0}}」。",
+      "after": "命中后使{{term:internal:モンスター}}陷入「中{{term:internal:毒}}状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 181,
+      "id": "6c:0003",
+      "before": "还会短暂陷入「{{term:internal:毒状態|0}}」。",
+      "after": "还会短暂陷入「中{{term:internal:毒}}状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 186,
+      "id": "6c:0004",
+      "before": "还会长时间陷入「{{term:internal:毒状態|0}}」。",
+      "after": "还会长时间陷入「中{{term:internal:毒}}状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 235,
+      "id": "6d:0000",
+      "before": "陷入「{{term:internal:鉄化状態}}」。",
+      "after": "陷入「铁化状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 238,
+      "id": "6d:0006",
+      "before": "会暂时陷入「{{term:internal:ゲキド状態}}」，",
+      "after": "会暂时陷入「激怒状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 242,
+      "id": "6d:0008",
+      "before": "会进入「{{term:internal:目覚まし状態}}」，",
+      "after": "会进入「清醒状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 248,
+      "id": "6d:0027",
+      "before": "陷入「{{term:internal:混乱状態|0}}」。",
+      "after": "陷入「混乱状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 252,
+      "id": "6d:0031",
+      "before": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "after": "陷入「睡眠状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 283,
+      "id": "6b:0004",
+      "before": "击中{{term:internal:モンスター}}会使其陷入「{{term:internal:混乱状態|0}}」。",
+      "after": "击中{{term:internal:モンスター}}会使其陷入「混乱状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 338,
+      "id": "65:0003",
+      "before": "有时使攻击者陷入「{{term:internal:おびえ状態}}」。",
+      "after": "有时使攻击者陷入「恐惧状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 344,
+      "id": "65:0005",
+      "before": "不会{{term:internal:毒状態|1}}。",
+      "after": "不会中{{term:internal:毒}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 357,
+      "id": "65:0009",
+      "before": "能消除{{term:internal:つかれ|0}}。这面盾不会生锈。",
+      "after": "能消除疲劳。这面盾不会生锈。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 843,
+      "id": "64:0008",
+      "before": "陷入「{{term:internal:防御力ダウン状態|0}}」。",
+      "after": "陷入「防御力下降状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 849,
+      "id": "64:0010",
+      "before": "陷入「{{term:internal:混乱状態|0}}」。",
+      "after": "陷入「混乱状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 858,
+      "id": "64:0013",
+      "before": "有时会让{{term:internal:モンスター}}陷入「{{term:internal:からぶり状態}}」，",
+      "after": "有时会让{{term:internal:モンスター}}陷入「打空状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 917,
+      "id": "64:0035",
+      "before": "有时会让{{term:internal:モンスター}}陷入「{{term:internal:封印状態|0}}」，",
+      "after": "有时会让{{term:internal:モンスター}}陷入「封印状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 941,
+      "id": "64:0042",
+      "before": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "after": "陷入「睡眠状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1002,
+      "id": "66:0005",
+      "before": "{{term:internal:つかれ|0}}更难上升。",
+      "after": "疲劳更难上升。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1045,
+      "id": "67:0006",
+      "before": "不会{{term:internal:毒状態|1}}。",
+      "after": "不会中{{term:internal:毒}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1241,
+      "id": "6e:0001",
+      "before": "会陷入「{{term:internal:うしろむき状態}}」，总在意身后",
+      "after": "会陷入「背向状态」，总在意身后"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1318,
+      "id": "6e:0021",
+      "before": "让房间内的{{term:internal:モンスター}}陷入「{{term:internal:はりつけ状態}}」，",
+      "after": "让房间内的{{term:internal:モンスター}}陷入「定身状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1322,
+      "id": "6e:0022",
+      "before": "整个房间会暂时受到{{term:internal:封印状態|1}}效果。",
+      "after": "整个房间会暂时受到封印效果。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1334,
+      "id": "6e:0025",
+      "before": "让房间内的{{term:internal:モンスター}}陷入「{{term:internal:混乱状態|0}}」，",
+      "after": "让房间内的{{term:internal:モンスター}}陷入「混乱状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1342,
+      "id": "6e:0027",
+      "before": "进入「{{term:internal:レミーラ状態}}」。",
+      "after": "进入「{{term:internal:レミーラ}}状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1368,
+      "id": "6f:0002",
+      "before": "让{{term:internal:モンスター}}陷入「{{term:internal:おびえ状態}}」",
+      "after": "让{{term:internal:モンスター}}陷入「恐惧状态」"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1378,
+      "id": "6f:0010",
+      "before": "对{{term:internal:モンスター}}挥杖后，{{term:internal:モンスター}}会陷入「{{term:internal:ゲキド状態}}」，",
+      "after": "对{{term:internal:モンスター}}挥杖后，{{term:internal:モンスター}}会陷入「激怒状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1393,
+      "id": "6f:0019",
+      "before": "对目标挥杖后，目标进入「{{term:internal:じばく状態}}」，",
+      "after": "对目标挥杖后，目标进入「自爆状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1394,
+      "id": "6f:0019",
+      "before": "数回合后会{{term:internal:じばく}}。",
+      "after": "数回合后会自爆。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1396,
+      "id": "6f:0020",
+      "before": "目标进入「{{term:internal:防御力アップ状態|0}}」，",
+      "after": "目标进入「防御力上升状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1400,
+      "id": "6f:0023",
+      "before": "让{{term:internal:モンスター}}陷入「{{term:internal:睡眠状態|0}}」，",
+      "after": "让{{term:internal:モンスター}}陷入「睡眠状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1410,
+      "id": "6f:0030",
+      "before": "对目标挥杖后，目标进入「{{term:internal:倍速状態}}」，",
+      "after": "对目标挥杖后，目标进入「倍速状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1412,
+      "id": "6f:0031",
+      "before": "对目标挥杖后，目标进入「{{term:internal:封印状態|0}}」，",
+      "after": "对目标挥杖后，目标进入「封印状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1421,
+      "id": "6f:0036",
+      "before": "对目标挥杖后，目标进入「{{term:internal:鈍足状態}}」，",
+      "after": "对目标挥杖后，目标进入「减速状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1424,
+      "id": "6f:0037",
+      "before": "对目标挥杖后，目标进入「{{term:internal:からぶり状態}}」，",
+      "after": "对目标挥杖后，目标进入「打空状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1429,
+      "id": "6f:0039",
+      "before": "目标暂时陷入「{{term:internal:混乱状態|0}}」。",
+      "after": "目标暂时陷入「混乱状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1437,
+      "id": "6f:0045",
+      "before": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "after": "陷入「睡眠状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1439,
+      "id": "6f:0046",
+      "before": "目标进入「{{term:internal:防御力ダウン状態|0}}」，",
+      "after": "目标进入「防御力下降状态」，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2010,
+      "id": "8d:0001",
+      "before": "陷入「{{term:internal:防御力ダウン状態|0}}」。",
+      "after": "陷入「防御力下降状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2014,
+      "id": "8d:0002",
+      "before": "陷入「{{term:internal:封印状態|0}}」。",
+      "after": "陷入「封印状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2021,
+      "id": "8d:0004",
+      "before": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "after": "陷入「睡眠状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2029,
+      "id": "8d:0006",
+      "before": "陷入「{{term:internal:混乱状態|0}}」。",
+      "after": "陷入「混乱状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2033,
+      "id": "8d:0007",
+      "before": "陷入「{{term:internal:おびえ状態}}」。",
+      "after": "陷入「恐惧状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2056,
+      "id": "8d:0013",
+      "before": "陷入「{{term:internal:からぶり状態}}」。",
+      "after": "陷入「打空状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2140,
+      "id": "8d:0040",
+      "before": "陷入「{{term:internal:睡眠状態|0}}」。",
+      "after": "陷入「睡眠状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2146,
+      "id": "8d:0042",
+      "before": "陷入「{{term:internal:混乱状態|0}}」。",
+      "after": "陷入「混乱状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2149,
+      "id": "8d:0043",
+      "before": "陷入「{{term:internal:おびえ状態}}」。",
+      "after": "陷入「恐惧状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2152,
+      "id": "8d:0044",
+      "before": "自己有时会进入「{{term:internal:鉄化状態}}」。",
+      "after": "自己有时会进入「铁化状态」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2182,
+      "id": "8d:0054",
+      "before": "可以消除其{{term:internal:つかれ|0}}。",
+      "after": "可以消除其疲劳。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3432,
+      "id": "e9:0000",
+      "before": "{{term:internal:睡眠}}",
+      "after": "睡眠"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3433,
+      "id": "e9:0001",
+      "before": "{{term:internal:混乱}}",
+      "after": "混乱"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3434,
+      "id": "e9:0002",
+      "before": "{{term:internal:封印}}",
+      "after": "封印"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3436,
+      "id": "e9:0004",
+      "before": "{{term:internal:めつぶし}}",
+      "after": "目盲"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3437,
+      "id": "e9:0005",
+      "before": "{{term:internal:鉄化}}",
+      "after": "铁化"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3438,
+      "id": "e9:0006",
+      "before": "{{term:internal:氷結}}",
+      "after": "冰冻"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3440,
+      "id": "e9:0008",
+      "before": "{{term:internal:踊り}}",
+      "after": "跳舞"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3441,
+      "id": "e9:0009",
+      "before": "{{term:internal:おびえ|0}}",
+      "after": "恐惧"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3442,
+      "id": "e9:0010",
+      "before": "{{term:internal:うしろむき}}",
+      "after": "背向"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3443,
+      "id": "e9:0011",
+      "before": "{{term:internal:からぶり}}",
+      "after": "打空"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3444,
+      "id": "e9:0012",
+      "before": "{{term:internal:はりつけ}}",
+      "after": "定身"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3445,
+      "id": "e9:0013",
+      "before": "{{term:internal:じばく}}",
+      "after": "自爆"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3448,
+      "id": "e9:0017",
+      "before": "{{term:internal:攻撃力アップ}}",
+      "after": "攻击力提升"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3449,
+      "id": "e9:0018",
+      "before": "{{term:internal:倍速|0}}",
+      "after": "倍速"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3450,
+      "id": "e9:0019",
+      "before": "{{term:internal:透明}}",
+      "after": "透明"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3451,
+      "id": "e9:0020",
+      "before": "{{term:internal:逃走中}}",
+      "after": "逃跑中"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3452,
+      "id": "e9:0021",
+      "before": "{{term:internal:逃走中}}",
+      "after": "逃跑中"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3453,
+      "id": "e9:0022",
+      "before": "{{term:internal:杖所持}}",
+      "after": "持有杖"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3454,
+      "id": "e9:0023",
+      "before": "{{term:internal:ＨＰ減}}",
+      "after": "ＨＰ减少"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3455,
+      "id": "e9:0024",
+      "before": "{{term:internal:平常時}}",
+      "after": "平常"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3552,
+      "id": "ea:0022",
+      "before": "{{term:internal:つかれ|0}}",
+      "after": "疲劳"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3721,
+      "id": "eb:0020",
+      "before": "『{{term:internal:大混乱状態|0}}』。",
+      "after": "『大混乱状态』。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3722,
+      "id": "eb:0020",
+      "before": "陷入{{term:internal:大混乱状態|0}}后，",
+      "after": "陷入大混乱状态后，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3725,
+      "id": "eb:0020",
+      "before": "如果在{{term:internal:大混乱状態|0}}下",
+      "after": "如果在大混乱状态下"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3727,
+      "id": "eb:0020",
+      "before": "就会与{{term:internal:大混乱状態|1}}的伙伴走散。",
+      "after": "就会与混乱的伙伴走散。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3739,
+      "id": "eb:0022",
+      "before": "「{{term:internal:つかれ|0}}」。",
+      "after": "「疲劳」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3741,
+      "id": "eb:0022",
+      "before": "积累「{{term:internal:つかれ|0}}」。",
+      "after": "积累「疲劳」。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3742,
+      "id": "eb:0022",
+      "before": "伙伴的「{{term:internal:つかれ|0}}」达到上限后，",
+      "after": "伙伴的「疲劳」达到上限后，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3745,
+      "id": "eb:0022",
+      "before": "伙伴就会陷入{{term:internal:大混乱状態|0}}。",
+      "after": "伙伴就会陷入大混乱状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4147,
+      "id": "ef:0015",
+      "before": "使其{{term:internal:毒状態|1}}。",
+      "after": "使其中{{term:internal:毒}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4150,
+      "id": "ef:0016",
+      "before": "使其{{term:internal:睡眠状態|1}}。",
+      "after": "使其入睡。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4185,
+      "id": "ef:0027",
+      "before": "使对方{{term:internal:防御力ダウン状態|1}}",
+      "after": "使对方防御力降低"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4189,
+      "id": "ef:0028",
+      "before": "使对方{{term:internal:防御力ダウン状態|1#0:3}}",
+      "after": "使对方防御力"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4190,
+      "id": "ef:0028",
+      "before": "{{term:internal:防御力ダウン状態|1#3:}}。",
+      "after": "降低。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4193,
+      "id": "ef:0029",
+      "before": "使对方{{term:internal:防御力ダウン状態|1}}",
+      "after": "使对方防御力降低"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4210,
+      "id": "ef:0034",
+      "before": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "after": "回合内，目标处于冰冻状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4214,
+      "id": "ef:0035",
+      "before": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "after": "回合内，目标处于冰冻状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4218,
+      "id": "ef:0036",
+      "before": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "after": "回合内，目标处于冰冻状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4222,
+      "id": "ef:0037",
+      "before": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "after": "回合内，目标处于冰冻状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4229,
+      "id": "ef:0039",
+      "before": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "after": "回合内，目标处于冰冻状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4233,
+      "id": "ef:0040",
+      "before": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "after": "回合内，目标处于冰冻状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4237,
+      "id": "ef:0041",
+      "before": "回合内，目标处于{{term:internal:氷結状態}}。",
+      "after": "回合内，目标处于冰冻状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4267,
+      "id": "ef:0049",
+      "before": "而被{{term:internal:封印状態|1}}。",
+      "after": "而被封印。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4279,
+      "id": "ef:0053",
+      "before": "使命中的敌人{{term:internal:毒状態|1}}。",
+      "after": "使命中的敌人中{{term:internal:毒}}。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4287,
+      "id": "ef:0056",
+      "before": "变成{{term:internal:鉄化状態}}，",
+      "after": "变成铁化状态，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4290,
+      "id": "ef:0057",
+      "before": "{{term:internal:防御力アップ状態|1}}。",
+      "after": "防御力提升。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4292,
+      "id": "ef:0058",
+      "before": "在短时间内{{term:internal:防御力アップ状態|1#0:3}}",
+      "after": "在短时间内防御力"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4293,
+      "id": "ef:0058",
+      "before": "{{term:internal:防御力アップ状態|1#3:}}。",
+      "after": "提升。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4295,
+      "id": "ef:0059",
+      "before": "{{term:internal:防御力ダウン状態|1}}。",
+      "after": "防御力降低。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4297,
+      "id": "ef:0060",
+      "before": "在短时间内{{term:internal:防御力ダウン状態|1#0:3}}",
+      "after": "在短时间内防御力"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4298,
+      "id": "ef:0060",
+      "before": "{{term:internal:防御力ダウン状態|1#3:}}。",
+      "after": "降低。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4306,
+      "id": "ef:0063",
+      "before": "进入{{term:internal:みかわし状態}}，",
+      "after": "进入闪避状态，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4321,
+      "id": "ef:0069",
+      "before": "治疗伙伴的{{term:internal:毒状態|0}}。",
+      "after": "治疗伙伴的中{{term:internal:毒}}状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4324,
+      "id": "ef:0071",
+      "before": "{{term:internal:攻撃力アップ状態}}。",
+      "after": "攻击力提升。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4361,
+      "id": "ef:0086",
+      "before": "使对方{{term:internal:踊り状態|1}}。",
+      "after": "使对方起舞。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4369,
+      "id": "ef:0089",
+      "before": "使对方{{term:internal:毒状態|1}}，",
+      "after": "使对方中{{term:internal:毒}}，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4374,
+      "id": "ef:0090",
+      "before": "陷入{{term:internal:目つぶし状態}}。",
+      "after": "陷入目盲状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4379,
+      "id": "ef:0091",
+      "before": "陷入{{term:internal:混乱状態|1}}。",
+      "after": "陷入混乱。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4382,
+      "id": "ef:0093",
+      "before": "用魔法使对方陷入{{term:internal:からぶり状態}}，",
+      "after": "用魔法使对方陷入打空状态，"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4386,
+      "id": "ef:0094",
+      "before": "使其暂时陷入{{term:internal:混乱状態|1}}。",
+      "after": "使其暂时陷入混乱。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4393,
+      "id": "ef:0096",
+      "before": "使其{{term:internal:防御力ダウン状態|1}}",
+      "after": "使其防御力降低"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4396,
+      "id": "ef:0097",
+      "before": "使其被{{term:internal:封印状態|1}}。",
+      "after": "使其被封印。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4400,
+      "id": "ef:0098",
+      "before": "陷入{{term:internal:めつぶし状態}}。",
+      "after": "陷入目盲状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4404,
+      "id": "ef:0099",
+      "before": "{{term:internal:攻撃力ダウン状態}}。",
+      "after": "攻击力降低。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4411,
+      "id": "ef:0102",
+      "before": "使其陷入{{term:internal:鈍足状態}}。",
+      "after": "使其陷入减速状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4416,
+      "id": "ef:0103",
+      "before": "使其陷入{{term:internal:鈍足状態}}。",
+      "after": "使其陷入减速状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4421,
+      "id": "ef:0104",
+      "before": "使其陷入{{term:internal:鈍足状態}}。",
+      "after": "使其陷入减速状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4430,
+      "id": "ef:0107",
+      "before": "让目标暂时进入{{term:internal:倍速状態}}。",
+      "after": "让目标暂时进入倍速状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4432,
+      "id": "ef:0108",
+      "before": "让目标暂时进入{{term:internal:鈍足状態}}。",
+      "after": "让目标暂时进入减速状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4463,
+      "id": "ef:0117",
+      "before": "不会陷入{{term:internal:踊り状態|0}}。",
+      "after": "不会陷入跳舞状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4466,
+      "id": "ef:0118",
+      "before": "不会陷入{{term:internal:封印状態|0}}。",
+      "after": "不会陷入封印状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4469,
+      "id": "ef:0119",
+      "before": "不会陷入{{term:internal:毒状態|0}}。",
+      "after": "不会陷入中{{term:internal:毒}}状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4478,
+      "id": "ef:0122",
+      "before": "不会陷入{{term:internal:睡眠状態|0}}。",
+      "after": "不会陷入睡眠状态。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4571,
+      "id": "ef:0138",
+      "before": "会进入{{term:internal:じばく状態}}并大爆炸。",
+      "after": "会进入自爆状态并大爆炸。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 81,
+      "id": "81:0015",
+      "before": "陷入了{{term:internal:混乱}}。",
+      "after": "陷入了混乱。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 309,
+      "id": "81:0128",
+      "before": "有点{{term:internal:つかれ|1}}了！",
+      "after": "有点累了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 422,
+      "id": "81:0193",
+      "before": "从{{term:internal:混乱}}中恢复了。",
+      "after": "从混乱中恢复了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 439,
+      "id": "81:0201",
+      "before": "{{term:internal:おびえ|1}}起来了！",
+      "after": "害怕起来了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 441,
+      "id": "81:0202",
+      "before": "摆脱了{{term:internal:おびえ|0}}。",
+      "after": "摆脱了恐惧。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 449,
+      "id": "81:0206",
+      "before": "被{{term:internal:封印}}了。",
+      "after": "被封印了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 451,
+      "id": "81:0207",
+      "before": "{{term:internal:封印}}解除了。",
+      "after": "封印解除了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 509,
+      "id": "81:0237",
+      "before": "{{term:internal:毒状態|1}}了！",
+      "after": "中{{term:internal:毒}}了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 759,
+      "id": "81:0378",
+      "before": "陷入了{{term:internal:大混乱状態|0}}！",
+      "after": "陷入了大混乱状态！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 761,
+      "id": "81:0379",
+      "before": "{{term:internal:大混乱状態|1}}得太厉害，跟不上队伍，",
+      "after": "混乱得太厉害，跟不上队伍，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 765,
+      "id": "81:0380",
+      "before": "{{term:internal:大混乱状態|1}}得太厉害，跟不上队伍，",
+      "after": "混乱得太厉害，跟不上队伍，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 772,
+      "id": "81:0382",
+      "before": "好像有点{{term:internal:つかれ|1}}了。",
+      "after": "好像有点累了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 774,
+      "id": "81:0383",
+      "before": "好像相当{{term:internal:つかれ|1}}了。",
+      "after": "好像相当累了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 776,
+      "id": "81:0384",
+      "before": "好像{{term:internal:つかれ|1}}到快极限了。",
+      "after": "好像累到快极限了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 778,
+      "id": "81:0385",
+      "before": "{{term:internal:つかれ|1}}到极限了！",
+      "after": "累到极限了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 781,
+      "id": "81:0386",
+      "before": "因为{{term:internal:つかれ|1}}了，",
+      "after": "因为累了，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 788,
+      "id": "81:0388",
+      "before": "因为{{term:internal:つかれ|1}}了，",
+      "after": "因为累了，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 791,
+      "id": "81:0389",
+      "before": "{{term:internal:つかれ|0}}消除了，",
+      "after": "疲劳消除了，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 925,
+      "id": "81:0439",
+      "before": "{{term:internal:おびえ|1}}期间",
+      "after": "害怕期间"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 953,
+      "id": "81:0450",
+      "before": "{{term:internal:つかれ|0}}稍微消除了。",
+      "after": "疲劳稍微消除了。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 955,
+      "id": "81:0451",
+      "before": "{{term:internal:つかれ|0}}完全消除了！",
+      "after": "疲劳完全消除了！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1180,
+      "id": "81:0536",
+      "before": "不再被迫{{term:internal:踊り}}。",
+      "after": "不再被迫跳舞。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1183,
+      "id": "81:0537",
+      "before": "解除了{{term:internal:封印状態|0}}。",
+      "after": "解除了封印状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1186,
+      "id": "81:0538",
+      "before": "解除了{{term:internal:おびえ状態}}。",
+      "after": "解除了恐惧状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1192,
+      "id": "81:0540",
+      "before": "解除了{{term:internal:混乱状態|0}}。",
+      "after": "解除了混乱状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1195,
+      "id": "81:0541",
+      "before": "解除了{{term:internal:混乱状態|0}}。",
+      "after": "解除了混乱状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1235,
+      "id": "81:0554",
+      "before": "解除了{{term:internal:毒状態|0}}。",
+      "after": "解除了中{{term:internal:毒}}状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6729,
+      "id": "8c:0982",
+      "before": "　　不陷入「{{term:internal:からぶり状態}}」",
+      "after": "　　不陷入「打空状态」"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9455,
+      "id": "8c:1986",
+      "before": "　　既能缓解{{term:internal:つかれ|0}}，",
+      "after": "　　既能缓解疲劳，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10048,
+      "id": "8c:2210",
+      "before": "「{{term:internal:毒状態|1}}或{{term:internal:マヒ}}了的伙伴，",
+      "after": "「中{{term:internal:毒}}或{{term:internal:マヒ}}了的伙伴，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10082,
+      "id": "8c:2222",
+      "before": "「伙伴要是{{term:internal:毒状態|1}}或{{term:internal:マヒ}}了，",
+      "after": "「伙伴要是中{{term:internal:毒}}或{{term:internal:マヒ}}了，"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13875,
+      "id": "8c:3706",
+      "before": "　　得想办法让它陷入『{{term:internal:はりつけ状態}}』……。",
+      "after": "　　得想办法让它陷入『定身状态』……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 730,
+      "id": "83:0110",
+      "before": "「{{term:internal:つかれ|0}}」",
+      "after": "「疲劳」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 732,
+      "id": "83:0110",
+      "before": "「{{term:internal:つかれ|0}}」",
+      "after": "「疲劳」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 977,
+      "id": "83:0191",
+      "before": "　　让它陷入{{term:internal:からぶり状態}}哦！　",
+      "after": "　　让它陷入打空状态哦！　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 1014,
+      "id": "83:0199",
+      "before": "　　让它陷入{{term:internal:からぶり状態}}哦！　",
+      "after": "　　让它陷入打空状态哦！　"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2637,
+      "id": "83:0261",
+      "before": "{{term:internal:つかれ|0}}",
+      "after": "疲劳"
+    }
+  ],
+  "reference_counts": {
+    "おびえ": 12,
+    "じばく": 6,
+    "めつぶし": 5,
+    "封印": 16,
+    "うしろむき": 3,
+    "はりつけ": 6,
+    "からぶり": 9,
+    "鉄化": 5,
+    "睡眠": 9,
+    "混乱": 24,
+    "倍速": 5,
+    "透明": 2,
+    "毒状態": 16,
+    "つかれ": 23,
+    "倍速状態": 3,
+    "踊り": 4,
+    "踊り状態": 3,
+    "しびれず状態": 1,
+    "封印状態": 9,
+    "よくみえ状態": 1,
+    "めつぶし状態": 3,
+    "はりつけ状態": 3,
+    "鉄化状態": 3,
+    "ゲキド状態": 2,
+    "目覚まし状態": 1,
+    "混乱状態": 16,
+    "睡眠状態": 8,
+    "おびえ状態": 5,
+    "防御力ダウン状態": 11,
+    "からぶり状態": 7,
+    "うしろむき状態": 1,
+    "レミーラ状態": 1,
+    "じばく状態": 2,
+    "防御力アップ状態": 4,
+    "鈍足状態": 5,
+    "氷結": 8,
+    "攻撃力アップ": 2,
+    "逃走中": 2,
+    "杖所持": 1,
+    "ＨＰ減": 1,
+    "平常時": 1,
+    "大混乱状態": 8,
+    "氷結状態": 7,
+    "みかわし状態": 1,
+    "攻撃力アップ状態": 1,
+    "目つぶし状態": 1,
+    "攻撃力ダウン状態": 1
+  }
+}

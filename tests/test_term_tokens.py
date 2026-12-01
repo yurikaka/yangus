@@ -190,13 +190,6 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'吐出灼热的火焰，')
   registry['internal']['しゃくねつ'][1]='新的火焰'
   self.assertEqual(term_tokens.expand(row['translation'],registry),'吐出新的火焰，')
- def test_fatigue_and_fear_system_text_follow_verb_variants(self):
-  registry=term_tokens.load_registry()
-  for marker, original, replacement in [('{{term:internal:つかれ|1}}','累','疲惫'),('{{term:internal:おびえ|1}}','害怕','畏惧')]:
-   self.assertEqual(term_tokens.expand(marker,registry),original)
-   key='つかれ' if original=='累' else 'おびえ'
-   registry['internal'][key][1]=replacement
-   self.assertEqual(term_tokens.expand(marker,registry),replacement)
  def test_favorite_context_follows_base_and_complete_term(self):
   registry=term_tokens.load_registry();marker='{{term:internal:大好物|1}}'
   self.assertEqual(term_tokens.expand(marker,registry),'最喜欢')
@@ -244,13 +237,6 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(row['translation'],registry),'解除了中毒状态。')
   registry['internal']['毒']=['剧毒']
   self.assertEqual(term_tokens.expand(row['translation'],registry),'解除了中剧毒状态。')
- def test_partner_poison_dialogue_follows_status_term(self):
-  registry=term_tokens.load_registry()
-  rows=json.loads((ROOT/'translation/battle_messages_draft.json').read_text(encoding='utf-8'))
-  row=next(e for e in rows if e.get('id')=='8c:2210' and '{{term:internal:毒状態|1}}' in e.get('translation',''))
-  self.assertIn('中毒',term_tokens.expand(row['translation'],registry))
-  registry['internal']['毒状態'][1]='新状态'
-  self.assertIn('新状态',term_tokens.expand(row['translation'],registry))
  def test_ability_description_split_follows_replacement(self):
   registry=term_tokens.load_registry()
   rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
@@ -632,63 +618,27 @@ class TermTokenTests(unittest.TestCase):
    row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
    marker=next(m for m in term_tokens.MARKER.finditer(row['translation']) if m.group(2) in ('ハイテンション','スーパーハイテンション'))
    self.assertIn(registry['internal'][marker.group(2)][int(marker.group(3))],term_tokens.expand(row['translation'],registry))
- def test_game_state_names_propagate_and_preserve_compounds(self):
-  registry=term_tokens.load_registry()
-  registry['internal']['混乱状態']=['新混乱']
-  self.assertEqual(term_tokens.expand('{{term:internal:大混乱状態|0}}',registry),'大新混乱')
+ def test_common_states_removed_without_changing_output_or_names(self):
+  registry=term_tokens.load_registry();old=copy.deepcopy(registry)
+  report=json.loads((ROOT/'reports/普通战斗状态退出术语管理.json').read_text(encoding='utf-8'))
+  removed={e['source'] for e in report['removed_entries']}
+  self.assertTrue(removed.isdisjoint(registry['internal']))
+  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+  for e in report['glossary_changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  for e in report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['internal']['レミーラ']=['新咒文']
-  self.assertEqual(term_tokens.expand('{{term:internal:レミーラの巻物}}',registry),'新咒文卷轴')
-  self.assertEqual(term_tokens.expand('{{term:internal:レミーラ状態}}',registry),'新咒文状态')
-  changes=json.loads((ROOT/'reports/游戏状态完整名称术语绑定.json').read_text(encoding='utf-8'))['changes']
-  self.assertEqual(len(changes),58)
-  files={}
-  for change in changes:
-   path=change['path']
-   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
-   key=change['source_term'];previous=registry['internal'][key];registry['internal'][key]=['新状态名称']
-   self.assertIn('新状态名称',term_tokens.expand(files[path][change['entry']]['translation'],registry))
-   registry['internal'][key]=previous
- def test_state_variants_and_split_fragments_follow_updated_glossary(self):
-  registry=term_tokens.load_registry()
-  self.assertEqual(term_tokens.expand('{{term:internal:目つぶし状態}}',registry),'目盲状态')
-  registry['internal']['めつぶし状態']=['新的目盲']
-  self.assertEqual(term_tokens.expand('{{term:internal:目つぶし状態}}',registry),'新的目盲')
-  changes=json.loads((ROOT/'reports/状态译法及异体术语绑定.json').read_text(encoding='utf-8'))['changes']
-  self.assertEqual(len(changes),56)
-  rows=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))
-  registry['internal']['防御力ダウン状態'][1]='新防御下降'
-  for first,second in ((4189,4190),(4297,4298)):
-   merged=term_tokens.expand(rows[first]['translation'],registry)+term_tokens.expand(rows[second]['translation'],registry)
-   self.assertIn('新防御下降',merged)
-  registry['internal']['防御力アップ状態'][1]='防升'
-  merged=term_tokens.expand(rows[4292]['translation'],registry)+term_tokens.expand(rows[4293]['translation'],registry)
-  self.assertIn('防升',merged)
- def test_great_confusion_contextual_short_name_follows_variant(self):
-  registry=term_tokens.load_registry();registry['internal']['大混乱状態'][1]='新简称'
-  row=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))[3727]
-  self.assertIn('新简称的伙伴',term_tokens.expand(row['translation'],registry))
- def test_status_label_updates_full_name_and_raw_edit(self):
-  registry=term_tokens.load_registry();registry['internal']['睡眠']=['新睡眠']
-  self.assertEqual(term_tokens.expand('{{term:internal:睡眠状態|0}}',registry),'新睡眠状态')
-  registry['internal']['毒']=['新毒']
-  self.assertEqual(term_tokens.expand('{{term:internal:毒状態|0}}',registry),'中新毒状态')
+  affected=[e for e in report['changes'] if 'レミーラ状態' in e['before']]
+  self.assertTrue(affected)
+  self.assertTrue(all('新咒文' in term_tokens.expand(e['after'],registry) for e in affected))
+ def test_raw_utf8_edits_remain_supported(self):
   data,_=sample();edit={'id':'83:0000','offset':0,'source_hex':'58','translation':'X'}
   self.assertEqual(rebuild_message_table.rebuild(data,[edit]),data)
   edit['translation']='新毒';rebuilt=rebuild_message_table.rebuild(data,[edit])
   record=next(e for e in message_table.parse(rebuilt)['messages'] if e['id']=='83:0000')
   self.assertEqual(bytes.fromhex(record['raw_hex']),'新毒\n'.encode('utf-8'))
- def test_condition_labels_and_contexts_update_from_glossary(self):
-  registry=term_tokens.load_registry()
-  registry['internal']['睡眠']=['新眠']
-  self.assertEqual(term_tokens.expand('{{term:internal:睡眠状態|0}}',registry),'新眠状态')
-  self.assertEqual(term_tokens.expand('{{term:internal:睡眠ガス}}',registry),'新眠气体')
-  registry['internal']['倍速'][1]='新速度'
-  rows=json.loads((ROOT/'translation/menu_settings_draft.json').read_text(encoding='utf-8'))
-  self.assertIn('新速度',term_tokens.expand(rows[144]['translation'],registry))
-  changes=json.loads((ROOT/'reports/条件名称表状态术语绑定.json').read_text(encoding='utf-8'))['changes']
-  self.assertEqual(len(changes),21)
-  contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
-  self.assertEqual(len(contexts),20)
  def test_specific_compounds_follow_component_and_allow_override(self):
   registry=term_tokens.load_registry()
   changes=json.loads((ROOT/'reports/高级草魔石大型地雷术语依赖.json').read_text(encoding='utf-8'))['changes']
@@ -706,7 +656,9 @@ class TermTokenTests(unittest.TestCase):
   report=json.loads((ROOT/'reports/状态设施与面包组合术语依赖.json').read_text(encoding='utf-8'))
   self.assertEqual(len(report['changes']),23)
   for c in report['changes']:
-   base=c['base'];name=c['source'];previous=registry['internal'][base]
+   base=c['base'];name=c['source']
+   if base not in registry['internal']:continue
+   previous=registry['internal'][base]
    registry['internal'][base]=['新基础词']
    self.assertIn('新基础词',term_tokens.expand('{{term:internal:'+name+'}}',registry))
    registry['internal'][base]=previous
@@ -809,7 +761,9 @@ class TermTokenTests(unittest.TestCase):
    path=change['path']
    if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
    for binding in change['bindings']:
-    key=binding['term'];previous=registry['internal'][key]
+    key=binding['term']
+    if key not in registry['internal']:continue
+    previous=registry['internal'][key]
     registry['internal'][key]=['新术语']*len(previous)
     self.assertIn('新术语',term_tokens.expand(files[path][change['entry']]['translation'],registry))
     registry['internal'][key]=previous

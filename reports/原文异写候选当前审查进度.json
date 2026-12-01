@@ -2,32 +2,18 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "908747cf94c9e3bc7cc96187feb2a17c7a6b36460e49f11bf8893bac4e90ddd8",
+    "reports/原文含名称但译文异写候选.json": "5d606dd0a838891c5fdd8e3f218b5578b25bd024838e8119d6fed269affd42b5",
     "reports/原文异写候选重复语境逐项判断.json": "fdef9a4c536bf1d255609894d126aaf7b95f09c5fc57aec97939139103bffe3d",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
-    "reports/原文异写候选称谓子串逐项判断.json": "4607c770901377e155b75bb0171b91df653e36fcd037ddd3522396cb6ab13daf"
+    "reports/原文异写候选称谓子串逐项判断.json": "81ff7d6b7e412f7cc5b0cb00ea3581ffa8a75d3d38ba70fae247e5ee66f5755a"
   },
   "count": {
-    "不绑定到所匹配词条": 426,
+    "不绑定到所匹配词条": 341,
     "不绑定": 36,
     "已独立绑定": 7,
     "待语境证据": 1
   },
   "entries": [
-    {
-      "path": "translation/opening_events_draft.json",
-      "id": "83:0000",
-      "entries": [
-        0,
-        1,
-        2
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
     {
       "path": "translation/opening_events_draft.json",
       "id": "83:0027",
@@ -53,19 +39,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/opening_events_draft.json",
-      "id": "83:0290",
-      "entries": [
-        462,
-        463
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -862,21 +835,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "81:0411",
-      "entries": [
-        843,
-        844,
-        845,
-        846
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "81:0412",
       "entries": [
         847,
@@ -901,20 +859,6 @@
       "source_term": "モリー",
       "decision": "不绑定到所匹配词条",
       "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0484",
-      "entries": [
-        1033,
-        1034,
-        1035
-      ],
-      "domain": "internal",
-      "source_term": "からぶり",
-      "decision": "不绑定到所匹配词条",
-      "reason": "教程描述主动挥空攻击以引敌的动作，不能自动等同状态词条。",
       "basis": "语境逐项判断"
     },
     {
@@ -1066,19 +1010,6 @@
       "source_term": "モリー",
       "decision": "不绑定到所匹配词条",
       "reason": "匹配来自メモリーカード（记忆卡）的内部文字，并非角色莫力。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "84:0015",
-      "entries": [
-        1372,
-        1373
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -1263,21 +1194,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "82:0424",
-      "entries": [
-        2577,
-        2578,
-        2579,
-        2580
-      ],
-      "domain": "internal",
-      "source_term": "からぶり",
-      "decision": "不绑定到所匹配词条",
-      "reason": "教程描述主动挥空攻击以引敌的动作，不能自动等同状态词条。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "82:0512",
       "entries": [
         2835,
@@ -1288,20 +1204,6 @@
       "source_term": "キッド",
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "82:0530",
-      "entries": [
-        2875,
-        2876,
-        2877
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -1460,20 +1362,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:0621",
-      "entries": [
-        5691,
-        5692,
-        5693
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:0671",
       "entries": [
         5830,
@@ -1516,34 +1404,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:0893",
-      "entries": [
-        6468,
-        6469,
-        6470
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "怪物口语说累了就回壶，译文“累了”是普通状态叙述，未引用疲劳参数名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:0925",
-      "entries": [
-        6555,
-        6556,
-        6557
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:1050",
       "entries": [
         6913,
@@ -1555,20 +1415,6 @@
       "decision": "不绑定",
       "reason": "该片段属于プリンス（王子）或カップリング（配对），并非人名プリン。",
       "basis": "图鉴异写逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1064",
-      "entries": [
-        6954,
-        6955,
-        6956
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1596,20 +1442,6 @@
       "source_term": "トロール",
       "decision": "不绑定到所匹配词条",
       "reason": "匹配出现在ボストロール（食人魔头目）中；这是独立怪物，已绑定其完整名称，不能绑定另一怪物トロール。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1112",
-      "entries": [
-        7089,
-        7090,
-        7091
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -1680,21 +1512,6 @@
       "decision": "待语境证据",
       "reason": "描述骷髅类魔物的好物，尚不能确认是在说具体怪物がいこつ还是骷髅类的统称。",
       "basis": "图鉴异写逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1798",
-      "entries": [
-        8899,
-        8900,
-        8901,
-        8902
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1823,35 +1640,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:2118",
-      "entries": [
-        9828,
-        9829,
-        9830
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "怪物口语叙述飞起来很累，未以名称引用疲劳参数；即使涉及疲劳机制，普通描述也不必随参数名称更改。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:2126",
-      "entries": [
-        9850,
-        9851,
-        9852,
-        9853
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "怪物口语叙述飞行很累，未以名称引用疲劳参数；即使涉及疲劳机制，普通描述也不必随参数名称更改。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:2534",
       "entries": [
         10860,
@@ -1919,20 +1707,6 @@
       "source_term": "ドラゴン",
       "decision": "不绑定到所匹配词条",
       "reason": "此处指龙类或龙族，已使用龙系类别基础词；不将其视为特定图鉴怪物名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:2924",
-      "entries": [
-        11808,
-        11809,
-        11810
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -2021,20 +1795,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:3277",
-      "entries": [
-        12749,
-        12750,
-        12751
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:3286",
       "entries": [
         12772,
@@ -2077,20 +1837,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:3698",
-      "entries": [
-        13851,
-        13852,
-        13853
-      ],
-      "domain": "internal",
-      "source_term": "はりつけ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "对白建议先把怪物定住，叙述要达到的效果，未以名称引用异常状态。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:4014",
       "entries": [
         14339,
@@ -2118,19 +1864,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1941",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:0250",
       "entries": [
         1114,
@@ -2141,35 +1874,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:0502",
-      "entries": [
-        1733,
-        1734,
-        1735,
-        1736,
-        1737
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:0751",
-      "entries": [
-        2368,
-        2369
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -2392,48 +2096,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1397",
-      "entries": [
-        4214,
-        4215,
-        4216,
-        4217
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1399",
-      "entries": [
-        4221,
-        4222,
-        4223
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1588",
-      "entries": [
-        4684,
-        4685
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:1589",
       "entries": [
         4686,
@@ -2444,19 +2106,6 @@
       "source_term": "ヤンガス",
       "decision": "不绑定到所匹配词条",
       "reason": "原文姓名在本句译成第二人称“你”，中文没有保留姓名，不能用人名替换代词。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1649",
-      "entries": [
-        4819,
-        4820
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -2485,19 +2134,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4743.json",
-      "id": "83:0223",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4744.json",
       "id": "83:0327",
       "entries": [
@@ -2511,19 +2147,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0524",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4745.json",
       "id": "83:0248",
       "entries": [
@@ -2534,19 +2157,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4745.json",
-      "id": "83:0445",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -2596,19 +2206,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0672",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -2668,33 +2265,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0367",
-      "entries": [
-        1456,
-        1457
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0369",
-      "entries": [
-        1461,
-        1462,
-        1463
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4747.json",
       "id": "83:0227",
       "entries": [
@@ -2708,32 +2278,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4747.json",
-      "id": "83:0424",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4747.json",
-      "id": "83:0106",
-      "entries": [
-        586,
-        587
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自“見つかれば”（如果找到）的内部字符，并非疲劳。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4750.json",
       "id": "83:0336",
       "entries": [
@@ -2744,19 +2288,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4750.json",
-      "id": "83:0533",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -2784,19 +2315,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0494",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -2888,35 +2406,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0338",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0004",
-      "entries": [
-        333,
-        334,
-        335,
-        336,
-        337
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4752.json",
       "id": "83:0064",
       "entries": [
         601,
@@ -2960,35 +2449,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0718",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0195",
-      "entries": [
-        652,
-        653,
-        654,
-        655,
-        656
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
       "id": "83:0317",
       "entries": [
         1315,
@@ -2998,20 +2458,6 @@
       "source_term": "不思議の壷",
       "decision": "不绑定到所匹配词条",
       "reason": "中文将名称改指“那只壶”，没有保留完整名称。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0484",
-      "entries": [
-        1738,
-        1739,
-        1740
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配来自“見つかれば”（如果找到）的内部字符，并非疲劳。",
       "basis": "语境逐项判断"
     },
     {
@@ -3028,19 +2474,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4754.json",
-      "id": "83:0344",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4755.json",
       "id": "83:0025",
       "entries": [
@@ -3054,19 +2487,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4755.json",
-      "id": "83:0222",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4757.json",
       "id": "83:0126",
       "entries": [
@@ -3077,35 +2497,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4757.json",
-      "id": "83:0323",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4757.json",
-      "id": "83:0014",
-      "entries": [
-        333,
-        334,
-        335,
-        336,
-        337
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -3148,19 +2539,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4758.json",
-      "id": "83:0526",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -3255,19 +2633,6 @@
       "basis": "语境逐项判断"
     },
     {
-      "path": "translation/shared_scenes/slot-4766.json",
-      "id": "83:0226",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
       "path": "translation/shared_scenes/slot-4768.json",
       "id": "83:0929",
       "entries": [
@@ -3278,19 +2643,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:1126",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -3358,20 +2710,6 @@
       "source_term": "キッド",
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0699",
-      "entries": [
-        1821,
-        1822,
-        1823
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -3493,19 +2831,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0901",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -3569,20 +2894,6 @@
       "source_term": "キッド",
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0474",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -3667,19 +2978,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0905",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -3747,20 +3045,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0478",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0489",
       "entries": [
         1784,
@@ -3810,19 +3094,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0906",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -3890,20 +3161,6 @@
       "source_term": "キッド",
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0479",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -4021,19 +3278,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0917",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
       "id": "83:0069",
       "entries": [
         606,
@@ -4097,20 +3341,6 @@
       "source_term": "キッド",
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0490",
-      "entries": [
-        1758,
-        1759,
-        1760
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -4203,19 +3433,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0901",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -4283,20 +3500,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0474",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0485",
       "entries": [
         1784,
@@ -4346,19 +3549,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0895",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -4426,20 +3616,6 @@
       "source_term": "キッド",
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0468",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -4525,19 +3701,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0903",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -4605,20 +3768,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0476",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0487",
       "entries": [
         1784,
@@ -4668,19 +3817,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0904",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -4752,20 +3888,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0477",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
       "id": "83:0488",
       "entries": [
         1784,
@@ -4815,19 +3937,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0912",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -4899,20 +4008,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0485",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
       "id": "83:0496",
       "entries": [
         1784,
@@ -4962,19 +4057,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0904",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -5042,20 +4124,6 @@
       "source_term": "キッド",
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0477",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -5141,19 +4209,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0920",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0069",
       "entries": [
         606,
@@ -5217,20 +4272,6 @@
       "source_term": "キッド",
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0493",
-      "entries": [
-        1758,
-        1759,
-        1760
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -5302,19 +4343,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:1015",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -5378,20 +4406,6 @@
       "source_term": "キッド",
       "decision": "不绑定到所匹配词条",
       "reason": "莫力对主角的称呼在此译成第二人称“你”，中文未保留称谓，不能改成名字标记。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0588",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
       "basis": "语境逐项判断"
     },
     {
@@ -5491,19 +4505,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0906",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -5571,20 +4572,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0479",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0490",
       "entries": [
         1784,
@@ -5634,19 +4621,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0902",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -5718,20 +4692,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0475",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
       "id": "83:0486",
       "entries": [
         1784,
@@ -5781,19 +4741,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0908",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -5865,20 +4812,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0481",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
       "id": "83:0492",
       "entries": [
         1784,
@@ -5928,19 +4861,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0894",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -6012,20 +4932,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0467",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
       "id": "83:0478",
       "entries": [
         1784,
@@ -6075,19 +4981,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0893",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -6159,20 +5052,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0466",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
       "id": "83:0477",
       "entries": [
         1784,
@@ -6222,19 +5101,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0886",
-      "entries": [
-        312,
-        313
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {
@@ -6306,20 +5172,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0459",
-      "entries": [
-        1728,
-        1729,
-        1730
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "当前语境以普通动词叙述人或角色感到累，没有明确作为伙伴疲劳参数名称使用。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
       "id": "83:0470",
       "entries": [
         1755,
@@ -6369,19 +5221,6 @@
       "source_term": "ほし草",
       "decision": "不绑定到所匹配词条",
       "reason": "场景调查描述袋中干透的牧草，为普通布景描述；不是要求按道具名称显示的对象。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/prison_dialogue_draft.json",
-      "id": "83:0298",
-      "entries": [
-        387,
-        388
-      ],
-      "domain": "internal",
-      "source_term": "つかれ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "日文为寒暄或结束提示“辛苦了”，不是伙伴疲劳参数。",
       "basis": "语境逐项判断"
     },
     {

@@ -2,11 +2,11 @@
   "method": "逐项按文件、编号、位置、源词、原文、译文和标记匹配审查记录，变化即视为未判断。",
   "limitations": "仅覆盖二字词条的异写候选；不覆盖单字、未入库名称及现译相同但未绑定的情况。",
   "input_sha256": {
-    "reports/两字原文名称异写候选.json": "076c09d9957f9710af5c975972ef5913b46ec16a5cd6dd07ffffa11def02e88f",
+    "reports/两字原文名称异写候选.json": "769dbbd4e6f3794f18e064529ade939f64953e58160b23023d34a19ccd3bedcb",
     "reports/两字候选子串与骑乘判断.json": "3cd28e2de13ff77a7d6e05c762816ed8159984938d417809d22ec90405fa3013"
   },
   "counts": {
-    "不绑定": 336
+    "不绑定": 331
   },
   "entries": [
     {
@@ -53,17 +53,6 @@
       "source_term": "メラ",
       "decision": "不绑定",
       "reason": "メラ位于镜头、回旋镖、昵称、祖母绿或火焰拟态词内部，不是独立的美拉咒文。"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "09:0004",
-      "entries": [
-        77
-      ],
-      "domain": "internal",
-      "source_term": "踊り",
-      "decision": "不绑定",
-      "reason": "踊り草是独立道具名称；不能把名称内部片段绑定为舞蹈技能。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -654,31 +643,6 @@
       "reason": "マヒャド及マヒャドぎり是独立冰系咒文或技能，不是麻痹状态。"
     },
     {
-      "path": "translation/part21_full_draft.json",
-      "id": "ef:0016",
-      "entries": [
-        4148,
-        4149,
-        4150
-      ],
-      "domain": "internal",
-      "source_term": "睡眠",
-      "decision": "不绑定",
-      "reason": "完整睡眠状态已引用独立状态词条；该句需要的是动作变体，并非完整标签的字面形式。"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "ef:0086",
-      "entries": [
-        4360,
-        4361
-      ],
-      "domain": "internal",
-      "source_term": "踊り",
-      "decision": "不绑定",
-      "reason": "完整舞蹈状态已引用状态词条，不应仅凭子串再绑定其他舞蹈词条。"
-    },
-    {
       "path": "translation/battle_messages_draft.json",
       "id": "82:0072",
       "entries": [
@@ -1185,20 +1149,6 @@
       "reason": "原文魔物在中文根据上下文译为“同类”，没有保留魔物名称。"
     },
     {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:4026",
-      "entries": [
-        14373,
-        14374,
-        14375,
-        14376
-      ],
-      "domain": "internal",
-      "source_term": "踊り",
-      "decision": "不绑定",
-      "reason": "踊り草是独立道具名称；不能把名称内部片段绑定为舞蹈技能。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:1795",
       "entries": [
@@ -1209,18 +1159,6 @@
       "source_term": "ダイ",
       "decision": "不绑定",
       "reason": "ダイ位于减肥、钻石、天堂、爆炸或其他完整名称内部，不是人物ダイ。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:0994",
-      "entries": [
-        3056,
-        3057
-      ],
-      "domain": "internal",
-      "source_term": "踊り",
-      "decision": "不绑定",
-      "reason": "此处是舞蹈攻击的类别描述，并非特定舞蹈能力名称。"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",

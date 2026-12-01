@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "913cc010d4a7cdb123dd0642e0f81858e2cbf6e3691e9ca78573d22a92ce877b",
+  "structured_input_sha256": "0cea6e3d48058d35f9cd4480fac4b61e084939295ca9a6a8431891d59601b211",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "64cb72997f15776fe76010731f0a62e89c8d5b325662986cc2658ea175e29c0a"
+    "translation/glossary_internal.json": "a90f9c5b1c720f840f41c55da897c2911ff24751887f1047d7acefb357042f89"
   },
   "summary": {
     "00": {
@@ -141,12 +141,13 @@
     "e9": {
       "占位或非名称": 74,
       "原始编码完整术语引用": 1,
-      "完整术语引用": 24
+      "字面待审": 20,
+      "完整术语引用": 4
     },
     "ea": {
       "占位或非名称": 14,
-      "字面待审": 7,
-      "完整术语引用": 32,
+      "字面待审": 8,
+      "完整术语引用": 31,
       "部分术语引用待审": 1
     },
     "ec": {
@@ -18619,27 +18620,27 @@
       "source_spans": [
         "睡眠"
       ],
-      "translation": "{{term:internal:睡眠}}",
+      "translation": "睡眠",
       "expanded_translation": "睡眠",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0001",
       "source_spans": [
         "混乱"
       ],
-      "translation": "{{term:internal:混乱}}",
+      "translation": "混乱",
       "expanded_translation": "混乱",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0002",
       "source_spans": [
         "封印"
       ],
-      "translation": "{{term:internal:封印}}",
+      "translation": "封印",
       "expanded_translation": "封印",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0003",
@@ -18655,27 +18656,27 @@
       "source_spans": [
         "めつぶし"
       ],
-      "translation": "{{term:internal:めつぶし}}",
+      "translation": "目盲",
       "expanded_translation": "目盲",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0005",
       "source_spans": [
         "鉄化"
       ],
-      "translation": "{{term:internal:鉄化}}",
+      "translation": "铁化",
       "expanded_translation": "铁化",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0006",
       "source_spans": [
         "氷結"
       ],
-      "translation": "{{term:internal:氷結}}",
+      "translation": "冰冻",
       "expanded_translation": "冰冻",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0007",
@@ -18691,54 +18692,54 @@
       "source_spans": [
         "踊り"
       ],
-      "translation": "{{term:internal:踊り}}",
+      "translation": "跳舞",
       "expanded_translation": "跳舞",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0009",
       "source_spans": [
         "おびえ"
       ],
-      "translation": "{{term:internal:おびえ|0}}",
+      "translation": "恐惧",
       "expanded_translation": "恐惧",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0010",
       "source_spans": [
         "うしろむき"
       ],
-      "translation": "{{term:internal:うしろむき}}",
+      "translation": "背向",
       "expanded_translation": "背向",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0011",
       "source_spans": [
         "からぶり"
       ],
-      "translation": "{{term:internal:からぶり}}",
+      "translation": "打空",
       "expanded_translation": "打空",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0012",
       "source_spans": [
         "はりつけ"
       ],
-      "translation": "{{term:internal:はりつけ}}",
+      "translation": "定身",
       "expanded_translation": "定身",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0013",
       "source_spans": [
         "じばく"
       ],
-      "translation": "{{term:internal:じばく}}",
+      "translation": "自爆",
       "expanded_translation": "自爆",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0014",
@@ -18771,72 +18772,72 @@
       "source_spans": [
         "攻撃力アップ"
       ],
-      "translation": "{{term:internal:攻撃力アップ}}",
+      "translation": "攻击力提升",
       "expanded_translation": "攻击力提升",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0018",
       "source_spans": [
         "倍速"
       ],
-      "translation": "{{term:internal:倍速|0}}",
+      "translation": "倍速",
       "expanded_translation": "倍速",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0019",
       "source_spans": [
         "透明"
       ],
-      "translation": "{{term:internal:透明}}",
+      "translation": "透明",
       "expanded_translation": "透明",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0020",
       "source_spans": [
         "逃走中"
       ],
-      "translation": "{{term:internal:逃走中}}",
+      "translation": "逃跑中",
       "expanded_translation": "逃跑中",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0021",
       "source_spans": [
         "逃走中"
       ],
-      "translation": "{{term:internal:逃走中}}",
+      "translation": "逃跑中",
       "expanded_translation": "逃跑中",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0022",
       "source_spans": [
         "杖所持"
       ],
-      "translation": "{{term:internal:杖所持}}",
+      "translation": "持有杖",
       "expanded_translation": "持有杖",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0023",
       "source_spans": [
         "ＨＰ減"
       ],
-      "translation": "{{term:internal:ＨＰ減}}",
+      "translation": "ＨＰ减少",
       "expanded_translation": "ＨＰ减少",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0024",
       "source_spans": [
         "平常時"
       ],
-      "translation": "{{term:internal:平常時}}",
+      "translation": "平常",
       "expanded_translation": "平常",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "e9:0025",
@@ -19707,9 +19708,9 @@
       "source_spans": [
         "つかれ"
       ],
-      "translation": "{{term:internal:つかれ|0}}",
+      "translation": "疲劳",
       "expanded_translation": "疲劳",
-      "status": "完整术语引用"
+      "status": "字面待审"
     },
     {
       "id": "ea:0023",

@@ -2,7 +2,7 @@
   "scope": "原版154槽21段指定名称组中，当前分类为字面、部分引用或特殊结构的全部记录。完整标记不证明身份或语义正确；不覆盖其他资源。",
   "method": "逐项核对现有审查记录的原文、可用译文及当前扫描，保留当前完整扫描快照；四条泛称补充逐项判断。三处场景标签身份未明，不作为排除。",
   "inputs_sha256": {
-    "reports/原版名称表术语覆盖清单.json": "a40ad014e89b5d270206def28b4b94a0c69d012e3204bd6d09cac753381f9611",
+    "reports/原版名称表术语覆盖清单.json": "949e6bd756071686fc26a090a861e217db6554ae071ac03c71abbc4fa21475a3",
     "reports/名称表剩余条目审查.json": "c9a716dfa0143a637d132cfa8ec2b37758365bf35e0971d7db2d7504b366c47f",
     "reports/心得及场景名称表待审清单.json": "fd91903f9b832ac4e2b10eae2e4c341e671648d1759408540913c4e4f6b2740d"
   },
@@ -11,7 +11,7 @@
     "暂不绑定完整条目": 21,
     "普通类别标签，暂不作为专名": 6,
     "名称片段已绑定，其他数据保留": 3,
-    "非专名": 408,
+    "非专名": 429,
     "保留描述": 19,
     "已绑定名称，保留结构": 3,
     "身份待证据": 3
@@ -6968,6 +6968,321 @@
       "decision": "非专名",
       "reason": "未鉴定道具的随机外观描述或普通现实材料、动植物名称，并非本作或DQ系列专名。",
       "basis": "reports/未鉴定随机外观普通名称退出术语管理.json"
+    },
+    {
+      "id": "e9:0000",
+      "snapshot": {
+        "id": "e9:0000",
+        "source_spans": [
+          "睡眠"
+        ],
+        "translation": "睡眠",
+        "expanded_translation": "睡眠",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0001",
+      "snapshot": {
+        "id": "e9:0001",
+        "source_spans": [
+          "混乱"
+        ],
+        "translation": "混乱",
+        "expanded_translation": "混乱",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0002",
+      "snapshot": {
+        "id": "e9:0002",
+        "source_spans": [
+          "封印"
+        ],
+        "translation": "封印",
+        "expanded_translation": "封印",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0004",
+      "snapshot": {
+        "id": "e9:0004",
+        "source_spans": [
+          "めつぶし"
+        ],
+        "translation": "目盲",
+        "expanded_translation": "目盲",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0005",
+      "snapshot": {
+        "id": "e9:0005",
+        "source_spans": [
+          "鉄化"
+        ],
+        "translation": "铁化",
+        "expanded_translation": "铁化",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0006",
+      "snapshot": {
+        "id": "e9:0006",
+        "source_spans": [
+          "氷結"
+        ],
+        "translation": "冰冻",
+        "expanded_translation": "冰冻",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0008",
+      "snapshot": {
+        "id": "e9:0008",
+        "source_spans": [
+          "踊り"
+        ],
+        "translation": "跳舞",
+        "expanded_translation": "跳舞",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0009",
+      "snapshot": {
+        "id": "e9:0009",
+        "source_spans": [
+          "おびえ"
+        ],
+        "translation": "恐惧",
+        "expanded_translation": "恐惧",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0010",
+      "snapshot": {
+        "id": "e9:0010",
+        "source_spans": [
+          "うしろむき"
+        ],
+        "translation": "背向",
+        "expanded_translation": "背向",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0011",
+      "snapshot": {
+        "id": "e9:0011",
+        "source_spans": [
+          "からぶり"
+        ],
+        "translation": "打空",
+        "expanded_translation": "打空",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0012",
+      "snapshot": {
+        "id": "e9:0012",
+        "source_spans": [
+          "はりつけ"
+        ],
+        "translation": "定身",
+        "expanded_translation": "定身",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0013",
+      "snapshot": {
+        "id": "e9:0013",
+        "source_spans": [
+          "じばく"
+        ],
+        "translation": "自爆",
+        "expanded_translation": "自爆",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0017",
+      "snapshot": {
+        "id": "e9:0017",
+        "source_spans": [
+          "攻撃力アップ"
+        ],
+        "translation": "攻击力提升",
+        "expanded_translation": "攻击力提升",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0018",
+      "snapshot": {
+        "id": "e9:0018",
+        "source_spans": [
+          "倍速"
+        ],
+        "translation": "倍速",
+        "expanded_translation": "倍速",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0019",
+      "snapshot": {
+        "id": "e9:0019",
+        "source_spans": [
+          "透明"
+        ],
+        "translation": "透明",
+        "expanded_translation": "透明",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0020",
+      "snapshot": {
+        "id": "e9:0020",
+        "source_spans": [
+          "逃走中"
+        ],
+        "translation": "逃跑中",
+        "expanded_translation": "逃跑中",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0021",
+      "snapshot": {
+        "id": "e9:0021",
+        "source_spans": [
+          "逃走中"
+        ],
+        "translation": "逃跑中",
+        "expanded_translation": "逃跑中",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0022",
+      "snapshot": {
+        "id": "e9:0022",
+        "source_spans": [
+          "杖所持"
+        ],
+        "translation": "持有杖",
+        "expanded_translation": "持有杖",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0023",
+      "snapshot": {
+        "id": "e9:0023",
+        "source_spans": [
+          "ＨＰ減"
+        ],
+        "translation": "ＨＰ减少",
+        "expanded_translation": "ＨＰ减少",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "e9:0024",
+      "snapshot": {
+        "id": "e9:0024",
+        "source_spans": [
+          "平常時"
+        ],
+        "translation": "平常",
+        "expanded_translation": "平常",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
+    },
+    {
+      "id": "ea:0022",
+      "snapshot": {
+        "id": "ea:0022",
+        "source_spans": [
+          "つかれ"
+        ],
+        "translation": "疲劳",
+        "expanded_translation": "疲劳",
+        "status": "字面待审"
+      },
+      "decision": "非专名",
+      "reason": "普通战斗状态或状态描述，不是本作或DQ系列命名技能；保留原译文。",
+      "basis": "reports/普通战斗状态退出术语管理.json"
     }
   ]
 }

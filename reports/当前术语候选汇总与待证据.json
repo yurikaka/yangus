@@ -2,18 +2,18 @@
   "method": "按文件、编号、原文词条或中文候选与既有逐项判断对照，并单列四个新增同形候选；所有当前扫描候选均保留决定和原因。",
   "limitations": "只汇总这三类扫描的当前结果；不能覆盖未入库专名、未匹配简称、扫描误差或其他历史报告中的候选。暂不绑定表示当前缺证据，不是已证实对象无关。",
   "source_sha256": {
-    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形文本候选.json": "a00d0328fcc6f9a39d48e26ceb4372a869e546b0e222f96f38a2955f3e894211",
+    "/home/yurikaka/dev/yangus/reports/术语标记剩余同形文本候选.json": "4f8a49cd1f9f78269d14903f90d5de1188fc3f3bc7dcfbed3b71fca1eea0b93d",
     "/home/yurikaka/dev/yangus/reports/术语标记剩余同形候选判断.json": "c4cbfb1e7f86817ec8fcaf296479768ef65112ed9fd0e513ef48215be7597160",
     "/home/yurikaka/dev/yangus/reports/能力术语剩余候选语境判断.json": "f1c7d064e43453ba5173c0197b86409d67859e8acb30b501d6361722911bff1a",
-    "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "2fafdcadaaced2cfc3fb6b031c68208914371180c81d07452dc2f21b8b734c99",
+    "/home/yurikaka/dev/yangus/reports/术语假名异体候选扫描.json": "60268fdd482542ed162a2ed39724d4e6856098696d8381ef88aa80fb75a9aac5",
     "/home/yurikaka/dev/yangus/reports/术语假名异体候选判断.json": "30831e8374f6c771e8adc5f6db4177e573b05df01e629c0d4b6008725f676de9",
     "/home/yurikaka/dev/yangus/reports/条件短名称候选判断.json": "75c55bd44e6ef39b123711487250c3ec68448079bcd821065778e28d4ab8b631",
-    "reports/当前术语原文匹配候选.json": "f0e86ed3b666b242ad89cbfa37e53a7a47b02089f70aed7e9a2d096721c60bcb"
+    "reports/当前术语原文匹配候选.json": "c08581ce390f2e3bbefc6ab7492a90a9d4b0db01b78b9b0aac6aba85adf21c92"
   },
   "counts": {
-    "不绑定": 98,
+    "不绑定": 90,
     "暂不绑定": 3,
-    "待机制证据": 5,
+    "待机制证据": 3,
     "未判断": 0
   },
   "entries": [
@@ -820,14 +820,6 @@
     {
       "kind": "原文精确匹配",
       "file": "translation/battle_messages_draft.json",
-      "id": "81:0183",
-      "candidate": "封印",
-      "status": "待机制证据",
-      "reason": "魔法封印解除的反馈，尚未确认是否为与条件表相同的异常状态。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/battle_messages_draft.json",
       "id": "81:0312",
       "candidate": "ぶんれつ",
       "status": "待机制证据",
@@ -836,74 +828,10 @@
     {
       "kind": "原文精确匹配",
       "file": "translation/battle_messages_draft.json",
-      "id": "82:0006",
-      "candidate": "からぶり",
-      "status": "不绑定",
-      "reason": "特鲁尼克指导主动挥空以引诱敌人，属于动作而非确认的打空状态。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/battle_messages_draft.json",
-      "id": "82:0458",
-      "candidate": "封印",
-      "status": "不绑定",
-      "reason": "莫力用力量锁住教程指令，指菜单限制而非角色封印异常状态。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/battle_messages_draft.json",
-      "id": "82:0502",
-      "candidate": "封印",
-      "status": "不绑定",
-      "reason": "莫力暂时禁用吸入指令，指菜单限制而非角色封印异常状态。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/battle_messages_draft.json",
-      "id": "82:0540",
-      "candidate": "封印",
-      "status": "不绑定",
-      "reason": "莫力解除教学中的指令限制，非角色封印异常状态。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/battle_messages_draft.json",
       "id": "8c:0125",
       "candidate": "つきとばし",
       "status": "不绑定",
       "reason": "普通动作描述"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/battle_messages_draft.json",
-      "id": "8c:0367",
-      "candidate": "じばく",
-      "status": "不绑定",
-      "reason": "怪物谈论自爆动作，尚无证据等同自爆状态标签。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/battle_messages_draft.json",
-      "id": "8c:0986",
-      "candidate": "からぶり",
-      "status": "待机制证据",
-      "reason": "描述趁目标攻击落空时收服，是否等同可施加的打空状态需要机制证据。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/battle_messages_draft.json",
-      "id": "8c:0988",
-      "candidate": "おびえ",
-      "status": "不绑定",
-      "reason": "伙伴对话询问对方“在害怕什么”，是普通动词用法，未明确指向游戏恐惧状态。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/battle_messages_draft.json",
-      "id": "8c:1065",
-      "candidate": "つかれ",
-      "status": "不绑定",
-      "reason": "怪物炫耀翅膀可以让疲劳一扫而空，属普通疲倦说法，未证明是伙伴疲劳参数。"
     },
     {
       "kind": "原文精确匹配",
@@ -936,14 +864,6 @@
       "candidate": "とくせい",
       "status": "不绑定",
       "reason": "此处说看清合体的特性，指合体方式的一般性质，不是怪物能力分类中的特性。"
-    },
-    {
-      "kind": "原文精确匹配",
-      "file": "translation/mov_scripts/mov01_11.json",
-      "id": "#7",
-      "candidate": "透明",
-      "status": "不绑定",
-      "reason": "字幕形容透明的男人外观，不是战斗条件表透明状态。"
     },
     {
       "kind": "假名异体",

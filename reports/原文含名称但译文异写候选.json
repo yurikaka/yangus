@@ -3,13 +3,13 @@
   "limitations": "候选不等于遗漏：可能是普通词、代词、不同完整名称的子串或跨词重叠。未收录名称、短于3个字符的词、异体、动态字节、空白不同的译文以及恰好含现译但未绑定的情况可能漏检；不扫描含冒号的内部编号或虚拟词条。须逐项核实。",
   "input_sha256": {
     "translation/opening_events_draft.json": "6df3b02a5a9f0e491e97ba9f5046d8ef5761f5f90720206ff5d996eba8b755e9",
-    "translation/menu_settings_draft.json": "d9575898523f01a8b954a2e98d913f4e65394e5e32b6c9455cb9300b54c681a5",
-    "translation/part21_full_draft.json": "913cc010d4a7cdb123dd0642e0f81858e2cbf6e3691e9ca78573d22a92ce877b",
-    "translation/battle_messages_draft.json": "ccb6751af91697ce74af81278f30f085db61730ec28d4260928229d89ec3bc9a",
+    "translation/menu_settings_draft.json": "bf3ddfecb6aa1b4e49bbdda2ef329ef5cf6216d24e68d6c98e397413b639a5d8",
+    "translation/part21_full_draft.json": "0cea6e3d48058d35f9cd4480fac4b61e084939295ca9a6a8431891d59601b211",
+    "translation/battle_messages_draft.json": "5486117a401229f9f5f4fae73b4a8768a4ccca1100d41531819675b61ac85dde",
     "translation/shared_scenes/slot-4742.json": "d10ad9d03b39721a838b1f8aa9a554aae40279e2adccc3c9cbe21db2168595ba",
     "translation/shared_scenes/slot-4743.json": "94ff6d6c8d3cf1bfa7ed94998634fc2842aa54574e05675e52a51cb43f07ffef",
-    "translation/shared_scenes/slot-4744.json": "d6fb1c16413e96fc2799f51ffb96ca6e00cc234a2c8c4ccae0cea09ba03ac7fb",
-    "translation/shared_scenes/slot-4745.json": "d857cbed99ce53f61d6d5d195efab2e5555296b75c147619f9d4ff83f138e17a",
+    "translation/shared_scenes/slot-4744.json": "75d02d9f6a21bd0502c750634c4af42e8d13248c55e76025d1fb5f6d87282811",
+    "translation/shared_scenes/slot-4745.json": "7085e6a6f4b101f168f2e8d49178e472039a9104ca285e684c2da0d1a59aacf6",
     "translation/shared_scenes/slot-4746.json": "56d61f01e383172fd265e7adf9d819bc465bd9832737e789dac36f8a24c01a7d",
     "translation/shared_scenes/slot-4747.json": "185b3576c0b216ac14ad5d7caacec9ba5cc92b1b7f4de77eea1e9144a427c929",
     "translation/shared_scenes/slot-4750.json": "cda4e14b149fb5159b099c80fc0e3d54eac351c50e45e7f979519c7673eb3fad",
@@ -33,7 +33,7 @@
     "translation/shared_scenes/slot-4777.json": "15434593e5b1dc548610b73111ed8c49edb5a92d9b8f69f32182c1e1e69ae3cf",
     "translation/shared_scenes/slot-4778.json": "108d89de7caa638ac025286a3f226d7c8c17c046e97ea8e64ccce6c75a7948dd",
     "translation/shared_scenes/slot-4779.json": "b2411f1cfb15d4d5fc2d69cb7c90430d72631580c36d18ecb3815c3bdef14217",
-    "translation/shared_scenes/slot-4780.json": "9d4ddfe84d207977019ae50a5e3de6432b295fe5f23822664f4627e479045ca0",
+    "translation/shared_scenes/slot-4780.json": "15050b893719a453932629afc71ee6e4eb7d85b247aa88940456a67e63093a1b",
     "translation/shared_scenes/slot-4781.json": "bfb3a5c7a6ab87587ea1d83f47c693519dc25d3dc1b4e322a5435453ad5fbcce",
     "translation/shared_scenes/slot-4782.json": "46e6624a2c6f46a2fd063e0bf2ef664ee5ab13a5fb4b83fc2ac75ed64109c7b9",
     "translation/shared_scenes/slot-4783.json": "7ad0280d401dd26aba7c23c768301bd0dd4754436de6d2cac6ce2fb0bb9d1852",
@@ -74,28 +74,10 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "64cb72997f15776fe76010731f0a62e89c8d5b325662986cc2658ea175e29c0a"
+    "translation/glossary_internal.json": "a90f9c5b1c720f840f41c55da897c2911ff24751887f1047d7acefb357042f89"
   },
-  "count": 470,
+  "count": 385,
   "candidates": [
-    {
-      "path": "translation/opening_events_draft.json",
-      "id": "83:0000",
-      "entries": [
-        0,
-        1,
-        2
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "＊「おいヤンガスいいか？オレはつかれたんでひと眠りする。この壷にゃぜったいさわるなよ？",
-      "translation": "＊「喂，杨格斯，听好。　　我累了，要睡一会儿。　　绝对别碰这个壶，听见没？",
-      "tagged": "＊「喂，{{term:atlas:ヤンガス}}，听好。　　我累了，要睡一会儿。　　绝对别碰这个壶，听见没？"
-    },
     {
       "path": "translation/opening_events_draft.json",
       "id": "83:0027",
@@ -128,23 +110,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/opening_events_draft.json",
-      "id": "83:0290",
-      "entries": [
-        462,
-        463
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/menu_settings_draft.json",
@@ -223,7 +188,7 @@
       ],
       "source": "くさりきってべちょべちょにぬれたパン。食べるとちょっとだけおなかがふくれるがかなりの間「毒状態」になってしまうぞ。",
       "translation": "彻底腐烂、湿得黏糊糊的面包。吃了以后只能稍微填饱肚子，还会长时间陷入「中毒状态」。",
-      "tagged": "彻底腐烂、湿得黏糊糊的面包。吃了以后只能稍微填饱肚子，还会长时间陷入「{{term:internal:毒状態|0}}」。"
+      "tagged": "彻底腐烂、湿得黏糊糊的面包。吃了以后只能稍微填饱肚子，还会长时间陷入「中{{term:internal:毒}}状态」。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -1060,7 +1025,7 @@
       ],
       "source": "しゃくねつのようなキスでかなりの間防御力ダウン状態にする。",
       "translation": "用灼热般的吻，在很长时间内使对方防御力降低。",
-      "tagged": "用灼热般的吻，在很长时间内使对方{{term:internal:防御力ダウン状態|1}}。"
+      "tagged": "用灼热般的吻，在很长时间内使对方防御力降低。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1144,25 +1109,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "81:0411",
-      "entries": [
-        843,
-        844,
-        845,
-        846
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。何かボタンを押すとタイトルに戻ります。",
-      "translation": "辛苦了。请关闭电源。按任意键返回标题画面。",
-      "tagged": "辛苦了。请关闭电源。按任意键返回标题画面。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "81:0412",
       "entries": [
         847,
@@ -1194,23 +1140,6 @@
       "source": "冒険の書が見つかりませんでした。冒険を始めた時のメモリーカードメモリーカード差込口にさしてください。",
       "translation": "找不到冒险之书。请把开始冒险时的记忆卡插入记忆卡插槽。",
       "tagged": "找不到{{term:internal:冒険の書}}。请把开始冒险时的{{term:internal:メモリーカード}}插入{{term:internal:メモリーカード}}插槽。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "81:0484",
-      "entries": [
-        1033,
-        1034,
-        1035
-      ],
-      "source_term": "からぶり",
-      "domain": "internal",
-      "variants": [
-        "打空"
-      ],
-      "source": "トルネコ「相手が少しとおくにいるときは攻撃をからぶりしてひきつけてから先制攻撃だ！",
-      "translation": "特鲁尼克「对手稍远的时候先故意挥空，等它靠近，再抢先攻击！",
-      "tagged": "{{term:internal:トルネコ}}「对手稍远的时候先故意挥空，等它靠近，再抢先攻击！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1392,23 +1321,6 @@
       "source": "冒険の書をスロットメモリーカードに書き込んでいます。メモリーカードを抜かないでください。",
       "translation": "正在将冒险之书写入卡槽的记忆卡，请稍候。请勿拔出记忆卡。",
       "tagged": "正在将{{term:internal:冒険の書}}写入卡槽的{{term:internal:メモリーカード}}，请稍候。请勿拔出{{term:internal:メモリーカード}}。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "84:0015",
-      "entries": [
-        1372,
-        1373
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "辛苦了。请关闭电源。",
-      "tagged": "辛苦了。请关闭电源。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1628,24 +1540,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "82:0424",
-      "entries": [
-        2577,
-        2578,
-        2579,
-        2580
-      ],
-      "source_term": "からぶり",
-      "domain": "internal",
-      "variants": [
-        "打空"
-      ],
-      "source": "トルネコ「わざと●ボタン攻撃をからぶりしてひきつけてから先制攻撃するといいぞ！",
-      "translation": "特鲁尼克「按●键故意挥空一次，把对手引过来，就能抢先出手！",
-      "tagged": "{{term:internal:トルネコ}}「按●键故意挥空一次，把对手引过来，就能抢先出手！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "82:0512",
       "entries": [
         2835,
@@ -1661,24 +1555,6 @@
       "source": "モリー「それはもうホントにとってもスバラシイ命令なのだが今のキッドではつかえない。ざんねん！",
       "translation": "莫力「那可是真的非常棒的指令，不过现在的你还用不了。遗憾！",
       "tagged": "{{term:atlas:モリー}}「那可是真的非常棒的指令，不过现在的你还用不了。遗憾！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "82:0530",
-      "entries": [
-        2875,
-        2876,
-        2877
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "モリー「はぁはぁ……。ここは仲間との信頼を高めるのだ！けっこうつかれるのだたのむぞキッド！",
-      "translation": "莫力「呼、呼……这里要提升和伙伴的信赖哦！还挺累人的，拜托啦小子！",
-      "tagged": "{{term:atlas:モリー}}「呼、呼……这里要提升和伙伴的信赖哦！还挺累人的，拜托啦{{term:internal:キッド|0}}！"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -1870,24 +1746,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:0621",
-      "entries": [
-        5691,
-        5692,
-        5693
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "よ。わらわはちぃとばかりつかれたぞ。なんとかせぬかほれほれ。",
-      "translation": "哟。　　妾身有点累了。　　想想办法啊，快点快点。",
-      "tagged": "哟。　　妾身有点累了。　　想想办法啊，快点快点。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:0671",
       "entries": [
         5830,
@@ -1939,42 +1797,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:0893",
-      "entries": [
-        6468,
-        6469,
-        6470
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "「つかれたら壷にもどっててもいいでしょー？いいわよねー。そうよねー。",
-      "translation": "「累了的话，　　回壶里待着也行吧——？　　可以的吧——。对吧——。",
-      "tagged": "「累了的话，　　回壶里待着也行吧——？　　可以的吧——。对吧——。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:0925",
-      "entries": [
-        6555,
-        6556,
-        6557
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "「たたかうするなかなかつかれる。でもファイトファイト。",
-      "translation": "「打仗，　　还挺累的。　　可是，加油，加油。",
-      "tagged": "「打仗，　　还挺累的。　　可是，加油，加油。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:1050",
       "entries": [
         6913,
@@ -1989,24 +1811,6 @@
       "source": "「キースとキースのカップリングってモエだと思わない？ダースになっちゃうのよ！",
       "translation": "「蓝龙和蓝龙的　　配对，不觉得超萌吗？　　会变成红龙的哦！",
       "tagged": "「{{term:atlas:キースドラゴン}}和{{term:atlas:キースドラゴン}}的　　配对，不觉得超萌吗？　　会变成{{term:atlas:ダースドラゴン}}的哦！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1064",
-      "entries": [
-        6954,
-        6955,
-        6956
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "「これで空を飛ぶのもけっこうつかれるんだから。あそんでるわけじゃないのよ。",
-      "translation": "「真是的，飞在天上　　也很累人的好不好。　　人家又不是在玩。",
-      "tagged": "「真是的，飞在天上　　也很累人的好不好。　　人家又不是在玩。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2041,24 +1845,6 @@
       "source": "「トロルキングはボストロールとデスストーカーのコドモだというウワサだ……。",
       "translation": "「听说食人魔大王　　是食人魔头目和死亡追踪者的　　孩子……。",
       "tagged": "「听说{{term:atlas:トロルキング}}　　是{{term:atlas:ボストロール}}和{{term:atlas:デスストーカー}}的　　孩子……。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1112",
-      "entries": [
-        7089,
-        7090,
-        7091
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "「やれやれ。としよりはいたわりなされ！ああつかれたつかれた。",
-      "translation": "「哎呀呀。　　要爱护老人家！　　啊——累死了累死了。",
-      "tagged": "「哎呀呀。　　要爱护老人家！　　啊——累死了累死了。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2143,25 +1929,6 @@
       "source": "「あたしたちやゴーストやゾンビがいこつの魔物の好物は盾なんだよ。おぼえといてね。",
       "translation": "「咱们，还有鬼魂、　　僵尸和骷髅这类魔物，　　都喜欢盾哦。记住啦。",
       "tagged": "「咱们，还有{{term:atlas:ゴースト}}、　　僵尸和骷髅这类{{term:internal:魔物}}，　　都{{term:internal:好物|0}}盾哦。记住啦。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1798",
-      "entries": [
-        8899,
-        8900,
-        8901,
-        8902
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "「おどりつかれたときにのカオを見るとなんかこういやされるんだ。",
-      "translation": "「跳舞跳累的时候，　　一看到的脸，　　不知怎么就觉得安心了。",
-      "tagged": "「跳舞跳累的时候，　　一看到的脸，　　不知怎么就觉得安心了。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2320,43 +2087,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:2118",
-      "entries": [
-        9828,
-        9829,
-        9830
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "「『つかまる』で合体して飛べばワナをふまないですむけどとってもつかれるんだよね～。",
-      "translation": "「用『抓附』合体后飞起来，　　虽然不会踩到陷阱，　　但这么飞可累人啦～。",
-      "tagged": "「用『{{term:internal:つかまる}}』{{term:internal:合体}}后飞起来，　　虽然不会踩到{{term:internal:ワナ}}，　　但这么飞可累人啦～。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:2126",
-      "entries": [
-        9850,
-        9851,
-        9852,
-        9853
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "「ワナをふまないですむ『つかまる』合体だけどとってもつかれるの。ごめんねさん。",
-      "translation": "「用『抓附』合体　　就不会踩到陷阱了，　　不过这样很累。对不起啊，。",
-      "tagged": "「用『{{term:internal:つかまる}}』{{term:internal:合体}}　　就不会踩到{{term:internal:ワナ}}了，　　不过这样很累。对不起啊，。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:2534",
       "entries": [
         10860,
@@ -2440,24 +2170,6 @@
       "source": "「フンだ。オイラだってドラゴン族のはしくれなんだい！",
       "translation": "「哼。　　俺也算是　　龙族的一员呢！",
       "tagged": "「哼。　　俺也算是　　{{term:internal:怪物系别:ドラゴン}}族的一员呢！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:2924",
-      "entries": [
-        11808,
-        11809,
-        11810
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "「戦いにつかれたならあたいのダンスでいやしたげる。でももっとつかれるかもね。",
-      "translation": "「战斗累了的话，　　我就跳支舞给你解解乏。　　不过说不定会更累哦。",
-      "tagged": "「战斗累了的话，　　我就跳支舞给你解解乏。　　不过说不定会更累哦。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2563,24 +2275,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:3277",
-      "entries": [
-        12749,
-        12750,
-        12751
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "「ねえ～ん。足がつかれたよう。あんたぁ。おぶっておくれよう。",
-      "translation": "「呐～。　　我的脚走累了。　　你背我一会儿嘛。",
-      "tagged": "「呐～。　　我的脚走累了。　　你背我一会儿嘛。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:3286",
       "entries": [
         12772,
@@ -2633,23 +2327,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:3698",
-      "entries": [
-        13851,
-        13852,
-        13853
-      ],
-      "source_term": "はりつけ",
-      "domain": "internal",
-      "variants": [
-        "定身"
-      ],
-      "source": "「はぐれメタルはなあなんとかしてはりつけちまわないとつかまえることはできねえぜ！",
-      "translation": "「想抓流浪金属史莱姆，　　就得想办法　　先把它定住！",
-      "tagged": "「想抓{{term:atlas:はぐれメタル}}，　　就得想办法　　先把它定住！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:4014",
       "entries": [
         14339,
@@ -2683,23 +2360,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1941",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:0250",
       "entries": [
         1114,
@@ -2714,43 +2374,6 @@
       "source": "ポッピ「ヤンガスの前にやってきたニンゲンはポタの大樹の中の地下牢につかまってるのポ。",
       "translation": "波比「比你先来的人类　　被关在波塔大树里面的　　地下牢里波。",
       "tagged": "{{term:internal:ポッピ}}「比你先来的人类　　被关在{{term:internal:ポタの大樹}}里面的　　{{term:internal:地下牢|0}}里波。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:0502",
-      "entries": [
-        1733,
-        1734,
-        1735,
-        1736,
-        1737
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
-      "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
-      "tagged": "{{term:atlas:ゲルダ}}「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:0751",
-      "entries": [
-        2368,
-        2369
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "＊「そのまま行ったらムダ足だポよ！ホントつかれさせないでくれポ。",
-      "translation": "＊「就这样去也是白跑一趟波！　　真是的，别折腾我波。",
-      "tagged": "＊「就这样去也是白跑一趟波！　　真是的，别折腾我波。"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -3027,60 +2650,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1397",
-      "entries": [
-        4214,
-        4215,
-        4216,
-        4217
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "＊「おつかれさまでした勇者様。村長のシュロがお待ちしていますポ。",
-      "translation": "＊「辛苦了，勇者大人。　　村长修罗在等你波。",
-      "tagged": "＊「辛苦了，勇者大人。　　村长{{term:internal:シュロ}}在等你波。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1399",
-      "entries": [
-        4221,
-        4222,
-        4223
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "＊「勇者様！！インへーラーをぶじたおされたようですポね。おつかれさまでしたポ。",
-      "translation": "＊「勇者大人！！　　看来您顺利打倒　　因海勒了波。辛苦您了波。",
-      "tagged": "＊「勇者大人！！　　看来您顺利打倒　　{{term:internal:インへーラー}}了波。辛苦您了波。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1588",
-      "entries": [
-        4684,
-        4685
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「ねえヤンガスつかれてない？つかれたらあたしに言いなよ。",
-      "translation": "歌尔达「喂，杨格斯，你累不累？　　累了就跟我说。",
-      "tagged": "{{term:atlas:ゲルダ}}「喂，{{term:atlas:ヤンガス}}，你累不累？　　累了就跟我说。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:1589",
       "entries": [
         4686,
@@ -3095,23 +2664,6 @@
       "source": "ゲルダ「そしたらあたしがヤンガスに代わってダンジョンでお宝集めてくるからさ。",
       "translation": "歌尔达「到时候我替你　　去迷宫里收集宝物　　回来。",
       "tagged": "{{term:atlas:ゲルダ}}「到时候我替你　　去迷宫里收集宝物　　回来。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1649",
-      "entries": [
-        4819,
-        4820
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "＊「おかえりなさいですポ勇者様！冒険おつかれさまでしたポ！",
-      "translation": "＊「欢迎回来波，勇者大人！　　冒险辛苦了波！",
-      "tagged": "＊「欢迎回来波，勇者大人！　　冒险辛苦了波！"
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
@@ -3145,23 +2697,6 @@
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
     },
     {
-      "path": "translation/shared_scenes/slot-4743.json",
-      "id": "83:0223",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4744.json",
       "id": "83:0327",
       "entries": [
@@ -3178,23 +2713,6 @@
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
     },
     {
-      "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0524",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4745.json",
       "id": "83:0248",
       "entries": [
@@ -3209,23 +2727,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4745.json",
-      "id": "83:0445",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4745.json",
@@ -3286,23 +2787,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0672",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4746.json",
@@ -3375,41 +2859,6 @@
       "tagged": "{{term:atlas:ゲルダ}}「对吧？所以我　　好想见{{term:atlas:カンダタ}}先生一面。　　我可不会输给你哦！"
     },
     {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0367",
-      "entries": [
-        1456,
-        1457
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "トルネコ「冒険につかれたら言ってくれ。私がヤンガスと代わろう。",
-      "translation": "特鲁尼克「冒险累了就跟我说。　　我来替杨格斯你上。",
-      "tagged": "{{term:internal:トルネコ}}「冒险累了就跟我说。　　我来替{{term:atlas:ヤンガス}}你上。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0369",
-      "entries": [
-        1461,
-        1462,
-        1463
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "トルネコ「冒険につかれたら言ってくれ。店番は君にまかせることになるが代わりに私がダンジョンへ行こう！",
-      "translation": "特鲁尼克「冒险累了就跟我说。　　看店的事就交给你了，　　换我去闯迷宫！",
-      "tagged": "{{term:internal:トルネコ}}「冒险累了就跟我说。　　看店的事就交给你了，　　换我去闯迷宫！"
-    },
-    {
       "path": "translation/shared_scenes/slot-4747.json",
       "id": "83:0227",
       "entries": [
@@ -3426,40 +2875,6 @@
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
     },
     {
-      "path": "translation/shared_scenes/slot-4747.json",
-      "id": "83:0424",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4747.json",
-      "id": "83:0106",
-      "entries": [
-        586,
-        587
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "アムズ「まぁ彫刻家のランスが見つかればこの先もわかるってもんよ！",
-      "translation": "阿姆斯「嘛，只要找到雕刻家兰斯　　今后的事自然也会明白的！",
-      "tagged": "{{term:internal:アムズ}}「嘛，只要找到{{term:internal:彫刻家}}{{term:internal:ランス}}　　今后的事自然也会明白的！"
-    },
-    {
       "path": "translation/shared_scenes/slot-4750.json",
       "id": "83:0336",
       "entries": [
@@ -3474,23 +2889,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4750.json",
-      "id": "83:0533",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4750.json",
@@ -3524,23 +2922,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0494",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",
@@ -3652,43 +3033,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0338",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0004",
-      "entries": [
-        333,
-        334,
-        335,
-        336,
-        337
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
-      "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
-      "tagged": "{{term:atlas:ゲルダ}}「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4752.json",
       "id": "83:0064",
       "entries": [
         601,
@@ -3743,43 +3087,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0718",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0195",
-      "entries": [
-        652,
-        653,
-        654,
-        655,
-        656
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
-      "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
-      "tagged": "{{term:atlas:ゲルダ}}「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
       "id": "83:0317",
       "entries": [
         1315,
@@ -3793,24 +3100,6 @@
       "source": "シュロ「ランスのいう不思議の壷の自我というのが気になりますポ。",
       "translation": "修罗「兰斯所说的，那只壶的　　自我意识，真让人在意波。",
       "tagged": "{{term:internal:シュロ}}「{{term:internal:ランス}}所说的，那只壶的　　自我意识，真让人在意波。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0484",
-      "entries": [
-        1738,
-        1739,
-        1740
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "『父もカギつきの日記にしたみたい。そのカギが見つかればこっそりと読めちゃうポになあ……。』",
-      "translation": "『爸爸好像也换成带锁的日记了。　要是能找到那把钥匙，　就能偷偷读到了波……。』",
-      "tagged": "『爸爸好像也换成带锁的日记了。　要是能找到那把钥匙，　就能偷偷读到了波……。』"
     },
     {
       "path": "translation/shared_scenes/slot-4754.json",
@@ -3829,23 +3118,6 @@
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
     },
     {
-      "path": "translation/shared_scenes/slot-4754.json",
-      "id": "83:0344",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4755.json",
       "id": "83:0025",
       "entries": [
@@ -3862,23 +3134,6 @@
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
     },
     {
-      "path": "translation/shared_scenes/slot-4755.json",
-      "id": "83:0222",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4757.json",
       "id": "83:0126",
       "entries": [
@@ -3893,43 +3148,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4757.json",
-      "id": "83:0323",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4757.json",
-      "id": "83:0014",
-      "entries": [
-        333,
-        334,
-        335,
-        336,
-        337
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「あたしたちにくれる空き家ってたしか赤い屋根の家だっけ？たしかにつかれたし……行ってみよ！",
-      "translation": "歌尔达「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！",
-      "tagged": "{{term:atlas:ゲルダ}}「给我们的空房子　　好像是红屋顶的房子来着？　　反正也累了……去看看吧！"
     },
     {
       "path": "translation/shared_scenes/slot-4757.json",
@@ -3982,23 +3200,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4758.json",
-      "id": "83:0526",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4758.json",
@@ -4115,23 +3316,6 @@
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
     },
     {
-      "path": "translation/shared_scenes/slot-4766.json",
-      "id": "83:0226",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
       "path": "translation/shared_scenes/slot-4768.json",
       "id": "83:0929",
       "entries": [
@@ -4146,23 +3330,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:1126",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
@@ -4250,24 +3417,6 @@
       "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
       "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
       "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0699",
-      "entries": [
-        1821,
-        1822,
-        1823
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
@@ -4419,23 +3568,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0901",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -4520,24 +3652,6 @@
       "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
       "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
       "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0474",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
@@ -4641,23 +3755,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0905",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -4745,24 +3842,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0478",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0489",
       "entries": [
         1784,
@@ -4825,23 +3904,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0906",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4771.json",
@@ -4929,24 +3991,6 @@
       "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
       "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
       "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0479",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
     },
     {
       "path": "translation/shared_scenes/slot-4771.json",
@@ -5091,23 +4135,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0917",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
       "id": "83:0069",
       "entries": [
         606,
@@ -5192,24 +4219,6 @@
       "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
       "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
       "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0490",
-      "entries": [
-        1758,
-        1759,
-        1760
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
@@ -5319,23 +4328,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0901",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -5423,24 +4415,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0474",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0485",
       "entries": [
         1784,
@@ -5503,23 +4477,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0895",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
@@ -5607,24 +4564,6 @@
       "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
       "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
       "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0468",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
@@ -5727,23 +4666,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0903",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -5831,24 +4753,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0476",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0487",
       "entries": [
         1784,
@@ -5911,23 +4815,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0904",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
@@ -6018,24 +4905,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0477",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
       "id": "83:0488",
       "entries": [
         1784,
@@ -6098,23 +4967,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0912",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
@@ -6205,24 +5057,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0485",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
       "id": "83:0496",
       "entries": [
         1784,
@@ -6285,23 +5119,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0904",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4778.json",
@@ -6389,24 +5206,6 @@
       "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
       "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
       "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0477",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
     },
     {
       "path": "translation/shared_scenes/slot-4778.json",
@@ -6509,23 +5308,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0920",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0069",
       "entries": [
         606,
@@ -6613,24 +5395,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0493",
-      "entries": [
-        1758,
-        1759,
-        1760
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0504",
       "entries": [
         1785,
@@ -6710,23 +5474,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:1015",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -6814,24 +5561,6 @@
       "source": "モリー「だからこれからもこの出張所でキッドをかげながらおうえんしよう！",
       "translation": "莫力「所以今后我也会在这个出差所　　默默地为你加油！",
       "tagged": "{{term:atlas:モリー}}「所以今后我也会在这个出差所　　默默地为你加油！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0588",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -6953,23 +5682,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0906",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0069",
       "entries": [
         605,
@@ -7057,24 +5769,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0479",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0490",
       "entries": [
         1784,
@@ -7137,23 +5831,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0902",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
@@ -7244,24 +5921,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0475",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
       "id": "83:0486",
       "entries": [
         1784,
@@ -7324,23 +5983,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0908",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
@@ -7431,24 +6073,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0481",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
       "id": "83:0492",
       "entries": [
         1784,
@@ -7511,23 +6135,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0894",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
@@ -7618,24 +6225,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0467",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
       "id": "83:0478",
       "entries": [
         1784,
@@ -7698,23 +6287,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0893",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
@@ -7805,24 +6377,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0466",
-      "entries": [
-        1757,
-        1758,
-        1759
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
       "id": "83:0477",
       "entries": [
         1784,
@@ -7885,23 +6439,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0886",
-      "entries": [
-        312,
-        313
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
@@ -7992,24 +6529,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0459",
-      "entries": [
-        1728,
-        1729,
-        1730
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "ゲルダ「アタリよ。りゆう？きづちがおもくて首がつかれそうだけど強そうだから！",
-      "translation": "歌尔达「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！",
-      "tagged": "{{term:atlas:ゲルダ}}「答对咯。理由？　　锤子很重，脖子　　好像会很累，但看起来很强！"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
       "id": "83:0470",
       "entries": [
         1755,
@@ -8072,23 +6591,6 @@
       "source": "ふくろがある。よくかわいたほし草が入っているようだ。",
       "translation": "这里有个袋子。里面好像装着晒得透干的牧草。",
       "tagged": "这里有个袋子。里面好像装着晒得透干的牧草。"
-    },
-    {
-      "path": "translation/prison_dialogue_draft.json",
-      "id": "83:0298",
-      "entries": [
-        387,
-        388
-      ],
-      "source_term": "つかれ",
-      "domain": "internal",
-      "variants": [
-        "疲劳",
-        "累"
-      ],
-      "source": "おつかれさまでした。このまま電源をお切りください。",
-      "translation": "　　　　辛苦了。　　请关闭电源。",
-      "tagged": "　　　　辛苦了。　　请关闭电源。"
     },
     {
       "path": "translation/prison_dialogue_draft.json",
