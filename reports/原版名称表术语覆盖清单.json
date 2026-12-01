@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "66db6f6be22e7db2f4cb04a43cf71f6bf963199c8116ab592aaee4824f8a16b4",
+  "structured_input_sha256": "8405157e10836f6aa75749430dbc73f3f7747f462e54b47c5043bfbc6a6b6625",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "22b59a8a32acb069a9e69a9b651e3a31f1f8b8f2581ba6333bd3d7109de5c11e"
+    "translation/glossary_internal.json": "d7d8feafa0067fe16392599e865a6fb83042798e6c61c396104dbaf24ddb9715"
   },
   "summary": {
     "00": {
@@ -106,6 +106,11 @@
     "8f": {
       "占位或非名称": 1,
       "完整术语引用": 116
+    },
+    "e9": {
+      "占位或非名称": 74,
+      "原始编码完整术语引用": 1,
+      "完整术语引用": 24
     },
     "ee": {
       "占位或非名称": 10,
@@ -14877,6 +14882,896 @@
       ],
       "translation": "非法迷宫名",
       "expanded_translation": "非法迷宫名",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0000",
+      "source_spans": [
+        "睡眠"
+      ],
+      "translation": "{{term:internal:睡眠}}",
+      "expanded_translation": "睡眠",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0001",
+      "source_spans": [
+        "混乱"
+      ],
+      "translation": "{{term:internal:混乱}}",
+      "expanded_translation": "混乱",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0002",
+      "source_spans": [
+        "封印"
+      ],
+      "translation": "{{term:internal:封印}}",
+      "expanded_translation": "封印",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0003",
+      "source_spans": [
+        "マヒ"
+      ],
+      "translation": "{{term:internal:マヒ}}",
+      "expanded_translation": "麻痹",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0004",
+      "source_spans": [
+        "めつぶし"
+      ],
+      "translation": "{{term:internal:めつぶし}}",
+      "expanded_translation": "目盲",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0005",
+      "source_spans": [
+        "鉄化"
+      ],
+      "translation": "{{term:internal:鉄化}}",
+      "expanded_translation": "铁化",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0006",
+      "source_spans": [
+        "氷結"
+      ],
+      "translation": "{{term:internal:氷結}}",
+      "expanded_translation": "冰冻",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0007",
+      "source_spans": [
+        "テンション"
+      ],
+      "translation": "{{term:internal:テンション}}",
+      "expanded_translation": "斗志",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0008",
+      "source_spans": [
+        "踊り"
+      ],
+      "translation": "{{term:internal:踊り}}",
+      "expanded_translation": "跳舞",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0009",
+      "source_spans": [
+        "おびえ"
+      ],
+      "translation": "{{term:internal:おびえ}}",
+      "expanded_translation": "恐惧",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0010",
+      "source_spans": [
+        "うしろむき"
+      ],
+      "translation": "{{term:internal:うしろむき}}",
+      "expanded_translation": "背向",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0011",
+      "source_spans": [
+        "からぶり"
+      ],
+      "translation": "{{term:internal:からぶり}}",
+      "expanded_translation": "打空",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0012",
+      "source_spans": [
+        "はりつけ"
+      ],
+      "translation": "{{term:internal:はりつけ}}",
+      "expanded_translation": "定身",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0013",
+      "source_spans": [
+        "じばく"
+      ],
+      "translation": "{{term:internal:じばく}}",
+      "expanded_translation": "自爆",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0014",
+      "source_spans": [
+        "トラバサミ"
+      ],
+      "translation": "{{term:internal:トラバサミ}}",
+      "expanded_translation": "捕兽夹",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0015",
+      "source_spans": [],
+      "raw_hex": "e6af920a",
+      "translation": "{{term:internal:毒}}",
+      "expanded_translation": "毒",
+      "status": "原始编码完整术语引用"
+    },
+    {
+      "id": "e9:0016",
+      "source_spans": [
+        "大防御"
+      ],
+      "translation": "{{term:internal:大防御}}",
+      "expanded_translation": "大防御",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0017",
+      "source_spans": [
+        "攻撃力アップ"
+      ],
+      "translation": "{{term:internal:攻撃力アップ}}",
+      "expanded_translation": "攻击力提升",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0018",
+      "source_spans": [
+        "倍速"
+      ],
+      "translation": "{{term:internal:倍速|0}}",
+      "expanded_translation": "倍速",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0019",
+      "source_spans": [
+        "透明"
+      ],
+      "translation": "{{term:internal:透明}}",
+      "expanded_translation": "透明",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0020",
+      "source_spans": [
+        "逃走中"
+      ],
+      "translation": "{{term:internal:逃走中}}",
+      "expanded_translation": "逃跑中",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0021",
+      "source_spans": [
+        "逃走中"
+      ],
+      "translation": "{{term:internal:逃走中}}",
+      "expanded_translation": "逃跑中",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0022",
+      "source_spans": [
+        "杖所持"
+      ],
+      "translation": "{{term:internal:杖所持}}",
+      "expanded_translation": "持有杖",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0023",
+      "source_spans": [
+        "ＨＰ減"
+      ],
+      "translation": "{{term:internal:ＨＰ減}}",
+      "expanded_translation": "ＨＰ减少",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0024",
+      "source_spans": [
+        "平常時"
+      ],
+      "translation": "{{term:internal:平常時}}",
+      "expanded_translation": "平常",
+      "status": "完整术语引用"
+    },
+    {
+      "id": "e9:0025",
+      "source_spans": [
+        "ダミー条件１"
+      ],
+      "translation": "占位条件１",
+      "expanded_translation": "占位条件１",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0026",
+      "source_spans": [
+        "ダミー条件２"
+      ],
+      "translation": "占位条件２",
+      "expanded_translation": "占位条件２",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0027",
+      "source_spans": [
+        "ダミー条件３"
+      ],
+      "translation": "占位条件３",
+      "expanded_translation": "占位条件３",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0028",
+      "source_spans": [
+        "ダミー条件４"
+      ],
+      "translation": "占位条件４",
+      "expanded_translation": "占位条件４",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0029",
+      "source_spans": [
+        "ダミー条件５"
+      ],
+      "translation": "占位条件５",
+      "expanded_translation": "占位条件５",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0030",
+      "source_spans": [
+        "ダミー条件６"
+      ],
+      "translation": "占位条件６",
+      "expanded_translation": "占位条件６",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0031",
+      "source_spans": [
+        "ダミー条件７"
+      ],
+      "translation": "占位条件７",
+      "expanded_translation": "占位条件７",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0032",
+      "source_spans": [
+        "ダミー条件８"
+      ],
+      "translation": "占位条件８",
+      "expanded_translation": "占位条件８",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0033",
+      "source_spans": [
+        "ダミー条件９"
+      ],
+      "translation": "占位条件９",
+      "expanded_translation": "占位条件９",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0034",
+      "source_spans": [
+        "ダミー条件１０"
+      ],
+      "translation": "占位条件１０",
+      "expanded_translation": "占位条件１０",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0035",
+      "source_spans": [
+        "ダミー条件１１"
+      ],
+      "translation": "占位条件１１",
+      "expanded_translation": "占位条件１１",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0036",
+      "source_spans": [
+        "ダミー条件１２"
+      ],
+      "translation": "占位条件１２",
+      "expanded_translation": "占位条件１２",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0037",
+      "source_spans": [
+        "ダミー条件１３"
+      ],
+      "translation": "占位条件１３",
+      "expanded_translation": "占位条件１３",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0038",
+      "source_spans": [
+        "ダミー条件１４"
+      ],
+      "translation": "占位条件１４",
+      "expanded_translation": "占位条件１４",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0039",
+      "source_spans": [
+        "ダミー条件１５"
+      ],
+      "translation": "占位条件１５",
+      "expanded_translation": "占位条件１５",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0040",
+      "source_spans": [
+        "ダミー条件１６"
+      ],
+      "translation": "占位条件１６",
+      "expanded_translation": "占位条件１６",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0041",
+      "source_spans": [
+        "ダミー条件１７"
+      ],
+      "translation": "占位条件１７",
+      "expanded_translation": "占位条件１７",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0042",
+      "source_spans": [
+        "ダミー条件１８"
+      ],
+      "translation": "占位条件１８",
+      "expanded_translation": "占位条件１８",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0043",
+      "source_spans": [
+        "ダミー条件１９"
+      ],
+      "translation": "占位条件１９",
+      "expanded_translation": "占位条件１９",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0044",
+      "source_spans": [
+        "ダミー条件２０"
+      ],
+      "translation": "占位条件２０",
+      "expanded_translation": "占位条件２０",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0045",
+      "source_spans": [
+        "ダミー条件２１"
+      ],
+      "translation": "占位条件２１",
+      "expanded_translation": "占位条件２１",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0046",
+      "source_spans": [
+        "ダミー条件２２"
+      ],
+      "translation": "占位条件２２",
+      "expanded_translation": "占位条件２２",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0047",
+      "source_spans": [
+        "ダミー条件２３"
+      ],
+      "translation": "占位条件２３",
+      "expanded_translation": "占位条件２３",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0048",
+      "source_spans": [
+        "ダミー条件２４"
+      ],
+      "translation": "占位条件２４",
+      "expanded_translation": "占位条件２４",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0049",
+      "source_spans": [
+        "ダミー条件２５"
+      ],
+      "translation": "占位条件２５",
+      "expanded_translation": "占位条件２５",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0050",
+      "source_spans": [
+        "ダミー条件２６"
+      ],
+      "translation": "占位条件２６",
+      "expanded_translation": "占位条件２６",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0051",
+      "source_spans": [
+        "ダミー条件２７"
+      ],
+      "translation": "占位条件２７",
+      "expanded_translation": "占位条件２７",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0052",
+      "source_spans": [
+        "ダミー条件２８"
+      ],
+      "translation": "占位条件２８",
+      "expanded_translation": "占位条件２８",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0053",
+      "source_spans": [
+        "ダミー条件２９"
+      ],
+      "translation": "占位条件２９",
+      "expanded_translation": "占位条件２９",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0054",
+      "source_spans": [
+        "ダミー条件３０"
+      ],
+      "translation": "占位条件３０",
+      "expanded_translation": "占位条件３０",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0055",
+      "source_spans": [
+        "ダミー条件３１"
+      ],
+      "translation": "占位条件３１",
+      "expanded_translation": "占位条件３１",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0056",
+      "source_spans": [
+        "ダミー条件３２"
+      ],
+      "translation": "占位条件３２",
+      "expanded_translation": "占位条件３２",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0057",
+      "source_spans": [
+        "ダミー条件３３"
+      ],
+      "translation": "占位条件３３",
+      "expanded_translation": "占位条件３３",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0058",
+      "source_spans": [
+        "ダミー条件３４"
+      ],
+      "translation": "占位条件３４",
+      "expanded_translation": "占位条件３４",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0059",
+      "source_spans": [
+        "ダミー条件３５"
+      ],
+      "translation": "占位条件３５",
+      "expanded_translation": "占位条件３５",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0060",
+      "source_spans": [
+        "ダミー条件３６"
+      ],
+      "translation": "占位条件３６",
+      "expanded_translation": "占位条件３６",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0061",
+      "source_spans": [
+        "ダミー条件３７"
+      ],
+      "translation": "占位条件３７",
+      "expanded_translation": "占位条件３７",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0062",
+      "source_spans": [
+        "ダミー条件３８"
+      ],
+      "translation": "占位条件３８",
+      "expanded_translation": "占位条件３８",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0063",
+      "source_spans": [
+        "ダミー条件３９"
+      ],
+      "translation": "占位条件３９",
+      "expanded_translation": "占位条件３９",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0064",
+      "source_spans": [
+        "ダミー条件４０"
+      ],
+      "translation": "占位条件４０",
+      "expanded_translation": "占位条件４０",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0065",
+      "source_spans": [
+        "ダミー条件４１"
+      ],
+      "translation": "占位条件４１",
+      "expanded_translation": "占位条件４１",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0066",
+      "source_spans": [
+        "ダミー条件４２"
+      ],
+      "translation": "占位条件４２",
+      "expanded_translation": "占位条件４２",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0067",
+      "source_spans": [
+        "ダミー条件４３"
+      ],
+      "translation": "占位条件４３",
+      "expanded_translation": "占位条件４３",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0068",
+      "source_spans": [
+        "ダミー条件４４"
+      ],
+      "translation": "占位条件４４",
+      "expanded_translation": "占位条件４４",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0069",
+      "source_spans": [
+        "ダミー条件４５"
+      ],
+      "translation": "占位条件４５",
+      "expanded_translation": "占位条件４５",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0070",
+      "source_spans": [
+        "ダミー条件４６"
+      ],
+      "translation": "占位条件４６",
+      "expanded_translation": "占位条件４６",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0071",
+      "source_spans": [
+        "ダミー条件４７"
+      ],
+      "translation": "占位条件４７",
+      "expanded_translation": "占位条件４７",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0072",
+      "source_spans": [
+        "ダミー条件４８"
+      ],
+      "translation": "占位条件４８",
+      "expanded_translation": "占位条件４８",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0073",
+      "source_spans": [
+        "ダミー条件４９"
+      ],
+      "translation": "占位条件４９",
+      "expanded_translation": "占位条件４９",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0074",
+      "source_spans": [
+        "ダミー条件５０"
+      ],
+      "translation": "占位条件５０",
+      "expanded_translation": "占位条件５０",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0075",
+      "source_spans": [
+        "ダミー条件５１"
+      ],
+      "translation": "占位条件５１",
+      "expanded_translation": "占位条件５１",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0076",
+      "source_spans": [
+        "ダミー条件５２"
+      ],
+      "translation": "占位条件５２",
+      "expanded_translation": "占位条件５２",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0077",
+      "source_spans": [
+        "ダミー条件５３"
+      ],
+      "translation": "占位条件５３",
+      "expanded_translation": "占位条件５３",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0078",
+      "source_spans": [
+        "ダミー条件５４"
+      ],
+      "translation": "占位条件５４",
+      "expanded_translation": "占位条件５４",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0079",
+      "source_spans": [
+        "ダミー条件５５"
+      ],
+      "translation": "占位条件５５",
+      "expanded_translation": "占位条件５５",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0080",
+      "source_spans": [
+        "ダミー条件５６"
+      ],
+      "translation": "占位条件５６",
+      "expanded_translation": "占位条件５６",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0081",
+      "source_spans": [
+        "ダミー条件５７"
+      ],
+      "translation": "占位条件５７",
+      "expanded_translation": "占位条件５７",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0082",
+      "source_spans": [
+        "ダミー条件５８"
+      ],
+      "translation": "占位条件５８",
+      "expanded_translation": "占位条件５８",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0083",
+      "source_spans": [
+        "ダミー条件５９"
+      ],
+      "translation": "占位条件５９",
+      "expanded_translation": "占位条件５９",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0084",
+      "source_spans": [
+        "ダミー条件６０"
+      ],
+      "translation": "占位条件６０",
+      "expanded_translation": "占位条件６０",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0085",
+      "source_spans": [
+        "ダミー条件６１"
+      ],
+      "translation": "占位条件６１",
+      "expanded_translation": "占位条件６１",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0086",
+      "source_spans": [
+        "ダミー条件６２"
+      ],
+      "translation": "占位条件６２",
+      "expanded_translation": "占位条件６２",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0087",
+      "source_spans": [
+        "ダミー条件６３"
+      ],
+      "translation": "占位条件６３",
+      "expanded_translation": "占位条件６３",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0088",
+      "source_spans": [
+        "ダミー条件６４"
+      ],
+      "translation": "占位条件６４",
+      "expanded_translation": "占位条件６４",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0089",
+      "source_spans": [
+        "ダミー条件６５"
+      ],
+      "translation": "占位条件６５",
+      "expanded_translation": "占位条件６５",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0090",
+      "source_spans": [
+        "ダミー条件６６"
+      ],
+      "translation": "占位条件６６",
+      "expanded_translation": "占位条件６６",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0091",
+      "source_spans": [
+        "ダミー条件６７"
+      ],
+      "translation": "占位条件６７",
+      "expanded_translation": "占位条件６７",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0092",
+      "source_spans": [
+        "ダミー条件６８"
+      ],
+      "translation": "占位条件６８",
+      "expanded_translation": "占位条件６８",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0093",
+      "source_spans": [
+        "ダミー条件６９"
+      ],
+      "translation": "占位条件６９",
+      "expanded_translation": "占位条件６９",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0094",
+      "source_spans": [
+        "ダミー条件７０"
+      ],
+      "translation": "占位条件７０",
+      "expanded_translation": "占位条件７０",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0095",
+      "source_spans": [
+        "ダミー条件７１"
+      ],
+      "translation": "占位条件７１",
+      "expanded_translation": "占位条件７１",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0096",
+      "source_spans": [
+        "ダミー条件７２"
+      ],
+      "translation": "占位条件７２",
+      "expanded_translation": "占位条件７２",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0097",
+      "source_spans": [
+        "ダミー条件７３"
+      ],
+      "translation": "占位条件７３",
+      "expanded_translation": "占位条件７３",
+      "status": "占位或非名称"
+    },
+    {
+      "id": "e9:0098",
+      "source_spans": [
+        "ダミー条件７４"
+      ],
+      "translation": "占位条件７４",
+      "expanded_translation": "占位条件７４",
       "status": "占位或非名称"
     },
     {

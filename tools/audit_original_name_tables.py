@@ -6,7 +6,7 @@ import message_table,term_tokens
 
 ROOT=Path(__file__).resolve().parent.parent
 INPUT=ROOT/'translation/part21_full_draft.json'
-GROUPS={f'{n:02x}' for n in range(16)}|{'14','15','7d','7e','80','8e','8f','ee','f5'}
+GROUPS={f'{n:02x}' for n in range(16)}|{'14','15','7d','7e','80','8e','8f','e9','ee','f5'}
 def main():
  p=argparse.ArgumentParser();p.add_argument('--slot154',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
  raw=a.slot154.read_bytes();digest=hashlib.sha256(raw).hexdigest()
@@ -20,6 +20,8 @@ def main():
   if group not in GROUPS:continue
   spans=record['candidate_text'];items=edits.get(ident,[]);b=bytes.fromhex(record['raw_hex']);row={'id':ident,'source_spans':[e['text'] for e in spans]}
   if b==b'\x0a' and not items:status='原版空记录'
+  elif not spans and len(items)==1 and set(items[0])=={'id','offset','source_hex','translation'} and items[0]['offset']==0 and term_tokens.MARKER.fullmatch(items[0]['translation']) and b==bytes.fromhex(items[0]['source_hex'])+b'\x0a':
+   row['raw_hex']=record['raw_hex'];row['translation']=items[0]['translation'];row['expanded_translation']=term_tokens.expand(items[0]['translation'],registry);status='原始编码完整术语引用'
   elif len(spans)==1 and len(items)==1 and items[0].get('span')==0 and items[0].get('source')==spans[0]['text']:
    item=items[0];text=item['translation'];row['translation']=text;row['expanded_translation']=term_tokens.expand(text,registry)
    if term_tokens.MARKER.fullmatch(text):status='完整术语引用'

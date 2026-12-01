@@ -1,0 +1,185 @@
+{
+  "scope": "条件名称入库后，按原文和战斗状态语境补绑；大混乱简称与普通混乱独立。",
+  "changes": [
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3449,
+      "id": "e9:0018",
+      "span": 0,
+      "before": "{{term:internal:倍速}}",
+      "after": "{{term:internal:倍速|0}}",
+      "reason": "增加描述性变体，条件表保留原短标签。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 144,
+      "id": "f1:0014",
+      "span": 0,
+      "before": "以双倍速度行动并攻击两次",
+      "after": "以{{term:internal:倍速|1}}行动并攻击两次",
+      "reason": "状态说明保留现用描述性变体。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 147,
+      "id": "f1:0017",
+      "span": 0,
+      "before": "陷入混乱",
+      "after": "陷入{{term:internal:混乱}}",
+      "reason": "条件说明表示混乱状态。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 156,
+      "id": "f1:0026",
+      "span": 0,
+      "before": "变成透明",
+      "after": "变成{{term:internal:透明}}",
+      "reason": "条件说明表示透明状态。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 160,
+      "id": "f1:0030",
+      "span": 0,
+      "before": "被定身了",
+      "after": "被{{term:internal:はりつけ}}了",
+      "reason": "条件说明表示定身状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 29,
+      "id": "81:0276",
+      "span": 0,
+      "before": "睡眠气体出现了！",
+      "after": "{{term:internal:睡眠ガス}}出现了！",
+      "reason": "明确的战斗效果名称，递归引用睡眠。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 81,
+      "id": "81:0015",
+      "span": 0,
+      "before": "陷入了混乱。",
+      "after": "陷入了{{term:internal:混乱}}。",
+      "reason": "战斗反馈的混乱状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 422,
+      "id": "81:0193",
+      "span": 0,
+      "before": "从混乱中恢复了。",
+      "after": "从{{term:internal:混乱}}中恢复了。",
+      "reason": "战斗反馈从混乱状态恢复。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 441,
+      "id": "81:0202",
+      "span": 0,
+      "before": "摆脱了恐惧。",
+      "after": "摆脱了{{term:internal:おびえ}}。",
+      "reason": "战斗反馈摆脱恐惧状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 449,
+      "id": "81:0206",
+      "span": 0,
+      "before": "被封印了。",
+      "after": "被{{term:internal:封印}}了。",
+      "reason": "战斗反馈陷入封印状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 451,
+      "id": "81:0207",
+      "span": 0,
+      "before": "封印解除了。",
+      "after": "{{term:internal:封印}}解除了。",
+      "reason": "战斗反馈解除封印状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 761,
+      "id": "81:0379",
+      "span": 0,
+      "before": "混乱得太厉害，跟不上队伍，",
+      "after": "{{term:internal:大混乱状態|1}}得太厉害，跟不上队伍，",
+      "reason": "紧随大混乱状态及走散机制的反馈，使用该状态的简称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 765,
+      "id": "81:0380",
+      "span": 1,
+      "before": "混乱得太厉害，跟不上队伍，",
+      "after": "{{term:internal:大混乱状態|1}}得太厉害，跟不上队伍，",
+      "reason": "多名伙伴走散反馈，与前一条同机制。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1180,
+      "id": "81:0536",
+      "span": 1,
+      "before": "不再被迫跳舞。",
+      "after": "不再被迫{{term:internal:踊り}}。",
+      "reason": "异常状态抵消后的跳舞状态反馈。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1183,
+      "id": "81:0537",
+      "span": 1,
+      "before": "解除了封印状态。",
+      "after": "解除了{{term:internal:封印状態|0}}。",
+      "reason": "异常状态抵消后的封印状态反馈。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1186,
+      "id": "81:0538",
+      "span": 1,
+      "before": "解除了恐惧状态。",
+      "after": "解除了{{term:internal:おびえ状態}}。",
+      "reason": "异常状态抵消后的恐惧状态反馈。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1192,
+      "id": "81:0540",
+      "span": 1,
+      "before": "解除了混乱状态。",
+      "after": "解除了{{term:internal:混乱状態|0}}。",
+      "reason": "异常状态抵消后的混乱状态反馈。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1195,
+      "id": "81:0541",
+      "span": 1,
+      "before": "解除了混乱状态。",
+      "after": "解除了{{term:internal:混乱状態|0}}。",
+      "reason": "异常状态抵消后的混乱状态反馈。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 423,
+      "id": "f3:0014",
+      "span": 0,
+      "before": "大混乱主题曲",
+      "after": "{{term:internal:大混乱のテーマ}}",
+      "reason": "原文为独立曲目完整名称；不将曲目等同战斗状态，默认继承混乱用词。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1394,
+      "id": "6f:0019",
+      "span": 1,
+      "before": "数回合后会自爆。",
+      "after": "数回合后会{{term:internal:じばく}}。",
+      "reason": "上一片段明确施加自爆状态，本片段描述该状态数回合后自爆的结果；沿用状态基础术语。"
+    }
+  ]
+}

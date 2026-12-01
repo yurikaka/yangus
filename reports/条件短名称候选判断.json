@@ -1,0 +1,82 @@
+{
+  "scope": "条件短名称入库后，对精确扫描剩余候选逐条判断；不覆盖其他扫描盲区。",
+  "entries": [
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "81:0183",
+      "candidate": "封印",
+      "status": "待机制证据",
+      "reason": "魔法封印解除的反馈，尚未确认是否为与条件表相同的异常状态。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "82:0006",
+      "candidate": "からぶり",
+      "status": "不绑定",
+      "reason": "特鲁尼克指导主动挥空以引诱敌人，属于动作而非确认的打空状态。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "82:0458",
+      "candidate": "封印",
+      "status": "不绑定",
+      "reason": "莫力用力量锁住教程指令，指菜单限制而非角色封印异常状态。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "82:0502",
+      "candidate": "封印",
+      "status": "不绑定",
+      "reason": "莫力暂时禁用吸入指令，指菜单限制而非角色封印异常状态。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "82:0540",
+      "candidate": "封印",
+      "status": "不绑定",
+      "reason": "莫力解除教学中的指令限制，非角色封印异常状态。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0367",
+      "candidate": "じばく",
+      "status": "不绑定",
+      "reason": "怪物谈论自爆动作，尚无证据等同自爆状态标签。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0986",
+      "candidate": "からぶり",
+      "status": "待机制证据",
+      "reason": "描述趁目标攻击落空时收服，是否等同可施加的打空状态需要机制证据。"
+    },
+    {
+      "file": "translation/mov_scripts/mov01_11.json",
+      "id": "#7",
+      "candidate": "透明",
+      "status": "不绑定",
+      "reason": "字幕形容透明的男人外观，不是战斗条件表透明状态。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0418",
+      "candidate": "踊り",
+      "status": "不绑定",
+      "reason": "原文描述会跳舞或擅长舞蹈的魔物；踊り仅出现在道具踊り草中，不能等同战斗异常状态。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:0426",
+      "candidate": "踊り",
+      "status": "不绑定",
+      "reason": "原文描述会跳舞或擅长舞蹈的魔物；踊り仅出现在道具踊り草中，不能等同战斗异常状态。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:4018",
+      "candidate": "踊り",
+      "status": "不绑定",
+      "reason": "原文描述会跳舞或擅长舞蹈的魔物；踊り仅出现在道具踊り草中，不能等同战斗异常状态。"
+    }
+  ]
+}

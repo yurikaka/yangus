@@ -1,6 +1,6 @@
 {
-  "source_sha256": "89ba5dfebdeee392d6e0e7e49681784753b67a7c45f6ed6f46167ef0e8f36626",
-  "scope": "覆盖重叠扫描当前候选；沿用已有逐项语境判断，不代表所有未收录或异体名称已覆盖。",
+  "source_sha256": "08b9d4f375f54258e8c30323b8403afca446e6ab834299a659010505b93e3f44",
+  "scope": "仅对当前重叠词条扫描候选作判断。 未收录名称、动态数据和异体仍可能漏检。",
   "entries": [
     {
       "path": "translation/part21_full_draft.json",
@@ -44,6 +44,14 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
+      "id": "81:0183",
+      "source_term": "封印",
+      "translation": "封印",
+      "decision": "待机制证据",
+      "reason": "魔法封印解除的反馈，尚未确认是否为与条件表相同的异常状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
       "id": "81:0312",
       "source_term": "ぶんれつ",
       "translation": "分裂",
@@ -60,6 +68,38 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
+      "id": "82:0006",
+      "source_term": "からぶり",
+      "translation": "打空",
+      "decision": "不绑定",
+      "reason": "特鲁尼克指导主动挥空以引诱敌人，属于动作而非确认的打空状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0458",
+      "source_term": "封印",
+      "translation": "封印",
+      "decision": "不绑定",
+      "reason": "莫力用力量锁住教程指令，指菜单限制而非角色封印异常状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0502",
+      "source_term": "封印",
+      "translation": "封印",
+      "decision": "不绑定",
+      "reason": "莫力暂时禁用吸入指令，指菜单限制而非角色封印异常状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "82:0540",
+      "source_term": "封印",
+      "translation": "封印",
+      "decision": "不绑定",
+      "reason": "莫力解除教学中的指令限制，非角色封印异常状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
       "id": "8c:0125",
       "source_term": "つきとばし",
       "translation": "撞飞",
@@ -68,11 +108,59 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
+      "id": "8c:0367",
+      "source_term": "じばく",
+      "translation": "自爆",
+      "decision": "不绑定",
+      "reason": "怪物谈论自爆动作，尚无证据等同自爆状态标签。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0418",
+      "source_term": "踊り",
+      "translation": "跳舞",
+      "decision": "不绑定",
+      "reason": "原文描述会跳舞或擅长舞蹈的魔物；踊り仅出现在道具踊り草中，不能等同战斗异常状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0426",
+      "source_term": "踊り",
+      "translation": "跳舞",
+      "decision": "不绑定",
+      "reason": "原文描述会跳舞或擅长舞蹈的魔物；踊り仅出现在道具踊り草中，不能等同战斗异常状态。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:0986",
+      "source_term": "からぶり",
+      "translation": "打空",
+      "decision": "待机制证据",
+      "reason": "描述趁目标攻击落空时收服，是否等同可施加的打空状态需要机制证据。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
       "id": "8c:1720",
       "source_term": "ジャンプ",
       "translation": "跳跃",
       "decision": "不绑定",
       "reason": "舞蹈动作，不是招式名称。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:4018",
+      "source_term": "踊り",
+      "translation": "跳舞",
+      "decision": "不绑定",
+      "reason": "原文描述会跳舞或擅长舞蹈的魔物；踊り仅出现在道具踊り草中，不能等同战斗异常状态。"
+    },
+    {
+      "path": "translation/mov_scripts/mov01_11.json",
+      "id": "#7",
+      "source_term": "透明",
+      "translation": "透明",
+      "decision": "不绑定",
+      "reason": "字幕形容透明的男人外观，不是战斗条件表透明状态。"
     }
   ]
 }

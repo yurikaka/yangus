@@ -3,7 +3,7 @@ from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso
+import audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
 class TermTokenTests(unittest.TestCase):
@@ -378,6 +378,35 @@ class TermTokenTests(unittest.TestCase):
   registry=term_tokens.load_registry();registry['internal']['大混乱状態'][1]='新简称'
   row=json.loads((ROOT/'translation/part21_full_draft.json').read_text(encoding='utf-8'))[3727]
   self.assertIn('新简称的伙伴',term_tokens.expand(row['translation'],registry))
+ def test_status_label_updates_full_name_and_raw_edit(self):
+  registry=term_tokens.load_registry();registry['internal']['睡眠']=['新睡眠']
+  self.assertEqual(term_tokens.expand('{{term:internal:睡眠状態|0}}',registry),'新睡眠状态')
+  registry['internal']['毒']=['新毒']
+  self.assertEqual(term_tokens.expand('{{term:internal:毒状態|0}}',registry),'中新毒状态')
+  data,_=sample();edit={'id':'83:0000','offset':0,'source_hex':'58','translation':'X'}
+  self.assertEqual(rebuild_message_table.rebuild(data,[edit]),data)
+  edit['translation']='新毒';rebuilt=rebuild_message_table.rebuild(data,[edit])
+  record=next(e for e in message_table.parse(rebuilt)['messages'] if e['id']=='83:0000')
+  self.assertEqual(bytes.fromhex(record['raw_hex']),'新毒\n'.encode('utf-8'))
+ def test_condition_labels_and_contexts_update_from_glossary(self):
+  registry=term_tokens.load_registry()
+  registry['internal']['睡眠']=['新眠']
+  self.assertEqual(term_tokens.expand('{{term:internal:睡眠状態|0}}',registry),'新眠状态')
+  self.assertEqual(term_tokens.expand('{{term:internal:睡眠ガス}}',registry),'新眠气体')
+  registry['internal']['倍速'][1]='新速度'
+  rows=json.loads((ROOT/'translation/menu_settings_draft.json').read_text(encoding='utf-8'))
+  self.assertIn('新速度',term_tokens.expand(rows[144]['translation'],registry))
+  changes=json.loads((ROOT/'reports/条件名称表状态术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(changes),21)
+  contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(contexts),20)
+ def test_equivalence_only_allows_the_declared_identity_raw_edit(self):
+  path='translation/part21_full_draft.json'
+  extra=verify_term_conversion_equivalence.IDENTITY_RAW_ADDITIONS[path][0]
+  self.assertTrue(verify_term_conversion_equivalence.equivalent_entries(path,[],[extra]))
+  self.assertFalse(verify_term_conversion_equivalence.equivalent_entries(path,[],[{**extra,'translation':'新毒'}]))
+  self.assertFalse(verify_term_conversion_equivalence.equivalent_entries(path,[],[extra,extra]))
+  self.assertFalse(verify_term_conversion_equivalence.equivalent_entries(path,[{'id':'e9:0015'}],[{'id':'e9:0015'},extra]))
  def test_split_term_can_span_game_text_fragments(self):
   self.registry['internal']['地下水道']=['诡异地下水道']
   first='{{term:internal:地下水道#0:2}}'; second='{{term:internal:地下水道#2:}}'

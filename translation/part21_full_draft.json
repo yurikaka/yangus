@@ -8367,7 +8367,7 @@
     "id": "6f:0019",
     "span": 1,
     "source": "数ターン後にじばくさせるぞ。",
-    "translation": "数回合后会自爆。"
+    "translation": "数回合后会{{term:internal:じばく}}。"
   },
   {
     "id": "6f:0020",
@@ -20595,19 +20595,19 @@
     "id": "e9:0000",
     "span": 0,
     "source": "睡眠",
-    "translation": "睡眠"
+    "translation": "{{term:internal:睡眠}}"
   },
   {
     "id": "e9:0001",
     "span": 0,
     "source": "混乱",
-    "translation": "混乱"
+    "translation": "{{term:internal:混乱}}"
   },
   {
     "id": "e9:0002",
     "span": 0,
     "source": "封印",
-    "translation": "封印"
+    "translation": "{{term:internal:封印}}"
   },
   {
     "id": "e9:0003",
@@ -20619,19 +20619,19 @@
     "id": "e9:0004",
     "span": 0,
     "source": "めつぶし",
-    "translation": "目盲"
+    "translation": "{{term:internal:めつぶし}}"
   },
   {
     "id": "e9:0005",
     "span": 0,
     "source": "鉄化",
-    "translation": "铁化"
+    "translation": "{{term:internal:鉄化}}"
   },
   {
     "id": "e9:0006",
     "span": 0,
     "source": "氷結",
-    "translation": "冰冻"
+    "translation": "{{term:internal:氷結}}"
   },
   {
     "id": "e9:0007",
@@ -20643,37 +20643,37 @@
     "id": "e9:0008",
     "span": 0,
     "source": "踊り",
-    "translation": "跳舞"
+    "translation": "{{term:internal:踊り}}"
   },
   {
     "id": "e9:0009",
     "span": 0,
     "source": "おびえ",
-    "translation": "恐惧"
+    "translation": "{{term:internal:おびえ}}"
   },
   {
     "id": "e9:0010",
     "span": 0,
     "source": "うしろむき",
-    "translation": "背向"
+    "translation": "{{term:internal:うしろむき}}"
   },
   {
     "id": "e9:0011",
     "span": 0,
     "source": "からぶり",
-    "translation": "打空"
+    "translation": "{{term:internal:からぶり}}"
   },
   {
     "id": "e9:0012",
     "span": 0,
     "source": "はりつけ",
-    "translation": "定身"
+    "translation": "{{term:internal:はりつけ}}"
   },
   {
     "id": "e9:0013",
     "span": 0,
     "source": "じばく",
-    "translation": "自爆"
+    "translation": "{{term:internal:じばく}}"
   },
   {
     "id": "e9:0014",
@@ -20685,55 +20685,55 @@
     "id": "e9:0016",
     "span": 0,
     "source": "大防御",
-    "translation": "大防御"
+    "translation": "{{term:internal:大防御}}"
   },
   {
     "id": "e9:0017",
     "span": 0,
     "source": "攻撃力アップ",
-    "translation": "攻击力提升"
+    "translation": "{{term:internal:攻撃力アップ}}"
   },
   {
     "id": "e9:0018",
     "span": 0,
     "source": "倍速",
-    "translation": "倍速"
+    "translation": "{{term:internal:倍速|0}}"
   },
   {
     "id": "e9:0019",
     "span": 0,
     "source": "透明",
-    "translation": "透明"
+    "translation": "{{term:internal:透明}}"
   },
   {
     "id": "e9:0020",
     "span": 0,
     "source": "逃走中",
-    "translation": "逃跑中"
+    "translation": "{{term:internal:逃走中}}"
   },
   {
     "id": "e9:0021",
     "span": 0,
     "source": "逃走中",
-    "translation": "逃跑中"
+    "translation": "{{term:internal:逃走中}}"
   },
   {
     "id": "e9:0022",
     "span": 0,
     "source": "杖所持",
-    "translation": "持有杖"
+    "translation": "{{term:internal:杖所持}}"
   },
   {
     "id": "e9:0023",
     "span": 0,
     "source": "ＨＰ減",
-    "translation": "ＨＰ减少"
+    "translation": "{{term:internal:ＨＰ減}}"
   },
   {
     "id": "e9:0024",
     "span": 0,
     "source": "平常時",
-    "translation": "平常"
+    "translation": "{{term:internal:平常時}}"
   },
   {
     "id": "e9:0025",
@@ -29310,5 +29310,11 @@
     "source_hex": "c397",
     "suffix_hex": "c397",
     "translation": "同时按住"
+  },
+  {
+    "id": "e9:0015",
+    "offset": 0,
+    "source_hex": "e6af92",
+    "translation": "{{term:internal:毒}}"
   }
 ]
