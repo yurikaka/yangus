@@ -6,8 +6,16 @@ sys.path.insert(0,str(ROOT/'tools'))
 import audit_glossary_scope,audit_cross_span_proper_names,verify_compound_name_reviews,tokenize_terminology,audit_kana_variants,audit_texture_glossary,audit_overlapping_literal_terms,audit_monster_family_fragments,audit_source_names_different_translation,summarize_source_name_reviews,verify_name_table_review_snapshot,term_tokens,patch_mov_subtitles,rebuild_message_table,message_table,verify_longer_glossary_only_iso,verify_term_conversion_equivalence
 from test_message_table import sample
 
-def registry_before_accessories_cleanup(registry):
+def registry_before_effects_cleanup(registry):
  old=copy.deepcopy(registry)
+ report=json.loads((ROOT/'reports/名称表中普通道具效果退出术语管理.json').read_text(encoding='utf-8'))
+ for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
+ for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
+ for e in report['atlas_changes']:old['atlas'][e['source']]=[e['before']]
+ return old
+
+def registry_before_accessories_cleanup(registry):
+ old=registry_before_effects_cleanup(registry)
  report=json.loads((ROOT/'reports/名称表中普通饰品效果退出术语管理.json').read_text(encoding='utf-8'))
  for e in report['removed_entries']:old['internal'][e['source']]=e['translations']
  for e in report['glossary_changes']:old['internal'][e['source']][e['variant']]=e['before']
@@ -738,6 +746,15 @@ class TermTokenTests(unittest.TestCase):
    self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
   registry['atlas']['ゲルダ']=['新歌尔达']
   self.assertEqual(term_tokens.expand('{{term:internal:ゲルダのピアス}}',registry),'新歌尔达的耳环')
+ def test_generic_item_effects_removed_and_skill_kept(self):
+  registry=term_tokens.load_registry();old=registry_before_effects_cleanup(registry)
+  report=json.loads((ROOT/'reports/名称表中普通道具效果退出术语管理.json').read_text(encoding='utf-8'))
+  self.assertTrue({e['source'] for e in report['removed_entries']}.isdisjoint(registry['internal']))
+  for e in report['glossary_changes']+report['atlas_changes']+report['changes']:
+   self.assertEqual(term_tokens.expand(e['before'],old),term_tokens.expand(e['after'],registry))
+  rows=[e['after'] for e in report['changes'] if '{{term:internal:ぶんれつ}}' in e['after']]
+  self.assertTrue(rows);registry['internal']['ぶんれつ']=['新技能']
+  self.assertTrue(all('新技能' in term_tokens.expand(t,registry) for t in rows))
  def test_generic_accessory_descriptions_removed_without_output_changes(self):
   registry=term_tokens.load_registry();old=registry_before_accessories_cleanup(registry)
   report=json.loads((ROOT/'reports/名称表中普通饰品效果退出术语管理.json').read_text(encoding='utf-8'))

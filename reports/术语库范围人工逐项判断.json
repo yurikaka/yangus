@@ -1518,27 +1518,6 @@
     },
     {
       "domain": "internal",
-      "source": "安眠の壷",
-      "category": "道具",
-      "translations": [
-        "安眠之壶"
-      ],
-      "decision": "保留",
-      "reason": "游戏中具体道具、食材或剧情物品的既有名称，用于标识对应对象并统一译名。",
-      "evidence": {
-        "path": "/home/yurikaka/dev/yangus/translation/opening_events_draft.json",
-        "id": "83:0165",
-        "entries": [
-          323,
-          324,
-          325
-        ],
-        "source": "いろいろな色をした壷が　いくつも　おいてある。どうやら　モリーが　これらを　安眠の壷に改造したらしい……。",
-        "tagged": "这里放着好几个颜色各异的壶。看来{{term:atlas:モリー}}把这些壶改造成了{{term:internal:安眠の壷}}……"
-      }
-    },
-    {
-      "domain": "internal",
       "source": "上モリーの壷",
       "category": "道具",
       "translations": [

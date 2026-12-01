@@ -726,16 +726,6 @@
       "notes": "已有外部表只列日文且无中文；当前翻译沿用波波洛，未核实一手官方名。"
     },
     {
-      "source": "安眠の壷",
-      "translations": [
-        "安眠之壶"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "主文本4744审查及 translation/glossary_official.tsv 对照",
-      "notes": "共享场景中的 5 处均作“安眠之壶”；未发现独立界面名称，当前用语内部一致，不以此声称已核实官方。"
-    },
-    {
       "source": "モリーの壷",
       "translations": [
         "{{term:atlas:モリー}}之壶"
@@ -900,16 +890,6 @@
       "status": "项目暂定",
       "basis": "共享文本 83:0572、0573；全部术语及来源状态.tsv",
       "notes": "旧表有日文但无中文，来源状态 not-found；现为项目译法，不代表官方。"
-    },
-    {
-      "source": "保存の壷",
-      "translations": [
-        "保存之壶"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "共享文本 83:0664；translation/items_draft.json",
-      "notes": "现有道具表使用保存之壶；本条说明它能装非壶物品。未核实本作官方简体译名。"
     },
     {
       "source": "モリー",
@@ -1220,26 +1200,6 @@
       "disallowed_variants": [
         "犍陀多宝珠"
       ]
-    },
-    {
-      "source": "賢者の石",
-      "translations": [
-        "贤者之石"
-      ],
-      "category": "道具",
-      "status": "项目统一",
-      "basis": "物品表 4787 06:0003 和金库奖励 4742 83:1949",
-      "notes": "现行道具名与所有构建源中的同词片段一致。外部术语表已有日文记录，中文栏为空。"
-    },
-    {
-      "source": "値切りのお守り",
-      "translations": [
-        "砍价护符"
-      ],
-      "category": "道具",
-      "status": "项目统一",
-      "basis": "物品表 4787 03:0008 和金库奖励 4742 83:1954",
-      "notes": "现行道具名与所有构建源中的同词片段一致。外部术语表已有日文记录，中文栏为空。"
     },
     {
       "source": "正義のそろばん",
@@ -1782,16 +1742,6 @@
       ]
     },
     {
-      "source": "おびえの杖",
-      "translations": [
-        "恐惧之杖"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "4758:83:0140、0149、0154 和道具表现用；glossary_official.tsv 未找到对应中文",
-      "notes": "当前项目用名，暂未核实官方中文；若发现可靠对应日文的更高优先级来源再复核。"
-    },
-    {
       "source": "物質系",
       "translations": [
         "物质系"
@@ -1939,26 +1889,6 @@
       "category": "怪物",
       "status": "项目暂定",
       "basis": "4787:80:0273 名称表及 4767 配合提示，见 reports/烈火蛙等离子鼠配方图标与术语复核.json。",
-      "notes": "当前项目用名；旧外部词表该日文未提供中文。未宣称官方；后续以已约定优先级和日文对应核对。"
-    },
-    {
-      "source": "じばくの杖",
-      "translations": [
-        "自爆之杖"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "4787:0b:0019 名称表及 4767 配合提示，见 reports/烈火蛙等离子鼠配方图标与术语复核.json。",
-      "notes": "当前项目用名；旧外部词表该日文未提供中文。未宣称官方；后续以已约定优先级和日文对应核对。"
-    },
-    {
-      "source": "いかずちの杖",
-      "translations": [
-        "雷鸣之杖"
-      ],
-      "category": "道具",
-      "status": "项目暂定",
-      "basis": "4787:0b:0000 名称表及 4767 配合提示，见 reports/烈火蛙等离子鼠配方图标与术语复核.json。",
       "notes": "当前项目用名；旧外部词表该日文未提供中文。未宣称官方；后续以已约定优先级和日文对应核对。"
     },
     {
@@ -2259,16 +2189,6 @@
       "category": "道具",
       "status": "既有外部来源，待语境核查",
       "basis": "translation/glossary_official.tsv；状态 verified；https://dragon-quest.org/wiki/Seed_of_agility",
-      "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
-    },
-    {
-      "source": "賢者の杖",
-      "translations": [
-        "贤者法杖"
-      ],
-      "category": "道具",
-      "status": "既有外部来源，待语境核查",
-      "basis": "translation/glossary_official.tsv；状态 verified-alt-spelling；https://dragon-quest.org/wiki/Sage%27s_staff",
       "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
     },
     {
@@ -2612,36 +2532,6 @@
       "notes": "继承项目已有资料，不据此宣称官方简体译名；fandom繁体词在当前名册已有明确简体译法时保留现用译名。"
     },
     {
-      "source": "会心の矢",
-      "translations": [
-        "会心之箭"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "ラックのたね",
-      "translations": [
-        "幸运种子"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "はらぺこ草",
-      "translations": [
-        "饥饿草"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "ふこうのたね",
       "translations": [
         "不幸种子"
@@ -2662,29 +2552,9 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "あたらずの矢",
-      "translations": [
-        "落空之箭"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "影ぬいの矢",
       "translations": [
         "缚影箭"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "ふきとばしの矢",
-      "translations": [
-        "击飞箭"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -2772,26 +2642,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "祝福の壷",
-      "translations": [
-        "祝福之壶"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "弱化の壷",
-      "translations": [
-        "弱化之壶"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "へんげの壷",
       "translations": [
         "变化之壶"
@@ -2812,39 +2662,9 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "印の盾",
-      "translations": [
-        "印记之盾"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "大おやぶんの盾",
       "translations": [
         "大首领之盾"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "真紅の盾",
-      "translations": [
-        "深红之盾"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "チーズシールド",
-      "translations": [
-        "奶酪盾"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -2952,16 +2772,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "砂塵の槍",
-      "translations": [
-        "沙尘之枪"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "じごくのやいば",
       "translations": [
         "地狱之刃"
@@ -2975,16 +2785,6 @@
       "source": "スライムハンマー",
       "translations": [
         "{{term:atlas:スライム}}锤"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "突風の剣",
-      "translations": [
-        "疾风剑"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3192,16 +2992,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "うしろむきの巻物",
-      "translations": [
-        "背向卷轴"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "大部屋の巻物",
       "translations": [
         "大房间卷轴"
@@ -3232,39 +3022,9 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "中部屋の巻物",
-      "translations": [
-        "中房间卷轴"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "はりつけの巻物",
       "translations": [
         "定身卷轴"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "封印の巻物",
-      "translations": [
-        "封印卷轴"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "マヒの巻物",
-      "translations": [
-        "麻痹卷轴"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3285,16 +3045,6 @@
       "source": "レミーラの巻物",
       "translations": [
         "{{term:internal:レミーラ}}卷轴"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "黄金の杖",
-      "translations": [
-        "黄金之杖"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3372,16 +3122,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "げんじゅつの杖",
-      "translations": [
-        "幻术之杖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "こおりのいきの杖",
       "translations": [
         "{{term:internal:こおりのいき|1}}之杖"
@@ -3395,16 +3135,6 @@
       "source": "こごえる吹雪の杖",
       "translations": [
         "刺骨暴风雪之杖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "サギの杖",
-      "translations": [
-        "欺诈之杖"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3472,16 +3202,6 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "トンネルの杖",
-      "translations": [
-        "隧道之杖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "ドルイドの杖",
       "translations": [
         "{{term:atlas:ドルイド}}之杖"
@@ -3512,29 +3232,9 @@
       "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
     },
     {
-      "source": "場所替えの杖",
-      "translations": [
-        "换位之杖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
       "source": "バシルーラの杖",
       "translations": [
         "{{term:internal:バシルーラ}}之杖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "万能の杖",
-      "translations": [
-        "万能之杖"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
@@ -3555,46 +3255,6 @@
       "source": "ピオリムの杖",
       "translations": [
         "{{term:internal:ピオリム}}之杖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "封印の杖",
-      "translations": [
-        "封印之杖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "ふきとばしの杖",
-      "translations": [
-        "吹飞之杖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "ふこうの杖",
-      "translations": [
-        "不幸之杖"
-      ],
-      "category": "道具",
-      "status": "游戏道具名称表现用译名，待语义审查",
-      "basis": "translation/part21_full_draft.json 道具名称表",
-      "notes": "继承当前构建译文，不代表已核实官方译名；独立词条支持以后修订。"
-    },
-    {
-      "source": "ぶんれつの杖",
-      "translations": [
-        "{{term:internal:ぶんれつ}}之杖"
       ],
       "category": "道具",
       "status": "游戏道具名称表现用译名，待语义审查",
