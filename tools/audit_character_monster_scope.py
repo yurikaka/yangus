@@ -3,6 +3,7 @@
 import collections
 import hashlib
 import json
+import re
 import subprocess
 from pathlib import Path
 import audit_source_names_different_translation
@@ -14,6 +15,26 @@ OUTPUT = ROOT / 'reports/角色怪物名称表范围身份复核.json'
 MANUAL = ROOT / 'reports/神官司祭及树冰龙怪物身份复核.json'
 BASELINE = '218ae41140f4c47993712bbe8569814aecc6debd'
 CATEGORIES = {'怪物', '角色或怪物', '角色', '角色名', '人名'}
+
+
+def evidence_current(source, evidence, root=ROOT):
+    if not evidence.get('url') or not evidence.get('sha256'):
+        return False
+    cache = evidence.get('local_cache')
+    if not cache:
+        return True
+    path = (root / cache).resolve()
+    if not path.is_relative_to(root.resolve()) or not path.is_file():
+        return False
+    try:
+        raw = path.read_bytes()
+        page = json.loads(raw)
+        name_field = r'(?im)^\s*\|\s*(?:kanji|japanese|jpname)\s*=\s*' + re.escape(source) + r'\s*$'
+        return (hashlib.sha256(raw).hexdigest() == evidence['sha256']
+                and page.get('title') == evidence.get('page')
+                and bool(re.search(name_field, page.get('wikitext', ''))))
+    except (ValueError, OSError, TypeError):
+        return False
 
 
 def audit(entries, current, baseline, registry, manual=()):
@@ -57,7 +78,7 @@ def audit(entries, current, baseline, registry, manual=()):
         reviewed = by_source.get(source)
         current_review = bool(reviewed and reviewed.get('decision') == '保留' and reviewed.get('reason')
                               and all(reviewed.get(key) == value for key, value in snapshot.items())
-                              and reviewed.get('evidence', {}).get('url') and reviewed.get('evidence', {}).get('sha256')
+                              and evidence_current(source, reviewed.get('evidence', {}))
                               and not issues)
         result.append({**snapshot, 'status': '名称表身份匹配' if not issues else '待核对', 'issues': issues,
                        'scope_decision': '已核对保留' if current_review else '范围待判断',

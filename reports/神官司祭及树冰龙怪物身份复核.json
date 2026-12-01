@@ -1,5 +1,5 @@
 {
-  "method": "对可能误认为普通角色称谓的三项，以游戏名称表及日文DQ系列民间辞典逐项核对。",
+  "method": "对名称表中的角色、怪物词条，逐项核对游戏原文编号及DQ Wiki缓存中的精确日文名称；包括三项已单独阅读民间辞典的易混淆怪物。",
   "limitations": "民间辞典不是官方译名来源；该判断仅涉及怪物名称身份与范围。",
   "access_date": "2026-12-01",
   "entries": [
@@ -55,6 +55,1394 @@
         "url": "https://wikiwiki.jp/dqdic3rd/%E3%80%90%E6%A8%B9%E6%B0%B7%E3%81%AE%E7%AB%9C%E3%80%91",
         "sha256": "bfc46ce647dd10614be3e9749527aaac4a93a6b957b6e738838e356dcd395cfa",
         "excerpt": "Last-modified: 2026-04-01 (水) 21:45:16 これらのキーワードがハイライトされています： 概要 DQ8 スマホ版 3DS版 DQMSL 少年ヤンガス ライバルズ 概要 DQ8と少年ヤンガスに登場するモンスター。 【いばらドラゴン】 の上位種で 【ドラゴンブッシュ】 の下位種。 「樹氷」とは、濃い霧があまりの寒さに樹木の表面に凍り付き、樹木が真っ白に氷で覆われてしまう現象。 寒さを嫌う人間に怒った雪の精霊が樹氷から作り出した 【ドラゴン】 らしいが、これでは寒冷地に住む人々が別の意味で寒さを嫌う事だろう。 モンスターズではいばらドラゴンとドラゴンブッシュは登場できたのにこいつだけハブられた。 DQ8 下位種上位種ともども今作初登場。 【雪山地方】 南部や 【薬草園の洞窟】 に出現する。 元々（初めて訪れた時）は昼間の方が出現しやすいが、シナリオ終盤は雪山地方南部の夜間はやや出現しにくくなる。 いばらドラゴン同様に2匹以上のグループを作らず、当然なのだが雪山地方では単体だが出現体数が多い。 【ベホマラー】 を唱える他、 絡みつくイバラ で仲間1人の行動を封じてくるといった、かなり厄介な搦め手を使うテクニシャン。 こう書くとサポートモンスターに思えるが意外と戦闘能力は高く、実は 攻撃力 は上位のドラゴンブッシュより上だったりする。 更に同じ頃に同じエリアに出現するモンスターと比較すると HP が非常に高いのは、下位種のいばらドラゴンと同じ。中盤後半の強敵である。 補助呪文は効きづらいが、 【ヒャド系】 以外の攻撃呪文はよく効く。 【メラゾーマ】 や 【ドラゴン斬り】 等の 【炎系】 ・ドラゴン特効の 【呪文】 や 【特技】 で素早く倒そう。 落とす アイテム は通常枠で 【竜のうろこ】 （1/64）、レア枠で 【チェーンクロス】 （1/128）。 スマホ版 ゲーム全体に言えることだが、PS2版と比べて光の反射が抑えられている。 樹氷の竜はその影響をかなり受けており、樹氷というよりも「凍ったいばらドラゴン」のような見た目になった。 どぎつい水色のボディが高級感すらある暗めの水色になったため、これはこれでかっこいい。 3DS版 レア枠アイテムが 【こおりのやいば】 （確率は同じ）に変更された。 こおりのやいばは3DS版でも相変わらず非売品である事から、複数手に入れたいプレイヤーには狩られる対象となった。 ちなみにスマホ版でこおりのやいばを落としていた 【アイスビックル】 は、残念ながら 【鉄のツメ】 になった。こいつの使っているツメは樹氷"
+      }
+    },
+    {
+      "source": "シャーマン",
+      "category": "怪物",
+      "translations": [
+        "萨满"
+      ],
+      "ids": [
+        "80:0069"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "シャーマン",
+        "url": "https://dragon-quest.org/wiki/Heedoo_voodoo",
+        "sha256": "e0f0057044016ca139f23d7541b0479d1eb1815864c4bdde87834200d92d7e5a",
+        "local_cache": "references/dqwiki_cache/Heedoo%20voodoo.json",
+        "page": "Heedoo voodoo"
+      }
+    },
+    {
+      "source": "さまようよろい",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:さまようよろい}}"
+      ],
+      "ids": [
+        "80:0075"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "さまようよろい",
+        "url": "https://dragon-quest.org/wiki/Restless_armour",
+        "sha256": "ea0a5a1fe40e64bd86a3d035795c76e591141f4220bf6cb456e9076ed4352d96",
+        "local_cache": "references/dqwiki_cache/Restless%20armour.json",
+        "page": "Restless armour"
+      }
+    },
+    {
+      "source": "シドー",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:シドー}}"
+      ],
+      "ids": [
+        "80:0081"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "シドー",
+        "url": "https://dragon-quest.org/wiki/Malroth",
+        "sha256": "e08cd1931ad15d36e5416b347c3366969ca1b3d87b3fe6183c68177dd50d786e",
+        "local_cache": "references/dqwiki_cache/Malroth.json",
+        "page": "Malroth"
+      }
+    },
+    {
+      "source": "おおナメクジ",
+      "category": "怪物",
+      "translations": [
+        "巨型蛞蝓"
+      ],
+      "ids": [
+        "80:0082"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "おおナメクジ",
+        "url": "https://dragon-quest.org/wiki/Maulusc",
+        "sha256": "86e3fae4e775729631a6de05d3ce4cf6ff10ba862293c59ea9508d5c063fd9e4",
+        "local_cache": "references/dqwiki_cache/Maulusc.json",
+        "page": "Maulusc"
+      }
+    },
+    {
+      "source": "スカイフロッグ",
+      "category": "怪物",
+      "translations": [
+        "天空蛙"
+      ],
+      "ids": [
+        "80:0083"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "スカイフロッグ",
+        "url": "https://dragon-quest.org/wiki/Floating_bloater",
+        "sha256": "22a7637eb1351cc52a988f5fba7d4d2447d986bc2bea6ec798bb24bae9561075",
+        "local_cache": "references/dqwiki_cache/Floating%20bloater.json",
+        "page": "Floating bloater"
+      }
+    },
+    {
+      "source": "さそりかまきり",
+      "category": "角色或怪物",
+      "translations": [
+        "蝎子螳螂"
+      ],
+      "ids": [
+        "80:0084"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "さそりかまきり",
+        "url": "https://dragon-quest.org/wiki/Preying_mantis",
+        "sha256": "31593d60700f18553c1e155196b45e502730686b8ccc615b7a17c0df872a5166",
+        "local_cache": "references/dqwiki_cache/Preying%20mantis.json",
+        "page": "Preying mantis"
+      }
+    },
+    {
+      "source": "がいこつけんし",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:がいこつけんし}}"
+      ],
+      "ids": [
+        "80:0085"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "がいこつけんし",
+        "url": "https://dragon-quest.org/wiki/Skeleton_swordsman_%28Dragon_Quest_IV%29",
+        "sha256": "6215028f4d341c3abfeb1908f51a79c2807f571d3c24cfe76a6529b2e0ba3dc7",
+        "local_cache": "references/dqwiki_cache/Skeleton%20swordsman%20%28Dragon%20Quest%20IV%29.json",
+        "page": "Skeleton swordsman (Dragon Quest IV)"
+      }
+    },
+    {
+      "source": "ぐんたいアリ",
+      "category": "怪物",
+      "translations": [
+        "军队蚁"
+      ],
+      "ids": [
+        "80:0092"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ぐんたいアリ",
+        "url": "https://dragon-quest.org/wiki/Army_ant",
+        "sha256": "a11ab4f5899e6a277d98aa338444bbfc42daf11df1aab8d2c32e6dedea0e785b",
+        "local_cache": "references/dqwiki_cache/Army%20ant.json",
+        "page": "Army ant"
+      }
+    },
+    {
+      "source": "ミルドラース",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ミルドラース}}"
+      ],
+      "ids": [
+        "80:0093",
+        "80:0304"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ミルドラース",
+        "url": "https://dragon-quest.org/wiki/Nimzo",
+        "sha256": "04343697a8bada14f5257b564656834f4e958efc84ee499a51037eb23bc6cb70",
+        "local_cache": "references/dqwiki_cache/Nimzo.json",
+        "page": "Nimzo"
+      }
+    },
+    {
+      "source": "ガーゴイル",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ガーゴイル}}"
+      ],
+      "ids": [
+        "80:0095"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ガーゴイル",
+        "url": "https://dragon-quest.org/wiki/Gargoyle",
+        "sha256": "6f6f81419a54e8c9b9d4895dceaf8f7f64a0e21c17d612c2c8cdaa715603295d",
+        "local_cache": "references/dqwiki_cache/Gargoyle.json",
+        "page": "Gargoyle"
+      }
+    },
+    {
+      "source": "テンツク",
+      "category": "角色或怪物",
+      "translations": [
+        "打击蛞蝓"
+      ],
+      "ids": [
+        "80:0103"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "テンツク",
+        "url": "https://dragon-quest.org/wiki/Slugger",
+        "sha256": "44fb6a8c973db7c4163f6c6eb803d553db5126ce47585176b208ecb29061ef99",
+        "local_cache": "references/dqwiki_cache/Slugger.json",
+        "page": "Slugger"
+      }
+    },
+    {
+      "source": "バーサーカー",
+      "category": "怪物",
+      "translations": [
+        "狂战士"
+      ],
+      "ids": [
+        "80:0104"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "バーサーカー",
+        "url": "https://dragon-quest.org/wiki/Berserker",
+        "sha256": "328da5044930df7462282fe6bd6347746c7d5c849695315d18fc7f052761b3aa",
+        "local_cache": "references/dqwiki_cache/Berserker.json",
+        "page": "Berserker"
+      }
+    },
+    {
+      "source": "ラストテンツク",
+      "category": "角色或怪物",
+      "translations": [
+        "终极{{term:internal:テンツク}}"
+      ],
+      "ids": [
+        "80:0108"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ラストテンツク",
+        "url": "https://dragon-quest.org/wiki/Sluggerslaught",
+        "sha256": "ad91ae7364d2b90c64d907f34e5fd06719b7c4ffb0860f4133f9a68a07d65242",
+        "local_cache": "references/dqwiki_cache/Sluggerslaught.json",
+        "page": "Sluggerslaught"
+      }
+    },
+    {
+      "source": "ファーラット",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ファーラット}}"
+      ],
+      "ids": [
+        "80:0118"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ファーラット",
+        "url": "https://dragon-quest.org/wiki/Feralball",
+        "sha256": "78e63a96d69693fc801a3fe69279d90e6b90c879df4203aa9ac3c936af4c2b99",
+        "local_cache": "references/dqwiki_cache/Feralball.json",
+        "page": "Feralball"
+      }
+    },
+    {
+      "source": "オニオーン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:オニオーン}}"
+      ],
+      "ids": [
+        "80:0119"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "オニオーン",
+        "url": "https://dragon-quest.org/wiki/Ornery_onion",
+        "sha256": "55a3f32708f93a3c6367eaf22ac6c399382d7527a8d0ac061dbc0baa632251c4",
+        "local_cache": "references/dqwiki_cache/Ornery%20onion.json",
+        "page": "Ornery onion"
+      }
+    },
+    {
+      "source": "ゾンビマスター",
+      "category": "怪物",
+      "translations": [
+        "僵尸操纵者"
+      ],
+      "ids": [
+        "80:0122"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ゾンビマスター",
+        "url": "https://dragon-quest.org/wiki/Voodoogooder",
+        "sha256": "1a48c873f1ec07fdc19c19467f1a8c8a0d972147023888ac2f5a7dce55150922",
+        "local_cache": "references/dqwiki_cache/Voodoogooder.json",
+        "page": "Voodoogooder"
+      }
+    },
+    {
+      "source": "マクロベータ",
+      "category": "怪物",
+      "translations": [
+        "马克洛贝塔"
+      ],
+      "ids": [
+        "80:0123"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "マクロベータ",
+        "url": "https://dragon-quest.org/wiki/Troobloovoodoo",
+        "sha256": "e23a44ea1024ae37dd071918b0918ca1af3a65dd1629dfc82a80e971f39b2556",
+        "local_cache": "references/dqwiki_cache/Troobloovoodoo.json",
+        "page": "Troobloovoodoo"
+      }
+    },
+    {
+      "source": "ヘルジュラシック",
+      "category": "角色或怪物",
+      "translations": [
+        "地狱猛龙"
+      ],
+      "ids": [
+        "80:0134"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ヘルジュラシック",
+        "url": "https://dragon-quest.org/wiki/Dragster",
+        "sha256": "966eeab60b663cd5987236fd465e59b4d625ef82b479f9221caf28bb81ca95bc",
+        "local_cache": "references/dqwiki_cache/Dragster.json",
+        "page": "Dragster"
+      }
+    },
+    {
+      "source": "うみうし",
+      "category": "怪物",
+      "translations": [
+        "海蛞蝓"
+      ],
+      "ids": [
+        "80:0138"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "うみうし",
+        "url": "https://dragon-quest.org/wiki/Merlusc",
+        "sha256": "25619a566954236d7b87202d477a3de36723dd89be8db08b64c1e485fb3ba153",
+        "local_cache": "references/dqwiki_cache/Merlusc.json",
+        "page": "Merlusc"
+      }
+    },
+    {
+      "source": "ファイヤーケロッグ",
+      "category": "怪物",
+      "translations": [
+        "烈火蛙"
+      ],
+      "ids": [
+        "80:0139"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ファイヤーケロッグ",
+        "url": "https://dragon-quest.org/wiki/Blistering_bloater",
+        "sha256": "6678995e62b3f206ec2d5bf496f82c8fb3ded3e441f6529a13ad6bcb81cfaa62",
+        "local_cache": "references/dqwiki_cache/Blistering%20bloater.json",
+        "page": "Blistering bloater"
+      }
+    },
+    {
+      "source": "デーモントード",
+      "category": "角色或怪物",
+      "translations": [
+        "恶魔蟾蜍"
+      ],
+      "ids": [
+        "80:0140"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "デーモントード",
+        "url": "https://dragon-quest.org/wiki/Blighted_bloater",
+        "sha256": "db1b0da94f22f743a99a320ac0374735e3a8b6d1d113c4808eb9001f032e4b50",
+        "local_cache": "references/dqwiki_cache/Blighted%20bloater.json",
+        "page": "Blighted bloater"
+      }
+    },
+    {
+      "source": "キラーマンティス",
+      "category": "角色或怪物",
+      "translations": [
+        "杀手螳螂"
+      ],
+      "ids": [
+        "80:0141"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "キラーマンティス",
+        "url": "https://dragon-quest.org/wiki/Slaying_mantis",
+        "sha256": "5e5e31d813ce5bd1668d8f18bb23d225dfecefe1541eae0fe221ecd41ec15c83",
+        "local_cache": "references/dqwiki_cache/Slaying%20mantis.json",
+        "page": "Slaying mantis"
+      }
+    },
+    {
+      "source": "メダパニシックル",
+      "category": "角色或怪物",
+      "translations": [
+        "{{term:internal:メダパニ}}镰刀"
+      ],
+      "ids": [
+        "80:0142"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "メダパニシックル",
+        "url": "https://dragon-quest.org/wiki/Compos_mantis",
+        "sha256": "663854999fb42e0173534798f008c4212918694ad7c4bca87881f614f23bdde8",
+        "local_cache": "references/dqwiki_cache/Compos%20mantis.json",
+        "page": "Compos mantis"
+      }
+    },
+    {
+      "source": "モコモコじゅう",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:モコモコじゅう}}"
+      ],
+      "ids": [
+        "80:0155"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "モコモコじゅう",
+        "url": "https://dragon-quest.org/wiki/Rotten_cotton",
+        "sha256": "af604c4cb2a210296420153f805211c2c466d0c9c9c4ff007154fb6516fb885d",
+        "local_cache": "references/dqwiki_cache/Rotten%20cotton.json",
+        "page": "Rotten cotton"
+      }
+    },
+    {
+      "source": "ケダモン",
+      "category": "角色或怪物",
+      "translations": [
+        "猛兽怪"
+      ],
+      "ids": [
+        "80:0156"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ケダモン",
+        "url": "https://dragon-quest.org/wiki/Feralbeast",
+        "sha256": "f3db6ba7a42273ea8b8a7bf054460c87fbfc1c4c44236199527ebdabbe51e422",
+        "local_cache": "references/dqwiki_cache/Feralbeast.json",
+        "page": "Feralbeast"
+      }
+    },
+    {
+      "source": "ゆうれい",
+      "category": "怪物",
+      "translations": [
+        "幽灵"
+      ],
+      "ids": [
+        "80:0157"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ゆうれい",
+        "url": "https://dragon-quest.org/wiki/Spirit",
+        "sha256": "231375a7e4e633c808dfce928e7df6b10a77024ac84f1e77acaac01517314664",
+        "local_cache": "references/dqwiki_cache/Spirit.json",
+        "page": "Spirit"
+      }
+    },
+    {
+      "source": "ホロゴースト",
+      "category": "怪物",
+      "translations": [
+        "残暴{{term:atlas:ゴースト}}"
+      ],
+      "ids": [
+        "80:0160"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ホロゴースト",
+        "url": "https://dragon-quest.org/wiki/Silhouette",
+        "sha256": "120f23e613f5b04b00618ac1a523c230d6b8d7f832848e4bcd517a07c9864511",
+        "local_cache": "references/dqwiki_cache/Silhouette.json",
+        "page": "Silhouette"
+      }
+    },
+    {
+      "source": "ぐんたいガニ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ぐんたいガニ}}"
+      ],
+      "ids": [
+        "80:0163"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ぐんたいガニ",
+        "url": "https://dragon-quest.org/wiki/Crabid",
+        "sha256": "4722a8ee0b92a98327b5e88e861cfb6487adc6e081e62df59e9d322dd6012905",
+        "local_cache": "references/dqwiki_cache/Crabid.json",
+        "page": "Crabid"
+      }
+    },
+    {
+      "source": "プラチナキング",
+      "category": "角色或怪物",
+      "translations": [
+        "白金王"
+      ],
+      "ids": [
+        "80:0169"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "プラチナキング",
+        "url": "https://dragon-quest.org/wiki/Platinum_king_jewel",
+        "sha256": "8afb6b771c4e718c65a60d7dd820fc06753a0711316cee504ed2513583580a3a",
+        "local_cache": "references/dqwiki_cache/Platinum%20king%20jewel.json",
+        "page": "Platinum king jewel"
+      }
+    },
+    {
+      "source": "アイアンアント",
+      "category": "怪物",
+      "translations": [
+        "{{term:internal:アンアン}}"
+      ],
+      "ids": [
+        "80:0172"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "アイアンアント",
+        "url": "https://dragon-quest.org/wiki/Iron_ant",
+        "sha256": "08585a42c73a414b7c4a912683e607a319edbd3e61d737dcb834332caf6bf65f",
+        "local_cache": "references/dqwiki_cache/Iron%20ant.json",
+        "page": "Iron ant"
+      }
+    },
+    {
+      "source": "ラリホーアント",
+      "category": "怪物",
+      "translations": [
+        "{{term:internal:ラリホー}}蚁"
+      ],
+      "ids": [
+        "80:0173"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ラリホーアント",
+        "url": "https://dragon-quest.org/wiki/Somnol_ant",
+        "sha256": "ef7bd2ac28ff21029ca436047fd6f639b68b5c717e9c3c6429650e08864531ae",
+        "local_cache": "references/dqwiki_cache/Somnol%20ant.json",
+        "page": "Somnol ant"
+      }
+    },
+    {
+      "source": "ベビーサタン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ベビーサタン}}"
+      ],
+      "ids": [
+        "80:0175"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ベビーサタン",
+        "url": "https://dragon-quest.org/wiki/Imp",
+        "sha256": "7f6075bf802c27fafd33706a3131a8f820ba0685e293783a783ce1401b464fa5",
+        "local_cache": "references/dqwiki_cache/Imp.json",
+        "page": "Imp"
+      }
+    },
+    {
+      "source": "スーパーテンツク",
+      "category": "角色或怪物",
+      "translations": [
+        "超级{{term:internal:テンツク}}"
+      ],
+      "ids": [
+        "80:0176"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "スーパーテンツク",
+        "url": "https://dragon-quest.org/wiki/Sluggernaut",
+        "sha256": "965c801bd87f6b9bdbe0fba479a18409657e33a273913d886a07b8ca10e642af",
+        "local_cache": "references/dqwiki_cache/Sluggernaut.json",
+        "page": "Sluggernaut"
+      }
+    },
+    {
+      "source": "笑いぶくろ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:わらいぶくろ}}"
+      ],
+      "ids": [
+        "80:0180"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "笑いぶくろ",
+        "url": "https://dragon-quest.org/wiki/Bag_o%27_laughs",
+        "sha256": "33b7c79c6fbdac789fa18d0c46de28e94eb5c801ffce2fb84a0a2d8c9a2d31c6",
+        "local_cache": "references/dqwiki_cache/Bag%20o%27%20laughs.json",
+        "page": "Bag o' laughs"
+      }
+    },
+    {
+      "source": "パペットマン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:パペットマン}}"
+      ],
+      "ids": [
+        "80:0181"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "パペットマン",
+        "url": "https://dragon-quest.org/wiki/Magic_marionette",
+        "sha256": "cb7bf1bd76bb47e76afb8bd13d0142164482d703eaa4c7d55cd6b8232a6e8ecb",
+        "local_cache": "references/dqwiki_cache/Magic%20marionette.json",
+        "page": "Magic marionette"
+      }
+    },
+    {
+      "source": "たまねぎマン",
+      "category": "角色或怪物",
+      "translations": [
+        "洋葱侠"
+      ],
+      "ids": [
+        "80:0183"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "たまねぎマン",
+        "url": "https://dragon-quest.org/wiki/Loathsome_leek",
+        "sha256": "f779051467b85ace701b82919554fd72b38e125352ec07c71a1b54fb7c977fa0",
+        "local_cache": "references/dqwiki_cache/Loathsome%20leek.json",
+        "page": "Loathsome leek"
+      }
+    },
+    {
+      "source": "コロプリースト",
+      "category": "角色或怪物",
+      "translations": [
+        "小祭司"
+      ],
+      "ids": [
+        "80:0188"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "コロプリースト",
+        "url": "https://dragon-quest.org/wiki/Epipany",
+        "sha256": "96e93299cad7f96e675375a54a7d5adc37e46ae2295fe7bd5cbce2bd60a6d124",
+        "local_cache": "references/dqwiki_cache/Epipany.json",
+        "page": "Epipany"
+      }
+    },
+    {
+      "source": "プチプリースト",
+      "category": "角色或怪物",
+      "translations": [
+        "迷你祭司"
+      ],
+      "ids": [
+        "80:0189"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "プチプリースト",
+        "url": "https://dragon-quest.org/wiki/Conkuisitor",
+        "sha256": "d1140bfe261a11bdf54330854128b540779f545ad4ea9911112f1a30ec495193",
+        "local_cache": "references/dqwiki_cache/Conkuisitor.json",
+        "page": "Conkuisitor"
+      }
+    },
+    {
+      "source": "バズズ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:バズズ}}"
+      ],
+      "ids": [
+        "80:0192"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "バズズ",
+        "url": "https://dragon-quest.org/wiki/Pazuzu",
+        "sha256": "ac01e37985ee5566830f78f32bc03f7eab273544d44e0bbaa3bd3c7e0173dae1",
+        "local_cache": "references/dqwiki_cache/Pazuzu.json",
+        "page": "Pazuzu"
+      }
+    },
+    {
+      "source": "コロヒーロー",
+      "category": "角色或怪物",
+      "translations": [
+        "小英雄"
+      ],
+      "ids": [
+        "80:0198"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "コロヒーロー",
+        "url": "https://dragon-quest.org/wiki/Pip_fighter",
+        "sha256": "5e681badbdc77d29a1b200b02e68344fad40a3bfcba62d5016c9290fc04c83c6",
+        "local_cache": "references/dqwiki_cache/Pip%20fighter.json",
+        "page": "Pip fighter"
+      }
+    },
+    {
+      "source": "コロファイター",
+      "category": "角色或怪物",
+      "translations": [
+        "小战士"
+      ],
+      "ids": [
+        "80:0199"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "コロファイター",
+        "url": "https://dragon-quest.org/wiki/Battle_pip",
+        "sha256": "60a4dc035e24806b21cf3e9356b83a2b56274f6d7bace1b4cbeb0338f6f81560",
+        "local_cache": "references/dqwiki_cache/Battle%20pip.json",
+        "page": "Battle pip"
+      }
+    },
+    {
+      "source": "サンダーラット",
+      "category": "角色或怪物",
+      "translations": [
+        "雷电鼠"
+      ],
+      "ids": [
+        "80:0209"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "サンダーラット",
+        "url": "https://dragon-quest.org/wiki/Serial_quiller",
+        "sha256": "9c1849ca8806b4dbd57d00f014b9cc7dbb499b862cc7a5879a4989c744e650be",
+        "local_cache": "references/dqwiki_cache/Serial%20quiller.json",
+        "page": "Serial quiller"
+      }
+    },
+    {
+      "source": "アロードッグ",
+      "category": "角色或怪物",
+      "translations": [
+        "弓箭狗"
+      ],
+      "ids": [
+        "80:0213"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "アロードッグ",
+        "url": "https://dragon-quest.org/wiki/Barksman",
+        "sha256": "d45e75252bbda029036c93cbd7ab3dd53a070b17d27fdedc25eb651e4d3e1cab",
+        "local_cache": "references/dqwiki_cache/Barksman.json",
+        "page": "Barksman"
+      }
+    },
+    {
+      "source": "ドッグスナイパー",
+      "category": "角色或怪物",
+      "translations": [
+        "狙击狗"
+      ],
+      "ids": [
+        "80:0214"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ドッグスナイパー",
+        "url": "https://dragon-quest.org/wiki/Sniping_barksman",
+        "sha256": "e669bb630190c5535fe892a0c2a7326ef532ab64911ed7e95d48c9f5e91c0eec",
+        "local_cache": "references/dqwiki_cache/Sniping%20barksman.json",
+        "page": "Sniping barksman"
+      }
+    },
+    {
+      "source": "ブラックルーン",
+      "category": "怪物",
+      "translations": [
+        "黑符文"
+      ],
+      "ids": [
+        "80:0225"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ブラックルーン",
+        "url": "https://dragon-quest.org/wiki/Unholy_bishop",
+        "sha256": "7d3c7e06de2832c08ee85bd45ff627f2d76c0be168e142f2bc4c9f85849917b3",
+        "local_cache": "references/dqwiki_cache/Unholy%20bishop.json",
+        "page": "Unholy bishop"
+      }
+    },
+    {
+      "source": "プチヒーロー",
+      "category": "角色或怪物",
+      "translations": [
+        "迷你英雄"
+      ],
+      "ids": [
+        "80:0232"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "プチヒーロー",
+        "url": "https://dragon-quest.org/wiki/Conkuistador",
+        "sha256": "9aea0358398fb9bface0194e56f318427bc00648f8d5c03a8c5416a593159144",
+        "local_cache": "references/dqwiki_cache/Conkuistador.json",
+        "page": "Conkuistador"
+      }
+    },
+    {
+      "source": "プチマージ",
+      "category": "角色或怪物",
+      "translations": [
+        "迷你法师"
+      ],
+      "ids": [
+        "80:0233"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "プチマージ",
+        "url": "https://dragon-quest.org/wiki/Conkjurer",
+        "sha256": "4a9672e39b6edd903be2b2747d4f0051b6241cd45893ecac04603e767e213c3a",
+        "local_cache": "references/dqwiki_cache/Conkjurer.json",
+        "page": "Conkjurer"
+      }
+    },
+    {
+      "source": "ディープバイター",
+      "category": "怪物",
+      "translations": [
+        "深海撕咬者"
+      ],
+      "ids": [
+        "80:0234"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ディープバイター",
+        "url": "https://dragon-quest.org/wiki/Plated_goretoise",
+        "sha256": "5efac8fd149b4ace1a232b7cafd4351be5635ceb6b182c38509f64621f32bdc6",
+        "local_cache": "references/dqwiki_cache/Plated%20goretoise.json",
+        "page": "Plated goretoise"
+      }
+    },
+    {
+      "source": "ランドアーマー",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ランドアーマー}}"
+      ],
+      "ids": [
+        "80:0235"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ランドアーマー",
+        "url": "https://dragon-quest.org/wiki/Iron_tortoise",
+        "sha256": "96e19423537b99cc91c35506b28cf923fff1897b068c448b4c11ef62ec82ab9a",
+        "local_cache": "references/dqwiki_cache/Iron%20tortoise.json",
+        "page": "Iron tortoise"
+      }
+    },
+    {
+      "source": "はりせんもぐら",
+      "category": "角色或怪物",
+      "translations": [
+        "针鼹鼠"
+      ],
+      "ids": [
+        "80:0237"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "はりせんもぐら",
+        "url": "https://dragon-quest.org/wiki/Quiller",
+        "sha256": "e902a344892d7cc56b60fe602a6b2ceec1f75881ca14150f8730b2d7ee6d1ba1",
+        "local_cache": "references/dqwiki_cache/Quiller.json",
+        "page": "Quiller"
+      }
+    },
+    {
+      "source": "プラズママウス",
+      "category": "怪物",
+      "translations": [
+        "等离子鼠"
+      ],
+      "ids": [
+        "80:0238"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "プラズママウス",
+        "url": "https://dragon-quest.org/wiki/Natural_born_quiller",
+        "sha256": "8664f0561effe373d66c4ec5a69d05897061d9b8ccdafb0f87d90e4e9f32419c",
+        "local_cache": "references/dqwiki_cache/Natural%20born%20quiller.json",
+        "page": "Natural born quiller"
+      }
+    },
+    {
+      "source": "マンドラゴラ",
+      "category": "角色或怪物",
+      "translations": [
+        "曼德拉草"
+      ],
+      "ids": [
+        "80:0250"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "マンドラゴラ",
+        "url": "https://dragon-quest.org/wiki/HerbMan",
+        "sha256": "e2c184e3bcf090a1feb4e21ed55d3c1c25f184945dfb98d443697da16c036fac",
+        "local_cache": "references/dqwiki_cache/HerbMan.json",
+        "page": "HerbMan"
+      }
+    },
+    {
+      "source": "ダンスキャロット",
+      "category": "角色或怪物",
+      "translations": [
+        "跳舞胡萝卜"
+      ],
+      "ids": [
+        "80:0251"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ダンスキャロット",
+        "url": "https://dragon-quest.org/wiki/Wild_carrot",
+        "sha256": "ada7f53c39ab7f95465307a4fa5038d58b0014a5e12a8a0d896b16cd62137821",
+        "local_cache": "references/dqwiki_cache/Wild%20carrot.json",
+        "page": "Wild carrot"
+      }
+    },
+    {
+      "source": "ポイズンキャロット",
+      "category": "角色或怪物",
+      "translations": [
+        "剧毒胡萝卜"
+      ],
+      "ids": [
+        "80:0252"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ポイズンキャロット",
+        "url": "https://dragon-quest.org/wiki/Toxic_turnip",
+        "sha256": "4050039555830b1f7db897ca94a9b39e7e1556b13bb44c76e42354d4b8203c17",
+        "local_cache": "references/dqwiki_cache/Toxic%20turnip.json",
+        "page": "Toxic turnip"
+      }
+    },
+    {
+      "source": "ブチュチュンパ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ブチュチュンパ}}"
+      ],
+      "ids": [
+        "80:0254"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ブチュチュンパ",
+        "url": "https://dragon-quest.org/wiki/Kisser",
+        "sha256": "a9b110c84f3e7ae91fae3cae19c07b0250816bfb8f6407c356c5cfef16783150",
+        "local_cache": "references/dqwiki_cache/Kisser.json",
+        "page": "Kisser"
+      }
+    },
+    {
+      "source": "マーマン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:マーマン}}"
+      ],
+      "ids": [
+        "80:0256"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "マーマン",
+        "url": "https://dragon-quest.org/wiki/Merman",
+        "sha256": "03a7974b44ee987566c87d666beaa91e36235350570ebca34aed43200220bf75",
+        "local_cache": "references/dqwiki_cache/Merman.json",
+        "page": "Merman"
+      }
+    },
+    {
+      "source": "リンリン",
+      "category": "角色或怪物",
+      "translations": [
+        "铃铃"
+      ],
+      "ids": [
+        "80:0268"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "リンリン",
+        "url": "https://dragon-quest.org/wiki/Dingaling",
+        "sha256": "f607c1391ac60f7c722f0875f322fd906ac8a3ea426280a2153396d0faa56ade",
+        "local_cache": "references/dqwiki_cache/Dingaling.json",
+        "page": "Dingaling"
+      }
+    },
+    {
+      "source": "アイスチャイム",
+      "category": "角色或怪物",
+      "translations": [
+        "冰铃"
+      ],
+      "ids": [
+        "80:0270"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "アイスチャイム",
+        "url": "https://dragon-quest.org/wiki/Dead_ringer",
+        "sha256": "d13df99b577ea5417af333733d3b45b59195720cc6dfd1759240389c415333d0",
+        "local_cache": "references/dqwiki_cache/Dead%20ringer.json",
+        "page": "Dead ringer"
+      }
+    },
+    {
+      "source": "ドラゴンブッシュ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ドラゴン}}草"
+      ],
+      "ids": [
+        "80:0273"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ドラゴンブッシュ",
+        "url": "https://dragon-quest.org/wiki/Snapdragon",
+        "sha256": "d17b336e24931e2222f9fda950089311e178a72334172a8331e36935e0b9f77d",
+        "local_cache": "references/dqwiki_cache/Snapdragon.json",
+        "page": "Snapdragon"
+      }
+    },
+    {
+      "source": "ワンダーフール",
+      "category": "角色或怪物",
+      "translations": [
+        "神奇愚犬"
+      ],
+      "ids": [
+        "80:0274"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ワンダーフール",
+        "url": "https://dragon-quest.org/wiki/Chainine",
+        "sha256": "fdbe6d01b55b63e15985e8bb332c831d1d2a1728404a3d0dc746465fc8c36e67",
+        "local_cache": "references/dqwiki_cache/Chainine.json",
+        "page": "Chainine"
+      }
+    },
+    {
+      "source": "マッドドッグ",
+      "category": "角色或怪物",
+      "translations": [
+        "疯狗"
+      ],
+      "ids": [
+        "80:0275"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "マッドドッグ",
+        "url": "https://dragon-quest.org/wiki/Mars_rover",
+        "sha256": "18e572d796f4b2f872e0759ac8420d761b360fdb7e0e391d3f0a80eaf6e7a502",
+        "local_cache": "references/dqwiki_cache/Mars%20rover.json",
+        "page": "Mars rover"
+      }
+    },
+    {
+      "source": "ダークデーブル",
+      "category": "角色或怪物",
+      "translations": [
+        "黑暗魔犬"
+      ],
+      "ids": [
+        "80:0276"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ダークデーブル",
+        "url": "https://dragon-quest.org/wiki/Dark_devildog",
+        "sha256": "5ff6cf36e8225d0223da2df9a63c520333ac9a2a1e15bdae140ede953bf825d0",
+        "local_cache": "references/dqwiki_cache/Dark%20devildog.json",
+        "page": "Dark devildog"
+      }
+    },
+    {
+      "source": "ベロニャーゴ",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:ベロニャーゴ}}"
+      ],
+      "ids": [
+        "80:0279"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ベロニャーゴ",
+        "url": "https://dragon-quest.org/wiki/Terror_tabby",
+        "sha256": "7eab20b60d7d72b81c8ad2d21331de7fa0d6c82a728211e5f7c831d82bd03f20",
+        "local_cache": "references/dqwiki_cache/Terror%20tabby.json",
+        "page": "Terror tabby"
+      }
+    },
+    {
+      "source": "かぶとこぞう",
+      "category": "角色或怪物",
+      "translations": [
+        "独角仙小子"
+      ],
+      "ids": [
+        "80:0286"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "かぶとこぞう",
+        "url": "https://dragon-quest.org/wiki/Beetleboy",
+        "sha256": "2410c07e389a03bfe030b56456e121601c690f891e8b8bedfbffab4912c67064",
+        "local_cache": "references/dqwiki_cache/Beetleboy.json",
+        "page": "Beetleboy"
+      }
+    },
+    {
+      "source": "アーマービートル",
+      "category": "角色或怪物",
+      "translations": [
+        "铠甲甲虫"
+      ],
+      "ids": [
+        "80:0287"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "アーマービートル",
+        "url": "https://dragon-quest.org/wiki/Battle_beetle",
+        "sha256": "8034836911d774e073b021c2816b75cb573ee4b56228617b7b1e2a38e73b187b",
+        "local_cache": "references/dqwiki_cache/Battle%20beetle.json",
+        "page": "Battle beetle"
+      }
+    },
+    {
+      "source": "アイアンダッシュ",
+      "category": "角色或怪物",
+      "translations": [
+        "钢铁犀"
+      ],
+      "ids": [
+        "80:0288"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "アイアンダッシュ",
+        "url": "https://dragon-quest.org/wiki/Iron_rhino",
+        "sha256": "5fc4ae0baac69564f70e9073344ecfbc46d8520d0d6700c3389861a5a97ebfea",
+        "local_cache": "references/dqwiki_cache/Iron%20rhino.json",
+        "page": "Iron rhino"
+      }
+    },
+    {
+      "source": "プチファイター",
+      "category": "角色或怪物",
+      "translations": [
+        "迷你战士"
+      ],
+      "ids": [
+        "80:0302"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "プチファイター",
+        "url": "https://dragon-quest.org/wiki/Conkerer",
+        "sha256": "bdae05360c9e4462064efacd2dceb9f244b24b9f3370cac134b807f37b8df5e7",
+        "local_cache": "references/dqwiki_cache/Conkerer.json",
+        "page": "Conkerer"
+      }
+    },
+    {
+      "source": "ヘルワーム",
+      "category": "角色或怪物",
+      "translations": [
+        "地狱蠕虫"
+      ],
+      "ids": [
+        "80:0312"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ヘルワーム",
+        "url": "https://dragon-quest.org/wiki/Worm_of_woe",
+        "sha256": "7a324d973aa357a7d41b4a594247f47fb5576e6b76613928fb0af7d04012c391",
+        "local_cache": "references/dqwiki_cache/Worm%20of%20woe.json",
+        "page": "Worm of woe"
+      }
+    },
+    {
+      "source": "びっくりサタン",
+      "category": "怪物",
+      "translations": [
+        "{{term:atlas:びっくりサタン}}"
+      ],
+      "ids": [
+        "80:0315"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "びっくりサタン",
+        "url": "https://dragon-quest.org/wiki/Dancing_devil",
+        "sha256": "0d44ad7bd82ede670c3f3124ddffab0b688ef449def20d8bfe82708955a56cf8",
+        "local_cache": "references/dqwiki_cache/Dancing%20devil.json",
+        "page": "Dancing devil"
+      }
+    },
+    {
+      "source": "タップデビル",
+      "category": "怪物",
+      "translations": [
+        "跳舞恶魔"
+      ],
+      "ids": [
+        "80:0316"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "タップデビル",
+        "url": "https://dragon-quest.org/wiki/Tap_devil",
+        "sha256": "950ca9f0e7512add4deeff9643c79e6de24491a362dc0e0e7605a0655396498e",
+        "local_cache": "references/dqwiki_cache/Tap%20devil.json",
+        "page": "Tap devil"
+      }
+    },
+    {
+      "source": "グリゴンダンス",
+      "category": "怪物",
+      "translations": [
+        "格里贡舞者"
+      ],
+      "ids": [
+        "80:0317"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "グリゴンダンス",
+        "url": "https://dragon-quest.org/wiki/Caped_caperer",
+        "sha256": "8d3f5d8ed63f45f3161ad9a2b444958c11df15fc928f6b3923c96e195ea076bd",
+        "local_cache": "references/dqwiki_cache/Caped%20caperer.json",
+        "page": "Caped caperer"
+      }
+    },
+    {
+      "source": "マペットマン",
+      "category": "怪物",
+      "translations": [
+        "提线木偶人"
+      ],
+      "ids": [
+        "80:0319"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "マペットマン",
+        "url": "https://dragon-quest.org/wiki/Puppet_player",
+        "sha256": "9978c0e7635936c71343d598db29b44184c4091db07ea10fbac057d770ee987a",
+        "local_cache": "references/dqwiki_cache/Puppet%20player.json",
+        "page": "Puppet player"
+      }
+    },
+    {
+      "source": "ドールマスター",
+      "category": "角色或怪物",
+      "translations": [
+        "玩偶大师"
+      ],
+      "ids": [
+        "80:0320"
+      ],
+      "decision": "保留",
+      "reason": "既有DQ Wiki怪物或角色资料中日文名称与本作名称表精确一致；保留系列名称，不据此宣称中文译名官方。",
+      "evidence": {
+        "source": "ドールマスター",
+        "url": "https://dragon-quest.org/wiki/Puppet_master",
+        "sha256": "0cdf6f9dfe1b287bc59df73b539d6e8fde6b2346bc1911544b01e10d39b356a1",
+        "local_cache": "references/dqwiki_cache/Puppet%20master.json",
+        "page": "Puppet master"
       }
     }
   ]

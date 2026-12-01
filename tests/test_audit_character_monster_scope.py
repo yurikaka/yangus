@@ -1,4 +1,7 @@
 import sys
+import hashlib
+import json
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -8,6 +11,20 @@ import audit_character_monster_scope
 
 
 class CharacterMonsterScopeTests(unittest.TestCase):
+    def test_cached_source_requires_exact_japanese_and_matching_hash(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = root / 'page.json'
+            page.write_text(json.dumps({'title': 'Monster', 'wikitext': '|kanji=怪物\n'}, ensure_ascii=False), encoding='utf-8')
+            evidence = {'url': 'https://example.test', 'sha256': hashlib.sha256(page.read_bytes()).hexdigest(),
+                        'local_cache': 'page.json', 'page': 'Monster'}
+            self.assertTrue(audit_character_monster_scope.evidence_current('怪物', evidence, root))
+            self.assertFalse(audit_character_monster_scope.evidence_current('怪', evidence, root))
+            page.write_text('{}', encoding='utf-8')
+            self.assertFalse(audit_character_monster_scope.evidence_current('怪物', evidence, root))
+            evidence['local_cache'] = '../outside.json'
+            self.assertFalse(audit_character_monster_scope.evidence_current('怪物', evidence, root))
+
     def test_requires_original_name_and_reference(self):
         entries = [{'source': '怪物', 'category': '怪物', 'translations': ['怪兽']}]
         row = {'id': '80:0001', 'source': '怪物', 'translation': '{{term:internal:怪物}}'}
