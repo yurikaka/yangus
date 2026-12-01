@@ -2,45 +2,45 @@
   "method": "逐记录拼接原文并移除空白，查找不少于三个字符的全部图鉴及内部词条；排除当前记录已引用该词或包含任何现译变体的情况。",
   "limitations": "候选不等于遗漏：可能是普通词、代词、不同完整名称的子串或跨词重叠。未收录名称、短于三个字符的词、异体、动态字节、空白不同的译文以及恰好含现译但未绑定的情况可能漏检；不扫描含冒号的内部编号或虚拟词条。须逐项核实。",
   "input_sha256": {
-    "translation/opening_events_draft.json": "ca0ddbf914d649d48eec3632cf0bf015b84b1c21e0b24bd9720cd897365f89ee",
+    "translation/opening_events_draft.json": "ba210d77c17057c2de0eae7e69575f3ce329e274f1094c2265029ff94608653b",
     "translation/menu_settings_draft.json": "339ce425220705923a7bc39627b0efabe59622907be4109420539e82d7003f21",
-    "translation/part21_full_draft.json": "a1cd0b8e8c1ef77cd8a98d20cb7ccbc4de2c0e1d9e32631c016f1e2fc8f4e006",
+    "translation/part21_full_draft.json": "de071883f915c5fd9e28c96a8f19125c68505dda1ab1b52ddfa97c8c229634f4",
     "translation/battle_messages_draft.json": "8eb1feff756289149cf230f1c9682915a4fdcd207f1446df3935367b5a234b73",
-    "translation/shared_scenes/slot-4742.json": "c65a056eaa6fbbbbc4fe5cf22398cf6b7aea2f35ecc95f5ecb62997a14c08113",
-    "translation/shared_scenes/slot-4743.json": "6e171a4f87dc179b1d7b0a50ee0371db65c7acfa3783d983ecab5ae1bdb7d3f9",
-    "translation/shared_scenes/slot-4744.json": "c4501e548159ea77cf4a6349181f78b6ae593ba41c1746ce01914da4975e370f",
-    "translation/shared_scenes/slot-4745.json": "aca23101f761b90b8793d714a86e2bd9f7ae66400fb506975925ca6f561dcde1",
-    "translation/shared_scenes/slot-4746.json": "eedc013e049231f958dc9bd33ce5b19585f78714e8c54b7c63ff768922ba9bca",
-    "translation/shared_scenes/slot-4747.json": "b297d58d2f01a4fccb247268837c030fef71c054336ed89dfda13664a66cf0a3",
-    "translation/shared_scenes/slot-4750.json": "f0453f7cc2e9ca45018496a56ef47a9bcdb6494be0c51bcd735c7711d702af8c",
-    "translation/shared_scenes/slot-4751.json": "d3e7205dbffb983e515bd9a2de1ccc20d58f02e3bb9623288e1e4daf3e50b27f",
-    "translation/shared_scenes/slot-4752.json": "7c92d2a67cf902258aa606b7dce54a1be859470f5b42d056c487cb304816bf9d",
-    "translation/shared_scenes/slot-4753.json": "cce65df5dac0445aa62ccb17f877d0b46e756cf9647c1a46b95de2db51c5dcbc",
-    "translation/shared_scenes/slot-4754.json": "3ef022b6a41258c1002fbf93c3fc23d42c2f70e12ec9e5d28da01905b7c7369d",
-    "translation/shared_scenes/slot-4755.json": "0bab31d8b1ec56b2d5a16c788e7dbe6fe8a37bd0c92f005ee11f49c556ae22fb",
-    "translation/shared_scenes/slot-4757.json": "1b0263ea9366e4136dbe7f0c51025807c89c1911e6b7e522a1c1a2a8657c88c3",
-    "translation/shared_scenes/slot-4758.json": "a152695cce09cd4b90cf3547ca44c3f705d99d3683fbaa8ff2d8687178c5ba86",
-    "translation/shared_scenes/slot-4766.json": "00a85747584a0d53a12647f4ab0497a61b0aea803263ffd0b2a6716546a104d6",
-    "translation/shared_scenes/slot-4768.json": "50f3607ab88ec7ba8a49b46984bc09c5f84223b5ff0de9ea996e21f2aeb01b36",
-    "translation/shared_scenes/slot-4769.json": "fd8f798c5a3499f37cccb6b1d1011eedbf690b04d8643ed91fda0008aae71bd2",
-    "translation/shared_scenes/slot-4770.json": "5aa3761b1ed48ea11a75594c8cfb23db1ee6cc778894f50f29c411317bd6ef7f",
-    "translation/shared_scenes/slot-4771.json": "6dad8253e15fe8d0a98577e27061b6a58f65ab12ecf7a985eec37e289079828f",
-    "translation/shared_scenes/slot-4772.json": "1d29490a3ac5f76bde50fc637338aa0c10413d912806ae2f7840045a188b268e",
-    "translation/shared_scenes/slot-4773.json": "fa6aed66330bec8b58525719d7c6078f74c7dba523f67fc02fbd94795effb652",
-    "translation/shared_scenes/slot-4774.json": "22c6e42e7e462699d482cd485b4b3869cfdbbb50559f7b57f503d4c35bffedf4",
-    "translation/shared_scenes/slot-4775.json": "76ae11068476036ade924846ae76e05d95b89b1aa52ce5e0455c7a46f4f97599",
-    "translation/shared_scenes/slot-4776.json": "ea008ee6e4d53944f2d4028a0f554a24c152913098533f5654e58f8648cdf305",
-    "translation/shared_scenes/slot-4777.json": "5908a3af9f3994b1e7def926f85e8e71c6fe72b05ac8871998c3e9df5aee45ec",
-    "translation/shared_scenes/slot-4778.json": "436d16f23cf427416f39bf20f3f27157c627def4c9aba155b03f8ead3f104142",
-    "translation/shared_scenes/slot-4779.json": "6da7031370856c18a1dbd5d8956484cef704093999d72a5f88df07fc2c4262dd",
-    "translation/shared_scenes/slot-4780.json": "a9f113a024cdb1db2521648f876eccfeda0a51afc4d4d53e3e37126f654dacc4",
-    "translation/shared_scenes/slot-4781.json": "5f544addd634406c34feace072db6910dbd72c415a0ddd47c47754873ba993c8",
-    "translation/shared_scenes/slot-4782.json": "1b45aba91093f847c7134a49f228a705b562b16af050a637f8a06178d8d453ad",
-    "translation/shared_scenes/slot-4783.json": "a4f56709854fb100f299e58847a0978a73e1caa80bce4c9902b8045d8cd42eb2",
-    "translation/shared_scenes/slot-4784.json": "2eba9a33f68857d233ced9641736fdc78666642e749f1f45598cb1d89745b3d3",
-    "translation/shared_scenes/slot-4785.json": "8e6489eca19d4319487dd813139342561a8e80031df7c1773eabc493948ea787",
-    "translation/shared_scenes/slot-4786.json": "2a6bafd9c43ae546630fa9dd1f261d2fee697b0a1e273f2a29f726ce908c3c19",
-    "translation/prison_dialogue_draft.json": "3e82a8f753ce48d26944360400f8dcf33ec5df41193a17358fbcab037f3279d2",
+    "translation/shared_scenes/slot-4742.json": "a76bcaa603e8ef8555ecd5b90aeeae43f70d981b964efe9931f0c7a08caaee74",
+    "translation/shared_scenes/slot-4743.json": "f1fa8f821e9b85ca738879cc150e59853937b7eed8a99c2b445a337af81ca956",
+    "translation/shared_scenes/slot-4744.json": "f90e5cd883f635de1896b90a9a7a2b52db7c5b831b4b52ec3b1ac62beebf914d",
+    "translation/shared_scenes/slot-4745.json": "84db4afbdbbcb37700cfaed91f4a4fe6a775af7309c7a2b4101d810add37815c",
+    "translation/shared_scenes/slot-4746.json": "5162f966fa7882a31abe346d4807011887b84b834dfd60929fcd18968233f4dd",
+    "translation/shared_scenes/slot-4747.json": "2d9dd6b87fddae60a9f7505038e67a02bfc60bc8ff4f75850969744cfc3f5335",
+    "translation/shared_scenes/slot-4750.json": "428b5731740ff2e2efd7611ef13a02a2de3de11be0ea606e91f5fa3bc48fb2a3",
+    "translation/shared_scenes/slot-4751.json": "44a119a6826ea3f6ee217882ce8c837da241be0c2c3f94440b8efa7ae4bc29b5",
+    "translation/shared_scenes/slot-4752.json": "657218506ca4b6c94b00f43d64d778c9e505a077223bdfd6f37a4077b6f51bec",
+    "translation/shared_scenes/slot-4753.json": "bc77f01e75f06d01f48fea99e85b4667dd64b6a75da0cdceb92a43fe6100efcc",
+    "translation/shared_scenes/slot-4754.json": "83db2a203535e5b10ecd9110f0e8d971e94da8afbf96e77fd6aded4614ce771f",
+    "translation/shared_scenes/slot-4755.json": "c17bbdce9560be4aff640cd67e058e266367a0d8a1f7e29a95c860b9fabcb9b3",
+    "translation/shared_scenes/slot-4757.json": "6f701cd2736c232b6073407c39dc6349d4d50645dc78f1dafd956bfc3455043b",
+    "translation/shared_scenes/slot-4758.json": "b5abe683d0865bbec0ba544814791348f753ddd31e4af144ab4381052467e964",
+    "translation/shared_scenes/slot-4766.json": "b7b0971bf704d3ee7f84a5c7faa1edc6c135177cfadef8a35f050ec3d0025ee5",
+    "translation/shared_scenes/slot-4768.json": "47202ebcbf5c53597f9eaf5058e92631859b1a6256fcf10de1cb6365a81576a4",
+    "translation/shared_scenes/slot-4769.json": "ae5aafab8c96e61221746c956b78f76e628850b42a0705ef8ca6e6234cc56f39",
+    "translation/shared_scenes/slot-4770.json": "d42b0b20b74817cca6ca597ac74e64a52298627738e8192099755b578d88954e",
+    "translation/shared_scenes/slot-4771.json": "b12a3ecc03df5be396b4b23223eafdf894b8c0614a5f1ef70d3bc04a2b5f339e",
+    "translation/shared_scenes/slot-4772.json": "8dae143ae5b5b3f11afd272f6b994ca79eb8f621adbf6722cff83be807e3ee06",
+    "translation/shared_scenes/slot-4773.json": "66ff9e9c3971708d61da722eec30e0d87ddd82030d20470c802cc723f9cd924b",
+    "translation/shared_scenes/slot-4774.json": "5e19ed81c75380017c2832cfa712f731bd0073b86d5bc3f301640d1dc2e70495",
+    "translation/shared_scenes/slot-4775.json": "64da11ac801805a1e108e4b817985a5d8d051d867f11dcaf3848bbba2bd61620",
+    "translation/shared_scenes/slot-4776.json": "c317f50f7d10225a18ac80c35d53c1f31ac0b590aa0b864401c2efdca776ba9b",
+    "translation/shared_scenes/slot-4777.json": "bb6c06caffde7590f2792f6f78e76df0551e0a4e859a2cffd27a0e628b639cfa",
+    "translation/shared_scenes/slot-4778.json": "f671478d730b94d426285e8c0e451f5b3a184aa8d66199106d33342afa3fae0b",
+    "translation/shared_scenes/slot-4779.json": "7a7833e9f0ba5d474791b62b29175253cfb343bf2253db0ebde85564ba2bfaba",
+    "translation/shared_scenes/slot-4780.json": "1550b5266d02c312588220416ce0b265991d57ce1d77589b4ea7b677c4ed1252",
+    "translation/shared_scenes/slot-4781.json": "1310df1bd41928744e8a96aab65f19eb92de79dfa6ceb8f5bcfa3acf41ea8fd5",
+    "translation/shared_scenes/slot-4782.json": "3c449abd612b75a336fa27d590d2a5e8a4212abcf2180fb087415157aedcb786",
+    "translation/shared_scenes/slot-4783.json": "8846732aae599e10deb45235d3d18f5cf0bf6be673bbaacdf74f71ed5817f9b7",
+    "translation/shared_scenes/slot-4784.json": "deeb069683edc82f56f1f39f4967ef32b9ce82e91fa705131e8c973bf0585b53",
+    "translation/shared_scenes/slot-4785.json": "6ba79e336c6cb1bc226a2dff2163c2392ad0f5689eaed3634874f74037f4d37d",
+    "translation/shared_scenes/slot-4786.json": "e70abea456a52f58375618e8c969726dbb8d1b80561afa717a61583ae3822522",
+    "translation/prison_dialogue_draft.json": "58cc87da25f72632b034f11640337c1d51f871d29b9e5828544e59657f2cfe18",
     "translation/mov00_prologue_draft.json": "7cd7d3c533dd20c2c26b506fef71336abe4756f0bfa3cb621a977f20a3da5a1d",
     "translation/mov_scripts/mov00_01.json": "189c91fbf917aac8303aded5f191d743b5ecd6a913e36d9f42f9e8a721addf03",
     "translation/mov_scripts/mov00_02.json": "3bbf5cc97fd39452db19c2057373b3096b60f57bc1fd43552b1db9c6d28e254a",
@@ -74,9 +74,9 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "1c731bf47b3be33b0c3debeae5d3dbadca4192ff3ff5947e31ea535c1ff32e41"
+    "translation/glossary_internal.json": "4e3b0ab59c18aa6bc0251ee37e3fb7b8b467fc1d5d93a80a8e7c436a6cfbc28a"
   },
-  "count": 716,
+  "count": 565,
   "candidates": [
     {
       "path": "translation/opening_events_draft.json",
@@ -143,23 +143,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/opening_events_draft.json",
-      "id": "83:0142",
-      "entries": [
-        277,
-        278,
-        279
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/opening_events_draft.json",
@@ -3081,23 +3064,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4742.json",
-      "id": "83:1793",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4742.json",
       "id": "83:1941",
       "entries": [
         312,
@@ -3600,23 +3566,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4743.json",
-      "id": "83:0075",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4743.json",
       "id": "83:0223",
       "entries": [
         312,
@@ -3682,23 +3631,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4744.json",
-      "id": "83:0376",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4744.json",
       "id": "83:0524",
       "entries": [
         312,
@@ -3761,23 +3693,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4745.json",
-      "id": "83:0297",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4745.json",
@@ -3885,23 +3800,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4746.json",
-      "id": "83:0524",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4746.json",
@@ -4071,23 +3969,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4747.json",
-      "id": "83:0276",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4747.json",
       "id": "83:0424",
       "entries": [
         312,
@@ -4166,23 +4047,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4750.json",
-      "id": "83:0385",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4750.json",
@@ -4268,23 +4132,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0346",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
       "id": "83:0494",
       "entries": [
         312,
@@ -4353,23 +4200,6 @@
       "source": "ブラミ「でもしゃくねつのほら穴へ行くにはならくの洞くつのガケにかこまれた階段から行くしかないポよ。",
       "translation": "布拉米「可是，要去灼热洞穴，只能从奈落洞窟悬崖包围的　　阶梯那边走波。",
       "tagged": "{{term:internal:ブラミ}}「可是，要去{{term:internal:しゃくねつのほら穴}}，只能从{{term:internal:ならくの洞くつ}}悬崖包围的　　阶梯那边走波。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4751.json",
-      "id": "83:0130",
-      "entries": [
-        696,
-        697,
-        698
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "ブラミ「魔法屋マギーはおそらく魔法で渡ったんだろうけどポ。さてどうしたものか……。",
-      "translation": "布拉米「魔法店的麦基大概是　　用魔法渡过去的波。　　这下该怎么办呢……",
-      "tagged": "{{term:internal:ブラミ}}「{{term:internal:魔法屋|0}}的{{term:internal:マギー}}大概是　　用魔法渡过去的波。　　这下该怎么办呢……"
     },
     {
       "path": "translation/shared_scenes/slot-4751.json",
@@ -4453,23 +4283,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4752.json",
-      "id": "83:0190",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4752.json",
@@ -4595,23 +4408,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4753.json",
-      "id": "83:0570",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4753.json",
       "id": "83:0718",
       "entries": [
         312,
@@ -4729,23 +4525,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4754.json",
-      "id": "83:0196",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4754.json",
       "id": "83:0344",
       "entries": [
         312,
@@ -4811,23 +4590,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4755.json",
-      "id": "83:0074",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4755.json",
       "id": "83:0222",
       "entries": [
         312,
@@ -4890,23 +4652,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4757.json",
-      "id": "83:0175",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4757.json",
@@ -5026,23 +4771,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4758.json",
-      "id": "83:0378",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4758.json",
@@ -5205,23 +4933,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4766.json",
-      "id": "83:0078",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4766.json",
       "id": "83:0226",
       "entries": [
         312,
@@ -5284,23 +4995,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0978",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
@@ -5424,70 +5118,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0671",
-      "entries": [
-        1750,
-        1751
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0672",
-      "entries": [
-        1752,
-        1753
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0686",
-      "entries": [
-        1789,
-        1790
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0687",
-      "entries": [
-        1791,
-        1792
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
       "id": "83:0699",
       "entries": [
         1821,
@@ -5519,38 +5149,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0866",
-      "entries": [
-        2223,
-        2224
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4768.json",
-      "id": "83:0867",
-      "entries": [
-        2225,
-        2226
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4768.json",
@@ -5697,23 +5295,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0753",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0901",
       "entries": [
         312,
@@ -5834,70 +5415,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0446",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0447",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0461",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0462",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
       "id": "83:0474",
       "entries": [
         1757,
@@ -5929,38 +5446,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0641",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4769.json",
-      "id": "83:0642",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4769.json",
@@ -6058,23 +5543,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0757",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
@@ -6198,70 +5666,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0450",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0451",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0465",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0466",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
       "id": "83:0478",
       "entries": [
         1757,
@@ -6293,38 +5697,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0645",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4770.json",
-      "id": "83:0646",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4770.json",
@@ -6389,23 +5761,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0758",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4771.json",
@@ -6529,70 +5884,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0451",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0452",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0466",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0467",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
       "id": "83:0479",
       "entries": [
         1757,
@@ -6624,38 +5915,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0646",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4771.json",
-      "id": "83:0647",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4771.json",
@@ -6795,23 +6054,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0769",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
       "id": "83:0917",
       "entries": [
         312,
@@ -6932,70 +6174,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0462",
-      "entries": [
-        1687,
-        1688
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0463",
-      "entries": [
-        1689,
-        1690
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0477",
-      "entries": [
-        1726,
-        1727
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0478",
-      "entries": [
-        1728,
-        1729
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
       "id": "83:0490",
       "entries": [
         1758,
@@ -7027,38 +6205,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0657",
-      "entries": [
-        2160,
-        2161
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4772.json",
-      "id": "83:0658",
-      "entries": [
-        2162,
-        2163
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4772.json",
@@ -7164,23 +6310,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0753",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
@@ -7304,70 +6433,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0446",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0447",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0461",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0462",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
       "id": "83:0474",
       "entries": [
         1757,
@@ -7399,38 +6464,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0641",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4773.json",
-      "id": "83:0642",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4773.json",
@@ -7495,23 +6528,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0747",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
@@ -7635,70 +6651,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0440",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0441",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0455",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0456",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
       "id": "83:0468",
       "entries": [
         1757,
@@ -7730,38 +6682,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0635",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4774.json",
-      "id": "83:0636",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4774.json",
@@ -7860,23 +6780,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0755",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
@@ -8000,70 +6903,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0448",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0449",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0463",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0464",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
       "id": "83:0476",
       "entries": [
         1757,
@@ -8095,38 +6934,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0643",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4775.json",
-      "id": "83:0644",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4775.json",
@@ -8191,23 +6998,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0756",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
@@ -8331,70 +7121,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0449",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0450",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0464",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0465",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
       "id": "83:0477",
       "entries": [
         1757,
@@ -8426,38 +7152,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0644",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4776.json",
-      "id": "83:0645",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4776.json",
@@ -8522,23 +7216,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0764",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
@@ -8662,70 +7339,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0457",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0458",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0472",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0473",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
       "id": "83:0485",
       "entries": [
         1757,
@@ -8757,38 +7370,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0652",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4777.json",
-      "id": "83:0653",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4777.json",
@@ -8853,23 +7434,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0756",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4778.json",
@@ -8993,70 +7557,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0449",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0450",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0464",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0465",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
       "id": "83:0477",
       "entries": [
         1757,
@@ -9088,38 +7588,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0644",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4778.json",
-      "id": "83:0645",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4778.json",
@@ -9218,23 +7686,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0772",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
@@ -9358,70 +7809,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0465",
-      "entries": [
-        1687,
-        1688
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0466",
-      "entries": [
-        1689,
-        1690
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0480",
-      "entries": [
-        1726,
-        1727
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0481",
-      "entries": [
-        1728,
-        1729
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
       "id": "83:0493",
       "entries": [
         1758,
@@ -9453,38 +7840,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0660",
-      "entries": [
-        2160,
-        2161
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4779.json",
-      "id": "83:0661",
-      "entries": [
-        2162,
-        2163
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4779.json",
@@ -9566,23 +7921,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0867",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -9706,70 +8044,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0560",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0561",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0575",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0576",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
       "id": "83:0588",
       "entries": [
         1757,
@@ -9801,38 +8075,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0755",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4780.json",
-      "id": "83:0756",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4780.json",
@@ -9931,23 +8173,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0758",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
@@ -10071,70 +8296,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0451",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0452",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0466",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0467",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
       "id": "83:0479",
       "entries": [
         1757,
@@ -10166,38 +8327,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0646",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4781.json",
-      "id": "83:0647",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4781.json",
@@ -10262,23 +8391,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0754",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
@@ -10402,70 +8514,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0447",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0448",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0462",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0463",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
       "id": "83:0475",
       "entries": [
         1757,
@@ -10497,38 +8545,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0642",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4782.json",
-      "id": "83:0643",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4782.json",
@@ -10593,23 +8609,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0760",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
@@ -10733,70 +8732,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0453",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0454",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0468",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0469",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
       "id": "83:0481",
       "entries": [
         1757,
@@ -10828,38 +8763,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0648",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4783.json",
-      "id": "83:0649",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4783.json",
@@ -10924,23 +8827,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0746",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
@@ -11064,70 +8950,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0439",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0440",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0454",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0455",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
       "id": "83:0467",
       "entries": [
         1757,
@@ -11159,38 +8981,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0634",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4784.json",
-      "id": "83:0635",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4784.json",
@@ -11255,23 +9045,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0745",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
@@ -11395,70 +9168,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0438",
-      "entries": [
-        1686,
-        1687
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0439",
-      "entries": [
-        1688,
-        1689
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0453",
-      "entries": [
-        1725,
-        1726
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0454",
-      "entries": [
-        1727,
-        1728
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
       "id": "83:0466",
       "entries": [
         1757,
@@ -11490,38 +9199,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0633",
-      "entries": [
-        2159,
-        2160
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4785.json",
-      "id": "83:0634",
-      "entries": [
-        2161,
-        2162
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4785.json",
@@ -11586,23 +9263,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0738",
-      "entries": [
-        127,
-        128,
-        129
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
@@ -11726,70 +9386,6 @@
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0431",
-      "entries": [
-        1657,
-        1658
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "大工のカーペー道具屋キュリオ",
-      "translation": "木匠卡培道具商库里奥",
-      "tagged": "{{term:internal:大工のカーペー}}{{term:internal:道具屋|1}}{{term:internal:キュリオ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0432",
-      "entries": [
-        1659,
-        1660
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "道具屋キュリオ大工のカーペー",
-      "translation": "道具商库里奥木匠卡培",
-      "tagged": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}{{term:internal:大工のカーペー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0446",
-      "entries": [
-        1696,
-        1697
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "鍛冶屋ブラミ武器屋アムズ",
-      "translation": "铁匠布拉米武器商阿姆斯",
-      "tagged": "{{term:internal:鍛冶屋ブラミ}}{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0447",
-      "entries": [
-        1698,
-        1699
-      ],
-      "source_term": "武器屋アムズ",
-      "domain": "internal",
-      "variants": [
-        "武器店阿姆斯"
-      ],
-      "source": "武器屋アムズ鍛冶屋ブラミ",
-      "translation": "武器商阿姆斯铁匠布拉米",
-      "tagged": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}{{term:internal:鍛冶屋ブラミ}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
       "id": "83:0459",
       "entries": [
         1728,
@@ -11821,38 +9417,6 @@
       "source": "ゲルダ「トルネコのおじさんのこと今あたしがどう思ってるかヤンガスにわかるかな？",
       "translation": "歌尔达「你猜我现在　　怎么看　　特鲁尼克大叔？",
       "tagged": "{{term:atlas:ゲルダ}}「你猜我现在　　怎么看　　{{term:internal:トルネコ}}大叔？"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0626",
-      "entries": [
-        2130,
-        2131
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "彫刻家ランス魔法屋マギー",
-      "translation": "雕刻家兰斯魔法商麦基",
-      "tagged": "{{term:internal:彫刻家}}{{term:internal:ランス}}{{term:internal:魔法屋|1}}{{term:internal:マギー}}"
-    },
-    {
-      "path": "translation/shared_scenes/slot-4786.json",
-      "id": "83:0627",
-      "entries": [
-        2132,
-        2133
-      ],
-      "source_term": "魔法屋マギー",
-      "domain": "internal",
-      "variants": [
-        "魔法店麦基"
-      ],
-      "source": "魔法屋マギー彫刻家ランス",
-      "translation": "魔法商麦基雕刻家兰斯",
-      "tagged": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}{{term:internal:彫刻家}}{{term:internal:ランス}}"
     },
     {
       "path": "translation/shared_scenes/slot-4786.json",
@@ -11917,23 +9481,6 @@
       "source": "壷がおいてある。クチのほそい壷だ。",
       "translation": "这里放着一个壶。这是一个细口的壶。",
       "tagged": "这里放着一个壶。这是一个细口的壶。"
-    },
-    {
-      "path": "translation/prison_dialogue_draft.json",
-      "id": "83:0150",
-      "entries": [
-        202,
-        203,
-        204
-      ],
-      "source_term": "道具屋キュリオ",
-      "domain": "internal",
-      "variants": [
-        "道具店库里奥"
-      ],
-      "source": "『ポタ月ポポ日・ポポポ日は大特価セールの日ですポ！道具屋キュリオの店』",
-      "translation": "『波塔月波波日和波波波日　是大特价促销日波！　　道具店　库里奥小店』",
-      "tagged": "『波塔月波波日和波波波日　是大特价促销日波！　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』"
     },
     {
       "path": "translation/prison_dialogue_draft.json",

@@ -97,6 +97,13 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(marker,registry),'复活的仪式')
   registry['internal']['復活の儀'][1]='新的仪式'
   self.assertEqual(term_tokens.expand(marker,registry),'新的仪式')
+ def test_merchant_title_variants_follow_name_and_own_glossary_entry(self):
+  registry=term_tokens.load_registry();marker='{{term:internal:道具屋キュリオ|1}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'道具商库里奥')
+  registry['internal']['キュリオ']=['新名']
+  self.assertEqual(term_tokens.expand(marker,registry),'道具商新名')
+  registry['internal']['道具屋キュリオ'][1]='店主新名'
+  self.assertEqual(term_tokens.expand(marker,registry),'店主新名')
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]

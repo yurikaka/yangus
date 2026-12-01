@@ -1,0 +1,1172 @@
+{
+  "reason": "完整称谓在清单、对话和店招中有商、店与分隔空格等语境写法；它们分别引用已有职业与姓名。将这些写法作为完整称谓的变体并保留组成词递归依赖，避免只修改完整称谓词条时遗漏。",
+  "candidate_changes": {
+    "道具屋キュリオ": 74,
+    "魔法屋マギー": 39,
+    "武器屋アムズ": 38
+  },
+  "changes": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 279,
+      "id": "83:0142",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1726,
+      "id": "80:0018",
+      "before": "{{term:internal:道具屋キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1727,
+      "id": "80:0019",
+      "before": "{{term:internal:武器屋アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1734,
+      "id": "80:0026",
+      "before": "{{term:internal:魔法屋マギー}}",
+      "after": "{{term:internal:魔法屋マギー|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1767,
+      "id": "80:0061",
+      "before": "{{term:internal:道具屋キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1768,
+      "id": "80:0062",
+      "before": "{{term:internal:武器屋アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2428,
+      "id": "7d:0018",
+      "before": "{{term:internal:道具屋キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2429,
+      "id": "7d:0019",
+      "before": "{{term:internal:武器屋アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2436,
+      "id": "7d:0026",
+      "before": "{{term:internal:魔法屋マギー}}",
+      "after": "{{term:internal:魔法屋マギー|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2469,
+      "id": "7d:0061",
+      "before": "{{term:internal:道具屋キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2470,
+      "id": "7d:0062",
+      "before": "{{term:internal:武器屋アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2736,
+      "id": "7e:0018",
+      "before": "{{term:internal:道具屋キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2737,
+      "id": "7e:0019",
+      "before": "{{term:internal:武器屋アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2744,
+      "id": "7e:0026",
+      "before": "{{term:internal:魔法屋マギー}}",
+      "after": "{{term:internal:魔法屋マギー|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2777,
+      "id": "7e:0061",
+      "before": "{{term:internal:道具屋キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|0}}"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2778,
+      "id": "7e:0062",
+      "before": "{{term:internal:武器屋アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|0}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 129,
+      "id": "83:1793",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 129,
+      "id": "83:0075",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 129,
+      "id": "83:0376",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 129,
+      "id": "83:0297",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 129,
+      "id": "83:0524",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 129,
+      "id": "83:0276",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 129,
+      "id": "83:0385",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 129,
+      "id": "83:0346",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 696,
+      "id": "83:0130",
+      "before": "{{term:internal:ブラミ}}「{{term:internal:魔法屋|0}}的{{term:internal:マギー}}大概是",
+      "after": "{{term:internal:ブラミ}}「{{term:internal:魔法屋マギー|2}}大概是"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 129,
+      "id": "83:0190",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 129,
+      "id": "83:0570",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 129,
+      "id": "83:0196",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 129,
+      "id": "83:0074",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 129,
+      "id": "83:0175",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 129,
+      "id": "83:0378",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 129,
+      "id": "83:0078",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 129,
+      "id": "83:0978",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1751,
+      "id": "83:0671",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1752,
+      "id": "83:0672",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1790,
+      "id": "83:0686",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1791,
+      "id": "83:0687",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2224,
+      "id": "83:0866",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2225,
+      "id": "83:0867",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 129,
+      "id": "83:0753",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1687,
+      "id": "83:0446",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1688,
+      "id": "83:0447",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1726,
+      "id": "83:0461",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1727,
+      "id": "83:0462",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2160,
+      "id": "83:0641",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2161,
+      "id": "83:0642",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 129,
+      "id": "83:0757",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1687,
+      "id": "83:0450",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1688,
+      "id": "83:0451",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1726,
+      "id": "83:0465",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1727,
+      "id": "83:0466",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2160,
+      "id": "83:0645",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2161,
+      "id": "83:0646",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 129,
+      "id": "83:0758",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1687,
+      "id": "83:0451",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1688,
+      "id": "83:0452",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1726,
+      "id": "83:0466",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1727,
+      "id": "83:0467",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2160,
+      "id": "83:0646",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2161,
+      "id": "83:0647",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 129,
+      "id": "83:0769",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1688,
+      "id": "83:0462",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1689,
+      "id": "83:0463",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1727,
+      "id": "83:0477",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1728,
+      "id": "83:0478",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2161,
+      "id": "83:0657",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2162,
+      "id": "83:0658",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 129,
+      "id": "83:0753",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1687,
+      "id": "83:0446",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1688,
+      "id": "83:0447",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1726,
+      "id": "83:0461",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1727,
+      "id": "83:0462",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2160,
+      "id": "83:0641",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2161,
+      "id": "83:0642",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 129,
+      "id": "83:0747",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1687,
+      "id": "83:0440",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1688,
+      "id": "83:0441",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1726,
+      "id": "83:0455",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1727,
+      "id": "83:0456",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2160,
+      "id": "83:0635",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2161,
+      "id": "83:0636",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 129,
+      "id": "83:0755",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1687,
+      "id": "83:0448",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1688,
+      "id": "83:0449",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1726,
+      "id": "83:0463",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1727,
+      "id": "83:0464",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2160,
+      "id": "83:0643",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2161,
+      "id": "83:0644",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 129,
+      "id": "83:0756",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1687,
+      "id": "83:0449",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1688,
+      "id": "83:0450",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1726,
+      "id": "83:0464",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1727,
+      "id": "83:0465",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2160,
+      "id": "83:0644",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2161,
+      "id": "83:0645",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 129,
+      "id": "83:0764",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1687,
+      "id": "83:0457",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1688,
+      "id": "83:0458",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1726,
+      "id": "83:0472",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1727,
+      "id": "83:0473",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2160,
+      "id": "83:0652",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2161,
+      "id": "83:0653",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 129,
+      "id": "83:0756",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1687,
+      "id": "83:0449",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1688,
+      "id": "83:0450",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1726,
+      "id": "83:0464",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1727,
+      "id": "83:0465",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2160,
+      "id": "83:0644",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2161,
+      "id": "83:0645",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 129,
+      "id": "83:0772",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1688,
+      "id": "83:0465",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1689,
+      "id": "83:0466",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1727,
+      "id": "83:0480",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1728,
+      "id": "83:0481",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2161,
+      "id": "83:0660",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2162,
+      "id": "83:0661",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 129,
+      "id": "83:0867",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1687,
+      "id": "83:0560",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1688,
+      "id": "83:0561",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1726,
+      "id": "83:0575",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1727,
+      "id": "83:0576",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2160,
+      "id": "83:0755",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2161,
+      "id": "83:0756",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 129,
+      "id": "83:0758",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1687,
+      "id": "83:0451",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1688,
+      "id": "83:0452",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1726,
+      "id": "83:0466",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1727,
+      "id": "83:0467",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2160,
+      "id": "83:0646",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2161,
+      "id": "83:0647",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 129,
+      "id": "83:0754",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1687,
+      "id": "83:0447",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1688,
+      "id": "83:0448",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1726,
+      "id": "83:0462",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1727,
+      "id": "83:0463",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2160,
+      "id": "83:0642",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2161,
+      "id": "83:0643",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 129,
+      "id": "83:0760",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1687,
+      "id": "83:0453",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1688,
+      "id": "83:0454",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1726,
+      "id": "83:0468",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1727,
+      "id": "83:0469",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2160,
+      "id": "83:0648",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2161,
+      "id": "83:0649",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 129,
+      "id": "83:0746",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1687,
+      "id": "83:0439",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1688,
+      "id": "83:0440",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1726,
+      "id": "83:0454",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1727,
+      "id": "83:0455",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2160,
+      "id": "83:0634",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2161,
+      "id": "83:0635",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 129,
+      "id": "83:0745",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1687,
+      "id": "83:0438",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1688,
+      "id": "83:0439",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1726,
+      "id": "83:0453",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1727,
+      "id": "83:0454",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2160,
+      "id": "83:0633",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2161,
+      "id": "83:0634",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 129,
+      "id": "83:0738",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1658,
+      "id": "83:0431",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1659,
+      "id": "83:0432",
+      "before": "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+      "after": "{{term:internal:道具屋キュリオ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1697,
+      "id": "83:0446",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1698,
+      "id": "83:0447",
+      "before": "{{term:internal:武器屋|1}}{{term:internal:アムズ}}",
+      "after": "{{term:internal:武器屋アムズ|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2131,
+      "id": "83:0626",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2132,
+      "id": "83:0627",
+      "before": "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+      "after": "{{term:internal:魔法屋マギー|1}}"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 204,
+      "id": "83:0150",
+      "before": "　　{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}小店』",
+      "after": "　　{{term:internal:道具屋キュリオ|2}}小店』"
+    }
+  ]
+}

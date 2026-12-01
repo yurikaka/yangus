@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "a1cd0b8e8c1ef77cd8a98d20cb7ccbc4de2c0e1d9e32631c016f1e2fc8f4e006",
+  "structured_input_sha256": "de071883f915c5fd9e28c96a8f19125c68505dda1ab1b52ddfa97c8c229634f4",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "1c731bf47b3be33b0c3debeae5d3dbadca4192ff3ff5947e31ea535c1ff32e41"
+    "translation/glossary_internal.json": "4e3b0ab59c18aa6bc0251ee37e3fb7b8b467fc1d5d93a80a8e7c436a6cfbc28a"
   },
   "summary": {
     "00": {
@@ -8481,7 +8481,7 @@
       "source_spans": [
         "道具屋キュリオ"
       ],
-      "translation": "{{term:internal:道具屋キュリオ}}",
+      "translation": "{{term:internal:道具屋キュリオ|0}}",
       "expanded_translation": "道具店库里奥",
       "status": "完整术语引用"
     },
@@ -8490,7 +8490,7 @@
       "source_spans": [
         "武器屋アムズ"
       ],
-      "translation": "{{term:internal:武器屋アムズ}}",
+      "translation": "{{term:internal:武器屋アムズ|0}}",
       "expanded_translation": "武器店阿姆斯",
       "status": "完整术语引用"
     },
@@ -8553,7 +8553,7 @@
       "source_spans": [
         "魔法屋マギー"
       ],
-      "translation": "{{term:internal:魔法屋マギー}}",
+      "translation": "{{term:internal:魔法屋マギー|0}}",
       "expanded_translation": "魔法店麦基",
       "status": "完整术语引用"
     },
@@ -8864,7 +8864,7 @@
       "source_spans": [
         "道具屋キュリオ"
       ],
-      "translation": "{{term:internal:道具屋キュリオ}}",
+      "translation": "{{term:internal:道具屋キュリオ|0}}",
       "expanded_translation": "道具店库里奥",
       "status": "完整术语引用"
     },
@@ -8873,7 +8873,7 @@
       "source_spans": [
         "武器屋アムズ"
       ],
-      "translation": "{{term:internal:武器屋アムズ}}",
+      "translation": "{{term:internal:武器屋アムズ|0}}",
       "expanded_translation": "武器店阿姆斯",
       "status": "完整术语引用"
     },
@@ -11324,7 +11324,7 @@
       "source_spans": [
         "道具屋キュリオ"
       ],
-      "translation": "{{term:internal:道具屋キュリオ}}",
+      "translation": "{{term:internal:道具屋キュリオ|0}}",
       "expanded_translation": "道具店库里奥",
       "status": "完整术语引用"
     },
@@ -11333,7 +11333,7 @@
       "source_spans": [
         "武器屋アムズ"
       ],
-      "translation": "{{term:internal:武器屋アムズ}}",
+      "translation": "{{term:internal:武器屋アムズ|0}}",
       "expanded_translation": "武器店阿姆斯",
       "status": "完整术语引用"
     },
@@ -11396,7 +11396,7 @@
       "source_spans": [
         "魔法屋マギー"
       ],
-      "translation": "{{term:internal:魔法屋マギー}}",
+      "translation": "{{term:internal:魔法屋マギー|0}}",
       "expanded_translation": "魔法店麦基",
       "status": "完整术语引用"
     },
@@ -11707,7 +11707,7 @@
       "source_spans": [
         "道具屋キュリオ"
       ],
-      "translation": "{{term:internal:道具屋キュリオ}}",
+      "translation": "{{term:internal:道具屋キュリオ|0}}",
       "expanded_translation": "道具店库里奥",
       "status": "完整术语引用"
     },
@@ -11716,7 +11716,7 @@
       "source_spans": [
         "武器屋アムズ"
       ],
-      "translation": "{{term:internal:武器屋アムズ}}",
+      "translation": "{{term:internal:武器屋アムズ|0}}",
       "expanded_translation": "武器店阿姆斯",
       "status": "完整术语引用"
     },
@@ -14212,7 +14212,7 @@
       "source_spans": [
         "道具屋キュリオ"
       ],
-      "translation": "{{term:internal:道具屋キュリオ}}",
+      "translation": "{{term:internal:道具屋キュリオ|0}}",
       "expanded_translation": "道具店库里奥",
       "status": "完整术语引用"
     },
@@ -14221,7 +14221,7 @@
       "source_spans": [
         "武器屋アムズ"
       ],
-      "translation": "{{term:internal:武器屋アムズ}}",
+      "translation": "{{term:internal:武器屋アムズ|0}}",
       "expanded_translation": "武器店阿姆斯",
       "status": "完整术语引用"
     },
@@ -14284,7 +14284,7 @@
       "source_spans": [
         "魔法屋マギー"
       ],
-      "translation": "{{term:internal:魔法屋マギー}}",
+      "translation": "{{term:internal:魔法屋マギー|0}}",
       "expanded_translation": "魔法店麦基",
       "status": "完整术语引用"
     },
@@ -14595,7 +14595,7 @@
       "source_spans": [
         "道具屋キュリオ"
       ],
-      "translation": "{{term:internal:道具屋キュリオ}}",
+      "translation": "{{term:internal:道具屋キュリオ|0}}",
       "expanded_translation": "道具店库里奥",
       "status": "完整术语引用"
     },
@@ -14604,7 +14604,7 @@
       "source_spans": [
         "武器屋アムズ"
       ],
-      "translation": "{{term:internal:武器屋アムズ}}",
+      "translation": "{{term:internal:武器屋アムズ|0}}",
       "expanded_translation": "武器店阿姆斯",
       "status": "完整术语引用"
     },

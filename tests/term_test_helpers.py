@@ -139,9 +139,14 @@ WEAPON_DAUGHTER=json.loads((ROOT/'reports/武器店女儿自称语境绑定.json
 WEAPON_DAUGHTER_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in WEAPON_DAUGHTER}
 MAGGIE_RITUAL=json.loads((ROOT/'reports/麦基之子与复活仪式语境绑定.json').read_text(encoding='utf-8'))['changes']
 MAGGIE_RITUAL_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MAGGIE_RITUAL}
+MERCHANT_TITLES=json.loads((ROOT/'reports/三名商人完整称谓语境绑定.json').read_text(encoding='utf-8'))['changes']
+MERCHANT_TITLES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MERCHANT_TITLES}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in MERCHANT_TITLES_BEFORE:
+  before,after=MERCHANT_TITLES_BEFORE[key]
+  if value==after:value=before
  if key in MAGGIE_RITUAL_BEFORE:
   before,after=MAGGIE_RITUAL_BEFORE[key]
   if value==after:value=before

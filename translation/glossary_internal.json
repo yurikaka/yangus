@@ -13448,22 +13448,25 @@
     {
       "source": "道具屋キュリオ",
       "translations": [
-        "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}"
+        "{{term:internal:道具屋|0}}{{term:internal:キュリオ}}",
+        "{{term:internal:道具屋|1}}{{term:internal:キュリオ}}",
+        "{{term:internal:道具屋|0}}　{{term:internal:キュリオ}}"
       ],
       "category": "角色称谓",
       "status": "游戏角色表现用译名，待语义审查",
       "basis": "part21_full_draft.json 角色名称表",
-      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。 保留职业、店名及姓名之间不同语境写法，所有变体仍递归引用组成词。"
     },
     {
       "source": "武器屋アムズ",
       "translations": [
-        "{{term:internal:武器屋|0}}{{term:internal:アムズ}}"
+        "{{term:internal:武器屋|0}}{{term:internal:アムズ}}",
+        "{{term:internal:武器屋|1}}{{term:internal:アムズ}}"
       ],
       "category": "角色称谓",
       "status": "游戏角色表现用译名，待语义审查",
       "basis": "part21_full_draft.json 角色名称表",
-      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。 保留职业、店名及姓名之间不同语境写法，所有变体仍递归引用组成词。"
     },
     {
       "source": "鍛冶屋ブラミ",
@@ -13498,12 +13501,14 @@
     {
       "source": "魔法屋マギー",
       "translations": [
-        "{{term:internal:魔法屋|0}}{{term:internal:マギー}}"
+        "{{term:internal:魔法屋|0}}{{term:internal:マギー}}",
+        "{{term:internal:魔法屋|1}}{{term:internal:マギー}}",
+        "{{term:internal:魔法屋|0}}的{{term:internal:マギー}}"
       ],
       "category": "角色称谓",
       "status": "游戏角色表现用译名，待语义审查",
       "basis": "part21_full_draft.json 角色名称表",
-      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。"
+      "notes": "完整称谓独立维护，保留人员和职业等组成词的递归引用。 保留职业、店名及姓名之间不同语境写法，所有变体仍递归引用组成词。"
     },
     {
       "source": "モンスターじいさん",
