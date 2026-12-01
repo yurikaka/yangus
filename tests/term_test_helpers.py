@@ -127,9 +127,14 @@ MERGE_FAMILIES=json.loads((ROOT/'reports/合体方式分组术语绑定.json').r
 MERGE_FAMILIES_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MERGE_FAMILIES}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
+DOTTED=json.loads((ROOT/'reports/姓名逐字间隔术语绑定.json').read_text(encoding='utf-8'))['changes']
+DOTTED_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in DOTTED}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in DOTTED_BEFORE:
+  before,after=DOTTED_BEFORE[key]
+  if value==after:value=before
  if key in MERGE_FAMILIES_BEFORE:
   before,after=MERGE_FAMILIES_BEFORE[key]
   if value==after:value=before

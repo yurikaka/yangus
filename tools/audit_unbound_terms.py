@@ -19,15 +19,15 @@ def main():
   while identity not in seen:
    seen.add(identity);domain,key,index=identity;value=registry[domain][key][index];match=term_tokens.MARKER.fullmatch(value)
    if not match:break
-   d,k,n,start,end=match.groups()
-   if start is not None:break
+   d,k,n,start,end,style=match.groups()
+   if start is not None or style is not None:break
    identity=(d,k,int(n or 0))
   return identity
  def dependencies(text):
   result=collections.Counter()
   def visit(value,seen):
    for m in term_tokens.MARKER.finditer(value):
-    domain,key,index,_,_=m.groups();variant=int(index or 0);identity=(domain,key,variant)
+    domain,key,index,_,_,_=m.groups();variant=int(index or 0);identity=(domain,key,variant)
     if identity in seen:raise ValueError('cycle')
     result[(domain,key,variant)]+=1;visit(registry[domain][key][variant],seen|{identity})
   visit(text,set());return result

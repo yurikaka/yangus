@@ -42,6 +42,15 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(term_tokens.expand(text,self.registry),'史莱姆和史莱姆')
   self.registry['atlas']['スライム']=['黏液怪']
   self.assertEqual(term_tokens.expand(text,self.registry),'黏液怪和黏液怪')
+ def test_dotted_name_follows_glossary_for_different_lengths(self):
+  registry=term_tokens.load_registry()
+  marker='{{term:atlas:ヤンガス@dots}}'
+  self.assertEqual(term_tokens.expand(marker,registry),'杨·格·斯')
+  registry['atlas']['ヤンガス']=['新姓名长']
+  self.assertEqual(term_tokens.expand(marker,registry),'新·姓·名·长')
+  registry['atlas']['ヤンガス']=['杨']
+  self.assertEqual(term_tokens.expand(marker,registry),'杨')
+  with self.assertRaises(ValueError):term_tokens.expand('{{term:atlas:ヤンガス@unknown}}',registry)
  def test_glossary_update_rebuilds_message_without_editing_input(self):
   source,_=sample()
   tagged=[{'id':'81:0000','span':0,'source':'あ。','translation':'{{term:atlas:スライム}}。'}]

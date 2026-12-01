@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 ATLAS=ROOT/'translation/glossary_monster_atlas.json'
 INTERNAL=ROOT/'translation/glossary_internal.json'
-MARKER=re.compile(r'\{\{term:(atlas|internal):([^{}|#]+)(?:\|([0-9]+))?(?:#([0-9]+):([0-9]*))?\}\}')
+MARKER=re.compile(r'\{\{term:(atlas|internal):([^{}|#@]+)(?:\|([0-9]+))?(?:#([0-9]+):([0-9]*))?(?:@(dots))?\}\}')
 
 def load_registry(atlas_path=ATLAS,internal_path=INTERNAL):
  result={}
@@ -27,7 +27,7 @@ def load_registry(atlas_path=ATLAS,internal_path=INTERNAL):
 def expand(text,registry,_stack=()):
  if not isinstance(text,str):raise TypeError('translation must be a string')
  def replace(m):
-  domain,key,index,start,end=m.groups()
+  domain,key,index,start,end,style=m.groups()
   if key not in registry[domain]:raise ValueError(f'unknown terminology reference: {domain}:{key}')
   values=registry[domain][key]
   ref=(domain,key,index)
@@ -38,12 +38,12 @@ def expand(text,registry,_stack=()):
   else:n=int(index)
   if n>=len(values):raise ValueError(f'terminology variant out of range: {domain}:{key}|{n}')
   value=expand(values[n],registry,_stack+(ref,))
-  if start is None:return value
-  first=int(start);last=int(end) if end else None
-  if last is not None and first>=last:raise ValueError(f'invalid term slice: {domain}:{key}#{start}:{end}')
-  # A shortened name can leave a later fragment empty. Python's bounded
-  # slices preserve the name exactly while retaining the original controls.
-  return value[first:last]
+  if start is not None:
+   first=int(start);last=int(end) if end else None
+   if last is not None and first>=last:raise ValueError(f'invalid term slice: {domain}:{key}#{start}:{end}')
+   # Bounded slices preserve controls when a changed name is shorter.
+   value=value[first:last]
+  return '·'.join(value) if style=='dots' else value
  result=MARKER.sub(replace,text)
  if '{{term:' in result:raise ValueError('malformed or unresolved terminology reference')
  return result
