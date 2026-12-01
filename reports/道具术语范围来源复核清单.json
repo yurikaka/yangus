@@ -4,13 +4,13 @@
   "input_sha256": {
     "translation/glossary_internal.json": "101d38c68c6f832c7847e82636942d4b11602b69098c6ea63f1e1ea943cfa72e",
     "translation/glossary_official.tsv": "bea1cfc948246e536406ccb0d65ff04d53a13c24a00be13735165dbb9436a819",
-    "reports/道具术语范围逐项决定.json": "5485482bc955603d31ddccc96a58afda491f3045711abe9140dbdc2d4c81cf03",
+    "reports/道具术语范围逐项决定.json": "d4f40b8dc05527ddd7ba80d391a0ef7696084e1a7c73530517c682de3b11a779",
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8"
   },
   "count": 68,
   "decisions": {
-    "人工确认保留": 63,
-    "待逐项判断": 5
+    "人工确认保留": 66,
+    "待逐项判断": 2
   },
   "entries": [
     {
@@ -707,8 +707,8 @@
       ],
       "references": [],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ民间辞典记载白十字盾同时出现在特鲁尼克3和本作，属于现有系列具名装备。 证据见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
@@ -743,8 +743,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ民间辞典与本作攻略均列出本作具名武器イーグルアイ，保留其已有完整名称。 证据见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
@@ -797,8 +797,8 @@
         }
       ],
       "nested_terms": [],
-      "scope_decision": "待逐项判断",
-      "reason": "本作名称表和本作攻略已核实该日文道具名称；是否属于本作或DQ系列专有名称仍需判断。来源见 reports/七项道具原文与系列来源回查.json。",
+      "scope_decision": "人工确认保留",
+      "reason": "DQ民间辞典及本作攻略明确列出本作具名武器じごくのやいば，保留其已有完整名称。 证据见 reports/七项道具原文与系列来源回查.json。",
       "decision_stale": false
     },
     {
