@@ -633,4 +633,8 @@ def historic(path,index,row):
      and row.get('id')=='83:1148' and row.get('span')==1
      and value=='麻痹种子已经在{{term:internal:道具屋|0}}开卖了波？！'):
   value='麻痹种子已经在道具店开卖了波？！'
+ if (key[0]=='translation/shared_scenes/slot-4742.json'
+     and row.get('id') in ('83:1413','83:1416') and row.get('span')==0
+     and value=='{{term:internal:ポッピ}}「啊，对了，{{term:atlas:ヤンガス}}。'):
+  value='波比「啊，对了，杨格斯。'
  return value
