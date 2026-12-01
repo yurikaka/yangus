@@ -1,0 +1,1621 @@
+{
+  "method": "逐项核对当前能力名称表与转换前能力编号原文，按游戏正式技能或能力名称保留。",
+  "limitations": "核对名称身份，不证明译名准确；非该三类的咒文和剧情招式需另行核对。",
+  "baseline_commit": "218ae41140f4c47993712bbe8569814aecc6debd",
+  "input_sha256": {
+    "current_table": "ada4052f1a8b13613107305a04fb519eb9e235f7bec95017aa9072d58593cfb7",
+    "baseline_table": "e1fcfa3f385bbecb5132429089c11c6c021da0784abbb1252997378c7b389d41",
+    "internal_glossary": "e00d7b5711d30aa4517066b07baee3907b9082933d969e2fc1be39a06f7e4f0a"
+  },
+  "counts": {
+    "entries": 145,
+    "issues": 0
+  },
+  "entries": [
+    {
+      "source": "みかわしきゃく",
+      "category": "技能",
+      "translations": [
+        "闪避步法"
+      ],
+      "id": "ee:0063",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "こうらがえし",
+      "category": "能力名",
+      "translations": [
+        "翻壳"
+      ],
+      "id": "ee:0005",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "どくこうげき",
+      "category": "能力名",
+      "translations": [
+        "毒攻击"
+      ],
+      "id": "ee:0015",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "くちをふさぐ",
+      "category": "能力名",
+      "translations": [
+        "堵住嘴"
+      ],
+      "id": "ee:0097",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "あくまぎり",
+      "category": "能力或咒文",
+      "translations": [
+        "斩魔"
+      ],
+      "id": "ee:0001",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "いなずまぎり",
+      "category": "能力或咒文",
+      "translations": [
+        "闪电斩"
+      ],
+      "id": "ee:0002",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "えだはらい",
+      "category": "能力或咒文",
+      "translations": [
+        "扫枝"
+      ],
+      "id": "ee:0003",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "けものぎり",
+      "category": "能力或咒文",
+      "translations": [
+        "斩兽"
+      ],
+      "id": "ee:0004",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "スライムたたき",
+      "category": "能力或咒文",
+      "translations": [
+        "痛打{{term:atlas:スライム}}"
+      ],
+      "id": "ee:0006",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ゾンビぎり",
+      "category": "能力或咒文",
+      "translations": [
+        "斩僵尸"
+      ],
+      "id": "ee:0007",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "だいせつだん",
+      "category": "能力或咒文",
+      "translations": [
+        "大切断"
+      ],
+      "id": "ee:0008",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "つばめがえし",
+      "category": "能力或咒文",
+      "translations": [
+        "燕返"
+      ],
+      "id": "ee:0009",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ドラゴンぎり",
+      "category": "能力或咒文",
+      "translations": [
+        "斩{{term:atlas:ドラゴン}}"
+      ],
+      "id": "ee:0010",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "かえんぎり",
+      "category": "能力或咒文",
+      "translations": [
+        "火炎斩"
+      ],
+      "id": "ee:0011",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "マヒャドぎり",
+      "category": "能力或咒文",
+      "translations": [
+        "{{term:internal:マヒャド}}斩"
+      ],
+      "id": "ee:0012",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "しんくうぎり",
+      "category": "能力或咒文",
+      "translations": [
+        "真空斩"
+      ],
+      "id": "ee:0013",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "メタルぎり",
+      "category": "能力或咒文",
+      "translations": [
+        "斩金属"
+      ],
+      "id": "ee:0014",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ねむりこうげき",
+      "category": "能力或咒文",
+      "translations": [
+        "催眠攻击"
+      ],
+      "id": "ee:0016",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "つきとばし",
+      "category": "能力或咒文",
+      "translations": [
+        "撞飞"
+      ],
+      "id": "ee:0017",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ぶちかまし",
+      "category": "能力或咒文",
+      "translations": [
+        "猛撞"
+      ],
+      "id": "ee:0018",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ぶっとばし",
+      "category": "能力或咒文",
+      "translations": [
+        "击飞"
+      ],
+      "id": "ee:0019",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "しんくうは",
+      "category": "能力或咒文",
+      "translations": [
+        "真空波"
+      ],
+      "id": "ee:0020",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "死のムチ",
+      "category": "能力或咒文",
+      "translations": [
+        "死亡之鞭"
+      ],
+      "id": "ee:0021",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ジャンプ",
+      "category": "能力或咒文",
+      "translations": [
+        "跳跃"
+      ],
+      "id": "ee:0022",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "スクリュー",
+      "category": "能力或咒文",
+      "translations": [
+        "螺旋突击"
+      ],
+      "id": "ee:0023",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "レーザー",
+      "category": "能力或咒文",
+      "translations": [
+        "激光"
+      ],
+      "id": "ee:0024",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ちからをためる",
+      "category": "能力或咒文",
+      "translations": [
+        "蓄力"
+      ],
+      "id": "ee:0025",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "れんぞくため",
+      "category": "能力或咒文",
+      "translations": [
+        "连续蓄力"
+      ],
+      "id": "ee:0026",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "あつあつキッス",
+      "category": "能力或咒文",
+      "translations": [
+        "火热之吻"
+      ],
+      "id": "ee:0027",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "じょうねつキッス",
+      "category": "能力或咒文",
+      "translations": [
+        "热情之吻"
+      ],
+      "id": "ee:0028",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "しゃくねつキッス",
+      "category": "能力或咒文",
+      "translations": [
+        "灼热之吻"
+      ],
+      "id": "ee:0029",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ひのいき",
+      "category": "能力或咒文",
+      "translations": [
+        "火之气息"
+      ],
+      "id": "ee:0030",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "かえんのいき",
+      "category": "能力或咒文",
+      "translations": [
+        "火焰气息"
+      ],
+      "id": "ee:0031",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "はげしいほのお",
+      "category": "能力或咒文",
+      "translations": [
+        "猛烈火焰",
+        "猛烈的火焰"
+      ],
+      "id": "ee:0032",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "しゃくねつ",
+      "category": "能力或咒文",
+      "translations": [
+        "灼热之焰",
+        "灼热的火焰"
+      ],
+      "id": "ee:0033",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "つめたいいき",
+      "category": "能力或咒文",
+      "translations": [
+        "冰冷气息",
+        "冰冷的气息"
+      ],
+      "id": "ee:0034",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "こおりのいき",
+      "category": "能力或咒文",
+      "translations": [
+        "冰之气息",
+        "寒冰气息"
+      ],
+      "id": "ee:0035",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "こごえるふぶき",
+      "category": "能力或咒文",
+      "translations": [
+        "刺骨暴风雪"
+      ],
+      "id": "ee:0036",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "かがやくいき",
+      "category": "能力或咒文",
+      "translations": [
+        "闪耀气息"
+      ],
+      "id": "ee:0037",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "つえをふる",
+      "category": "能力或咒文",
+      "translations": [
+        "挥杖"
+      ],
+      "id": "ee:0038",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ヒャド",
+      "category": "能力或咒文",
+      "translations": [
+        "夏德"
+      ],
+      "id": "ee:0039",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ヒャダルコ",
+      "category": "能力或咒文",
+      "translations": [
+        "夏达尔克"
+      ],
+      "id": "ee:0040",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "マヒャド",
+      "category": "能力或咒文",
+      "translations": [
+        "玛夏德"
+      ],
+      "id": "ee:0041",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "メラ",
+      "category": "能力或咒文",
+      "translations": [
+        "美拉"
+      ],
+      "id": "ee:0042",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "メラミ",
+      "category": "能力或咒文",
+      "translations": [
+        "美拉米"
+      ],
+      "id": "ee:0043",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "メラゾーマ",
+      "category": "能力或咒文",
+      "translations": [
+        "美拉佐玛"
+      ],
+      "id": "ee:0044",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "イオ",
+      "category": "能力或咒文",
+      "translations": [
+        "伊欧"
+      ],
+      "id": "ee:0045",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "イオラ",
+      "category": "能力或咒文",
+      "translations": [
+        "伊欧拉"
+      ],
+      "id": "ee:0046",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "イオナズン",
+      "category": "能力或咒文",
+      "translations": [
+        "伊欧纳珍"
+      ],
+      "id": "ee:0047",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ジゴスパーク",
+      "category": "能力或咒文",
+      "translations": [
+        "吉果斯帕克"
+      ],
+      "id": "ee:0048",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ミナデイン",
+      "category": "能力或咒文",
+      "translations": [
+        "米纳迪恩"
+      ],
+      "id": "ee:0049",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "木の矢うち",
+      "category": "能力或咒文",
+      "translations": [
+        "射木箭"
+      ],
+      "id": "ee:0050",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "鉄の矢うち",
+      "category": "能力或咒文",
+      "translations": [
+        "射铁箭"
+      ],
+      "id": "ee:0051",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "銀の矢うち",
+      "category": "能力或咒文",
+      "translations": [
+        "射银箭"
+      ],
+      "id": "ee:0052",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "毒の矢うち",
+      "category": "能力或咒文",
+      "translations": [
+        "射毒箭"
+      ],
+      "id": "ee:0053",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "くびわなげ",
+      "category": "能力或咒文",
+      "translations": [
+        "掷项圈"
+      ],
+      "id": "ee:0054",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "銀のくびわなげ",
+      "category": "能力或咒文",
+      "translations": [
+        "掷银项圈"
+      ],
+      "id": "ee:0055",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "スカラ",
+      "category": "能力或咒文",
+      "translations": [
+        "斯卡拉"
+      ],
+      "id": "ee:0057",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "スクルト",
+      "category": "能力或咒文",
+      "translations": [
+        "斯库尔特"
+      ],
+      "id": "ee:0058",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ルカニ",
+      "category": "能力或咒文",
+      "translations": [
+        "鲁卡尼"
+      ],
+      "id": "ee:0059",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ルカナン",
+      "category": "能力或咒文",
+      "translations": [
+        "鲁卡南"
+      ],
+      "id": "ee:0060",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "きょうふう",
+      "category": "能力或咒文",
+      "translations": [
+        "狂风"
+      ],
+      "id": "ee:0061",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "だいぼうぎょ",
+      "category": "能力或咒文",
+      "translations": [
+        "大防御"
+      ],
+      "id": "ee:0062",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ベホイミ",
+      "category": "能力或咒文",
+      "translations": [
+        "贝霍伊米"
+      ],
+      "id": "ee:0065",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ベホマ",
+      "category": "能力或咒文",
+      "translations": [
+        "贝霍玛"
+      ],
+      "id": "ee:0066",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ベホマラー",
+      "category": "能力或咒文",
+      "translations": [
+        "贝霍玛拉"
+      ],
+      "id": "ee:0067",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ベホマズン",
+      "category": "能力或咒文",
+      "translations": [
+        "贝霍玛曾"
+      ],
+      "id": "ee:0068",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "キアリー",
+      "category": "能力或咒文",
+      "translations": [
+        "奇亚里"
+      ],
+      "id": "ee:0069",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "キアリク",
+      "category": "能力或咒文",
+      "translations": [
+        "奇亚利克"
+      ],
+      "id": "ee:0070",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "バイキルト",
+      "category": "能力或咒文",
+      "translations": [
+        "拜基鲁特"
+      ],
+      "id": "ee:0071",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "シャナク",
+      "category": "能力或咒文",
+      "translations": [
+        "夏纳克"
+      ],
+      "id": "ee:0073",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "とうぞくのはな",
+      "category": "能力或咒文",
+      "translations": [
+        "盗贼之鼻"
+      ],
+      "id": "ee:0074",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "みみうち",
+      "category": "能力或咒文",
+      "translations": [
+        "通风报信"
+      ],
+      "id": "ee:0075",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ワナこわし",
+      "category": "能力或咒文",
+      "translations": [
+        "破坏陷阱"
+      ],
+      "id": "ee:0076",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "こだいのぎしき",
+      "category": "能力或咒文",
+      "translations": [
+        "古代仪式"
+      ],
+      "id": "ee:0077",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "いてつくはどう",
+      "category": "能力或咒文",
+      "translations": [
+        "冻结波动"
+      ],
+      "id": "ee:0078",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ひかりのはどう",
+      "category": "能力或咒文",
+      "translations": [
+        "光之波动"
+      ],
+      "id": "ee:0079",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "燃えるストーリー",
+      "category": "能力或咒文",
+      "translations": [
+        "燃烧的故事"
+      ],
+      "id": "ee:0080",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "冷めるストーリー",
+      "category": "能力或咒文",
+      "translations": [
+        "冷场的故事"
+      ],
+      "id": "ee:0081",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "アイテムぬすみ",
+      "category": "能力或咒文",
+      "translations": [
+        "偷道具"
+      ],
+      "id": "ee:0082",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "アイテムはじき",
+      "category": "能力或咒文",
+      "translations": [
+        "弹飞道具"
+      ],
+      "id": "ee:0083",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ゴールドぬすみ",
+      "category": "能力或咒文",
+      "translations": [
+        "偷金币"
+      ],
+      "id": "ee:0084",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "あやしいおどり",
+      "category": "能力或咒文",
+      "translations": [
+        "诡异之舞",
+        "诡异的舞蹈"
+      ],
+      "id": "ee:0085",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "さそうおどり",
+      "category": "能力或咒文",
+      "translations": [
+        "诱惑之舞"
+      ],
+      "id": "ee:0086",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ふしぎなおどり",
+      "category": "能力或咒文",
+      "translations": [
+        "不可思议之舞",
+        "不可思议的舞蹈"
+      ],
+      "id": "ee:0087",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ハッスルダンス",
+      "category": "能力或咒文",
+      "translations": [
+        "活力之舞"
+      ],
+      "id": "ee:0088",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "あやしいひかり",
+      "category": "能力或咒文",
+      "translations": [
+        "诡异之光",
+        "诡异的光"
+      ],
+      "id": "ee:0089",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "まぶしいひかり",
+      "category": "能力或咒文",
+      "translations": [
+        "耀眼之光",
+        "耀眼的光"
+      ],
+      "id": "ee:0090",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "にらみつけ",
+      "category": "能力或咒文",
+      "translations": [
+        "瞪视"
+      ],
+      "id": "ee:0091",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "しびれムチ",
+      "category": "能力或咒文",
+      "translations": [
+        "麻痹之鞭"
+      ],
+      "id": "ee:0092",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "マヌーサ",
+      "category": "能力或咒文",
+      "translations": [
+        "玛努萨"
+      ],
+      "id": "ee:0093",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "くさったえき",
+      "category": "能力或咒文",
+      "translations": [
+        "腐臭之液",
+        "腐液",
+        "腐臭的液体"
+      ],
+      "id": "ee:0096",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "イカスミ",
+      "category": "能力或咒文",
+      "translations": [
+        "墨汁"
+      ],
+      "id": "ee:0098",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "てっぽうみず",
+      "category": "能力或咒文",
+      "translations": [
+        "喷射水柱"
+      ],
+      "id": "ee:0099",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "なかまをよぶ",
+      "category": "能力或咒文",
+      "translations": [
+        "召唤伙伴"
+      ],
+      "id": "ee:0100",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "なかまたちをよぶ",
+      "category": "能力或咒文",
+      "translations": [
+        "召唤伙伴们"
+      ],
+      "id": "ee:0101",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "のろいのささやき",
+      "category": "能力或咒文",
+      "translations": [
+        "诅咒的低语"
+      ],
+      "id": "ee:0102",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "のろいのつぶやき",
+      "category": "能力或咒文",
+      "translations": [
+        "诅咒的碎念"
+      ],
+      "id": "ee:0103",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "のろいのことだま",
+      "category": "能力或咒文",
+      "translations": [
+        "诅咒的言灵"
+      ],
+      "id": "ee:0104",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "おえかき",
+      "category": "能力或咒文",
+      "translations": [
+        "画画"
+      ],
+      "id": "ee:0105",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "かおをあらう",
+      "category": "能力或咒文",
+      "translations": [
+        "洗脸"
+      ],
+      "id": "ee:0106",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ピオリム",
+      "category": "能力或咒文",
+      "translations": [
+        "皮欧利姆"
+      ],
+      "id": "ee:0107",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ボミオス",
+      "category": "能力或咒文",
+      "translations": [
+        "波米欧斯"
+      ],
+      "id": "ee:0108",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "バシルーラ",
+      "category": "能力或咒文",
+      "translations": [
+        "巴希鲁拉"
+      ],
+      "id": "ee:0110",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "かどぬけ",
+      "category": "能力或咒文",
+      "translations": [
+        "钻墙角"
+      ],
+      "id": "ee:0112",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "れんぞくこうげき",
+      "category": "能力或咒文",
+      "translations": [
+        "连续攻击"
+      ],
+      "id": "ee:0113",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "トリプルアタック",
+      "category": "能力或咒文",
+      "translations": [
+        "三连击"
+      ],
+      "id": "ee:0114",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "こおりむこう",
+      "category": "能力或咒文",
+      "translations": [
+        "冰系无效"
+      ],
+      "id": "ee:0115",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ほのおむこう",
+      "category": "能力或咒文",
+      "translations": [
+        "火系无效"
+      ],
+      "id": "ee:0116",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "おどりむこう",
+      "category": "能力或咒文",
+      "translations": [
+        "跳舞无效"
+      ],
+      "id": "ee:0117",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ふういんむこう",
+      "category": "能力或咒文",
+      "translations": [
+        "封印无效"
+      ],
+      "id": "ee:0118",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "どくむこう",
+      "category": "能力或咒文",
+      "translations": [
+        "毒无效"
+      ],
+      "id": "ee:0119",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "そくしむこう",
+      "category": "能力或咒文",
+      "translations": [
+        "即死无效"
+      ],
+      "id": "ee:0120",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "マヒむこう",
+      "category": "能力或咒文",
+      "translations": [
+        "麻痹无效"
+      ],
+      "id": "ee:0121",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "すいみんむこう",
+      "category": "能力或咒文",
+      "translations": [
+        "睡眠无效"
+      ],
+      "id": "ee:0122",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ぬすみむこう",
+      "category": "能力或咒文",
+      "translations": [
+        "偷窃无效"
+      ],
+      "id": "ee:0123",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "まだんはんしゃ",
+      "category": "能力或咒文",
+      "translations": [
+        "魔弹反射"
+      ],
+      "id": "ee:0124",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ふんばる",
+      "category": "能力或咒文",
+      "translations": [
+        "稳住脚步"
+      ],
+      "id": "ee:0125",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "そよかぜのかご",
+      "category": "能力或咒文",
+      "translations": [
+        "微风加护"
+      ],
+      "id": "ee:0126",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "つむじかぜのかご",
+      "category": "能力或咒文",
+      "translations": [
+        "旋风加护"
+      ],
+      "id": "ee:0127",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "おいかぜのかご",
+      "category": "能力或咒文",
+      "translations": [
+        "顺风加护"
+      ],
+      "id": "ee:0128",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "かみかぜのかご",
+      "category": "能力或咒文",
+      "translations": [
+        "神风加护"
+      ],
+      "id": "ee:0129",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ぶんれつ",
+      "category": "能力或咒文",
+      "translations": [
+        "分裂"
+      ],
+      "id": "ee:0130",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "こおりでぶんれつ",
+      "category": "能力或咒文",
+      "translations": [
+        "受冰分裂"
+      ],
+      "id": "ee:0131",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ほのおでぶんれつ",
+      "category": "能力或咒文",
+      "translations": [
+        "受火分裂"
+      ],
+      "id": "ee:0132",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "どくでぶんれつ",
+      "category": "能力或咒文",
+      "translations": [
+        "受毒分裂"
+      ],
+      "id": "ee:0133",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "はかおとし",
+      "category": "能力或咒文",
+      "translations": [
+        "留下坟墓"
+      ],
+      "id": "ee:0134",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ザオラル",
+      "category": "能力或咒文",
+      "translations": [
+        "扎奥拉尔"
+      ],
+      "id": "ee:0135",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ザオリク",
+      "category": "能力或咒文",
+      "translations": [
+        "扎奥利克"
+      ],
+      "id": "ee:0136",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "じばくのかまえ",
+      "category": "能力或咒文",
+      "translations": [
+        "自爆架势"
+      ],
+      "id": "ee:0138",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ゆうばく",
+      "category": "能力或咒文",
+      "translations": [
+        "诱爆"
+      ],
+      "id": "ee:0139",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "つえひろい",
+      "category": "能力或咒文",
+      "translations": [
+        "拾杖"
+      ],
+      "id": "ee:0140",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "とうめい",
+      "category": "能力或咒文",
+      "translations": [
+        "透明"
+      ],
+      "id": "ee:0141",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "こうげきしっぱい",
+      "category": "能力或咒文",
+      "translations": [
+        "攻击失败"
+      ],
+      "id": "ee:0142",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "まほうしっぱい",
+      "category": "能力或咒文",
+      "translations": [
+        "魔法失败"
+      ],
+      "id": "ee:0143",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "どんそく",
+      "category": "能力或咒文",
+      "translations": [
+        "钝足"
+      ],
+      "id": "ee:0144",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "しゅんそく",
+      "category": "能力或咒文",
+      "translations": [
+        "迅足"
+      ],
+      "id": "ee:0145",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "しんそく",
+      "category": "能力或咒文",
+      "translations": [
+        "神速"
+      ],
+      "id": "ee:0146",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "すいちゅういどう",
+      "category": "能力或咒文",
+      "translations": [
+        "水中移动"
+      ],
+      "id": "ee:0147",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "かべぬけ",
+      "category": "能力或咒文",
+      "translations": [
+        "穿墙"
+      ],
+      "id": "ee:0148",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ふゆう",
+      "category": "能力或咒文",
+      "translations": [
+        "浮游"
+      ],
+      "id": "ee:0149",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "きまぐれ",
+      "category": "能力或咒文",
+      "translations": [
+        "任性"
+      ],
+      "id": "ee:0150",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ひっしでにげる",
+      "category": "能力或咒文",
+      "translations": [
+        "拼命逃跑"
+      ],
+      "id": "ee:0151",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "ようすをみる",
+      "category": "能力或咒文",
+      "translations": [
+        "观察情况"
+      ],
+      "id": "ee:0152",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    },
+    {
+      "source": "まおうのたて",
+      "category": "能力或咒文",
+      "translations": [
+        "魔王之盾"
+      ],
+      "id": "ee:0153",
+      "decision": "保留",
+      "reason": "游戏能力名称表中的正式技能或能力名称；按用户要求保留技能名称。",
+      "issues": []
+    }
+  ]
+}
