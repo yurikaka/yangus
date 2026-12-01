@@ -625,4 +625,8 @@ def historic(path,index,row):
      and row.get('id')=='83:0899' and row.get('span')==0
      and value=='{{term:atlas:ゲルダ}}「我要去那边转转。'):
   value='歌尔达「我要去那边转转。'
+ if (key[0]=='translation/shared_scenes/slot-4742.json'
+     and row.get('id')=='83:0942' and row.get('span')==1
+     and value=='　　{{term:atlas:ヤンガス}}肯定也'):
+  value='　　杨格斯肯定也'
  return value
