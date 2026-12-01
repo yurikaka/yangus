@@ -1,5 +1,5 @@
 {
-  "source_sha256": "70cddd8a11bcc1d41a6e972f44d0b160bef47f7c2866463040f849fe1ca48600",
+  "source_sha256": "061c5962c2742114931bf6a671ccbbc46b7d69f7f64ff416844011bfdbbd832b",
   "scope": "重叠词条扫描当前候选；未收录名称、动态数据和异体仍可能漏检。",
   "entries": [
     {
@@ -57,6 +57,22 @@
       "translation": "分裂",
       "decision": "待机制证据",
       "reason": "战斗消息分裂动作是否属于ぶんれつ技能尚待证据。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0450",
+      "source_term": "つかれ",
+      "translation": "疲劳",
+      "decision": "待机制证据",
+      "reason": "战斗反馈只显示某对象疲劳稍减，记录本身没有足够证据确认是否专指伙伴疲劳参数。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0451",
+      "source_term": "つかれ",
+      "translation": "疲劳",
+      "decision": "待机制证据",
+      "reason": "战斗反馈只显示某对象疲劳完全消除，记录本身没有足够证据确认是否专指伙伴疲劳参数。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -137,6 +153,14 @@
       "translation": "打空",
       "decision": "待机制证据",
       "reason": "描述趁目标攻击落空时收服，是否等同可施加的打空状态需要机制证据。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1065",
+      "source_term": "つかれ",
+      "translation": "疲劳",
+      "decision": "不绑定",
+      "reason": "怪物炫耀翅膀可以让疲劳一扫而空，属普通疲倦说法，未证明是伙伴疲劳参数。"
     },
     {
       "path": "translation/battle_messages_draft.json",

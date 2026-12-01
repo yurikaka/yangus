@@ -363,7 +363,7 @@
     "id": "f2:0060",
     "span": 0,
     "source": "がったいしようぜ",
-    "translation": "合体"
+    "translation": "{{term:internal:がったい}}"
   },
   {
     "id": "f2:0062",
@@ -1029,19 +1029,19 @@
     "id": "f1:0042",
     "span": 0,
     "source": "全体マップでアイテムが見える",
-    "translation": "能在全地图上看见道具"
+    "translation": "能在{{term:internal:全体マップ|1}}上看见道具"
   },
   {
     "id": "f1:0043",
     "span": 0,
     "source": "全体マップでモンスターが見える",
-    "translation": "能在全地图上看见{{term:internal:モンスター}}"
+    "translation": "能在{{term:internal:全体マップ|1}}上看见{{term:internal:モンスター}}"
   },
   {
     "id": "f1:0044",
     "span": 0,
     "source": "全体マップで全てが見える",
-    "translation": "能在全地图上看见一切"
+    "translation": "能在{{term:internal:全体マップ|1}}上看见一切"
   },
   {
     "id": "f1:0046",
@@ -1299,7 +1299,7 @@
     "id": "e6:0021",
     "span": 0,
     "source": "　　［融合系］",
-    "translation": "　　［融合系］"
+    "translation": "　　［{{term:internal:融合}}系］"
   },
   {
     "id": "e6:0024",
@@ -3381,7 +3381,7 @@
     "id": "f3:0164",
     "span": 0,
     "source": "融合",
-    "translation": "融合"
+    "translation": "{{term:internal:融合}}"
   },
   {
     "id": "f3:0165",

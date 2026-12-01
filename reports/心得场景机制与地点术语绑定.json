@@ -1,0 +1,3050 @@
+{
+  "scope": "核对原版心得及场景名称表，绑定明确的伙伴机制、地点和地图名称；普通疲劳与饥饿表述不机械绑定。",
+  "counts": {
+    "がったい": 24,
+    "全体マップ": 9,
+    "融合": 20,
+    "つかれ": 14,
+    "満腹度": 13,
+    "合体": 89,
+    "放牧場": 1,
+    "盗賊アジト": 1,
+    "地下牢": 41,
+    "村長の家": 1,
+    "トルネコ店": 1,
+    "保険屋": 3
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 60,
+      "id": "f2:0060",
+      "span": 0,
+      "before": "合体",
+      "after": "{{term:internal:がったい}}",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 171,
+      "id": "f1:0042",
+      "span": 0,
+      "before": "能在全地图上看见道具",
+      "after": "能在{{term:internal:全体マップ|1}}上看见道具",
+      "bindings": [
+        {
+          "term": "全体マップ",
+          "reason": "游戏全体地图的现用简称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 172,
+      "id": "f1:0043",
+      "span": 0,
+      "before": "能在全地图上看见{{term:internal:モンスター}}",
+      "after": "能在{{term:internal:全体マップ|1}}上看见{{term:internal:モンスター}}",
+      "bindings": [
+        {
+          "term": "全体マップ",
+          "reason": "游戏全体地图的现用简称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 173,
+      "id": "f1:0044",
+      "span": 0,
+      "before": "能在全地图上看见一切",
+      "after": "能在{{term:internal:全体マップ|1}}上看见一切",
+      "bindings": [
+        {
+          "term": "全体マップ",
+          "reason": "游戏全体地图的现用简称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 216,
+      "id": "e6:0021",
+      "span": 0,
+      "before": "　　［融合系］",
+      "after": "　　［{{term:internal:融合}}系］",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 563,
+      "id": "f3:0164",
+      "span": 0,
+      "before": "融合",
+      "after": "{{term:internal:融合}}",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 28,
+      "id": "6d:0002",
+      "span": 3,
+      "before": "扔向{{term:internal:仲間モンスター}}可略微消除疲劳。",
+      "after": "扔向{{term:internal:仲間モンスター}}可略微消除{{term:internal:つかれ}}。",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 34,
+      "id": "6d:0011",
+      "span": 3,
+      "before": "扔向{{term:internal:仲間モンスター}}可完全消除疲劳。",
+      "after": "扔向{{term:internal:仲間モンスター}}可完全消除{{term:internal:つかれ}}。",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 348,
+      "id": "65:0006",
+      "span": 2,
+      "before": "会渗出高汤，恢复饱腹度。",
+      "after": "会渗出高汤，恢复{{term:internal:満腹度}}。",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 357,
+      "id": "65:0009",
+      "span": 2,
+      "before": "能消除疲劳。这面盾不会生锈。",
+      "after": "能消除{{term:internal:つかれ}}。这面盾不会生锈。",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1001,
+      "id": "66:0005",
+      "span": 0,
+      "before": "合体伙伴每回合积累的",
+      "after": "{{term:internal:合体}}伙伴每回合积累的",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1002,
+      "id": "66:0005",
+      "span": 1,
+      "before": "疲劳更难上升。",
+      "after": "{{term:internal:つかれ}}更难上升。",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1054,
+      "id": "67:0011",
+      "span": 1,
+      "before": "饱腹度都不会减少。",
+      "after": "{{term:internal:満腹度}}都不会减少。",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1587,
+      "id": "79:0002",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1592,
+      "id": "79:0004",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1602,
+      "id": "79:0006",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1604,
+      "id": "79:0007",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1606,
+      "id": "79:0008",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1608,
+      "id": "79:0009",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1610,
+      "id": "79:0010",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1612,
+      "id": "79:0011",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1614,
+      "id": "79:0012",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1620,
+      "id": "79:0015",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1622,
+      "id": "79:0016",
+      "span": 1,
+      "before": "下达「合体」的指令。",
+      "after": "下达「{{term:internal:がったい}}」的指令。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2182,
+      "id": "8d:0054",
+      "span": 2,
+      "before": "可以消除其疲劳。",
+      "after": "可以消除其{{term:internal:つかれ}}。",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3531,
+      "id": "ea:0001",
+      "span": 0,
+      "before": "全体地图",
+      "after": "{{term:internal:全体マップ|0}}",
+      "bindings": [
+        {
+          "term": "全体マップ",
+          "reason": "游戏全体地图的现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3533,
+      "id": "ea:0003",
+      "span": 0,
+      "before": "饱腹度",
+      "after": "{{term:internal:満腹度}}",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3551,
+      "id": "ea:0021",
+      "span": 0,
+      "before": "合体",
+      "after": "{{term:internal:がったい}}",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3552,
+      "id": "ea:0022",
+      "span": 0,
+      "before": "疲劳",
+      "after": "{{term:internal:つかれ}}",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3553,
+      "id": "ea:0023",
+      "span": 0,
+      "before": "合体状态「{{term:internal:乗せる}}」",
+      "after": "{{term:internal:がったい}}状态「{{term:internal:乗せる}}」",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3554,
+      "id": "ea:0024",
+      "span": 0,
+      "before": "合体状态「{{term:internal:乗る}}」",
+      "after": "{{term:internal:がったい}}状态「{{term:internal:乗る}}」",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3555,
+      "id": "ea:0025",
+      "span": 0,
+      "before": "合体状态「融合」",
+      "after": "{{term:internal:がったい}}状态「{{term:internal:融合}}」",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        },
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3556,
+      "id": "ea:0026",
+      "span": 0,
+      "before": "合体状态「{{term:internal:つかまる}}」",
+      "after": "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3586,
+      "id": "eb:0001",
+      "span": 1,
+      "before": "全体地图上。",
+      "after": "{{term:internal:全体マップ|0}}上。",
+      "bindings": [
+        {
+          "term": "全体マップ",
+          "reason": "游戏全体地图的现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3596,
+      "id": "eb:0003",
+      "span": 1,
+      "before": "饱腹度都会下降。",
+      "after": "{{term:internal:満腹度}}都会下降。",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3597,
+      "id": "eb:0003",
+      "span": 2,
+      "before": "饱腹度降到０后，",
+      "after": "{{term:internal:満腹度}}降到０后，",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3599,
+      "id": "eb:0003",
+      "span": 4,
+      "before": "饱腹度可以在画面左上角的",
+      "after": "{{term:internal:満腹度}}可以在画面左上角的",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3600,
+      "id": "eb:0003",
+      "span": 5,
+      "before": "饱腹度计量条上查看。",
+      "after": "{{term:internal:満腹度}}计量条上查看。",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3614,
+      "id": "eb:0005",
+      "span": 5,
+      "before": "敌人在全体地图上显示为红色的点。",
+      "after": "敌人在{{term:internal:全体マップ|0}}上显示为红色的点。",
+      "bindings": [
+        {
+          "term": "全体マップ",
+          "reason": "游戏全体地图的现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3624,
+      "id": "eb:0008",
+      "span": 1,
+      "before": "会消耗饱腹度，",
+      "after": "会消耗{{term:internal:満腹度}}，",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3683,
+      "id": "eb:0015",
+      "span": 7,
+      "before": "伙伴在全体地图上",
+      "after": "伙伴在{{term:internal:全体マップ|0}}上",
+      "bindings": [
+        {
+          "term": "全体マップ",
+          "reason": "游戏全体地图的现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3730,
+      "id": "eb:0021",
+      "span": 2,
+      "before": "下达「合体」的指令，就能与伙伴合体。",
+      "after": "下达「{{term:internal:合体}}」的指令，就能与伙伴{{term:internal:合体}}。",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3731,
+      "id": "eb:0021",
+      "span": 3,
+      "before": "合体时，可以从主菜单的",
+      "after": "{{term:internal:合体}}时，可以从主菜单的",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3734,
+      "id": "eb:0021",
+      "span": 6,
+      "before": "合体时，伙伴越信赖你，你就越强。",
+      "after": "{{term:internal:合体}}时，伙伴越信赖你，你就越强。",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3735,
+      "id": "eb:0021",
+      "span": 7,
+      "before": "不过，「合体」与其他指令不同，",
+      "after": "不过，「{{term:internal:合体}}」与其他指令不同，",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3739,
+      "id": "eb:0022",
+      "span": 1,
+      "before": "「疲劳」。",
+      "after": "「{{term:internal:つかれ}}」。",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3740,
+      "id": "eb:0022",
+      "span": 2,
+      "before": "合体时伙伴也会",
+      "after": "{{term:internal:合体}}时伙伴也会",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3741,
+      "id": "eb:0022",
+      "span": 3,
+      "before": "积累「疲劳」。",
+      "after": "积累「{{term:internal:つかれ}}」。",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3742,
+      "id": "eb:0022",
+      "span": 4,
+      "before": "伙伴的「疲劳」达到上限后，",
+      "after": "伙伴的「{{term:internal:つかれ}}」达到上限后，",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3747,
+      "id": "eb:0023",
+      "span": 1,
+      "before": "合体后，可以让{{term:internal:魔物}}",
+      "after": "{{term:internal:合体}}后，可以让{{term:internal:魔物}}",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3749,
+      "id": "eb:0023",
+      "span": 3,
+      "before": "与「{{term:internal:乗せる}}」型的{{term:internal:魔物}}合体时，",
+      "after": "与「{{term:internal:乗せる}}」型的{{term:internal:魔物}}{{term:internal:合体}}时，",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3752,
+      "id": "eb:0023",
+      "span": 6,
+      "before": "这种合体方式下，",
+      "after": "这种{{term:internal:合体}}方式下，",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3755,
+      "id": "eb:0024",
+      "span": 1,
+      "before": "合体后，{{term:atlas:ヤンガス}}可以骑在{{term:internal:魔物}}背上。",
+      "after": "{{term:internal:合体}}后，{{term:atlas:ヤンガス}}可以骑在{{term:internal:魔物}}背上。",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3760,
+      "id": "eb:0024",
+      "span": 6,
+      "before": "这种合体方式下，无需主动使用的能力",
+      "after": "这种{{term:internal:合体}}方式下，无需主动使用的能力",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3773,
+      "id": "eb:0026",
+      "span": 1,
+      "before": "合体后，{{term:atlas:ヤンガス}}可以",
+      "after": "{{term:internal:合体}}后，{{term:atlas:ヤンガス}}可以",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3778,
+      "id": "eb:0026",
+      "span": 6,
+      "before": "这种合体方式下，无需主动使用的能力",
+      "after": "这种{{term:internal:合体}}方式下，无需主动使用的能力",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3817,
+      "id": "eb:0032",
+      "span": 5,
+      "before": "水晶在全体地图上显示为◇。",
+      "after": "水晶在{{term:internal:全体マップ|0}}上显示为◇。",
+      "bindings": [
+        {
+          "term": "全体マップ",
+          "reason": "游戏全体地图的现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3827,
+      "id": "eb:0033",
+      "span": 9,
+      "before": "陷阱在全体地图上显示为紫色的Ｘ。",
+      "after": "陷阱在{{term:internal:全体マップ|0}}上显示为紫色的Ｘ。",
+      "bindings": [
+        {
+          "term": "全体マップ",
+          "reason": "游戏全体地图的现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3913,
+      "id": "ec:0015",
+      "span": 0,
+      "before": "放牧场",
+      "after": "{{term:internal:放牧場}}",
+      "bindings": [
+        {
+          "term": "放牧場",
+          "reason": "原版场景标签中的完整名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3918,
+      "id": "ec:0020",
+      "span": 0,
+      "before": "盗贼据点",
+      "after": "{{term:internal:盗賊アジト}}",
+      "bindings": [
+        {
+          "term": "盗賊アジト",
+          "reason": "原版场景标签中的完整名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3919,
+      "id": "ec:0021",
+      "span": 0,
+      "before": "地牢·逃脱前",
+      "after": "{{term:internal:地下牢|1}}·逃脱前",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的另一现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3922,
+      "id": "ec:0024",
+      "span": 0,
+      "before": "地牢·逃脱后",
+      "after": "{{term:internal:地下牢|1}}·逃脱后",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的另一现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3923,
+      "id": "ec:0025",
+      "span": 0,
+      "before": "村长的家",
+      "after": "{{term:internal:村長の家}}",
+      "bindings": [
+        {
+          "term": "村長の家",
+          "reason": "原版场景标签中的完整名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3931,
+      "id": "ec:0033",
+      "span": 0,
+      "before": "屋外·{{term:internal:トルネコ}}店",
+      "after": "屋外·{{term:internal:トルネコ店}}",
+      "bindings": [
+        {
+          "term": "トルネコ店",
+          "reason": "场景标签中不带の的独立名称，保留与另一日文名称的区别。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3932,
+      "id": "ec:0034",
+      "span": 0,
+      "before": "屋外·保险店",
+      "after": "屋外·{{term:internal:保険屋}}",
+      "bindings": [
+        {
+          "term": "保険屋",
+          "reason": "对应保险店设施，人物称谓另行管理。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4449,
+      "id": "ef:0113",
+      "span": 4,
+      "before": "「融合」",
+      "after": "「{{term:internal:融合}}」",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4455,
+      "id": "ef:0114",
+      "span": 4,
+      "before": "「融合」",
+      "after": "「{{term:internal:融合}}」",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4493,
+      "id": "ef:0125",
+      "span": 5,
+      "before": "「融合」",
+      "after": "「{{term:internal:融合}}」",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4501,
+      "id": "ef:0126",
+      "span": 5,
+      "before": "◆在所有合体状态下有效。",
+      "after": "◆在所有{{term:internal:合体}}状态下有效。",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4507,
+      "id": "ef:0127",
+      "span": 5,
+      "before": "◆在所有合体状态下有效。",
+      "after": "◆在所有{{term:internal:合体}}状态下有效。",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4512,
+      "id": "ef:0128",
+      "span": 4,
+      "before": "◆在所有合体状态下有效。",
+      "after": "◆在所有{{term:internal:合体}}状态下有效。",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4517,
+      "id": "ef:0129",
+      "span": 4,
+      "before": "◆在所有合体状态下有效。",
+      "after": "◆在所有{{term:internal:合体}}状态下有效。",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4523,
+      "id": "ef:0130",
+      "span": 5,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4530,
+      "id": "ef:0131",
+      "span": 5,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4537,
+      "id": "ef:0132",
+      "span": 5,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4544,
+      "id": "ef:0133",
+      "span": 5,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4550,
+      "id": "ef:0134",
+      "span": 4,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4556,
+      "id": "ef:0135",
+      "span": 4,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4562,
+      "id": "ef:0136",
+      "span": 4,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4568,
+      "id": "ef:0137",
+      "span": 4,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4586,
+      "id": "ef:0141",
+      "span": 4,
+      "before": "「融合」",
+      "after": "「{{term:internal:融合}}」",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4594,
+      "id": "ef:0142",
+      "span": 5,
+      "before": "◆在所有合体状态下有效。",
+      "after": "◆在所有{{term:internal:合体}}状态下有效。",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4599,
+      "id": "ef:0143",
+      "span": 4,
+      "before": "◆在所有合体状态下有效。",
+      "after": "◆在所有{{term:internal:合体}}状态下有效。",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4607,
+      "id": "ef:0144",
+      "span": 7,
+      "before": "「融合」",
+      "after": "「{{term:internal:融合}}」",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4616,
+      "id": "ef:0145",
+      "span": 6,
+      "before": "「融合」",
+      "after": "「{{term:internal:融合}}」",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4623,
+      "id": "ef:0146",
+      "span": 4,
+      "before": "「融合」",
+      "after": "「{{term:internal:融合}}」",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4634,
+      "id": "ef:0148",
+      "span": 4,
+      "before": "「融合」",
+      "after": "「{{term:internal:融合}}」",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4645,
+      "id": "ef:0150",
+      "span": 4,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4651,
+      "id": "ef:0151",
+      "span": 4,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4657,
+      "id": "ef:0152",
+      "span": 4,
+      "before": "◆此能力在合体状态下",
+      "after": "◆此能力在{{term:internal:合体}}状态下",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 437,
+      "id": "81:0200",
+      "span": 0,
+      "before": "饱腹度不再减少了。",
+      "after": "{{term:internal:満腹度}}不再减少了。",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 791,
+      "id": "81:0389",
+      "span": 0,
+      "before": "疲劳消除了，",
+      "after": "{{term:internal:つかれ}}消除了，",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2449,
+      "id": "82:0381",
+      "span": 0,
+      "before": "{{term:internal:トルネコ}}「饱腹度降到0后，",
+      "after": "{{term:internal:トルネコ}}「{{term:internal:満腹度}}降到0后，",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2454,
+      "id": "82:0382",
+      "span": 2,
+      "before": "，能恢复饱腹度。",
+      "after": "，能恢复{{term:internal:満腹度}}。",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2527,
+      "id": "82:0405",
+      "span": 0,
+      "before": "{{term:atlas:ヤンガス}}的饱腹度",
+      "after": "{{term:atlas:ヤンガス}}的{{term:internal:満腹度}}",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2694,
+      "id": "82:0464",
+      "span": 0,
+      "before": "{{term:atlas:ヤンガス}}的饱腹度竟然完全恢复了！",
+      "after": "{{term:atlas:ヤンガス}}的{{term:internal:満腹度}}竟然完全恢复了！",
+      "bindings": [
+        {
+          "term": "満腹度",
+          "reason": "原文胃部表述在该处译为明确的游戏饱腹度参数。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2832,
+      "id": "82:0511",
+      "span": 2,
+      "before": "『合体』",
+      "after": "『{{term:internal:がったい}}』",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2838,
+      "id": "82:0513",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「要用『合体』，",
+      "after": "{{term:atlas:モリー}}「要用『{{term:internal:がったい}}』，",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2912,
+      "id": "82:0542",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「我已经出了地牢，",
+      "after": "{{term:atlas:モリー}}「我已经出了{{term:internal:地下牢|1}}，",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的另一现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4274,
+      "id": "8c:0086",
+      "span": 2,
+      "before": "『融合』，岂不是很厉害？",
+      "after": "『{{term:internal:融合}}』，岂不是很厉害？",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4299,
+      "id": "8c:0094",
+      "span": 2,
+      "before": "拿去『融合』会很方便哦。",
+      "after": "拿去『{{term:internal:融合}}』会很方便哦。",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6614,
+      "id": "8c:0945",
+      "span": 0,
+      "before": "「要是能合体，",
+      "after": "「要是能{{term:internal:がったい}}，",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6646,
+      "id": "8c:0954",
+      "span": 1,
+      "before": "　　要是能和你合体的话……。",
+      "after": "　　要是能和你{{term:internal:がったい}}的话……。",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7551,
+      "id": "8c:1278",
+      "span": 2,
+      "before": "　　接着再和它『融合』。",
+      "after": "　　接着再和它『{{term:internal:融合}}』。",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7815,
+      "id": "8c:1422",
+      "span": 1,
+      "before": "　　『融合』之后也能用哦。",
+      "after": "　　『{{term:internal:融合}}』之后也能用哦。",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9455,
+      "id": "8c:1986",
+      "span": 1,
+      "before": "　　既能缓解疲劳，",
+      "after": "　　既能缓解{{term:internal:つかれ}}，",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9828,
+      "id": "8c:2118",
+      "span": 0,
+      "before": "「用『{{term:internal:つかまる}}』合体后飞起来，",
+      "after": "「用『{{term:internal:つかまる}}』{{term:internal:合体}}后飞起来，",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9850,
+      "id": "8c:2126",
+      "span": 0,
+      "before": "「用『{{term:internal:つかまる}}』合体",
+      "after": "「用『{{term:internal:つかまる}}』{{term:internal:合体}}",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1024,
+      "id": "83:0210",
+      "span": 2,
+      "before": "　　里面的地下牢里波。",
+      "after": "　　里面的{{term:internal:地下牢|0}}里波。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1029,
+      "id": "83:0212",
+      "span": 1,
+      "before": "　　从地下牢里救出来波？",
+      "after": "　　从{{term:internal:地下牢|0}}里救出来波？",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1039,
+      "id": "83:0216",
+      "span": 2,
+      "before": "　　里面的地下牢里波。",
+      "after": "　　里面的{{term:internal:地下牢|0}}里波。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1044,
+      "id": "83:0218",
+      "span": 1,
+      "before": "　　从地下牢里救出来波？",
+      "after": "　　从{{term:internal:地下牢|0}}里救出来波？",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1116,
+      "id": "83:0250",
+      "span": 2,
+      "before": "　　地下牢里波。",
+      "after": "　　{{term:internal:地下牢|0}}里波。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1130,
+      "id": "83:0257",
+      "span": 1,
+      "before": "　　总算从地下牢里逃出来了。",
+      "after": "　　总算从{{term:internal:地下牢|0}}里逃出来了。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1134,
+      "id": "83:0258",
+      "span": 2,
+      "before": "　　一直通到地下牢。",
+      "after": "　　一直通到{{term:internal:地下牢|0}}。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1187,
+      "id": "83:0282",
+      "span": 0,
+      "before": "这是从地下牢逃出来时经过的井。",
+      "after": "这是从{{term:internal:地下牢|0}}逃出来时经过的井。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1190,
+      "id": "83:0283",
+      "span": 2,
+      "before": "　　想回地下牢去吗！？",
+      "after": "　　想回{{term:internal:地下牢|0}}去吗！？",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1611,
+      "id": "83:0454",
+      "span": 1,
+      "before": "　　再把你关回地下牢去波！！",
+      "after": "　　再把你关回{{term:internal:地下牢|0}}去波！！",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1625,
+      "id": "83:0460",
+      "span": 0,
+      "before": "这是从地下牢逃出来时经过的井。",
+      "after": "这是从{{term:internal:地下牢|0}}逃出来时经过的井。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1636,
+      "id": "83:0466",
+      "span": 0,
+      "before": "＊「这些也是从地下牢",
+      "after": "＊「这些也是从{{term:internal:地下牢|0}}",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1695,
+      "id": "83:0485",
+      "span": 1,
+      "before": "　　被关进地下牢的",
+      "after": "　　被关进{{term:internal:地下牢|0}}的",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1707,
+      "id": "83:0490",
+      "span": 0,
+      "before": "＊「你们从地下牢逃出来后，",
+      "after": "＊「你们从{{term:internal:地下牢|0}}逃出来后，",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2258,
+      "id": "83:0705",
+      "span": 1,
+      "before": "　　地下牢里去了波……。",
+      "after": "　　{{term:internal:地下牢|0}}里去了波……。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2986,
+      "id": "83:0969",
+      "span": 1,
+      "before": "保险店的",
+      "after": "{{term:internal:保険屋}}的",
+      "bindings": [
+        {
+          "term": "保険屋",
+          "reason": "对应保险店设施，人物称谓另行管理。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2994,
+      "id": "83:0971",
+      "span": 1,
+      "before": "{{term:internal:ランス}}的保险店",
+      "after": "{{term:internal:ランス}}的{{term:internal:保険屋}}",
+      "bindings": [
+        {
+          "term": "保険屋",
+          "reason": "对应保险店设施，人物称谓另行管理。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3047,
+      "id": "83:0990",
+      "span": 1,
+      "before": "　　和植物系{{term:internal:モンスター}}下达合体命令",
+      "after": "　　和植物系{{term:internal:モンスター}}下达{{term:internal:合体}}命令",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3049,
+      "id": "83:0991",
+      "span": 0,
+      "before": "{{term:internal:ランス}}「说到合体",
+      "after": "{{term:internal:ランス}}「说到{{term:internal:合体}}",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3051,
+      "id": "83:0991",
+      "span": 2,
+      "before": "　　有时可以『融合』波。",
+      "after": "　　有时可以『{{term:internal:融合}}』波。",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3052,
+      "id": "83:0992",
+      "span": 0,
+      "before": "{{term:internal:ランス}}「『融合』不像『{{term:internal:乗る}}』或『{{term:internal:乗せる}}』",
+      "after": "{{term:internal:ランス}}「『{{term:internal:融合}}』不像『{{term:internal:乗る}}』或『{{term:internal:乗せる}}』",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3055,
+      "id": "83:0993",
+      "span": 0,
+      "before": "{{term:internal:ランス}}「但是！！融合……",
+      "after": "{{term:internal:ランス}}「但是！！{{term:internal:融合}}……",
+      "bindings": [
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3134,
+      "id": "83:1022",
+      "span": 3,
+      "before": "{{term:atlas:ぐんたいガニ}}等合体后骑乘的话……",
+      "after": "{{term:atlas:ぐんたいガニ}}等{{term:internal:合体}}后骑乘的话……",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3154,
+      "id": "83:1028",
+      "span": 3,
+      "before": "{{term:atlas:ぐんたいガニ}}等合体后骑乘的话",
+      "after": "{{term:atlas:ぐんたいガニ}}等{{term:internal:合体}}后骑乘的话",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3458,
+      "id": "83:1137",
+      "span": 1,
+      "before": "　　合体之后……",
+      "after": "　　{{term:internal:合体}}之后……",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3555,
+      "id": "83:1165",
+      "span": 0,
+      "before": "＊「再和那只{{term:internal:魔物}}合体，",
+      "after": "＊「再和那只{{term:internal:魔物}}{{term:internal:合体}}，",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3578,
+      "id": "83:1171",
+      "span": 0,
+      "before": "＊「再和那只{{term:internal:魔物}}合体，",
+      "after": "＊「再和那只{{term:internal:魔物}}{{term:internal:合体}}，",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4869,
+      "id": "83:1669",
+      "span": 0,
+      "before": "这是从地下牢逃出来时经过的井。",
+      "after": "这是从{{term:internal:地下牢|0}}逃出来时经过的井。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 4879,
+      "id": "83:1674",
+      "span": 0,
+      "before": "从井里回地下牢的话",
+      "after": "从井里回{{term:internal:地下牢|0}}的话",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 726,
+      "id": "83:0108",
+      "span": 2,
+      "before": "　　和更多{{term:internal:モンスター}}合体了！",
+      "after": "　　和更多{{term:internal:モンスター}}{{term:internal:がったい}}了！",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 727,
+      "id": "83:0109",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「所谓合体，就是把{{term:internal:モンスター}}的『能力』",
+      "after": "{{term:atlas:モリー}}「所谓{{term:internal:合体}}，就是把{{term:internal:モンスター}}的『能力』",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 729,
+      "id": "83:0110",
+      "span": 0,
+      "before": "{{term:atlas:モリー}}「不过！合体中伙伴的",
+      "after": "{{term:atlas:モリー}}「不过！{{term:internal:合体}}中伙伴的",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 730,
+      "id": "83:0110",
+      "span": 1,
+      "before": "「疲劳」",
+      "after": "「{{term:internal:つかれ}}」",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 732,
+      "id": "83:0110",
+      "span": 3,
+      "before": "「疲劳」",
+      "after": "「{{term:internal:つかれ}}」",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 734,
+      "id": "83:0110",
+      "span": 5,
+      "before": "　　就解除合体，让伙伴休息吧！",
+      "after": "　　就解除{{term:internal:合体}}，让伙伴休息吧！",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 628,
+      "id": "83:0089",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 635,
+      "id": "83:0090",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1043,
+      "id": "83:0185",
+      "span": 2,
+      "before": "　　从地下牢里出来了。",
+      "after": "　　从{{term:internal:地下牢|0}}里出来了。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 596,
+      "id": "83:0109",
+      "span": 2,
+      "before": "　　合体了波！",
+      "after": "　　{{term:internal:がったい}}了波！",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 811,
+      "id": "83:0196",
+      "span": 1,
+      "before": "　　合体时被你顶在头上的家伙",
+      "after": "　　{{term:internal:がったい}}时被你顶在头上的家伙",
+      "bindings": [
+        {
+          "term": "がったい",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 488,
+      "id": "83:0000",
+      "span": 0,
+      "before": "{{term:internal:トルネコ}}「这里是地下牢啊。",
+      "after": "{{term:internal:トルネコ}}「这里是{{term:internal:地下牢|0}}啊。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 490,
+      "id": "83:0001",
+      "span": 0,
+      "before": "{{term:atlas:ゲルダ}}「地下牢没什么可办的事吧？",
+      "after": "{{term:atlas:ゲルダ}}「{{term:internal:地下牢|0}}没什么可办的事吧？",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 952,
+      "id": "83:0162",
+      "span": 2,
+      "before": "　　地下牢里波。",
+      "after": "　　{{term:internal:地下牢|0}}里波。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 960,
+      "id": "83:0161",
+      "span": 2,
+      "before": "　　去地下牢波！",
+      "after": "　　去{{term:internal:地下牢|0}}波！",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 961,
+      "id": "83:0163",
+      "span": 1,
+      "before": "　　就到地下牢了波！",
+      "after": "　　就到{{term:internal:地下牢|0}}了波！",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 964,
+      "id": "83:0305",
+      "span": 2,
+      "before": "地下牢",
+      "after": "{{term:internal:地下牢|0}}",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1003,
+      "id": "83:0165",
+      "span": 0,
+      "before": "{{term:internal:ポッピ}}「这里的地下２层就是地下牢波！",
+      "after": "{{term:internal:ポッピ}}「这里的地下２层就是{{term:internal:地下牢|0}}波！",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 1026,
+      "id": "83:0174",
+      "span": 1,
+      "before": "　　从地下牢逃走的事，",
+      "after": "　　从{{term:internal:地下牢|0}}逃走的事，",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 485,
+      "id": "83:0003",
+      "span": 2,
+      "before": "　　地下牢比较好波……。",
+      "after": "　　{{term:internal:地下牢|0}}比较好波……。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 489,
+      "id": "83:0005",
+      "span": 2,
+      "before": "　　去地下牢波！",
+      "after": "　　去{{term:internal:地下牢|0}}波！",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 492,
+      "id": "83:0006",
+      "span": 2,
+      "before": "　　地下牢里波。",
+      "after": "　　{{term:internal:地下牢|0}}里波。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 493,
+      "id": "83:0007",
+      "span": 0,
+      "before": "{{term:internal:ポッピ}}「地下牢就在那边楼梯",
+      "after": "{{term:internal:ポッピ}}「{{term:internal:地下牢|0}}就在那边楼梯",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 549,
+      "id": "83:0043",
+      "span": 2,
+      "before": "地下牢",
+      "after": "{{term:internal:地下牢|0}}",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 885,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 892,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2323,
+      "id": "83:0154",
+      "span": 1,
+      "before": "　　通过{{term:internal:配合}}教给『融合』系的{{term:internal:魔物}}再合体",
+      "after": "　　通过{{term:internal:配合}}教给『{{term:internal:融合}}』系的{{term:internal:魔物}}再{{term:internal:合体}}",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        },
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2352,
+      "id": "83:0159",
+      "span": 1,
+      "before": "　　通过{{term:internal:配合}}教给『融合』系的{{term:internal:魔物}}再合体",
+      "after": "　　通过{{term:internal:配合}}教给『{{term:internal:融合}}』系的{{term:internal:魔物}}再{{term:internal:合体}}",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        },
+        {
+          "term": "融合",
+          "reason": "伙伴合体方式名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2332,
+      "id": "83:0155",
+      "span": 1,
+      "before": "　　波，不过和『{{term:internal:乗る}}』系的{{term:internal:魔物}}合体",
+      "after": "　　波，不过和『{{term:internal:乗る}}』系的{{term:internal:魔物}}{{term:internal:合体}}",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2364,
+      "id": "83:0160",
+      "span": 1,
+      "before": "　　波，不过和『{{term:internal:乗る}}』系的{{term:internal:魔物}}合体",
+      "after": "　　波，不过和『{{term:internal:乗る}}』系的{{term:internal:魔物}}{{term:internal:合体}}",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2329,
+      "id": "83:0155",
+      "span": 1,
+      "before": "　　不过和『{{term:internal:つかまる}}』系的{{term:internal:魔物}}合体的话",
+      "after": "　　不过和『{{term:internal:つかまる}}』系的{{term:internal:魔物}}{{term:internal:合体}}的话",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2371,
+      "id": "83:0159",
+      "span": 1,
+      "before": "　　不过和『{{term:internal:つかまる}}』系的{{term:internal:魔物}}合体的话",
+      "after": "　　不过和『{{term:internal:つかまる}}』系的{{term:internal:魔物}}{{term:internal:合体}}的话",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 822,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 829,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 822,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 829,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2370,
+      "id": "83:0178",
+      "span": 0,
+      "before": "＊「看清合体的特性",
+      "after": "＊「看清{{term:internal:合体}}的特性",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2361,
+      "id": "83:0172",
+      "span": 1,
+      "before": "「被关进地牢」",
+      "after": "「被关进{{term:internal:地下牢|1}}」",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的另一现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2364,
+      "id": "83:0173",
+      "span": 1,
+      "before": "「逃出地牢」",
+      "after": "「逃出{{term:internal:地下牢|1}}」",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的另一现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2460,
+      "id": "83:0205",
+      "span": 1,
+      "before": "「被关进地牢」",
+      "after": "「被关进{{term:internal:地下牢|1}}」",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的另一现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2463,
+      "id": "83:0206",
+      "span": 1,
+      "before": "「逃出地牢」",
+      "after": "「逃出{{term:internal:地下牢|1}}」",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的另一现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2637,
+      "id": "83:0261",
+      "span": 1,
+      "before": "疲劳",
+      "after": "{{term:internal:つかれ}}",
+      "bindings": [
+        {
+          "term": "つかれ",
+          "reason": "伙伴疲劳参数或图标标签。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 821,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 828,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 792,
+      "id": "83:0149",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 799,
+      "id": "83:0150",
+      "span": 4,
+      "before": "　　合体模式是",
+      "after": "　　{{term:internal:合体}}模式是",
+      "bindings": [
+        {
+          "term": "合体",
+          "reason": "游戏机制用语，保留假名或汉字原文差异。"
+        }
+      ]
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 0,
+      "id": "83:0000",
+      "span": 0,
+      "before": "{{term:internal:ポッピ}}「前面就是地下牢房波。",
+      "after": "{{term:internal:ポッピ}}「前面就是{{term:internal:地下牢|0}}房波。",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的完整现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/mov_scripts/mov00_05.json",
+      "entry": 13,
+      "id": null,
+      "span": null,
+      "before": "成功逃出了地牢",
+      "after": "成功逃出了{{term:internal:地下牢|1}}",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的另一现用译法。"
+        }
+      ]
+    },
+    {
+      "path": "translation/mov_scripts/mov00_09.json",
+      "entry": 21,
+      "id": null,
+      "span": null,
+      "before": "{{term:atlas:モリー}}便主动\t朝地牢走去",
+      "after": "{{term:atlas:モリー}}便主动\t朝{{term:internal:地下牢|1}}走去",
+      "bindings": [
+        {
+          "term": "地下牢",
+          "reason": "地下牢地点的另一现用译法。"
+        }
+      ]
+    }
+  ],
+  "pending_context": [
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0450",
+      "source_term": "つかれ",
+      "reason": "战斗反馈只显示某对象疲劳稍减，记录本身没有足够证据确认是否专指伙伴疲劳参数。",
+      "decision": "待机制证据"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "81:0451",
+      "source_term": "つかれ",
+      "reason": "战斗反馈只显示某对象疲劳完全消除，记录本身没有足够证据确认是否专指伙伴疲劳参数。",
+      "decision": "待机制证据"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "id": "8c:1065",
+      "source_term": "つかれ",
+      "reason": "怪物炫耀翅膀可以让疲劳一扫而空，属普通疲倦说法，未证明是伙伴疲劳参数。",
+      "decision": "不绑定"
+    }
+  ]
+}

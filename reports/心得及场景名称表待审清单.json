@@ -1,32 +1,14 @@
 {
   "scope": "原版名称表 ea 心得标题与 ec 场景标签中尚待人工判断的记录；不暗示每项都必须入库。",
-  "source_sha256": "ade510334d9b085e6b13ec23171eaa5066eed51df9603dbcb1e5bea89e6e2cc3",
-  "count": 54,
+  "source_sha256": "2851a806c9ca622467779005fab4251e9e6a58205d63c0ec3574a22efab3e2d2",
+  "count": 47,
   "entries": [
-    {
-      "id": "ea:0001",
-      "source_spans": [
-        "全体マップ"
-      ],
-      "translation": "全体地图",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
     {
       "id": "ea:0002",
       "source_spans": [
         "メッセージりれき"
       ],
       "translation": "消息记录",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0003",
-      "source_spans": [
-        "おなか"
-      ],
-      "translation": "饱腹度",
       "status": "字面待审",
       "decision": "待逐项判断"
     },
@@ -157,29 +139,11 @@
       "decision": "待逐项判断"
     },
     {
-      "id": "ea:0021",
-      "source_spans": [
-        "がったい"
-      ],
-      "translation": "合体",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0022",
-      "source_spans": [
-        "つかれ"
-      ],
-      "translation": "疲劳",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
       "id": "ea:0023",
       "source_spans": [
         "がったい状態「乗せる」"
       ],
-      "translation": "合体状态「{{term:internal:乗せる}}」",
+      "translation": "{{term:internal:がったい}}状态「{{term:internal:乗せる}}」",
       "status": "部分术语引用待审",
       "decision": "待逐项判断"
     },
@@ -188,7 +152,7 @@
       "source_spans": [
         "がったい状態「乗る」"
       ],
-      "translation": "合体状态「{{term:internal:乗る}}」",
+      "translation": "{{term:internal:がったい}}状态「{{term:internal:乗る}}」",
       "status": "部分术语引用待审",
       "decision": "待逐项判断"
     },
@@ -197,8 +161,8 @@
       "source_spans": [
         "がったい状態「融合」"
       ],
-      "translation": "合体状态「融合」",
-      "status": "字面待审",
+      "translation": "{{term:internal:がったい}}状态「{{term:internal:融合}}」",
+      "status": "部分术语引用待审",
       "decision": "待逐项判断"
     },
     {
@@ -206,7 +170,7 @@
       "source_spans": [
         "がったい状態「つかまる」"
       ],
-      "translation": "合体状态「{{term:internal:つかまる}}」",
+      "translation": "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」",
       "status": "部分术语引用待审",
       "decision": "待逐项判断"
     },
@@ -321,15 +285,6 @@
       "decision": "待逐项判断"
     },
     {
-      "id": "ec:0015",
-      "source_spans": [
-        "放牧場"
-      ],
-      "translation": "放牧场",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
       "id": "ec:0016",
       "source_spans": [
         "牧舎　安眠室あり"
@@ -339,21 +294,12 @@
       "decision": "待逐项判断"
     },
     {
-      "id": "ec:0020",
-      "source_spans": [
-        "盗賊アジト"
-      ],
-      "translation": "盗贼据点",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
       "id": "ec:0021",
       "source_spans": [
         "地下牢・脱出前"
       ],
-      "translation": "地牢·逃脱前",
-      "status": "字面待审",
+      "translation": "{{term:internal:地下牢|1}}·逃脱前",
+      "status": "部分术语引用待审",
       "decision": "待逐项判断"
     },
     {
@@ -361,17 +307,8 @@
       "source_spans": [
         "地下牢・脱出後"
       ],
-      "translation": "地牢·逃脱后",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ec:0025",
-      "source_spans": [
-        "村長の家"
-      ],
-      "translation": "村长的家",
-      "status": "字面待审",
+      "translation": "{{term:internal:地下牢|1}}·逃脱后",
+      "status": "部分术语引用待审",
       "decision": "待逐项判断"
     },
     {
@@ -424,7 +361,7 @@
       "source_spans": [
         "屋外・トルネコ店"
       ],
-      "translation": "屋外·{{term:internal:トルネコ}}店",
+      "translation": "屋外·{{term:internal:トルネコ店}}",
       "status": "部分术语引用待审",
       "decision": "待逐项判断"
     },
@@ -433,8 +370,8 @@
       "source_spans": [
         "屋外・保険屋"
       ],
-      "translation": "屋外·保险店",
-      "status": "字面待审",
+      "translation": "屋外·{{term:internal:保険屋}}",
+      "status": "部分术语引用待审",
       "decision": "待逐项判断"
     },
     {

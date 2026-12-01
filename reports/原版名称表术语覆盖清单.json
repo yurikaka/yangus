@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "c430f735617085167631bc30a072a1ed0bf49dd0e126dd2b26fc3c65768048c9",
+  "structured_input_sha256": "4bfce59accf4a9480a7a0fd2c9fa156191cb8c4c6a285bdf35af4824d3fa6184",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "13616e7cf1ada6982b679a71f601f40844ae5f5d97973cc1ce925f1be2fe2382"
+    "translation/glossary_internal.json": "56808879bbb52bdf5601b87ade32425e07368b129fd0e322f0140a47882692f9"
   },
   "summary": {
     "00": {
@@ -114,15 +114,15 @@
     },
     "ea": {
       "占位或非名称": 14,
-      "字面待审": 23,
-      "完整术语引用": 9,
-      "部分术语引用待审": 8
+      "字面待审": 18,
+      "完整术语引用": 13,
+      "部分术语引用待审": 9
     },
     "ec": {
-      "字面待审": 13,
-      "完整术语引用": 20,
+      "字面待审": 7,
+      "完整术语引用": 23,
       "特殊结构待审": 3,
-      "部分术语引用待审": 7
+      "部分术语引用待审": 10
     },
     "ee": {
       "占位或非名称": 10,
@@ -15800,9 +15800,9 @@
       "source_spans": [
         "全体マップ"
       ],
-      "translation": "全体地图",
+      "translation": "{{term:internal:全体マップ|0}}",
       "expanded_translation": "全体地图",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0002",
@@ -15818,9 +15818,9 @@
       "source_spans": [
         "おなか"
       ],
-      "translation": "饱腹度",
+      "translation": "{{term:internal:満腹度}}",
       "expanded_translation": "饱腹度",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0004",
@@ -15980,25 +15980,25 @@
       "source_spans": [
         "がったい"
       ],
-      "translation": "合体",
+      "translation": "{{term:internal:がったい}}",
       "expanded_translation": "合体",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0022",
       "source_spans": [
         "つかれ"
       ],
-      "translation": "疲劳",
+      "translation": "{{term:internal:つかれ}}",
       "expanded_translation": "疲劳",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0023",
       "source_spans": [
         "がったい状態「乗せる」"
       ],
-      "translation": "合体状态「{{term:internal:乗せる}}」",
+      "translation": "{{term:internal:がったい}}状态「{{term:internal:乗せる}}」",
       "expanded_translation": "合体状态「头顶」",
       "status": "部分术语引用待审"
     },
@@ -16007,7 +16007,7 @@
       "source_spans": [
         "がったい状態「乗る」"
       ],
-      "translation": "合体状态「{{term:internal:乗る}}」",
+      "translation": "{{term:internal:がったい}}状态「{{term:internal:乗る}}」",
       "expanded_translation": "合体状态「骑乘」",
       "status": "部分术语引用待审"
     },
@@ -16016,16 +16016,16 @@
       "source_spans": [
         "がったい状態「融合」"
       ],
-      "translation": "合体状态「融合」",
+      "translation": "{{term:internal:がったい}}状态「{{term:internal:融合}}」",
       "expanded_translation": "合体状态「融合」",
-      "status": "字面待审"
+      "status": "部分术语引用待审"
     },
     {
       "id": "ea:0026",
       "source_spans": [
         "がったい状態「つかまる」"
       ],
-      "translation": "合体状态「{{term:internal:つかまる}}」",
+      "translation": "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」",
       "expanded_translation": "合体状态「抓附」",
       "status": "部分术语引用待审"
     },
@@ -16414,9 +16414,9 @@
       "source_spans": [
         "放牧場"
       ],
-      "translation": "放牧场",
+      "translation": "{{term:internal:放牧場}}",
       "expanded_translation": "放牧场",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ec:0016",
@@ -16459,18 +16459,18 @@
       "source_spans": [
         "盗賊アジト"
       ],
-      "translation": "盗贼据点",
+      "translation": "{{term:internal:盗賊アジト}}",
       "expanded_translation": "盗贼据点",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ec:0021",
       "source_spans": [
         "地下牢・脱出前"
       ],
-      "translation": "地牢·逃脱前",
+      "translation": "{{term:internal:地下牢|1}}·逃脱前",
       "expanded_translation": "地牢·逃脱前",
-      "status": "字面待审"
+      "status": "部分术语引用待审"
     },
     {
       "id": "ec:0022",
@@ -16495,18 +16495,18 @@
       "source_spans": [
         "地下牢・脱出後"
       ],
-      "translation": "地牢·逃脱后",
+      "translation": "{{term:internal:地下牢|1}}·逃脱后",
       "expanded_translation": "地牢·逃脱后",
-      "status": "字面待审"
+      "status": "部分术语引用待审"
     },
     {
       "id": "ec:0025",
       "source_spans": [
         "村長の家"
       ],
-      "translation": "村长的家",
+      "translation": "{{term:internal:村長の家}}",
       "expanded_translation": "村长的家",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ec:0026",
@@ -16576,7 +16576,7 @@
       "source_spans": [
         "屋外・トルネコ店"
       ],
-      "translation": "屋外·{{term:internal:トルネコ}}店",
+      "translation": "屋外·{{term:internal:トルネコ店}}",
       "expanded_translation": "屋外·特鲁尼克店",
       "status": "部分术语引用待审"
     },
@@ -16585,9 +16585,9 @@
       "source_spans": [
         "屋外・保険屋"
       ],
-      "translation": "屋外·保险店",
+      "translation": "屋外·{{term:internal:保険屋}}",
       "expanded_translation": "屋外·保险店",
-      "status": "字面待审"
+      "status": "部分术语引用待审"
     },
     {
       "id": "ec:0035",

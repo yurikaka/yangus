@@ -400,6 +400,24 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_map_system_terms_and_components_follow_glossary(self):
+  registry=term_tokens.load_registry();registry['internal']['合体']=['新合体']
+  self.assertEqual(term_tokens.expand('{{term:internal:がったい}}',registry),'新合体')
+  self.assertEqual(term_tokens.expand('{{term:internal:合体の指輪}}',registry),'新合体之戒')
+  self.assertEqual(term_tokens.expand('{{term:internal:スーパーモリー合体}}',registry),'超级莫力新合体')
+  registry['internal']['地下牢'][0]='新地下牢'
+  self.assertIn('新地下牢',term_tokens.expand('{{term:internal:ポタの大樹の地下牢}}',registry))
+  report=json.loads((ROOT/'reports/心得场景机制与地点术语绑定.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(report['changes']),214)
+  files={}
+  for change in report['changes']:
+   path=change['path']
+   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
+   for binding in change['bindings']:
+    key=binding['term'];previous=registry['internal'][key]
+    registry['internal'][key]=['新术语']*len(previous)
+    self.assertIn('新术语',term_tokens.expand(files[path][change['entry']]['translation'],registry))
+    registry['internal'][key]=previous
  def test_facility_names_and_compounds_follow_glossary(self):
   registry=term_tokens.load_registry();registry['internal']['倉庫']=['新仓库']
   self.assertEqual(term_tokens.expand('{{term:internal:倉庫のカギ}}',registry),'新仓库钥匙')

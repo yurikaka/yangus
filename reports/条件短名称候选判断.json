@@ -77,6 +77,27 @@
       "candidate": "踊り",
       "status": "不绑定",
       "reason": "原文描述会跳舞或擅长舞蹈的魔物；踊り仅出现在道具踊り草中，不能等同战斗异常状态。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "81:0450",
+      "candidate": "つかれ",
+      "status": "待机制证据",
+      "reason": "战斗反馈只显示某对象疲劳稍减，记录本身没有足够证据确认是否专指伙伴疲劳参数。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "81:0451",
+      "candidate": "つかれ",
+      "status": "待机制证据",
+      "reason": "战斗反馈只显示某对象疲劳完全消除，记录本身没有足够证据确认是否专指伙伴疲劳参数。"
+    },
+    {
+      "file": "translation/battle_messages_draft.json",
+      "id": "8c:1065",
+      "candidate": "つかれ",
+      "status": "不绑定",
+      "reason": "怪物炫耀翅膀可以让疲劳一扫而空，属普通疲倦说法，未证明是伙伴疲劳参数。"
     }
   ]
 }

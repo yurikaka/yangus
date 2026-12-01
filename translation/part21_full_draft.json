@@ -171,7 +171,7 @@
     "id": "6d:0002",
     "span": 3,
     "source": "仲間モンスターに投げるとつかれを少し取るぞ。",
-    "translation": "扔向{{term:internal:仲間モンスター}}可略微消除疲劳。"
+    "translation": "扔向{{term:internal:仲間モンスター}}可略微消除{{term:internal:つかれ}}。"
   },
   {
     "id": "6d:0009",
@@ -207,7 +207,7 @@
     "id": "6d:0011",
     "span": 3,
     "source": "仲間モンスターに投げるとつかれを完全に取るぞ。",
-    "translation": "扔向{{term:internal:仲間モンスター}}可完全消除疲劳。"
+    "translation": "扔向{{term:internal:仲間モンスター}}可完全消除{{term:internal:つかれ}}。"
   },
   {
     "id": "6d:0013",
@@ -2091,7 +2091,7 @@
     "id": "65:0006",
     "span": 2,
     "source": "ダシがしみ出ておなかがふくらむぞ。",
-    "translation": "会渗出高汤，恢复饱腹度。"
+    "translation": "会渗出高汤，恢复{{term:internal:満腹度}}。"
   },
   {
     "id": "01:0007",
@@ -2145,7 +2145,7 @@
     "id": "65:0009",
     "span": 2,
     "source": "つかれがとれるぞ。この盾はサビないぞ。",
-    "translation": "能消除疲劳。这面盾不会生锈。"
+    "translation": "能消除{{term:internal:つかれ}}。这面盾不会生锈。"
   },
   {
     "id": "01:0010",
@@ -6009,13 +6009,13 @@
     "id": "66:0005",
     "span": 0,
     "source": "合体している仲間の　ターンにともなう",
-    "translation": "合体伙伴每回合积累的"
+    "translation": "{{term:internal:合体}}伙伴每回合积累的"
   },
   {
     "id": "66:0005",
     "span": 1,
     "source": "つかれが　あがりにくくなるぞ。",
-    "translation": "疲劳更难上升。"
+    "translation": "{{term:internal:つかれ}}更难上升。"
   },
   {
     "id": "66:0006",
@@ -6327,7 +6327,7 @@
     "id": "67:0011",
     "span": 1,
     "source": "おなかがへらなくなるぞ。",
-    "translation": "饱腹度都不会减少。"
+    "translation": "{{term:internal:満腹度}}都不会减少。"
   },
   {
     "id": "67:0012",
@@ -9525,7 +9525,7 @@
     "id": "79:0002",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0003",
@@ -9555,7 +9555,7 @@
     "id": "79:0004",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0005",
@@ -9615,7 +9615,7 @@
     "id": "79:0006",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0007",
@@ -9627,7 +9627,7 @@
     "id": "79:0007",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0008",
@@ -9639,7 +9639,7 @@
     "id": "79:0008",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0009",
@@ -9651,7 +9651,7 @@
     "id": "79:0009",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0010",
@@ -9663,7 +9663,7 @@
     "id": "79:0010",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0011",
@@ -9675,7 +9675,7 @@
     "id": "79:0011",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0012",
@@ -9687,7 +9687,7 @@
     "id": "79:0012",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0013",
@@ -9723,7 +9723,7 @@
     "id": "79:0015",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0016",
@@ -9735,7 +9735,7 @@
     "id": "79:0016",
     "span": 1,
     "source": "命令ができるようになる。",
-    "translation": "下达「合体」的指令。"
+    "translation": "下达「{{term:internal:がったい}}」的指令。"
   },
   {
     "id": "79:0017",
@@ -13095,7 +13095,7 @@
     "id": "8d:0054",
     "span": 2,
     "source": "つかれがとれる。",
-    "translation": "可以消除其疲劳。"
+    "translation": "可以消除其{{term:internal:つかれ}}。"
   },
   {
     "id": "8d:0054",
@@ -21189,7 +21189,7 @@
     "id": "ea:0001",
     "span": 0,
     "source": "全体マップ",
-    "translation": "全体地图"
+    "translation": "{{term:internal:全体マップ|0}}"
   },
   {
     "id": "ea:0002",
@@ -21201,7 +21201,7 @@
     "id": "ea:0003",
     "span": 0,
     "source": "おなか",
-    "translation": "饱腹度"
+    "translation": "{{term:internal:満腹度}}"
   },
   {
     "id": "ea:0004",
@@ -21309,37 +21309,37 @@
     "id": "ea:0021",
     "span": 0,
     "source": "がったい",
-    "translation": "合体"
+    "translation": "{{term:internal:がったい}}"
   },
   {
     "id": "ea:0022",
     "span": 0,
     "source": "つかれ",
-    "translation": "疲劳"
+    "translation": "{{term:internal:つかれ}}"
   },
   {
     "id": "ea:0023",
     "span": 0,
     "source": "がったい状態「乗せる」",
-    "translation": "合体状态「{{term:internal:乗せる}}」"
+    "translation": "{{term:internal:がったい}}状态「{{term:internal:乗せる}}」"
   },
   {
     "id": "ea:0024",
     "span": 0,
     "source": "がったい状態「乗る」",
-    "translation": "合体状态「{{term:internal:乗る}}」"
+    "translation": "{{term:internal:がったい}}状态「{{term:internal:乗る}}」"
   },
   {
     "id": "ea:0025",
     "span": 0,
     "source": "がったい状態「融合」",
-    "translation": "合体状态「融合」"
+    "translation": "{{term:internal:がったい}}状态「{{term:internal:融合}}」"
   },
   {
     "id": "ea:0026",
     "span": 0,
     "source": "がったい状態「つかまる」",
-    "translation": "合体状态「{{term:internal:つかまる}}」"
+    "translation": "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」"
   },
   {
     "id": "ea:0027",
@@ -21519,7 +21519,7 @@
     "id": "eb:0001",
     "span": 1,
     "source": "されるようになります。",
-    "translation": "全体地图上。"
+    "translation": "{{term:internal:全体マップ|0}}上。"
   },
   {
     "id": "eb:0001",
@@ -21579,13 +21579,13 @@
     "id": "eb:0003",
     "span": 1,
     "source": "おなかがへっていきます。",
-    "translation": "饱腹度都会下降。"
+    "translation": "{{term:internal:満腹度}}都会下降。"
   },
   {
     "id": "eb:0003",
     "span": 2,
     "source": "おなかがへりすぎて０になってしまうと　こんどは",
-    "translation": "饱腹度降到０后，"
+    "translation": "{{term:internal:満腹度}}降到０后，"
   },
   {
     "id": "eb:0003",
@@ -21597,13 +21597,13 @@
     "id": "eb:0003",
     "span": 4,
     "source": "おなかの状況は　画面左上のおなかゲージで",
-    "translation": "饱腹度可以在画面左上角的"
+    "translation": "{{term:internal:満腹度}}可以在画面左上角的"
   },
   {
     "id": "eb:0003",
     "span": 5,
     "source": "確認することができます。",
-    "translation": "饱腹度计量条上查看。"
+    "translation": "{{term:internal:満腹度}}计量条上查看。"
   },
   {
     "id": "eb:0003",
@@ -21687,7 +21687,7 @@
     "id": "eb:0005",
     "span": 5,
     "source": "敵は　全体マップ上では赤い点で表示されます。",
-    "translation": "敌人在全体地图上显示为红色的点。"
+    "translation": "敌人在{{term:internal:全体マップ|0}}上显示为红色的点。"
   },
   {
     "id": "eb:0006",
@@ -21747,7 +21747,7 @@
     "id": "eb:0008",
     "span": 1,
     "source": "おなかが　すく代わりにテンションを１段階",
-    "translation": "会消耗饱腹度，"
+    "translation": "会消耗{{term:internal:満腹度}}，"
   },
   {
     "id": "eb:0008",
@@ -22101,7 +22101,7 @@
     "id": "eb:0015",
     "span": 7,
     "source": "仲間は　全体マップ上では黄色い点で",
-    "translation": "伙伴在全体地图上"
+    "translation": "伙伴在{{term:internal:全体マップ|0}}上"
   },
   {
     "id": "eb:0015",
@@ -22383,13 +22383,13 @@
     "id": "eb:0021",
     "span": 2,
     "source": "の命令を出すと　仲間と合体することができます。",
-    "translation": "下达「合体」的指令，就能与伙伴合体。"
+    "translation": "下达「{{term:internal:合体}}」的指令，就能与伙伴{{term:internal:合体}}。"
   },
   {
     "id": "eb:0021",
     "span": 3,
     "source": "合体中は　仲間の持つ「のうりょく」を　メイン",
-    "translation": "合体时，可以从主菜单的"
+    "translation": "{{term:internal:合体}}时，可以从主菜单的"
   },
   {
     "id": "eb:0021",
@@ -22407,13 +22407,13 @@
     "id": "eb:0021",
     "span": 6,
     "source": "得ている信頼のぶんだけ強くなります。",
-    "translation": "合体时，伙伴越信赖你，你就越强。"
+    "translation": "{{term:internal:合体}}时，伙伴越信赖你，你就越强。"
   },
   {
     "id": "eb:0021",
     "span": 7,
     "source": "ただし　「がったいしようぜ」は　他の命令と",
-    "translation": "不过，「合体」与其他指令不同，"
+    "translation": "不过，「{{term:internal:合体}}」与其他指令不同，"
   },
   {
     "id": "eb:0021",
@@ -22437,25 +22437,25 @@
     "id": "eb:0022",
     "span": 1,
     "source": "たまっていきます。",
-    "translation": "「疲劳」。"
+    "translation": "「{{term:internal:つかれ}}」。"
   },
   {
     "id": "eb:0022",
     "span": 2,
     "source": "また　合体中も　その仲間に「つかれ」が",
-    "translation": "合体时伙伴也会"
+    "translation": "{{term:internal:合体}}时伙伴也会"
   },
   {
     "id": "eb:0022",
     "span": 3,
     "source": "たまっていきます。",
-    "translation": "积累「疲劳」。"
+    "translation": "积累「{{term:internal:つかれ}}」。"
   },
   {
     "id": "eb:0022",
     "span": 4,
     "source": "仲間の「つかれ」がＭＡＸになると　その仲間は",
-    "translation": "伙伴的「疲劳」达到上限后，"
+    "translation": "伙伴的「{{term:internal:つかれ}}」达到上限后，"
   },
   {
     "id": "eb:0022",
@@ -22485,7 +22485,7 @@
     "id": "eb:0023",
     "span": 1,
     "source": "ヤンガスの頭の上に　魔物を乗せることが",
-    "translation": "合体后，可以让{{term:internal:魔物}}"
+    "translation": "{{term:internal:合体}}后，可以让{{term:internal:魔物}}"
   },
   {
     "id": "eb:0023",
@@ -22497,7 +22497,7 @@
     "id": "eb:0023",
     "span": 3,
     "source": "「のせる」タイプの魔物と　合体中は　",
-    "translation": "与「{{term:internal:乗せる}}」型的{{term:internal:魔物}}合体时，"
+    "translation": "与「{{term:internal:乗せる}}」型的{{term:internal:魔物}}{{term:internal:合体}}时，"
   },
   {
     "id": "eb:0023",
@@ -22515,7 +22515,7 @@
     "id": "eb:0023",
     "span": 6,
     "source": "この合体状態では　「持っているだけで",
-    "translation": "这种合体方式下，"
+    "translation": "这种{{term:internal:合体}}方式下，"
   },
   {
     "id": "eb:0023",
@@ -22533,7 +22533,7 @@
     "id": "eb:0024",
     "span": 1,
     "source": "ヤンガスが魔物の上に　乗ることができます。",
-    "translation": "合体后，{{term:atlas:ヤンガス}}可以骑在{{term:internal:魔物}}背上。"
+    "translation": "{{term:internal:合体}}后，{{term:atlas:ヤンガス}}可以骑在{{term:internal:魔物}}背上。"
   },
   {
     "id": "eb:0024",
@@ -22563,7 +22563,7 @@
     "id": "eb:0024",
     "span": 6,
     "source": "この合体状態では　移動系以外の",
-    "translation": "这种合体方式下，无需主动使用的能力"
+    "translation": "这种{{term:internal:合体}}方式下，无需主动使用的能力"
   },
   {
     "id": "eb:0024",
@@ -22641,7 +22641,7 @@
     "id": "eb:0026",
     "span": 1,
     "source": "でヤンガスも空中を移動することができるように",
-    "translation": "合体后，{{term:atlas:ヤンガス}}可以"
+    "translation": "{{term:internal:合体}}后，{{term:atlas:ヤンガス}}可以"
   },
   {
     "id": "eb:0026",
@@ -22671,7 +22671,7 @@
     "id": "eb:0026",
     "span": 6,
     "source": "この合体状態では　移動系以外の",
-    "translation": "这种合体方式下，无需主动使用的能力"
+    "translation": "这种{{term:internal:合体}}方式下，无需主动使用的能力"
   },
   {
     "id": "eb:0026",
@@ -22905,7 +22905,7 @@
     "id": "eb:0032",
     "span": 5,
     "source": "全体マップ上では　クリスタルは◇で表示されます。",
-    "translation": "水晶在全体地图上显示为◇。"
+    "translation": "水晶在{{term:internal:全体マップ|0}}上显示为◇。"
   },
   {
     "id": "eb:0033",
@@ -22965,7 +22965,7 @@
     "id": "eb:0033",
     "span": 9,
     "source": "全体マップ上では　ワナは紫のＸで表示されます。",
-    "translation": "陷阱在全体地图上显示为紫色的Ｘ。"
+    "translation": "陷阱在{{term:internal:全体マップ|0}}上显示为紫色的Ｘ。"
   },
   {
     "id": "eb:0034",
@@ -23481,7 +23481,7 @@
     "id": "ec:0015",
     "span": 0,
     "source": "放牧場",
-    "translation": "放牧场"
+    "translation": "{{term:internal:放牧場}}"
   },
   {
     "id": "ec:0016",
@@ -23511,13 +23511,13 @@
     "id": "ec:0020",
     "span": 0,
     "source": "盗賊アジト",
-    "translation": "盗贼据点"
+    "translation": "{{term:internal:盗賊アジト}}"
   },
   {
     "id": "ec:0021",
     "span": 0,
     "source": "地下牢・脱出前",
-    "translation": "地牢·逃脱前"
+    "translation": "{{term:internal:地下牢|1}}·逃脱前"
   },
   {
     "id": "ec:0022",
@@ -23535,13 +23535,13 @@
     "id": "ec:0024",
     "span": 0,
     "source": "地下牢・脱出後",
-    "translation": "地牢·逃脱后"
+    "translation": "{{term:internal:地下牢|1}}·逃脱后"
   },
   {
     "id": "ec:0025",
     "span": 0,
     "source": "村長の家",
-    "translation": "村长的家"
+    "translation": "{{term:internal:村長の家}}"
   },
   {
     "id": "ec:0026",
@@ -23589,13 +23589,13 @@
     "id": "ec:0033",
     "span": 0,
     "source": "屋外・トルネコ店",
-    "translation": "屋外·{{term:internal:トルネコ}}店"
+    "translation": "屋外·{{term:internal:トルネコ店}}"
   },
   {
     "id": "ec:0034",
     "span": 0,
     "source": "屋外・保険屋",
-    "translation": "屋外·保险店"
+    "translation": "屋外·{{term:internal:保険屋}}"
   },
   {
     "id": "ec:0035",
@@ -26697,7 +26697,7 @@
     "id": "ef:0113",
     "span": 4,
     "source": "融合",
-    "translation": "「融合」"
+    "translation": "「{{term:internal:融合}}」"
   },
   {
     "id": "ef:0113",
@@ -26733,7 +26733,7 @@
     "id": "ef:0114",
     "span": 4,
     "source": "融合",
-    "translation": "「融合」"
+    "translation": "「{{term:internal:融合}}」"
   },
   {
     "id": "ef:0114",
@@ -26961,7 +26961,7 @@
     "id": "ef:0125",
     "span": 5,
     "source": "融合",
-    "translation": "「融合」"
+    "translation": "「{{term:internal:融合}}」"
   },
   {
     "id": "ef:0125",
@@ -27009,7 +27009,7 @@
     "id": "ef:0126",
     "span": 5,
     "source": "◆全ての合体中効果がある。",
-    "translation": "◆在所有合体状态下有效。"
+    "translation": "◆在所有{{term:internal:合体}}状态下有效。"
   },
   {
     "id": "ef:0127",
@@ -27045,7 +27045,7 @@
     "id": "ef:0127",
     "span": 5,
     "source": "◆全ての合体中効果がある。",
-    "translation": "◆在所有合体状态下有效。"
+    "translation": "◆在所有{{term:internal:合体}}状态下有效。"
   },
   {
     "id": "ef:0128",
@@ -27075,7 +27075,7 @@
     "id": "ef:0128",
     "span": 4,
     "source": "◆全ての合体中効果がある。",
-    "translation": "◆在所有合体状态下有效。"
+    "translation": "◆在所有{{term:internal:合体}}状态下有效。"
   },
   {
     "id": "ef:0129",
@@ -27105,7 +27105,7 @@
     "id": "ef:0129",
     "span": 4,
     "source": "◆全ての合体中効果がある。",
-    "translation": "◆在所有合体状态下有效。"
+    "translation": "◆在所有{{term:internal:合体}}状态下有效。"
   },
   {
     "id": "ef:0130",
@@ -27141,7 +27141,7 @@
     "id": "ef:0130",
     "span": 5,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0130",
@@ -27183,7 +27183,7 @@
     "id": "ef:0131",
     "span": 5,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0131",
@@ -27225,7 +27225,7 @@
     "id": "ef:0132",
     "span": 5,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0132",
@@ -27267,7 +27267,7 @@
     "id": "ef:0133",
     "span": 5,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0133",
@@ -27303,7 +27303,7 @@
     "id": "ef:0134",
     "span": 4,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0134",
@@ -27339,7 +27339,7 @@
     "id": "ef:0135",
     "span": 4,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0135",
@@ -27375,7 +27375,7 @@
     "id": "ef:0136",
     "span": 4,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0136",
@@ -27411,7 +27411,7 @@
     "id": "ef:0137",
     "span": 4,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0137",
@@ -27519,7 +27519,7 @@
     "id": "ef:0141",
     "span": 4,
     "source": "融合",
-    "translation": "「融合」"
+    "translation": "「{{term:internal:融合}}」"
   },
   {
     "id": "ef:0141",
@@ -27567,7 +27567,7 @@
     "id": "ef:0142",
     "span": 5,
     "source": "◆全ての合体中効果がある。",
-    "translation": "◆在所有合体状态下有效。"
+    "translation": "◆在所有{{term:internal:合体}}状态下有效。"
   },
   {
     "id": "ef:0143",
@@ -27597,7 +27597,7 @@
     "id": "ef:0143",
     "span": 4,
     "source": "◆全ての合体中効果がある。",
-    "translation": "◆在所有合体状态下有效。"
+    "translation": "◆在所有{{term:internal:合体}}状态下有效。"
   },
   {
     "id": "ef:0144",
@@ -27645,7 +27645,7 @@
     "id": "ef:0144",
     "span": 7,
     "source": "融合",
-    "translation": "「融合」"
+    "translation": "「{{term:internal:融合}}」"
   },
   {
     "id": "ef:0144",
@@ -27699,7 +27699,7 @@
     "id": "ef:0145",
     "span": 6,
     "source": "融合",
-    "translation": "「融合」"
+    "translation": "「{{term:internal:融合}}」"
   },
   {
     "id": "ef:0145",
@@ -27741,7 +27741,7 @@
     "id": "ef:0146",
     "span": 4,
     "source": "融合",
-    "translation": "「融合」"
+    "translation": "「{{term:internal:融合}}」"
   },
   {
     "id": "ef:0146",
@@ -27807,7 +27807,7 @@
     "id": "ef:0148",
     "span": 4,
     "source": "融合",
-    "translation": "「融合」"
+    "translation": "「{{term:internal:融合}}」"
   },
   {
     "id": "ef:0148",
@@ -27873,7 +27873,7 @@
     "id": "ef:0150",
     "span": 4,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0150",
@@ -27909,7 +27909,7 @@
     "id": "ef:0151",
     "span": 4,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0151",
@@ -27945,7 +27945,7 @@
     "id": "ef:0152",
     "span": 4,
     "source": "◆この能力は合体中は",
-    "translation": "◆此能力在合体状态下"
+    "translation": "◆此能力在{{term:internal:合体}}状态下"
   },
   {
     "id": "ef:0152",
