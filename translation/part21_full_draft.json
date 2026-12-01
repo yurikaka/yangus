@@ -5019,7 +5019,7 @@
     "id": "64:0006",
     "span": 1,
     "source": "アイテムやワナを壊すことができるが",
-    "translation": "可以破坏道具和陷阱，"
+    "translation": "可以破坏道具和{{term:internal:ワナ}}，"
   },
   {
     "id": "64:0006",
@@ -6093,7 +6093,7 @@
     "id": "66:0015",
     "span": 0,
     "source": "ワナにかかりにくくなるぞ。",
-    "translation": "不容易触发陷阱。"
+    "translation": "不容易触发{{term:internal:ワナ}}。"
   },
   {
     "id": "66:0016",
@@ -6381,7 +6381,7 @@
     "id": "67:0015",
     "span": 0,
     "source": "ワナや見えないモンスターが",
-    "translation": "陷阱和看不见的{{term:internal:モンスター}}"
+    "translation": "{{term:internal:ワナ}}和看不见的{{term:internal:モンスター}}"
   },
   {
     "id": "67:0015",
@@ -6393,7 +6393,7 @@
     "id": "67:0016",
     "span": 0,
     "source": "ワナにかからなくなるぞ。",
-    "translation": "不会触发陷阱。"
+    "translation": "不会触发{{term:internal:ワナ}}。"
   },
   {
     "id": "67:0017",
@@ -12675,7 +12675,7 @@
     "id": "8d:0032",
     "span": 1,
     "source": "カベやクリスタルを破壊することができるが",
-    "translation": "可以破坏墙壁和水晶，"
+    "translation": "可以破坏墙壁和{{term:internal:クリスタル|0}}，"
   },
   {
     "id": "8d:0032",
@@ -12693,7 +12693,7 @@
     "id": "8d:0033",
     "span": 1,
     "source": "アイテムやワナを壊すことができるが",
-    "translation": "可以破坏道具和陷阱，"
+    "translation": "可以破坏道具和{{term:internal:ワナ}}，"
   },
   {
     "id": "8d:0033",
@@ -12723,7 +12723,7 @@
     "id": "8d:0034",
     "span": 3,
     "source": "マスに罠ができる。",
-    "translation": "格生成陷阱。"
+    "translation": "格生成{{term:internal:ワナ}}。"
   },
   {
     "id": "8d:0035",
@@ -12801,7 +12801,7 @@
     "id": "8d:0038",
     "span": 3,
     "source": "カベやクリスタルを破壊できる。",
-    "translation": "可以破坏墙壁和水晶。"
+    "translation": "可以破坏墙壁和{{term:internal:クリスタル|0}}。"
   },
   {
     "id": "8d:0039",
@@ -21195,7 +21195,7 @@
     "id": "ea:0002",
     "span": 0,
     "source": "メッセージりれき",
-    "translation": "消息记录"
+    "translation": "{{term:internal:メッセージりれき}}"
   },
   {
     "id": "ea:0003",
@@ -21207,7 +21207,7 @@
     "id": "ea:0004",
     "span": 0,
     "source": "ダッシュ",
-    "translation": "冲刺"
+    "translation": "{{term:internal:ダッシュ}}"
   },
   {
     "id": "ea:0005",
@@ -21237,7 +21237,7 @@
     "id": "ea:0009",
     "span": 0,
     "source": "スピード回復",
-    "translation": "加速恢复"
+    "translation": "{{term:internal:スピード回復}}"
   },
   {
     "id": "ea:0010",
@@ -21369,25 +21369,25 @@
     "id": "ea:0031",
     "span": 0,
     "source": "水路",
-    "translation": "水路"
+    "translation": "{{term:internal:水路}}"
   },
   {
     "id": "ea:0032",
     "span": 0,
     "source": "クリスタル",
-    "translation": "水晶"
+    "translation": "{{term:internal:クリスタル|0}}"
   },
   {
     "id": "ea:0033",
     "span": 0,
     "source": "ワナ",
-    "translation": "陷阱"
+    "translation": "{{term:internal:ワナ}}"
   },
   {
     "id": "ea:0034",
     "span": 0,
     "source": "くらやみ",
-    "translation": "黑暗"
+    "translation": "{{term:internal:くらやみ}}"
   },
   {
     "id": "ea:0035",
@@ -21627,7 +21627,7 @@
     "id": "eb:0004",
     "span": 1,
     "source": "ができます。",
-    "translation": "可以冲刺移动。"
+    "translation": "可以{{term:internal:ダッシュ}}移动。"
   },
   {
     "id": "eb:0004",
@@ -22557,7 +22557,7 @@
     "id": "eb:0024",
     "span": 5,
     "source": "特別な地形に　入ることができるようになります。",
-    "translation": "还可以进入水路等特殊地形。"
+    "translation": "还可以进入{{term:internal:水路}}等特殊地形。"
   },
   {
     "id": "eb:0024",
@@ -22653,7 +22653,7 @@
     "id": "eb:0026",
     "span": 3,
     "source": "ワナや　特別な効果のある床をこえたり",
-    "translation": "可以越过陷阱和"
+    "translation": "可以越过{{term:internal:ワナ}}和"
   },
   {
     "id": "eb:0026",
@@ -22851,13 +22851,13 @@
     "id": "eb:0031",
     "span": 0,
     "source": "水路に入っている相手には　水路の外からの",
-    "translation": "从水路外面对"
+    "translation": "从{{term:internal:水路}}外面对"
   },
   {
     "id": "eb:0031",
     "span": 1,
     "source": "直接攻撃が当たりません。",
-    "translation": "进入水路的对手，直接攻击打不中。"
+    "translation": "进入{{term:internal:水路}}的对手，直接攻击打不中。"
   },
   {
     "id": "eb:0031",
@@ -22869,7 +22869,7 @@
     "id": "eb:0031",
     "span": 3,
     "source": "魔物以外は水路に入ることが　できません。",
-    "translation": "才能进入水路。"
+    "translation": "才能进入{{term:internal:水路}}。"
   },
   {
     "id": "eb:0032",
@@ -22881,13 +22881,13 @@
     "id": "eb:0032",
     "span": 1,
     "source": "が生えていることがあります。",
-    "translation": "名为水晶的块状物。"
+    "translation": "名为{{term:internal:クリスタル|0}}的块状物。"
   },
   {
     "id": "eb:0032",
     "span": 2,
     "source": "クリスタルに向けて　杖などから魔法の弾を",
-    "translation": "朝水晶用杖等"
+    "translation": "朝{{term:internal:クリスタル|0}}用杖等"
   },
   {
     "id": "eb:0032",
@@ -22899,13 +22899,13 @@
     "id": "eb:0032",
     "span": 4,
     "source": "返ってきます。",
-    "translation": "魔法弹会被水晶反射回来。"
+    "translation": "魔法弹会被{{term:internal:クリスタル|0}}反射回来。"
   },
   {
     "id": "eb:0032",
     "span": 5,
     "source": "全体マップ上では　クリスタルは◇で表示されます。",
-    "translation": "水晶在{{term:internal:全体マップ|0}}上显示为◇。"
+    "translation": "{{term:internal:クリスタル|0}}在{{term:internal:全体マップ|0}}上显示为◇。"
   },
   {
     "id": "eb:0033",
@@ -22917,25 +22917,25 @@
     "id": "eb:0033",
     "span": 1,
     "source": "ことがあります。",
-    "translation": "可能设有陷阱。"
+    "translation": "可能设有{{term:internal:ワナ}}。"
   },
   {
     "id": "eb:0033",
     "span": 2,
     "source": "ワナをふんだり　その上にアイテムを落としたり",
-    "translation": "踩到陷阱，或让道具"
+    "translation": "踩到{{term:internal:ワナ}}，或让道具"
   },
   {
     "id": "eb:0033",
     "span": 3,
     "source": "すると作動することがあります。",
-    "translation": "落在陷阱上，陷阱就可能发动。"
+    "translation": "落在{{term:internal:ワナ}}上，{{term:internal:ワナ}}就可能发动。"
   },
   {
     "id": "eb:0033",
     "span": 4,
     "source": "ほとんどのワナは目で見て　見つけることは",
-    "translation": "大多数陷阱"
+    "translation": "大多数{{term:internal:ワナ}}"
   },
   {
     "id": "eb:0033",
@@ -22947,13 +22947,13 @@
     "id": "eb:0033",
     "span": 6,
     "source": "ワナが　隠されている床に向かって攻撃すると",
-    "translation": "朝藏有陷阱的地板攻击，"
+    "translation": "朝藏有{{term:internal:ワナ}}的地板攻击，"
   },
   {
     "id": "eb:0033",
     "span": 7,
     "source": "隠されたワナが　あらわれて　見えるように",
-    "translation": "隐藏的陷阱就会现形，"
+    "translation": "隐藏的{{term:internal:ワナ}}就会现形，"
   },
   {
     "id": "eb:0033",
@@ -22965,7 +22965,7 @@
     "id": "eb:0033",
     "span": 9,
     "source": "全体マップ上では　ワナは紫のＸで表示されます。",
-    "translation": "陷阱在{{term:internal:全体マップ|0}}上显示为紫色的Ｘ。"
+    "translation": "{{term:internal:ワナ}}在{{term:internal:全体マップ|0}}上显示为紫色的Ｘ。"
   },
   {
     "id": "eb:0034",
@@ -22977,13 +22977,13 @@
     "id": "eb:0034",
     "span": 1,
     "source": "ものがあります。くらやみのあるダンジョンでは　",
-    "translation": "被黑暗笼罩。"
+    "translation": "被{{term:internal:くらやみ}}笼罩。"
   },
   {
     "id": "eb:0034",
     "span": 2,
     "source": "まだ行ったことのない通路に足をふみ入れると",
-    "translation": "在有黑暗的迷宫中，"
+    "translation": "在有{{term:internal:くらやみ}}的迷宫中，"
   },
   {
     "id": "eb:0034",
@@ -23013,7 +23013,7 @@
     "id": "eb:0035",
     "span": 2,
     "source": "あらわれます。仲間の信頼度が高いと　この　",
-    "translation": "攻击楼梯所在的地板，就会像陷阱一样现形。"
+    "translation": "攻击楼梯所在的地板，就会像{{term:internal:ワナ}}一样现形。"
   },
   {
     "id": "eb:0035",
@@ -23031,7 +23031,7 @@
     "id": "eb:0035",
     "span": 5,
     "source": "「クリスタル」の３種類があって魔物の系統ごと",
-    "translation": "「水晶」３种，"
+    "translation": "「{{term:internal:クリスタル|1}}」３种，"
   },
   {
     "id": "eb:0035",
@@ -26007,7 +26007,7 @@
     "id": "ef:0076",
     "span": 1,
     "source": "見えているワナを破壊する。",
-    "translation": "可见陷阱。"
+    "translation": "可见{{term:internal:ワナ}}。"
   },
   {
     "id": "ef:0077",
@@ -27753,7 +27753,7 @@
     "id": "ef:0147",
     "span": 0,
     "source": "水路の中を移動できる。",
-    "translation": "可以在水路中移动。"
+    "translation": "可以在{{term:internal:水路}}中移动。"
   },
   {
     "id": "ef:0147",

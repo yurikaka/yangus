@@ -1,26 +1,8 @@
 {
   "scope": "原版名称表 ea 心得标题与 ec 场景标签中尚待人工判断的记录；不暗示每项都必须入库。",
-  "source_sha256": "2851a806c9ca622467779005fab4251e9e6a58205d63c0ec3574a22efab3e2d2",
-  "count": 47,
+  "source_sha256": "0d7a4adeef061ccd92ed50db2376d039044e064a4206826b124fcb4c9181619c",
+  "count": 40,
   "entries": [
-    {
-      "id": "ea:0002",
-      "source_spans": [
-        "メッセージりれき"
-      ],
-      "translation": "消息记录",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0004",
-      "source_spans": [
-        "ダッシュ"
-      ],
-      "translation": "冲刺",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
     {
       "id": "ea:0005",
       "source_spans": [
@@ -45,15 +27,6 @@
         "方向転換"
       ],
       "translation": "转换方向",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0009",
-      "source_spans": [
-        "スピード回復"
-      ],
-      "translation": "加速恢复",
       "status": "字面待审",
       "decision": "待逐项判断"
     },
@@ -172,42 +145,6 @@
       ],
       "translation": "{{term:internal:がったい}}状态「{{term:internal:つかまる}}」",
       "status": "部分术语引用待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0031",
-      "source_spans": [
-        "水路"
-      ],
-      "translation": "水路",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0032",
-      "source_spans": [
-        "クリスタル"
-      ],
-      "translation": "水晶",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0033",
-      "source_spans": [
-        "ワナ"
-      ],
-      "translation": "陷阱",
-      "status": "字面待审",
-      "decision": "待逐项判断"
-    },
-    {
-      "id": "ea:0034",
-      "source_spans": [
-        "くらやみ"
-      ],
-      "translation": "黑暗",
-      "status": "字面待审",
       "decision": "待逐项判断"
     },
     {

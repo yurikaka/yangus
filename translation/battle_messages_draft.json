@@ -969,7 +969,7 @@
     "id": "81:0059",
     "span": 0,
     "source": "ワナをふんだ！",
-    "translation": "踩到了陷阱！"
+    "translation": "踩到了{{term:internal:ワナ}}！"
   },
   {
     "id": "81:0059",
@@ -981,7 +981,7 @@
     "id": "81:0059",
     "span": 2,
     "source": "ワナは動かなかった。",
-    "translation": "陷阱没有发动。"
+    "translation": "{{term:internal:ワナ}}没有发动。"
   },
   {
     "id": "81:0060",
@@ -2103,7 +2103,7 @@
     "id": "81:0150",
     "span": 1,
     "source": "すべてのワナが消えた！",
-    "translation": "所有陷阱都消失了！"
+    "translation": "所有{{term:internal:ワナ}}都消失了！"
   },
   {
     "id": "81:0151",
@@ -2115,7 +2115,7 @@
     "id": "81:0151",
     "span": 1,
     "source": "ワナが増えてしまった！",
-    "translation": "陷阱变多了！"
+    "translation": "{{term:internal:ワナ}}变多了！"
   },
   {
     "id": "81:0152",
@@ -4185,7 +4185,7 @@
     "id": "81:0350",
     "span": 0,
     "source": "ワナをつくりかえた！",
-    "translation": "改造了陷阱！"
+    "translation": "改造了{{term:internal:ワナ}}！"
   },
   {
     "id": "81:0350",
@@ -4197,7 +4197,7 @@
     "id": "81:0351",
     "span": 0,
     "source": "あしもとにワナを作った！",
-    "translation": "在脚边做了陷阱！"
+    "translation": "在脚边做了{{term:internal:ワナ}}！"
   },
   {
     "id": "81:0351",
@@ -6051,7 +6051,7 @@
     "id": "81:0476",
     "span": 3,
     "source": "　　その方向に　すばやくダッシュできるぞ！",
-    "translation": "就能朝那个方向快速冲刺！"
+    "translation": "就能朝那个方向快速{{term:internal:ダッシュ}}！"
   },
   {
     "id": "81:0477",
@@ -14439,7 +14439,7 @@
     "id": "82:0365",
     "span": 0,
     "source": "くらやみにつつまれた　部屋に出た！",
-    "translation": "来到了被黑暗笼罩的房间！"
+    "translation": "来到了被{{term:internal:くらやみ}}笼罩的房间！"
   },
   {
     "id": "82:0366",
@@ -14787,7 +14787,7 @@
     "id": "82:0384",
     "span": 3,
     "source": "ダッシュ",
-    "translation": "冲刺"
+    "translation": "{{term:internal:ダッシュ}}"
   },
   {
     "id": "82:0384",
@@ -14823,7 +14823,7 @@
     "id": "82:0385",
     "span": 4,
     "source": "　　移動することが　できるんだ！",
-    "translation": "快速冲刺哦！"
+    "translation": "快速{{term:internal:ダッシュ}}哦！"
   },
   {
     "id": "82:0386",
@@ -15903,7 +15903,7 @@
     "id": "82:0449",
     "span": 1,
     "source": "　　体力がへっていたら　スピード回復で",
-    "translation": "体力不足的话，就用加速恢复"
+    "translation": "体力不足的话，就用{{term:internal:スピード回復}}"
   },
   {
     "id": "82:0449",
@@ -26307,7 +26307,7 @@
     "id": "8c:0124",
     "span": 0,
     "source": "「ダッシュ！　ダッシュ！",
-    "translation": "「冲刺！冲刺！"
+    "translation": "「{{term:internal:ダッシュ}}！{{term:internal:ダッシュ}}！"
   },
   {
     "id": "8c:0124",
@@ -29511,13 +29511,13 @@
     "id": "8c:0310",
     "span": 0,
     "source": "石を　ワナに投げて",
-    "translation": "石砸向陷阱，"
+    "translation": "石砸向{{term:internal:ワナ}}，"
   },
   {
     "id": "8c:0310",
     "span": 1,
     "source": "　　ぶつけると　ワナをこわせますよ。",
-    "translation": "　　砸中的话就能把陷阱破坏哦。"
+    "translation": "　　砸中的话就能把{{term:internal:ワナ}}破坏哦。"
   },
   {
     "id": "8c:0310",
@@ -29571,7 +29571,7 @@
     "id": "8c:0314",
     "span": 0,
     "source": "「ワナが　あったら",
-    "translation": "「要是有陷阱，"
+    "translation": "「要是有{{term:internal:ワナ}}，"
   },
   {
     "id": "8c:0314",
@@ -32397,7 +32397,7 @@
     "id": "8c:0518",
     "span": 0,
     "source": "「矢は　ダッシュで",
-    "translation": "「冲刺到箭所在的格子，"
+    "translation": "「{{term:internal:ダッシュ}}到箭所在的格子，"
   },
   {
     "id": "8c:0518",
@@ -38937,7 +38937,7 @@
     "id": "8c:0900",
     "span": 1,
     "source": "　　飛ばされるワナふんでも　たぶん平気。",
-    "translation": "　　踩到弹飞陷阱，大概也没事。"
+    "translation": "　　踩到弹飞{{term:internal:ワナ}}，大概也没事。"
   },
   {
     "id": "8c:0901",
@@ -43401,7 +43401,7 @@
     "id": "8c:1162",
     "span": 0,
     "source": "　　あなたの　しかけた　あいのワナ。",
-    "translation": "　　你设下的爱情陷阱。"
+    "translation": "　　你设下的爱情{{term:internal:ワナ}}。"
   },
   {
     "id": "8c:1162",
@@ -57087,7 +57087,7 @@
     "id": "8c:2008",
     "span": 1,
     "source": "　　ワナを　こわしまくるのが",
-    "translation": "　　把陷阱破坏个痛快"
+    "translation": "　　把{{term:internal:ワナ}}破坏个痛快"
   },
   {
     "id": "8c:2008",
@@ -57123,7 +57123,7 @@
     "id": "8c:2010",
     "span": 1,
     "source": "　　おぼえたら　ガンガン　ワナを",
-    "translation": "　　我就把陷阱"
+    "translation": "　　我就把{{term:internal:ワナ}}"
   },
   {
     "id": "8c:2010",
@@ -58707,7 +58707,7 @@
     "id": "8c:2102",
     "span": 1,
     "source": "　　クリスタルに向けて　ふれば",
-    "translation": "　　对着水晶一挥，"
+    "translation": "　　对着{{term:internal:クリスタル|0}}一挥，"
   },
   {
     "id": "8c:2102",
@@ -58851,7 +58851,7 @@
     "id": "8c:2110",
     "span": 0,
     "source": "「クリスタルに向けて",
-    "translation": "「对着水晶"
+    "translation": "「对着{{term:internal:クリスタル|0}}"
   },
   {
     "id": "8c:2110",
@@ -58977,7 +58977,7 @@
     "id": "8c:2118",
     "span": 1,
     "source": "　　飛べば　ワナをふまないですむけど",
-    "translation": "　　虽然不会踩到陷阱，"
+    "translation": "　　虽然不会踩到{{term:internal:ワナ}}，"
   },
   {
     "id": "8c:2118",
@@ -59109,7 +59109,7 @@
     "id": "8c:2126",
     "span": 1,
     "source": "　　『つかまる』合体だけど　とっても",
-    "translation": "　　就不会踩到陷阱了，"
+    "translation": "　　就不会踩到{{term:internal:ワナ}}了，"
   },
   {
     "id": "8c:2126",
@@ -65103,7 +65103,7 @@
     "id": "8c:2530",
     "span": 1,
     "source": "　　クリスタルみたいに　魔法を",
-    "translation": "　　就能像水晶一样"
+    "translation": "　　就能像{{term:internal:クリスタル|0}}一样"
   },
   {
     "id": "8c:2530",
@@ -68511,7 +68511,7 @@
     "id": "8c:2785",
     "span": 0,
     "source": "「自分が　ハマると",
-    "translation": "「陷阱这东西呀，"
+    "translation": "「{{term:internal:ワナ}}这东西呀，"
   },
   {
     "id": "8c:2785",
@@ -68967,7 +68967,7 @@
     "id": "8c:2812",
     "span": 1,
     "source": "　　なぐるより　ワナにハメて",
-    "translation": "　　我更喜欢用陷阱困住，"
+    "translation": "　　我更喜欢用{{term:internal:ワナ}}困住，"
   },
   {
     "id": "8c:2812",
@@ -74769,7 +74769,7 @@
     "id": "8c:3158",
     "span": 1,
     "source": "　　木と鉄とクリスタルの３つがあるよ。",
-    "translation": "　　有木、铁和水晶三种哦。"
+    "translation": "　　有木、铁和{{term:internal:クリスタル|1}}三种哦。"
   },
   {
     "id": "8c:3158",
@@ -80103,7 +80103,7 @@
     "id": "8c:3486",
     "span": 0,
     "source": "「トラバサミのワナに",
-    "translation": "「要是中了{{term:internal:トラバサミ}}陷阱，"
+    "translation": "「要是中了{{term:internal:トラバサミ}}{{term:internal:ワナ}}，"
   },
   {
     "id": "8c:3486",

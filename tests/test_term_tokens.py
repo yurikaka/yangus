@@ -400,6 +400,28 @@ class TermTokenTests(unittest.TestCase):
   self.assertEqual(len(changes),21)
   contexts=json.loads((ROOT/'reports/条件短名称上下文术语绑定.json').read_text(encoding='utf-8'))['changes']
   self.assertEqual(len(contexts),20)
+ def test_dungeon_terms_preserve_context_and_compound_dependencies(self):
+  registry=term_tokens.load_registry();registry['internal']['クリスタル']=['新反射体','新材质']
+  self.assertEqual(term_tokens.expand('{{term:internal:クリスタルの階段}}',registry),'新材质楼梯')
+  registry['internal']['ワナ']=['新陷阱']
+  self.assertEqual(term_tokens.expand('{{term:internal:睡眠のワナ}}',registry),'睡眠新陷阱')
+  self.assertEqual(term_tokens.expand('{{term:internal:ドクのワナ}}',registry),'中毒新陷阱')
+  poison=json.loads((ROOT/'reports/毒陷阱描述术语绑定.json').read_text(encoding='utf-8'))['changes']
+  self.assertEqual(len(poison),19)
+  for change in poison:
+   row=json.loads((ROOT/change['path']).read_text(encoding='utf-8'))[change['entry']]
+   self.assertIn('中毒新陷阱',term_tokens.expand(row['translation'],registry))
+  report=json.loads((ROOT/'reports/迷宫地形及操作术语绑定.json').read_text(encoding='utf-8'))
+  self.assertEqual(len(report['changes']),206);self.assertEqual(len(report['pending_context']),19)
+  files={}
+  for change in report['changes']:
+   path=change['path']
+   if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
+   for binding in change['bindings']:
+    key=binding['term'];previous=registry['internal'][key]
+    registry['internal'][key]=['新术语']*len(previous)
+    self.assertIn('新术语',term_tokens.expand(files[path][change['entry']]['translation'],registry))
+    registry['internal'][key]=previous
  def test_map_system_terms_and_components_follow_glossary(self):
   registry=term_tokens.load_registry();registry['internal']['合体']=['新合体']
   self.assertEqual(term_tokens.expand('{{term:internal:がったい}}',registry),'新合体')

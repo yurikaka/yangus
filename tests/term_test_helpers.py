@@ -111,11 +111,21 @@ FACILITY_TERMS=json.loads((ROOT/'reports/设施与重要物品名称术语绑定
 FACILITY_TERMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in FACILITY_TERMS}
 MAP_SYSTEM=json.loads((ROOT/'reports/心得场景机制与地点术语绑定.json').read_text(encoding='utf-8'))['changes']
 MAP_SYSTEM_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in MAP_SYSTEM}
+DUNGEON_TERMS=json.loads((ROOT/'reports/迷宫地形及操作术语绑定.json').read_text(encoding='utf-8'))['changes']
+DUNGEON_TERMS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in DUNGEON_TERMS}
+POISON_TRAP=json.loads((ROOT/'reports/毒陷阱描述术语绑定.json').read_text(encoding='utf-8'))['changes']
+POISON_TRAP_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in POISON_TRAP}
 ITEM_CONTEXT=json.loads((ROOT/'reports/道具类别及字幕异体补充绑定.json').read_text(encoding='utf-8'))['changes']
 ITEM_CONTEXT_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in ITEM_CONTEXT}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in POISON_TRAP_BEFORE:
+  before,after=POISON_TRAP_BEFORE[key]
+  if value==after:value=before
+ if key in DUNGEON_TERMS_BEFORE:
+  before,after=DUNGEON_TERMS_BEFORE[key]
+  if value==after:value=before
  if key in MAP_SYSTEM_BEFORE:
   before,after=MAP_SYSTEM_BEFORE[key]
   if value==after:value=before

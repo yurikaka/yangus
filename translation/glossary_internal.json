@@ -2107,7 +2107,7 @@
     {
       "source": "クリスタルの階段",
       "translations": [
-        "水晶楼梯"
+        "{{term:internal:クリスタル|1}}楼梯"
       ],
       "category": "迷宫",
       "status": "项目暂定",
@@ -2140,7 +2140,7 @@
     {
       "source": "装備はずしのワナ",
       "translations": [
-        "卸除装备陷阱"
+        "卸除装备{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "项目暂定",
@@ -6856,7 +6856,7 @@
     {
       "source": "ワナこわし",
       "translations": [
-        "破坏陷阱"
+        "破坏{{term:internal:ワナ}}"
       ],
       "category": "能力或咒文",
       "status": "游戏能力名称表现用译名，待语义和来源审查",
@@ -8036,7 +8036,7 @@
     {
       "source": "ワナの印",
       "translations": [
-        "陷阱之印"
+        "{{term:internal:ワナ}}之印"
       ],
       "category": "印记",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8316,7 +8316,7 @@
     {
       "source": "木の矢のワナ",
       "translations": [
-        "{{term:internal:木の矢}}陷阱"
+        "{{term:internal:木の矢}}{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8326,7 +8326,7 @@
     {
       "source": "鉄の矢のワナ",
       "translations": [
-        "{{term:internal:鉄の矢}}陷阱"
+        "{{term:internal:鉄の矢}}{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8336,7 +8336,7 @@
     {
       "source": "毒の矢のワナ",
       "translations": [
-        "{{term:internal:毒の矢}}陷阱"
+        "{{term:internal:毒の矢}}{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8346,7 +8346,7 @@
     {
       "source": "封印のワナ",
       "translations": [
-        "封印陷阱"
+        "封印{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8356,7 +8356,7 @@
     {
       "source": "落とし穴のワナ",
       "translations": [
-        "落穴陷阱"
+        "落穴{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8366,7 +8366,7 @@
     {
       "source": "ビックリのワナ",
       "translations": [
-        "惊吓陷阱"
+        "惊吓{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8376,7 +8376,7 @@
     {
       "source": "サビのワナ",
       "translations": [
-        "生锈陷阱"
+        "生锈{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8386,7 +8386,7 @@
     {
       "source": "泥のワナ",
       "translations": [
-        "泥沼陷阱"
+        "泥沼{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8396,7 +8396,7 @@
     {
       "source": "ワープのワナ",
       "translations": [
-        "传送陷阱"
+        "传送{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8406,7 +8406,7 @@
     {
       "source": "鉄球のワナ",
       "translations": [
-        "铁球陷阱"
+        "铁球{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8416,7 +8416,7 @@
     {
       "source": "落石のワナ",
       "translations": [
-        "落石陷阱"
+        "落石{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8426,7 +8426,7 @@
     {
       "source": "召喚のワナ",
       "translations": [
-        "召唤陷阱"
+        "召唤{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8436,7 +8436,7 @@
     {
       "source": "ゼロ化のワナ",
       "translations": [
-        "归零陷阱"
+        "归零{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8446,7 +8446,7 @@
     {
       "source": "睡眠のワナ",
       "translations": [
-        "睡眠陷阱"
+        "睡眠{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8456,7 +8456,7 @@
     {
       "source": "バクスイのワナ",
       "translations": [
-        "熟睡陷阱"
+        "熟睡{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8476,7 +8476,7 @@
     {
       "source": "どしゃぶりのワナ",
       "translations": [
-        "暴雨陷阱"
+        "暴雨{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8486,7 +8486,7 @@
     {
       "source": "モンスター化のワナ",
       "translations": [
-        "{{term:internal:モンスター}}化陷阱"
+        "{{term:internal:モンスター}}化{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8496,7 +8496,7 @@
     {
       "source": "呪いのワナ",
       "translations": [
-        "诅咒陷阱"
+        "诅咒{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -8506,7 +8506,7 @@
     {
       "source": "鈍足のワナ",
       "translations": [
-        "减速陷阱"
+        "减速{{term:internal:ワナ}}"
       ],
       "category": "陷阱",
       "status": "游戏名称表现用译名，待语义和来源审查",
@@ -14570,6 +14570,87 @@
       "status": "游戏现用译名，待语义与来源审查",
       "basis": "原版心得或场景名称表及对应正文",
       "notes": "原版场景标签的完整名称；与トルネコの店保留独立词条。"
+    },
+    {
+      "source": "クリスタル",
+      "translations": [
+        "水晶",
+        "水晶"
+      ],
+      "category": "迷宫机制",
+      "status": "游戏现用译名，待语义与来源审查",
+      "basis": "原版心得标题与对应说明",
+      "notes": "第一变体为迷宫反射体；第二变体为隐藏楼梯材质，现译相同但独立管理。"
+    },
+    {
+      "source": "ワナ",
+      "translations": [
+        "陷阱"
+      ],
+      "category": "迷宫机制",
+      "status": "游戏现用译名，待语义与来源审查",
+      "basis": "原版心得标题与对应说明",
+      "notes": "迷宫陷阱通称；具体陷阱保留完整独立条目。"
+    },
+    {
+      "source": "水路",
+      "translations": [
+        "水路"
+      ],
+      "category": "迷宫机制",
+      "status": "游戏现用译名，待语义与来源审查",
+      "basis": "原版心得标题与对应说明",
+      "notes": "迷宫可进入的水路地形。"
+    },
+    {
+      "source": "くらやみ",
+      "translations": [
+        "黑暗"
+      ],
+      "category": "迷宫机制",
+      "status": "游戏现用译名，待语义与来源审查",
+      "basis": "原版心得标题与对应说明",
+      "notes": "迷宫中限制视野的黑暗；普通隐喻另行判断。"
+    },
+    {
+      "source": "ダッシュ",
+      "translations": [
+        "冲刺"
+      ],
+      "category": "操作",
+      "status": "游戏现用译名，待语义与来源审查",
+      "basis": "原版心得标题与对应说明",
+      "notes": "游戏冲刺操作；复合怪物和能力名称不自动绑定。"
+    },
+    {
+      "source": "スピード回復",
+      "translations": [
+        "加速恢复"
+      ],
+      "category": "操作",
+      "status": "游戏现用译名，待语义与来源审查",
+      "basis": "原版心得标题与对应说明",
+      "notes": "原版心得及教程中的加速恢复操作。"
+    },
+    {
+      "source": "メッセージりれき",
+      "translations": [
+        "消息记录"
+      ],
+      "category": "菜单",
+      "status": "游戏现用译名，待语义与来源审查",
+      "basis": "原版心得标题与对应说明",
+      "notes": "消息记录的完整菜单名称。"
+    },
+    {
+      "source": "ドクのワナ",
+      "translations": [
+        "中毒{{term:internal:ワナ}}"
+      ],
+      "category": "陷阱描述",
+      "status": "游戏现用译名，具体陷阱身份待机制证据",
+      "basis": "歌尔达回忆对白 83:0703 及重复场景",
+      "notes": "原文明确指毒陷阱；独立管理完整描述，并递归引用陷阱通称。尚不能等同名称表中的毒箭陷阱。"
     }
   ],
   "reference_policy": {

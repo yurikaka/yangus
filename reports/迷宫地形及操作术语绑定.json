@@ -1,0 +1,3023 @@
+{
+  "scope": "原版心得明确命名的迷宫地形和操作；水晶反射体与楼梯材质采用独立语境变体，毒陷阱完整身份单列。",
+  "counts": {
+    "ワナ": 149,
+    "メッセージりれき": 2,
+    "クリスタル": 16,
+    "ダッシュ": 9,
+    "スピード回復": 2,
+    "水路": 22,
+    "くらやみ": 8
+  },
+  "changes": [
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 31,
+      "id": "f2:0031",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 110,
+      "id": "f2:0112",
+      "span": 0,
+      "before": "消息记录",
+      "after": "{{term:internal:メッセージりれき}}",
+      "bindings": [
+        {
+          "term": "メッセージりれき",
+          "reason": "相同原文的完整菜单名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 187,
+      "id": "f1:0060",
+      "span": 0,
+      "before": "被{{term:internal:トラバサミ}}陷阱夹住",
+      "after": "被{{term:internal:トラバサミ}}{{term:internal:ワナ}}夹住",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 836,
+      "id": "64:0006",
+      "span": 1,
+      "before": "可以破坏道具和陷阱，",
+      "after": "可以破坏道具和{{term:internal:ワナ}}，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1015,
+      "id": "66:0015",
+      "span": 0,
+      "before": "不容易触发陷阱。",
+      "after": "不容易触发{{term:internal:ワナ}}。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1063,
+      "id": "67:0015",
+      "span": 0,
+      "before": "陷阱和看不见的{{term:internal:モンスター}}",
+      "after": "{{term:internal:ワナ}}和看不见的{{term:internal:モンスター}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 1065,
+      "id": "67:0016",
+      "span": 0,
+      "before": "不会触发陷阱。",
+      "after": "不会触发{{term:internal:ワナ}}。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2112,
+      "id": "8d:0032",
+      "span": 1,
+      "before": "可以破坏墙壁和水晶，",
+      "after": "可以破坏墙壁和{{term:internal:クリスタル|0}}，",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2115,
+      "id": "8d:0033",
+      "span": 1,
+      "before": "可以破坏道具和陷阱，",
+      "after": "可以破坏道具和{{term:internal:ワナ}}，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2120,
+      "id": "8d:0034",
+      "span": 3,
+      "before": "格生成陷阱。",
+      "after": "格生成{{term:internal:ワナ}}。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 2133,
+      "id": "8d:0038",
+      "span": 3,
+      "before": "可以破坏墙壁和水晶。",
+      "after": "可以破坏墙壁和{{term:internal:クリスタル|0}}。",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3532,
+      "id": "ea:0002",
+      "span": 0,
+      "before": "消息记录",
+      "after": "{{term:internal:メッセージりれき}}",
+      "bindings": [
+        {
+          "term": "メッセージりれき",
+          "reason": "相同原文的完整菜单名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3534,
+      "id": "ea:0004",
+      "span": 0,
+      "before": "冲刺",
+      "after": "{{term:internal:ダッシュ}}",
+      "bindings": [
+        {
+          "term": "ダッシュ",
+          "reason": "原文冲刺操作，已绑定的复合名称不拆开。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3539,
+      "id": "ea:0009",
+      "span": 0,
+      "before": "加速恢复",
+      "after": "{{term:internal:スピード回復}}",
+      "bindings": [
+        {
+          "term": "スピード回復",
+          "reason": "相同原文的游戏操作名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3561,
+      "id": "ea:0031",
+      "span": 0,
+      "before": "水路",
+      "after": "{{term:internal:水路}}",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3562,
+      "id": "ea:0032",
+      "span": 0,
+      "before": "水晶",
+      "after": "{{term:internal:クリスタル|0}}",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3563,
+      "id": "ea:0033",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3564,
+      "id": "ea:0034",
+      "span": 0,
+      "before": "黑暗",
+      "after": "{{term:internal:くらやみ}}",
+      "bindings": [
+        {
+          "term": "くらやみ",
+          "reason": "限制迷宫视野的黑暗。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3604,
+      "id": "eb:0004",
+      "span": 1,
+      "before": "可以冲刺移动。",
+      "after": "可以{{term:internal:ダッシュ}}移动。",
+      "bindings": [
+        {
+          "term": "ダッシュ",
+          "reason": "原文冲刺操作，已绑定的复合名称不拆开。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3759,
+      "id": "eb:0024",
+      "span": 5,
+      "before": "还可以进入水路等特殊地形。",
+      "after": "还可以进入{{term:internal:水路}}等特殊地形。",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3775,
+      "id": "eb:0026",
+      "span": 3,
+      "before": "可以越过陷阱和",
+      "after": "可以越过{{term:internal:ワナ}}和",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3808,
+      "id": "eb:0031",
+      "span": 0,
+      "before": "从水路外面对",
+      "after": "从{{term:internal:水路}}外面对",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3809,
+      "id": "eb:0031",
+      "span": 1,
+      "before": "进入水路的对手，直接攻击打不中。",
+      "after": "进入{{term:internal:水路}}的对手，直接攻击打不中。",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3811,
+      "id": "eb:0031",
+      "span": 3,
+      "before": "才能进入水路。",
+      "after": "才能进入{{term:internal:水路}}。",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3813,
+      "id": "eb:0032",
+      "span": 1,
+      "before": "名为水晶的块状物。",
+      "after": "名为{{term:internal:クリスタル|0}}的块状物。",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3814,
+      "id": "eb:0032",
+      "span": 2,
+      "before": "朝水晶用杖等",
+      "after": "朝{{term:internal:クリスタル|0}}用杖等",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3816,
+      "id": "eb:0032",
+      "span": 4,
+      "before": "魔法弹会被水晶反射回来。",
+      "after": "魔法弹会被{{term:internal:クリスタル|0}}反射回来。",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3817,
+      "id": "eb:0032",
+      "span": 5,
+      "before": "水晶在{{term:internal:全体マップ|0}}上显示为◇。",
+      "after": "{{term:internal:クリスタル|0}}在{{term:internal:全体マップ|0}}上显示为◇。",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3819,
+      "id": "eb:0033",
+      "span": 1,
+      "before": "可能设有陷阱。",
+      "after": "可能设有{{term:internal:ワナ}}。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3820,
+      "id": "eb:0033",
+      "span": 2,
+      "before": "踩到陷阱，或让道具",
+      "after": "踩到{{term:internal:ワナ}}，或让道具",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3821,
+      "id": "eb:0033",
+      "span": 3,
+      "before": "落在陷阱上，陷阱就可能发动。",
+      "after": "落在{{term:internal:ワナ}}上，{{term:internal:ワナ}}就可能发动。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3822,
+      "id": "eb:0033",
+      "span": 4,
+      "before": "大多数陷阱",
+      "after": "大多数{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3824,
+      "id": "eb:0033",
+      "span": 6,
+      "before": "朝藏有陷阱的地板攻击，",
+      "after": "朝藏有{{term:internal:ワナ}}的地板攻击，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3825,
+      "id": "eb:0033",
+      "span": 7,
+      "before": "隐藏的陷阱就会现形，",
+      "after": "隐藏的{{term:internal:ワナ}}就会现形，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3827,
+      "id": "eb:0033",
+      "span": 9,
+      "before": "陷阱在{{term:internal:全体マップ|0}}上显示为紫色的Ｘ。",
+      "after": "{{term:internal:ワナ}}在{{term:internal:全体マップ|0}}上显示为紫色的Ｘ。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3829,
+      "id": "eb:0034",
+      "span": 1,
+      "before": "被黑暗笼罩。",
+      "after": "被{{term:internal:くらやみ}}笼罩。",
+      "bindings": [
+        {
+          "term": "くらやみ",
+          "reason": "限制迷宫视野的黑暗。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3830,
+      "id": "eb:0034",
+      "span": 2,
+      "before": "在有黑暗的迷宫中，",
+      "after": "在有{{term:internal:くらやみ}}的迷宫中，",
+      "bindings": [
+        {
+          "term": "くらやみ",
+          "reason": "限制迷宫视野的黑暗。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3835,
+      "id": "eb:0035",
+      "span": 2,
+      "before": "攻击楼梯所在的地板，就会像陷阱一样现形。",
+      "after": "攻击楼梯所在的地板，就会像{{term:internal:ワナ}}一样现形。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3838,
+      "id": "eb:0035",
+      "span": 5,
+      "before": "「水晶」３种，",
+      "after": "「{{term:internal:クリスタル|1}}」３种，",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "隐藏楼梯材质"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4334,
+      "id": "ef:0076",
+      "span": 1,
+      "before": "可见陷阱。",
+      "after": "可见{{term:internal:ワナ}}。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4625,
+      "id": "ef:0147",
+      "span": 0,
+      "before": "可以在水路中移动。",
+      "after": "可以在{{term:internal:水路}}中移动。",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 161,
+      "id": "81:0059",
+      "span": 0,
+      "before": "踩到了陷阱！",
+      "after": "踩到了{{term:internal:ワナ}}！",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 163,
+      "id": "81:0059",
+      "span": 2,
+      "before": "陷阱没有发动。",
+      "after": "{{term:internal:ワナ}}没有发动。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 350,
+      "id": "81:0150",
+      "span": 1,
+      "before": "所有陷阱都消失了！",
+      "after": "所有{{term:internal:ワナ}}都消失了！",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 352,
+      "id": "81:0151",
+      "span": 1,
+      "before": "陷阱变多了！",
+      "after": "{{term:internal:ワナ}}变多了！",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 697,
+      "id": "81:0350",
+      "span": 0,
+      "before": "改造了陷阱！",
+      "after": "改造了{{term:internal:ワナ}}！",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 699,
+      "id": "81:0351",
+      "span": 0,
+      "before": "在脚边做了陷阱！",
+      "after": "在脚边做了{{term:internal:ワナ}}！",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1008,
+      "id": "81:0476",
+      "span": 3,
+      "before": "就能朝那个方向快速冲刺！",
+      "after": "就能朝那个方向快速{{term:internal:ダッシュ}}！",
+      "bindings": [
+        {
+          "term": "ダッシュ",
+          "reason": "原文冲刺操作，已绑定的复合名称不拆开。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2406,
+      "id": "82:0365",
+      "span": 0,
+      "before": "来到了被黑暗笼罩的房间！",
+      "after": "来到了被{{term:internal:くらやみ}}笼罩的房间！",
+      "bindings": [
+        {
+          "term": "くらやみ",
+          "reason": "限制迷宫视野的黑暗。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2464,
+      "id": "82:0384",
+      "span": 3,
+      "before": "冲刺",
+      "after": "{{term:internal:ダッシュ}}",
+      "bindings": [
+        {
+          "term": "ダッシュ",
+          "reason": "原文冲刺操作，已绑定的复合名称不拆开。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2470,
+      "id": "82:0385",
+      "span": 4,
+      "before": "快速冲刺哦！",
+      "after": "快速{{term:internal:ダッシュ}}哦！",
+      "bindings": [
+        {
+          "term": "ダッシュ",
+          "reason": "原文冲刺操作，已绑定的复合名称不拆开。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2650,
+      "id": "82:0449",
+      "span": 1,
+      "before": "体力不足的话，就用加速恢复",
+      "after": "体力不足的话，就用{{term:internal:スピード回復}}",
+      "bindings": [
+        {
+          "term": "スピード回復",
+          "reason": "相同原文的游戏操作名称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4384,
+      "id": "8c:0124",
+      "span": 0,
+      "before": "「冲刺！冲刺！",
+      "after": "「{{term:internal:ダッシュ}}！{{term:internal:ダッシュ}}！",
+      "bindings": [
+        {
+          "term": "ダッシュ",
+          "reason": "原文冲刺操作，已绑定的复合名称不拆开。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4918,
+      "id": "8c:0310",
+      "span": 0,
+      "before": "石砸向陷阱，",
+      "after": "石砸向{{term:internal:ワナ}}，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4919,
+      "id": "8c:0310",
+      "span": 1,
+      "before": "　　砸中的话就能把陷阱破坏哦。",
+      "after": "　　砸中的话就能把{{term:internal:ワナ}}破坏哦。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4928,
+      "id": "8c:0314",
+      "span": 0,
+      "before": "「要是有陷阱，",
+      "after": "「要是有{{term:internal:ワナ}}，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5399,
+      "id": "8c:0518",
+      "span": 0,
+      "before": "「冲刺到箭所在的格子，",
+      "after": "「{{term:internal:ダッシュ}}到箭所在的格子，",
+      "bindings": [
+        {
+          "term": "ダッシュ",
+          "reason": "原文冲刺操作，已绑定的复合名称不拆开。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 6489,
+      "id": "8c:0900",
+      "span": 1,
+      "before": "　　踩到弹飞陷阱，大概也没事。",
+      "after": "　　踩到弹飞{{term:internal:ワナ}}，大概也没事。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 7233,
+      "id": "8c:1162",
+      "span": 0,
+      "before": "　　你设下的爱情陷阱。",
+      "after": "　　你设下的爱情{{term:internal:ワナ}}。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9514,
+      "id": "8c:2008",
+      "span": 1,
+      "before": "　　把陷阱破坏个痛快",
+      "after": "　　把{{term:internal:ワナ}}破坏个痛快",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9520,
+      "id": "8c:2010",
+      "span": 1,
+      "before": "　　我就把陷阱",
+      "after": "　　我就把{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9784,
+      "id": "8c:2102",
+      "span": 1,
+      "before": "　　对着水晶一挥，",
+      "after": "　　对着{{term:internal:クリスタル|0}}一挥，",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9808,
+      "id": "8c:2110",
+      "span": 0,
+      "before": "「对着水晶",
+      "after": "「对着{{term:internal:クリスタル|0}}",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9829,
+      "id": "8c:2118",
+      "span": 1,
+      "before": "　　虽然不会踩到陷阱，",
+      "after": "　　虽然不会踩到{{term:internal:ワナ}}，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 9851,
+      "id": "8c:2126",
+      "span": 1,
+      "before": "　　就不会踩到陷阱了，",
+      "after": "　　就不会踩到{{term:internal:ワナ}}了，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 10850,
+      "id": "8c:2530",
+      "span": 1,
+      "before": "　　就能像水晶一样",
+      "after": "　　就能像{{term:internal:クリスタル|0}}一样",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11418,
+      "id": "8c:2785",
+      "span": 0,
+      "before": "「陷阱这东西呀，",
+      "after": "「{{term:internal:ワナ}}这东西呀，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 11494,
+      "id": "8c:2812",
+      "span": 1,
+      "before": "　　我更喜欢用陷阱困住，",
+      "after": "　　我更喜欢用{{term:internal:ワナ}}困住，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 12461,
+      "id": "8c:3158",
+      "span": 1,
+      "before": "　　有木、铁和水晶三种哦。",
+      "after": "　　有木、铁和{{term:internal:クリスタル|1}}三种哦。",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "隐藏楼梯材质"
+        }
+      ]
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 13350,
+      "id": "8c:3486",
+      "span": 0,
+      "before": "「要是中了{{term:internal:トラバサミ}}陷阱，",
+      "after": "「要是中了{{term:internal:トラバサミ}}{{term:internal:ワナ}}，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 450,
+      "id": "7c:0039",
+      "span": 7,
+      "before": "或者因陷阱的力量",
+      "after": "或者因{{term:internal:ワナ}}的力量",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2665,
+      "id": "83:0851",
+      "span": 0,
+      "before": "＊「要是能骑上它，水路肯定",
+      "after": "＊「要是能骑上它，{{term:internal:水路}}肯定",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2718,
+      "id": "83:0873",
+      "span": 2,
+      "before": "水路！",
+      "after": "{{term:internal:水路}}！",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2895,
+      "id": "83:0937",
+      "span": 0,
+      "before": "＊「要是能骑上它，水路肯定",
+      "after": "＊「要是能骑上它，{{term:internal:水路}}肯定",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3128,
+      "id": "83:1021",
+      "span": 1,
+      "before": "被水路环绕的楼梯",
+      "after": "被{{term:internal:水路}}环绕的楼梯",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3135,
+      "id": "83:1023",
+      "span": 0,
+      "before": "{{term:atlas:ゲルダ}}「哼！那种水路",
+      "after": "{{term:atlas:ゲルダ}}「哼！那种{{term:internal:水路}}",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3148,
+      "id": "83:1027",
+      "span": 1,
+      "before": "被水路环绕的楼梯",
+      "after": "被{{term:internal:水路}}环绕的楼梯",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3155,
+      "id": "83:1028",
+      "span": 4,
+      "before": "　　一定能渡过水路波……",
+      "after": "　　一定能渡过{{term:internal:水路}}波……",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3176,
+      "id": "83:1034",
+      "span": 3,
+      "before": "黑暗",
+      "after": "{{term:internal:くらやみ}}",
+      "bindings": [
+        {
+          "term": "くらやみ",
+          "reason": "限制迷宫视野的黑暗。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3178,
+      "id": "83:1035",
+      "span": 0,
+      "before": "＊「乱冲刺可是很危险的波。",
+      "after": "＊「乱{{term:internal:ダッシュ}}可是很危险的波。",
+      "bindings": [
+        {
+          "term": "ダッシュ",
+          "reason": "原文冲刺操作，已绑定的复合名称不拆开。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3186,
+      "id": "83:1037",
+      "span": 3,
+      "before": "黑暗",
+      "after": "{{term:internal:くらやみ}}",
+      "bindings": [
+        {
+          "term": "くらやみ",
+          "reason": "限制迷宫视野的黑暗。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3188,
+      "id": "83:1038",
+      "span": 0,
+      "before": "＊「乱冲刺可是很危险的波。",
+      "after": "＊「乱{{term:internal:ダッシュ}}可是很危险的波。",
+      "bindings": [
+        {
+          "term": "ダッシュ",
+          "reason": "原文冲刺操作，已绑定的复合名称不拆开。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3463,
+      "id": "83:1139",
+      "span": 0,
+      "before": "＊「能飞的话，就能越过地上的陷阱，",
+      "after": "＊「能飞的话，就能越过地上的{{term:internal:ワナ}}，",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 919,
+      "id": "7c:0039",
+      "span": 7,
+      "before": "或者因陷阱的力量",
+      "after": "或者因{{term:internal:ワナ}}的力量",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 575,
+      "id": "83:0101",
+      "span": 1,
+      "before": "　　对水路里的对手，自己不",
+      "after": "　　对{{term:internal:水路}}里的对手，自己不",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 576,
+      "id": "83:0101",
+      "span": 2,
+      "before": "　　进入水路就没法攻击波。",
+      "after": "　　进入{{term:internal:水路}}就没法攻击波。",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 939,
+      "id": "7c:0039",
+      "span": 7,
+      "before": "或者因陷阱的力量",
+      "after": "或者因{{term:internal:ワナ}}的力量",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 564,
+      "id": "83:0049",
+      "span": 0,
+      "before": "＊「要去被水路环绕的楼梯，",
+      "after": "＊「要去被{{term:internal:水路}}环绕的楼梯，",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1989,
+      "id": "83:0770",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 1996,
+      "id": "83:0773",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2197,
+      "id": "83:0856",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2200,
+      "id": "83:0857",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 2202,
+      "id": "83:0858",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1925,
+      "id": "83:0545",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 1932,
+      "id": "83:0548",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2133,
+      "id": "83:0631",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2136,
+      "id": "83:0632",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2138,
+      "id": "83:0633",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2319,
+      "id": "83:0153",
+      "span": 0,
+      "before": "＊「这座被黑暗封闭的",
+      "after": "＊「这座被{{term:internal:くらやみ}}封闭的",
+      "bindings": [
+        {
+          "term": "くらやみ",
+          "reason": "限制迷宫视野的黑暗。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2321,
+      "id": "83:0153",
+      "span": 2,
+      "before": "　　凶险异常状态的陷阱和{{term:internal:魔物}}！",
+      "after": "　　凶险异常状态的{{term:internal:ワナ}}和{{term:internal:魔物}}！",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2327,
+      "id": "83:0155",
+      "span": 2,
+      "before": "和陷阱一样肉眼看不见的",
+      "after": "和{{term:internal:ワナ}}一样肉眼看不见的",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2330,
+      "id": "83:0156",
+      "span": 0,
+      "before": "＊「像找陷阱那样，在可疑的",
+      "after": "＊「像找{{term:internal:ワナ}}那样，在可疑的",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2338,
+      "id": "83:0160",
+      "span": 2,
+      "before": "和陷阱一样肉眼看不见",
+      "after": "和{{term:internal:ワナ}}一样肉眼看不见",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2348,
+      "id": "83:0158",
+      "span": 0,
+      "before": "＊「这座被黑暗封闭的",
+      "after": "＊「这座被{{term:internal:くらやみ}}封闭的",
+      "bindings": [
+        {
+          "term": "くらやみ",
+          "reason": "限制迷宫视野的黑暗。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2350,
+      "id": "83:0158",
+      "span": 2,
+      "before": "　　凶险异常状态的陷阱和{{term:internal:魔物}}！",
+      "after": "　　凶险异常状态的{{term:internal:ワナ}}和{{term:internal:魔物}}！",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 2354,
+      "id": "83:0161",
+      "span": 0,
+      "before": "＊「像找陷阱那样，在可疑的",
+      "after": "＊「像找{{term:internal:ワナ}}那样，在可疑的",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1925,
+      "id": "83:0549",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 1932,
+      "id": "83:0552",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2133,
+      "id": "83:0635",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2136,
+      "id": "83:0636",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2138,
+      "id": "83:0637",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2323,
+      "id": "83:0154",
+      "span": 1,
+      "before": "水路",
+      "after": "{{term:internal:水路}}",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2326,
+      "id": "83:0154",
+      "span": 4,
+      "before": "水晶",
+      "after": "{{term:internal:クリスタル|0}}",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2328,
+      "id": "83:0154",
+      "span": 6,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2335,
+      "id": "83:0156",
+      "span": 1,
+      "before": "　　水路什么的也能嗖嗖通过波！",
+      "after": "　　{{term:internal:水路}}什么的也能嗖嗖通过波！",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2336,
+      "id": "83:0157",
+      "span": 0,
+      "before": "＊「不过可得小心陷阱波！",
+      "after": "＊「不过可得小心{{term:internal:ワナ}}波！",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2355,
+      "id": "83:0159",
+      "span": 1,
+      "before": "水路",
+      "after": "{{term:internal:水路}}",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2358,
+      "id": "83:0159",
+      "span": 4,
+      "before": "水晶",
+      "after": "{{term:internal:クリスタル|0}}",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "迷宫水晶反射体"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2360,
+      "id": "83:0159",
+      "span": 6,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2367,
+      "id": "83:0161",
+      "span": 1,
+      "before": "　　水路什么的也能嗖嗖通过波！",
+      "after": "　　{{term:internal:水路}}什么的也能嗖嗖通过波！",
+      "bindings": [
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 2368,
+      "id": "83:0162",
+      "span": 0,
+      "before": "＊「不过可得小心陷阱波！",
+      "after": "＊「不过可得小心{{term:internal:ワナ}}波！",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1925,
+      "id": "83:0550",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 1932,
+      "id": "83:0553",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2133,
+      "id": "83:0636",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2136,
+      "id": "83:0637",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2138,
+      "id": "83:0638",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2328,
+      "id": "83:0155",
+      "span": 0,
+      "before": "＊「陷阱、水路、悬崖的数量也变多了波",
+      "after": "＊「{{term:internal:ワナ}}、{{term:internal:水路}}、悬崖的数量也变多了波",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        },
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 2370,
+      "id": "83:0159",
+      "span": 0,
+      "before": "＊「陷阱、水路、悬崖的数量也变多了波",
+      "after": "＊「{{term:internal:ワナ}}、{{term:internal:水路}}、悬崖的数量也变多了波",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        },
+        {
+          "term": "水路",
+          "reason": "可进入的迷宫水路地形。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1926,
+      "id": "83:0561",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 1933,
+      "id": "83:0564",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2134,
+      "id": "83:0647",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2137,
+      "id": "83:0648",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2139,
+      "id": "83:0649",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2344,
+      "id": "83:0159",
+      "span": 2,
+      "before": "水晶砌成的楼梯",
+      "after": "{{term:internal:クリスタル|1}}砌成的楼梯",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "隐藏楼梯材质"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2348,
+      "id": "83:0160",
+      "span": 0,
+      "before": "＊「而且还有满是{{term:internal:モンスター}}满是陷阱的房间",
+      "after": "＊「而且还有满是{{term:internal:モンスター}}满是{{term:internal:ワナ}}的房间",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 2381,
+      "id": "83:0172",
+      "span": 1,
+      "before": "水晶的秘密楼梯",
+      "after": "{{term:internal:クリスタル|1}}的秘密楼梯",
+      "bindings": [
+        {
+          "term": "クリスタル",
+          "reason": "隐藏楼梯材质"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1925,
+      "id": "83:0545",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 1932,
+      "id": "83:0548",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2133,
+      "id": "83:0631",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2136,
+      "id": "83:0632",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 2138,
+      "id": "83:0633",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1925,
+      "id": "83:0539",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 1932,
+      "id": "83:0542",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2133,
+      "id": "83:0625",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2136,
+      "id": "83:0626",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 2138,
+      "id": "83:0627",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1925,
+      "id": "83:0547",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 1932,
+      "id": "83:0550",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2133,
+      "id": "83:0633",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2136,
+      "id": "83:0634",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 2138,
+      "id": "83:0635",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1925,
+      "id": "83:0548",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 1932,
+      "id": "83:0551",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2133,
+      "id": "83:0634",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2136,
+      "id": "83:0635",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 2138,
+      "id": "83:0636",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1925,
+      "id": "83:0556",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 1932,
+      "id": "83:0559",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2133,
+      "id": "83:0642",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2136,
+      "id": "83:0643",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 2138,
+      "id": "83:0644",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1925,
+      "id": "83:0548",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 1932,
+      "id": "83:0551",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2133,
+      "id": "83:0634",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2136,
+      "id": "83:0635",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 2138,
+      "id": "83:0636",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1926,
+      "id": "83:0564",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 1933,
+      "id": "83:0567",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2134,
+      "id": "83:0650",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2137,
+      "id": "83:0651",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 2139,
+      "id": "83:0652",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1925,
+      "id": "83:0659",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 1932,
+      "id": "83:0662",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2133,
+      "id": "83:0745",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2136,
+      "id": "83:0746",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 2138,
+      "id": "83:0747",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1925,
+      "id": "83:0550",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 1932,
+      "id": "83:0553",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2133,
+      "id": "83:0636",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2136,
+      "id": "83:0637",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 2138,
+      "id": "83:0638",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1925,
+      "id": "83:0546",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 1932,
+      "id": "83:0549",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2133,
+      "id": "83:0632",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2136,
+      "id": "83:0633",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 2138,
+      "id": "83:0634",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1925,
+      "id": "83:0552",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 1932,
+      "id": "83:0555",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2133,
+      "id": "83:0638",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2136,
+      "id": "83:0639",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 2138,
+      "id": "83:0640",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1925,
+      "id": "83:0538",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 1932,
+      "id": "83:0541",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2133,
+      "id": "83:0624",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2136,
+      "id": "83:0625",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 2138,
+      "id": "83:0626",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1925,
+      "id": "83:0537",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 1932,
+      "id": "83:0540",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2133,
+      "id": "83:0623",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2136,
+      "id": "83:0624",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 2138,
+      "id": "83:0625",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1896,
+      "id": "83:0530",
+      "span": 1,
+      "before": "　　眼前出现了像陷阱的地方。",
+      "after": "　　眼前出现了像{{term:internal:ワナ}}的地方。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 1903,
+      "id": "83:0533",
+      "span": 1,
+      "before": "　　中那种陷阱嘛。",
+      "after": "　　中那种{{term:internal:ワナ}}嘛。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2104,
+      "id": "83:0616",
+      "span": 0,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2107,
+      "id": "83:0617",
+      "span": 1,
+      "before": "陷阱",
+      "after": "{{term:internal:ワナ}}",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 2109,
+      "id": "83:0618",
+      "span": 1,
+      "before": "　　就是满满的坏心眼陷阱呢～。",
+      "after": "　　就是满满的坏心眼{{term:internal:ワナ}}呢～。",
+      "bindings": [
+        {
+          "term": "ワナ",
+          "reason": "原文迷宫陷阱通称。"
+        }
+      ]
+    }
+  ],
+  "pending_context": [
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0814",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0589",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0593",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0594",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0605",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0589",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0583",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0591",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0592",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0600",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0592",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0608",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0703",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0594",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0590",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0596",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0582",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0581",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0574",
+      "source_term": "ドクのワナ",
+      "reason": "毒陷阱完整身份及与名称表的对应尚无机制证据，不将其拆作普通陷阱引用。"
+    }
+  ],
+  "pending_resolution": "19处已按原文独立描述接入；与毒箭陷阱是否同一机制仍待确认。"
+}

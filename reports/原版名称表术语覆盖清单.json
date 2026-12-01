@@ -2,10 +2,10 @@
   "method": "以哈希确认的原版154槽21段名称表为基准，逐记录比较结构化输入，区分完整引用、字面、部分引用、空记录和特殊结构；占位项单列。",
   "limitations": "仅检查列出的原版名称表；完整标记不证明语义或身份正确，也不覆盖正文简称、不同片段、图片或其他未登记资源。字面和特殊结构需人工判断。",
   "original_slot_sha256": "55daee22daf7f4408fe44bb4af460b5d17e14ed82c8cbf34d4aa6d24c58779f8",
-  "structured_input_sha256": "4bfce59accf4a9480a7a0fd2c9fa156191cb8c4c6a285bdf35af4824d3fa6184",
+  "structured_input_sha256": "570c9d238025354b3e396cd023f7da65e5f68895f940c72e8b0b6cef23453be8",
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "56808879bbb52bdf5601b87ade32425e07368b129fd0e322f0140a47882692f9"
+    "translation/glossary_internal.json": "5cb9349fa7db97f2d4c8073fb25bb11d413f05509d3b434f8fa059454761ee7f"
   },
   "summary": {
     "00": {
@@ -114,8 +114,8 @@
     },
     "ea": {
       "占位或非名称": 14,
-      "字面待审": 18,
-      "完整术语引用": 13,
+      "字面待审": 11,
+      "完整术语引用": 20,
       "部分术语引用待审": 9
     },
     "ec": {
@@ -15809,9 +15809,9 @@
       "source_spans": [
         "メッセージりれき"
       ],
-      "translation": "消息记录",
+      "translation": "{{term:internal:メッセージりれき}}",
       "expanded_translation": "消息记录",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0003",
@@ -15827,9 +15827,9 @@
       "source_spans": [
         "ダッシュ"
       ],
-      "translation": "冲刺",
+      "translation": "{{term:internal:ダッシュ}}",
       "expanded_translation": "冲刺",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0005",
@@ -15872,9 +15872,9 @@
       "source_spans": [
         "スピード回復"
       ],
-      "translation": "加速恢复",
+      "translation": "{{term:internal:スピード回復}}",
       "expanded_translation": "加速恢复",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0010",
@@ -16070,36 +16070,36 @@
       "source_spans": [
         "水路"
       ],
-      "translation": "水路",
+      "translation": "{{term:internal:水路}}",
       "expanded_translation": "水路",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0032",
       "source_spans": [
         "クリスタル"
       ],
-      "translation": "水晶",
+      "translation": "{{term:internal:クリスタル|0}}",
       "expanded_translation": "水晶",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0033",
       "source_spans": [
         "ワナ"
       ],
-      "translation": "陷阱",
+      "translation": "{{term:internal:ワナ}}",
       "expanded_translation": "陷阱",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0034",
       "source_spans": [
         "くらやみ"
       ],
-      "translation": "黑暗",
+      "translation": "{{term:internal:くらやみ}}",
       "expanded_translation": "黑暗",
-      "status": "字面待审"
+      "status": "完整术语引用"
     },
     {
       "id": "ea:0035",
