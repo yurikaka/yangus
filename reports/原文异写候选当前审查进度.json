@@ -2,13 +2,13 @@
   "method": "按文件、记录、位置和源词对应已有判断；原文或译文变化时失效，重复语境判断还要求标记文本一致。",
   "limitations": "只汇总本次扫描候选；不能证明扫描范围以外的专名均已覆盖。待语境证据不能视为已排除。",
   "input_sha256": {
-    "reports/原文含名称但译文异写候选.json": "6e94af3af408cfe4d27a780c7f7027f57d3f2f8b91172844ad99a7582987eb91",
+    "reports/原文含名称但译文异写候选.json": "68626f75c991d51503cc150501edb9078c28cdfd9ec0769e0a5f9dcc6210e044",
     "reports/原文异写候选重复语境逐项判断.json": "fdef9a4c536bf1d255609894d126aaf7b95f09c5fc57aec97939139103bffe3d",
     "reports/图鉴原文含名而译文异写候选逐项判断.json": "97b0d7ce71d1b9e73019edbf4e41d3745bb5b5b0587a80383ce5401a7e0ddeb2",
-    "reports/原文异写候选称谓子串逐项判断.json": "07c8570a7f73a2b848bcb96fd0cfba95ec18e0113c63b276ddd1003dcbf04911"
+    "reports/原文异写候选称谓子串逐项判断.json": "7a09ef8c5b5cf0f73afe9f7d53c15219bce4efbaf3523d40ac0b32d8df73995e"
   },
   "count": {
-    "不绑定到所匹配词条": 482,
+    "不绑定到所匹配词条": 466,
     "不绑定": 36,
     "已独立绑定": 7,
     "待语境证据": 1
@@ -293,18 +293,6 @@
     },
     {
       "path": "translation/part21_full_draft.json",
-      "id": "80:0076",
-      "entries": [
-        1779
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
       "id": "80:0106",
       "entries": [
         1802
@@ -386,18 +374,6 @@
       "decision": "不绑定",
       "reason": "匹配位于另一只怪物的完整名称或描述性改写之内；完整对象已有独立标记，不能把字面子串当成该图鉴怪物。",
       "basis": "图鉴异写逐项判断"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "80:0288",
-      "entries": [
-        1971
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。",
-      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -544,18 +520,6 @@
       "decision": "已独立绑定",
       "reason": "该记录是按资源编号管理的怪物预设昵称，已有独立词条；不能因日文重合或包含而绑定图鉴怪物。",
       "basis": "图鉴异写逐项判断"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "7d:0076",
-      "entries": [
-        2485
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。",
-      "basis": "语境逐项判断"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -1445,35 +1409,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:0112",
-      "entries": [
-        4347,
-        4348,
-        4349,
-        4350
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:0118",
-      "entries": [
-        4367,
-        4368,
-        4369
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:0130",
       "entries": [
         4402,
@@ -1670,20 +1605,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:1022",
-      "entries": [
-        6837,
-        6838,
-        6839
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:1050",
       "entries": [
         6913,
@@ -1781,34 +1702,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:1234",
-      "entries": [
-        7436,
-        7437,
-        7438
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1246",
-      "entries": [
-        7467,
-        7468,
-        7469
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:1249",
       "entries": [
         7474,
@@ -1837,34 +1730,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:1378",
-      "entries": [
-        7683,
-        7684,
-        7685
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1390",
-      "entries": [
-        7717,
-        7718,
-        7719
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:1498",
       "entries": [
         8031,
@@ -1876,34 +1741,6 @@
       "decision": "待语境证据",
       "reason": "描述骷髅类魔物的好物，尚不能确认是在说具体怪物がいこつ还是骷髅类的统称。",
       "basis": "图鉴异写逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1718",
-      "entries": [
-        8660,
-        8661,
-        8662
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1722",
-      "entries": [
-        8672,
-        8673,
-        8674
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。",
-      "basis": "语境逐项判断"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2161,34 +1998,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:2982",
-      "entries": [
-        11969,
-        11970,
-        11971
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:2990",
-      "entries": [
-        11991,
-        11992,
-        11993
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:3046",
       "entries": [
         12141,
@@ -2255,34 +2064,6 @@
       "source_term": "リンリン",
       "decision": "不绑定到所匹配词条",
       "reason": "此处是铃声拟声词，不是人物铃铃。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:3234",
-      "entries": [
-        12621,
-        12622,
-        12623
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。",
-      "basis": "语境逐项判断"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:3246",
-      "entries": [
-        12659,
-        12660,
-        12661
-      ],
-      "domain": "internal",
-      "source_term": "ダッシュ",
-      "decision": "不绑定到所匹配词条",
-      "reason": "匹配是独立怪物名称或按资源编号管理的预设昵称，不是冲刺动作。 配合动词已改成等价术语标记，名称判断不变。",
       "basis": "语境逐项判断"
     },
     {

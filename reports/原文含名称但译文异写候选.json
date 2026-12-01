@@ -2,45 +2,45 @@
   "method": "逐记录拼接原文并移除空白，查找不少于3个字符的全部图鉴及内部词条；排除当前记录已引用该词或包含不少于两字的现译变体的情况。",
   "limitations": "候选不等于遗漏：可能是普通词、代词、不同完整名称的子串或跨词重叠。未收录名称、短于3个字符的词、异体、动态字节、空白不同的译文以及恰好含现译但未绑定的情况可能漏检；不扫描含冒号的内部编号或虚拟词条。须逐项核实。",
   "input_sha256": {
-    "translation/opening_events_draft.json": "ba210d77c17057c2de0eae7e69575f3ce329e274f1094c2265029ff94608653b",
-    "translation/menu_settings_draft.json": "e7ad63faee1ef2792c5a3b37ebdb583ee6234751e23ca9e44f602fa945de0cc1",
-    "translation/part21_full_draft.json": "96bdb6a29217de2cc85b76ed1b25c8ca0b73e65d9486a6f371f78cd258dbeb62",
-    "translation/battle_messages_draft.json": "a2137d9e23ca88fa98f7641c6f551b61744a51f57eaf46c6b09424b7d84dd545",
-    "translation/shared_scenes/slot-4742.json": "d9b211f11de280b126f0239506b2b8c3a8fc5b121b60ae6e81377134d0b5c55a",
-    "translation/shared_scenes/slot-4743.json": "f1fa8f821e9b85ca738879cc150e59853937b7eed8a99c2b445a337af81ca956",
-    "translation/shared_scenes/slot-4744.json": "28f43a45d04feb777b5920844f12f65327156db397ec71dab8a12afb02401cce",
-    "translation/shared_scenes/slot-4745.json": "d22b9dffbbabca877f09e85a3e74d3d3576fd1cfda7e0ef7916cf61c7e70b8df",
-    "translation/shared_scenes/slot-4746.json": "9880d1d910f87fa2d8668c5ed876599d2409b28c6a04f05af0229354272b55f7",
-    "translation/shared_scenes/slot-4747.json": "2d9dd6b87fddae60a9f7505038e67a02bfc60bc8ff4f75850969744cfc3f5335",
-    "translation/shared_scenes/slot-4750.json": "29b3a8cbe75ca9ebfda571898eac3418865de704cb441681e4330e453be13caf",
-    "translation/shared_scenes/slot-4751.json": "44a119a6826ea3f6ee217882ce8c837da241be0c2c3f94440b8efa7ae4bc29b5",
-    "translation/shared_scenes/slot-4752.json": "657218506ca4b6c94b00f43d64d778c9e505a077223bdfd6f37a4077b6f51bec",
-    "translation/shared_scenes/slot-4753.json": "6333aecc6014d3bbe91332473c354dcd60f1a7718146efa3da4dad2f825fafa1",
-    "translation/shared_scenes/slot-4754.json": "83db2a203535e5b10ecd9110f0e8d971e94da8afbf96e77fd6aded4614ce771f",
-    "translation/shared_scenes/slot-4755.json": "c17bbdce9560be4aff640cd67e058e266367a0d8a1f7e29a95c860b9fabcb9b3",
-    "translation/shared_scenes/slot-4757.json": "6f701cd2736c232b6073407c39dc6349d4d50645dc78f1dafd956bfc3455043b",
-    "translation/shared_scenes/slot-4758.json": "b5abe683d0865bbec0ba544814791348f753ddd31e4af144ab4381052467e964",
-    "translation/shared_scenes/slot-4766.json": "b7b0971bf704d3ee7f84a5c7faa1edc6c135177cfadef8a35f050ec3d0025ee5",
-    "translation/shared_scenes/slot-4768.json": "d306c2a95958e35bd8b5ebf5a43761938d96590271bea5b5195b71b0f934332c",
-    "translation/shared_scenes/slot-4769.json": "e72541bf02f2d69e43f543670a4ab732a399e6c38166f7c3625a43b47706267b",
-    "translation/shared_scenes/slot-4770.json": "c37294f4fb1b840b042e96ea0e6d6059b362f7701ab0d462cb4504be84a1167b",
-    "translation/shared_scenes/slot-4771.json": "be2fdc937f500a865d0f0d5d4f59d601725243b79eee438b6bd39815fb6d7585",
-    "translation/shared_scenes/slot-4772.json": "ef9b3769b2ce6be59cc89780cf1c5f6f6a3dc26c3304529fad68221a1f1bfd2f",
-    "translation/shared_scenes/slot-4773.json": "e29614533d84605981dab2472f9aa51d176b56bb3b758ded70421330b3a48e7c",
-    "translation/shared_scenes/slot-4774.json": "6845048281255350d472550903c6b87fa6985b6a8d1452798227bba499d566be",
-    "translation/shared_scenes/slot-4775.json": "3a99fb456b2582d44a7b5514f2d065fa276e6eddd55e7b9b6e7353dda0e49875",
-    "translation/shared_scenes/slot-4776.json": "c5abdefcd633f07b71298bb934929b6982a6f047c2ed56a5a465212735933479",
-    "translation/shared_scenes/slot-4777.json": "f9d2a2051606a51b43b3517982dd4e1f073e7e76497537185b742ab652d55e8d",
-    "translation/shared_scenes/slot-4778.json": "305e1b43991e9b120e6d10df58256e435dace970b45ca39db586cdbe5e80d425",
-    "translation/shared_scenes/slot-4779.json": "12a06ef99b4f02d724758e7bf4de12d9ca04d2072dbc8d44a98cb604b9e0cdc4",
-    "translation/shared_scenes/slot-4780.json": "904d4fe96fa609d849cead74fe818e8f7d43938df461d436ebb372306ab95adb",
-    "translation/shared_scenes/slot-4781.json": "fd5448f1e994135c2b928a2859552cbc51643ac3553f402488942e5f9bbe31e3",
-    "translation/shared_scenes/slot-4782.json": "d6775c28dd67f926545ce82d4fe3eb98fcc320bbb35c11911e4dab13cc61ff9c",
-    "translation/shared_scenes/slot-4783.json": "dc5217b4322f3b5a21402970b9025c6daffc44bc7eaf3fd673b0435dbe7af611",
-    "translation/shared_scenes/slot-4784.json": "5cc5562b6761d5eb89d90a7ada57ee6f61cb4a50ea173446b959688d04f185a9",
-    "translation/shared_scenes/slot-4785.json": "66e1948df4e74f06ff3ba9baa3d1565fa58e46685b0c54fbf38c59e4caf27f41",
-    "translation/shared_scenes/slot-4786.json": "0aa569a2ac634fc5ea39b2765a829bcc4ba9cc0d01766a4f412c6fa169fcac51",
-    "translation/prison_dialogue_draft.json": "58cc87da25f72632b034f11640337c1d51f871d29b9e5828544e59657f2cfe18",
+    "translation/opening_events_draft.json": "6df3b02a5a9f0e491e97ba9f5046d8ef5761f5f90720206ff5d996eba8b755e9",
+    "translation/menu_settings_draft.json": "d9575898523f01a8b954a2e98d913f4e65394e5e32b6c9455cb9300b54c681a5",
+    "translation/part21_full_draft.json": "da6f4da843a1f26841b444358093f1a44cd1452671dd6e8801a66ce4f8e99483",
+    "translation/battle_messages_draft.json": "ccb6751af91697ce74af81278f30f085db61730ec28d4260928229d89ec3bc9a",
+    "translation/shared_scenes/slot-4742.json": "d10ad9d03b39721a838b1f8aa9a554aae40279e2adccc3c9cbe21db2168595ba",
+    "translation/shared_scenes/slot-4743.json": "94ff6d6c8d3cf1bfa7ed94998634fc2842aa54574e05675e52a51cb43f07ffef",
+    "translation/shared_scenes/slot-4744.json": "d6fb1c16413e96fc2799f51ffb96ca6e00cc234a2c8c4ccae0cea09ba03ac7fb",
+    "translation/shared_scenes/slot-4745.json": "d857cbed99ce53f61d6d5d195efab2e5555296b75c147619f9d4ff83f138e17a",
+    "translation/shared_scenes/slot-4746.json": "56d61f01e383172fd265e7adf9d819bc465bd9832737e789dac36f8a24c01a7d",
+    "translation/shared_scenes/slot-4747.json": "185b3576c0b216ac14ad5d7caacec9ba5cc92b1b7f4de77eea1e9144a427c929",
+    "translation/shared_scenes/slot-4750.json": "cda4e14b149fb5159b099c80fc0e3d54eac351c50e45e7f979519c7673eb3fad",
+    "translation/shared_scenes/slot-4751.json": "6c7772914bc1825b64cfcc7bff387f8b3e5eef2ac84401425a893093ad6e1efa",
+    "translation/shared_scenes/slot-4752.json": "e8c5568ef4587a3125fb586dfee045041db651e312ad053ebba6b5ffa519d24d",
+    "translation/shared_scenes/slot-4753.json": "b9ad5e1bddc7a3b14689d416681a91088a05a27a9e448e4e4c35fcac1c294727",
+    "translation/shared_scenes/slot-4754.json": "e22187c3504876a090de6734f997d9d6694a977872cc40a07128d0e0ea9c504e",
+    "translation/shared_scenes/slot-4755.json": "0359fad9744de7947d3c236ef3f2e2f75bb2accba496e2aecd45941ba86f3181",
+    "translation/shared_scenes/slot-4757.json": "a3a9dd2971771230d2b81fe775f3d6e7caecb062891fb2c0a18eec4f0076f791",
+    "translation/shared_scenes/slot-4758.json": "6af5a165f67d75c29a41fbd0de6aacd4c42c33033799fd193c10b006a3d05a49",
+    "translation/shared_scenes/slot-4766.json": "41482c3d3f187c5fbdd3ddcba75fa6faf0f17f9bdf7eb319c2526ac282e840e3",
+    "translation/shared_scenes/slot-4768.json": "ba8c8056a386f46af71bc3b0fbde2f1e315e5d9b2daf436249ac1f8541b2b836",
+    "translation/shared_scenes/slot-4769.json": "4fa139c61f770dea6c3527ca048fca4f632a76ce55b3f0f5239df50d97224a1d",
+    "translation/shared_scenes/slot-4770.json": "9570ce8733fa53db7056f258a3298ac70b075356e7fac7b46066001631e946ca",
+    "translation/shared_scenes/slot-4771.json": "fd66013219ce225c09afb0d7cfc682a4e5ee250d2daef2ae405e9faf407937b8",
+    "translation/shared_scenes/slot-4772.json": "023edf1149f4c47a56dbfe61eef038ee72f92c26e2faaca40df505a5f32d1f79",
+    "translation/shared_scenes/slot-4773.json": "e8388baeeaef4c28b2f1e21a010f48905abbe1c7ef191f5a834173354fb2b430",
+    "translation/shared_scenes/slot-4774.json": "cc74ce87783f20472170c8a134b64ceaca91d75336b23e0e25ff8408fd4279f6",
+    "translation/shared_scenes/slot-4775.json": "c3fb87bad5043d44eb35cca4e5309e1b8b3f70cbbf01d271874860174291dd41",
+    "translation/shared_scenes/slot-4776.json": "5b32da2a739f3aa412ae890b04311044ae3a950184a79743e36085a72ddd34d0",
+    "translation/shared_scenes/slot-4777.json": "15434593e5b1dc548610b73111ed8c49edb5a92d9b8f69f32182c1e1e69ae3cf",
+    "translation/shared_scenes/slot-4778.json": "108d89de7caa638ac025286a3f226d7c8c17c046e97ea8e64ccce6c75a7948dd",
+    "translation/shared_scenes/slot-4779.json": "b2411f1cfb15d4d5fc2d69cb7c90430d72631580c36d18ecb3815c3bdef14217",
+    "translation/shared_scenes/slot-4780.json": "9d4ddfe84d207977019ae50a5e3de6432b295fe5f23822664f4627e479045ca0",
+    "translation/shared_scenes/slot-4781.json": "bfb3a5c7a6ab87587ea1d83f47c693519dc25d3dc1b4e322a5435453ad5fbcce",
+    "translation/shared_scenes/slot-4782.json": "46e6624a2c6f46a2fd063e0bf2ef664ee5ab13a5fb4b83fc2ac75ed64109c7b9",
+    "translation/shared_scenes/slot-4783.json": "7ad0280d401dd26aba7c23c768301bd0dd4754436de6d2cac6ce2fb0bb9d1852",
+    "translation/shared_scenes/slot-4784.json": "4d2aa02a32d5054bc6df02ead04c9ee13097a6e9494577db62892423e3894b73",
+    "translation/shared_scenes/slot-4785.json": "daac24d99cb85b3f63675bec16476cce4cb6910d245732f7d81758c32cfc87e6",
+    "translation/shared_scenes/slot-4786.json": "b10e2b2b59cd7f31f462748ab923a1668f8a3715512f2700e38ab6953518d5f0",
+    "translation/prison_dialogue_draft.json": "b0f5de619e2e7872277f1ce8bae465bdd2e871c5a61fdd9b35cad3b113682157",
     "translation/mov00_prologue_draft.json": "7cd7d3c533dd20c2c26b506fef71336abe4756f0bfa3cb621a977f20a3da5a1d",
     "translation/mov_scripts/mov00_01.json": "189c91fbf917aac8303aded5f191d743b5ecd6a913e36d9f42f9e8a721addf03",
     "translation/mov_scripts/mov00_02.json": "3bbf5cc97fd39452db19c2057373b3096b60f57bc1fd43552b1db9c6d28e254a",
@@ -74,9 +74,9 @@
   },
   "glossary_sha256": {
     "translation/glossary_monster_atlas.json": "7ee63d27fb5aba498275bba247a2b525c87b86a708c4d711e277fa691d3ce16b",
-    "translation/glossary_internal.json": "a7cca586a32eec54b74f160728a6a24c2953193ab4b35f36f1f8d962d632ca9b"
+    "translation/glossary_internal.json": "c4ad93831f4d43b77ce8d8570e09127a719a14cfabbf60b8ff06dcbed5df1994"
   },
-  "count": 526,
+  "count": 510,
   "candidates": [
     {
       "path": "translation/opening_events_draft.json",
@@ -425,21 +425,6 @@
     },
     {
       "path": "translation/part21_full_draft.json",
-      "id": "80:0076",
-      "entries": [
-        1779
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "ダッシュラン",
-      "translation": "冲锋龙",
-      "tagged": "{{term:atlas:ダッシュラン}}"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
       "id": "80:0106",
       "entries": [
         1802
@@ -542,21 +527,6 @@
       "source": "グレイトマーマン",
       "translation": "大师人鱼怪",
       "tagged": "{{term:internal:グレイトマーマン}}"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "80:0288",
-      "entries": [
-        1971
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "アイアンダッシュ",
-      "translation": "钢铁犀",
-      "tagged": "{{term:internal:アイアンダッシュ}}"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -749,21 +719,6 @@
       "source": "ギズモン",
       "translation": "小云",
       "tagged": "{{term:internal:怪物预设昵称:7d:0073}}"
-    },
-    {
-      "path": "translation/part21_full_draft.json",
-      "id": "7d:0076",
-      "entries": [
-        2485
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "ダッシュ",
-      "translation": "冲冲",
-      "tagged": "{{term:internal:怪物预设昵称:7d:0076}}"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -1162,7 +1117,7 @@
       ],
       "source": "ドラゴン系に大ダメージを与える攻撃。",
       "translation": "对龙系造成巨大伤害的攻击。",
-      "tagged": "对{{term:internal:ドラゴン系}}造成{{term:internal:大ダメージ}}的攻击。"
+      "tagged": "对{{term:internal:ドラゴン系}}造成巨大伤害的攻击。"
     },
     {
       "path": "translation/part21_full_draft.json",
@@ -1855,41 +1810,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:0112",
-      "entries": [
-        4347,
-        4348,
-        4349,
-        4350
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「ガオオォォォ！ダッシュランは急に止まれない！！もジャマ！！！",
-      "translation": "「嗷呜呜呜！冲锋龙可是刹不住车的！！　　也别挡路！！！",
-      "tagged": "「嗷呜呜呜！{{term:atlas:ダッシュラン}}可是刹不住车的！！　　也别挡路！！！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:0118",
-      "entries": [
-        4367,
-        4368,
-        4369
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「ダッシュラン血統に悪魔を配合する！ドラゴンが生まれるっ。",
-      "translation": "「给冲锋龙血统配上恶魔！就能生出龙来。",
-      "tagged": "「给{{term:atlas:ダッシュラン}}{{term:internal:血統}}{{term:internal:配合|1}}恶魔！就能生出{{term:atlas:ドラゴン}}来。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:0130",
       "entries": [
         4402,
@@ -2131,23 +2051,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:1022",
-      "entries": [
-        6837,
-        6838,
-        6839
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「アイアンダッシュにカゲのような魔物を配合するとじごくのよろいが生まれるはずだ。",
-      "translation": "「以钢铁犀为血统，　　配上影子般的魔物，　　应该就能诞下地狱甲胄。",
-      "tagged": "「以{{term:internal:アイアンダッシュ}}为血统，　　{{term:internal:配合|1}}影子般的{{term:internal:魔物}}，　　应该就能诞下{{term:atlas:じごくのよろい}}。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:1050",
       "entries": [
         6913,
@@ -2268,40 +2171,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:1234",
-      "entries": [
-        7436,
-        7437,
-        7438
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「マクロベータってのはゾンビマスターを血統にしてアイアンダッシュとの配合で生まれる。",
-      "translation": "「马克洛贝塔这家伙啊，　　以僵尸操纵者为血统，　　配上钢铁犀就会诞生。",
-      "tagged": "「{{term:internal:マクロベータ}}这家伙啊，　　以{{term:internal:ゾンビマスター}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:internal:アイアンダッシュ}}就会诞生。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1246",
-      "entries": [
-        7467,
-        7468,
-        7469
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「ゾンビマスターを血統にアイアンダッシュを配合してみて。マクロベータが生まれるわよ～。",
-      "translation": "「以僵尸操纵者为血统，　　配上钢铁犀试试。　　就会生出马克洛贝塔哦～。",
-      "tagged": "「以{{term:internal:ゾンビマスター}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:internal:アイアンダッシュ}}试试。　　就会生出{{term:internal:マクロベータ}}哦～。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:1249",
       "entries": [
         7474,
@@ -2336,40 +2205,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:1378",
-      "entries": [
-        7683,
-        7684,
-        7685
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「ボク知ってるのよね。ダッシュランは『だいせつだん』をおぼえるのね。",
-      "translation": "「咱知道哦。　　冲锋龙　　会习得『大切断』的呢。",
-      "tagged": "「咱知道哦。　　{{term:atlas:ダッシュラン}}　　会习得『{{term:internal:だいせつだん}}』的呢。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1390",
-      "entries": [
-        7717,
-        7718,
-        7719
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「『だいせつだん』をダッシュランがおぼえるのですってゲスガスさん。",
-      "translation": "「冲锋龙　　会习得『大切断』的哟，　　格斯盖斯先生。",
-      "tagged": "「{{term:atlas:ダッシュラン}}　　会习得『{{term:internal:だいせつだん}}』的哟，　　格斯盖斯先生。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:1498",
       "entries": [
         8031,
@@ -2384,40 +2219,6 @@
       "source": "「あたしたちやゴーストやゾンビがいこつの魔物の好物は盾なんだよ。おぼえといてね。",
       "translation": "「咱们，还有鬼魂、　　僵尸和骷髅这类魔物，　　都喜欢盾哦。记住啦。",
       "tagged": "「咱们，还有{{term:atlas:ゴースト}}、　　僵尸和骷髅这类{{term:internal:魔物}}，　　都{{term:internal:好物|0}}盾哦。记住啦。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1718",
-      "entries": [
-        8660,
-        8661,
-        8662
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「アイアンダッシュはアーマービートルを血統にしてテラノライナーを配合すればいいよ。",
-      "translation": "「钢铁犀啊，　　以铠甲甲虫为血统，　　配上霸王龙就行哦。",
-      "tagged": "「{{term:internal:アイアンダッシュ}}啊，　　以{{term:internal:アーマービートル}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:atlas:テラノライナー}}就行哦。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:1722",
-      "entries": [
-        8672,
-        8673,
-        8674
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「アーマービートル血統でテラノライナーを配合するとアイアンダッシュが生まれるわよ。",
-      "translation": "「以铠甲甲虫为血统，　　配上霸王龙，　　就会生出钢铁犀哦。",
-      "tagged": "「以{{term:internal:アーマービートル}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:atlas:テラノライナー}}，　　就会生出{{term:internal:アイアンダッシュ}}哦。"
     },
     {
       "path": "translation/battle_messages_draft.json",
@@ -2736,40 +2537,6 @@
     },
     {
       "path": "translation/battle_messages_draft.json",
-      "id": "8c:2982",
-      "entries": [
-        11969,
-        11970,
-        11971
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「アイアンダッシュ血統でカマキリ風な魔物を配合するとラリホーアントが生まれるぜ！",
-      "translation": "「以钢铁犀为血统，　　配上长得像螳螂的魔物，　　就会生出拉里霍蚁哦！",
-      "tagged": "「以{{term:internal:アイアンダッシュ}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}长得像螳螂的{{term:internal:魔物}}，　　就会生出{{term:internal:ラリホーアント}}哦！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:2990",
-      "entries": [
-        11991,
-        11992,
-        11993
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「ラリホーアントはアイアンダッシュとカマキリの魔物のコドモだってウワサよ！",
-      "translation": "「听说拉里霍蚁　　是钢铁犀和长得像螳螂的魔物　　生下的孩子哦！",
-      "tagged": "「听说{{term:internal:ラリホーアント}}　　是{{term:internal:アイアンダッシュ}}和长得像螳螂的{{term:internal:魔物}}　　生下的孩子哦！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
       "id": "8c:3046",
       "entries": [
         12141,
@@ -2852,40 +2619,6 @@
       "source": "「うごくとどうしてもリンリンなっちゃうんでしのび足はできないアルよ。",
       "translation": "「咱一动　　铃就会响个不停，　　想悄悄走路都不行阿鲁。",
       "tagged": "「咱一动　　铃就会响个不停，　　想悄悄走路都不行阿鲁。"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:3234",
-      "entries": [
-        12621,
-        12622,
-        12623
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「デンデン竜を血統に獣系虫系水系の魔物を配合じゃ。ダッシュランが生まれるというぞい！",
-      "translation": "「以点点龙为血统，　　配上兽系、虫系或水系魔物，　　听说就能生出冲锋龙哦！",
-      "tagged": "「以{{term:atlas:デンデン竜}}为{{term:internal:血統}}，　　{{term:internal:配合|1}}{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，　　听说就能生出{{term:atlas:ダッシュラン}}哦！"
-    },
-    {
-      "path": "translation/battle_messages_draft.json",
-      "id": "8c:3246",
-      "entries": [
-        12659,
-        12660,
-        12661
-      ],
-      "source_term": "ダッシュ",
-      "domain": "internal",
-      "variants": [
-        "冲刺"
-      ],
-      "source": "「デンデン竜に獣系虫系水系の魔物を配合するとダッシュランが生まれるらしいね。",
-      "translation": "「给点点龙　　配上兽系、虫系或水系魔物，　　好像就能生出冲锋龙呢。",
-      "tagged": "「给{{term:atlas:デンデン竜}}　　{{term:internal:配合|1}}{{term:internal:獣系}}、{{term:internal:虫系}}或{{term:internal:水系}}{{term:internal:魔物}}，　　好像就能生出{{term:atlas:ダッシュラン}}呢。"
     },
     {
       "path": "translation/battle_messages_draft.json",

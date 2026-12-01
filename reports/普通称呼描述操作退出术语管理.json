@@ -1,0 +1,643 @@
+{
+  "reason": "普通称呼、场景描述和动作不是本作或DQ系列专名；展开时保留内部嵌套人物等专名标记。",
+  "removed": [
+    "きたえる",
+    "キュリオ「母ちゃん　ほったらかし",
+    "スキや　スコップが　立てかけられている。",
+    "スピード回復",
+    "ダッシュ",
+    "トーヘンボク",
+    "ハニー",
+    "リセット",
+    "大ダメージ"
+  ],
+  "counts": {
+    "スキや　スコップが　立てかけられている。": 36,
+    "きたえる": 8,
+    "大ダメージ": 15,
+    "ダッシュ": 10,
+    "スピード回復": 2,
+    "リセット": 7,
+    "トーヘンボク": 5,
+    "キュリオ「母ちゃん　ほったらかし": 1,
+    "ハニー": 5
+  },
+  "changes": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "entry": 212,
+      "id": "83:0108",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/menu_settings_draft.json",
+      "entry": 119,
+      "id": "f2:0128",
+      "before": "{{term:internal:きたえる}}",
+      "after": "强化"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 894,
+      "id": "64:0026",
+      "before": "对{{term:internal:植物系}}造成{{term:internal:大ダメージ}}。",
+      "after": "对{{term:internal:植物系}}造成巨大伤害。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3534,
+      "id": "ea:0004",
+      "before": "{{term:internal:ダッシュ}}",
+      "after": "冲刺"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3539,
+      "id": "ea:0009",
+      "before": "{{term:internal:スピード回復}}",
+      "after": "加速恢复"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 3604,
+      "id": "eb:0004",
+      "before": "可以{{term:internal:ダッシュ}}移动。",
+      "after": "可以冲刺移动。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4116,
+      "id": "ef:0001",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4118,
+      "id": "ef:0002",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4120,
+      "id": "ef:0003",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4122,
+      "id": "ef:0004",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4124,
+      "id": "ef:0005",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4126,
+      "id": "ef:0006",
+      "before": "造成{{term:internal:大ダメージ}}的",
+      "after": "造成巨大伤害的"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4129,
+      "id": "ef:0007",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4131,
+      "id": "ef:0008",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4133,
+      "id": "ef:0009",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4135,
+      "id": "ef:0010",
+      "before": "造成{{term:internal:大ダメージ}}的",
+      "after": "造成巨大伤害的"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4138,
+      "id": "ef:0011",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4140,
+      "id": "ef:0012",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4142,
+      "id": "ef:0013",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/part21_full_draft.json",
+      "entry": 4144,
+      "id": "ef:0014",
+      "before": "造成{{term:internal:大ダメージ}}的攻击。",
+      "after": "造成巨大伤害的攻击。"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 1008,
+      "id": "81:0476",
+      "before": "就能朝那个方向快速{{term:internal:ダッシュ}}！",
+      "after": "就能朝那个方向快速冲刺！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2464,
+      "id": "82:0384",
+      "before": "{{term:internal:ダッシュ}}",
+      "after": "冲刺"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2470,
+      "id": "82:0385",
+      "before": "快速{{term:internal:ダッシュ}}哦！",
+      "after": "快速冲刺哦！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 2650,
+      "id": "82:0449",
+      "before": "体力不足的话，就用{{term:internal:スピード回復}}",
+      "after": "体力不足的话，就用加速恢复"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 4384,
+      "id": "8c:0124",
+      "before": "「{{term:internal:ダッシュ}}！{{term:internal:ダッシュ}}！",
+      "after": "「冲刺！冲刺！"
+    },
+    {
+      "path": "translation/battle_messages_draft.json",
+      "entry": 5399,
+      "id": "8c:0518",
+      "before": "「{{term:internal:ダッシュ}}到箭所在的格子，",
+      "after": "「冲刺到箭所在的格子，"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 62,
+      "id": "83:1759",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1539,
+      "id": "83:0423",
+      "before": "　　又{{term:internal:リセット}}了呢……。",
+      "after": "　　又重置了呢……。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1547,
+      "id": "83:0426",
+      "before": "　　要小心不要{{term:internal:リセット}}哦。",
+      "after": "　　要小心不要重置哦。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1684,
+      "id": "83:0481",
+      "before": "　　我家那个{{term:internal:トーヘンボク}}",
+      "after": "　　我家那个榆木脑袋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 1755,
+      "id": "83:0508",
+      "before": "　　我家那个{{term:internal:トーヘンボク}}",
+      "after": "　　我家那个榆木脑袋"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2076,
+      "id": "83:0630",
+      "before": "　　我家那个{{term:internal:トーヘンボク}}，就拜托你了波！",
+      "after": "　　我家那个榆木脑袋，就拜托你了波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2142,
+      "id": "83:0658",
+      "before": "{{term:internal:キュリオ「母ちゃん　ほったらかし}}",
+      "after": "{{term:internal:キュリオ}}「一直把老婆"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 2418,
+      "id": "83:0768",
+      "before": "　　绝对不要{{term:internal:リセット}}哦！",
+      "after": "　　绝对不要重置哦！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3178,
+      "id": "83:1035",
+      "before": "＊「乱{{term:internal:ダッシュ}}可是很危险的波。",
+      "after": "＊「乱冲刺可是很危险的波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3188,
+      "id": "83:1038",
+      "before": "＊「乱{{term:internal:ダッシュ}}可是很危险的波。",
+      "after": "＊「乱冲刺可是很危险的波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3270,
+      "id": "83:1068",
+      "before": "＊「话说回来，我家{{term:internal:ハニー}}",
+      "after": "＊「话说回来，我家亲爱的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3275,
+      "id": "83:1070",
+      "before": "＊「话说回来，我家{{term:internal:ハニー}}",
+      "after": "＊「话说回来，我家亲爱的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3644,
+      "id": "83:1195",
+      "before": "＊「我家{{term:internal:ハニー}}回来了波！",
+      "after": "＊「我家亲爱的回来了波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "entry": 3658,
+      "id": "83:1200",
+      "before": "＊「我家{{term:internal:ハニー}}回来了波！",
+      "after": "＊「我家亲爱的回来了波！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "entry": 62,
+      "id": "83:0041",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "entry": 62,
+      "id": "83:0342",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "entry": 62,
+      "id": "83:0263",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 62,
+      "id": "83:0490",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1571,
+      "id": "83:0424",
+      "before": "　　没记录就{{term:internal:リセット}}了对吧！",
+      "after": "　　没记录就重置了对吧！"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1580,
+      "id": "83:0428",
+      "before": "　　可千万不能{{term:internal:リセット}}哦。",
+      "after": "　　可千万不能重置哦。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1588,
+      "id": "83:0432",
+      "before": "　　却没记录就{{term:internal:リセット}}了波。",
+      "after": "　　却没记录就重置了波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "entry": 1593,
+      "id": "83:0435",
+      "before": "　　绝对不能{{term:internal:リセット}}波。",
+      "after": "　　绝对不能重置波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "entry": 62,
+      "id": "83:0242",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 62,
+      "id": "83:0351",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 748,
+      "id": "83:0155",
+      "before": "　　{{term:internal:トーヘンボク}}说说吧波。",
+      "after": "　　榆木脑袋说说吧波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 916,
+      "id": "83:0215",
+      "before": "　　{{term:internal:トーヘンボク}}说说吧波。",
+      "after": "　　榆木脑袋说说吧波。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "entry": 1162,
+      "id": "7b:0012",
+      "before": "{{term:internal:きたえる}}武器或盾牌",
+      "after": "强化武器或盾牌"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 62,
+      "id": "83:0312",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 487,
+      "id": "7b:0000",
+      "before": "{{term:internal:きたえる}}武器或盾牌",
+      "after": "强化武器或盾牌"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 534,
+      "id": "83:0006",
+      "before": "{{term:internal:ブラミ}}「不巧的是，现在{{term:internal:きたえる}}的",
+      "after": "{{term:internal:ブラミ}}「不巧的是，现在强化的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 540,
+      "id": "83:0008",
+      "before": "{{term:internal:ブラミ}}「{{term:internal:きたえる}}道具要收",
+      "after": "{{term:internal:ブラミ}}「强化道具要收"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 549,
+      "id": "83:0012",
+      "before": "　　再继续{{term:internal:きたえる}}的话",
+      "after": "　　再继续强化的话"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 557,
+      "id": "83:0018",
+      "before": "{{term:internal:ブラミ}}「哎呀，{{term:internal:きたえる}}的",
+      "after": "{{term:internal:ブラミ}}「哎呀，强化的"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "entry": 1037,
+      "id": "7b:0007",
+      "before": "「{{term:internal:きたえる}}」",
+      "after": "「强化」"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "entry": 62,
+      "id": "83:0156",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "entry": 62,
+      "id": "83:0536",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "entry": 62,
+      "id": "83:0162",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "entry": 62,
+      "id": "83:0040",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "entry": 62,
+      "id": "83:0141",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 62,
+      "id": "83:0344",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "entry": 1123,
+      "id": "83:0303",
+      "before": "『啊，{{term:internal:ハニー}}，我的心上人波",
+      "after": "『啊，亲爱的，我的心上人波"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "entry": 62,
+      "id": "83:0044",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "entry": 62,
+      "id": "83:0944",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "entry": 62,
+      "id": "83:0719",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "entry": 62,
+      "id": "83:0723",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "entry": 62,
+      "id": "83:0724",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "entry": 62,
+      "id": "83:0735",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "entry": 62,
+      "id": "83:0719",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "entry": 62,
+      "id": "83:0713",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "entry": 62,
+      "id": "83:0721",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "entry": 62,
+      "id": "83:0722",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "entry": 62,
+      "id": "83:0730",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "entry": 62,
+      "id": "83:0722",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "entry": 62,
+      "id": "83:0738",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "entry": 62,
+      "id": "83:0833",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "entry": 62,
+      "id": "83:0724",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "entry": 62,
+      "id": "83:0720",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "entry": 62,
+      "id": "83:0726",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "entry": 62,
+      "id": "83:0712",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "entry": 62,
+      "id": "83:0711",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "entry": 62,
+      "id": "83:0704",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "entry": 137,
+      "id": "83:0116",
+      "before": "{{term:internal:スキや　スコップが　立てかけられている。}}",
+      "after": "这里靠着犁和铲子。"
+    }
+  ]
+}

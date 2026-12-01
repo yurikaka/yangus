@@ -784,7 +784,11 @@ class TermTokenTests(unittest.TestCase):
    path=change['path']
    if path not in files:files[path]=json.loads((ROOT/path).read_text(encoding='utf-8'))
    for binding in change['bindings']:
-    key=binding['term'];previous=registry['internal'][key]
+    key=binding['term']
+    if key in {'ダッシュ','スピード回復'}:
+     self.assertNotIn(key,registry['internal'])
+     continue
+    previous=registry['internal'][key]
     registry['internal'][key]=['新术语']*len(previous)
     self.assertIn('新术语',term_tokens.expand(files[path][change['entry']]['translation'],registry))
     registry['internal'][key]=previous

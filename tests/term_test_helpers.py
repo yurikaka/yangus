@@ -191,9 +191,14 @@ DRAGON_CATEGORY=json.loads((ROOT/'reports/龙族单字译名引用绑定.json').
 DRAGON_CATEGORY_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in DRAGON_CATEGORY}
 LOCATION_VARIANTS=json.loads((ROOT/'reports/敬称及复数地名异写绑定.json').read_text(encoding='utf-8'))['changes']
 LOCATION_VARIANTS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in LOCATION_VARIANTS}
+PLAIN_WORDS=json.loads((ROOT/'reports/普通称呼描述操作退出术语管理.json').read_text(encoding='utf-8'))['changes']
+PLAIN_WORDS_BEFORE={(e['path'],e['entry']):(e['before'],e['after']) for e in PLAIN_WORDS}
 def historic(path,index,row):
  key=(str(Path(path).resolve().relative_to(ROOT)),index)
  value=row['translation']
+ if key in PLAIN_WORDS_BEFORE:
+  before,after=PLAIN_WORDS_BEFORE[key]
+  if value==after:value=before
  if key in LOCATION_VARIANTS_BEFORE:
   before,after=LOCATION_VARIANTS_BEFORE[key]
   if value==after:value=before
