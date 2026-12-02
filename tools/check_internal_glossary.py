@@ -29,6 +29,23 @@ def build_inputs():
     return list(dict.fromkeys(paths))
 
 
+def build_whole_inputs():
+    """Use whole-message inputs for message tables; other assets are shared."""
+    message_names = {'opening_events_draft.json', 'menu_settings_draft.json',
+                     'part21_full_draft.json', 'battle_messages_draft.json'}
+    scene_manifest = ROOT / 'translation_whole/shared_scenes/manifest_with_prison.json'
+    scene_paths = [(scene_manifest.parent / e['edits']).resolve()
+                   for e in json.loads(scene_manifest.read_text(encoding='utf-8'))]
+    shared = [ROOT / 'translation' / x for x in (
+        'banners.json', 'help_image_labels.json', 'hud_image_labels.json',
+        'title_image_labels.json', 'picture_book_dungeons.json',
+        'picture_book_labels.json', 'status_icon_labels.json')]
+    mov = ROOT / 'translation_whole/mov_scripts/manifest.json'
+    shared.extend((mov.parent / p).resolve() for p in json.loads(mov.read_text(encoding='utf-8')).values())
+    return ([ROOT / 'translation_whole' / name for name in sorted(message_names)] +
+            scene_paths + shared)
+
+
 def pairs(value, location=''):
     if isinstance(value, dict):
         if isinstance(value.get('source'), str) and isinstance(value.get('translation'), str):
@@ -123,6 +140,12 @@ def check(glossary, inputs, image_inputs=None, image_manifest=None):
                         raise ValueError('missing picture-book original: ' + ident)
                     picture_pairs.append((ident, originals[ident], translation))
             input_pairs = picture_pairs
+        elif isinstance(obj, dict) and obj.get('format') == 'whole-message-v1':
+            input_pairs = ((record['id'],
+                            ''.join(n.get('display_text', '').strip() for n in record['source']),
+                            ''.join(term_tokens.expand(n['text'], registry).strip()
+                                    for n in record['translation'] if 'text' in n))
+                           for record in obj['records'])
         else:
             input_pairs = pairs(obj)
         for ident, source, translation in input_pairs:
@@ -132,7 +155,7 @@ def check(glossary, inputs, image_inputs=None, image_manifest=None):
             pair[1] += translation.strip()
         for ident, (source, translation) in grouped.items():
             inspect(path.relative_to(ROOT), ident, source, translation)
-            if path == ROOT / 'translation/part21_full_draft.json' and ident.startswith('80:') and source in atlas and translation != atlas[source]:
+            if path in (ROOT / 'translation/part21_full_draft.json', ROOT / 'translation_whole/part21_full_draft.json') and ident.startswith('80:') and source in atlas and translation != atlas[source]:
                 issues.append({'file': str(path.relative_to(ROOT)), 'id': ident,
                                'source': source, 'found': translation,
                                'preferred': [atlas[source]]})

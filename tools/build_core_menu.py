@@ -12,9 +12,23 @@ def require_matching_records(left,right):
  if [(x['id'],x['raw_hex']) for x in a]!=[(x['id'],x['raw_hex']) for x in b]:raise ValueError('menu copies differ')
  return len(a)
 
-def main():
+def main(whole=False):
  p=argparse.ArgumentParser();p.add_argument('iso',type=Path);p.add_argument('outdir',type=Path);p.add_argument('--lha',type=Path,required=True);p.add_argument('--tracer',type=Path,required=True);p.add_argument('--font',type=Path,default=ROOT/'fonts/NotoSansSC-wght500.ttf');p.add_argument('--opening',type=Path,default=ROOT/'translation/opening_draft.json');p.add_argument('--menu',type=Path,default=ROOT/'translation/menu_draft.json');p.add_argument('--items',type=Path);p.add_argument('--battle',type=Path);p.add_argument('--extra-manifest',type=Path,help='JSON array of {slots: [integer, ...], edits: path relative to manifest}');p.add_argument('--mov00',type=Path,help='MOV00 prologue subtitle draft JSON');p.add_argument('--mov-manifest',type=Path,help='JSON object mapping subtitle script name to draft JSON path');p.add_argument('--banners',type=Path,help='JSON object mapping area-banner slot id to {source, translation}');p.add_argument('--picture-book',type=Path,help='JSON dungeon-name atlas translations');p.add_argument('--picture-book-labels',type=Path,help='JSON picture-book label translations (requires --picture-book)');p.add_argument('--help-labels',type=Path,help='JSON help image label translations');p.add_argument('--hud-labels',type=Path,help='JSON HUD image label translations');p.add_argument('--title-labels',type=Path,help='JSON title image translations');p.add_argument('--status-icons',type=Path,help='JSON status icon translations');p.add_argument('--user-images',type=Path,help='structured texture input directory');p.add_argument('--user-image-manifest',type=Path,default=ROOT/'assets/confirmed_textures/manifest.json');a=p.parse_args()
  registry=term_tokens.load_registry()
+ if whole:
+  if a.opening == ROOT/'translation/opening_draft.json':a.opening=ROOT/'translation_whole/opening_events_draft.json'
+  if a.menu == ROOT/'translation/menu_draft.json':a.menu=ROOT/'translation_whole/menu_settings_draft.json'
+ glyph_orders={}
+ if whole:
+  import whole_message_table
+ def load_edits(path):
+  if not whole:return term_tokens.expand_entries(json.loads(path.read_text(encoding='utf-8')),registry)
+  records,glyphs=whole_message_table.load_document(path,registry);glyph_orders[id(records)]=glyphs
+  return records
+ def rebuild_table(table,edits):
+  return whole_message_table.rebuild(table,edits,registry) if whole else rebuild_message_table.rebuild(table,edits)
+ def check_table(before,after,edits):
+  return whole_message_table.check(before,after,edits,registry) if whole else check_translation.check(before,after,edits)
  iso=a.iso.resolve();out=a.outdir.resolve();font=a.font.resolve();lha=a.lha.resolve();tracer=a.tracer.resolve();opening=a.opening.resolve();menu=a.menu.resolve()
  if base.sha(iso)!=base.ISO_HASH or base.sha(font)!=base.FONT_HASH:raise ValueError('unexpected original ISO or font hash')
  out.mkdir(parents=True,exist_ok=False);scripts=ROOT/'tools';logs=[]
@@ -51,7 +65,7 @@ def main():
    if not isinstance(entry,dict) or set(entry)!={'slots','edits'} or not isinstance(entry['slots'],list) or not entry['slots'] or not isinstance(entry['edits'],str):raise ValueError('invalid extra manifest entry')
    if any(type(n)!=int or n<=0 or n in seen for n in entry['slots']) or len(set(entry['slots']))!=len(entry['slots']):raise ValueError('duplicate or invalid extra slot')
    seen.update(entry['slots']);edits_path=(manifest_path.parent/entry['edits']).resolve()
-   extra_edits=term_tokens.expand_entries(json.loads(edits_path.read_text(encoding='utf-8')),registry)
+   extra_edits=load_edits(edits_path)
    if not isinstance(extra_edits,list) or not extra_edits:raise ValueError('empty extra edits')
    extras.append((entry['slots'],edits_path,extra_edits));slots+=tuple(entry['slots'])
  for n in slots:
@@ -59,32 +73,32 @@ def main():
   call(scripts/'fpk.py',arc,'extract',n,out/f'{n}.v3a');call(scripts/'v3a.py',out/f'{n}.v3a',out/f'{n}.bin')
  slot=(out/'154.bin').read_bytes();a0,b0=message_table.locate(slot,22);table=slot[a0:b0];standalone=(out/'4788.bin').read_bytes()
  require_matching_records(table,standalone)
- menu_edits=term_tokens.expand_entries(json.loads(menu.read_text(encoding='utf-8')),registry);opening_edits=term_tokens.expand_entries(json.loads(opening.read_text(encoding='utf-8')),registry)
+ menu_edits=load_edits(menu);opening_edits=load_edits(opening)
  if not menu_edits or not opening_edits:raise ValueError('empty edits')
  rawopening=(out/'4748.bin').read_bytes()
  if hashlib.sha256(rawopening).hexdigest()!=base.TABLE_HASH:raise ValueError('unexpected opening table')
- newopening=rebuild_message_table.rebuild(rawopening,opening_edits)
- new_embedded=rebuild_message_table.rebuild(table,menu_edits);new_standalone=rebuild_message_table.rebuild(standalone,menu_edits)
- checks={'opening':check_translation.check(rawopening,newopening,opening_edits),'embedded_menu':check_translation.check(table,new_embedded,menu_edits),'standalone_menu':check_translation.check(standalone,new_standalone,menu_edits)}
+ newopening=rebuild_table(rawopening,opening_edits)
+ new_embedded=rebuild_table(table,menu_edits);new_standalone=rebuild_table(standalone,menu_edits)
+ checks={'opening':check_table(rawopening,newopening,opening_edits),'embedded_menu':check_table(table,new_embedded,menu_edits),'standalone_menu':check_table(standalone,new_standalone,menu_edits)}
  require_matching_records(new_embedded,new_standalone)
  newslot=replace_slot_part.replace(slot,22,new_embedded);changed={4748:newopening,4788:new_standalone};item_edits=[]
  if a.items:
-  item_edits=term_tokens.expand_entries(json.loads(a.items.read_text(encoding='utf-8')),registry)
+  item_edits=load_edits(a.items)
   if not item_edits:raise ValueError('empty item edits')
   start,end=message_table.locate(slot,21);item_table=slot[start:end];item_standalone=(out/'4787.bin').read_bytes()
   require_matching_records(item_table,item_standalone)
-  new_items=rebuild_message_table.rebuild(item_table,item_edits);new_items_copy=rebuild_message_table.rebuild(item_standalone,item_edits)
-  checks['embedded_items']=check_translation.check(item_table,new_items,item_edits);checks['standalone_items']=check_translation.check(item_standalone,new_items_copy,item_edits)
+  new_items=rebuild_table(item_table,item_edits);new_items_copy=rebuild_table(item_standalone,item_edits)
+  checks['embedded_items']=check_table(item_table,new_items,item_edits);checks['standalone_items']=check_table(item_standalone,new_items_copy,item_edits)
   require_matching_records(new_items,new_items_copy)
   newslot=replace_slot_part.replace(newslot,21,new_items);changed[4787]=new_items_copy
  battle_edits=[]
  if a.battle:
-  battle_edits=term_tokens.expand_entries(json.loads(a.battle.read_text(encoding='utf-8')),registry)
+  battle_edits=load_edits(a.battle)
   if not battle_edits:raise ValueError('empty battle edits')
   start,end=message_table.locate(slot,20);battle_table=slot[start:end];battle_standalone=(out/'4767.bin').read_bytes()
   require_matching_records(battle_table,battle_standalone)
-  new_battle=rebuild_message_table.rebuild(battle_table,battle_edits);new_battle_copy=rebuild_message_table.rebuild(battle_standalone,battle_edits)
-  checks['embedded_battle']=check_translation.check(battle_table,new_battle,battle_edits);checks['standalone_battle']=check_translation.check(battle_standalone,new_battle_copy,battle_edits)
+  new_battle=rebuild_table(battle_table,battle_edits);new_battle_copy=rebuild_table(battle_standalone,battle_edits)
+  checks['embedded_battle']=check_table(battle_table,new_battle,battle_edits);checks['standalone_battle']=check_table(battle_standalone,new_battle_copy,battle_edits)
   require_matching_records(new_battle,new_battle_copy)
   newslot=replace_slot_part.replace(newslot,20,new_battle);changed[4767]=new_battle_copy
  if a.picture_book:
@@ -135,8 +149,8 @@ def main():
   first=(out/f'{extra_slots[0]}.bin').read_bytes();new_first=None
   for n in extra_slots:
    source=(out/f'{n}.bin').read_bytes();require_matching_records(first,source)
-   translated=rebuild_message_table.rebuild(source,extra_edits)
-   checks[f'extra_{n}']=check_translation.check(source,translated,extra_edits)
+   translated=rebuild_table(source,extra_edits)
+   checks[f'extra_{n}']=check_table(source,translated,extra_edits)
    if new_first is None:new_first=translated
    else:require_matching_records(new_first,translated)
    changed[n]=translated
@@ -163,7 +177,10 @@ def main():
   if not entries or any(set(e)!={'start_frame','duration','source','translation'} for e in entries):raise ValueError('invalid mov draft: '+name)
   mov_edits.append((name,path,entries))
  mov00_glyph_edits=[{**e,'translation':e['translation'].replace('\t','')} for _,_,entries in mov_edits for e in entries]
- edits=opening_edits+menu_edits+item_edits+battle_edits+[e for _,_,entries in extras for e in entries]+mov00_glyph_edits
+ if whole:
+  groups=[opening_edits,menu_edits,item_edits,battle_edits]+[entries for _,_,entries in extras]
+  edits=[{'translation':s} for group in groups if group for s in glyph_orders[id(group)]]+mov00_glyph_edits
+ else:edits=opening_edits+menu_edits+item_edits+battle_edits+[e for _,_,entries in extras for e in entries]+mov00_glyph_edits
  def is_cjk(c):
   code=ord(c);return 0x3400<=code<=0x4dbf or 0x4e00<=code<=0x9fff or 0xf900<=code<=0xfaff
  allchars=list(dict.fromkeys(c for e in edits for c in e['translation']))

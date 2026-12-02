@@ -40,7 +40,7 @@ def main():
     build(args)
 
 
-def build(args):
+def build(args, whole=False):
     verified_glossaries = glossary_hashes()
     inputs = {
         '--opening': 'translation/opening_events_draft.json',
@@ -57,13 +57,19 @@ def build(args):
         '--title-labels': 'translation/title_image_labels.json',
         '--status-icons': 'translation/status_icon_labels.json',
     }
-    cmd = [sys.executable, str(ROOT / 'tools/build_core_menu.py'), str(args.iso.resolve()), str(args.outdir.resolve()),
+    if whole:
+        for flag in ('--opening', '--menu', '--items', '--battle', '--extra-manifest', '--mov-manifest'):
+            inputs[flag] = inputs[flag].replace('translation/', 'translation_whole/', 1)
+    core = 'tools/build_core_whole.py' if whole else 'tools/build_core_menu.py'
+    cmd = [sys.executable, str(ROOT / core), str(args.iso.resolve()), str(args.outdir.resolve()),
            '--lha', str(args.lha.resolve()), '--tracer', str(args.tracer.resolve()),
            '--user-images', str(args.user_images.resolve()), '--user-image-manifest', str(args.user_image_manifest.resolve())]
     for flag, path in inputs.items():
         cmd.extend([flag, str(ROOT / path)])
     glossary = json.loads(check_internal_glossary.GLOSSARY.read_text(encoding='utf-8'))
-    issues = check_internal_glossary.check(glossary, check_internal_glossary.build_inputs(),
+    glossary_inputs = (check_internal_glossary.build_whole_inputs() if whole else
+                       check_internal_glossary.build_inputs())
+    issues = check_internal_glossary.check(glossary, glossary_inputs,
                                            args.user_images.resolve(), args.user_image_manifest.resolve())
     if issues:
         print(json.dumps({'terminology_conflicts': issues}, ensure_ascii=False, indent=2), file=sys.stderr)
