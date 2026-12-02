@@ -1,0 +1,44 @@
+{
+  "目的": "查找用户授权只读访问的Windows PCSX2存档，为首批商店与动态文本的后续实机验证寻找入口。",
+  "记忆卡": [
+    {
+      "路径": "/mnt/c/Users/yurikaka/Documents/PCSX2/memcards/Mcd001.ps2",
+      "大小": 8650752,
+      "SHA256": "b6a2adce6e74591bb8d1064873ba6ce982af4e269398df051cd20477e3353799"
+    },
+    {
+      "路径": "/mnt/c/Users/yurikaka/Documents/PCSX2/memcards/Mcd002.ps2",
+      "大小": 8650752,
+      "SHA256": "72f20e3a2a9eeed013e2f2725fedf1a4372722035041c2e4ec6b1c65ede94180"
+    }
+  ],
+  "发现": "Mcd001.ps2可见BISLPM-66363目录字符串，存在本作存档标识；未解析冒险之书数量、进度和可触发场景。",
+  "即时存档": [
+    {
+      "路径": "/mnt/c/Users/yurikaka/Documents/PCSX2/sstates/SLPM-66363 (2FBA4838).01.p2s",
+      "截图SHA256": "9294014c732ebb00c5d6530dd8647a07e510e051a4f733c576a58899377c3a20",
+      "用途限制": "截图只用于判断即时存档场景，不能证明当前ISO冷启动或资源回读。"
+    },
+    {
+      "路径": "/mnt/c/Users/yurikaka/Documents/PCSX2/sstates/SLPM-66363 (2FBA4838).02.p2s",
+      "截图SHA256": "cc0f450819372340ee79e361c49ab49be0650b596eee067442b0d8ddd16ef083",
+      "用途限制": "截图只用于判断即时存档场景，不能证明当前ISO冷启动或资源回读。"
+    },
+    {
+      "路径": "/mnt/c/Users/yurikaka/Documents/PCSX2/sstates/SLPM-66363 (D0AFA7A4).03.p2s",
+      "截图SHA256": "d22bdba3ce80e8b52898bf3ac54b879e71b181dc1b0e3b1a784652985131efde",
+      "用途限制": "截图只用于判断即时存档场景，不能证明当前ISO冷启动或资源回读。"
+    },
+    {
+      "路径": "/mnt/c/Users/yurikaka/Documents/PCSX2/sstates/SLPM-66363 (D0AFA7A4).04.p2s",
+      "截图SHA256": "8d867b18312c4e35d212cf4926fb578f9397bc3c31615055cfb8a25dc5ee7894",
+      "用途限制": "截图只用于判断即时存档场景，不能证明当前ISO冷启动或资源回读。"
+    }
+  ],
+  "截图观察": {
+    "SLPM-66363 (2FBA4838).02.p2s": "牢房中特鲁尼克对话，非首批商店界面。",
+    "SLPM-66363 (D0AFA7A4).04.p2s": "人物在建筑门外，不能仅凭截图确定该门通往何处。"
+  },
+  "运行验证": "未运行。既有测试文档所列虚拟显示器、配置与模拟器路径缺失；另有build/squashfs-root模拟器和BIOS，但其依赖及隔离运行环境尚未确认。不得用旧即时存档换盘作为新ISO冷启动。",
+  "下一步": "恢复隔离测试依赖后复制记忆卡，冷启动当前ISO读取普通存档，判断商店是否可达；保护原件。"
+}
