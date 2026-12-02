@@ -7,7 +7,8 @@
     "translation/glossary_monster_atlas.json": "c2eff309c95b7983a2b941f7de3627b2dc5d4380b19216218042acbec7401ac8",
     "reports/文本基线r327逐位置证据总索引.json": "bbd2891aa84c9daa52e3739a8877673a5cdb88249abdf5e0e9f15243269f2c9e",
     "reports/共享主线1663项历史判断与r327对照.json": "66387dcef33e6a9e406965123a8c1ea9c43961d7b201512d81d23e95dec0bab0",
-    "reports/文本审查总基线r327.json": "8adccb8f220aa45d95f1daefd720cd4c81326b45f96db1965f3d6bad0056eb27"
+    "reports/文本审查总基线r327.json": "8adccb8f220aa45d95f1daefd720cd4c81326b45f96db1965f3d6bad0056eb27",
+    "reports/名称表中普通道具效果退出术语管理.json": "acf52fe9d2e8512f844919c325d7064c6f497b820b7f698257568647218e2d85"
   },
   "历史证据范围": "1663项对照报告及总索引仅作为片段线索；本次对照当前模板、展开值、原版及构建完整记录，不将历史片段匹配视为整句通过。",
   "共享副本": "基线同字节位置仅供后续追溯，不自动认定触发及语境一致。",
@@ -329,7 +330,8 @@
         ],
         "韩版完整记录hex": "401100000000ffff09c548c2ddcc98c5d0b2943000baa9c7a5c5d020eb8ba420ffff04b4e4c5b4ac00c9c020ec958aeb8a9420ffff03b3d9b8ccb97c4000eba7a1eab8b820ec889820ffff04c788c2b5b2c8b2e42e40004000ffff06c548c2ddcc98c5d0c11cb29420ffff04300ec548ba74c75820ffff0ad56dc544b9ac300fb77cb2943000d2b9bcc4d55c20ffff04d56dc544b9acb97c4000ec93b0eab8b020ffff08b54cbb38c5d03000b300ae08c73cb85c313030efbca7eab08020ffff05d544c694d569b2c8b2e42e40004000ffff09b6103000baa9c7a5c5d03000b4f1b85db41c20ffff03b3d9b8ccb2944000ffff04c548c2ddcc98c5d020ffff06b9e1ae30ba743000baa9c7a520ffff04b4f1b85dc5d0c11c4000ffff05c0adc81cb429b2c8b2e42e0a",
         "限制": "实体、变量或调用仍待核。"
-      }
+      },
+      "名称绑定后续核实": "依 reports/名称表中普通道具效果退出术语管理.json，安眠の壷为已决定退出术语管理的普通用途描述，保留现有译文；费用控制数据仍待核。"
     },
     {
       "资源": 4744,
