@@ -1,0 +1,577 @@
+{
+  "原文": "商品が　たくさん入った箱が　おいてある。",
+  "旧译": "这里放着装满商品的箱子。",
+  "新译": "这里放着装有许多商品的箱子。",
+  "原因": "原文强调商品多，并未明确箱子装满。",
+  "输入变更": [
+    {
+      "path": "translation/opening_events_draft.json",
+      "id": "83:0135",
+      "span": 0
+    },
+    {
+      "path": "translation/prison_dialogue_draft.json",
+      "id": "83:0143",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4742.json",
+      "id": "83:1786",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4743.json",
+      "id": "83:0068",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4744.json",
+      "id": "83:0369",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4745.json",
+      "id": "83:0290",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4746.json",
+      "id": "83:0517",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4747.json",
+      "id": "83:0269",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4750.json",
+      "id": "83:0378",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4751.json",
+      "id": "83:0339",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4752.json",
+      "id": "83:0183",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4753.json",
+      "id": "83:0563",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4754.json",
+      "id": "83:0189",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4755.json",
+      "id": "83:0067",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4757.json",
+      "id": "83:0168",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4758.json",
+      "id": "83:0371",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4766.json",
+      "id": "83:0071",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4768.json",
+      "id": "83:0971",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4769.json",
+      "id": "83:0746",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4770.json",
+      "id": "83:0750",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4771.json",
+      "id": "83:0751",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4772.json",
+      "id": "83:0762",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4773.json",
+      "id": "83:0746",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4774.json",
+      "id": "83:0740",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4775.json",
+      "id": "83:0748",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4776.json",
+      "id": "83:0749",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4777.json",
+      "id": "83:0757",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4778.json",
+      "id": "83:0749",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4779.json",
+      "id": "83:0765",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4780.json",
+      "id": "83:0860",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4781.json",
+      "id": "83:0751",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4782.json",
+      "id": "83:0747",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4783.json",
+      "id": "83:0753",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4784.json",
+      "id": "83:0739",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4785.json",
+      "id": "83:0738",
+      "span": 0
+    },
+    {
+      "path": "translation/shared_scenes/slot-4786.json",
+      "id": "83:0731",
+      "span": 0
+    }
+  ],
+  "资源": [
+    {
+      "资源": 4742,
+      "编号": "83:1786",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4743,
+      "编号": "83:0068",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4744,
+      "编号": "83:0369",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4745,
+      "编号": "83:0290",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4746,
+      "编号": "83:0517",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4747,
+      "编号": "83:0269",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4748,
+      "编号": "83:0135",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4749,
+      "编号": "83:0143",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4750,
+      "编号": "83:0378",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4751,
+      "编号": "83:0339",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4752,
+      "编号": "83:0183",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4753,
+      "编号": "83:0563",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4754,
+      "编号": "83:0189",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4755,
+      "编号": "83:0067",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4757,
+      "编号": "83:0168",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4758,
+      "编号": "83:0371",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4759,
+      "编号": "83:1786",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4760,
+      "编号": "83:1786",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4761,
+      "编号": "83:1786",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4762,
+      "编号": "83:1786",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4763,
+      "编号": "83:1786",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4764,
+      "编号": "83:1786",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4765,
+      "编号": "83:1786",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4766,
+      "编号": "83:0071",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4768,
+      "编号": "83:0971",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4769,
+      "编号": "83:0746",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4770,
+      "编号": "83:0750",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4771,
+      "编号": "83:0751",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4772,
+      "编号": "83:0762",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4773,
+      "编号": "83:0746",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4774,
+      "编号": "83:0740",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4775,
+      "编号": "83:0748",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4776,
+      "编号": "83:0749",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4777,
+      "编号": "83:0757",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4778,
+      "编号": "83:0749",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4779,
+      "编号": "83:0765",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4780,
+      "编号": "83:0860",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4781,
+      "编号": "83:0751",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4782,
+      "编号": "83:0747",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4783,
+      "编号": "83:0753",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4784,
+      "编号": "83:0739",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4785,
+      "编号": "83:0738",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    },
+    {
+      "资源": 4786,
+      "编号": "83:0731",
+      "旧记录": "ffff0c8fd991cc653e774088c56ee1554654c176847bb15b50300240350a",
+      "新记录": "ffff0e8fd991cc653e774088c567098bb8591a554654c176847bb15b50300240350a",
+      "其他记录": "全部字节一致",
+      "非文字字节一致": true
+    }
+  ],
+  "ISO": "build/semantic-goods-1786/core-menu-research.iso",
+  "ISO_SHA256": "dc0ab124cf86522a3943acef6f7b4f3b140227c5b4bd181782d575cfc6b860d6",
+  "ISO提取IMAGE_SHA256": "b4c978962d40168139f00acf69a8feb3380766b18fe11540b3fc427e55266a21",
+  "测试": "python3 -m unittest discover -s tests：208项通过",
+  "限制": "逐资源静态回读通过，触发及显示待实机。",
+  "输入SHA256": {
+    "translation/opening_events_draft.json": "55e5cc901e3f00ce62913aa16cae70a3bd4ff7f0f6df5e57b3edbec47631aca1",
+    "translation/prison_dialogue_draft.json": "ad45186186804844a2c86ac58edff4e34724de53ed0eea2eca684dbbbbe51930",
+    "translation/shared_scenes/slot-4742.json": "07a2219c4f9df371a9789c7ea29e18ffef2d003d320264835bf52d53ef2bba78",
+    "translation/shared_scenes/slot-4743.json": "88a0e88ce3f0d6ae8d8c819e88801b6a7639bcb4ecb5309ed83613a107230c86",
+    "translation/shared_scenes/slot-4744.json": "7e783d1cb3b7a94253c64674043636a290314e4cee65f324c5cf97c1f6727830",
+    "translation/shared_scenes/slot-4745.json": "07b2bf9c3a6191bf2fd634e1bfd05f8d34881dfb127daeafc3e466fce4acfbd0",
+    "translation/shared_scenes/slot-4746.json": "ace82743ee344661ea1cfe927e8331b188a896e7d81d85818ff362049586c6ab",
+    "translation/shared_scenes/slot-4747.json": "4f4b673703f824688369180e79db81aa4f30d6f6ff14398f015dfe73103e48bc",
+    "translation/shared_scenes/slot-4750.json": "0906d824ad7aec93b5a8900eaa4da1ca6aafc1a02397d01347e61c469bdef888",
+    "translation/shared_scenes/slot-4751.json": "f7f33156db9d1cecaa150632d1a3cebdd1c9fa63bf5e9f2c88765e489b77635c",
+    "translation/shared_scenes/slot-4752.json": "025cef97f86d93d514cdb743ddd09a44ad38ed1cb6e8c706c5e99e2e45d3c9a1",
+    "translation/shared_scenes/slot-4753.json": "10c7ef31b3d948d3475f7cccf9545b682feff2210753bc19be1174088caae5bf",
+    "translation/shared_scenes/slot-4754.json": "caa9f3b1d0e03891ae84f8dd96f8ea54fb7586b2c1a266fd8c1bd0ef13992045",
+    "translation/shared_scenes/slot-4755.json": "0aba40e2a2b5f7d118810ea3c2e3298a8a4a4b8864dc3f170239050a84902ac7",
+    "translation/shared_scenes/slot-4757.json": "19cb81e9bd8418bcfbc96e7c8be71f7daa2f38522632c1e9bb55ce33d10fa538",
+    "translation/shared_scenes/slot-4758.json": "d40a4eaff721466445a4a30dc3513e73709ce2b36faff2c1399d5922d49590c3",
+    "translation/shared_scenes/slot-4766.json": "13a42bb7e2e0f5c52f32ef5ae67e9f839326fcf8bdd01912e8b8bec053f822d7",
+    "translation/shared_scenes/slot-4768.json": "78580320451f3bdc412926bcac267ded5a9a6851bd33ada8f2d3b9b2452f0094",
+    "translation/shared_scenes/slot-4769.json": "f4d61b513a3eb5ee19fd7c293f5f41c4fffcc6bfb5005de226a9d8212f8b8598",
+    "translation/shared_scenes/slot-4770.json": "9e62a497a139d8e843054d0a2e2eade0dc2899e5e668f446251556da5da32864",
+    "translation/shared_scenes/slot-4771.json": "b3ee7621377389d4e31cb7936d6cd11bd685398acaf896832282defea6290119",
+    "translation/shared_scenes/slot-4772.json": "7985a006a0036046e8b0195c85ee0f3978be3908647454aa21a15bac3e3ed980",
+    "translation/shared_scenes/slot-4773.json": "4e6faf85ec5bac352a0b0b572bc588ab7a1853c1ffac0ec98465cae31404c29b",
+    "translation/shared_scenes/slot-4774.json": "f2b0b69bd66dee7127721806cd4e2883be956ea1796925c6731cb532a7a805f2",
+    "translation/shared_scenes/slot-4775.json": "75e4cc7eb831639efd00dd25fc51ea06e948e2e6362e41341d02e08591b8f452",
+    "translation/shared_scenes/slot-4776.json": "4dc0658cfff5ac376ea932e6c82950af7c20044b31027c6f09d2e2a6ff2a7a0b",
+    "translation/shared_scenes/slot-4777.json": "3f07458c3794e814ff7cd67de23e0063ed9c78c8c4b7186b6fa5783a790f5eab",
+    "translation/shared_scenes/slot-4778.json": "1e792b37d3c4baa109aef1d84c5827bb2b2c389958d26c89247226da7158b5e2",
+    "translation/shared_scenes/slot-4779.json": "2cb0046a06f4c25baa55a7f5db6d1ea0cf728d2a9fad91dbe69f524a3fb71c2f",
+    "translation/shared_scenes/slot-4780.json": "4960f843907fbab8f82bae0a7d7bbf1847b87aeaf954f33bb95485b17d7e73d0",
+    "translation/shared_scenes/slot-4781.json": "a655895ab744354c44059f7c21f931f1019a7d5251407ade37fd51f23636105f",
+    "translation/shared_scenes/slot-4782.json": "9362d76f1cb121f61ff2f6910471543f9a04b64dcf28c0d80499fa050856b2af",
+    "translation/shared_scenes/slot-4783.json": "9544f7a345a242bbfe65662b608faa2139a698496340fa435ef1eb474ecf85d7",
+    "translation/shared_scenes/slot-4784.json": "6175ac0f77f364ec6886d4f40906462686ed7689e4efe9b3f8a4c47619accc23",
+    "translation/shared_scenes/slot-4785.json": "9d2cb427f0f81e88404ad81b0fd7aef64813641a094b9b6970f47b2167fa4cb9",
+    "translation/shared_scenes/slot-4786.json": "4bfd5755b3fa99573cc42a2c8df46c54426838205e5905c3178b664751e3d43c"
+  }
+}
