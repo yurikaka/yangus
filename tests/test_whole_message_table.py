@@ -95,13 +95,15 @@ class WholeMessageTests(unittest.TestCase):
             whole_message_table.rebuild(data, records, {})
 
     def test_known_controls_and_icons_annotated_without_changing_bytes(self):
-        raw = bytes.fromhex('401100000000ce91d0a040000a')
+        raw = bytes.fromhex('401100000000ce91d0a040004004400940010a')
         refs = whole_message_table.describe_source(raw, [])
         self.assertEqual(b''.join(raw[a:b] for a, b in (n['ref'] for n in refs)), raw)
         meanings = [n.get('meaning', '') for n in refs]
         self.assertTrue(any('武器图标' in text for text in meanings))
         self.assertTrue(any('铭文标记' in text for text in meanings))
         self.assertIn('换行', meanings)
+        self.assertEqual(sum('高亮开始' in text for text in meanings), 2)
+        self.assertIn('高亮结束', meanings)
 
 
 if __name__ == '__main__':
